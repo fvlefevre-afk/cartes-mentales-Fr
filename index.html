@@ -1920,6 +1920,10 @@ const ENS_REEL=(()=>{try{return sessionStorage.getItem("francais-enseignant")===
 /* aperçu élève : l'enseignante voit le site comme un élève, avec ses réglages non publiés (brouillon de cet onglet) */
 const APERCU=ENS_REEL&&(()=>{try{return sessionStorage.getItem("francais-apercu")==="1";}catch(e){return false;}})();
 const ENSEIGNANT=ENS_REEL&&!APERCU;
+/*SEANCE*/ /* leçon ouverte par le lien d'une page de séance (outils/lien_seance.py) : cet onglet seulement, jamais en ligne */
+const SEANCE=(()=>{try{return new Set(JSON.parse(sessionStorage.getItem("francais-seance")||"[]"));}catch(e){return new Set();}})();
+const ouvrirSeance=id=>{SEANCE.add(id);try{sessionStorage.setItem("francais-seance",JSON.stringify([...SEANCE]));}catch(e){}};
+/*SEANCE-FIN*/
 let BROUILLON=(()=>{if(!ENS_REEL)return {};try{return JSON.parse(sessionStorage.getItem("francais-brouillon")||"{}")||{};}catch(e){return {};}})();   /* {classes, dates:{CE2:{code:date|""}}} */
 const garderBrouillon=()=>{try{sessionStorage.setItem("francais-brouillon",JSON.stringify(BROUILLON));}catch(e){}
   /* classes choisies : gardées aussi sur cet appareil (hors mode enseignant, une classe décochée n'apparaît plus, même avant l'envoi du fichier) */
@@ -2058,7 +2062,7 @@ const AUJ=isoJour(new Date());
 /* date d'ouverture : brouillon de l'onglet, puis ouvertures.json s'il porte une date pour cette leçon (une date vide = fermée), puis la date prévue (début de la période de la ceinture)
    (25/11/2026 : l'import du fichier du tableau de bord est revenu ; sans date dans le fichier, les dates prévues s'appliquent comme depuis le 10/11) */
 const dateOuverture=t=>{const n=niveauDe(t),c=code(t);for(const src of [BROUILLON.dates,OUVERTURE_REELLE]){const r=(src||{})[n];if(r&&typeof r==='object'&&Object.prototype.hasOwnProperty.call(r,c))return r[c]||'';}return (OUVERTURE_PREVUE[n]||{})[c]||'';};
-const ouverte=t=>{if(ENSEIGNANT)return true;if(!niveauVisible(niveauDe(t)))return false;const d=dateOuverture(t);return !!d&&d<=AUJ;};
+const ouverte=t=>{if(ENSEIGNANT||(location.protocol==="file:"&&SEANCE.has(t.id)))return true;if(!niveauVisible(niveauDe(t)))return false;const d=dateOuverture(t);return !!d&&d<=AUJ;};
 const nouvelle=t=>{const d=dateOuverture(t);return !ENSEIGNANT&&!!d&&d<=AUJ&&(new Date(AUJ)-new Date(d))/864e5<7;};
 const dateLongue=iso=>new Date(iso+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
 const visibleTrace=t=>hasTrace(t)&&ouverte(t);
@@ -2324,7 +2328,7 @@ function render(){
   const h=location.hash;
   if(h==='#tout'){renderAll();majBandeau(null);return;}
   /* lien du tableau de bord : « #G1 » (classe choisie) ou « #G1&niveau=CE2 » ; une ceinture absente de la classe choisie ouvre celle d'une autre classe (21/10/2026) */
-  const m=h.match(/^#([A-Z]\d+)(?:&niveau=(CE2|CM1|CM2))?$/);if(m){const n=niveauChoisi(),mv=m[2]&&niveauVisible(m[2])?m[2]:n,t=leconDuCode(m[1],mv)||leconDuCode(m[1],n)||TRACES.find(x=>code(x)===m[1]&&hasTrace(x)&&niveauVisible(niveauDe(x)));if(t){location.replace('#t='+t.id);return;}}
+  const m=h.match(/^#([A-Z]\d+)(?:&niveau=(CE2|CM1|CM2))?(&seance)?$/);if(m){const s=!!m[3]&&location.protocol==='file:',n=niveauChoisi(),mv=m[2]&&(s||niveauVisible(m[2]))?m[2]:n,t=leconDuCode(m[1],mv)||leconDuCode(m[1],n)||TRACES.find(x=>code(x)===m[1]&&hasTrace(x)&&(s||niveauVisible(niveauDe(x))));if(t){if(s)ouvrirSeance(t.id);location.replace('#t='+t.id);return;}}
   if(h.startsWith('#t=')){const [id,sc]=decodeURIComponent(h.slice(3)).split('/');const t=byId(id);
     if(t&&ouverte(t)){try{localStorage.setItem('niveau',niveauDe(t));}catch(e){}(()=>{const [a,b]=(sc||'').split('?');renderTrace(t,sc==null?null:a.startsWith('s:')?a:+a,b==='atoi');})();majBandeau(t);scrollTo(0,0);return;}
     if(t&&!niveauVisible(niveauDe(t))){main.innerHTML=`<div class="sheet" style="min-height:0"><div class="ferme-msg"><span class="gros">🔒</span>Cette leçon n'est pas disponible.<br><a href="#">Revenir au sommaire</a></div></div>`;majBandeau(null);scrollTo(0,0);return;}

@@ -27,6 +27,7 @@ Site des leçons interactives (ceintures de français CM1) publié avec GitHub P
 
 ## Le site
 
+- **Lien de séance (28/11/2026, demande de l'enseignante)** : « #G5&niveau=CM1&seance » (bouton « Carte mentale ↗ » des pages d'observation et d'entraînement collectif) ouvre la leçon même avant sa date et pour une classe non montrée, dans cet onglet seulement et uniquement quand la page est lue sur l'ordinateur ou la clé (`file:`) : en ligne, rien ne change pour les élèves (pas de publication nécessaire). Bloc `/*SEANCE*/` posé par `outils/lien_seance.py` (rejouable ; à relancer si un outil réécrit le script de la page).
 - **Affichage au tableau (18/11/2026, demande de l'enseignante)** : `python3 outils/projection.py` (bloc `/*PROJECTION*/` en fin de feuille de style, rejouable) :
   titre de l'activité centré dans sa pastille, cartes d'activités sur toute la largeur. Mêmes réglages que les cartes de mathématiques (`outils-dev/projection.py`).
   Page de la carte d'une leçon (idée 330, 19/11/2026) : `fitPage` (fin d'`index.html`) fait tenir la CARTE seule dans l'écran (avant : carte + encadré « … je retiens », la carte n'occupait que 60 % de la largeur en 1920 × 1080) ; l'encadré vient dessous, on fait défiler.
