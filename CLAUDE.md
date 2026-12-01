@@ -1,5 +1,7 @@
 # Leçons interactives de français — CM1
 
+> **RÈGLE ABSOLUE — La Forge (demande de l'enseignante, 01/12/2026)** : ne **plus rien publier** sur La Forge (forge.apps.education.fr) : aucun script de publication (`publier-forge.sh`, `publier.py`…), aucun envoi vers un dépôt La Forge, pour cette session comme pour toutes les autres, maintenant et à l'avenir. Ne pas non plus le proposer ni le noter comme « à faire ». Les commits et push sur GitHub restent normaux.
+
 Site des leçons interactives (ceintures de français CM1) publié avec GitHub Pages.
 
 ## Règles de travail
