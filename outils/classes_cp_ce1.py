@@ -17,8 +17,10 @@ remplacer('<button type="button" data-classe="CE2">CE2</button><button type="but
 # dates d'ouverture des leçons du CP et du CE1 (calendrier du dispositif : CP une ceinture par période ; CE1 deux en période 1, deux en période 2, une en période 3) : `node outils/ouvertures_site.mjs` réécrit OUVERTURE_PREVUE d'après le fichier du CE2-CM2 et efface ces lignes : relancer ce script ensuite
 import json
 m = re.search(r'const OUVERTURE_PREVUE=(\{.*?\});', s)
-O = json.loads(m.group(1)); DATES_CP_CE1 = {'CP': {'G1': '2026-09-01', 'G2': '2026-11-02', 'G3': '2027-01-04', 'G4': '2027-03-08', 'G5': '2027-05-03'},
-                'CE1': {'G6': '2026-09-01', 'G7': '2026-09-01', 'G8': '2026-11-02', 'G9': '2026-11-02', 'G10': '2027-01-04'}}
+O = json.loads(m.group(1)); DATES_CP_CE1 = {'CP': {'G1': '2026-09-01', 'G2': '2026-11-02', 'G3': '2027-01-04', 'G4': '2027-03-08', 'G5': '2027-05-03',
+                       'V1': '2026-09-01', 'V2': '2026-11-02', 'V3': '2027-01-04', 'V4': '2027-03-08', 'V5': '2027-05-03', 'V6': '2027-05-03'},
+                'CE1': {'G6': '2026-09-01', 'G7': '2026-09-01', 'G8': '2026-11-02', 'G9': '2026-11-02', 'G10': '2027-01-04',
+                        'V7': '2026-09-01', 'V8': '2026-09-01', 'V9': '2026-11-02', 'V10': '2026-11-02', 'V11': '2027-01-04', 'V12': '2027-01-04', 'V13': '2027-03-08', 'V14': '2027-03-08'}}
 for niv, d in DATES_CP_CE1.items():
     O.setdefault(niv, {}).update(d)
 s = s[:m.start()] + 'const OUVERTURE_PREVUE=' + json.dumps(O, ensure_ascii=False, separators=(',', ':')) + ';' + s[m.end():]
