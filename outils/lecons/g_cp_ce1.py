@@ -64,7 +64,7 @@ def g3_cp():
        [Q('', ['singulier', 'pluriel'], 'un : un seul.', 'un chat : un seul ou plusieurs ?'), Q('', ['pluriel', 'singulier'], 'les : plusieurs.', 'les maisons : un seul ou plusieurs ?'), Q('', ['singulier', 'pluriel'], 'ma : un seul.', 'ma table : un seul ou plusieurs ?')]),
      E('ensemble', 'remplacer', 'Tous les mots changent', 'girl', 'Le petit mot, le nom et l’adjectif changent.', ['un petit garçon', ('une petit*e* fille', 'Le petit mot, l’adjectif et le nom changent.')],
        Q('une petite ___', ['fille', 'garçon', 'chat'], 'une petite : au féminin.', 'une petite…'),
-       [Q('un grand ___', ['arbre', 'maison', 'fleur'], 'un grand : au masculin.', 'un grand…'), Q('des pommes ___', ['rouges', 'rouge', 'rougent'], 'des pommes : plusieurs.', 'des pommes…')]),
+       [Q('un grand ___', ['arbre', 'maison', 'fleur'], 'un grand : au masculin.', 'un grand…'), Q('des pommes ___', ['rouges', 'rouge'], 'des pommes : plusieurs.', 'des pommes…')]),
      E('ensemble', 'liste', 'Les trois petits mots', 'boy', 'un, une, des : je regarde le petit mot.', [('un chat', 'masculin, un seul'), ('une chatte', 'féminin, un seul'), ('des chats', 'plusieurs')],
        Q('', ['des chats', 'un chat'], 'des : plusieurs.', 'Où y a-t-il plusieurs chats ?'),
        [Q('', ['une fleur', 'un arbre'], 'une : féminin.', 'Lequel est féminin ?'), Q('', ['des chiens', 'le chien'], 'des : plusieurs.', 'Lequel dit plusieurs ?')])]
