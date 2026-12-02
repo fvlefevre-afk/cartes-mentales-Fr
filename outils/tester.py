@@ -2,7 +2,7 @@
 Usage :  python3 tester.py O1 G4-CE2 ...   (quelques leçons)
          python3 tester.py tout            (toutes les leçons des trois classes, CE2, CM1, CM2)
          python3 tester.py tout CE2        (toutes les leçons d'une classe)
-Il faut Playwright (pour Python) et Chromium.
+Il faut Playwright (pour Python) et Chromium. Classes CP et CE1 (cachées d'origine) : CLASSES_TEST=CP,CE1 python3 tester.py G1-CP
 La date du navigateur est mise en fin d'année scolaire : toutes les leçons sont ouvertes, même celles
 dont la date d'ouverture n'est pas encore arrivée.
 Vérifie aussi : la carte et les personnages s'affichent (dossier images/), la carte a des zones, la leçon a des écrans.
@@ -21,6 +21,8 @@ IMAGES_OK = "[...document.querySelectorAll('.sheet img')].every(i=>i.complete&&i
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1300, 'height': 900}, reduced_motion='reduce')   # pas d'animation : sinon Playwright juge les boutons « instables »
     pg.clock.set_system_time(fin_annee)
+    if os.environ.get('CLASSES_TEST'):   # classes montrées pour le test (CP et CE1 sont cachées d'origine : CLASSES_TEST=CP,CE1,CE2,CM1,CM2)
+        import json as _j; pg.add_init_script("localStorage.setItem('francais-classes-locales', JSON.stringify(%s))" % _j.dumps(os.environ['CLASSES_TEST'].split(',')))
     errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
     manquants = []; pg.on('requestfailed', lambda r: r.url.endswith('couleurs-classes.js') or manquants.append(r.url.rsplit('/', 1)[-1]))
 
