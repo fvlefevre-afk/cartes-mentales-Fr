@@ -12,6 +12,16 @@ Sortes :
   cq  phrase | sujet | faux | faux   → « Quel est le sujet ? » (encadrer avec « c’est… qui »)
   pr  [sujet] (verbe) | il/elle/ils/elles | indice   → clic sur le sujet, puis le pronom
   json {"p":…,"tasks":[…]}       → exercice écrit tel quel (toute autre forme)
+  ch  phrase | clé=valeur… | bonne réponse | autre | autre   → question à choix (phrase vide : —) ; clés : ask (consigne, {x} remplacé par x=…), hint, fill, x
+  ty  phrase | déclarative / interrogative / impérative      → « Quel est le type de cette phrase ? »
+  forme  phrase | affirmative / négative                     → « Quelle est sa forme ? »
+  enc  phrase | bonne | autre                                → « … la négation encadre… »
+  ordre  ___ phrase | tu / nous / vous | bonne | autre | autre → ordre donné à tu, nous ou vous
+  nn  phrase avec ___ | n’ / ne                              → « Quel mot faut-il écrire ? »
+  x   phrase avec <mots à cliquer> | clé=valeur… (ask, hint, n) → clic sur les mots marqués
+L'en-tête d'écran peut donner des valeurs par défaut : == Titre | sorte | ask=… | hint=… | fill=…
+Une ligne peut changer de sorte avec un préfixe : « ch: », « x: », « ty: », « enc: »…
+« Je corrige » : seulement des exercices à choix dont tous les choix sont bien écrits (pas de signe, de tiret, de n’ / ne à compléter), jamais « x ».
 Écrit le bloc /*BANQUE-ECRANS*/…/*BANQUE-ECRANS-FIN*/ d'index.html (ne pas le modifier à la main). Rejouable.
 Vérifie : titre d'écran existant, nombre de phrases, pas de doublon, aucun mot de la démonstration (« Je regarde ») repris dans les exercices.
 """
@@ -20,9 +30,49 @@ ICI = pathlib.Path(__file__).resolve().parent
 INDEX = ICI.parent / 'index.html'
 NB = {'aide': 6, 'seul': 20, 'corrige': 6}
 PRON = ['il', 'elle', 'ils', 'elles']
-VIDES = set('le la les un une des de du d l au aux et à a en dans sur sous pour par avec ce cet cette ces mon ma mes ton ta tes son sa ses nos notre vos votre leur leurs il elle ils elles on nous vous je tu qui que est sont très plus pas ne n hier demain aujourd tous toutes'.split())
+VIDES = set('le la les un une des de du d l au aux et à a en dans sur sous pour par avec ce cet cette ces mon ma mes ton ta tes son sa ses nos notre vos votre leur leurs il elle ils elles on nous vous je tu qui que est sont très plus pas ne n hier demain aujourd tous toutes jamais rien personne plus quand comment pourquoi combien quel quelle quels quelles avons surprise joie colère peur déclarative interrogative impérative affirmative négative verbe sujet'.split())
 
-def exo(sorte, ligne):
+TYPES = ['déclarative', 'interrogative', 'impérative']
+FORMES = ['affirmative', 'négative']
+DEF = {
+    'ty': {'ask': 'Quel est le type de cette phrase ?', 'hint': 'Est-ce qu’elle raconte, pose une question ou donne un ordre ?'},
+    'forme': {'ask': 'Quelle est sa forme ?', 'hint': 'Y a-t-il une négation autour du verbe ?'},
+    'enc': {'ask': 'Dans cette phrase à la forme négative, la négation encadre…', 'hint': 'La négation encadre le verbe ; devant une voyelle : n’.'},
+    'nn': {'ask': 'Quel mot faut-il écrire ?', 'fill': 'neg'},
+    'ordre': {'fill': 'v'},
+    'x': {},
+    'ch': {},
+}
+ORDRE = {'tu': 'Avec « tu », le verbe est écrit sans sujet : Prends, Écoute…', 'nous': 'Avec « nous » : la terminaison -ons.', 'vous': 'Avec « vous » : la terminaison -ez.'}
+VOY = 'aeiouyàâéèêëîïôûùœ'
+
+def champs(ligne):
+    """Coupe la ligne : phrase, clés (clé=valeur), réponses."""
+    morceaux = [x.strip() for x in ligne.split(' | ')]
+    p = morceaux[0]
+    p = '' if p == '—' else p
+    cles = {}; rep = []
+    for m in morceaux[1:]:
+        k = re.match(r'^(ask|hint|fill|x|n)=(.*)$', m)
+        if k: cles[k.group(1)] = k.group(2)
+        else: rep.append(m)
+    return p, cles, rep
+
+def tache_choix(rep, opt):
+    if len(rep) < 2: raise ValueError('il faut au moins deux réponses (la bonne en premier)')
+    if len(set(rep)) != len(rep): raise ValueError('réponse en double')
+    t = {'choose': rep, 'ok': 0}
+    for k in ('hint', 'ask', 'fill'):
+        if opt.get(k): t[k] = opt[k]
+    if '{x}' in t.get('ask', ''):
+        if 'x' not in opt: raise ValueError('consigne avec {x} mais pas de x=…')
+        t['ask'] = t['ask'].replace('{x}', opt['x'])
+    return t
+
+def exo(sorte, ligne, tete=None):
+    m = re.match(r'^(ch|x|ty|forme|enc|ordre|nn|sv|v|s|cq|pr|json):\s*(.*)$', ligne)
+    if m: sorte, ligne = m.group(1), m.group(2)
+    tete = tete if (tete and tete.get('_sorte') == sorte) else {}
     if sorte == 'json': return json.loads(ligne)
     if sorte in ('sv', 'v', 's'):
         t = {'sv': [{'click': 's'}, {'click': 'v'}], 'v': [{'click': 'v'}], 's': [{'click': 's'}]}[sorte]
@@ -36,19 +86,48 @@ def exo(sorte, ligne):
     if sorte == 'pr':
         p, pron, ind = [x.strip() for x in ligne.split('|')]
         return {'p': p, 'tasks': [{'click': 's'}, {'choose': PRON, 'ok': PRON.index(pron), 'hint': ind, 'ask': 'Je remplace le sujet par :'}]}
-    raise ValueError('sorte inconnue : ' + sorte)
+    p, cles, rep = champs(ligne)
+    opt = dict(DEF.get(sorte, {})); opt.update({k: v for k, v in tete.items() if not k.startswith('_')}); opt.update(cles)
+    if sorte == 'x':
+        if len(re.findall(r'<[^>]+>', p)) < 1: raise ValueError('aucun mot à cliquer <…>')
+        t = {'click': 'x', 'ask': opt.get('ask', 'Clique sur les mots demandés.'), 'hint': opt.get('hint', '')}
+        if opt.get('n'): t['n'] = int(opt['n'])
+        if t.get('n') and len(re.findall(r'<[^>]+>', p)) != t['n']: raise ValueError('nombre de mots <…> différent de n')
+        return {'p': p, 'tasks': [t]}
+    if sorte == 'ty':
+        if len(rep) != 1 or rep[0] not in TYPES: raise ValueError('type attendu : ' + ' / '.join(TYPES))
+        rep = rep + [x for x in TYPES if x != rep[0]]
+    elif sorte == 'forme':
+        if len(rep) != 1 or rep[0] not in FORMES: raise ValueError('forme attendue : affirmative / négative')
+        rep = rep + [x for x in FORMES if x != rep[0]]
+    elif sorte == 'nn':
+        if len(rep) != 1 or rep[0] not in ('n’', 'ne'): raise ValueError('réponse attendue : n’ / ne')
+        apres = p.split('___', 1)[1].strip().lower()
+        if (apres[:1] in VOY) != (rep[0] == 'n’'): raise ValueError('n’ / ne ne correspond pas à la première lettre du mot suivant')
+        opt.setdefault('hint', 'Le mot suivant commence par une voyelle.' if rep[0] == 'n’' else 'Le mot suivant commence par une consonne.')
+        rep = rep + [x for x in ('n’', 'ne') if x != rep[0]]
+    elif sorte == 'ordre':
+        pers, rep = rep[0], rep[1:]
+        if pers not in ORDRE: raise ValueError('personne attendue : tu / nous / vous')
+        opt.setdefault('ask', 'Je donne un ordre à « ' + pers + ' » :'); opt.setdefault('hint', ORDRE[pers])
+    if opt.get('fill') and p.count('___') != 1: raise ValueError('il faut un seul trou ___')
+    return {'p': p, 'tasks': [tache_choix(rep, opt)]}
 
 def lire(f):
-    out, ecran, sorte, part = {}, None, None, None
+    out, ecran, sorte, part, tete = {}, None, None, None, {}
     for n, l in enumerate(f.read_text(encoding='utf-8').splitlines(), 1):
         l = l.strip()
         if not l or l.startswith('#'): continue
         if l.startswith('=='):
-            titre, sorte = [x.strip() for x in l[2:].rsplit('|', 1)]
+            m = [x.strip() for x in l[2:].split(' | ')]
+            titre, sorte = m[0], m[1]
+            tete = {'_sorte': sorte}
+            for kv in m[2:]:
+                k, _, v = kv.partition('='); tete[k.strip()] = v.strip()
             ecran = out.setdefault(titre, {'aide': [], 'seul': [], 'corrige': []}); part = None; continue
         if l.startswith('--'):
             part = l[2:].strip(); assert part in NB, f'{f.name}:{n} : partie inconnue « {part} »'; continue
-        try: ecran[part].append(exo(sorte, l))
+        try: ecran[part].append(exo(sorte, l, tete))
         except Exception as e: sys.exit(f'{f.name}:{n} : {e}\n  {l}')
     return out
 
@@ -60,8 +139,9 @@ def cles(titre):
 
 def demo(html, id_, titre):
     """Texte des étapes « Je regarde » de l'écran (lu dans LESSONS ; écran écrit en JS ou en JSON)."""
-    d = html.find('\n' + id_ + ':{sections:') if '-' not in id_ else -1
-    if d < 0: return None
+    m = re.search(r'\n"?' + re.escape(id_) + r'"?:\{"?sections"?:', html) if '-' not in id_ else None
+    if not m: return None
+    d = m.start()
     for c in cles(titre):
         k = html.find(c, d)
         if k < 0: continue
@@ -83,12 +163,16 @@ def main():
                     k = json.dumps(x, ensure_ascii=False)
                     if k in vus: sys.exit(f'{id_} « {titre} » : exercice en double ({vus[k]} et {part}) : {x.get("p")}')
                     vus[k] = part
+            for x in E['corrige']:
+                k0 = x['tasks'][0]
+                if 'choose' not in k0 and k0.get('click') not in ('s', 'v'): sys.exit(f'{id_} « {titre} » corrige : seulement des exercices à choix (ou clic sur sujet / verbe) : {x.get("p")}')
+                if k0.get('fill') == 'hl' or set(k0.get('choose', [])) == {'n’', 'ne'}: print(f'⚠ {id_} « {titre} » corrige : trou à compléter, l’élève verrait une forme fausse : {x.get("p")}'); alertes += 1
             dm = demo(html, id_, titre)
             if dm:
                 md = mots(dm)
                 for part, L in E.items():
                     for x in L:
-                        c = md & mots(json.dumps(x, ensure_ascii=False))
+                        c = md & mots(x.get('p', '') + ' ' + ' '.join(' '.join(k.get('choose', [])) for k in x['tasks']))
                         if c: print(f'⚠ {id_} « {titre} » {part} : mot de la démonstration repris ({", ".join(sorted(c))}) : {x.get("p")}'); alertes += 1
             n = sum(len(L) for L in E.values())
             print(f'{id_} « {titre} » : {len(E["aide"])} + {len(E["seul"])} + {len(E["corrige"])} = {n}')
