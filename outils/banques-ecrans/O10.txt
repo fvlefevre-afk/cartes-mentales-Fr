@@ -1,0 +1,221 @@
+== J’écris -eur | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Un nom en « eur » : -eur.
+-- aide
+la chal___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
+une od___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
+une doul___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
+une fl___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
+la haut___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
+la sav___ d’un fruit | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
+-- seul
+la val___ | eur | eure | œur
+la larg___ | eur | eure | œur
+la longu___ | eur | eure | œur
+une lu___ dans la nuit | eur | eure | œur
+la su___ | eur | eure | œur
+la vap___ | eur | eure | œur
+un mot___ | eur | eure | œur
+le malh___ | eur | eure | œur
+l’honn___ | eur | eure | œur
+une err___ | eur | eure | œur
+une fray___ | eur | eure | œur
+l’horr___ | eur | eure | œur
+la bonne hum___ | eur | eure | œur
+la fraîch___ | eur | eure | œur
+la grand___ | eur | eure | œur
+la lent___ | eur | eure | œur
+la pâl___ | eur | eure | œur
+une rum___ | eur | eure | œur
+la profond___ | eur | eure | œur
+l’épaiss___ | eur | eure | œur
+-- corrige
+la blancheur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la terreur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+une faveur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la splendeur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la vigueur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+l’ardeur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+
+== Le verbe m’aide | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Je pense au verbe.
+-- aide
+Celui qui nage est un nag___. | hint=Pense à nager. | eur | eure | œur
+Celui qui joue est un jou___. | hint=Pense à jouer. | eur | eure | œur
+Celui qui court est un cour___. | hint=Pense à courir. | eur | eure | œur
+Celui qui marche est un march___. | hint=Pense à marcher. | eur | eure | œur
+Celui qui coiffe est un coiff___. | hint=Pense à coiffer. | eur | eure | œur
+Celui qui pêche est un pêch___. | hint=Pense à pêcher. | eur | eure | œur
+-- seul
+un ski___ sur la piste | eur | eure | œur
+un voyag___ fatigué | eur | eure | œur
+un rêv___ distrait | eur | eure | œur
+le sauvet___ de la plage | eur | eure | œur
+un livr___ de pizzas | eur | eure | œur
+un promen___ et son chien | eur | eure | œur
+un travaill___ courageux | eur | eure | œur
+le conduct___ du bus | eur | eure | œur
+un invent___ génial | eur | eure | œur
+un explorat___ perdu | eur | eure | œur
+un dessinat___ de BD | eur | eure | œur
+un visit___ du musée | eur | eure | œur
+un élev___ de moutons | eur | eure | œur
+un plong___ sous l’eau | eur | eure | œur
+un patin___ sur la glace | eur | eure | œur
+un grimp___ en montagne | eur | eure | œur
+un camp___ sous la tente | eur | eure | œur
+un dorm___ qui ronfle | eur | eure | œur
+un trich___ démasqué | eur | eure | œur
+un siffl___ dans la rue | eur | eure | œur
+-- corrige
+un coureur | fill= | ask=Quel verbe m’aide à écrire ce nom ? | courir | couler | coudre
+un rameur | fill= | ask=Quel verbe m’aide à écrire ce nom ? | ramer | ramasser | rater
+un sculpteur | fill= | ask=Quel verbe m’aide à écrire ce nom ? | sculpter | scier | souffler
+un batteur | fill= | ask=Quel verbe m’aide à écrire ce nom ? | battre | bâtir | baigner
+un buveur | fill= | ask=Quel verbe m’aide à écrire ce nom ? | boire | bouger | bouder
+un cueilleur | fill= | ask=Quel verbe m’aide à écrire ce nom ? | cueillir | cuire | couper
+
+== Le féminin : -euse, -trice | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Je pense au masculin.
+-- aide
+une nag___ | hint=Un nageur → une nageuse. | euse | trice | eur
+une institu___ | hint=Un instituteur → une institutrice. | trice | euse | eur
+une jou___ | hint=Un joueur → une joueuse. | euse | trice | eur
+une direc___ | hint=Un directeur → une directrice. | trice | euse | eur
+une coiff___ | hint=Un coiffeur → une coiffeuse. | euse | trice | eur
+une conduc___ | hint=Un conducteur → une conductrice. | trice | euse | eur
+-- seul
+une ski___ | euse | trice | eur
+une rêv___ | euse | trice | eur
+une patin___ | euse | trice | eur
+une promen___ | euse | trice | eur
+une travaill___ | euse | trice | eur
+une voyag___ | euse | trice | eur
+une plong___ | euse | trice | eur
+une camp___ | euse | trice | eur
+une trich___ | euse | trice | eur
+une grimp___ | euse | trice | eur
+une lec___ | trice | euse | eur
+une specta___ | trice | euse | eur
+une éduca___ | trice | euse | eur
+une dessina___ | trice | euse | eur
+une explora___ | trice | euse | eur
+une moni___ | trice | euse | eur
+une agricul___ | trice | euse | eur
+une anima___ | trice | euse | eur
+une réalisa___ | trice | euse | eur
+une avia___ | trice | euse | eur
+-- corrige
+une marcheuse | fill= | ask=Pourquoi ce mot finit-il par -euse ? | Le masculin finit par -eur : au féminin, -euse. | Le masculin finit par -teur : au féminin, -trice. | C’est un adjectif au féminin : -eure.
+une inventrice | fill= | ask=Pourquoi ce mot finit-il par -trice ? | Le masculin finit par -teur : au féminin, -trice. | Le masculin finit par -eur : au féminin, -euse. | C’est un adjectif au féminin : -eure.
+une livreuse | fill= | ask=Pourquoi ce mot finit-il par -euse ? | Le masculin finit par -eur : au féminin, -euse. | Le masculin finit par -teur : au féminin, -trice. | C’est un adjectif au féminin : -eure.
+une présentatrice | fill= | ask=Pourquoi ce mot finit-il par -trice ? | Le masculin finit par -teur : au féminin, -trice. | Le masculin finit par -eur : au féminin, -euse. | C’est un adjectif au féminin : -eure.
+une boxeuse | fill= | ask=Pourquoi ce mot finit-il par -euse ? | Le masculin finit par -eur : au féminin, -euse. | Le masculin finit par -teur : au féminin, -trice. | C’est un adjectif au féminin : -eure.
+une navigatrice | fill= | ask=Pourquoi ce mot finit-il par -trice ? | Le masculin finit par -teur : au féminin, -trice. | Le masculin finit par -eur : au féminin, -euse. | C’est un adjectif au féminin : -eure.
+
+== Exceptions | ch | ask=Complète avec la bonne fin. | fill=hl | hint=-eur, ou une exception ?
+-- aide
+Il est deux h___. | hint=Une exception : l’heure. | eure | eur | œur
+C’est la meill___ idée ! | hint=Un adjectif au féminin : -eure. | eure | eur | œur
+Du b___ sur ma tartine. | hint=Une exception : le beurre. | eurre | eure | eur
+Le bébé pl___ dans son lit. | hint=Le verbe pleurer : il pleure. | eure | eur | œur
+la chal___ du soleil | hint=Un nom en « eur » : -eur. | eur | eure | œur
+la porte intéri___ | hint=Un adjectif au féminin : -eure. | eure | eur | œur
+-- seul
+On part dans une h___. | eure | eur | œur
+Je suis à l’h___ ! | eure | eur | œur
+Il attend depuis une demi-h___. | eure | eur | œur
+C’est ma meill___ amie. | eure | eur | œur
+la cour extéri___ | eure | eur | œur
+la lèvre supéri___ | eure | eur | œur
+la partie inféri___ | eure | eur | œur
+une raison maj___ | eure | eur | œur
+Mon frère pl___ souvent. | eure | eur | œur
+La plume eff___ ma joue. | eure | eur | œur
+Il fond du b___ dans la poêle. | eurre | eure | eur
+un pot de b___ salé | eurre | eure | eur
+une tartine de b___ et de confiture | eurre | eure | eur
+la fraîch___ du soir | eur | eure | œur
+une od___ de pain | eur | eure | œur
+la doul___ au genou | eur | eure | œur
+la lent___ de l’escargot | eur | eure | œur
+la long___ du fil | eur | eure | œur
+une err___ de calcul | eur | eure | œur
+la haut___ du mur | eur | eure | œur
+-- corrige
+une meilleure note | fill= | ask=Pourquoi « meilleure » finit-il par -eure ? | C’est un adjectif au féminin : -eure. | Un nom en « eur » s’écrit -eur, sans e. | C’est un mot à mémoriser : il s’écrit avec œu.
+la pièce intérieure | fill= | ask=Pourquoi « intérieure » finit-il par -eure ? | C’est un adjectif au féminin : -eure. | Un nom en « eur » s’écrit -eur, sans e. | C’est un mot à mémoriser : il s’écrit avec œu.
+Elle pleure de joie. | fill= | ask=Pourquoi « pleure » finit-il par -eure ? | C’est un verbe : il pleure, comme pleurer. | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure.
+la chaleur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la douleur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+une odeur | fill= | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+
+== cœur, sœur, chœur | ch | ask=Complète avec la bonne fin. | fill=hl | hint=œu ou eu ?
+-- aide
+Ma s___r a dix ans. | hint=Un mot à mémoriser : avec œu. | œu | eu
+Mon c___r bat vite. | hint=Un mot à mémoriser : avec œu. | œu | eu
+Le ch___r chante à l’église. | hint=Un mot à mémoriser : avec œu. | œu | eu
+Je l’aime de tout mon c___r. | hint=Un mot à mémoriser : avec œu. | œu | eu
+Sa grande s___r conduit. | hint=Un mot à mémoriser : avec œu. | œu | eu
+Il récite par c___r. | hint=Un mot à mémoriser : avec œu. | œu | eu
+-- seul
+Ma petite s___r dort. | œu | eu
+Le ch___r de l’école répète. | œu | eu
+un c___r en chocolat | œu | eu
+Ta s___r est gentille. | œu | eu
+Il a mal au c___r. | œu | eu
+Ils chantent en ch___r. | œu | eu
+frère et s___r | œu | eu
+un c___r de laitue | œu | eu
+la s___r de Paul | œu | eu
+le c___r de la ville | œu | eu
+Le ch___r salue le public. | œu | eu
+J’ai le c___r léger. | œu | eu
+une fl___r rouge | eu | œu
+la chal___r d’été | eu | œu
+J’ai p___r du noir. | eu | œu
+un mot___r bruyant | eu | œu
+la val___r d’un billet | eu | œu
+la doul___r passe | eu | œu
+une lu___r au loin | eu | œu
+le malh___r du loup | eu | œu
+-- corrige
+— | fill= | ask=Pourquoi « sœur » s’écrit-il avec œu ? | C’est un mot à mémoriser : il s’écrit avec œu. | Tous les mots en « eur » s’écrivent avec œu. | C’est un verbe.
+— | fill= | ask=Pourquoi « cœur » s’écrit-il avec œu ? | C’est un mot à mémoriser : il s’écrit avec œu. | Tous les mots en « eur » s’écrivent avec œu. | C’est un verbe.
+— | fill= | ask=Pourquoi « chœur » s’écrit-il avec œu ? | C’est un mot à mémoriser : il s’écrit avec œu. | Tous les mots en « eur » s’écrivent avec œu. | C’est un verbe.
+— | fill= | ask=Pourquoi « fleur » s’écrit-il avec eu ? | C’est un mot en « eur » ordinaire : -eur. | C’est un mot à mémoriser : il s’écrit avec œu. | C’est un verbe.
+— | fill= | ask=Pourquoi « chaleur » s’écrit-il avec eu ? | C’est un mot en « eur » ordinaire : -eur. | C’est un mot à mémoriser : il s’écrit avec œu. | C’est un verbe.
+— | fill= | ask=Pourquoi « moteur » s’écrit-il avec eu ? | C’est un mot en « eur » ordinaire : -eur. | C’est un mot à mémoriser : il s’écrit avec œu. | C’est un verbe.
+
+== Je prouve | ch | hint=Je cherche la règle qui explique la fin du mot.
+-- aide
+un nageur | hint=Pense à nager. | ask=Pourquoi ce mot finit-il par -eur ? | Il vient d’un verbe : le nom finit par -eur. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la chaleur | hint=Un nom en « eur ». | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+une directrice | hint=Un directeur. | ask=Pourquoi ce mot finit-il par -trice ? | Le masculin finit par -teur : au féminin, -trice. | Le masculin finit par -eur : au féminin, -euse. | C’est un adjectif au féminin : -eure.
+une joueuse | hint=Un joueur. | ask=Pourquoi ce mot finit-il par -euse ? | Le masculin finit par -eur : au féminin, -euse. | Le masculin finit par -teur : au féminin, -trice. | C’est un adjectif au féminin : -eure.
+une meilleure note | hint=Meilleur, au féminin. | ask=Pourquoi ce mot finit-il par -eure ? | C’est un adjectif au féminin : -eure. | Un nom en « eur » s’écrit -eur, sans e. | C’est un mot à mémoriser : il s’écrit avec œu.
+ma sœur | hint=Un mot à mémoriser. | ask=Pourquoi ce mot s’écrit-il avec œu ? | C’est un mot à mémoriser : il s’écrit avec œu. | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure.
+-- seul
+un coureur | ask=Pourquoi ce mot finit-il par -eur ? | Il vient d’un verbe : le nom finit par -eur. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+un skieur | ask=Pourquoi ce mot finit-il par -eur ? | Il vient d’un verbe : le nom finit par -eur. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+un pêcheur | ask=Pourquoi ce mot finit-il par -eur ? | Il vient d’un verbe : le nom finit par -eur. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+un livreur | ask=Pourquoi ce mot finit-il par -eur ? | Il vient d’un verbe : le nom finit par -eur. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la douleur | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+une odeur | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la largeur | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+une erreur | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la vapeur | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+une coiffeuse | ask=Pourquoi ce mot finit-il par -euse ? | Le masculin finit par -eur : au féminin, -euse. | Le masculin finit par -teur : au féminin, -trice. | C’est un adjectif au féminin : -eure.
+une patineuse | ask=Pourquoi ce mot finit-il par -euse ? | Le masculin finit par -eur : au féminin, -euse. | Le masculin finit par -teur : au féminin, -trice. | C’est un adjectif au féminin : -eure.
+une voyageuse | ask=Pourquoi ce mot finit-il par -euse ? | Le masculin finit par -eur : au féminin, -euse. | Le masculin finit par -teur : au féminin, -trice. | C’est un adjectif au féminin : -eure.
+une lectrice | ask=Pourquoi ce mot finit-il par -trice ? | Le masculin finit par -teur : au féminin, -trice. | Le masculin finit par -eur : au féminin, -euse. | C’est un adjectif au féminin : -eure.
+une monitrice | ask=Pourquoi ce mot finit-il par -trice ? | Le masculin finit par -teur : au féminin, -trice. | Le masculin finit par -eur : au féminin, -euse. | C’est un adjectif au féminin : -eure.
+une spectatrice | ask=Pourquoi ce mot finit-il par -trice ? | Le masculin finit par -teur : au féminin, -trice. | Le masculin finit par -eur : au féminin, -euse. | C’est un adjectif au féminin : -eure.
+la cour extérieure | ask=Pourquoi ce mot finit-il par -eure ? | C’est un adjectif au féminin : -eure. | Un nom en « eur » s’écrit -eur, sans e. | C’est un mot à mémoriser : il s’écrit avec œu.
+une raison majeure | ask=Pourquoi ce mot finit-il par -eure ? | C’est un adjectif au féminin : -eure. | Un nom en « eur » s’écrit -eur, sans e. | C’est un mot à mémoriser : il s’écrit avec œu.
+le cœur | ask=Pourquoi ce mot s’écrit-il avec œu ? | C’est un mot à mémoriser : il s’écrit avec œu. | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure.
+le chœur | ask=Pourquoi ce mot s’écrit-il avec œu ? | C’est un mot à mémoriser : il s’écrit avec œu. | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure.
+un plongeur | ask=Pourquoi ce mot finit-il par -eur ? | Il vient d’un verbe : le nom finit par -eur. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+-- corrige
+un grimpeur | ask=Pourquoi ce mot finit-il par -eur ? | Il vient d’un verbe : le nom finit par -eur. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+la frayeur | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
+une rêveuse | ask=Pourquoi ce mot finit-il par -euse ? | Le masculin finit par -eur : au féminin, -euse. | Le masculin finit par -teur : au féminin, -trice. | C’est un adjectif au féminin : -eure.
+une animatrice | ask=Pourquoi ce mot finit-il par -trice ? | Le masculin finit par -teur : au féminin, -trice. | Le masculin finit par -eur : au féminin, -euse. | C’est un adjectif au féminin : -eure.
+la lèvre inférieure | ask=Pourquoi ce mot finit-il par -eure ? | C’est un adjectif au féminin : -eure. | Un nom en « eur » s’écrit -eur, sans e. | C’est un mot à mémoriser : il s’écrit avec œu.
+une fleur | ask=Pourquoi ce mot finit-il par -eur ? | Un nom en « eur » s’écrit -eur, sans e. | C’est un adjectif au féminin : -eure. | C’est un mot à mémoriser : il s’écrit avec œu.
