@@ -174,7 +174,8 @@ def main():
                 md = mots(dm)
                 for part, L in E.items():
                     for x in L:
-                        c = md & mots(x.get('p', '') + ' ' + ' '.join(' '.join(k.get('choose', [])) for k in x['tasks']))
+                        # une phrase : ses mots ; sans phrase (mots isolés) : les réponses proposées
+                        c = md & mots(x.get('p', '') or ' '.join(' '.join(k.get('choose', [])) for k in x['tasks']))
                         if c: print(f'⚠ {id_} « {titre} » {part} : mot de la démonstration repris ({", ".join(sorted(c))}) : {x.get("p")}'); alertes += 1
             n = sum(len(L) for L in E.values())
             print(f'{id_} « {titre} » : {len(E["aide"])} + {len(E["seul"])} + {len(E["corrige"])} = {n}')
