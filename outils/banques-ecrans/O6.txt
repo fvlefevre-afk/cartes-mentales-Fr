@@ -1,0 +1,258 @@
+== ill après une voyelle | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
+-- aide
+une méda___e | hint=Après a, une voyelle : ill. | ill | il | y
+une boute___e | hint=Après e, une voyelle : ill. | ill | il | y
+une grenou___e | hint=Après ou : ill. | ill | il | y
+un ca___ou | hint=Après a, une voyelle : ill. | ill | il | y
+une ore___e | hint=Après e, une voyelle : ill. | ill | il | y
+le feu___age | hint=Après eu : ill. | ill | il | y
+-- seul
+une bata___e | ill | il | y
+la ta___e | ill | il | y
+une vola___e | ill | il | y
+une mura___e | ill | il | y
+une éca___e | ill | il | y
+un ma___ot | ill | il | y
+une corbe___e | ill | il | y
+une grose___e | ill | il | y
+une merve___e | ill | il | y
+une citrou___e | ill | il | y
+des nou___es | ill | il | y
+la rou___e | ill | il | y
+fou___er | ill | il | y
+le brou___ard | ill | il | y
+chatou___er | ill | il | y
+cue___ir | ill | il | y
+accue___ir | ill | il | y
+bou___ir | ill | il | y
+a___eurs | ill | il | y
+un pa___asson | ill | il | y
+-- corrige
+travailler | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+une vieille | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+se réveiller | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+mouiller | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+se débrouiller | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+une maille | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+
+== À la fin : il | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
+-- aide
+le trava___ | hint=Nom masculin : il. | il | ille | y
+un déta___ | hint=Nom masculin : il. | il | ille | y
+le porta___ | hint=Nom masculin : il. | il | ille | y
+le somme___ | hint=Nom masculin : il. | il | ille | y
+un fauteu___ | hint=Nom masculin : il. | il | ille | y
+une ferra___ | hint=Nom féminin : ille. | ille | il | y
+-- seul
+le béta___ | il | ille | y
+un ra___ | il | ille | y
+le cora___ | il | ille | y
+un vitra___ | il | ille | y
+un épouvanta___ | il | ille | y
+un gouverna___ | il | ille | y
+un orte___ | il | ille | y
+un appare___ | il | ille | y
+un conse___ | il | ille | y
+le seu___ | il | ille | y
+un chevreu___ | il | ille | y
+l’accue___ | il | ille | y
+le cerfeu___ | il | ille | y
+le fenou___ | il | ille | y
+un chanda___ | il | ille | y
+un soupira___ | il | ille | y
+une corne___ | ille | il | y
+une ve___ | ille | il | y
+une andou___ | ille | il | y
+une trouva___ | ille | il | y
+-- corrige
+un éveil | fill= | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+le bouvreuil | fill= | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+un treuil | fill= | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+un attirail | fill= | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+un émail | fill= | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+un cercueil | fill= | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+
+== ille | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
+-- aide
+une chen___ | hint=Après une consonne : ille. | ille | il | y
+une coqu___ | hint=Après une consonne : ille. | ille | il | y
+une chev___ | hint=Après une consonne : ille. | ille | il | y
+une jonqu___ | hint=Après une consonne : ille. | ille | il | y
+une myrt___ | hint=Après une consonne : ille. | ille | il | y
+une past___ | hint=Après une consonne : ille. | ille | il | y
+-- seul
+une brind___ | ille | il | y
+la camom___ | ille | il | y
+une gr___ | ille | il | y
+la van___ | ille | il | y
+une béqu___ | ille | il | y
+une lent___ | ille | il | y
+une torp___ | ille | il | y
+une vr___ | ille | il | y
+une fauc___ | ille | il | y
+une fille gent___ | ille | il | y
+le soleil br___ | ille | il | y
+l’eau pét___ | ille | il | y
+il gasp___ | ille | il | y
+le moineau saut___ | ille | il | y
+le chiot mord___ | ille | il | y
+il s’hab___ | ille | il | y
+une escadr___ | ille | il | y
+une flott___ | ille | il | y
+la pup___ | ille | il | y
+une goup___ | ille | il | y
+-- corrige
+une famille | fill= | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+une étrille | fill= | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+une résille | fill= | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+il frétille | fill= | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+un gorille | fill= | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+elle s’éparpille | fill= | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+
+== y = deux i | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
+-- aide
+un ra___on | hint=ra-ion → « rai » + « ion » : y. | y | ill | i
+la fra___eur | hint=frai-ieur : y. | y | ill | i
+pa___er | hint=pai-ier : y. | y | ill | i
+un tu___au | hint=tui-iau : y. | y | ill | i
+appu___er | hint=appui-ier : y. | y | ill | i
+bru___ant | hint=brui-iant : y. | y | ill | i
+-- seul
+essa___er | y | ill | i
+bala___er | y | ill | i
+effra___er | y | ill | i
+une ra___ure | y | ill | i
+la ma___onnaise | y | ill | i
+ennu___er | y | ill | i
+essu___er | y | ill | i
+ennu___eux | y | ill | i
+le pa___s | y | ill | i
+un pa___san | y | ill | i
+un pa___sage | y | ill | i
+une la___ette | y | ill | i
+un essa___age | y | ill | i
+un bala___eur | y | ill | i
+le gru___ère | y | ill | i
+éga___er | y | ill | i
+une abba___e | y | ill | i
+un coba___e | y | ill | i
+un fu___ard | y | ill | i
+fu___ant | y | ill | i
+-- corrige
+délayer | fill= | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+rayer | fill= | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+un essayage | fill= | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+un balayage | fill= | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+ayant | fill= | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+bégayer | fill= | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+
+== oi | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
+-- aide
+une arm___re | hint=J’entends « oi » : oi. | oi | oy | ill
+une p___re | hint=J’entends « oi » : oi. | oi | oy | ill
+le s___r | hint=J’entends « oi » : oi. | oi | oy | ill
+un mouch___r | hint=J’entends « oi » : oi. | oi | oy | ill
+une hist___re | hint=J’entends « oi » : oi. | oi | oy | ill
+une vict___re | hint=J’entends « oi » : oi. | oi | oy | ill
+-- seul
+le trott___r | oi | oy | ill
+un mir___r | oi | oy | ill
+un p___sson | oi | oy | ill
+une b___sson | oi | oy | ill
+une n___sette | oi | oy | ill
+le t___t | oi | oy | ill
+un d___gt | oi | oy | ill
+il fait fr___d | oi | oy | ill
+à dr___te | oi | oy | ill
+n___r | oi | oy | ill
+le b___s | oi | oy | ill
+le m___s de mai | oi | oy | ill
+une framb___se | oi | oy | ill
+une ard___se | oi | oy | ill
+une ___e | oi | oy | ill
+la j___e | oi | oy | ill
+la l___ | oi | oy | ill
+un p___l | oi | oy | ill
+la m___tié | oi | oy | ill
+une cr___x | oi | oy | ill
+-- corrige
+une noix | fill= | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+une baignoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+une patinoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+un tiroir | fill= | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+le couloir | fill= | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+une mâchoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+
+== oy | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
+-- aide
+nett___er | hint=Après, il y a une voyelle : oy. | oy | oi | ill
+empl___er | hint=Après, il y a une voyelle : oy. | oy | oi | ill
+env___er | hint=Après, il y a une voyelle : oy. | oy | oi | ill
+ab___er | hint=Après, il y a une voyelle : oy. | oy | oi | ill
+le f___er | hint=Après, il y a une voyelle : oy. | oy | oi | ill
+j___eux | hint=Après, il y a une voyelle : oy. | oy | oi | ill
+-- seul
+tut___er | oy | oi | ill
+un d___en | oy | oi | ill
+un v___ou | oy | oi | ill
+un m___en | oy | oi | ill
+r___al | oy | oi | ill
+l___al | oy | oi | ill
+un cit___en | oy | oi | ill
+cr___ant | oy | oi | ill
+une v___elle | oy | oi | ill
+br___er | oy | oi | ill
+côt___er | oy | oi | ill
+larm___er | oy | oi | ill
+tourn___er | oy | oi | ill
+rouge___er | oy | oi | ill
+dépl___er | oy | oi | ill
+une n___ade | oy | oi | ill
+la l___auté | oy | oi | ill
+s___eux | oy | oi | ill
+un b___au | oy | oi | ill
+un j___au | oy | oi | ill
+-- corrige
+festoyer | fill= | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+flamboyer | fill= | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+un employé | fill= | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+la royauté | fill= | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+foudroyer | fill= | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+chatoyer | fill= | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+
+== Je prouve | ch | hint=Je regarde les lettres autour.
+-- aide
+une bouteille | hint=Avant ill, il y a e. | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+un fauteuil | hint=C’est la fin d’un nom masculin. | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+une chenille | hint=Avant ille, il y a n. | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+un rayon | hint=ra-ion : deux i. | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+une poire | hint=Après oi, il y a r. | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+joyeux | hint=Après oy, il y a e. | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+-- seul
+une médaille | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+une citrouille | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+le brouillard | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+un portail | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+un orteil | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+le sommeil | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+une myrtille | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+une jonquille | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+une lentille | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+le tuyau | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+payer | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+le paysage | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+une armoire | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+une ardoise | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+une histoire | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+nettoyer | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+envoyer | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+une voyelle | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
+un miroir | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+une grille | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+-- corrige
+une oreille | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
+le travail | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y fait deux i : il est entre deux voyelles.
+la vanille | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
+essuyer | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
+la victoire | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
+un citoyen | ask=Pourquoi j’écris oy dans ce mot ? | Après, il y a une voyelle : oy = oi + i. | J’entends « oi » sans autre voyelle après : oi. | C’est la fin d’un nom masculin : il.
