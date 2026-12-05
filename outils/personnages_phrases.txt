@@ -339,3 +339,184 @@ G7 | Les vieilles maisons brille. | Les:d vieilles:a maisons:n brille:v
 G7 | Les vieilles maisons brillent. | Les:d vieilles:a maisons:n brillent:v
 G7 | Mes cousins jouent. | Mes:d cousins:n jouent:v
 G7 | Les petites souris mangent. | Les:d petites:a souris:n mangent:v
+# G4 (CM1) : réserves de phrases (outils/banques-ecrans/G4.txt), « Avec aide » et « Je corrige »
+G4 | Dans le jardin, le jardinier arrose les tomates. | Dans:pr le:d jardin:n le:d jardinier:n arrose:v les:d tomates:n
+G4 | Chaque soir, mon grand-père lit le journal. | Chaque:d soir:n mon:d grand-père:n lit:v le:d journal:n
+G4 | Au bord de la mer, les mouettes crient. | Au:d bord:n de:pr la:d mer:n les:d mouettes:n crient:v
+G4 | Très tôt, le boulanger prépare le pain. | Très:adv tôt:adv le:d boulanger:n prépare:v le:d pain:n
+G4 | Dans la forêt, un écureuil ramasse des noisettes. | Dans:pr la:d forêt:n un:d écureuil:n ramasse:v des:d noisettes:n
+G4 | Après le repas, ma tante fait la vaisselle. | Après:pr le:d repas:n ma:d tante:n fait:v la:d vaisselle:n
+G4 | Dans le pré, le poulain galope. | Dans:pr le:d pré:n le:d poulain:n galope:v
+G4 | Au parc, les enfants lancent un ballon. | Au:d parc:n les:d enfants:n lancent:v un:d ballon:n
+G4 | Ma voisine arrose ses rosiers. | Ma:d voisine:n arrose:v ses:d rosiers:n
+G4 | Sur le toit, un chat se promène. | Sur:pr le:d toit:n un:d chat:n se:p promène:v
+G4 | Le pompier sauve un enfant. | Le:d pompier:n sauve:v un:d enfant:n
+G4 | Dans la mare, les grenouilles coassent. | Dans:pr la:d mare:n les:d grenouilles:n coassent:v
+G4 | Ma grande sœur chante. | Ma:d grande:a sœur:n chante:v
+G4 | Le vieux bateau flotte. | Le:d vieux:a bateau:n flotte:v
+G4 | Un renard traverse la route. | Un:d renard:n traverse:v la:d route:n
+G4 | Ces pommes rouges brillent. | Ces:d pommes:n rouges:a brillent:v
+G4 | Nos voisins arrivent. | Nos:d voisins:n arrivent:v
+G4 | Le gros nuage cache le soleil. | Le:d gros:a nuage:n cache:v le:d soleil:n
+G4 | Ma cousine danse. | Ma:d cousine:n danse:v
+G4 | La danse est belle. | La:d danse:n est:v belle:a
+G4 | Le ciel est bleu. | Le:d ciel:n est:v bleu:a
+G4 | Quelques fraises sont mûres. | Quelques:d fraises:n sont:v mûres:a
+G4 | Le marin observe la mer. | Le:d marin:n observe:v la:d mer:n
+G4 | Un jeune lièvre saute. | Un:d jeune:a lièvre:n saute:v
+G4 | Le jardinier plante un arbre. | Le:d jardinier:n plante:v un:d arbre:n
+G4 | Nina dessine un cheval. | Nina:n dessine:v un:d cheval:n
+G4 | Les enfants regardent la télévision. | Les:d enfants:n regardent:v la:d télévision:n
+G4 | Le singe mange une banane. | Le:d singe:n mange:v une:d banane:n
+G4 | Mon frère attrape le ballon. | Mon:d frère:n attrape:v le:d ballon:n
+G4 | La maîtresse ouvre la fenêtre. | La:d maîtresse:n ouvre:v la:d fenêtre:n
+G4 | Le maçon construit un mur. | Le:d maçon:n construit:v un:d mur:n
+G4 | Inès arrose les fleurs. | Inès:n arrose:v les:d fleurs:n
+G4 | Le cheval tire la charrette. | Le:d cheval:n tire:v la:d charrette:n
+G4 | Papa lave la vaisselle. | Papa:n lave:v la:d vaisselle:n
+G4 | Les enfants plantent des graines. | Les:d enfants:n plantent:v des:d graines:n
+G4 | La souris mange le fromage. | La:d souris:n mange:v le:d fromage:n
+G4 | Un oiseau siffle. | Un:d oiseau:n siffle:v
+G4 | La lune brille. | La:d lune:n brille:v
+G4 | J’entends des cris. | J’:p entends:v des:d cris:n
+G4 | Les vagues sont hautes. | Les:d vagues:n sont:v hautes:a
+G4 | Une voiture passe. | Une:d voiture:n passe:v
+G4 | L’hiver arrive. | L’:d hiver:n arrive:v
+G4 | Le coq chante. | Le:d coq:n chante:v
+G4 | Une abeille vole. | Une:d abeille:n vole:v
+G4 | J’achète des timbres. | J’:p achète:v des:d timbres:n
+G4 | L’horloge sonne. | L’:d horloge:n sonne:v
+G4 | Les feuilles tombent. | Les:d feuilles:n tombent:v
+G4 | Il mange un yaourt. | Il:p mange:v un:d yaourt:n
+G4 | Nina cherche son crayon. | Nina:n cherche:v son:d crayon:n
+G4 | Je prends mon manteau. | Je:p prends:v mon:d manteau:n
+G4 | Vous rangez votre chambre. | Vous:p rangez:v votre:d chambre:n
+G4 | Les oiseaux nourrissent leurs petits. | Les:d oiseaux:n nourrissent:v leurs:d petits:n
+G4 | Tu oublies ton écharpe. | Tu:p oublies:v ton:d écharpe:n
+G4 | Maman lave ses mains. | Maman:n lave:v ses:d mains:n
+G4 | Paul fait son lit. | Paul:n fait:v son:d lit:n
+G4 | Nous préparons nos valises. | Nous:p préparons:v nos:d valises:n
+G4 | Tu manges ta soupe. | Tu:p manges:v ta:d soupe:n
+G4 | Mes voisins vendent leur maison. | Mes:d voisins:n vendent:v leur:d maison:n
+G4 | Je mets mes chaussettes. | Je:p mets:v mes:d chaussettes:n
+G4 | Vous finissez votre dessin. | Vous:p finissez:v votre:d dessin:n
+G4 | Ce vélo est rapide. | Ce:d vélo:n est:v rapide:a
+G4 | Cet oiseau siffle. | Cet:d oiseau:n siffle:v
+G4 | Cette fille rit. | Cette:d fille:n rit:v
+G4 | J’aime ces chaussures. | J’:p aime:v ces:d chaussures:n
+G4 | Regarde cet hôpital. | Regarde:v cet:d hôpital:n
+G4 | Cette pomme est mûre. | Cette:d pomme:n est:v mûre:a
+G4 | Ce pantalon est trop court. | Ce:d pantalon:n est:v trop:adv court:a
+G4 | Cet écureuil grimpe. | Cet:d écureuil:n grimpe:v
+G4 | Cette route est longue. | Cette:d route:n est:v longue:a
+G4 | Ces crêpes sont chaudes. | Ces:d crêpes:n sont:v chaudes:a
+G4 | Cet avion décolle. | Cet:d avion:n décolle:v
+G4 | Cette tortue avance. | Cette:d tortue:n avance:v
+G4 | Les hirondelles reviennent au printemps. | Les:d hirondelles:n reviennent:v au:d printemps:n
+G4 | Demain, mon oncle réparera le toit. | Demain:adv mon:d oncle:n réparera:v le:d toit:n
+G4 | Vous écoutez la radio. | Vous:p écoutez:v la:d radio:n
+G4 | Hier soir, les enfants ont regardé un film. | Hier:adv soir:n les:d enfants:n ont:v regardé:v un:d film:n
+G4 | Le boulanger prépare des croissants. | Le:d boulanger:n prépare:v des:d croissants:n
+G4 | L’été dernier, nous campions près d’un lac. | L’:d été:n dernier:a nous:p campions:v un:d lac:n
+G4 | Ma cousine a gagné la course. | Ma:d cousine:n a:v gagné:v la:d course:n
+G4 | L’avion atterrira à midi. | L’:d avion:n atterrira:v à:pr midi:n
+G4 | Autrefois, les enfants marchaient jusqu’à l’école. | Autrefois:adv les:d enfants:n marchaient:v jusqu’à:pr l’:d école:n
+G4 | Tu dessines un bateau. | Tu:p dessines:v un:d bateau:n
+G4 | Nous avons visité un musée. | Nous:p avons:v visité:v un:d musée:n
+G4 | Le pêcheur lance sa ligne. | Le:d pêcheur:n lance:v sa:d ligne:n
+G4 | Mon réveil sonne à sept heures. | Mon:d réveil:n sonne:v à:pr sept:d heures:n
+G4 | Papa réveille le bébé. | Papa:n réveille:v le:d bébé:n
+G4 | Le maçon a fini son travail . | Le:d maçon:n a:v fini:v son:d travail:n
+G4 | Ma mère travaille dans un hôpital. | Ma:d mère:n travaille:v dans:pr un:d hôpital:n
+G4 | J’entends un cri dans la nuit. | J’:p entends:v un:d cri:n dans:pr la:d nuit:n
+G4 | Les supporters crient de joie. | Les:d supporters:n crient:v de:pr joie:n
+G4 | Le bébé sommeille dans son berceau. | Le:d bébé:n sommeille:v dans:pr son:d berceau:n
+G4 | Le loir a un sommeil profond. | Le:d loir:n a:v un:d sommeil:n profond:a
+G4 | La nage est mon sport préféré. | La:d nage:n est:v mon:d sport:n préféré:a
+G4 | Les canards nagent sur l’étang. | Les:d canards:n nagent:v sur:pr l’:d étang:n
+G4 | Ma sœur pousse un soupir . | Ma:d sœur:n pousse:v un:d soupir:n
+G4 | Le vieux chien soupire . | Le:d vieux:a chien:n soupire:v
+G4 | Mon frère joue au foot. Il marque un but. | Mon:d frère:n joue:v au:d foot:n Il:p marque:v un:d but:n
+G4 | Les filles sautent à la corde. Elles comptent les sauts. | Les:d filles:n sautent:v à:pr la:d corde:n Elles:p comptent:v les:d sauts:n
+G4 | Le facteur arrive. Il apporte un colis. | Le:d facteur:n arrive:v Il:p apporte:v un:d colis:n
+G4 | Ma tante et ma cousine visitent Paris. Elles prennent des photos. | Ma:d tante:n et:c ma:d cousine:n visitent:v Paris:np Elles:p prennent:v des:d photos:n
+G4 | Les chiens aboient. Ils ont faim. | Les:d chiens:n aboient:v Ils:p ont:v faim:n
+G4 | La maîtresse sourit. Elle distribue les cahiers. | La:d maîtresse:n sourit:v Elle:p distribue:v les:d cahiers:n
+G4 | Ma voisine jardine. Elle plante des tulipes. | Ma:d voisine:n jardine:v Elle:p plante:v des:d tulipes:n
+G4 | Les pompiers arrivent. Ils éteignent le feu. | Les:d pompiers:n arrivent:v Ils:p éteignent:v le:d feu:n
+G4 | Le cheval galope. Il saute la barrière. | Le:d cheval:n galope:v Il:p saute:v la:d barrière:n
+G4 | Les poules caquettent. Elles pondent des œufs. | Les:d poules:n caquettent:v Elles:p pondent:v des:d œufs:n
+G4 | Papa et Léo pêchent. Ils attrapent une truite. | Papa:n et:c Léo:n pêchent:v Ils:p attrapent:v une:d truite:n
+G4 | La neige fond. Elle forme des flaques. | La:d neige:n fond:v Elle:p forme:v des:d flaques:n
+G4 | Je range mon livre. Je le range. | Je:p range:v mon:d livre:n Je:p le:p range:v
+G4 | Maman appelle ses enfants. Maman les appelle. | Maman:n appelle:v ses:d enfants:n Maman:n les:p appelle:v
+G4 | Je parle à mon frère. Je lui parle. | Je:p parle:v à:pr mon:d frère:n Je:p lui:p parle:v
+G4 | Tu prends la balle. Tu la prends. | Tu:p prends:v la:d balle:n Tu:p la:p prends:v
+G4 | Nous écrivons à nos cousins. Nous leur écrivons. | Nous:p écrivons:v à:pr nos:d cousins:n Nous:p leur:p écrivons:v
+G4 | Il lave ses mains. Il les lave. | Il:p lave:v ses:d mains:n Il:p les:p lave:v
+G4 | Je bois mon lait. Je le bois. | Je:p bois:v mon:d lait:n Je:p le:p bois:v
+G4 | Nous parlons à nos parents. Nous leur parlons. | Nous:p parlons:v à:pr nos:d parents:n Nous:p leur:p parlons:v
+G4 | Tu ranges tes crayons. Tu les ranges. | Tu:p ranges:v tes:d crayons:n Tu:p les:p ranges:v
+G4 | Elle sourit à son frère. Elle lui sourit. | Elle:p sourit:v à:pr son:d frère:n Elle:p lui:p sourit:v
+G4 | Papa répare la lampe. Papa la répare. | Papa:n répare:v la:d lampe:n Papa:n la:p répare:v
+G4 | Je montre mon dessin à Samir. Je lui montre mon dessin. | Je:p montre:v mon:d dessin:n à:pr Samir:n Je:p lui:p montre:v mon:d dessin:n
+G4 | Le chat dort paisiblement. | Le:d chat:n dort:v paisiblement:adv
+G4 | Mon frère mange beaucoup. | Mon:d frère:n mange:v beaucoup:adv
+G4 | Nous partirons bientôt. | Nous:p partirons:v bientôt:adv
+G4 | Les enfants jouent dehors. | Les:d enfants:n jouent:v dehors:adv
+G4 | Elle danse bien. | Elle:p danse:v bien:adv
+G4 | La tortue avance lentement. | La:d tortue:n avance:v lentement:adv
+G4 | Le skieur descend prudemment. | Le:d skieur:n descend:v prudemment:adv
+G4 | Nous irons demain au cinéma. | Nous:p irons:v demain:adv au:d cinéma:n
+G4 | Ce sac est trop lourd. | Ce:d sac:n est:v trop:adv lourd:a
+G4 | Ma sœur dessine souvent. | Ma:d sœur:n dessine:v souvent:adv
+G4 | Les élèves écoutent attentivement. | Les:d élèves:n écoutent:v attentivement:adv
+G4 | Le soleil brille aujourd’hui. | Le:d soleil:n brille:v aujourd’hui:adv
+G4 | sage → sagement | sage:a sagement:adv
+G4 | heureux → heureusement | heureux:a heureusement:adv
+G4 | fier → fièrement | fier:a fièrement:adv
+G4 | sérieux → sérieusement | sérieux:a sérieusement:adv
+G4 | léger → légèrement | léger:a légèrement:adv
+G4 | calme → calmement | calme:a calmement:adv
+G4 | tendre → tendrement | tendre:a tendrement:adv
+G4 | affreux → affreusement | affreux:a affreusement:adv
+G4 | discret → discrètement | discret:a discrètement:adv
+G4 | large → largement | large:a largement:adv
+G4 | amical → amicalement | amical:a amicalement:adv
+G4 | généreux → généreusement | généreux:a généreusement:adv
+G4 | Je prends mon manteau car il fait froid. | Je:p prends:v mon:d manteau:n car:c il:p fait:v froid:a
+G4 | Veux-tu de l’eau ou du jus ? | Veux:v tu:p de_l’:d eau:n ou:c du:d jus:n
+G4 | Nina et Samir jouent ensemble. | Nina:n et:c Samir:n jouent:v ensemble:adv
+G4 | Il fait beau mais il fait froid. | Il:p fait:v beau:a mais:c il:p fait:v froid:a
+G4 | Le chien aboie car il entend un bruit. | Le:d chien:n aboie:v car:c il:p entend:v un:d bruit:n
+G4 | Tu préfères le rouge ou le bleu ? | Tu:p préfères:v le:d rouge:n ou:c le:d bleu:n
+G4 | Je mets un pull car j’ai froid. | Je:p mets:v un:d pull:n car:c j’:p ai:v froid:a
+G4 | Le film est long mais passionnant. | Le:d film:n est:v long:a mais:c passionnant:a
+G4 | Hugo et Maya chantent. | Hugo:n et:c Maya:n chantent:v
+G4 | Choisis : une glace ou un gâteau ? | Choisis:v une:d glace:n ou:c un:d gâteau:n
+G4 | Il a gagné car il s’est bien entraîné. | Il:p a:v gagné:v car:c il:p s’:p est:v bien:adv entraîné:v
+G4 | Il fait nuit mais le ciel est encore clair. | Il:p fait:v nuit:n mais:c le:d ciel:n est:v encore:adv clair:a
+G4 | Il pleut, donc je prends mon parapluie. | Il:p pleut:v donc:adv je:p prends:v mon:d parapluie:n
+G4 | Je mange car j’ai faim. | Je:p mange:v car:c j’:p ai:v faim:n
+G4 | Le film est drôle mais un peu long. | Le:d film:n est:v drôle:a mais:c peu:adv long:a
+G4 | J’ai fini mes devoirs, donc je peux jouer. | J’:p ai:v fini:v mes:d devoirs:n donc:adv je:p peux:v jouer:v
+G4 | Il porte un bonnet car il fait froid. | Il:p porte:v un:d bonnet:n car:c il:p fait:v froid:a
+G4 | Tu prends le bus ou le vélo ? | Tu:p prends:v le:d bus:n ou:c le:d vélo:n
+G4 | Il a mal aux dents, donc il va chez le dentiste. | Il:p a:v aux:d dents:n donc:adv il:p va:v chez:pr le:d dentiste:n
+G4 | Je suis content car les vacances commencent. | Je:p suis:v content:a car:c les:d vacances:n commencent:v
+G4 | Elle est jeune mais elle nage très bien. | Elle:p est:v jeune:a mais:c elle:p nage:v très:adv bien:adv
+G4 | Tu préfères la mer ou la montagne ? | Tu:p préfères:v la:d mer:n ou:c la:d montagne:n
+G4 | Il fait nuit, donc j’allume la lampe. | Il:p fait:v nuit:n donc:adv j’:p allume:v la:d lampe:n
+G4 | La fleur fane car elle manque d’eau. | La:d fleur:n fane:v car:c elle:p manque:v d’:pr eau:n
+G4 | Mes amis arrivent bientôt. | Mes:d amis:n arrivent:v bientôt:adv
+G4 | Elle chante toujours. | Elle:p chante:v toujours:adv
+G4 | Les grandes tours sont très hautes. | Les:d grandes:a tours:n sont:v très:adv hautes:a
+G4 | Nous partons demain matin. | Nous:p partons:v demain:adv matin:n
+G4 | Le gâteau est trop sucré. | Le:d gâteau:n est:v trop:adv sucré:a
+G4 | Ils mangent souvent des pâtes. | Ils:p mangent:v souvent:adv des:d pâtes:n
+G4 | Mon chien aboie rarement. | Mon:d chien:n aboie:v rarement:adv
+G4 | Les montagnes sont plutôt hautes. | Les:d montagnes:n sont:v plutôt:adv hautes:a
+G4 | Nous rentrons ensuite. | Nous:p rentrons:v ensuite:adv
+G4 | Elle travaille beaucoup. | Elle:p travaille:v beaucoup:adv
+G4 | Les oiseaux chantent là-bas. | Les:d oiseaux:n chantent:v là-bas:adv
+G4 | Mes cousins viennent aussi. | Mes:d cousins:n viennent:v aussi:adv

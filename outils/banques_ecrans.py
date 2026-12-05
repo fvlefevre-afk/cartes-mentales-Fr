@@ -30,7 +30,7 @@ ICI = pathlib.Path(__file__).resolve().parent
 INDEX = ICI.parent / 'index.html'
 NB = {'aide': 6, 'seul': 20, 'corrige': 6}
 PRON = ['il', 'elle', 'ils', 'elles']
-VIDES = set('le la les un une des de du d l au aux et à a en dans sur sous pour par avec ce cet cette ces mon ma mes ton ta tes son sa ses nos notre vos votre leur leurs il elle ils elles on nous vous je tu qui que est sont très plus pas ne n hier demain aujourd tous toutes jamais rien personne plus quand comment pourquoi combien quel quelle quels quelles avons surprise joie colère peur déclarative interrogative impérative affirmative négative verbe sujet'.split())
+VIDES = set('le la les un une des de du d l au aux et à a en dans sur sous pour par avec ce cet cette ces mon ma mes ton ta tes son sa ses nos notre vos votre leur leurs il elle ils elles on nous vous je tu qui que est sont très plus pas ne n hier demain aujourd tous toutes jamais rien personne plus quand comment pourquoi combien quel quelle quels quelles avons surprise joie colère peur déclarative interrogative impérative affirmative négative verbe sujet mais ou or ni car donc lui me te'.split())
 
 TYPES = ['déclarative', 'interrogative', 'impérative']
 FORMES = ['affirmative', 'négative']
@@ -78,6 +78,8 @@ def exo(sorte, ligne, tete=None):
         t = {'sv': [{'click': 's'}, {'click': 'v'}], 'v': [{'click': 'v'}], 's': [{'click': 's'}]}[sorte]
         if ('s' in sorte and not re.search(r'\[[^\]]+\]', ligne)) or ('v' in sorte and not re.search(r'\([^)]+\)', ligne)):
             raise ValueError('marques [sujet] / (verbe) manquantes')
+        for k in ('ask', 'hint'):
+            if tete.get(k): t[0][k] = tete[k]
         return {'p': ligne, 'tasks': t}
     if sorte == 'cq':
         p, bon, *faux = [x.strip() for x in ligne.split('|')]

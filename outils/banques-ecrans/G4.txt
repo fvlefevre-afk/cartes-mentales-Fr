@@ -1,0 +1,576 @@
+== Le nom | x | ask=Clique sur le nom qui fait l’action. | hint=Qui est-ce qui fait l’action ?
+-- aide
+Dans le jardin, le <jardinier> arrose les tomates.
+Chaque soir, mon <grand-père> lit le journal.
+Au bord de la mer, les <mouettes> crient.
+Très tôt, le <boulanger> prépare le pain.
+Dans la forêt, un <écureuil> ramasse des noisettes.
+Après le repas, ma <tante> fait la vaisselle.
+-- seul
+Sur la branche, un <merle> siffle.
+Devant l’école, les <parents> attendent.
+Pendant les vacances, mes <cousins> campent au bord du lac.
+Ce matin, le <facteur> a apporté un colis.
+Au cirque, le <clown> fait rire les enfants.
+Dans la cuisine, ma <mère> épluche des carottes.
+Sous la pluie, les <promeneurs> ouvrent leurs parapluies.
+À la piscine, le <surveillant> observe les nageurs.
+Chaque printemps, les <hirondelles> reviennent.
+Dans la classe, la <maîtresse> écrit au tableau.
+Au marché, le <marchand> vend des fruits.
+Dans la prairie, les <moutons> broutent.
+Le soir, la <lune> éclaire le village.
+Dans l’atelier, le <menuisier> scie une planche.
+Au zoo, la <girafe> mange des feuilles.
+Pendant la tempête, le <vent> souffle fort.
+Sur la scène, les <danseuses> saluent le public.
+Dans le port, les <pêcheurs> réparent leurs filets.
+À midi, le <cuisinier> sert le repas.
+Ce soir, mon <frère> regarde un film.
+-- corrige
+ch: Dans le pré, le poulain galope. | ask=Quel nom désigne celui qui fait l’action ? | hint=Qui est-ce qui galope ? | poulain | pré
+ch: Au parc, les enfants lancent un ballon. | ask=Quel nom désigne ceux qui font l’action ? | hint=Qui est-ce qui lance ? | enfants | parc | ballon
+ch: Ma voisine arrose ses rosiers. | ask=Quel nom désigne celle qui fait l’action ? | hint=Qui est-ce qui arrose ? | voisine | rosiers
+ch: Sur le toit, un chat se promène. | ask=Quel nom désigne celui qui fait l’action ? | hint=Qui est-ce qui se promène ? | chat | toit
+ch: Le pompier sauve un enfant. | ask=Quel nom désigne celui qui fait l’action ? | hint=Qui est-ce qui sauve ? | pompier | enfant
+ch: Dans la mare, les grenouilles coassent. | ask=Quel nom désigne celles qui font l’action ? | hint=Qui est-ce qui coasse ? | grenouilles | mare
+== Je trouve la classe d’un mot | ch | ask=« {x} » est… | hint=Je me pose des questions sur le mot : à quoi sert-il dans la phrase ?
+-- aide
+Ma grande sœur chante. | x=grande | un adjectif | un nom | un verbe
+Le vieux bateau flotte. | x=flotte | un verbe | un nom | un adjectif
+Un renard traverse la route. | x=renard | un nom | un verbe | un déterminant
+Ces pommes rouges brillent. | x=Ces | un déterminant | un adjectif | un nom
+Nos voisins arrivent. | x=arrivent | un verbe | un nom | un adjectif
+Le gros nuage cache le soleil. | x=gros | un adjectif | un verbe | un déterminant
+-- seul
+Mon oncle répare la voiture. | x=répare | un verbe | un nom | un adjectif
+Une jolie fleur pousse. | x=jolie | un adjectif | un nom | un verbe
+La neige tombe. | x=neige | un nom | un verbe | un adjectif
+Les enfants mangent des crêpes. | x=des | un déterminant | un nom | un verbe
+Cette vieille dame sourit. | x=vieille | un adjectif | un déterminant | un nom
+Mon chien noir aboie. | x=noir | un adjectif | un nom | un verbe
+Leur maison est immense. | x=Leur | un déterminant | un adjectif | un verbe
+Le boulanger vend du pain frais. | x=pain | un nom | un verbe | un adjectif
+Les élèves écrivent une lettre. | x=écrivent | un verbe | un nom | un déterminant
+Un long serpent glisse. | x=long | un adjectif | un nom | un verbe
+Ma tante cuisine un gâteau. | x=cuisine | un verbe | un nom | un adjectif
+La cuisine est propre. | x=cuisine | un nom | un verbe | un adjectif
+Ton vélo rouge roule. | x=vélo | un nom | un adjectif | un verbe
+Les jeunes chats jouent. | x=jeunes | un adjectif | un nom | un verbe
+Sa sœur lit un livre. | x=Sa | un déterminant | un nom | un adjectif
+Le facteur apporte une lettre. | x=facteur | un nom | un verbe | un adjectif
+Les oiseaux construisent un nid. | x=construisent | un verbe | un nom | un adjectif
+Un énorme camion passe. | x=énorme | un adjectif | un nom | un verbe
+Mon frère porte une casquette bleue. | x=porte | un verbe | un nom | un adjectif
+Cette porte grince. | x=porte | un nom | un verbe | un adjectif
+-- corrige
+Ma cousine danse. | x=danse | un verbe | un nom | un adjectif
+La danse est belle. | x=danse | un nom | un verbe | un adjectif
+Le ciel est bleu. | x=bleu | un adjectif | un nom | un verbe
+Quelques fraises sont mûres. | x=Quelques | un déterminant | un adjectif | un nom
+Le marin observe la mer. | x=observe | un verbe | un nom | un adjectif
+Un jeune lièvre saute. | x=lièvre | un nom | un verbe | un adjectif
+== Nature ou fonction ? | ch | ask=« {x} » est… | hint=Je me pose des questions sur le mot : à quoi sert-il dans la phrase ?
+-- aide
+Le jardinier plante un arbre. | x=jardinier | un nom, sujet du verbe | un nom, complément du verbe | un verbe
+Nina dessine un cheval. | x=cheval | un nom, complément du verbe | un nom, sujet du verbe | un adjectif
+Les enfants regardent la télévision. | x=télévision | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+Le singe mange une banane. | x=singe | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+Mon frère attrape le ballon. | x=ballon | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+La maîtresse ouvre la fenêtre. | x=maîtresse | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+-- seul
+Le pêcheur attrape un poisson. | x=poisson | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+Samir lance la balle. | x=Samir | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+La vache donne du lait. | x=vache | un nom, sujet du verbe | un nom, complément du verbe | un verbe
+Les élèves écoutent l’histoire. | x=histoire | un nom, complément du verbe | un nom, sujet du verbe | un adjectif
+Le vent pousse les nuages. | x=vent | un nom, sujet du verbe | un nom, complément du verbe | un verbe
+Ma mère conduit la voiture. | x=voiture | un nom, complément du verbe | un nom, sujet du verbe | un adjectif
+Le cuisinier coupe les légumes. | x=coupe | un verbe | un nom, sujet du verbe | un nom, complément du verbe
+Hugo range sa chambre. | x=chambre | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+L’oiseau construit son nid. | x=oiseau | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+Les pompiers éteignent l’incendie. | x=incendie | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+Mon oncle achète un journal. | x=oncle | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+Le chien ronge un os. | x=os | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+La reine porte une couronne. | x=couronne | un nom, complément du verbe | un nom, sujet du verbe | un adjectif
+Le facteur distribue le courrier. | x=facteur | un nom, sujet du verbe | un nom, complément du verbe | un verbe
+Maya écrit une lettre. | x=écrit | un verbe | un nom, sujet du verbe | un nom, complément du verbe
+Les abeilles fabriquent le miel. | x=abeilles | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+Le boulanger cuit le pain. | x=pain | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+Mon grand-père raconte une légende. | x=grand-père | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+Les touristes visitent le musée. | x=musée | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+Le lion chasse une gazelle. | x=lion | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+-- corrige
+Le maçon construit un mur. | x=mur | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+Inès arrose les fleurs. | x=Inès | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+Le cheval tire la charrette. | x=cheval | un nom, sujet du verbe | un nom, complément du verbe | un verbe
+Papa lave la vaisselle. | x=vaisselle | un nom, complément du verbe | un nom, sujet du verbe | un adjectif
+Les enfants plantent des graines. | x=plantent | un verbe | un nom, sujet du verbe | un nom, complément du verbe
+La souris mange le fromage. | x=fromage | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+== Les articles | ch | ask=« {x} » est… | hint=L’article défini désigne quelque chose de connu (le, la, l’, les) ; l’indéfini, quelque chose de nouveau (un, une, des).
+-- aide
+Un oiseau siffle. | x=Un | un article indéfini | un article défini | un déterminant possessif
+La lune brille. | x=La | un article défini | un article indéfini | un déterminant démonstratif
+J’entends des cris. | x=des | un article indéfini | un article défini | un déterminant possessif
+Les vagues sont hautes. | x=Les | un article défini | un article indéfini | un déterminant démonstratif
+Une voiture passe. | x=Une | un article indéfini | un article défini | un déterminant démonstratif
+L’hiver arrive. | x=L’ | un article défini | un article indéfini | un déterminant possessif
+-- seul
+Le soleil se lève. | x=Le | un article défini | un article indéfini | un déterminant démonstratif
+Nous mangeons une glace. | x=une | un article indéfini | un article défini | un déterminant possessif
+Les chevaux galopent. | x=Les | un article défini | un article indéfini | un déterminant démonstratif
+Il a trouvé un trésor. | x=un | un article indéfini | un article défini | un déterminant possessif
+Des nuages arrivent. | x=Des | un article indéfini | un article défini | un déterminant démonstratif
+L’ours dort. | x=L’ | un article défini | un article indéfini | un déterminant possessif
+Maman achète des légumes. | x=des | un article indéfini | un article défini | un déterminant démonstratif
+La porte est ouverte. | x=La | un article défini | un article indéfini | un déterminant possessif
+Un orage éclate. | x=Un | un article indéfini | un article défini | un déterminant démonstratif
+Je lis le journal. | x=le | un article défini | un article indéfini | un déterminant possessif
+Elle porte une robe. | x=une | un article indéfini | un article défini | un déterminant démonstratif
+L’avion décolle. | x=L’ | un article défini | un article indéfini | un déterminant possessif
+Ma sœur range les assiettes. | x=les | un article défini | un article indéfini | un déterminant possessif
+Ma sœur range les verres. | x=Ma | un déterminant possessif | un article défini | un article indéfini
+Nous visitons un château. | x=un | un article indéfini | un article défini | un déterminant démonstratif
+La forêt est sombre. | x=La | un article défini | un article indéfini | un déterminant possessif
+Tom mange des cerises. | x=des | un article indéfini | un article défini | un déterminant démonstratif
+Cette maison est grande. | x=Cette | un déterminant démonstratif | un article défini | un article indéfini
+Les étoiles brillent. | x=Les | un article défini | un article indéfini | un déterminant possessif
+J’ai vu une baleine. | x=une | un article indéfini | un article défini | un déterminant démonstratif
+-- corrige
+Le coq chante. | x=Le | un article défini | un article indéfini | un déterminant démonstratif
+Une abeille vole. | x=Une | un article indéfini | un article défini | un déterminant possessif
+J’achète des timbres. | x=des | un article indéfini | un article défini | un déterminant démonstratif
+L’horloge sonne. | x=L’ | un article défini | un article indéfini | un déterminant possessif
+Les feuilles tombent. | x=Les | un article défini | un article indéfini | un déterminant démonstratif
+Il mange un yaourt. | x=un | un article indéfini | un article défini | un déterminant possessif
+== Les déterminants possessifs | ch | ask=Il dit à qui est la chose. | fill=et
+-- aide
+Nina cherche ___ crayon. | hint=Un seul crayon, à elle : son. | son | sa | ses
+Je prends ___ manteau. | hint=Un seul manteau, à moi : mon. | mon | ma | mes
+Vous rangez ___ chambre. | hint=Une seule chambre, à vous : votre. | votre | vos | notre
+Les oiseaux nourrissent ___ petits. | hint=Plusieurs oiseaux, plusieurs petits : leurs. | leurs | leur | ses
+Tu oublies ___ écharpe. | hint=Devant une voyelle, on écrit « ton », même au féminin : ton écharpe. | ton | ta | tes
+Maman lave ___ mains. | hint=Plusieurs mains, à elle : ses. | ses | sa | son
+-- seul
+Tom range ___ chaussures. | hint=Plusieurs chaussures, à lui : ses. | ses | son | ces
+Nous attendons ___ maîtresse. | hint=Une seule maîtresse, à nous : notre. | notre | nos | votre
+J’adore ___ poupée. | hint=Une seule poupée, à moi, au féminin : ma. | ma | mon | mes
+Tu prêtes ___ vélo. | hint=Un seul vélo, à toi : ton. | ton | ta | tes
+Mes parents lavent ___ voiture. | hint=Une seule voiture, à eux : leur. | leur | leurs | sa
+Vous avez ___ billets ? | hint=Plusieurs billets, à vous : vos. | vos | votre | nos
+Léo a perdu ___ gomme. | hint=Une seule gomme, à lui, au féminin : sa. | sa | son | ses
+Je range ___ livres. | hint=Plusieurs livres, à moi : mes. | mes | ma | mon
+Nous lavons ___ mains. | hint=Plusieurs mains, à nous : nos. | nos | notre | vos
+Elle met ___ bottes. | hint=Plusieurs bottes, à elle : ses. | ses | sa | ces
+Ils promènent ___ chiens. | hint=Plusieurs chiens, à eux : leurs. | leurs | leur | ses
+Tu ranges ___ affaires. | hint=Plusieurs affaires, à toi : tes. | tes | ta | ton
+Mon frère répare ___ vélo. | hint=Un seul vélo, à lui : son. | son | sa | ses
+J’ai oublié ___ trousse. | hint=Une seule trousse, à moi, au féminin : ma. | ma | mon | mes
+Vous cherchez ___ clé. | hint=Une seule clé, à vous : votre. | votre | vos | notre
+Les joueurs enfilent ___ maillots. | hint=Plusieurs joueurs, plusieurs maillots : leurs. | leurs | leur | ses
+Elle appelle ___ amie. | hint=Devant une voyelle, on écrit « son », même au féminin : son amie. | son | sa | ses
+Nous visitons ___ grands-parents. | hint=Plusieurs grands-parents, à nous : nos. | nos | notre | vos
+Tu as ___ lunettes ? | hint=« Lunettes » est toujours au pluriel ; à toi : tes. | tes | ta | ton
+Mon père cherche ___ clés. | hint=Plusieurs clés, à lui : ses. | ses | son | ces
+-- corrige
+Paul fait ___ lit. | hint=Un seul lit, à lui : son. | son | sa | ses
+Nous préparons ___ valises. | hint=Plusieurs valises, à nous : nos. | nos | notre | vos
+Tu manges ___ soupe. | hint=Une seule soupe, à toi, au féminin : ta. | ta | ton | tes
+Mes voisins vendent ___ maison. | hint=Une seule maison, à eux : leur. | leur | leurs | sa
+Je mets ___ chaussettes. | hint=Plusieurs chaussettes, à moi : mes. | mes | ma | mon
+Vous finissez ___ dessin. | hint=Un seul dessin, à vous : votre. | votre | vos | notre
+== Les déterminants démonstratifs | ch | ask=Il montre : ce, cet, cette, ces. | fill=et
+-- aide
+___ vélo est rapide. | hint=Vélo est masculin singulier : ce. | Ce | Cet | Cette
+___ oiseau siffle. | hint=Oiseau commence par une voyelle : cet. | Cet | Ce | Cette
+___ fille rit. | hint=Fille est féminin : cette. | Cette | Ce | Ces
+J’aime ___ chaussures. | hint=Chaussures est pluriel : ces. | ces | cette | ce
+Regarde ___ hôpital. | hint=Hôpital commence par un h muet : cet. | cet | ce | cette
+___ pomme est mûre. | hint=Pomme est féminin : cette. | Cette | Ce | Cet
+-- seul
+___ livre est passionnant. | hint=Livre est masculin singulier : ce. | Ce | Cet | Ces
+___ enfant dort. | hint=Enfant commence par une voyelle : cet. | Cet | Ce | Cette
+___ histoire est drôle. | hint=Histoire est féminin : cette. | Cette | Cet | Ce
+Je connais ___ chanson. | hint=Chanson est féminin : cette. | cette | ce | ces
+___ nuages sont gris. | hint=Nuages est pluriel : ces. | Ces | Ce | Cette
+Prends ___ crayon. | hint=Crayon est masculin singulier : ce. | ce | cet | ces
+___ animal est rare. | hint=Animal commence par une voyelle : cet. | Cet | Ce | Cette
+___ girafe est grande. | hint=Girafe est féminin : cette. | Cette | Ce | Ces
+J’ai lu ___ albums. | hint=Albums est pluriel : ces. | ces | cet | ce
+___ hiver est froid. | hint=Hiver commence par un h muet : cet. | Cet | Ce | Cette
+___ jardin est fleuri. | hint=Jardin est masculin singulier : ce. | Ce | Cet | Cette
+Écoute ___ musique. | hint=Musique est féminin : cette. | cette | ce | ces
+___ éléphant est énorme. | hint=Éléphant commence par une voyelle : cet. | Cet | Ce | Ces
+___ bonbons sont sucrés. | hint=Bonbons est pluriel : ces. | Ces | Ce | Cet
+Range ___ jouet. | hint=Jouet est masculin singulier : ce. | ce | cet | cette
+___ île est déserte. | hint=Île est féminin : cette. | Cette | Cet | Ce
+___ ordinateur est neuf. | hint=Ordinateur commence par une voyelle : cet. | Cet | Ce | Cette
+Regarde ___ étoiles ! | hint=Étoiles est pluriel : ces. | ces | cette | cet
+___ gâteau est délicieux. | hint=Gâteau est masculin singulier : ce. | Ce | Cet | Ces
+___ armoire est lourde. | hint=Armoire est féminin : cette. | Cette | Cet | Ce
+-- corrige
+___ pantalon est trop court. | hint=Pantalon est masculin singulier : ce. | Ce | Cet | Cette
+___ écureuil grimpe. | hint=Écureuil commence par une voyelle : cet. | Cet | Ce | Cette
+___ route est longue. | hint=Route est féminin : cette. | Cette | Ce | Ces
+___ crêpes sont chaudes. | hint=Crêpes est pluriel : ces. | Ces | Cette | Ce
+___ avion décolle. | hint=Avion commence par une voyelle : cet. | Cet | Ce | Cette
+___ tortue avance. | hint=Tortue est féminin : cette. | Cette | Ce | Cet
+== Le verbe se conjugue | v | ask=Clique sur le verbe. | hint=Le verbe change avec le temps et avec le sujet.
+-- aide
+[Les hirondelles] (reviennent) au printemps.
+Demain, [mon oncle] (réparera) le toit.
+[Vous] (écoutez) la radio.
+Hier soir, [les enfants] (ont regardé) un film.
+[Le boulanger] (prépare) des croissants.
+L’été dernier, [nous] (campions) près d’un lac.
+-- seul
+[Ma grand-mère] (tricote) une écharpe.
+Chaque matin, [je] (bois) un verre de lait.
+[Les chevaux] (galopaient) dans la prairie.
+[Tu] (as oublié) ton sac.
+Bientôt, [les feuilles] (tomberont).
+[Le maître] (corrige) les cahiers.
+Au loin, [un chien] (aboyait).
+[Nous] (finirons) ce puzzle ce soir.
+[Mes parents] (ont acheté) une voiture.
+[La neige] (recouvre) les montagnes.
+Ce matin, [Samir] (est arrivé) en retard.
+[Vous] (parlerez) à la directrice.
+[Les poules] (picorent) des graines.
+L’an dernier, [ma sœur] (apprenait) le piano.
+[Le vent] (a cassé) une branche.
+[Je] (rangerai) ma chambre.
+Dans la mare, [les grenouilles] (coassent).
+[Les élèves] (écrivaient) une poésie.
+[Il] (pleut) depuis ce matin.
+[Mon chat] (dormira) sur le canapé.
+-- corrige
+[Ma cousine] (a gagné) la course.
+[L’avion] (atterrira) à midi.
+Autrefois, [les enfants] (marchaient) jusqu’à l’école.
+[Tu] (dessines) un bateau.
+[Nous] (avons visité) un musée.
+[Le pêcheur] (lance) sa ligne.
+== Verbe ou nom ? | ch
+-- aide
+Mon ___ sonne à sept heures. | fill=circ | hint=Après « mon », c’est un nom. | réveil | réveille
+Papa ___ le bébé. | fill=v | hint=Avec le sujet « papa », c’est un verbe. | réveille | réveil
+Le maçon a fini son ___ . | fill=circ | hint=Après « son », c’est un nom. | travail | travaille
+Ma mère ___ dans un hôpital. | fill=v | hint=Avec le sujet « ma mère », c’est un verbe. | travaille | travail
+J’entends un ___ dans la nuit. | fill=circ | hint=Après « un », c’est un nom. | cri | crie
+Les supporters ___ de joie. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | crient | cri
+-- seul
+La maîtresse donne un ___ . | fill=circ | hint=Après « un », c’est un nom. | conseil | conseille
+Le médecin ___ de dormir. | fill=v | hint=Avec le sujet « le médecin », c’est un verbe. | conseille | conseil
+Il a fait un ___ étrange. | fill=circ | hint=Après « un », c’est un nom. | rêve | rêvent
+Mes amis ___ de vacances. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | rêvent | rêve
+J’ai entendu ton ___ . | fill=circ | hint=Après « ton », c’est un nom. | appel | appelle
+Ma tante ___ le docteur. | fill=v | hint=Avec le sujet « ma tante », c’est un verbe. | appelle | appel
+La ___ de Maya est belle. | fill=circ | hint=Après « la », c’est un nom. | danse | dansent
+Mes cousines ___ sur la scène. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | dansent | danse
+Le joueur marque un ___ . | fill=circ | hint=Après « un », c’est un nom. | essai | essaient
+Les enfants ___ encore. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | essaient | essai
+Ce ___ est amusant. | fill=circ | hint=Après « ce », c’est un nom. | jeu | jouent
+Les chatons ___ avec une pelote. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | jouent | jeu
+Merci pour votre ___ ! | fill=circ | hint=Après « votre », c’est un nom. | accueil | accueille
+La directrice ___ les parents. | fill=v | hint=Avec le sujet « la directrice », c’est un verbe. | accueille | accueil
+Pardon pour cet ___ ! | fill=circ | hint=Après « cet », c’est un nom. | oubli | oublie
+Mon frère ___ toujours ses clés. | fill=v | hint=Avec le sujet « mon frère », c’est un verbe. | oublie | oubli
+La ___ en forêt est longue. | fill=circ | hint=Après « la », c’est un nom. | marche | marchent
+Les randonneurs ___ en forêt. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | marchent | marche
+Le ___ du chien me réveille. | fill=circ | hint=Après « le », c’est un nom. | aboiement | aboie
+Mon grand-père ___ ses tomates. | fill=v | hint=Avec le sujet « mon grand-père », c’est un verbe. | arrose | arrosoir
+-- corrige
+Le bébé ___ dans son berceau. | fill=v | hint=Avec le sujet « le bébé », c’est un verbe. | sommeille | sommeil
+Le loir a un ___ profond. | fill=circ | hint=Après « un », c’est un nom. | sommeil | sommeille
+La ___ est mon sport préféré. | fill=circ | hint=Après « la », c’est un nom. | nage | nagent
+Les canards ___ sur l’étang. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | nagent | nage
+Ma sœur pousse un ___ . | fill=circ | hint=Après « un », c’est un nom. | soupir | soupire
+Le vieux chien ___ . | fill=v | hint=Avec le sujet « le vieux chien », c’est un verbe. | soupire | soupir
+== Le pronom remplace un groupe nominal | ch | fill=s
+-- aide
+Mon frère joue au foot. ___ marque un but. | hint=Mon frère : un garçon, un seul. | Il | Elle | Ils
+Les filles sautent à la corde. ___ comptent les sauts. | hint=Les filles : plusieurs filles. | Elles | Ils | Elle
+Le facteur arrive. ___ apporte un colis. | hint=Le facteur : un seul, masculin. | Il | Elle | Ils
+Ma tante et ma cousine visitent Paris. ___ prennent des photos. | hint=Deux femmes : elles. | Elles | Ils | Elle
+Les chiens aboient. ___ ont faim. | hint=Les chiens : plusieurs, masculin. | Ils | Elles | Il
+La maîtresse sourit. ___ distribue les cahiers. | hint=La maîtresse : une seule, féminin. | Elle | Il | Elles
+-- seul
+Nina lit un conte. ___ adore les histoires. | hint=Nina : une fille, une seule. | Elle | Il | Elles
+Les garçons courent. ___ sont essoufflés. | hint=Les garçons : plusieurs, masculin. | Ils | Elles | Il
+Mon oncle et ma tante arrivent. ___ apportent un gâteau. | hint=Un homme et une femme : ils. | Ils | Elles | Il
+Le boulanger travaille. ___ pétrit la pâte. | hint=Le boulanger : un seul, masculin. | Il | Elle | Ils
+Les vaches broutent. ___ mangent de l’herbe. | hint=Les vaches : plusieurs, féminin. | Elles | Ils | Elle
+La voiture démarre. ___ roule vite. | hint=La voiture : une seule, féminin. | Elle | Il | Elles
+Samir et Hugo jouent. ___ rient fort. | hint=Deux garçons : ils. | Ils | Elles | Il
+Le soleil se couche. ___ disparaît derrière la colline. | hint=Le soleil : un seul, masculin. | Il | Elle | Ils
+Les fleurs poussent. ___ sentent bon. | hint=Les fleurs : plusieurs, féminin. | Elles | Ils | Elle
+Ma grand-mère tricote. ___ fait une écharpe. | hint=Ma grand-mère : une seule, féminin. | Elle | Il | Elles
+Les oiseaux partent. ___ volent vers le sud. | hint=Les oiseaux : plusieurs, masculin. | Ils | Elles | Il
+Mon cousin dessine. ___ utilise des feutres. | hint=Mon cousin : un seul, masculin. | Il | Elle | Ils
+La pluie tombe. ___ mouille les passants. | hint=La pluie : une seule, féminin. | Elle | Il | Elles
+Les joueurs entrent. ___ saluent le public. | hint=Les joueurs : plusieurs, masculin. | Ils | Elles | Il
+Maman et Nina cuisinent. ___ préparent une tarte. | hint=Deux filles : elles. | Elles | Ils | Elle
+Le train arrive. ___ entre en gare. | hint=Le train : un seul, masculin. | Il | Elle | Ils
+Mes sœurs dansent. ___ portent des robes. | hint=Mes sœurs : plusieurs, féminin. | Elles | Ils | Elle
+Le lion rugit. ___ montre ses dents. | hint=Le lion : un seul, masculin. | Il | Elle | Ils
+La tortue avance. ___ marche lentement. | hint=La tortue : une seule, féminin. | Elle | Il | Elles
+Les enfants et leur maîtresse partent. ___ visitent un musée. | hint=Un groupe de garçons et de filles : ils. | Ils | Elles | Il
+-- corrige
+Ma voisine jardine. ___ plante des tulipes. | hint=Ma voisine : une seule, féminin. | Elle | Il | Elles
+Les pompiers arrivent. ___ éteignent le feu. | hint=Les pompiers : plusieurs, masculin. | Ils | Elles | Il
+Le cheval galope. ___ saute la barrière. | hint=Le cheval : un seul, masculin. | Il | Elle | Ils
+Les poules caquettent. ___ pondent des œufs. | hint=Les poules : plusieurs, féminin. | Elles | Ils | Elle
+Papa et Léo pêchent. ___ attrapent une truite. | hint=Deux garçons : ils. | Ils | Elles | Il
+La neige fond. ___ forme des flaques. | hint=La neige : une seule, féminin. | Elle | Il | Elles
+== Pronoms sujets et compléments | ch | fill=circ
+-- aide
+Je range mon livre. Je ___ range. | hint=Mon livre : masculin singulier, complément direct : le. | le | la | les
+Maman appelle ses enfants. Maman ___ appelle. | hint=Ses enfants : pluriel, complément direct : les. | les | leur | lui
+Je parle à mon frère. Je ___ parle. | hint=À mon frère : complément indirect, singulier : lui. | lui | le | leur
+Tu prends la balle. Tu ___ prends. | hint=La balle : féminin singulier, complément direct : la. | la | le | lui
+Nous écrivons à nos cousins. Nous ___ écrivons. | hint=À nos cousins : complément indirect, pluriel : leur. | leur | les | lui
+Il lave ses mains. Il ___ lave. | hint=Ses mains : pluriel, complément direct : les. | les | la | leur
+-- seul
+Je lis le journal. Je ___ lis. | hint=Le journal : masculin singulier, complément direct : le. | le | la | les
+Tom ferme la porte. Tom ___ ferme. | hint=La porte : féminin singulier, complément direct : la. | la | le | lui
+Elle répond à la maîtresse. Elle ___ répond. | hint=À la maîtresse : complément indirect, singulier : lui. | lui | la | leur
+Nous attendons le bus. Nous ___ attendons. | hint=Le bus : masculin singulier, complément direct : le. | le | lui | les
+Je donne un os au chien. Je ___ donne un os. | hint=Au chien : complément indirect, singulier : lui. | lui | le | leur
+Vous mangez les cerises. Vous ___ mangez. | hint=Les cerises : pluriel, complément direct : les. | les | leur | la
+Le maître parle aux élèves. Le maître ___ parle. | hint=Aux élèves : complément indirect, pluriel : leur. | leur | les | lui
+Je cherche ma gomme. Je ___ cherche. | hint=Ma gomme : féminin singulier, complément direct : la. | la | le | lui
+Il range la vaisselle. Il ___ range. | hint=La vaisselle : féminin singulier, complément direct : la. | la | le | leur
+Tu offres des fleurs à ta mère. Tu ___ offres des fleurs. | hint=À ta mère : complément indirect, singulier : lui. | lui | la | leur
+Papa lave la voiture. Papa ___ lave. | hint=La voiture : féminin singulier, complément direct : la. | la | le | lui
+Je dis bonjour à mes voisins. Je ___ dis bonjour. | hint=À mes voisins : complément indirect, pluriel : leur. | leur | les | lui
+Nous rangeons nos jouets. Nous ___ rangeons. | hint=Nos jouets : pluriel, complément direct : les. | les | leur | le
+Elle téléphone à sa tante. Elle ___ téléphone. | hint=À sa tante : complément indirect, singulier : lui. | lui | la | leur
+Je prends le train. Je ___ prends. | hint=Le train : masculin singulier, complément direct : le. | le | la | lui
+Les enfants saluent la directrice. Les enfants ___ saluent. | hint=La directrice : féminin singulier, complément direct : la. | la | lui | le
+Je prête mon vélo à Nina. Je ___ prête mon vélo. | hint=À Nina : complément indirect, singulier : lui. | lui | la | le
+Tu finis tes devoirs. Tu ___ finis. | hint=Tes devoirs : pluriel, complément direct : les. | les | leur | le
+Il raconte une histoire à ses amis. Il ___ raconte une histoire. | hint=À ses amis : complément indirect, pluriel : leur. | leur | les | lui
+Maman coupe le pain. Maman ___ coupe. | hint=Le pain : masculin singulier, complément direct : le. | le | la | lui
+-- corrige
+Je bois mon lait. Je ___ bois. | hint=Mon lait : masculin singulier, complément direct : le. | le | la | lui
+Nous parlons à nos parents. Nous ___ parlons. | hint=À nos parents : complément indirect, pluriel : leur. | leur | les | lui
+Tu ranges tes crayons. Tu ___ ranges. | hint=Tes crayons : pluriel, complément direct : les. | les | le | leur
+Elle sourit à son frère. Elle ___ sourit. | hint=À son frère : complément indirect, singulier : lui. | lui | le | leur
+Papa répare la lampe. Papa ___ répare. | hint=La lampe : féminin singulier, complément direct : la. | la | le | lui
+Je montre mon dessin à Samir. Je ___ montre mon dessin. | hint=À Samir : complément indirect, singulier : lui. | lui | le | leur
+== L’adverbe précise | x | ask=Clique sur l’adverbe. | hint=Il précise le verbe, il ne change jamais.
+-- aide
+Le chat dort <paisiblement>.
+Mon frère mange <beaucoup>.
+Nous partirons <bientôt>.
+Les enfants jouent <dehors>.
+Elle danse <bien>.
+La tortue avance <lentement>.
+-- seul
+<Hier>, il a neigé.
+Le bébé pleure <souvent>.
+Ce gâteau est <trop> sucré. | hint=Il précise l’adjectif « sucré », il ne change jamais.
+Mon oncle se lève <tôt>.
+Nous travaillons <ensemble>.
+Le vent souffle <fort>.
+Il range <soigneusement> sa chambre.
+Elle arrive <toujours> à l’heure.
+Les oiseaux chantent <joyeusement>.
+Cette valise est <assez> légère. | hint=Il précise l’adjectif « légère », il ne change jamais.
+Le chien attend <patiemment>.
+J’ai <déjà> fini.
+Nous dînerons <tard>.
+Cette soupe est <très> chaude. | hint=Il précise l’adjectif « chaude », il ne change jamais.
+Il parle <calmement>.
+Maya habite <ici>.
+Les nuages passent <rapidement>.
+<Parfois>, je lis le soir.
+Il écrit <mal>.
+Elle sourit <gentiment>.
+-- corrige
+ch: Le skieur descend prudemment. | ask=Quel mot est l’adverbe ? | prudemment | skieur | descend
+ch: Nous irons demain au cinéma. | ask=Quel mot est l’adverbe ? | demain | cinéma | irons
+ch: Ce sac est trop lourd. | ask=Quel mot est l’adverbe ? | hint=Il précise l’adjectif « lourd », il ne change jamais. | trop | lourd | sac
+ch: Ma sœur dessine souvent. | ask=Quel mot est l’adverbe ? | souvent | dessine | sœur
+ch: Les élèves écoutent attentivement. | ask=Quel mot est l’adverbe ? | attentivement | écoutent | élèves
+ch: Le soleil brille aujourd’hui. | ask=Quel mot est l’adverbe ? | aujourd’hui | soleil | brille
+== Des adverbes en -ment | ch | ask=Je forme l’adverbe : | fill=circ | hint=J’ajoute -ment à l’adjectif au féminin.
+-- aide
+sage → ___ | hint=« sage » finit déjà par e : j’ajoute -ment. | sagement | sageement | sages
+heureux → ___ | hint=Au féminin, « heureux » devient « heureuse » ; puis l’adverbe est « heureusement ». | heureusement | heureuxment | heureuse
+fier → ___ | hint=Au féminin, « fier » devient « fière » ; puis l’adverbe est « fièrement ». | fièrement | fierment | fière
+sérieux → ___ | hint=Au féminin, « sérieux » devient « sérieuse » ; puis l’adverbe est « sérieusement ». | sérieusement | sérieuxment | sérieuse
+léger → ___ | hint=Au féminin, « léger » devient « légère » ; puis l’adverbe est « légèrement ». | légèrement | légerment | légère
+calme → ___ | hint=« calme » finit déjà par e : j’ajoute -ment. | calmement | calmment | calmes
+-- seul
+facile → ___ | facilement | facilment | faciles
+courageux → ___ | courageusement | courageuxment | courageuse
+long → ___ | hint=Au féminin, « long » devient « longue » ; puis l’adverbe est « longuement ». | longuement | longment | longue
+fort → ___ | fortement | fortment | forte
+triste → ___ | tristement | tristment | tristes
+attentif → ___ | hint=Au féminin, « attentif » devient « attentive » ; puis l’adverbe est « attentivement ». | attentivement | attentifment | attentive
+dangereux → ___ | dangereusement | dangereuxment | dangereuse
+franc → ___ | hint=Au féminin, « franc » devient « franche » ; puis l’adverbe est « franchement ». | franchement | francment | franche
+naturel → ___ | hint=Au féminin, « naturel » devient « naturelle » ; puis l’adverbe est « naturellement ». | naturellement | naturelment | naturelle
+complet → ___ | hint=Au féminin, « complet » devient « complète » ; puis l’adverbe est « complètement ». | complètement | completment | complète
+silencieux → ___ | silencieusement | silencieuxment | silencieuse
+vif → ___ | hint=Au féminin, « vif » devient « vive » ; puis l’adverbe est « vivement ». | vivement | vifment | vive
+sec → ___ | hint=Au féminin, « sec » devient « sèche » ; puis l’adverbe est « sèchement ». | sèchement | secment | sèche
+nerveux → ___ | nerveusement | nerveuxment | nerveuse
+brusque → ___ | brusquement | brusqueement | brusques
+seul → ___ | seulement | seulment | seule
+cruel → ___ | hint=Au féminin, « cruel » devient « cruelle » ; puis l’adverbe est « cruellement ». | cruellement | cruelment | cruelle
+premier → ___ | hint=Au féminin, « premier » devient « première » ; puis l’adverbe est « premièrement ». | premièrement | premierment | première
+vrai → ___ | hint=Après une voyelle, j’ajoute -ment directement au masculin : vraiment. | vraiment | vraiement | vraie
+poli → ___ | hint=Après une voyelle, j’ajoute -ment directement au masculin : poliment. | poliment | poliement | polie
+-- corrige
+tendre → ___ | tendrement | tendrment | tendres
+affreux → ___ | hint=Au féminin, « affreux » devient « affreuse » ; puis l’adverbe est « affreusement ». | affreusement | affreuxment | affreuse
+discret → ___ | hint=Au féminin, « discret » devient « discrète » ; puis l’adverbe est « discrètement ». | discrètement | discretment | discrète
+large → ___ | largement | largment | larges
+amical → ___ | hint=Au féminin, « amical » devient « amicale » ; puis l’adverbe est « amicalement ». | amicalement | amicalment | amicale
+généreux → ___ | hint=Au féminin, « généreux » devient « généreuse » ; puis l’adverbe est « généreusement ». | généreusement | généreuxment | généreuse
+== Les mots qui relient | ch | fill=circ
+-- aide
+Je prends mon manteau ___ il fait froid. | hint=Il donne la cause. | car | mais | ou
+Veux-tu de l’eau ___ du jus ? | hint=Il propose un choix. | ou | et | car
+Nina ___ Samir jouent ensemble. | hint=Il ajoute. | et | ou | mais
+Il fait beau ___ il fait froid. | hint=Il oppose deux idées. | mais | car | ou
+Le chien aboie ___ il entend un bruit. | hint=Il donne la cause. | car | et | ni
+Tu préfères le rouge ___ le bleu ? | hint=Il propose un choix. | ou | mais | car
+-- seul
+J’ai faim ___ je n’ai pas mangé. | hint=Il donne la cause. | car | mais | ou
+Il court vite ___ il arrive deuxième. | hint=Il oppose deux idées. | mais | car | ou
+Mon frère ___ ma sœur sont à l’école. | hint=Il ajoute. | et | ou | car
+On va au parc ___ à la piscine ? | hint=Il propose un choix. | ou | car | mais
+Je reste à la maison ___ je suis malade. | hint=Il donne la cause. | car | ou | et
+La maison est petite ___ très jolie. | hint=Il oppose deux idées. | mais | car | ou
+J’ai mangé une pomme ___ une banane : les deux ! | hint=Il ajoute. | et | ou | car
+Elle est fatiguée ___ elle continue. | hint=Il oppose deux idées. | mais | car | ou
+Prends un crayon ___ un stylo, comme tu veux. | hint=Il propose un choix. | ou | et | car
+Les élèves sortent ___ la cloche a sonné. | hint=Il donne la cause. | car | mais | ou
+Il pleut ___ nous sortons quand même. | hint=Il oppose deux idées. | mais | car | ou
+Le lion ___ la lionne dorment. | hint=Il ajoute. | et | ou | mais
+Tu viens ___ tu restes ? | hint=Il propose un choix. | ou | car | et
+Je souris ___ je suis content. | hint=Il donne la cause. | car | mais | ou
+Ce gâteau est beau ___ il n’est pas bon. | hint=Il oppose deux idées. | mais | car | ou
+Papa ___ maman préparent le repas. | hint=Il ajoute. | et | ou | car
+Tu lis un livre ___ une bande dessinée ? | hint=Il propose un choix. | ou | car | mais
+L’arbre est tombé ___ le vent était fort. | hint=Il donne la cause. | car | mais | ou
+J’aime le chocolat ___ je n’en mange pas trop. | hint=Il oppose deux idées. | mais | car | ou
+Le chat miaule ___ il veut manger. | hint=Il donne la cause. | car | ou | mais
+-- corrige
+Je mets un pull ___ j’ai froid. | hint=Il donne la cause. | car | mais | ou
+Le film est long ___ passionnant. | hint=Il oppose deux idées. | mais | car | ou
+Hugo ___ Maya chantent. | hint=Il ajoute. | et | ou | car
+Choisis : une glace ___ un gâteau ? | hint=Il propose un choix. | ou | car | mais
+Il a gagné ___ il s’est bien entraîné. | hint=Il donne la cause. | car | mais | ou
+Il fait nuit ___ le ciel est encore clair. | hint=Il oppose deux idées. | mais | car | et
+== Choisir le bon mot | ch | fill=circ
+-- aide
+Il pleut, ___ je prends mon parapluie. | hint=Il donne la conséquence. | donc | car | mais
+Je mange ___ j’ai faim. | hint=Il donne la cause. | car | donc | ou
+Le film est drôle ___ un peu long. | hint=Il oppose deux idées. | mais | donc | car
+J’ai fini mes devoirs, ___ je peux jouer. | hint=Il donne la conséquence. | donc | car | ou
+Il porte un bonnet ___ il fait froid. | hint=Il donne la cause. | car | donc | mais
+Tu prends le bus ___ le vélo ? | hint=Il propose un choix. | ou | donc | car
+-- seul
+Le magasin est fermé, ___ nous rentrons. | hint=Il donne la conséquence. | donc | car | mais
+Elle rit ___ la blague est drôle. | hint=Il donne la cause. | car | donc | ou
+Il fait chaud, ___ nous restons à l’ombre. | hint=Il donne la conséquence. | donc | car | mais
+Je voulais venir ___ j’étais malade. | hint=Il oppose deux idées. | mais | donc | ou
+Le bébé pleure ___ il a faim. | hint=Il donne la cause. | car | donc | mais
+La route est glissante, ___ papa roule doucement. | hint=Il donne la conséquence. | donc | car | ou
+Il a beaucoup travaillé ___ il n’a pas réussi. | hint=Il oppose deux idées. | mais | donc | car
+Tu veux du thé ___ du chocolat ? | hint=Il propose un choix. | ou | donc | car
+Ma sœur est malade, ___ elle reste au lit. | hint=Il donne la conséquence. | donc | car | mais
+Nous sommes en retard ___ le bus n’est pas passé. | hint=Il donne la cause. | car | donc | ou
+La plante a séché ___ personne ne l’a arrosée. | hint=Il donne la cause. | car | donc | mais
+J’ai cherché partout ___ je n’ai rien trouvé. | hint=Il oppose deux idées. | mais | donc | car
+Il neige, ___ nous faisons un bonhomme de neige. | hint=Il donne la conséquence. | donc | car | ou
+On joue dehors ___ on reste à l’intérieur ? | hint=Il propose un choix. | ou | donc | car
+Elle sourit ___ elle a reçu un cadeau. | hint=Il donne la cause. | car | donc | mais
+Il est tard, ___ je vais me coucher. | hint=Il donne la conséquence. | donc | car | mais
+Le chien grogne ___ il ne mord pas. | hint=Il oppose deux idées. | mais | donc | car
+J’ai oublié mon livre, ___ je ne peux pas lire. | hint=Il donne la conséquence. | donc | car | ou
+Le lac est gelé ___ il fait très froid. | hint=Il donne la cause. | car | donc | mais
+Les élèves sont sages, ___ la maîtresse est contente. | hint=Il donne la conséquence. | donc | car | ou
+-- corrige
+Il a mal aux dents, ___ il va chez le dentiste. | hint=Il donne la conséquence. | donc | car | mais
+Je suis content ___ les vacances commencent. | hint=Il donne la cause. | car | donc | ou
+Elle est jeune ___ elle nage très bien. | hint=Il oppose deux idées. | mais | donc | car
+Tu préfères la mer ___ la montagne ? | hint=Il propose un choix. | ou | donc | car
+Il fait nuit, ___ j’allume la lampe. | hint=Il donne la conséquence. | donc | car | mais
+La fleur fane ___ elle manque d’eau. | hint=Il donne la cause. | car | donc | ou
+== Variable ou invariable ? | ch | ask=Quel mot de la phrase est invariable ? | hint=Un mot invariable ne change jamais.
+-- aide
+Mes amis arrivent bientôt. | bientôt | amis | arrivent
+Elle chante toujours. | toujours | chante
+Les grandes tours sont très hautes. | très | grandes | hautes
+Nous partons demain matin. | demain | partons | matin
+Le gâteau est trop sucré. | trop | gâteau | sucré
+Ils mangent souvent des pâtes. | souvent | mangent | pâtes
+-- seul
+— | ask=Quel mot ne change jamais ? | hier | maison | content
+— | ask=Quel mot ne change jamais ? | jamais | voiture | rouge
+— | ask=Quel mot ne change jamais ? | ici | jardin | heureux
+— | ask=Quel mot ne change jamais ? | beaucoup | arbre | jolie
+— | ask=Quel mot ne change jamais ? | ensemble | chanson | gros
+— | ask=Quel mot ne change jamais ? | déjà | élève | méchant
+— | ask=Quel mot ne change jamais ? | tard | nuage | vert
+— | ask=Quel mot ne change jamais ? | vite | cheval | blanc
+— | ask=Quel mot ne change jamais ? | assez | fenêtre | froid
+— | ask=Quel mot ne change jamais ? | partout | oiseau | gentille
+Les poules picorent tranquillement. | tranquillement | poules | picorent
+Ma sœur danse bien. | bien | sœur | danse
+Les enfants jouent dehors. | dehors | enfants | jouent
+Tu arrives tôt le matin. | tôt | arrives | matin
+Les feuilles tombent maintenant. | maintenant | feuilles | tombent
+Il fait vraiment froid. | vraiment | fait | froid
+Ces chaussures sont si jolies. | si | chaussures | jolies
+Nous allons parfois à la mer. | parfois | allons | mer
+Elle écrit proprement. | proprement | écrit
+Les élèves travaillent sérieusement. | sérieusement | élèves | travaillent
+-- corrige
+Mon chien aboie rarement. | rarement | chien | aboie
+Les montagnes sont plutôt hautes. | plutôt | montagnes | hautes
+Nous rentrons ensuite. | ensuite | rentrons
+Elle travaille beaucoup. | beaucoup | travaille
+Les oiseaux chantent là-bas. | là-bas | oiseaux | chantent
+Mes cousins viennent aussi. | aussi | cousins | viennent
+== Les mots invariables | ch | ask=Quel mot ne change jamais ? | hint=Il ne prend ni e, ni s.
+-- aide
+— | toujours | rouge | lapin
+— | hier | gâteau | joyeux
+— | ici | montagne | grand
+— | trop | chemise | belle
+— | dehors | ballon | content
+— | jamais | château | gentil
+-- seul
+— | demain | voiture | neuf
+— | ensemble | cousin | rapide
+— | beaucoup | école | méchant
+— | vite | crayon | blanche
+— | déjà | soleil | heureux
+— | tôt | nuage | fatigué
+— | assez | livre | rond
+— | partout | fenêtre | lourd
+— | parfois | tortue | froid
+— | encore | sapin | jolie
+— | ask=Quelle liste ne contient que des mots invariables ? | jamais · ici · vite | jamais · table · ici | vite · grand · hier
+— | ask=Quelle liste ne contient que des mots invariables ? | trop · déjà · tard | trop · chat · tard | déjà · rouge · tard
+— | ask=Quelle liste ne contient que des mots invariables ? | ensemble · dehors · tôt | ensemble · porte · tôt | gros · dehors · tôt
+— | ask=Quel mot ne prend jamais de s ? | maintenant | maison | chanteur
+— | ask=Quel mot ne prend jamais de s ? | longtemps | cahier | gentil
+— | ask=Quel mot ne prend jamais de s ? | dedans | camion | joli
+— | puis | bateau | vert
+— | ensuite | jardin | doux
+— | autrefois | dragon | timide
+— | tard | pomme | sage
+-- corrige
+— | près | lit | blond
+— | loin | pont | court
+— | moins | cheval | noir
+— | ask=Quelle liste ne contient que des mots invariables ? | hier · ici · dehors | hier · lit · dehors | hier · ici · beau
+— | aussi | fleuve | calme
+— | presque | robe | triste
