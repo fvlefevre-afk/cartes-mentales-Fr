@@ -1,0 +1,396 @@
+== Le nom noyau commande | ch | fill=pr | hint=Le nom noyau commande : l’adjectif s’accorde avec lui.
+-- aide
+une ___ voiture | petite | petit | petites
+des chiens ___ | gentils | gentil | gentilles
+une robe ___ | verte | vert | vertes
+des ___ arbres | hauts | haut | hautes
+un ___ livre | gros | grosse | grosses
+une soupe ___ | chaude | chaud | chaudes
+-- seul
+des nuits ___ | froides | froide | froids
+un ___ ami | bon | bonne | bons
+des ___ montagnes | hautes | haute | hauts
+une ___ nouvelle | bonne | bon | bonnes
+des cheveux ___ | bruns | brun | brunes
+une mer ___ | agitée | agité | agités
+des ___ jouets | nouveaux | nouveau | nouvelles
+une fille ___ | sportive | sportif | sportives
+des yeux ___ | bleus | bleu | bleues
+une idée ___ | géniale | génial | géniaux
+des chemises ___ | rayées | rayé | rayés
+un garçon ___ | courageux | courageuse | courageuses
+des tartes ___ | délicieuses | délicieuse | délicieux
+une ___ cabane | jolie | joli | jolis
+des souris ___ | grises | grise | gris
+un temps ___ | pluvieux | pluvieuse | pluvieuses
+des ___ voisines | gentilles | gentille | gentils
+une boîte ___ | carrée | carré | carrées
+des ballons ___ | ronds | rond | rondes
+une chanson ___ | joyeuse | joyeux | joyeuses
+-- corrige
+des chaussures ___ | neuves | neuf | neuve
+une ___ princesse | belle | beau | belles
+des jours ___ | heureux | heureuse | heureuses
+une eau ___ | fraîche | frais | fraîches
+des ___ girafes | grandes | grande | grands
+un lion ___ | affamé | affamée | affamés
+== Deux adjectifs, un seul noyau | ch | fill=pr | hint=Le nom noyau commande : l’adjectif s’accorde avec lui.
+-- aide
+une ___ tasse bleue | petite | petit | petites
+des pulls chauds et ___ | doux | douce | douces
+une fille drôle et ___ | gentille | gentil | gentilles
+des ___ routes étroites | longues | longue | longs
+un ___ chien noir | gros | grosse | grosses
+des pommes ___ et sucrées | juteuses | juteuse | juteux
+-- seul
+une ___ voiture rouge | belle | beau | belles
+des enfants calmes et ___ | sages | sage
+une ___ histoire drôle | courte | court | courtes
+des oiseaux ___ et colorés | petits | petit | petites
+une soupe chaude et ___ | épaisse | épais | épaisses
+des ___ chaussures noires | vieilles | vieille | vieux
+un ___ arbre vert | haut | haute | hauts
+des prairies vertes et ___ | fleuries | fleurie | fleuris
+une ___ montagne enneigée | haute | haut | hautes
+des chats gris et ___ | maigres | maigre
+un garçon timide et ___ | silencieux | silencieuse | silencieuses
+des ___ tables rondes | petites | petite | petits
+une rue sombre et ___ | étroite | étroit | étroites
+des ___ livres anciens | gros | grosse | grosses
+une ___ fleur jaune | jolie | joli | jolies
+des gâteaux ___ et légers | moelleux | moelleuse | moelleuses
+une ___ amie fidèle | vieille | vieux | vieilles
+des nuits froides et ___ | longues | longue | longs
+un ___ ciel bleu | beau | belle | beaux
+des sœurs ___ et souriantes | gentilles | gentille | gentils
+-- corrige
+une ___ veste chaude | longue | long | longues
+des lapins roux et ___ | doux | douce | douces
+une ___ étoile brillante | petite | petit | petites
+des ___ rivières profondes | larges | large
+une chanson douce et ___ | lente | lent | lentes
+des ___ garçons blonds | jeunes | jeune
+== Le sujet commande le verbe | ch | fill=v
+-- aide
+Les élèves de la classe ___ un spectacle. | hint=Le sujet est « les élèves » : pluriel. | préparent | prépare | prépares
+Le chat de mes cousins ___ beaucoup. | hint=Le sujet est « le chat » : singulier. | dort | dorment | dors
+Les branches du vieux chêne ___ . | hint=Le sujet est « les branches » : pluriel. | craquent | craque | craques
+La maîtresse de mon frère ___ une sortie. | hint=Le sujet est « la maîtresse » : singulier. | organise | organisent | organises
+Mes grands-parents ___ à la campagne. | hint=Je remplace « Mes grands-parents » par « ils ». | vivent | vit | vis
+Les joueurs de mon équipe ___ le match. | hint=Le sujet est « les joueurs » : pluriel. | gagnent | gagne | gagnes
+-- seul
+Le gardien du musée ___ les visiteurs. | hint=Le sujet est « le gardien » : singulier. | surveille | surveillent | surveilles
+Les roues de la charrette ___ . | hint=Le sujet est « les roues » : pluriel. | grincent | grince | grinces
+La mère des chatons ___ ses petits. | hint=Le sujet est « la mère » : singulier. | protège | protègent | protèges
+Les feuilles du platane ___ en automne. | hint=Le sujet est « les feuilles » : pluriel. | jaunissent | jaunit | jaunis
+Le bruit des vagues ___ les enfants. | hint=Le sujet est « le bruit » : singulier. | berce | bercent | berces
+Les amis de mon frère ___ au foot. | hint=Le sujet est « les amis » : pluriel. | jouent | joue | joues
+Le directeur de l’école ___ les parents. | hint=Le sujet est « le directeur » : singulier. | reçoit | reçoivent | reçois
+Les étoiles du ciel ___ la nuit. | hint=Le sujet est « les étoiles » : pluriel. | brillent | brille | brilles
+La porte du garage ___ mal. | hint=Le sujet est « la porte » : singulier. | ferme | ferment | fermes
+Les poules de la ferme ___ des œufs. | hint=Le sujet est « les poules » : pluriel. | pondent | pond | ponds
+La musique des cigales ___ l’été. | hint=Le sujet est « la musique » : singulier. | annonce | annoncent | annonces
+Mes cousins de Marseille ___ demain. | hint=Le sujet est « mes cousins » : pluriel. | arrivent | arrive | arrives
+La boulangère du village ___ des croissants. | hint=Le sujet est « la boulangère » : singulier. | vend | vendent | vends
+Les enfants du quartier ___ au parc. | hint=Le sujet est « les enfants » : pluriel. | courent | court | cours
+Le sac de mes sœurs ___ lourd. | hint=Le sujet est « le sac » : singulier. | est | sont | es
+Les pages du cahier ___ blanches. | hint=Le sujet est « les pages » : pluriel. | sont | est | es
+Le moteur des voitures ___ . | hint=Le sujet est « le moteur » : singulier. | ronfle | ronflent | ronfles
+Les ailes du papillon ___ au soleil. | hint=Le sujet est « les ailes » : pluriel. | scintillent | scintille | scintilles
+La lumière des bougies ___ la pièce. | hint=Le sujet est « la lumière » : singulier. | éclaire | éclairent | éclaires
+Les clowns du cirque ___ les enfants. | hint=Le sujet est « les clowns » : pluriel. | amusent | amuse | amuses
+-- corrige
+Le cri des mouettes ___ les touristes. | hint=Le sujet est « le cri » : singulier. | réveille | réveillent | réveilles
+Les arbres de la forêt ___ très hauts. | hint=Le sujet est « les arbres » : pluriel. | sont | est | es
+La cloche de l’église ___ à midi. | hint=Le sujet est « la cloche » : singulier. | sonne | sonnent | sonnes
+Les vélos de mes amis ___ neufs. | hint=Le sujet est « les vélos » : pluriel. | sont | est | es
+Le chef des pompiers ___ ses hommes. | hint=Le sujet est « le chef » : singulier. | appelle | appellent | appelles
+Les nuages du ciel ___ vite. | hint=Le sujet est « les nuages » : pluriel. | avancent | avance | avances
+== Le groupe sujet s’accorde | ch | fill=v
+-- aide
+Le cheval et l’âne ___ dans le pré. | hint=Deux sujets reliés par « et » : ils. | broutent | broute | broutons
+Mon frère et moi ___ au cinéma. | hint=Je remplace « Mon frère et moi » par « nous ». | allons | vont | allez
+Nina et Hugo ___ fatigués. | hint=Je remplace « Nina et Hugo » par « ils ». | sont | est | sommes
+Toi et ton ami ___ en avance. | hint=Je remplace « Toi et ton ami » par « vous ». | êtes | sont | est
+La pluie et le vent ___ les fenêtres. | hint=Deux sujets reliés par « et » : ils. | frappent | frappe | frappons
+Papa et moi ___ un gâteau. | hint=Je remplace « Papa et moi » par « nous ». | faisons | font | faites
+-- seul
+Le lion et la lionne ___ faim. | hint=Deux sujets reliés par « et » : ils. | ont | a | avons
+Mes parents et moi ___ en vacances. | hint=Je remplace « Mes parents et moi » par « nous ». | partons | partent | partez
+Toi et Nina ___ très gentilles. | hint=Je remplace « Toi et Nina » par « vous ». | êtes | sont | est
+Le soleil et la lune ___ dans le ciel. | hint=Deux sujets reliés par « et » : ils. | brillent | brille | brillons
+Inès et moi ___ amies. | hint=Je remplace « Inès et moi » par « nous ». | sommes | sont | êtes
+La tortue et le lièvre ___ une course. | hint=Deux sujets reliés par « et » : ils. | font | fait | faisons
+Hugo et toi ___ du vélo. | hint=Je remplace « Hugo et toi » par « vous ». | faites | font | faisons
+Le maître et la maîtresse ___ en réunion. | hint=Deux sujets reliés par « et » : ils. | sont | est | êtes
+Ma tante et moi ___ au marché. | hint=Je remplace « Ma tante et moi » par « nous ». | allons | vont | va
+Les poules et les canards ___ dans la cour. | hint=Deux sujets reliés par « et » : ils. | picorent | picore | picorons
+Toi et moi ___ de bons amis. | hint=Je remplace « Toi et moi » par « nous ». | sommes | sont | êtes
+Samir et Inès ___ un exposé. | hint=Je remplace « Samir et Inès » par « ils ». | ont | a | avez
+Mon oncle et ma tante ___ une maison. | hint=Deux sujets reliés par « et » : ils. | achètent | achète | achetons
+Toi et tes cousins ___ au parc. | hint=Je remplace « Toi et tes cousins » par « vous ». | allez | vont | allons
+Le vent et la neige ___ le chemin. | hint=Deux sujets reliés par « et » : ils. | bloquent | bloque | bloquons
+Mon cousin et moi ___ des cartes. | hint=Je remplace « Mon cousin et moi » par « nous ». | avons | ont | avez
+Le boulanger et sa femme ___ tôt. | hint=Deux sujets reliés par « et » : ils. | travaillent | travaille | travaillons
+Nina et toi ___ très sages. | hint=Je remplace « Nina et toi » par « vous ». | êtes | sont | sommes
+La chèvre et le mouton ___ de l’herbe. | hint=Deux sujets reliés par « et » : ils. | mangent | mange | mangeons
+Hugo et moi ___ en retard. | hint=Je remplace « Hugo et moi » par « nous ». | sommes | sont | êtes
+-- corrige
+Le facteur et le boulanger ___ voisins. | hint=Deux sujets reliés par « et » : ils. | sont | est | sommes
+Ma mère et moi ___ des crêpes. | hint=Je remplace « Ma mère et moi » par « nous ». | préparons | préparent | prépare
+Toi et Inès ___ grandes. | hint=Je remplace « Toi et Inès » par « vous ». | êtes | sont | est
+Les vaches et les chevaux ___ dans le pré. | hint=Deux sujets reliés par « et » : ils. | dorment | dort | dormons
+Samir et moi ___ un puzzle. | hint=Je remplace « Samir et moi » par « nous ». | finissons | finissent | finissez
+Le singe et le perroquet ___ bruyants. | hint=Deux sujets reliés par « et » : ils. | sont | est | êtes
+== Avec être, le participe s’accorde | ch | fill=v | hint=Avec être, le participe passé s’accorde avec le sujet.
+-- aide
+Nina est ___ à la piscine. | allée | allé | allées
+Mes cousins sont ___ hier. | revenus | revenu | revenues
+Hugo est ___ de son vélo. | tombé | tombée | tombés
+Les touristes sont ___ en car. | arrivés | arrivé | arrivées
+Ma tante est ___ à Paris. | née | né | nées
+Mes sœurs sont ___ au parc. | allées | allé | allés
+-- seul
+Le train est ___ à l’heure. | arrivé | arrivée | arrivés
+Les feuilles sont ___ . | tombées | tombé | tombés
+Inès est ___ en retard. | venue | venu | venues
+Mes amis sont ___ au cinéma. | allés | allé | allées
+La neige est ___ cette nuit. | tombée | tombé | tombées
+Les enfants sont ___ de l’école. | sortis | sorti | sorties
+Mon oncle est ___ en Afrique. | allé | allée | allés
+Les hirondelles sont ___ . | revenues | revenu | revenus
+Samir est ___ dans sa chambre. | monté | montée | montés
+Ma grand-mère est ___ nous voir. | venue | venu | venues
+Les canards sont ___ sur l’étang. | restés | resté | restées
+Ma mère est ___ à la banque. | passée | passé | passées
+Les voitures sont ___ au parking. | restées | resté | restés
+Le chat est ___ par la fenêtre. | entré | entrée | entrés
+Les fleurs sont ___ au printemps. | apparues | apparu | apparus
+La princesse est ___ dans la tour. | montée | monté | montées
+Mes parents sont ___ tard. | rentrés | rentré | rentrées
+Ma cousine est ___ de vacances. | revenue | revenu | revenues
+Les élèves sont ___ dans la classe. | entrés | entré | entrées
+La lettre est ___ ce matin. | arrivée | arrivé | arrivées
+-- corrige
+Mon frère est ___ à la maison. | resté | restée | restés
+Mes amies sont ___ à la fête. | venues | venu | venus
+Nina est ___ dans l’escalier. | tombée | tombé | tombées
+Les joueurs sont ___ sur le terrain. | entrés | entré | entrées
+La fusée est ___ dans l’espace. | montée | monté | montées
+Mes grands-parents sont ___ en Italie. | allés | allé | allées
+== Comme un adjectif | ch | fill=v | hint=Le participe s’accorde comme un adjectif.
+-- aide
+La fenêtre est ___ . | ouverte | ouvert | ouvertes
+Les volets sont ___ . | fermés | fermé | fermées
+La tarte est ___ . | brûlée | brûlé | brûlées
+Les tables sont ___ . | rangées | rangé | rangés
+Le vase est ___ . | cassé | cassée | cassés
+Les lettres sont ___ . | écrites | écrit | écrite
+-- seul
+La porte du garage est ___ . | peinte | peint | peintes
+Les chaussures sont ___ . | mouillées | mouillé | mouillés
+Le gâteau est ___ . | cuit | cuite | cuits
+Les assiettes sont ___ . | lavées | lavé | lavés
+La lumière est ___ . | éteinte | éteint | éteintes
+Les bonbons sont ___ . | partagés | partagé | partagées
+Ma robe est ___ . | déchirée | déchiré | déchirés
+Les routes sont ___ . | fermées | fermé | fermés
+Le pain est ___ . | coupé | coupée | coupés
+Les pommes sont ___ . | ramassées | ramassé | ramassés
+La télévision est ___ . | allumée | allumé | allumés
+Les cadeaux sont ___ . | emballés | emballé | emballées
+La lettre est ___ . | signée | signé | signés
+Les devoirs sont ___ . | finis | fini | finies
+Ma chambre est ___ . | rangée | rangé | rangées
+Les rideaux sont ___ . | tirés | tiré | tirées
+La soupe est ___ . | servie | servi | servies
+Les vitres sont ___ . | nettoyées | nettoyé | nettoyés
+Le chien est ___ . | fatigué | fatiguée | fatigués
+Les fleurs du vase sont ___ . | coupées | coupé | coupés
+-- corrige
+La maison est ___ . | décorée | décoré | décorés
+Les cahiers sont ___ . | rangés | rangé | rangées
+La glace est ___ . | fondue | fondu | fondues
+Les biscuits sont ___ . | mangés | mangé | mangées
+La route est ___ . | bloquée | bloqué | bloqués
+Les portes sont ___ . | ouvertes | ouvert | ouverte
+== Avec avoir, c’est différent | ch | fill=v | hint=Avec avoir, le participe passé ne s’accorde pas avec le sujet.
+-- aide
+Nina a ___ une lettre. | écrit | écrite | écrits
+Mes cousines ont ___ un château de sable. | construit | construites | construits
+Nous avons ___ le bus. | attendu | attendus | attendues
+Les enfants ont ___ un bonhomme de neige. | fait | faits | faites
+Ma mère a ___ la vaisselle. | lavé | lavée | lavés
+Mes sœurs ont ___ une chanson. | appris | apprises | apprise
+-- seul
+Hugo a ___ son vélo. | réparé | réparée | réparés
+Les élèves ont ___ un exposé. | présenté | présentés | présentées
+Ma tante a ___ un gâteau. | cuisiné | cuisinée | cuisinés
+Mes amies ont ___ un film. | vu | vues | vus
+Nous avons ___ la course. | gagné | gagnés | gagnées
+Inès a ___ ses devoirs. | terminé | terminée | terminés
+Les pompiers ont ___ le feu. | éteint | éteints | éteinte
+Ma grand-mère a ___ une écharpe. | tricoté | tricotée | tricotés
+Les oiseaux ont ___ leur nid. | construit | construits | construite
+Elle a ___ une poupée. | reçu | reçue | reçus
+Les touristes ont ___ le château. | visité | visités | visitées
+Ma sœur a ___ un dessin. | colorié | coloriée | coloriés
+Les chats ont ___ leur lait. | bu | bus | bue
+Les vendeuses ont ___ des fleurs. | vendu | vendues | vendue
+La maîtresse a ___ une histoire. | lu | lue | lus
+Mes cousins ont ___ des crêpes. | préparé | préparés | préparées
+Ma mère est ___ tôt. | hint=Ici, c’est « être » : j’accorde avec « ma mère », féminin. | sortie | sorti | sortis
+Mes amies sont ___ . | hint=Ici, c’est « être » : j’accorde avec « mes amies », féminin pluriel. | venues | venu | venus
+Nina a ___ une pomme. | croqué | croquée | croqués
+Les enfants ont ___ au ballon. | joué | joués | jouées
+-- corrige
+Ma cousine a ___ une carte. | envoyé | envoyée | envoyés
+Les joueuses ont ___ le match. | gagné | gagnées | gagnés
+Nous avons ___ la table. | mis | mise | mises
+Mes parents ont ___ une voiture. | acheté | achetés | achetée
+Ma sœur est ___ à l’école. | hint=Ici, c’est « être » : j’accorde avec « ma sœur », féminin. | allée | allé | allés
+Les élèves ont ___ leur cahier. | ouvert | ouverts | ouverte
+== Toute la chaîne | ch | ask=Complète avec la bonne forme. | hint=Je trouve le nom noyau du sujet, puis je vérifie chaque mot. | fill=hl
+-- aide
+Les jeunes chevaux sont ___ . | fatigués | fatigué | fatiguées
+Ma ___ cousine est venue. | gentille | gentil | gentilles
+Les belles roses ___ fanées. | sont | est | es
+La vieille dame est ___ . | assise | assis | assises
+Les grands arbres sont ___ . | tombés | tombé | tombées
+Mes nouvelles voisines ___ venues hier. | sont | est | es
+-- seul
+Les longues journées sont ___ . | passées | passé | passés
+La jolie poupée est ___ . | cassée | cassé | cassées
+Les souris ___ sont parties. | grises | grise | gris
+Mon vieil oncle est ___ . | revenu | revenue | revenus
+Les tartes chaudes sont ___ . | servies | servi | servie
+La porte rouge ___ fermée. | est | sont | es
+Les ___ chiens sont rentrés. | gros | grosse | grosses
+Ma meilleure amie est ___ . | venue | venu | venues
+Les vieux livres ___ rangés. | sont | est | es
+La grande tour est ___ . | tombée | tombé | tombés
+Les ___ princesses sont sorties. | belles | belle | beaux
+Mes deux cousins sont ___ . | partis | parti | parties
+La ___ lune est apparue. | pleine | plein | pleines
+Les feuilles mortes sont ___ . | tombées | tombé | tombés
+Le jeune garçon est ___ . | monté | montée | montés
+Les sœurs ___ sont venues. | jumelles | jumelle | jumeaux
+Ma tante préférée ___ revenue. | est | sont | es
+Les nouveaux élèves sont ___ . | entrés | entré | entrées
+La neige fraîche est ___ . | tombée | tombé | tombées
+Les ___ fenêtres sont ouvertes. | grandes | grande | grands
+-- corrige
+Les jolies fleurs sont ___ . | fill=v | fanées | fané | fanés
+La vieille horloge est ___ . | fill=v | arrêtée | arrêté | arrêtés
+Les gros nuages ___ partis. | fill=v | sont | est | es
+Ma ___ voisine est sortie. | fill=pr | gentille | gentil | gentilles
+Les jeunes joueurs sont ___ . | fill=v | rentrés | rentré | rentrées
+La grande sœur de Nina est ___ . | fill=v | venue | venu | venues
+== Je change le sujet | ch | fill=v | hint=Si le sujet change, toute la chaîne change.
+-- aide
+Le garçon est sorti. → Les garçons ___ sortis. | sont | est | es
+La fille est assise. → Les filles sont ___ . | assises | assise | assis
+Le chien est perdu. → La chienne est ___ . | perdue | perdu | perdues
+Mon ami est venu. → Mes amis sont ___ . | venus | venu | venues
+La voiture est garée. → Les voitures ___ garées. | sont | est | es
+L’oiseau est tombé. → Les oiseaux sont ___ . | tombés | tombé | tombées
+-- seul
+Le lion est endormi. → La lionne est ___ . | endormie | endormi | endormies
+Ma sœur est partie. → Mes sœurs sont ___ . | parties | partie | partis
+Le cheval est fatigué. → Les chevaux sont ___ . | fatigués | fatigué | fatiguées
+La porte est fermée. → Les portes ___ fermées. | sont | est | es
+Le voisin est arrivé. → La voisine est ___ . | arrivée | arrivé | arrivées
+Mon cousin est revenu. → Mes cousines sont ___ . | revenues | revenu | revenus
+La lettre est arrivée. → Les lettres sont ___ . | arrivées | arrivée | arrivés
+Le garçon est grand. → La fille est ___ . | grande | grand | grandes
+Le chanteur est venu. → La chanteuse est ___ . | venue | venu | venues
+La fleur est fanée. → Les fleurs ___ fanées. | sont | est | es
+Le loup est caché. → Les loups sont ___ . | cachés | caché | cachées
+La tasse est cassée. → Les tasses sont ___ . | cassées | cassée | cassés
+Mon oncle est parti. → Ma tante est ___ . | partie | parti | parties
+Le bateau est arrivé. → Les bateaux sont ___ . | arrivés | arrivé | arrivées
+La maison est vendue. → Les maisons sont ___ . | vendues | vendue | vendus
+Le roi est assis. → La reine est ___ . | assise | assis | assises
+L’élève est sorti. → Les élèves ___ sortis. | sont | est | es
+La pomme est tombée. → Les pommes sont ___ . | tombées | tombée | tombés
+Le joueur est blessé. → La joueuse est ___ . | blessée | blessé | blessées
+Le magasin est ouvert. → Les magasins sont ___ . | ouverts | ouvert | ouvertes
+-- corrige
+Le canard est caché. → La cane est ___ . | cachée | caché | cachées
+La fenêtre est ouverte. → Les fenêtres sont ___ . | ouvertes | ouverte | ouverts
+Le directeur est arrivé. → La directrice est ___ . | arrivée | arrivé | arrivées
+Mon frère est tombé. → Mes frères ___ tombés. | sont | est | es
+La chèvre est perdue. → Les chèvres sont ___ . | perdues | perdue | perdus
+Le prince est parti. → La princesse est ___ . | partie | parti | parties
+== Je vérifie une phrase | ch | ask=Je corrige : je complète avec le bon accord. | hint=Je trouve le nom noyau, puis je vérifie chaque mot. | fill=hl
+-- aide
+Les jeunes chiens sont ___ . | sortis | sorti
+La belle robe est ___ . | déchirée | déchiré
+Mes cousines sont ___ . | venues | venue
+Les ___ arbres sont tombés. | grands | grand
+Le gâteau au chocolat est ___ . | cuit | cuite
+Les tasses bleues ___ cassées. | sont | est
+-- seul
+Les petits oiseaux sont ___ . | revenus | revenu
+La porte d’entrée est ___ . | ouverte | ouvert
+Mes amies sont ___ à la fête. | allées | allée
+Les ___ tartes sont servies. | bonnes | bonne
+La neige est ___ toute la nuit. | tombée | tombé
+Les enfants sages sont ___ . | récompensés | récompensé
+Ma tante ___ venue. | est | sont
+Les ___ voitures sont garées. | nouvelles | nouvelle
+Les fleurs du jardin sont ___ . | fanées | fané
+Le vieux pont est ___ . | réparé | réparée
+Les lettres ___ arrivées. | sont | est
+Ma petite sœur est ___ . | née | né
+Les volets verts sont ___ . | repeints | repeint
+La lune est ___ . | apparue | apparu
+Les ___ élèves sont rentrés. | jeunes | jeune
+Mon grand frère est ___ . | parti | partie
+Les chaussures neuves sont ___ . | mouillées | mouillé
+La grande cabane est ___ . | construite | construit
+Les feuilles mortes ___ tombées. | sont | est
+Mes deux chattes sont ___ . | perdues | perdue
+-- corrige
+Les jolies poupées sont ___ . | fill=v | rangées | rangé
+La grosse valise est ___ . | fill=v | prête | prêt
+Mes cousins sont ___ . | fill=v | arrivés | arrivé
+Les grandes tours ___ illuminées. | fill=v | sont | est
+La soupe chaude est ___ . | fill=v | servie | servi
+Les bonbons sucrés sont ___ . | fill=v | mangés | mangé
+== Je me corrige | ch | ask=Je corrige : je complète avec le bon accord. | hint=Je trouve le nom noyau, puis je vérifie chaque mot. | fill=hl
+-- aide
+Les enfants ___ dans le jardin. | courent | court | cours
+Ma tante est ___ . | sortie | sorti | sortis
+Les chaussettes ___ sèchent. | blanches | blanche
+Mes amis ___ en vacances. | sont | est
+Les oiseaux ___ dans les arbres. | chantent | chante
+La fille de ma voisine est ___ . | revenue | revenu
+-- seul
+Les chats ___ sur le canapé. | dorment | dort
+Mon frère et moi ___ du vélo. | faisons | font
+Les fleurs ___ bon. | sentent | sent
+Ma sœur est ___ en retard. | arrivée | arrivé
+Les ___ montagnes sont belles. | hautes | haute
+Le chien des voisins ___ . | aboie | aboient
+Mes parents sont ___ au marché. | allés | allé
+Les nuages ___ le soleil. | cachent | cache
+La tarte est ___ . | brûlée | brûlé
+Les ___ souris courent. | petites | petite
+Nous ___ des crêpes. | mangeons | mangent
+Les filles sont ___ . | fatiguées | fatigué
+Le train ___ à midi. | arrive | arrivent
+Mes cousins sont ___ hier. | venus | venu
+Les feuilles ___ en automne. | tombent | tombe
+La maîtresse est ___ . | absente | absent
+Tu ___ ton goûter. | manges | mange
+Les portes sont ___ . | ouvertes | ouvert
+Ma grand-mère ___ une écharpe. | tricote | tricotent
+Les voitures ___ roulent vite. | rapides | rapide
+-- corrige
+Les garçons ___ dans la piscine. | fill=v | nagent | nage
+Ma cousine est ___ . | fill=v | venue | venu
+Les pommes ___ sont mûres. | fill=pr | rouges | rouge
+Mes sœurs ___ au cinéma. | fill=v | vont | va
+La lettre est ___ . | fill=v | arrivée | arrivé
+Les enfants ___ contents. | fill=v | sont | est

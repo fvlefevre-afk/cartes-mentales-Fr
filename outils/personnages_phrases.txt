@@ -520,3 +520,136 @@ G4 | Nous rentrons ensuite. | Nous:p rentrons:v ensuite:adv
 G4 | Elle travaille beaucoup. | Elle:p travaille:v beaucoup:adv
 G4 | Les oiseaux chantent là-bas. | Les:d oiseaux:n chantent:v là-bas:adv
 G4 | Mes cousins viennent aussi. | Mes:d cousins:n viennent:v aussi:adv
+# G7 (CM1) : réserves de phrases (outils/banques-ecrans/G7.txt), « Avec aide » et « Je corrige »
+G7 | une petite voiture | une:d petite:a voiture:n
+G7 | des chiens gentils | des:d chiens:n gentils:a
+G7 | une robe verte | une:d robe:n verte:a
+G7 | des hauts arbres | des:d hauts:a arbres:n
+G7 | un gros livre | un:d gros:a livre:n
+G7 | une soupe chaude | une:d soupe:n chaude:a
+G7 | des chaussures neuves | des:d chaussures:n neuves:a
+G7 | une belle princesse | une:d belle:a princesse:n
+G7 | des jours heureux | des:d jours:n heureux:a
+G7 | une eau fraîche | une:d eau:n fraîche:a
+G7 | des grandes girafes | des:d grandes:a girafes:n
+G7 | un lion affamé | un:d lion:n affamé:a
+G7 | une petite tasse bleue | une:d petite:a tasse:n bleue:a
+G7 | des pulls chauds et doux | des:d pulls:n chauds:a doux:a
+G7 | une fille drôle et gentille | une:d fille:n drôle:a gentille:a
+G7 | des longues routes étroites | des:d longues:a routes:n étroites:a
+G7 | un gros chien noir | un:d gros:a chien:n noir:a
+G7 | des pommes juteuses et sucrées | des:d pommes:n juteuses:a sucrées:a
+G7 | une longue veste chaude | une:d longue:a veste:n chaude:a
+G7 | des lapins roux et doux | des:d lapins:n roux:a doux:a
+G7 | une petite étoile brillante | une:d petite:a étoile:n brillante:a
+G7 | des larges rivières profondes | des:d larges:a rivières:n profondes:a
+G7 | une chanson douce et lente | une:d chanson:n douce:a lente:a
+G7 | des jeunes garçons blonds | des:d jeunes:a garçons:n blonds:a
+G7 | Les élèves de la classe préparent un spectacle. | Les:d élèves:n la:d classe:n préparent:v un:d spectacle:n
+G7 | Le chat de mes cousins dort beaucoup. | Le:d chat:n mes:d cousins:n dort:v
+G7 | Les branches du vieux chêne craquent . | Les:d branches:n du:d vieux:a chêne:n craquent:v
+G7 | La maîtresse de mon frère organise une sortie. | La:d maîtresse:n mon:d frère:n organise:v une:d sortie:n
+G7 | Mes grands-parents vivent à la campagne. | Mes:d grands-parents:n vivent:v la:d campagne:n
+G7 | Les joueurs de mon équipe gagnent le match. | Les:d joueurs:n mon:d équipe:n gagnent:v le:d match:n
+G7 | Le cri des mouettes réveille les touristes. | Le:d cri:n des:d mouettes:n réveille:v les:d touristes:n
+G7 | Les arbres de la forêt sont très hauts. | Les:d arbres:n la:d forêt:n sont:v hauts:a
+G7 | La cloche de l’église sonne à midi. | La:d cloche:n l’:d église:n sonne:v midi:n
+G7 | Les vélos de mes amis sont neufs. | Les:d vélos:n mes:d amis:n sont:v neufs:a
+G7 | Le chef des pompiers appelle ses hommes. | Le:d chef:n des:d pompiers:n appelle:v ses:d hommes:n
+G7 | Les nuages du ciel avancent vite. | Les:d nuages:n du:d ciel:n avancent:v
+G7 | Le cheval et l’âne broutent dans le pré. | Le:d cheval:n l’:d âne:n broutent:v le:d pré:n
+G7 | Mon frère et moi allons au cinéma. | Mon:d frère:n allons:v au:d cinéma:n
+G7 | Nina et Hugo sont fatigués. | Nina:n Hugo:n sont:v fatigués:a
+G7 | Toi et ton ami êtes en avance. | ton:d ami:n êtes:v avance:n
+G7 | La pluie et le vent frappent les fenêtres. | La:d pluie:n le:d vent:n frappent:v les:d fenêtres:n
+G7 | Papa et moi faisons un gâteau. | Papa:n faisons:v un:d gâteau:n
+G7 | Le facteur et le boulanger sont voisins. | Le:d facteur:n le:d boulanger:n sont:v voisins:n
+G7 | Ma mère et moi préparons des crêpes. | Ma:d mère:n préparons:v des:d crêpes:n
+G7 | Toi et Inès êtes grandes. | Inès:n êtes:v grandes:a
+G7 | Les vaches et les chevaux dorment dans le pré. | Les:d vaches:n les:d chevaux:n dorment:v le:d pré:n
+G7 | Samir et moi finissons un puzzle. | Samir:n finissons:v un:d puzzle:n
+G7 | Le singe et le perroquet sont bruyants. | Le:d singe:n le:d perroquet:n sont:v bruyants:a
+G7 | Nina est allée à la piscine. | Nina:n est:v allée:v la:d piscine:n
+G7 | Mes cousins sont revenus hier. | Mes:d cousins:n sont:v revenus:v
+G7 | Hugo est tombé de son vélo. | Hugo:n est:v tombé:v son:d vélo:n
+G7 | Les touristes sont arrivés en car. | Les:d touristes:n sont:v arrivés:v
+G7 | Ma tante est née à Paris. | Ma:d tante:n est:v née:v Paris:np
+G7 | Mes sœurs sont allées au parc. | Mes:d sœurs:n sont:v allées:v au:d parc:n
+G7 | Mon frère est resté à la maison. | Mon:d frère:n est:v resté:v la:d maison:n
+G7 | Mes amies sont venues à la fête. | Mes:d amies:n sont:v venues:v la:d fête:n
+G7 | Nina est tombée dans l’escalier. | Nina:n est:v tombée:v l’:d escalier:n
+G7 | Les joueurs sont entrés sur le terrain. | Les:d joueurs:n sont:v entrés:v le:d terrain:n
+G7 | La fusée est montée dans l’espace. | La:d fusée:n est:v montée:v l’:d espace:n
+G7 | Mes grands-parents sont allés en Italie. | Mes:d grands-parents:n sont:v allés:v Italie:np
+G7 | La fenêtre est ouverte . | La:d fenêtre:n est:v ouverte:v
+G7 | Les volets sont fermés . | Les:d volets:n sont:v fermés:v
+G7 | La tarte est brûlée . | La:d tarte:n est:v brûlée:v
+G7 | Les tables sont rangées . | Les:d tables:n sont:v rangées:v
+G7 | Le vase est cassé . | Le:d vase:n est:v cassé:v
+G7 | Les lettres sont écrites . | Les:d lettres:n sont:v écrites:v
+G7 | La maison est décorée . | La:d maison:n est:v décorée:v
+G7 | Les cahiers sont rangés . | Les:d cahiers:n sont:v rangés:v
+G7 | La glace est fondue . | La:d glace:n est:v fondue:v
+G7 | Les biscuits sont mangés . | Les:d biscuits:n sont:v mangés:v
+G7 | La route est bloquée . | La:d route:n est:v bloquée:v
+G7 | Les portes sont ouvertes . | Les:d portes:n sont:v ouvertes:v
+G7 | Nina a écrit une lettre. | Nina:n a:v écrit:v une:d lettre:n
+G7 | Mes cousines ont construit un château de sable. | Mes:d cousines:n ont:v construit:v un:d château:n sable:n
+G7 | Nous avons attendu le bus. | avons:v attendu:v le:d bus:n
+G7 | Les enfants ont fait un bonhomme de neige. | Les:d enfants:n ont:v fait:v un:d bonhomme:n neige:n
+G7 | Ma mère a lavé la vaisselle. | Ma:d mère:n a:v lavé:v la:d vaisselle:n
+G7 | Mes sœurs ont appris une chanson. | Mes:d sœurs:n ont:v appris:v une:d chanson:n
+G7 | Ma cousine a envoyé une carte. | Ma:d cousine:n a:v envoyé:v une:d carte:n
+G7 | Les joueuses ont gagné le match. | Les:d joueuses:n ont:v gagné:v le:d match:n
+G7 | Nous avons mis la table. | avons:v mis:v la:d table:n
+G7 | Mes parents ont acheté une voiture. | Mes:d parents:n ont:v acheté:v une:d voiture:n
+G7 | Ma sœur est allée à l’école. | Ma:d sœur:n est:v allée:v l’:d école:n
+G7 | Les élèves ont ouvert leur cahier. | Les:d élèves:n ont:v ouvert:v leur:d cahier:n
+G7 | Les jeunes chevaux sont fatigués . | Les:d jeunes:a chevaux:n sont:v fatigués:a
+G7 | Ma gentille cousine est venue. | Ma:d gentille:a cousine:n est:v venue:v
+G7 | Les belles roses sont fanées. | Les:d belles:a roses:n sont:v fanées:v
+G7 | La vieille dame est assise . | La:d vieille:a dame:n est:v assise:v
+G7 | Les grands arbres sont tombés . | Les:d grands:a arbres:n sont:v tombés:v
+G7 | Mes nouvelles voisines sont venues hier. | Mes:d nouvelles:a voisines:n sont:v venues:v
+G7 | Les jolies fleurs sont fanées . | Les:d jolies:a fleurs:n sont:v fanées:v
+G7 | La vieille horloge est arrêtée . | La:d vieille:a horloge:n est:v arrêtée:v
+G7 | Les gros nuages sont partis. | Les:d gros:a nuages:n sont:v partis:v
+G7 | Ma gentille voisine est sortie. | Ma:d gentille:a voisine:n est:v sortie:v
+G7 | Les jeunes joueurs sont rentrés . | Les:d jeunes:a joueurs:n sont:v rentrés:v
+G7 | La grande sœur de Nina est venue . | La:d grande:a sœur:n Nina:n est:v venue:v
+G7 | Le garçon est sorti. → Les garçons sont sortis. | Le:d garçon:n est:v sorti:v Les:d garçons:n sont:v sortis:v
+G7 | La fille est assise. → Les filles sont assises . | La:d fille:n est:v assise:v Les:d filles:n sont:v assises:v
+G7 | Le chien est perdu. → La chienne est perdue . | Le:d chien:n est:v perdu:v La:d chienne:n est:v perdue:v
+G7 | Mon ami est venu. → Mes amis sont venus . | Mon:d ami:n est:v venu:v Mes:d amis:n sont:v venus:v
+G7 | La voiture est garée. → Les voitures sont garées. | La:d voiture:n est:v garée:v Les:d voitures:n sont:v garées:v
+G7 | L’oiseau est tombé. → Les oiseaux sont tombés . | L’:d oiseau:n est:v tombé:v Les:d oiseaux:n sont:v tombés:v
+G7 | Le canard est caché. → La cane est cachée . | Le:d canard:n est:v caché:v La:d cane:n est:v cachée:v
+G7 | La fenêtre est ouverte. → Les fenêtres sont ouvertes . | La:d fenêtre:n est:v ouverte:v Les:d fenêtres:n sont:v ouvertes:v
+G7 | Le directeur est arrivé. → La directrice est arrivée . | Le:d directeur:n est:v arrivé:v La:d directrice:n est:v arrivée:v
+G7 | Mon frère est tombé. → Mes frères sont tombés. | Mon:d frère:n est:v tombé:v Mes:d frères:n sont:v tombés:v
+G7 | La chèvre est perdue. → Les chèvres sont perdues . | La:d chèvre:n est:v perdue:v Les:d chèvres:n sont:v perdues:v
+G7 | Le prince est parti. → La princesse est partie . | Le:d prince:n est:v parti:v La:d princesse:n est:v partie:v
+G7 | Les jeunes chiens sont sortis . | Les:d jeunes:a chiens:n sont:v sortis:v
+G7 | La belle robe est déchirée . | La:d belle:a robe:n est:v déchirée:v
+G7 | Mes cousines sont venues . | Mes:d cousines:n sont:v venues:v
+G7 | Les grands arbres sont tombés. | Les:d grands:a arbres:n sont:v tombés:v
+G7 | Le gâteau au chocolat est cuit . | Le:d gâteau:n au:d chocolat:n est:v cuit:v
+G7 | Les tasses bleues sont cassées. | Les:d tasses:n bleues:a sont:v cassées:v
+G7 | Les jolies poupées sont rangées . | Les:d jolies:a poupées:n sont:v rangées:v
+G7 | La grosse valise est prête . | La:d grosse:a valise:n est:v prête:a
+G7 | Mes cousins sont arrivés . | Mes:d cousins:n sont:v arrivés:v
+G7 | Les grandes tours sont illuminées. | Les:d grandes:a tours:n sont:v illuminées:v
+G7 | La soupe chaude est servie . | La:d soupe:n chaude:a est:v servie:v
+G7 | Les bonbons sucrés sont mangés . | Les:d bonbons:n sucrés:a sont:v mangés:v
+G7 | Les enfants courent dans le jardin. | Les:d enfants:n courent:v le:d jardin:n
+G7 | Ma tante est sortie . | Ma:d tante:n est:v sortie:v
+G7 | Les chaussettes blanches sèchent. | Les:d chaussettes:n blanches:a sèchent:v
+G7 | Mes amis sont en vacances. | Mes:d amis:n sont:v vacances:n
+G7 | Les oiseaux chantent dans les arbres. | Les:d oiseaux:n chantent:v les:d arbres:n
+G7 | La fille de ma voisine est revenue . | La:d fille:n ma:d voisine:n est:v revenue:v
+G7 | Les garçons nagent dans la piscine. | Les:d garçons:n nagent:v la:d piscine:n
+G7 | Ma cousine est venue . | Ma:d cousine:n est:v venue:v
+G7 | Les pommes rouges sont mûres. | Les:d pommes:n rouges:a sont:v mûres:a
+G7 | Mes sœurs vont au cinéma. | Mes:d sœurs:n vont:v au:d cinéma:n
+G7 | La lettre est arrivée . | La:d lettre:n est:v arrivée:v
+G7 | Les enfants sont contents. | Les:d enfants:n sont:v contents:a
