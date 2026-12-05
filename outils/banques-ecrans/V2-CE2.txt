@@ -1,0 +1,144 @@
+== Les autres mots m’aident | ch | hint=Je lis toute la phrase : les autres mots m’aident.
+-- aide
+Après la course, Hugo était épuisé : il s’est couché tout de suite. | ask=« épuisé » veut dire… | hint=Il se couche tout de suite après la course. | très fatigué | très content | très pressé
+Le chiot s’est blotti contre moi pour avoir chaud. | ask=« blotti » veut dire… | hint=Il veut avoir chaud contre moi. | serré tout contre | éloigné | caché sous le lit
+Il faisait si sombre dans la cave qu’on ne voyait rien. | ask=Quel mot m’aide à comprendre « sombre » ? | hint=Qu’est-ce qu’on ne fait pas dans la cave ? | voyait | cave | faisait
+La tempête a déraciné le vieil arbre : il est couché sur la route. | ask=« déraciné » veut dire… | hint=L’arbre est couché sur la route. | arraché avec ses racines | coupé en morceaux | peint en vert
+Léo grelotte : il a oublié son manteau et il fait très froid. | ask=« grelotte » veut dire… | hint=Il a froid sans manteau. | tremble de froid | court vite | rit fort
+La glace a fondu au soleil : il ne reste qu’une flaque. | ask=Quel mot m’aide à comprendre « fondu » ? | hint=Que reste-t-il de la glace ? | flaque | glace | reste
+-- seul
+Le gâteau est délicieux : tout le monde en reprend. | ask=« délicieux » veut dire… | très bon | très dur | très petit
+Le chemin est étroit : on ne peut pas y passer à deux. | ask=« étroit » veut dire… | pas large | très long | plein de boue
+La salle était bondée : il n’y avait plus une place libre. | ask=« bondée » veut dire… | pleine de monde | toute vide | très propre
+Le lion rugit si fort que tous les animaux ont peur. | ask=« rugit » veut dire… | pousse un cri puissant | dort | mange
+Ma sœur est furieuse : quelqu’un a déchiré son dessin. | ask=« furieuse » veut dire… | très en colère | très fatiguée | très calme
+L’eau du lac est limpide : on voit les poissons au fond. | ask=« limpide » veut dire… | très claire | très froide | très sale
+Le vase est fragile : il peut se briser si on le cogne. | ask=Quel mot m’aide à comprendre « fragile » ? | briser | vase | cogne
+Le gardien a verrouillé la porte : personne ne peut entrer. | ask=« verrouillé » veut dire… | fermé à clé | peint | ouvert en grand
+Le bébé sanglote : il a perdu sa tétine et ses larmes coulent. | ask=Quel mot m’aide à comprendre « sanglote » ? | larmes | bébé | tétine
+Ce village est désert : on ne croise personne dans les rues. | ask=« désert » veut dire… | vide d’habitants | très chaud | plein de sable
+Le prince était si orgueilleux qu’il se croyait meilleur que tous. | ask=« orgueilleux » veut dire… | qui se croit supérieur | très timide | très pauvre
+Après la pluie, le sol est détrempé : nos bottes s’enfoncent. | ask=« détrempé » veut dire… | plein d’eau | très sec | tout plat
+La sorcière ricane en préparant un mauvais tour. | ask=« ricane » veut dire… | rit méchamment | pleure | chante
+Le chevalier brandit son épée au-dessus de sa tête. | ask=« brandit » veut dire… | lève en l’agitant | pose par terre | cache
+Le renard est rusé : il trouve toujours un moyen de tromper les autres. | ask=Quel mot m’aide à comprendre « rusé » ? | tromper | renard | moyen
+Les enfants chuchotent pour ne pas réveiller le bébé. | ask=« chuchotent » veut dire… | parlent tout bas | crient | chantent
+La soupe est brûlante : attends avant d’y goûter. | ask=« brûlante » veut dire… | très chaude | très salée | très épaisse
+Le randonneur gravit la montagne jusqu’au sommet. | ask=« gravit » veut dire… | monte | descend | contourne
+Le tigre bondit sur sa proie d’un seul saut. | ask=Quel mot m’aide à comprendre « bondit » ? | saut | tigre | proie
+Notre voisin est très aimable : il nous dit toujours bonjour en souriant. | ask=« aimable » veut dire… | gentil | grognon | bavard
+-- corrige
+Le cartable est lourd : Zoé a du mal à le porter. | ask=« lourd » veut dire… | qui pèse beaucoup | tout neuf | très coloré
+Le clown est hilarant : toute la salle éclate de rire. | ask=« hilarant » veut dire… | très drôle | très triste | très grand
+La rivière est en crue : l’eau monte et déborde sur les champs. | ask=« en crue » veut dire… | avec beaucoup trop d’eau | gelée | à sec
+Le garçon est intrépide : il n’a peur de rien. | ask=Quel mot m’aide à comprendre « intrépide » ? | peur | garçon | rien
+Les feuilles mortes tourbillonnent dans le vent. | ask=« tourbillonnent » veut dire… | tournent en l’air | tombent sans bouger | brûlent
+Le magicien a escamoté la carte : elle a disparu ! | ask=« escamoté » veut dire… | fait disparaître | déchiré | montré
+== Un mot caché dans le mot | ch | hint=Je cherche un mot que je connais, caché dans le mot.
+-- aide
+fleuriste | ask=Quel mot connu est caché dedans ? | hint=On le cueille dans le jardin. | fleur | fleu | riste
+poissonnier | ask=Quel mot connu est caché dedans ? | hint=Il vit dans l’eau. | poisson | pois | nier
+jardinage | ask=Quel mot connu est caché dedans ? | hint=On y fait pousser des légumes. | jardin | jar | nage
+lavable | ask=Que veut dire ce mot ? | hint=Le mot caché : laver. | qu’on peut laver | qui est sale | qui lave
+démonter | ask=Que veut dire ce mot ? | hint=Le mot caché : monter. | défaire ce qui était monté | monter très haut | monter encore
+nageur | ask=Que veut dire ce mot ? | hint=Le mot caché : nager. | une personne qui nage | un endroit pour nager | un poisson
+-- seul
+pianiste | ask=Quel mot connu est caché dedans ? | piano | pian | niste
+fermier | ask=Quel mot connu est caché dedans ? | ferme | fer | mier
+glacier | ask=Quel mot connu est caché dedans ? | glace | las | cier
+laitier | ask=Quel mot connu est caché dedans ? | lait | tier | lai
+boulangerie | ask=Quel mot connu est caché dedans ? | boulanger | boule | rie
+illisible | ask=Quel mot connu est caché dedans ? | lire | lisse | île
+nuageux | ask=Quel mot connu est caché dedans ? | nuage | nu | geux
+repeindre | ask=Que veut dire ce mot ? | peindre encore une fois | ne pas peindre | peindre en rouge
+imperméable | ask=Que veut dire ce mot ? | qui ne laisse pas passer l’eau | qui laisse passer l’eau | qui sèche vite
+dessinateur | ask=Que veut dire ce mot ? | une personne qui dessine | un dessin | un crayon
+maisonnette | ask=Que veut dire ce mot ? | une petite maison | une grande maison | un maçon
+bricoleur | ask=Que veut dire ce mot ? | une personne qui bricole | un outil | un magasin
+pliable | ask=Que veut dire ce mot ? | qu’on peut plier | qui est plié | qui plie
+débrancher | ask=Que veut dire ce mot ? | enlever la prise | brancher encore | casser le fil
+gentiment | ask=Que veut dire ce mot ? | de manière gentille | pas gentil | une personne gentille
+feuillage | ask=Quel mot connu est caché dedans ? | feuille | feu | âge
+chaton | ask=Que veut dire ce mot ? | un petit chat | un grand chat | un chapeau
+invisible | ask=Que veut dire ce mot ? | qu’on ne peut pas voir | qu’on voit bien | qui regarde
+rouler | ask=Quel mot connu est caché dedans ? | roue | rouge | rôle
+coiffeuse | ask=Que veut dire ce mot ? | une personne qui coiffe | une coiffure | un peigne
+-- corrige
+grandir | ask=Quel mot connu est caché dedans ? | grand | rang | dire
+arrosoir | ask=Que veut dire ce mot ? | un objet pour arroser | une personne qui arrose | de l’eau
+mangeable | ask=Que veut dire ce mot ? | qu’on peut manger | qu’on a mangé | qui mange beaucoup
+réchauffer | ask=Que veut dire ce mot ? | chauffer à nouveau | refroidir | brûler
+bijoutier | ask=Que veut dire ce mot ? | une personne qui vend des bijoux | un bijou | une boîte à bijoux
+dénouer | ask=Que veut dire ce mot ? | défaire un nœud | faire un nœud | serrer un nœud
+== Quand la phrase ne suffit pas | ch | hint=Si la phrase n’explique pas le mot, je cherche ailleurs.
+-- aide
+Tom a vu un okapi au zoo. | ask=Cette phrase suffit-elle pour savoir ce qu’est un okapi ? | hint=Je sais seulement qu’il était au zoo. | non : je lis la suite ou je demande | oui : la phrase l’explique
+La cabane est minuscule : on peut à peine y entrer à deux. | ask=Cette phrase suffit-elle pour comprendre « minuscule » ? | hint=On peut à peine y entrer : elle est très petite. | oui : la phrase l’explique | non : je lis la suite ou je demande
+Papa a acheté une mandoline. | ask=Cette phrase suffit-elle pour savoir ce qu’est une mandoline ? | hint=Je sais seulement qu’il l’a achetée. | non : je lis la suite ou je demande | oui : la phrase l’explique
+Le lac est gelé : on peut marcher dessus sans tomber dans l’eau. | ask=Cette phrase suffit-elle pour comprendre « gelé » ? | hint=On marche dessus : l’eau est devenue de la glace. | oui : la phrase l’explique | non : je lis la suite ou je demande
+Zoé range sa boussole. | ask=Cette phrase suffit-elle pour savoir ce qu’est une boussole ? | hint=Je sais seulement qu’elle la range. | non : je lis la suite ou je demande | oui : la phrase l’explique
+Le marchand est très riche : il a beaucoup d’argent et une grande maison. | ask=Cette phrase suffit-elle pour comprendre « riche » ? | hint=Il a beaucoup d’argent. | oui : la phrase l’explique | non : je lis la suite ou je demande
+-- seul
+Ma tante a un tatou. | ask=Cette phrase suffit-elle pour savoir ce qu’est un tatou ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+Le chemin est boueux : nos chaussures sont pleines de terre mouillée. | ask=Cette phrase suffit-elle pour comprendre « boueux » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Grand-père a réparé l’établi. | ask=Cette phrase suffit-elle pour savoir ce qu’est un établi ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+Le géant est immense : sa tête touche les nuages. | ask=Cette phrase suffit-elle pour comprendre « immense » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Nous avons mangé des litchis. | ask=Cette phrase suffit-elle pour savoir ce que sont des litchis ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+Le garçon est timide : il rougit dès qu’on lui parle. | ask=Cette phrase suffit-elle pour comprendre « timide » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Léa a perdu son harmonica. | ask=Cette phrase suffit-elle pour savoir ce qu’est un harmonica ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+La pièce est vide : il n’y a ni meuble ni personne. | ask=Cette phrase suffit-elle pour comprendre « vide » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Le capitaine regarde le sextant. | ask=Cette phrase suffit-elle pour savoir ce qu’est un sextant ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+Mon chien est fidèle : il ne me quitte jamais et me suit partout. | ask=Cette phrase suffit-elle pour comprendre « fidèle » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Nous avons vu un ibis. | ask=Cette phrase suffit-elle pour savoir ce qu’est un ibis ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+La route est glissante : les voitures dérapent sur le verglas. | ask=Cette phrase suffit-elle pour comprendre « glissante » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Le maçon utilise une truelle. | ask=Cette phrase suffit-elle pour savoir ce qu’est une truelle ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+Le bébé est affamé : il réclame à manger en pleurant. | ask=Cette phrase suffit-elle pour comprendre « affamé » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Le roi portait un pourpoint. | ask=Cette phrase suffit-elle pour savoir ce qu’est un pourpoint ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+La rue est bruyante : les klaxons et les cris ne s’arrêtent jamais. | ask=Cette phrase suffit-elle pour comprendre « bruyante » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Le pêcheur a pris une dorade. | ask=Cette phrase suffit-elle pour savoir ce qu’est une dorade ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+L’enfant est trempé : la pluie a mouillé tous ses habits. | ask=Cette phrase suffit-elle pour comprendre « trempé » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Sami a trouvé une ammonite. | ask=Cette phrase suffit-elle pour savoir ce qu’est une ammonite ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+Le ciel est menaçant : de gros nuages noirs annoncent l’orage. | ask=Cette phrase suffit-elle pour comprendre « menaçant » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+-- corrige
+Hugo a rangé le pied à coulisse. | ask=Cette phrase suffit-elle pour savoir ce qu’est un pied à coulisse ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+Le loup est affamé : il n’a rien mangé depuis trois jours. | ask=Cette phrase suffit-elle pour comprendre « affamé » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Nous avons goûté un kumquat. | ask=Cette phrase suffit-elle pour savoir ce qu’est un kumquat ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+La tortue est lente : elle met une heure à traverser le jardin. | ask=Cette phrase suffit-elle pour comprendre « lente » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+Le musicien accorde son luth. | ask=Cette phrase suffit-elle pour savoir ce qu’est un luth ? | non : je lis la suite ou je demande | oui : la phrase l’explique
+La rivière est profonde : on ne voit pas le fond, même en plongeant. | ask=Cette phrase suffit-elle pour comprendre « profonde » ? | oui : la phrase l’explique | non : je lis la suite ou je demande
+== Je vérifie dans le dictionnaire | ch
+-- aide
+— | ask=Range ces mots dans l’ordre alphabétique. | hint=a, b, c… : je regarde la première lettre. | arbre, maison, tortue | maison, arbre, tortue | tortue, maison, arbre
+— | ask=Range ces mots dans l’ordre alphabétique. | hint=d vient avant l, et l avant r. | dent, lapin, robe | robe, dent, lapin | lapin, robe, dent
+— | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. b-a, b-o : a vient avant o. | balle | bol | bus
+— | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. c-a vient avant c-h. | canard | cheval | citron
+— | ask=Dans le dictionnaire, « n. m. » veut dire… | hint=n. : nom ; m. : masculin. | nom masculin | nombre de mètres | nouveau mois
+Le chat se cache sous le lit. | ask=Quel est le bon sens du mot dans cette phrase ? | hint=Je cherche le sens qui va dans la phrase. | Le chat se met là où on ne le voit pas. | Le chat joue avec une cachette. | Le chat dort.
+-- seul
+— | ask=Range ces mots dans l’ordre alphabétique. | fusée, gomme, vélo | vélo, fusée, gomme | gomme, vélo, fusée
+— | ask=Range ces mots dans l’ordre alphabétique. | ananas, cerise, poire | poire, ananas, cerise | cerise, poire, ananas
+— | ask=Range ces mots dans l’ordre alphabétique. | école, jardin, neige | neige, école, jardin | jardin, neige, école
+— | ask=Range ces mots dans l’ordre alphabétique. | bonnet, mouton, sapin | sapin, bonnet, mouton | mouton, sapin, bonnet
+— | ask=Range ces mots dans l’ordre alphabétique. | girafe, hibou, zèbre | zèbre, girafe, hibou | hibou, zèbre, girafe
+— | ask=Range ces mots dans l’ordre alphabétique. | lune, nuage, soleil | soleil, lune, nuage | nuage, soleil, lune
+— | ask=Quel mot vient en premier dans le dictionnaire ? | lapin | lion | loup
+— | ask=Quel mot vient en premier dans le dictionnaire ? | mardi | merci | moto
+— | ask=Quel mot vient en premier dans le dictionnaire ? | page | pile | poule
+— | ask=Quel mot vient en premier dans le dictionnaire ? | salade | singe | souris
+— | ask=Quel mot vient en premier dans le dictionnaire ? | table | train | tulipe
+— | ask=Quel mot vient en premier dans le dictionnaire ? | fraise | frère | froid
+— | ask=Dans le dictionnaire, « n. f. » veut dire… | nom féminin | nom de fleur | nombre de fois
+— | ask=Dans le dictionnaire, « v. » veut dire… | verbe | ville | vieux mot
+— | ask=Dans le dictionnaire, « adj. » veut dire… | adjectif | adulte | addition
+— | ask=Pour trouver un mot vite dans le dictionnaire, je regarde… | les repères en haut des pages | toutes les images | la dernière page
+La glace a fondu au soleil. | ask=Quel est le bon sens du mot dans cette phrase ? | de l’eau devenue dure avec le froid | un miroir | une crème glacée
+Je me regarde dans la glace. | ask=Quel est le bon sens du mot dans cette phrase ? | un miroir | de l’eau devenue dure avec le froid | une crème glacée
+Papi met ses lunettes pour lire. | ask=Quel est le bon sens du mot dans cette phrase ? | des verres pour mieux voir | un petit télescope | une fenêtre
+La baleine souffle de l’eau. | ask=Quel est le bon sens du mot dans cette phrase ? | un très gros animal de la mer | un gros poisson rouge | un bateau
+-- corrige
+— | ask=Range ces mots dans l’ordre alphabétique. | hint=Je regarde la première lettre. | carotte, oiseau, tomate | tomate, carotte, oiseau | oiseau, tomate, carotte
+— | ask=Range ces mots dans l’ordre alphabétique. | hint=Je regarde la première lettre. | avion, kiwi, pomme | pomme, avion, kiwi | kiwi, pomme, avion
+— | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. | dame | dinde | dos
+— | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. | radis | renard | rue
+— | ask=Dans le dictionnaire, « n. m. » ou « n. f. » m’indique… | hint=n. : nom. | si le mot est masculin ou féminin | si le mot est long | si le mot est facile
+La souris de l’ordinateur ne marche plus. | ask=Quel est le bon sens du mot dans cette phrase ? | hint=Je cherche le sens qui va dans la phrase. | un objet de l’ordinateur | un petit animal gris | un jouet

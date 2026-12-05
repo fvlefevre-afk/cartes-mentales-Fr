@@ -1,0 +1,180 @@
+== Radical + terminaison | ch | ask=Quelle est la terminaison ? | hint=Le radical reste, la terminaison change avec le sujet.
+-- aide
+vous parlez | -ez | parl- | vous
+ils marchent | -ent | march- | ils
+nous grandissons | -issons | grand- | nous
+tu ranges | -es | rang- | tu
+je travaille | -e | travaill- | je
+elles choisissent | -issent | chois- | elles
+-- seul
+nous dessinons | -ons | dessin- | nous
+tu remplis | -is | rempl- | tu
+mes amis arrivent | -ent | arriv- | mes amis
+vous obéissez | -issez | obé- | vous
+il nage | -e | nag- | il
+tu cherches | -es | cherch- | tu
+nous écoutons | ask=Quel est le radical ? | écout- | -ons | nous
+vous rougissez | ask=Quel est le radical ? | roug- | -issez | vous
+elles sautent | ask=Quel est le radical ? | saut- | -ent | elles
+je bâtis | ask=Quel est le radical ? | bât- | -is | je
+nous plantons | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | planter | plantons | plant
+ils réfléchissent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | réfléchir | réfléchissent | réfléch
+tu cuisines | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | cuisiner | cuisines | cuisin
+vous applaudissez | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | applaudir | applaudissez | applaud
+le chien grogne | -e | grogn- | le chien
+nous réussissons | -issons | réuss- | nous
+mes sœurs dansent | -ent | dans- | mes sœurs
+tu bavardes | -es | bavard- | tu
+vous nourrissez | -issez | nourr- | vous
+elle rêve | -e | rêv- | elle
+-- corrige
+vous montez | -ez | mont- | vous
+ils guérissent | -issent | guér- | ils
+nous jouons | ask=Quel est le radical ? | jou- | -ons | nous
+elles ralentissent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | ralentir | ralentissent | ralent
+tu gonfles | -es | gonfl- | tu
+je salis | -is | sal- | je
+== La terminaison change avec le sujet | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
+-- aide
+Les élèves ___ leur cahier. | hint=Avec « ils » : -ent. | rangent | range | rangez
+Tu ___ ton vélo dans le garage. | hint=Avec « tu » : -es. | gares | gare | garent
+Nous ___ la rue prudemment. | hint=Avec « nous » : -ons. | traversons | traversez | traversent
+Vous ___ trop fort ! | hint=Avec « vous » : -ez. | criez | crient | crions
+Je ___ mes lacets. | hint=Avec « je » : -e. | noue | noues | nouent
+Ma sœur ___ des bracelets. | hint=Avec « elle » : -e. | fabrique | fabriques | fabriquent
+-- seul
+Mes parents ___ la maison. | décorent | décore | décorez
+Tu ___ ta grand-mère. | embrasses | embrasse | embrassent
+Nous ___ notre goûter. | apportons | apportez | apportent
+Vous ___ le linge. | pliez | plient | plions
+Le bébé ___ dans son lit. | pleure | pleures | pleurent
+Je ___ la porte à clé. | ferme | fermes | ferment
+Les oiseaux ___ dans le ciel. | volent | vole | volez
+Tu ___ très bien. | dessines | dessine | dessinent
+Nous ___ nos chaussures. | cirons | cirez | cirent
+Vous ___ à la marelle. | jouez | jouons | jouent
+Mon oncle ___ un camion. | répare | répares | réparent
+Les touristes ___ la ville. | visitent | visite | visitez
+Je ___ un poème. | récite | récites | récitent
+Tu ___ ton chien. | brosses | brosse | brossent
+Nous ___ dans les flaques. | sautons | sautez | sautent
+Vous ___ les fleurs. | arrosez | arrosons | arrosent
+Les chats ___ sous la table. | miaulent | miaule | miaulez
+Ma tante ___ une écharpe. | tricote | tricotes | tricotent
+Je ___ mon frère. | console | consoles | consolent
+Les joueurs ___ un but. | marquent | marque | marquez
+-- corrige
+Tu ___ le ballon. | lances | lance | lancent
+Nous ___ les cahiers. | distribuons | distribuez | distribuent
+Vous ___ la table. | débarrassez | débarrassons | débarrassent
+Les enfants ___ dans la neige. | glissent | glisse | glissez
+Je ___ une lettre à mamie. | poste | postes | postent
+Mon frère ___ ses jouets. | prête | prêtes | prêtent
+== Je trouve l’infinitif | ch
+-- aide
+— | ask=Quel est l’infinitif de « nous mangeons » ? | hint=L’infinitif se termine par -er : manger. | manger | mangeons | mange
+— | ask=Quel est l’infinitif de « tu ranges » ? | hint=L’infinitif se termine par -er : ranger. | ranger | ranges | rangez
+— | ask=Quel est l’infinitif de « elle saute » ? | hint=L’infinitif se termine par -er : sauter. | sauter | saute | sautent
+— | ask=Quel est l’infinitif de « vous dessinez » ? | hint=L’infinitif se termine par -er : dessiner. | dessiner | dessinez | dessine
+— | ask=Quel est l’infinitif de « ils regardent » ? | hint=L’infinitif se termine par -er : regarder. | regarder | regardent | regarde
+— | ask=Quel est l’infinitif de « tu as » ? | hint=C’est le verbe avoir. | avoir | as | ai
+-- seul
+— | ask=Quel est l’infinitif de « je marche » ? | marcher | marche | marches
+— | ask=Quel est l’infinitif de « nous sommes » ? | être | sommes | sont
+— | ask=Quel est l’infinitif de « elles arrivent » ? | arriver | arrivent | arrive
+— | ask=Quel est l’infinitif de « il pleure » ? | pleurer | pleure | pleurent
+— | ask=Quel est l’infinitif de « vous écoutez » ? | écouter | écoutez | écoute
+— | ask=Quel est l’infinitif de « je cherche » ? | chercher | cherche | cherchons
+— | ask=Quel est l’infinitif de « nous lavons » ? | laver | lavons | lave
+— | ask=Quel est l’infinitif de « ils tombent » ? | tomber | tombent | tombe
+— | ask=Quel est l’infinitif de « tu prépares » ? | préparer | prépares | prépare
+— | ask=Quel est l’infinitif de « elle cuisine » ? | cuisiner | cuisine | cuisines
+— | ask=Quel est l’infinitif de « vous êtes » ? | être | êtes | es
+— | ask=Quel est l’infinitif de « ils ont » ? | avoir | ont | a
+— | ask=Quel est l’infinitif de « je travaille » ? | travailler | travaille | travaillent
+— | ask=Quel est l’infinitif de « nous habitons » ? | habiter | habitons | habite
+— | ask=Quel est l’infinitif de « il nage » ? | nager | nage | nagent
+— | ask=Quel est l’infinitif de « tu cries » ? | crier | cries | crie
+— | ask=Quel est l’infinitif de « elles volent » ? | voler | volent | vole
+— | ask=Quel est l’infinitif de « vous fermez » ? | fermer | fermez | ferme
+— | ask=Quel est l’infinitif de « nous allons » ? | aller | allons | va
+— | ask=Quel est l’infinitif de « ils font » ? | faire | font | fait
+-- corrige
+— | ask=Quel est l’infinitif de « il a » ? | hint=C’est le verbe avoir. | avoir | a | as
+— | ask=Quel est l’infinitif de « je suis » ? | hint=C’est le verbe être. | être | suis | es
+— | ask=Quel est l’infinitif de « tu vas » ? | hint=C’est le verbe aller. | aller | vas | va
+— | ask=Quel est l’infinitif de « elle fait » ? | hint=C’est le verbe faire. | faire | fait | font
+— | ask=Quel est l’infinitif de « vous dites » ? | hint=C’est le verbe dire. | dire | dites | dit
+— | ask=Quel est l’infinitif de « ils prennent » ? | hint=C’est le verbe prendre. | prendre | prennent | prend
+== Le 1er groupe : -er | ch | ask=Complète avec le verbe au présent. | fill=t | hint=1er groupe : -e, -es, -e, -ons, -ez, -ent.
+-- aide
+Je ___ mon goûter. | hint=Avec « je » : -e. | prépare | prépares | préparent
+Tu ___ le chemin. | hint=Avec « tu » : -es. | cherches | cherche | cherchent
+Mon chat ___ une souris. | hint=Avec « il » : -e. | guette | guettes | guettent
+Nous ___ la neige. | hint=Avec « nous » : -ons. | admirons | admirez | admirent
+Vous ___ vos devoirs. | hint=Avec « vous » : -ez. | terminez | terminons | terminent
+Les fourmis ___ des miettes. | hint=Avec « elles » : -ent. | transportent | transporte | transportez
+-- seul
+Je ___ mon vélo. | pousse | pousses | poussent
+Tu ___ la télévision. | allumes | allume | allument
+Elle ___ ses photos. | montre | montres | montrent
+Nous ___ un trou. | creusons | creusez | creusent
+Vous ___ une histoire. | racontez | racontons | racontent
+Les vaches ___ dans le pré. | broutent | broute | broutez
+Je ___ le chat. | caresse | caresses | caressent
+Tu ___ ton manteau. | accroches | accroche | accrochent
+Le facteur ___ le courrier. | apporte | apportes | apportent
+Nous ___ notre chambre. | décorons | décorez | décorent
+Vous ___ sur la glace. | patinez | patinons | patinent
+Mes cousins ___ des billes. | échangent | échange | échangez
+Je ___ mes amis. | remercie | remercies | remercient
+Tu ___ trop vite. | parles | parle | parlent
+Le vent ___ fort. | souffle | souffles | soufflent
+Nous ___ la date. | copions | copiez | copient
+Vous ___ le gâteau. | goûtez | goûtons | goûtent
+Les élèves ___ la leçon. | écoutent | écoute | écoutez
+Ma mère ___ la voiture. | lave | laves | lavent
+Les singes ___ aux arbres. | grimpent | grimpe | grimpez
+-- corrige
+Tu ___ le dessert. | partages | partage | partagent
+Nous ___ des fleurs. | dessinons | dessinez | dessinent
+Vous ___ la radio. | écoutez | écoutons | écoutent
+Les pompiers ___ un chaton. | sauvent | sauve | sauvez
+Je ___ la vaisselle. | lave | laves | lavent
+Mon frère ___ un ballon. | gonfle | gonfles | gonflent
+== être et avoir | ch | ask=Complète avec le verbe au présent. | fill=t | hint=être : suis, es, est, sommes, êtes, sont ; avoir : ai, as, a, avons, avez, ont.
+-- aide
+Nous ___ en CE2. | sommes | êtes | sont
+Tu ___ un chat roux. | as | a | ai
+Mes parents ___ fatigués. | sont | est | sommes
+Vous ___ une belle maison. | avez | avons | ont
+Je ___ prêt à partir. | suis | es | est
+Elle ___ huit ans. | a | as | ont
+-- seul
+Vous ___ très gentils. | êtes | sommes | sont
+Nous ___ faim. | avons | avez | ont
+Tu ___ dans la cour. | es | est | suis
+Les chiens ___ soif. | ont | a | avons
+Je ___ en retard. | suis | es | sommes
+Ma sœur ___ malade. | est | es | sont
+Nous ___ un nouveau maître. | avons | avez | a
+Tu ___ de la chance. | as | a | ai
+Les fleurs ___ fanées. | sont | est | êtes
+Vous ___ raison. | avez | avons | ont
+Il ___ dans sa chambre. | est | es | sont
+Mes cousins ___ un poney. | ont | a | avez
+Tu ___ très drôle. | es | est | êtes
+Moi, je ___ content. | suis | es | est
+Le chat ___ des puces. | a | as | ont
+Nous ___ à la piscine. | sommes | êtes | sont
+Vous ___ des billes ? | avez | avons | ont
+Les élèves ___ sages. | sont | est | sommes
+Elle ___ une robe rouge. | a | as | ont
+Tu ___ peur du noir. | as | a | ont
+-- corrige
+Nous ___ contents. | sommes | sont | êtes
+Ils ___ une voiture. | ont | a | avons
+Tu ___ grand. | es | est | as
+Vous ___ un chien ? | avez | avons | êtes
+Je ___ fatigué. | suis | es | ai
+Mon frère ___ un ballon. | a | as | est

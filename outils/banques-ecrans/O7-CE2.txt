@@ -1,0 +1,216 @@
+== J’écris é | ch | ask=Complète avec la bonne lettre. | fill=hl
+-- aide
+une ___toile | hint=J’entends le son é : une étoile. | é | e | è
+un ___léphant | hint=J’entends le son é : un éléphant. | é | e | è
+un caf___ | hint=J’entends le son é : un café. | é | e | è
+une f___e | hint=J’entends le son é : une fée. | é | e | è
+la pur___e | hint=J’entends le son é : la purée. | é | e | è
+une journ___e | hint=J’entends le son é : une journée. | é | e | è
+-- seul
+un v___lo | é | e | è
+le cin___ma | é | e | è
+un num___ro | é | e | è
+un d___ | é | e | è
+une cl___ | é | e | è
+un pr___ | é | e | è
+le bl___ | é | e | è
+le th___ | é | e | è
+un ___cureuil | é | e | è
+une ___charpe | é | e | è
+une ___ponge | é | e | è
+un ___tage | é | e | è
+une ___paule | é | e | è
+un h___risson | é | e | è
+un carr___ | é | e | è
+une poup___e | é | e | è
+une fus___e | é | e | è
+un mus___e | é | e | è
+une ann___e | é | e | è
+une soir___e | é | e | è
+-- corrige
+la marée | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=J’entends le son é : la marée. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+un épicier | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=J’entends le son é : un épicier. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+répondre | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=J’entends le son é : répondre. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+préparer | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=J’entends le son é : préparer. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+le réveil | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=J’entends le son é : le réveil. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+une église | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=J’entends le son é : une église. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+== J’écris e | ch | ask=Complète avec la bonne lettre. | fill=hl
+-- aide
+un b___c | hint=Une consonne à la fin du mot. | e | é | è
+de l’h___rbe | hint=Deux consonnes suivent : rb. | e | é | è
+le d___ssert | hint=Deux consonnes suivent : ss. | e | é | è
+un ___scargot | hint=Deux consonnes suivent : sc. | e | é | è
+le ci___l | hint=Une consonne à la fin du mot. | e | é | è
+une v___ste | hint=Deux consonnes suivent : st. | e | é | è
+-- seul
+une p___rle | e | é | è
+un c___rf | e | é | è
+un v___rre | e | é | è
+une s___rviette | e | é | è
+un b___rger | e | é | è
+la v___rdure | e | é | è
+une p___rsonne | e | é | è
+le s___l | e | é | è
+p___rdre | e | é | è
+une ___rreur | e | é | è
+un ch___f | e | é | è
+av___c | e | é | è
+le v___ntre | e | é | è
+un m___rle | e | é | è
+le f___r | e | é | è
+un c___rcle | e | é | è
+une p___lle | e | é | è
+ch___rcher | e | é | è
+un ins___cte | e | é | è
+m___rci | e | é | è
+-- corrige
+un serpent | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Deux consonnes suivent : rp. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+un pain sec | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Une consonne à la fin du mot. | Parce qu’une consonne termine le mot. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é].
+une terrasse | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Deux consonnes suivent : rr. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+une ferme | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Deux consonnes suivent : rm. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+le miel | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Une consonne à la fin du mot. | Parce qu’une consonne termine le mot. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é].
+un dessin | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Deux consonnes suivent : ss. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+== J’écris è | ch | ask=Complète avec la bonne lettre. | fill=hl
+-- aide
+le p___re | hint=Une consonne puis un e muet : r + e. | è | e | é
+le fr___re | hint=Une consonne puis un e muet : r + e. | è | e | é
+une pi___ce | hint=Une consonne puis un e muet : c + e. | è | e | é
+la cr___me | hint=Une consonne puis un e muet : m + e. | è | e | é
+une fl___che | hint=Une consonne puis un e muet : ch + e. | è | e | é
+une sorci___re | hint=Une consonne puis un e muet : r + e. | è | e | é
+-- seul
+la lumi___re | è | e | é
+la col___re | è | e | é
+un po___me | è | e | é
+la deuxi___me | è | e | é
+la troisi___me | è | e | é
+derri___re | è | e | é
+la premi___re | è | e | é
+la derni___re | è | e | é
+une ni___ce | è | e | é
+il ach___te | è | e | é
+il se l___ve | è | e | é
+une esp___ce | è | e | é
+un mod___le | è | e | é
+fid___le | è | e | é
+une panth___re | è | e | é
+une cuill___re | è | e | é
+une barri___re | è | e | é
+la mati___re | è | e | é
+une boulang___re | è | e | é
+une fermi___re | è | e | é
+-- corrige
+le collège | fill= | ask=Pourquoi j’écris è dans ce mot ? | hint=Une consonne puis un e muet : g + e. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+un piège | fill= | ask=Pourquoi j’écris è dans ce mot ? | hint=Une consonne puis un e muet : g + e. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+une crèche | fill= | ask=Pourquoi j’écris è dans ce mot ? | hint=Une consonne puis un e muet : ch + e. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+la sixième | fill= | ask=Pourquoi j’écris è dans ce mot ? | hint=Une consonne puis un e muet : m + e. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+la quatrième | fill= | ask=Pourquoi j’écris è dans ce mot ? | hint=Une consonne puis un e muet : m + e. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+une infirmière | fill= | ask=Pourquoi j’écris è dans ce mot ? | hint=Une consonne puis un e muet : r + e. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+== è avant s | ch | ask=Complète avec la bonne lettre. | fill=hl
+-- aide
+tr___s grand | hint=Un mot à mémoriser : très. | è | e | é
+tr___s tard | hint=Un mot à mémoriser : très. | è | e | é
+apr___s l’école | hint=Un mot à mémoriser : après. | è | e | é
+pr___s de la gare | hint=Un mot à mémoriser : près. | è | e | é
+aupr___s de sa maman | hint=Un mot à mémoriser : auprès. | è | e | é
+Il l’a fait expr___s. | hint=Un mot à mémoriser : exprès. | è | e | é
+-- seul
+tr___s vite | è | e | é
+tr___s froid | è | e | é
+C’est tr___s bon. | è | e | é
+Il est tr___s content. | è | e | é
+apr___s le dîner | è | e | é
+apr___s la pluie | è | e | é
+juste apr___s | è | e | é
+tout pr___s d’ici | è | e | é
+pr___s du feu | è | e | é
+Tu l’as fait expr___s ? | è | e | é
+d___s demain | è | e | é
+d___s ce soir | è | e | é
+un proc___s | è | e | é
+— | fill= | ask=Quel mot finit par è devant s ? | très | tes | trop
+— | fill= | ask=Quel mot finit par è devant s ? | après | avec | assez
+— | fill= | ask=Quel mot finit par è devant s ? | près | prix | pré
+— | fill= | ask=Quel mot finit par è devant s ? | auprès | autour | aussi
+— | fill= | ask=Quel mot finit par è devant s ? | exprès | exemple | excuse
+— | fill= | ask=Quel mot finit par è devant s ? | dès | des | deux
+— | fill= | ask=Quel mot finit par è devant s ? | procès | prochain | promis
+-- corrige
+— | fill= | ask=Quel mot finit par è devant s ? | hint=Un mot à mémoriser. | très | frais | mais
+— | fill= | ask=Quel mot finit par è devant s ? | hint=Un mot à mémoriser. | après | jamais | palais
+— | fill= | ask=Quel mot finit par è devant s ? | hint=Un mot à mémoriser. | près | prêt | prix
+— | fill= | ask=Quel mot finit par è devant s ? | hint=Un mot à mémoriser. | exprès | français | anglais
+— | fill= | ask=Quel mot finit par è devant s ? | hint=Un mot à mémoriser. | auprès | aujourd’hui | autrefois
+— | fill= | ask=Quel mot finit par è devant s ? | hint=Un mot à mémoriser. | dès | dans | dos
+== J’écris ê | ch | ask=Complète avec la bonne lettre. | fill=hl
+-- aide
+une fen___tre | hint=Un mot avec ê : je mémorise une fenêtre. | ê | e | è
+une b___te | hint=Un mot avec ê : je mémorise une bête. | ê | e | è
+une cr___pe | hint=Un mot avec ê : je mémorise une crêpe. | ê | e | è
+un r___ve | hint=Un mot avec ê : je mémorise un rêve. | ê | e | è
+une p___che | hint=Un mot avec ê : je mémorise une pêche. | ê | e | è
+m___me | hint=Un mot avec ê : je mémorise même. | ê | e | è
+-- seul
+un arr___t | ê | e | è
+une gu___pe | ê | e | è
+une temp___te | ê | e | è
+pr___t | ê | e | è
+___tre | ê | e | è
+un ch___ne | ê | e | è
+un h___tre | ê | e | è
+honn___te | ê | e | è
+une qu___te | ê | e | è
+un p___cheur | ê | e | è
+r___ver | ê | e | è
+une b___tise | ê | e | è
+t___tu | ê | e | è
+un v___tement | ê | e | è
+g___ner | ê | e | è
+un anc___tre | ê | e | è
+une b___che | ê | e | è
+emp___cher | ê | e | è
+une cr___te | ê | e | è
+pr___ter | ê | e | è
+-- corrige
+une enquête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | hint=Un mot avec ê : je mémorise une enquête. | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+arrêter | fill= | ask=Pourquoi j’écris ê dans ce mot ? | hint=Un mot avec ê : je mémorise arrêter. | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+une arête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | hint=Un mot avec ê : je mémorise une arête. | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+la grêle | fill= | ask=Pourquoi j’écris ê dans ce mot ? | hint=Un mot avec ê : je mémorise la grêle. | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+une crêperie | fill= | ask=Pourquoi j’écris ê dans ce mot ? | hint=Un mot avec ê : je mémorise une crêperie. | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+aller pêcher | fill= | ask=Pourquoi j’écris ê dans ce mot ? | hint=Un mot avec ê : je mémorise aller pêcher. | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+== Je prouve | ch
+-- aide
+une baguette | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Regarde ce qui suit. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+répondre | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=Écoute le son. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+une recette | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Regarde ce qui suit. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+une noisette | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Regarde ce qui suit. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+une cuisinière | fill= | ask=Pourquoi j’écris è dans ce mot ? | hint=Regarde ce qui suit. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+une trompette | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | hint=Regarde ce qui suit. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+-- seul
+une crêperie | fill= | ask=Pourquoi j’écris ê dans ce mot ? | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+le collège | fill= | ask=Pourquoi j’écris è dans ce mot ? | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+la marée | fill= | ask=Pourquoi j’écris é dans ce mot ? | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+la sixième | fill= | ask=Pourquoi j’écris è dans ce mot ? | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+une crête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+une assiette | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+un berceau | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+la grêle | fill= | ask=Pourquoi j’écris ê dans ce mot ? | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+la quatrième | fill= | ask=Pourquoi j’écris è dans ce mot ? | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+un médecin | fill= | ask=Pourquoi j’écris é dans ce mot ? | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+une infirmière | fill= | ask=Pourquoi j’écris è dans ce mot ? | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+une église | fill= | ask=Pourquoi j’écris é dans ce mot ? | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+une jardinière | fill= | ask=Pourquoi j’écris è dans ce mot ? | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+prêter | fill= | ask=Pourquoi j’écris ê dans ce mot ? | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+une crèche | fill= | ask=Pourquoi j’écris è dans ce mot ? | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+aller pêcher | fill= | ask=Pourquoi j’écris ê dans ce mot ? | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+une arête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+une enquête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+une fillette | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+le dernier | fill= | ask=Pourquoi j’écris e sans accent dans ce mot ? | Parce qu’il y a deux consonnes après. | Parce que j’entends [é]. | Parce que c’est un mot à mémoriser.
+-- corrige
+le réveil | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=Écoute le son. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+arrêter | fill= | ask=Pourquoi j’écris ê dans ce mot ? | hint=Je mémorise. | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].
+un piège | fill= | ask=Pourquoi j’écris è dans ce mot ? | hint=Regarde ce qui suit. | Parce qu’il y a une consonne puis un e muet. | Parce que j’entends [é]. | Parce qu’une consonne termine le mot.
+un épicier | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=Écoute le son. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+déjeuner | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=Écoute le son. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
+préparer | fill= | ask=Pourquoi j’écris é dans ce mot ? | hint=Écoute le son. | Parce que j’entends [é]. | Parce qu’il y a deux consonnes après. | Parce que c’est un mot à mémoriser.
