@@ -1,0 +1,147 @@
+== L’ordre | ch | hint=Je regarde la première lettre, puis la deuxième.
+-- aide
+— | ask=Range dans l’ordre du dictionnaire : plage, puce, pomme | hint=Même première lettre : je regarde la deuxième (l, o, u). | plage, pomme, puce | pomme, puce, plage | puce, pomme, plage
+— | ask=Range dans l’ordre du dictionnaire : dune, dame, dinde | hint=Même première lettre : je regarde la deuxième (a, i, u). | dame, dinde, dune | dame, dune, dinde | dinde, dame, dune
+— | ask=Range dans l’ordre du dictionnaire : plage, prune, pirate | hint=Même première lettre : je regarde la deuxième (i, l, r). | pirate, plage, prune | plage, pirate, prune | plage, prune, pirate
+— | ask=Range dans l’ordre du dictionnaire : sac, sirop, soleil | hint=Même première lettre : je regarde la deuxième (a, i, o). | sac, sirop, soleil | sirop, sac, soleil | sirop, soleil, sac
+— | ask=Range dans l’ordre du dictionnaire : kangourou, kiwi, koala | hint=Même première lettre : je regarde la deuxième (a, i, o). | kangourou, kiwi, koala | kiwi, kangourou, koala | koala, kiwi, kangourou
+— | ask=Range dans l’ordre du dictionnaire : orage, oiseau, ours | hint=Même première lettre : je regarde la deuxième (i, r, u). | oiseau, orage, ours | oiseau, ours, orage | ours, orage, oiseau
+-- seul
+— | ask=Range dans l’ordre du dictionnaire : rue, rhume, robe | rhume, robe, rue | robe, rhume, rue | rhume, rue, robe
+— | ask=Range dans l’ordre du dictionnaire : bateau, bulle, blé | bateau, blé, bulle | blé, bulle, bateau | bulle, blé, bateau
+— | ask=Range dans l’ordre du dictionnaire : robe, radis, rhume | radis, rhume, robe | rhume, radis, robe | rhume, robe, radis
+— | ask=Range dans l’ordre du dictionnaire : nappe, nuage, nez | nappe, nez, nuage | nez, nuage, nappe | nuage, nez, nappe
+— | ask=Range dans l’ordre du dictionnaire : dent, drap, dos | dent, dos, drap | drap, dos, dent | dos, drap, dent
+— | ask=Range dans l’ordre du dictionnaire : sirop, sac, sucre | sac, sirop, sucre | sirop, sucre, sac | sucre, sirop, sac
+— | ask=Range dans l’ordre du dictionnaire : voiture, vent, vase | vase, vent, voiture | vent, voiture, vase | voiture, vent, vase
+— | ask=Range dans l’ordre du dictionnaire : arbre, ami, avion | ami, arbre, avion | ami, avion, arbre | arbre, ami, avion
+— | ask=Range dans l’ordre du dictionnaire : herbe, huile, hiver | herbe, hiver, huile | huile, hiver, herbe | hiver, huile, herbe
+— | ask=Range dans l’ordre du dictionnaire : igloo, image, ivoire | igloo, image, ivoire | igloo, ivoire, image | image, ivoire, igloo
+— | ask=Range dans l’ordre du dictionnaire : tuyau, train, tente | tente, train, tuyau | tuyau, train, tente | train, tuyau, tente
+— | ask=Range dans l’ordre du dictionnaire : âne, aigle, arbre | aigle, âne, arbre | âne, aigle, arbre | aigle, arbre, âne
+— | ask=Range dans l’ordre du dictionnaire : radis, renard, rue | radis, renard, rue | radis, rue, renard | rue, renard, radis
+— | ask=Range dans l’ordre du dictionnaire : main, musique, melon | main, melon, musique | melon, main, musique | main, musique, melon
+— | ask=Range dans l’ordre du dictionnaire : école, épée, éléphant | école, éléphant, épée | éléphant, école, épée | école, épée, éléphant
+— | ask=Range dans l’ordre du dictionnaire : olive, orange, océan | océan, olive, orange | océan, orange, olive | olive, orange, océan
+— | ask=Range dans l’ordre du dictionnaire : nez, nuage, nord | nez, nord, nuage | nord, nez, nuage | nord, nuage, nez
+— | ask=Range dans l’ordre du dictionnaire : genou, grenouille, gomme | genou, gomme, grenouille | grenouille, gomme, genou | gomme, grenouille, genou
+— | ask=Range dans l’ordre du dictionnaire : vache, ville, vent | vache, vent, ville | vent, ville, vache | ville, vent, vache
+— | ask=Range dans l’ordre du dictionnaire : chat, citron, crayon | chat, citron, crayon | citron, chat, crayon | crayon, citron, chat
+-- corrige
+— | ask=Range dans l’ordre du dictionnaire : nid, noix, nappe | nappe, nid, noix | nappe, noix, nid | noix, nid, nappe
+— | ask=Range dans l’ordre du dictionnaire : herbe, homme, hiver | herbe, hiver, homme | hiver, homme, herbe | homme, hiver, herbe
+— | ask=Range dans l’ordre du dictionnaire : girafe, gorge, grenouille | girafe, gorge, grenouille | girafe, grenouille, gorge | gorge, girafe, grenouille
+— | ask=Range dans l’ordre du dictionnaire : melon, musique, moto | melon, moto, musique | melon, musique, moto | moto, musique, melon
+— | ask=Range dans l’ordre du dictionnaire : ami, arbre, âne | ami, âne, arbre | âne, arbre, ami | arbre, âne, ami
+— | ask=Range dans l’ordre du dictionnaire : bouche, bus, biche | biche, bouche, bus | bouche, bus, biche | biche, bus, bouche
+
+== L’article | ch | hint=Je lis l’article : il dit le sens du mot.
+-- aide
+— | ask=Dans le dictionnaire, que veut dire « banquise » ? | hint=L’article dit : « banquise » : mer gelée près des pôles. | mer gelée près des pôles | plage de sable | forêt de sapins
+— | ask=Dans le dictionnaire, que veut dire « prairie » ? | hint=L’article dit : « prairie » : grand terrain couvert d’herbe. | grand terrain couvert d’herbe | grande forêt | ville à la campagne
+— | ask=Dans le dictionnaire, que veut dire « étable » ? | hint=L’article dit : « étable » : bâtiment où vivent les vaches. | bâtiment où vivent les vaches | cabane du berger | garage à tracteur
+— | ask=Dans le dictionnaire, que veut dire « caravane » ? | hint=L’article dit : « caravane » : logement sur roues tirée par une voiture. | logement sur roues tirée par une voiture | grand camion | petit train
+— | ask=Dans le dictionnaire, que veut dire « chaumière » ? | hint=L’article dit : « chaumière » : petite habitation au toit de paille. | petite habitation au toit de paille | grand château | immeuble en ville
+— | ask=Dans le dictionnaire, que veut dire « quai » ? | hint=L’article dit : « quai » : bord où s’arrêtent les bateaux ou les trains. | bord où s’arrêtent les bateaux ou les trains | toit de la gare | ticket de bus
+-- seul
+— | ask=Dans le dictionnaire, que veut dire « saumon » ? | grand poisson | petit oiseau | insecte des bois
+— | ask=Dans le dictionnaire, que veut dire « grotte » ? | trou profond dans la roche | cabane en bois | tour de château
+— | ask=Dans le dictionnaire, que veut dire « louveteau » ? | petit du loup | petit du lion | grand loup gris
+— | ask=Dans le dictionnaire, que veut dire « cartable » ? | sac pour porter ses affaires d’école | boîte pour les crayons | livre de lecture
+— | ask=Dans le dictionnaire, que veut dire « falaise » ? | grand rocher à pic au bord de la mer | plage de sable fin | petite colline
+— | ask=Dans le dictionnaire, que veut dire « violon » ? | instrument de musique à cordes | instrument à vent | tambour africain
+— | ask=Dans le dictionnaire, que veut dire « potager » ? | jardin où l’on fait pousser des légumes | jardin plein de fleurs | grande forêt
+— | ask=Dans le dictionnaire, que veut dire « fanfare » ? | groupe de musiciens qui jouent en marchant | chanteur seul | salle de concert
+— | ask=Dans le dictionnaire, que veut dire « grenier » ? | pièce tout en haut, sous le toit | pièce sous la terre | jardin public
+— | ask=Dans le dictionnaire, que veut dire « tanière » ? | abri d’une bête sauvage | nid d’un oiseau | cour de la ferme
+— | ask=Dans le dictionnaire, que veut dire « épouvantail » ? | faux bonhomme qui fait peur aux oiseaux | jouet d’enfant | statue de jardin
+— | ask=Dans le dictionnaire, que veut dire « marmite » ? | grande casserole avec un couvercle | petite assiette | cuillère en bois
+— | ask=Dans le dictionnaire, que veut dire « hérisson » ? | petit animal couvert de piquants | gros oiseau | poisson plat
+— | ask=Dans le dictionnaire, que veut dire « lavabo » ? | petit bassin pour se laver les mains | grande baignoire | machine à laver
+— | ask=Dans le dictionnaire, que veut dire « pelouse » ? | terrain couvert d’herbe courte | champ de blé | chemin de terre
+— | ask=Dans le dictionnaire, que veut dire « volcan » ? | montagne qui crache du feu | grande vague | lac gelé
+— | ask=Dans le dictionnaire, que veut dire « oasis » ? | endroit avec de l’eau dans le désert | île au milieu de la mer | grande ville
+— | ask=Dans le dictionnaire, que veut dire « girouette » ? | objet qui montre d’où vient le vent | cloche d’église | toit pointu
+— | ask=Dans le dictionnaire, que veut dire « igloo » ? | abri fait de blocs de neige | tente de camping | cabane dans un arbre
+— | ask=Dans le dictionnaire, que veut dire « cigale » ? | insecte qui chante l’été | oiseau de nuit | petite grenouille
+-- corrige
+— | ask=Dans le dictionnaire, que veut dire « phare » ? | tour qui éclaire la mer la nuit | grand bateau | port de pêche
+— | ask=Dans le dictionnaire, que veut dire « mairie » ? | bâtiment où travaille le maire | grande école | magasin de jouets
+— | ask=Dans le dictionnaire, que veut dire « boussole » ? | objet qui indique le nord | objet qui donne l’heure | objet qui mesure la chaleur
+— | ask=Dans le dictionnaire, que veut dire « moisson » ? | récolte des céréales | plantation d’arbres | fête du village
+— | ask=Dans le dictionnaire, que veut dire « hangar » ? | grand abri pour ranger le matériel | petite cabane d’enfant | château de luxe
+— | ask=Dans le dictionnaire, que veut dire « écurie » ? | endroit où vivent les chevaux | endroit où vivent les poules | immeuble de ville
+
+== Je cherche | ch | hint=Mêmes premières lettres : je regarde la suivante.
+-- aide
+— | ask=Range dans l’ordre du dictionnaire : mouche, moule, mouton | hint=Je regarde la lettre suivante, une par une. | mouche, moule, mouton | moule, mouton, mouche | mouton, moule, mouche
+— | ask=Range dans l’ordre du dictionnaire : rose, roseau, rosier | hint=Je regarde la lettre suivante, une par une. | rose, roseau, rosier | rose, rosier, roseau | roseau, rose, rosier
+— | ask=Range dans l’ordre du dictionnaire : banc, bande, banane | hint=Je regarde la lettre suivante, une par une. | banane, banc, bande | banc, bande, banane | banane, bande, banc
+— | ask=Range dans l’ordre du dictionnaire : sable, sapin, salade | hint=Je regarde la lettre suivante, une par une. | sable, salade, sapin | salade, sable, sapin | sapin, salade, sable
+— | ask=Range dans l’ordre du dictionnaire : chat, château, chapeau | hint=Je regarde la lettre suivante, une par une. | chapeau, chat, château | château, chat, chapeau | chat, château, chapeau
+— | ask=Range dans l’ordre du dictionnaire : lune, lunettes, lundi | hint=Je regarde la lettre suivante, une par une. | lundi, lune, lunettes | lune, lunettes, lundi | lune, lundi, lunettes
+-- seul
+— | ask=Range dans l’ordre du dictionnaire : coq, cochon, col | cochon, col, coq | cochon, coq, col | col, cochon, coq
+— | ask=Range dans l’ordre du dictionnaire : mur, musique, mule | mule, mur, musique | mule, musique, mur | musique, mur, mule
+— | ask=Range dans l’ordre du dictionnaire : cheval, chemin, cheminée | chemin, cheminée, cheval | cheminée, cheval, chemin | cheminée, chemin, cheval
+— | ask=Range dans l’ordre du dictionnaire : train, trait, trace | trace, train, trait | trace, trait, train | train, trace, trait
+— | ask=Range dans l’ordre du dictionnaire : chou, chouette, chose | chose, chou, chouette | chou, chose, chouette | chose, chouette, chou
+— | ask=Range dans l’ordre du dictionnaire : pain, panier, papa | pain, panier, papa | papa, panier, pain | pain, papa, panier
+— | ask=Range dans l’ordre du dictionnaire : poule, poulet, pouce | pouce, poule, poulet | poule, pouce, poulet | poulet, poule, pouce
+— | ask=Range dans l’ordre du dictionnaire : robe, robot, roche | robe, robot, roche | robot, roche, robe | roche, robot, robe
+— | ask=Range dans l’ordre du dictionnaire : pomme, pompier, pont | pomme, pompier, pont | pont, pompier, pomme | pomme, pont, pompier
+— | ask=Range dans l’ordre du dictionnaire : fourmi, fourchette, four | four, fourchette, fourmi | fourchette, fourmi, four | fourmi, fourchette, four
+— | ask=Range dans l’ordre du dictionnaire : toit, toile, tomate | toile, toit, tomate | toit, tomate, toile | tomate, toit, toile
+— | ask=Range dans l’ordre du dictionnaire : gâteau, garage, gant | gant, garage, gâteau | garage, gant, gâteau | gant, gâteau, garage
+— | ask=Range dans l’ordre du dictionnaire : lait, laine, laisse | laine, laisse, lait | lait, laisse, laine | laisse, lait, laine
+— | ask=Range dans l’ordre du dictionnaire : mari, marin, marché | marché, mari, marin | mari, marché, marin | marin, mari, marché
+— | ask=Range dans l’ordre du dictionnaire : bébé, bec, belle | bébé, bec, belle | bec, belle, bébé | bec, bébé, belle
+— | ask=Range dans l’ordre du dictionnaire : crabe, crayon, crâne | crabe, crâne, crayon | crayon, crâne, crabe | crabe, crayon, crâne
+— | ask=Range dans l’ordre du dictionnaire : porte, portail, poche | poche, portail, porte | portail, porte, poche | poche, porte, portail
+— | ask=Range dans l’ordre du dictionnaire : carte, carton, carré | carré, carte, carton | carte, carton, carré | carte, carré, carton
+— | ask=Range dans l’ordre du dictionnaire : soupe, souris, souffle | souffle, soupe, souris | soupe, souffle, souris | soupe, souris, souffle
+— | ask=Range dans l’ordre du dictionnaire : vent, ventre, vendre | vendre, vent, ventre | vendre, ventre, vent | vent, vendre, ventre
+-- corrige
+— | ask=Range dans l’ordre du dictionnaire : dame, danse, date | dame, danse, date | danse, dame, date | dame, date, danse
+— | ask=Range dans l’ordre du dictionnaire : neige, nez, nerf | neige, nerf, nez | nerf, neige, nez | nez, nerf, neige
+— | ask=Range dans l’ordre du dictionnaire : tasse, tarte, tapis | tapis, tarte, tasse | tapis, tasse, tarte | tarte, tapis, tasse
+— | ask=Range dans l’ordre du dictionnaire : glace, gland, glisser | glace, gland, glisser | gland, glace, glisser | gland, glisser, glace
+— | ask=Range dans l’ordre du dictionnaire : fleur, flèche, fleuve | flèche, fleur, fleuve | fleur, fleuve, flèche | flèche, fleuve, fleur
+— | ask=Range dans l’ordre du dictionnaire : bouche, bouteille, bougie | bouche, bougie, bouteille | bougie, bouche, bouteille | bougie, bouteille, bouche
+
+== Je m’entraîne encore | ch | hint=Je regarde la première lettre, puis la deuxième.
+-- aide
+— | ask=Range dans l’ordre du dictionnaire : lait, loup, lèvre | hint=Même première lettre : je regarde la deuxième (a, e, o). | lait, lèvre, loup | lèvre, loup, lait | loup, lèvre, lait
+— | ask=Range dans l’ordre du dictionnaire : image, insecte, ivoire | hint=Même première lettre : je regarde la deuxième (m, n, v). | image, insecte, ivoire | insecte, image, ivoire | insecte, ivoire, image
+— | ask=Range dans l’ordre du dictionnaire : vache, vélo, voiture | hint=Même première lettre : je regarde la deuxième (a, e, o). | vache, vélo, voiture | vélo, voiture, vache | voiture, vélo, vache
+— | ask=Range dans l’ordre du dictionnaire : tente, table, toit | hint=Même première lettre : je regarde la deuxième (a, e, o). | table, tente, toit | tente, toit, table | table, toit, tente
+— | ask=Range dans l’ordre du dictionnaire : dé, dos, dinde | hint=Même première lettre : je regarde la deuxième (e, i, o). | dé, dinde, dos | dé, dos, dinde | dinde, dos, dé
+— | ask=Range dans l’ordre du dictionnaire : école, épée, été | hint=Même première lettre : je regarde la deuxième (c, p, t). | école, épée, été | épée, été, école | épée, école, été
+-- seul
+— | ask=Range dans l’ordre du dictionnaire : joue, jardin, jeu | jardin, jeu, joue | joue, jeu, jardin | jardin, joue, jeu
+— | ask=Range dans l’ordre du dictionnaire : chat, cadeau, clé | cadeau, chat, clé | chat, cadeau, clé | chat, clé, cadeau
+— | ask=Range dans l’ordre du dictionnaire : île, ivoire, image | île, image, ivoire | image, ivoire, île | image, île, ivoire
+— | ask=Range dans l’ordre du dictionnaire : jardin, judo, joue | jardin, joue, judo | jardin, judo, joue | judo, joue, jardin
+— | ask=Range dans l’ordre du dictionnaire : nord, nappe, neige | nappe, neige, nord | neige, nord, nappe | neige, nappe, nord
+— | ask=Range dans l’ordre du dictionnaire : mitaine, musique, mouton | mitaine, mouton, musique | mouton, mitaine, musique | musique, mouton, mitaine
+— | ask=Range dans l’ordre du dictionnaire : nuage, nappe, nord | nappe, nord, nuage | nord, nuage, nappe | nappe, nuage, nord
+— | ask=Range dans l’ordre du dictionnaire : sucre, sapin, seau | sapin, seau, sucre | seau, sucre, sapin | sucre, seau, sapin
+— | ask=Range dans l’ordre du dictionnaire : avion, âne, ami | ami, âne, avion | avion, âne, ami | ami, avion, âne
+— | ask=Range dans l’ordre du dictionnaire : île, ivoire, insecte | île, insecte, ivoire | insecte, île, ivoire | ivoire, insecte, île
+— | ask=Range dans l’ordre du dictionnaire : guêpe, genou, glace | genou, glace, guêpe | guêpe, glace, genou | glace, guêpe, genou
+— | ask=Range dans l’ordre du dictionnaire : insecte, image, île | île, image, insecte | image, île, insecte | image, insecte, île
+— | ask=Range dans l’ordre du dictionnaire : herbe, hiver, hôpital | herbe, hiver, hôpital | hôpital, hiver, herbe | herbe, hôpital, hiver
+— | ask=Range dans l’ordre du dictionnaire : poule, pré, pied | pied, poule, pré | poule, pied, pré | poule, pré, pied
+— | ask=Range dans l’ordre du dictionnaire : éponge, écharpe, éléphant | écharpe, éléphant, éponge | écharpe, éponge, éléphant | éléphant, éponge, écharpe
+— | ask=Range dans l’ordre du dictionnaire : ciel, crayon, cadeau | cadeau, ciel, crayon | ciel, crayon, cadeau | cadeau, crayon, ciel
+— | ask=Range dans l’ordre du dictionnaire : île, igloo, image | igloo, île, image | image, île, igloo | île, igloo, image
+— | ask=Range dans l’ordre du dictionnaire : igloo, ivoire, insecte | igloo, insecte, ivoire | insecte, igloo, ivoire | ivoire, insecte, igloo
+— | ask=Range dans l’ordre du dictionnaire : feu, fil, fleur | feu, fil, fleur | fil, fleur, feu | feu, fleur, fil
+— | ask=Range dans l’ordre du dictionnaire : feu, fleur, farine | farine, feu, fleur | feu, fleur, farine | farine, fleur, feu
+-- corrige
+— | ask=Range dans l’ordre du dictionnaire : vache, ville, voiture | vache, ville, voiture | voiture, ville, vache | ville, vache, voiture
+— | ask=Range dans l’ordre du dictionnaire : soleil, singe, sac | sac, singe, soleil | sac, soleil, singe | soleil, singe, sac
+— | ask=Range dans l’ordre du dictionnaire : lit, lac, loup | lac, lit, loup | loup, lit, lac | lit, lac, loup
+— | ask=Range dans l’ordre du dictionnaire : seau, sapin, ski | sapin, seau, ski | sapin, ski, seau | seau, ski, sapin
+— | ask=Range dans l’ordre du dictionnaire : bébé, bol, bateau | bateau, bébé, bol | bateau, bol, bébé | bébé, bol, bateau
+— | ask=Range dans l’ordre du dictionnaire : océan, ours, oiseau | océan, oiseau, ours | océan, ours, oiseau | oiseau, océan, ours

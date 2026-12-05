@@ -1,0 +1,147 @@
+== Presque pareil | ch | hint=Je remplace le mot dans la phrase.
+-- aide
+— | ask=Quel mot a presque le même sens que « en ruine » ? — Le château est en ruine. | hint=Je remplace : « Le château est démoli. » La phrase garde son sens. | démoli | tout neuf | bien gardé
+— | ask=Quel mot a presque le même sens que « fatigué » ? — Papa est fatigué après le travail. | hint=Je remplace : « Papa est épuisé après le travail. » La phrase garde son sens. | épuisé | reposé | joyeux
+— | ask=Quel mot a presque le même sens que « crie » ? — Le chef crie très fort. | hint=Je remplace : « Le chef hurle très fort. » La phrase garde son sens. | hurle | chuchote | chante
+— | ask=Quel mot a presque le même sens que « profonde » ? — La rivière est très profonde ici. | hint=Je remplace : « La rivière est très creuse ici. » La phrase garde son sens. | creuse | basse | plate
+— | ask=Quel mot a presque le même sens que « marchand » ? — Le marchand vend des légumes. | hint=Je remplace : « Le commerçant vend des légumes. » La phrase garde son sens. | commerçant | client | voleur
+— | ask=Quel mot a presque le même sens que « bondit » ? — Le lapin bondit dans le pré. | hint=Je remplace : « Le lapin saute dans le pré. » La phrase garde son sens. | saute | rampe | dort
+-- seul
+— | ask=Quel mot a presque le même sens que « brûlante » ? — La soupe est brûlante. | bouillante | glacée | salée
+— | ask=Quel mot a presque le même sens que « joyeux » ? — Les enfants sont joyeux. | gais | tristes | fâchés
+— | ask=Quel mot a presque le même sens que « en morceaux » ? — Le vase est en morceaux. | brisé | entier | neuf
+— | ask=Quel mot a presque le même sens que « silencieuse » ? — La forêt est silencieuse. | calme | bruyante | sombre
+— | ask=Quel mot a presque le même sens que « lentement » ? — Tom marche lentement. | doucement | vite | bruyamment
+— | ask=Quel mot a presque le même sens que « lourdement » ? — Le géant marche lourdement. | pesamment | légèrement | vite
+— | ask=Quel mot a presque le même sens que « colis » ? — Le facteur apporte un colis. | paquet | journal | timbre
+— | ask=Quel mot a presque le même sens que « répare » ? — Hugo répare le pneu de son vélo. | arrange | casse | perd
+— | ask=Quel mot a presque le même sens que « boueux » ? — Il pleut : le sol est boueux. | plein de boue | sec | propre
+— | ask=Quel mot a presque le même sens que « effrayé » ? — Le petit garçon est effrayé par l’orage. | apeuré | rassuré | amusé
+— | ask=Quel mot a presque le même sens que « château » ? — Le roi habite un beau château. | palais | cabane | jardin
+— | ask=Quel mot a presque le même sens que « timide » ? — Zoé est une fillette timide. | réservée | bavarde | hardie
+— | ask=Quel mot a presque le même sens que « en désordre » ? — Ma chambre est en désordre. | en pagaille | bien rangée | propre
+— | ask=Quel mot a presque le même sens que « étroit » ? — Ce chemin est étroit. | resserré | large | long
+— | ask=Quel mot a presque le même sens que « fanée » ? — La fleur est fanée. | flétrie | fraîche | éclose
+— | ask=Quel mot a presque le même sens que « fort » ? — Le bruit est très fort. | puissant | faible | doux
+— | ask=Quel mot a presque le même sens que « bizarre » ? — Le clown porte un costume bizarre. | étrange | normal | simple
+— | ask=Quel mot a presque le même sens que « contente » ? — Nina est contente de son cadeau. | ravie | déçue | fâchée
+— | ask=Quel mot a presque le même sens que « sombre » ? — Le ciel est sombre ce matin. | obscur | clair | lumineux
+— | ask=Quel mot a presque le même sens que « malin » ? — Mon cousin est malin. | astucieux | naïf | grand
+-- corrige
+— | ask=Quel mot a presque le même sens que « attrape » ? — La lionne attrape une gazelle. | capture | lâche | regarde
+— | ask=Quel mot a presque le même sens que « riche » ? — Le pirate est riche. | fortuné | pauvre | malade
+— | ask=Quel mot a presque le même sens que « surveille » ? — Le gardien surveille le musée. | garde | quitte | ferme
+— | ask=Quel mot a presque le même sens que « commence » ? — La maîtresse commence la leçon. | débute | termine | oublie
+— | ask=Quel mot a presque le même sens que « pleure » ? — L’enfant pleure dans son lit. | sanglote | rit | chante
+— | ask=Quel mot a presque le même sens que « immense » ? — Le géant habite une demeure immense. | gigantesque | minuscule | ancienne
+
+== Le contraire | ch | hint=Je cherche le mot qui dit l’inverse.
+-- aide
+— | ask=Quel mot veut dire le contraire de « intéressant » ? — Le film est intéressant. | hint=« intéressant » ↔ « ennuyeux » : l’inverse. | ennuyeux | long | drôle
+— | ask=Quel mot veut dire le contraire de « gentil » ? — Le géant est gentil. | hint=« gentil » ↔ « méchant » : l’inverse. | méchant | grand | poli
+— | ask=Quel mot veut dire le contraire de « bruyante » ? — La rue est bruyante. | hint=« bruyante » ↔ « silencieuse » : l’inverse. | silencieuse | longue | large
+— | ask=Quel mot veut dire le contraire de « réveillé » ? — Le bébé est réveillé. | hint=« réveillé » ↔ « endormi » : l’inverse. | endormi | fatigué | calme
+— | ask=Quel mot veut dire le contraire de « attentif » ? — L’élève est attentif. | hint=« attentif » ↔ « distrait » : l’inverse. | distrait | sage | grand
+— | ask=Quel mot veut dire le contraire de « sec » ? — Le sol est sec. | hint=« sec » ↔ « mouillé » : l’inverse. | mouillé | dur | propre
+-- seul
+— | ask=Quel mot veut dire le contraire de « fermée » ? — La porte est fermée à clé. | ouverte | cassée | grande
+— | ask=Quel mot veut dire le contraire de « sombre » ? — La pièce est sombre. | claire | petite | froide
+— | ask=Quel mot veut dire le contraire de « poli » ? — Mon voisin est poli. | impoli | grand | gentil
+— | ask=Quel mot veut dire le contraire de « ouvre » ? — Le magasin ouvre à huit heures. | ferme | commence | reste
+— | ask=Quel mot veut dire le contraire de « premier » ? — Le premier coureur arrive. | dernier | second | grand
+— | ask=Quel mot veut dire le contraire de « gagne » ? — Paul gagne la course. | perd | court | commence
+— | ask=Quel mot veut dire le contraire de « sucré » ? — Le gâteau est sucré. | salé | bon | cuit
+— | ask=Quel mot veut dire le contraire de « arrive » ? — Le train arrive en gare. | part | roule | s’arrête
+— | ask=Quel mot veut dire le contraire de « profonde » ? — L’eau est profonde. | peu profonde | claire | froide
+— | ask=Quel mot veut dire le contraire de « lourde » ? — La valise est lourde. | légère | grande | pleine
+— | ask=Quel mot veut dire le contraire de « joyeuse » ? — Lina est joyeuse. | triste | gentille | petite
+— | ask=Quel mot veut dire le contraire de « puissant » ? — Le roi est puissant. | faible | riche | gentil
+— | ask=Quel mot veut dire le contraire de « monte » ? — Le ballon monte dans le ciel. | descend | vole | tourne
+— | ask=Quel mot veut dire le contraire de « molle » ? — La pâte est molle. | dure | collante | sucrée
+— | ask=Quel mot veut dire le contraire de « avance » ? — Le bus avance. | recule | roule | attend
+— | ask=Quel mot veut dire le contraire de « allume » ? — J’allume la lumière. | éteins | regarde | cherche
+— | ask=Quel mot veut dire le contraire de « ouverte » ? — La fenêtre est ouverte. | fermée | cassée | propre
+— | ask=Quel mot veut dire le contraire de « droite » ? — La route est droite. | tordue | longue | large
+— | ask=Quel mot veut dire le contraire de « large » ? — Le chemin est large. | étroit | long | droit
+— | ask=Quel mot veut dire le contraire de « ajoute » ? — J’ajoute du sel. | enlève | mets | goûte
+-- corrige
+— | ask=Quel mot veut dire le contraire de « riche » ? — Mon frère est riche. | pauvre | grand | content
+— | ask=Quel mot veut dire le contraire de « amer » ? — Le chocolat est amer. | doux | noir | fondant
+— | ask=Quel mot veut dire le contraire de « plein » ? — Le seau est plein. | vide | lourd | gros
+— | ask=Quel mot veut dire le contraire de « fort » ? — Le lion est fort. | faible | gros | grand
+— | ask=Quel mot veut dire le contraire de « entre » ? — Le chat entre dans la maison. | sort | court | dort
+— | ask=Quel mot veut dire le contraire de « facile » ? — Le chemin est facile. | difficile | court | joli
+
+== Fabriquer | ch | hint=J’ajoute un petit morceau devant le mot.
+-- aide
+— | ask=Fabrique le contraire de « connu » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=in- + connu = « inconnu ». | inconnu | connaître | connu
+— | ask=Fabrique le contraire de « lisible » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=il- + lisible = « illisible ». | illisible | lire | lisible
+— | ask=Fabrique le contraire de « confortable » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=in- + confortable = « inconfortable ». | inconfortable | confort | confortable
+— | ask=Fabrique le contraire de « honnête » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=mal- + honnête = « malhonnête ». | malhonnête | honnêteté | honnête
+— | ask=Fabrique le contraire de « boucher » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=dé- + boucher = « déboucher ». | déboucher | bouchon | boucher
+— | ask=Fabrique le contraire de « charger » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=dé- + charger = « décharger ». | décharger | charge | charger
+-- seul
+— | ask=Fabrique le contraire de « exact » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | inexact | exactement | exact
+— | ask=Fabrique le contraire de « habiller » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | déshabiller | habit | habiller
+— | ask=Fabrique le contraire de « agréable » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | désagréable | agréablement | agréable
+— | ask=Fabrique le contraire de « possible » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | impossible | possibilité | possible
+— | ask=Fabrique le contraire de « capable » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | incapable | capacité | capable
+— | ask=Fabrique le contraire de « monter » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | démonter | montée | monter
+— | ask=Fabrique le contraire de « heureux » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | malheureux | bonheur | heureux
+— | ask=Fabrique le contraire de « obéir » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | désobéir | obéissant | obéir
+— | ask=Fabrique le contraire de « utile » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | inutile | utiliser | utile
+— | ask=Fabrique le contraire de « prudent » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | imprudent | prudence | prudent
+— | ask=Fabrique le contraire de « visser » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | dévisser | vis | visser
+— | ask=Fabrique le contraire de « plier » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | déplier | pli | plier
+— | ask=Fabrique le contraire de « propre » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | malpropre | propreté | propre
+— | ask=Fabrique le contraire de « coiffer » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | décoiffer | coiffure | coiffer
+— | ask=Fabrique le contraire de « patient » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | impatient | patience | patient
+— | ask=Fabrique le contraire de « coller » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | décoller | colle | coller
+— | ask=Fabrique le contraire de « gonfler » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | dégonfler | gonflable | gonfler
+— | ask=Fabrique le contraire de « correct » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | incorrect | corriger | correct
+— | ask=Fabrique le contraire de « poli » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | impoli | politesse | poli
+— | ask=Fabrique le contraire de « boutonner » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | déboutonner | bouton | boutonner
+-- corrige
+— | ask=Fabrique le contraire de « content » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | mécontent | contentement | content
+— | ask=Fabrique le contraire de « nouer » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | dénouer | nœud | nouer
+— | ask=Fabrique le contraire de « juste » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | injuste | justice | juste
+— | ask=Fabrique le contraire de « mobile » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | immobile | bouger | mobile
+— | ask=Fabrique le contraire de « régulier » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | irrégulier | règle | régulier
+— | ask=Fabrique le contraire de « attentif » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | inattentif | attention | attentif
+
+== Je m’entraîne encore | ch | hint=Je remplace le mot dans la phrase.
+-- aide
+— | ask=Quel mot a presque le même sens que « déchiré » ? — Lucas a déchiré son cahier. | hint=Je remplace : « Lucas a abîmé son cahier. » La phrase garde son sens. | abîmé | réparé | rangé
+— | ask=Quel mot a presque le même sens que « s’enfuit » ? — Le voleur s’enfuit à toute vitesse. | hint=Je remplace : « Le voleur se sauve à toute vitesse. » La phrase garde son sens. | se sauve | arrive | s’arrête
+— | ask=Quel mot a presque le même sens que « gourmand » ? — Mon frère est gourmand. | hint=Je remplace : « Mon frère est goulu. » La phrase garde son sens. | goulu | difficile | sage
+— | ask=Quel mot a presque le même sens que « mignon » ? — Le chaton est tout mignon. | hint=Je remplace : « Le chaton est tout adorable. » La phrase garde son sens. | adorable | méchant | énorme
+— | ask=Quel mot a presque le même sens que « difficile » ? — Ce problème est difficile. | hint=Je remplace : « Ce problème est compliqué. » La phrase garde son sens. | compliqué | facile | court
+— | ask=Quel mot a presque le même sens que « frayeur » ? — J’ai une grande frayeur. | hint=Je remplace : « J’ai une grande peur. » La phrase garde son sens. | peur | joie | colère
+-- seul
+— | ask=Quel mot a presque le même sens que « courageux » ? — Le chevalier est courageux. | brave | lent | peureux
+— | ask=Quel mot a presque le même sens que « en colère » ? — Le roi est en colère. | furieux | content | calme
+— | ask=Quel mot a presque le même sens que « délicieux » ? — Ce gâteau est délicieux. | savoureux | mauvais | froid
+— | ask=Quel mot a presque le même sens que « repas » ? — Mamie prépare un repas. | dîner | jouet | voyage
+— | ask=Quel mot a presque le même sens que « féroce » ? — Le dragon est féroce. | cruel | doux | petit
+— | ask=Quel mot a presque le même sens que « magnifique » ? — La princesse est magnifique. | splendide | laide | triste
+— | ask=Quel mot a presque le même sens que « bateau » ? — Le bateau coule. | navire | avion | train
+— | ask=Quel mot a presque le même sens que « triste » ? — Cette histoire est triste. | émouvante | joyeuse | drôle
+— | ask=Quel mot a presque le même sens que « terminé » ? — Les enfants ont terminé leur dessin. | fini | commencé | oublié
+— | ask=Quel mot a presque le même sens que « effrayant » ? — La sorcière a un rire effrayant. | terrifiant | joyeux | léger
+— | ask=Quel mot a presque le même sens que « lente » ? — La tortue est lente. | pas rapide | rapide | grosse
+— | ask=Quel mot a presque le même sens que « vite » ? — La voiture roule vite. | rapidement | lentement | doucement
+— | ask=Quel mot a presque le même sens que « gravit » ? — Le randonneur gravit la montagne. | monte | descend | regarde
+— | ask=Quel mot a presque le même sens que « calme » ? — Le bébé est calme ce soir. | tranquille | agité | bruyant
+— | ask=Quel mot a presque le même sens que « usé » ? — Le vieux pull est usé. | abîmé | neuf | propre
+— | ask=Quel mot a presque le même sens que « drôle » ? — Mon ami est très drôle. | amusant | triste | sérieux
+— | ask=Quel mot a presque le même sens que « glissante » ? — La route est glissante. | verglacée | sèche | droite
+— | ask=Quel mot a presque le même sens que « âgée » ? — Ma grand-mère est âgée. | vieille | jeune | petite
+— | ask=Quel mot a presque le même sens que « bavardent » ? — Les élèves bavardent pendant la récréation. | discutent | se taisent | dorment
+— | ask=Quel mot a presque le même sens que « trouvé » ? — J’ai trouvé une pièce dans la rue. | découvert | perdu | caché
+-- corrige
+— | ask=Quel mot a presque le même sens que « mouillé » ? — Le bébé est mouillé. | trempé | sec | propre
+— | ask=Quel mot a presque le même sens que « glacial » ? — Le vent est glacial. | très froid | brûlant | tiède
+— | ask=Quel mot a presque le même sens que « malade » ? — Le petit chat est malade. | souffrant | en forme | guéri
+— | ask=Quel mot a presque le même sens que « docteur » ? — Le docteur soigne le blessé. | médecin | malade | infirmier
+— | ask=Quel mot a presque le même sens que « sale » ? — Le grenier est sale. | crasseux | propre | rangé
+— | ask=Quel mot a presque le même sens que « cache » ? — Le magicien cache le lapin dans son chapeau. | dissimule | montre | lance

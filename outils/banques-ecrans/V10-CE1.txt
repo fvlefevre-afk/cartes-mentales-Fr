@@ -1,0 +1,147 @@
+== Le même morceau | ch | hint=Je cherche le morceau qui revient et je vérifie le sens.
+-- aide
+— | ask=Intrus de la famille de « pied » : piétiner, piédestal, pie, trépied | hint=« pie » ressemble à « pied », mais ne parle pas de la même chose. | pie | piédestal | piétiner
+— | ask=Intrus de la famille de « cuisine » : cuisse, cuisinière, cuisiner, cuisinier | hint=« cuisse » ressemble à « cuisine », mais ne parle pas de la même chose. | cuisse | cuisinier | cuisiner
+— | ask=Intrus de la famille de « roi » : royauté, royaume, royal, roue | hint=« roue » ressemble à « roi », mais ne parle pas de la même chose. | roue | royauté | royaume
+— | ask=Intrus de la famille de « doux » : douceur, adoucir, doucement, douche | hint=« douche » ressemble à « doux », mais ne parle pas de la même chose. | douche | doucement | douceur
+— | ask=Intrus de la famille de « plat » : plateau, plante, aplatir, platitude | hint=« plante » ressemble à « plat », mais ne parle pas de la même chose. | plante | plateau | platitude
+— | ask=Intrus de la famille de « chaud » : réchauffer, chausson, chauffage, chauffer | hint=« chausson » ressemble à « chaud », mais ne parle pas de la même chose. | chausson | réchauffer | chauffage
+-- seul
+— | ask=Intrus de la famille de « lait » : laitage, laitier, allaiter, laid | laid | laitage | allaiter
+— | ask=Intrus de la famille de « noir » : noix, noirceur, noircir, noirâtre | noix | noirceur | noircir
+— | ask=Intrus de la famille de « fleur » : fleuriste, fleuri, flèche, fleurir | flèche | fleuriste | fleurir
+— | ask=Intrus de la famille de « grand » : grandeur, grandement, agrandir, grappe | grappe | agrandir | grandeur
+— | ask=Intrus de la famille de « vent » : éventail, ventilateur, venteux, ventre | ventre | éventail | ventilateur
+— | ask=Intrus de la famille de « dur » : durcir, dune, dureté, durement | dune | durement | dureté
+— | ask=Intrus de la famille de « neige » : enneigé, nez, neiger, bonhomme de neige | nez | neiger | enneigé
+— | ask=Intrus de la famille de « patin » : patiner, patineur, pâtes, patinoire | pâtes | patiner | patinoire
+— | ask=Intrus de la famille de « jour » : journalier, aujourd’hui, journal, jouet | jouet | aujourd’hui | journal
+— | ask=Intrus de la famille de « froid » : froidement, fromage, froideur, refroidir | fromage | froidement | refroidir
+— | ask=Intrus de la famille de « vol » : voler, volcan, envol, survoler | volcan | voler | survoler
+— | ask=Intrus de la famille de « feuille » : feuillage, fée, feuilleter, feuillu | fée | feuillage | feuillu
+— | ask=Intrus de la famille de « porte » : portier, porc, portail, portière | porc | portail | portier
+— | ask=Intrus de la famille de « port » : porc, portuaire, aéroport, passeport | porc | passeport | portuaire
+— | ask=Intrus de la famille de « boulanger » : boulangère, boulange, boule, boulangerie | boule | boulangère | boulange
+— | ask=Intrus de la famille de « nuage » : nuée, nuageux, ennuager, nul | nul | nuageux | ennuager
+— | ask=Intrus de la famille de « soleil » : ensoleillé, sol, parasol, solaire | sol | ensoleillé | parasol
+— | ask=Intrus de la famille de « rond » : rondeur, rondelle, arrondir, ronfler | ronfler | rondeur | rondelle
+— | ask=Intrus de la famille de « dent » : dentelé, dentier, dentifrice, dinde | dinde | dentelé | dentier
+— | ask=Intrus de la famille de « beurre » : beurrier, beurré, beurrer, beignet | beignet | beurrier | beurré
+-- corrige
+— | ask=Intrus de la famille de « glace » : glacier, gland, glaçon, glacé | gland | glacier | glacé
+— | ask=Intrus de la famille de « mer » : marin, maritime, mère, marée | mère | marin | maritime
+— | ask=Intrus de la famille de « main » : menotte, manuel, matin, manette | matin | manuel | menotte
+— | ask=Intrus de la famille de « école » : scolaire, écolière, écorce, écolier | écorce | écolier | scolaire
+— | ask=Intrus de la famille de « fruit » : fructueux, fruitier, fruité, frite | frite | fruité | fruitier
+— | ask=Intrus de la famille de « pluie » : pleuvoir, pluvieux, plume, parapluie | plume | parapluie | pluvieux
+
+== Le faux ami | ch | hint=Je cherche le morceau qui revient et je vérifie le sens.
+-- aide
+— | ask=Quel mot ressemble à « peindre » mais n’a pas le même sens ? | hint=« peigne » a les mêmes lettres au début, mais ce n’est pas le même sens. | peigne | repeindre | peintre
+— | ask=Quel mot ressemble à « beurre » mais n’a pas le même sens ? | hint=« beignet » a les mêmes lettres au début, mais ce n’est pas le même sens. | beignet | beurré | beurrer
+— | ask=Quel mot ressemble à « fruit » mais n’a pas le même sens ? | hint=« frite » a les mêmes lettres au début, mais ce n’est pas le même sens. | frite | fructueux | fruitier
+— | ask=Quel mot ressemble à « vol » mais n’a pas le même sens ? | hint=« volet » a les mêmes lettres au début, mais ce n’est pas le même sens. | volet | envol | s’envoler
+— | ask=Quel mot ressemble à « grand » mais n’a pas le même sens ? | hint=« graine » a les mêmes lettres au début, mais ce n’est pas le même sens. | graine | agrandir | grandir
+— | ask=Quel mot ressemble à « patin » mais n’a pas le même sens ? | hint=« pâtes » a les mêmes lettres au début, mais ce n’est pas le même sens. | pâtes | patinage | patiner
+-- seul
+— | ask=Quel mot ressemble à « lait » mais n’a pas le même sens ? | laid | allaiter | laiterie
+— | ask=Quel mot ressemble à « long » mais n’a pas le même sens ? | loup | rallonge | allonger
+— | ask=Quel mot ressemble à « nuage » mais n’a pas le même sens ? | nul | nuée | nuageux
+— | ask=Quel mot ressemble à « feuille » mais n’a pas le même sens ? | feutre | feuillage | feuilleter
+— | ask=Quel mot ressemble à « main » mais n’a pas le même sens ? | maman | manier | menotte
+— | ask=Quel mot ressemble à « port » mais n’a pas le même sens ? | porc | aéroport | passeport
+— | ask=Quel mot ressemble à « cheval » mais n’a pas le même sens ? | cheveu | chevalier | chevaucher
+— | ask=Quel mot ressemble à « dessin » mais n’a pas le même sens ? | dessert | dessiner | dessinateur
+— | ask=Quel mot ressemble à « nager » mais n’a pas le même sens ? | nappe | nage | nageoire
+— | ask=Quel mot ressemble à « rouge » mais n’a pas le même sens ? | roue | rouget | rougir
+— | ask=Quel mot ressemble à « pluie » mais n’a pas le même sens ? | plumier | parapluie | pleuvoir
+— | ask=Quel mot ressemble à « porte » mais n’a pas le même sens ? | porc | portail | portier
+— | ask=Quel mot ressemble à « fleur » mais n’a pas le même sens ? | fleuve | fleuri | floraison
+— | ask=Quel mot ressemble à « roi » mais n’a pas le même sens ? | roue | royal | royaume
+— | ask=Quel mot ressemble à « lune » mais n’a pas le même sens ? | lunettes | lunaire | lunatique
+— | ask=Quel mot ressemble à « rond » mais n’a pas le même sens ? | ronce | ronde | rondelle
+— | ask=Quel mot ressemble à « soleil » mais n’a pas le même sens ? | sol | solaire | parasol
+— | ask=Quel mot ressemble à « froid » mais n’a pas le même sens ? | fromage | refroidir | froidement
+— | ask=Quel mot ressemble à « jour » mais n’a pas le même sens ? | jouet | aujourd’hui | journal
+— | ask=Quel mot ressemble à « boulanger » mais n’a pas le même sens ? | bouleau | boulangerie | boulange
+-- corrige
+— | ask=Quel mot ressemble à « neige » mais n’a pas le même sens ? | nage | enneigé | neigeux
+— | ask=Quel mot ressemble à « cuisine » mais n’a pas le même sens ? | cuisse | cuisinière | cuisinier
+— | ask=Quel mot ressemble à « chaud » mais n’a pas le même sens ? | chauve | réchauffer | chauffage
+— | ask=Quel mot ressemble à « lent » mais n’a pas le même sens ? | langue | lenteur | lentement
+— | ask=Quel mot ressemble à « lire » mais n’a pas le même sens ? | lit | lecture | relire
+— | ask=Quel mot ressemble à « école » mais n’a pas le même sens ? | écorce | scolaire | écolier
+
+== Je complète | ch | hint=Je cherche le morceau qui revient et je vérifie le sens.
+-- aide
+— | ask=Un mot de la même famille que « porte » : lequel ? | hint=« portail » : on y retrouve « porte » et le même sens. | portail | porc | portrait
+— | ask=Un mot de la même famille que « patin » : lequel ? | hint=« patiner » : on y retrouve « patin » et le même sens. | patiner | patte | pâtes
+— | ask=Un mot de la même famille que « doux » : lequel ? | hint=« adoucir » : on y retrouve « doux » et le même sens. | adoucir | douze | douche
+— | ask=Un mot de la même famille que « mer » : lequel ? | hint=« amerrir » : on y retrouve « mer » et le même sens. | amerrir | merle | mère
+— | ask=Un mot de la même famille que « rouge » : lequel ? | hint=« rougir » : on y retrouve « rouge » et le même sens. | rougir | route | roue
+— | ask=Un mot de la même famille que « rond » : lequel ? | hint=« arrondir » : on y retrouve « rond » et le même sens. | arrondir | ronce | ronfler
+-- seul
+— | ask=Un mot de la même famille que « cuisine » : lequel ? | cuisinier | cuivre | cuisse
+— | ask=Un mot de la même famille que « plat » : lequel ? | plateau | plante | plage
+— | ask=Un mot de la même famille que « lait » : lequel ? | allaiter | laisse | laid
+— | ask=Un mot de la même famille que « roi » : lequel ? | royaume | roue | roux
+— | ask=Un mot de la même famille que « coiffer » : lequel ? | décoiffer | coffre | coin
+— | ask=Un mot de la même famille que « froid » : lequel ? | froideur | front | fromage
+— | ask=Un mot de la même famille que « neige » : lequel ? | enneigé | nez | nage
+— | ask=Un mot de la même famille que « nuage » : lequel ? | nuée | nuit | nul
+— | ask=Un mot de la même famille que « fleur » : lequel ? | floraison | fleuve | flèche
+— | ask=Un mot de la même famille que « long » : lequel ? | allonger | lourd | loup
+— | ask=Un mot de la même famille que « peindre » : lequel ? | peintre | peigne | peine
+— | ask=Un mot de la même famille que « cheval » : lequel ? | chevalier | cheveu | chèvre
+— | ask=Un mot de la même famille que « nager » : lequel ? | nageoire | neige | nappe
+— | ask=Un mot de la même famille que « noir » : lequel ? | noirceur | noix | nord
+— | ask=Un mot de la même famille que « chaud » : lequel ? | réchauffer | chausson | chauve
+— | ask=Un mot de la même famille que « sel » : lequel ? | dessaler | semaine | selle
+— | ask=Un mot de la même famille que « sucre » : lequel ? | sucrerie | sucette | sureau
+— | ask=Un mot de la même famille que « soleil » : lequel ? | parasol | sol | soldat
+— | ask=Un mot de la même famille que « boulanger » : lequel ? | boulange | bouleau | boule
+— | ask=Un mot de la même famille que « dur » : lequel ? | dureté | duvet | dune
+-- corrige
+— | ask=Un mot de la même famille que « feuille » : lequel ? | feuillu | feutre | fée
+— | ask=Un mot de la même famille que « vol » : lequel ? | voler | volcan | volet
+— | ask=Un mot de la même famille que « pied » : lequel ? | piétiner | piège | pie
+— | ask=Un mot de la même famille que « lire » : lequel ? | lisible | lit | lion
+— | ask=Un mot de la même famille que « sable » : lequel ? | sablier | salade | sabre
+— | ask=Un mot de la même famille que « blanc » : lequel ? | blancheur | blé | bloc
+
+== Je m’entraîne encore | ch | hint=Je cherche le morceau qui revient et je vérifie le sens.
+-- aide
+— | ask=Intrus de la famille de « blanc » : blanchir, blanchâtre, blé, blancheur | hint=« blé » ressemble à « blanc », mais ne parle pas de la même chose. | blé | blanchâtre | blancheur
+— | ask=Intrus de la famille de « port » : passeport, aéroport, portuaire, porc | hint=« porc » ressemble à « port », mais ne parle pas de la même chose. | porc | passeport | aéroport
+— | ask=Intrus de la famille de « sable » : sablé, salade, sableux, ensablé | hint=« salade » ressemble à « sable », mais ne parle pas de la même chose. | salade | sablé | sableux
+— | ask=Intrus de la famille de « neige » : neigeux, nez, bonhomme de neige, enneigé | hint=« nez » ressemble à « neige », mais ne parle pas de la même chose. | nez | neigeux | bonhomme de neige
+— | ask=Intrus de la famille de « cheval » : chevalier, chevalin, chèvre, chevaucher | hint=« chèvre » ressemble à « cheval », mais ne parle pas de la même chose. | chèvre | chevalier | chevalin
+— | ask=Intrus de la famille de « glace » : glisser, glacière, glaçon, glacier | hint=« glisser » ressemble à « glace », mais ne parle pas de la même chose. | glisser | glacier | glaçon
+-- seul
+— | ask=Intrus de la famille de « doux » : doucement, douceur, douche, adoucir | douche | douceur | doucement
+— | ask=Intrus de la famille de « froid » : fromage, refroidir, froideur, froidement | fromage | froideur | refroidir
+— | ask=Intrus de la famille de « sel » : saler, dessaler, salière, selle | selle | dessaler | saler
+— | ask=Intrus de la famille de « main » : manette, menotte, maman, manuel | maman | manuel | menotte
+— | ask=Intrus de la famille de « rouge » : rouget, rougeur, rougeâtre, route | route | rougeâtre | rouget
+— | ask=Intrus de la famille de « roi » : royaume, royal, royauté, roux | roux | royal | royaume
+— | ask=Intrus de la famille de « rond » : rondeur, ronde, arrondir, ronfler | ronfler | arrondir | ronde
+— | ask=Intrus de la famille de « lire » : lecture, lisible, lit, lecteur | lit | lisible | lecture
+— | ask=Intrus de la famille de « nuage » : nuée, nuit, ennuager, nuageux | nuit | ennuager | nuageux
+— | ask=Intrus de la famille de « peindre » : peine, peintre, repeindre, peinture | peine | peinture | repeindre
+— | ask=Intrus de la famille de « cuisine » : cuisinière, cuisse, cuisiner, cuisinier | cuisse | cuisinière | cuisinier
+— | ask=Intrus de la famille de « plat » : plateau, platitude, aplatir, plante | plante | aplatir | plateau
+— | ask=Intrus de la famille de « coiffer » : recoiffer, coiffeur, coiffure, coin | coin | recoiffer | coiffeur
+— | ask=Intrus de la famille de « pluie » : parapluie, plumier, pluvieux, pleuvoir | plumier | pleuvoir | pluvieux
+— | ask=Intrus de la famille de « fleur » : fleuri, fleuriste, flèche, fleurir | flèche | fleurir | fleuriste
+— | ask=Intrus de la famille de « patin » : patiner, pâtes, patineur, patinoire | pâtes | patiner | patineur
+— | ask=Intrus de la famille de « dur » : dune, durement, endurcir, durcir | dune | durement | durcir
+— | ask=Intrus de la famille de « fruit » : frite, fruitier, fructueux, fruité | frite | fruité | fructueux
+— | ask=Intrus de la famille de « lent » : lentille, lentement, lenteur, ralentir | lentille | lentement | lenteur
+— | ask=Intrus de la famille de « nager » : nageur, natation, neige, nage | neige | natation | nageur
+-- corrige
+— | ask=Intrus de la famille de « jour » : joue, journalier, journal, journée | joue | journalier | journée
+— | ask=Intrus de la famille de « pied » : trépied, piéton, pie, piétiner | pie | trépied | piéton
+— | ask=Intrus de la famille de « sucre » : sucré, sureau, sucrier, sucrerie | sureau | sucrerie | sucré
+— | ask=Intrus de la famille de « jardin » : jaune, jardiner, jardinier, jardinage | jaune | jardiner | jardinier
+— | ask=Intrus de la famille de « grand » : grandement, grandir, grappe, grandeur | grappe | grandement | grandir
+— | ask=Intrus de la famille de « fruit » : fructueux, fruité, frite, fruitier | frite | fruitier | fructueux

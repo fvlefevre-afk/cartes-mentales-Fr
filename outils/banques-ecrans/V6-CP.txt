@@ -127,7 +127,7 @@
 — | ask=Que veut dire « passer une nuit blanche » ? | ne pas dormir de la nuit | voir de la neige | dormir dans un lit blanc
 — | ask=Que veut dire « être fier comme un paon » ? | être très fier de soi | avoir des plumes | être très timide
 — | ask=Que veut dire « être rapide comme l’éclair » ? | être très rapide | faire de l’orage | briller
-— | ask=Que veut dire « donner le feu vert » ? | dire oui, permettre | allumer un feu | traverser la rue
+— | ask=Que veut dire « avoir la tête dure » ? | être têtu | avoir mal à la tête | porter un casque
 — | ask=Que veut dire « voir la vie en rose » ? | être toujours content | aimer le rose | porter des lunettes
 — | ask=Que veut dire « broyer du noir » ? | être triste | écraser du charbon | peindre en noir
 — | ask=Que veut dire « avoir les oreilles qui sifflent » ? | sentir qu’on parle de soi | avoir un sifflet | entendre un oiseau

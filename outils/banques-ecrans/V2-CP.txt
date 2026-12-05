@@ -8,7 +8,7 @@
 — | ask=La sorcière tourne la soupe dans son chaudron. — Que veut dire « chaudron » ? | hint=Je relis : « La sorcière tourne la soupe dans son chaudron. » | une grosse marmite | un chapeau | un balai
 -- seul
 — | ask=Le bébé gazouille dans son lit. — Que veut dire « gazouille » ? | il fait de petits bruits doux | il pleure fort | il dort
-— | ask=Le pirate cache son trésor sur une île. — Que veut dire « trésor » ? | des pièces d’or et des bijoux | un bateau | un perroquet
+— | ask=Le pirate a trouvé un trésor sur une île. — Que veut dire « trésor » ? | des pièces d’or et des bijoux | un bateau | un perroquet
 — | ask=Maman épluche les carottes avant de les cuire. — Que veut dire « épluche » ? | elle enlève la peau | elle plante | elle achète
 — | ask=Le chat ronronne sur mes genoux. — Que veut dire « ronronne » ? | il fait un petit bruit content | il griffe | il saute
 — | ask=Le bonhomme de neige fond au soleil. — Que veut dire « fond » ? | il devient de l’eau | il grandit | il marche
@@ -75,7 +75,7 @@
 == Je vérifie | ch | hint=J’écoute toute la phrase : les mots autour m’aident.
 -- aide
 — | ask=L’écureuil grignote une noisette. — Que veut dire « grignote » ? | hint=Je relis : « L’écureuil grignote une noisette. » | il mange par petits bouts | il lance | il cache
-— | ask=Le marchand pèse les pommes de terre sur la balance. — Que veut dire « balance » ? | hint=Je relis : « Le marchand pèse les pommes de terre sur la balance. » | l’objet qui sert à peser | un sac | une caisse
+— | ask=Le marchand pèse les carottes sur la balance. — Que veut dire « balance » ? | hint=Je relis : « Le marchand pèse les carottes sur la balance. » | l’objet qui sert à peser | un sac | une caisse
 — | ask=Le facteur glisse la lettre dans la boîte. — Que veut dire « glisse » ? | hint=Je relis : « Le facteur glisse la lettre dans la boîte. » | il fait entrer doucement | il déchire | il lit
 — | ask=Le bébé dort dans son berceau. — Que veut dire « berceau » ? | hint=Je relis : « Le bébé dort dans son berceau. » | un petit lit de bébé | une poussette | un jouet
 — | ask=Les feuilles mortes craquent sous mes pieds. — Que veut dire « craquent » ? | hint=Je relis : « Les feuilles mortes craquent sous mes pieds. » | elles font un petit bruit sec | elles poussent | elles volent

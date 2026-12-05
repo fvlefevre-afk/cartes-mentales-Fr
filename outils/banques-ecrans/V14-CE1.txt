@@ -1,0 +1,147 @@
+== Familier | ch | hint=Je choisis selon la personne à qui je parle.
+-- aide
+— | ask=Quel mot est du langage familier ? dormir, roupiller, sommeiller | hint=« roupiller », on le dit avec les copains. | roupiller | dormir | sommeiller
+— | ask=Quel mot est du langage familier ? rigoler, rire, s’esclaffer | hint=« rigoler », on le dit avec les copains. | rigoler | rire | s’esclaffer
+— | ask=Quel mot est du langage familier ? bosser, travailler, œuvrer | hint=« bosser », on le dit avec les copains. | bosser | travailler | œuvrer
+— | ask=Quel mot est du langage familier ? dingue, fou, insensé | hint=« dingue », on le dit avec les copains. | dingue | fou | insensé
+— | ask=Tu parles à un copain dans la cour. Que dis-tu ? | hint=Avec un copain, je peux parler familier. | T’as vu ma nouvelle bécane ? | Avez-vous remarqué ma nouvelle bicyclette ?
+— | ask=Tu racontes ton week-end à ton meilleur ami. Que dis-tu ? | hint=Avec un copain, je peux parler familier. | C’était trop bien, on s’est marrés ! | Ce fut un moment fort agréable.
+-- seul
+— | ask=Quel mot est du langage familier ? casser la croûte, manger, se restaurer | casser la croûte | manger | se restaurer
+— | ask=Quel mot est du langage familier ? dérober, piquer, voler | piquer | voler | dérober
+— | ask=Quel mot est du langage familier ? divertissant, drôle, marrant | marrant | drôle | divertissant
+— | ask=Quel mot est du langage familier ? causer, parler, s’entretenir | causer | parler | s’entretenir
+— | ask=Quel mot est du langage familier ? comprendre, piger, saisir | piger | comprendre | saisir
+— | ask=Quel mot est du langage familier ? craintif, peureux, trouillard | trouillard | peureux | craintif
+— | ask=Ton cousin te demande si tu as faim. Que réponds-tu ? | Ouais, j’ai trop la dalle ! | Certes, je mangerais volontiers.
+— | ask=Quel mot est du langage familier ? commettre une erreur, se planter, se tromper | se planter | se tromper | commettre une erreur
+— | ask=Quel mot est du langage familier ? disgracieux, laid, moche | moche | laid | disgracieux
+— | ask=Quel mot est du langage familier ? flâner, se balader, se promener | se balader | se promener | flâner
+— | ask=Quel mot est du langage familier ? le bahut, le collège, l’établissement scolaire | le bahut | le collège | l’établissement scolaire
+— | ask=Quel mot est du langage familier ? balèze, fort, vigoureux | balèze | fort | vigoureux
+— | ask=Tu dis à ta copine que le film t’a plu. Que dis-tu ? | Il était génial, ce film ! | Ce long métrage m’a fort diverti.
+— | ask=Quel mot est du langage familier ? un flic, un gardien de la paix, un policier | un flic | un policier | un gardien de la paix
+— | ask=Quel mot est du langage familier ? se divertir, se marrer, s’amuser | se marrer | s’amuser | se divertir
+— | ask=Tu joues avec ton petit frère. Que dis-tu ? | Allez, viens, on joue au foot ! | Je vous propose une partie de football.
+— | ask=Quel mot est du langage familier ? la peur, la trouille, l’effroi | la trouille | la peur | l’effroi
+— | ask=Quel mot est du langage familier ? la bouffe, la nourriture, les mets | la bouffe | la nourriture | les mets
+— | ask=Tu demandes un crayon à ton voisin de table. Que dis-tu ? | Tu me passes ton crayon ? | Pourriez-vous avoir l’obligeance de me prêter votre crayon ?
+— | ask=Quel mot est du langage familier ? le boulot, le labeur, le travail | le boulot | le travail | le labeur
+-- corrige
+— | ask=Quel mot est du langage familier ? se dépêcher, se grouiller, se hâter | se grouiller | se dépêcher | se hâter
+— | ask=Quel mot est du langage familier ? une baraque, une demeure, une maison | une baraque | une maison | une demeure
+— | ask=Quel mot est du langage familier ? contempler, regarder, zieuter | zieuter | regarder | contempler
+— | ask=Quel mot est du langage familier ? un vélo, une bicyclette, une bécane | une bécane | un vélo | une bicyclette
+— | ask=Tu cries à ton ami pendant un jeu de cache-cache. Que dis-tu ? | Trouvé ! T’es trop nul pour te cacher ! | Je vous ai découvert, cher ami.
+— | ask=Tu dis à ta sœur que tu es fatigué. Que dis-tu ? | Je suis crevé, je vais au lit. | Je suis las, je vais prendre du repos.
+
+== Courant | ch | hint=Je choisis selon la personne à qui je parle.
+-- aide
+— | ask=Quel mot est du langage courant ? rigoler, rire, s’esclaffer | hint=« rire », on le dit à tout le monde, en classe. | rire | rigoler | s’esclaffer
+— | ask=Quel mot est du langage courant ? extrêmement, très, vachement | hint=« très », on le dit à tout le monde, en classe. | très | vachement | extrêmement
+— | ask=Quel mot est du langage courant ? se divertir, se marrer, s’amuser | hint=« s’amuser », on le dit à tout le monde, en classe. | s’amuser | se marrer | se divertir
+— | ask=Quel mot est du langage courant ? bosser, travailler, œuvrer | hint=« travailler », on le dit à tout le monde, en classe. | travailler | bosser | œuvrer
+— | ask=Tu écris un mot à la maîtresse. Quelle phrase convient ? | hint=Avec un adulte, je parle en langage courant. | Madame, j’ai oublié mon cahier à la maison. | J’ai paumé mon cahier, m’dame.
+— | ask=Tu demandes ton chemin à une dame dans la rue. Que dis-tu ? | hint=Avec un adulte, je parle en langage courant. | Bonjour madame, où est la gare, s’il vous plaît ? | Hé, c’est où la gare ?
+-- seul
+— | ask=Quel mot est du langage courant ? le bahut, le collège, l’établissement scolaire | le collège | le bahut | l’établissement scolaire
+— | ask=Quel mot est du langage courant ? un flic, un gardien de la paix, un policier | un policier | un flic | un gardien de la paix
+— | ask=Quel mot est du langage courant ? chialer, pleurer, sangloter | pleurer | chialer | sangloter
+— | ask=Quel mot est du langage courant ? la peur, la trouille, l’effroi | la peur | la trouille | l’effroi
+— | ask=Quel mot est du langage courant ? casser la croûte, manger, se restaurer | manger | casser la croûte | se restaurer
+— | ask=Quel mot est du langage courant ? le boulot, le labeur, le travail | le travail | le boulot | le labeur
+— | ask=Tu écris une lettre au directeur pour une sortie. Quelle phrase convient ? | Monsieur, nous aimerions visiter le musée. | Coucou, on veut aller au musée.
+— | ask=Quel mot est du langage courant ? divertissant, drôle, marrant | drôle | marrant | divertissant
+— | ask=Quel mot est du langage courant ? dérober, piquer, voler | voler | piquer | dérober
+— | ask=Quel mot est du langage courant ? des chaussures, des godasses, des souliers | des chaussures | des godasses | des souliers
+— | ask=Quel mot est du langage courant ? une automobile, une bagnole, une voiture | une voiture | une bagnole | une automobile
+— | ask=Tu présentes ton exposé devant la classe. Comment commences-tu ? | Aujourd’hui, je vais vous parler des loups. | Bon ben, les loups, voilà quoi.
+— | ask=Tu téléphones à ta grand-mère pour la remercier. Que dis-tu ? | Merci beaucoup pour le cadeau, mamie. | Merci pour le truc, c’est sympa.
+— | ask=Quel mot est du langage courant ? la bouffe, la nourriture, les mets | la nourriture | la bouffe | les mets
+— | ask=Quel mot est du langage courant ? se dépêcher, se grouiller, se hâter | se dépêcher | se grouiller | se hâter
+— | ask=Quel mot est du langage courant ? flâner, se balader, se promener | se promener | se balader | flâner
+— | ask=Quel mot est du langage courant ? craintif, peureux, trouillard | peureux | trouillard | craintif
+— | ask=Quel mot est du langage courant ? crevé, fatigué, las | fatigué | crevé | las
+— | ask=Tu réponds au docteur qui t’examine. Que dis-tu ? | J’ai mal à la gorge depuis hier. | J’ai trop mal au cou, quoi.
+— | ask=Quel mot est du langage courant ? balèze, fort, vigoureux | fort | balèze | vigoureux
+-- corrige
+— | ask=Quel mot est du langage courant ? comprendre, piger, saisir | comprendre | piger | saisir
+— | ask=Quel mot est du langage courant ? un vélo, une bicyclette, une bécane | un vélo | une bécane | une bicyclette
+— | ask=Quel mot est du langage courant ? certes, ouais, oui | oui | ouais | certes
+— | ask=Quel mot est du langage courant ? un ami, un camarade, un pote | un ami | un pote | un camarade
+— | ask=La boulangère te demande ce que tu veux. Que réponds-tu ? | Je voudrais une baguette, s’il vous plaît. | File-moi une baguette.
+— | ask=Tu t’excuses auprès de la voisine d’avoir fait du bruit. Que dis-tu ? | Excusez-moi pour le bruit, madame. | Désolé pour le boucan, hein.
+
+== Soutenu | ch | hint=Je choisis selon la personne à qui je parle.
+-- aide
+— | ask=Quel mot est du langage soutenu ? dingue, fou, insensé | hint=« insensé », c’est un mot très soigné, des contes. | insensé | dingue | fou
+— | ask=Quel mot est du langage soutenu ? impeccable, nickel, propre | hint=« impeccable », c’est un mot très soigné, des contes. | impeccable | nickel | propre
+— | ask=Quel mot est du langage soutenu ? des chaussures, des godasses, des souliers | hint=« des souliers », c’est un mot très soigné, des contes. | des souliers | des godasses | des chaussures
+— | ask=Quel mot est du langage soutenu ? un ami, un camarade, un pote | hint=« un camarade », c’est un mot très soigné, des contes. | un camarade | un pote | un ami
+— | ask=Dans un conte, le roi parle à sa cour. Que dit-il ? | hint=Dans un conte ou un discours, le langage est soutenu. | Je vous prie de bien vouloir vous asseoir. | Allez, asseyez-vous, quoi !
+— | ask=Le directeur fait un discours à la fête de l’école. Que dit-il ? | hint=Dans un conte ou un discours, le langage est soutenu. | Je suis très honoré de vous accueillir ce soir. | Salut tout le monde, ça roule ?
+-- seul
+— | ask=Quel mot est du langage soutenu ? craintif, peureux, trouillard | craintif | trouillard | peureux
+— | ask=Quel mot est du langage soutenu ? le bahut, le collège, l’établissement scolaire | l’établissement scolaire | le bahut | le collège
+— | ask=Quel mot est du langage soutenu ? un vélo, une bicyclette, une bécane | une bicyclette | une bécane | un vélo
+— | ask=Dans une lettre ancienne, un marquis écrit à un ami. Quelle phrase convient ? | Mon cher ami, je me réjouis de votre visite. | Salut mon pote, trop content que tu viennes.
+— | ask=Quel mot est du langage soutenu ? une baraque, une demeure, une maison | une demeure | une baraque | une maison
+— | ask=Un vieux sage parle dans une légende. Que dit-il ? | Mon enfant, la patience est une grande qualité. | Faut pas être pressé, gamin.
+— | ask=Quel mot est du langage soutenu ? la bouffe, la nourriture, les mets | les mets | la bouffe | la nourriture
+— | ask=Le maire remercie les habitants. Que dit-il ? | Je vous remercie chaleureusement de votre présence. | Merci d’être venus, c’est cool.
+— | ask=Quel mot est du langage soutenu ? dormir, roupiller, sommeiller | sommeiller | roupiller | dormir
+— | ask=Quel mot est du langage soutenu ? contempler, regarder, zieuter | contempler | zieuter | regarder
+— | ask=Quel mot est du langage soutenu ? se dépêcher, se grouiller, se hâter | se hâter | se grouiller | se dépêcher
+— | ask=Une fée parle au héros dans un conte. Que dit-elle ? | Approche, jeune homme, et écoute-moi bien. | Viens là, toi, et écoute.
+— | ask=Quel mot est du langage soutenu ? causer, parler, s’entretenir | s’entretenir | causer | parler
+— | ask=Quel mot est du langage soutenu ? casser la croûte, manger, se restaurer | se restaurer | casser la croûte | manger
+— | ask=Quel mot est du langage soutenu ? extrêmement, très, vachement | extrêmement | vachement | très
+— | ask=Quel mot est du langage soutenu ? commettre une erreur, se planter, se tromper | commettre une erreur | se planter | se tromper
+— | ask=Quel mot est du langage soutenu ? balèze, fort, vigoureux | vigoureux | balèze | fort
+— | ask=Quel mot est du langage soutenu ? bosser, travailler, œuvrer | œuvrer | bosser | travailler
+— | ask=Quel mot est du langage soutenu ? un flic, un gardien de la paix, un policier | un gardien de la paix | un flic | un policier
+— | ask=Quel mot est du langage soutenu ? une automobile, une bagnole, une voiture | une automobile | une bagnole | une voiture
+-- corrige
+— | ask=Quel mot est du langage soutenu ? le boulot, le labeur, le travail | le labeur | le boulot | le travail
+— | ask=Quel mot est du langage soutenu ? dérober, piquer, voler | dérober | piquer | voler
+— | ask=Quel mot est du langage soutenu ? comprendre, piger, saisir | saisir | piger | comprendre
+— | ask=Quel mot est du langage soutenu ? la peur, la trouille, l’effroi | l’effroi | la trouille | la peur
+— | ask=Le présentateur ouvre le concert de l’école. Que dit-il ? | Mesdames et messieurs, le spectacle va commencer. | Bon, ça commence, taisez-vous.
+— | ask=Une reine accueille ses invités dans un conte. Que dit-elle ? | Soyez les bienvenus en mon château. | Entrez, faites comme chez vous, les gars.
+
+== Je m’entraîne encore | ch | hint=Je choisis selon la personne à qui je parle.
+-- aide
+— | ask=Quel mot est du langage familier ? chialer, pleurer, sangloter | hint=« chialer », on le dit avec les copains. | chialer | pleurer | sangloter
+— | ask=Quel mot est du langage familier ? se divertir, se marrer, s’amuser | hint=« se marrer », on le dit avec les copains. | se marrer | s’amuser | se divertir
+— | ask=Quel mot est du langage courant ? une automobile, une bagnole, une voiture | hint=« une voiture », on le dit à tout le monde, en classe. | une voiture | une bagnole | une automobile
+— | ask=Quel mot est du langage soutenu ? une baraque, une demeure, une maison | hint=« une demeure », c’est un mot très soigné, des contes. | une demeure | une baraque | une maison
+— | ask=Quel mot est du langage courant ? divertissant, drôle, marrant | hint=« drôle », on le dit à tout le monde, en classe. | drôle | marrant | divertissant
+— | ask=Quel mot est du langage soutenu ? dérober, piquer, voler | hint=« dérober », c’est un mot très soigné, des contes. | dérober | piquer | voler
+-- seul
+— | ask=Quel mot est du langage courant ? crevé, fatigué, las | fatigué | crevé | las
+— | ask=Quel mot est du langage courant ? certes, ouais, oui | oui | ouais | certes
+— | ask=Quel mot est du langage familier ? partir, prendre congé, se barrer | se barrer | partir | prendre congé
+— | ask=Quel mot est du langage courant ? un flic, un gardien de la paix, un policier | un policier | un flic | un gardien de la paix
+— | ask=Quel mot est du langage familier ? le bahut, le collège, l’établissement scolaire | le bahut | le collège | l’établissement scolaire
+— | ask=Quel mot est du langage familier ? casser la croûte, manger, se restaurer | casser la croûte | manger | se restaurer
+— | ask=Quel mot est du langage familier ? un ami, un camarade, un pote | un pote | un ami | un camarade
+— | ask=Quel mot est du langage soutenu ? commettre une erreur, se planter, se tromper | commettre une erreur | se planter | se tromper
+— | ask=Quel mot est du langage familier ? un vélo, une bicyclette, une bécane | une bécane | un vélo | une bicyclette
+— | ask=Quel mot est du langage familier ? causer, parler, s’entretenir | causer | parler | s’entretenir
+— | ask=Quel mot est du langage familier ? rigoler, rire, s’esclaffer | rigoler | rire | s’esclaffer
+— | ask=Quel mot est du langage soutenu ? craintif, peureux, trouillard | craintif | trouillard | peureux
+— | ask=Quel mot est du langage familier ? des chaussures, des godasses, des souliers | des godasses | des chaussures | des souliers
+— | ask=Quel mot est du langage soutenu ? contempler, regarder, zieuter | contempler | zieuter | regarder
+— | ask=Quel mot est du langage soutenu ? se dépêcher, se grouiller, se hâter | se hâter | se grouiller | se dépêcher
+— | ask=Quel mot est du langage courant ? extrêmement, très, vachement | très | vachement | extrêmement
+— | ask=Quel mot est du langage soutenu ? balèze, fort, vigoureux | vigoureux | balèze | fort
+— | ask=Quel mot est du langage soutenu ? la bouffe, la nourriture, les mets | les mets | la bouffe | la nourriture
+— | ask=Quel mot est du langage soutenu ? flâner, se balader, se promener | flâner | se balader | se promener
+— | ask=Quel mot est du langage soutenu ? le boulot, le labeur, le travail | le labeur | le boulot | le travail
+-- corrige
+— | ask=Quel mot est du langage familier ? impeccable, nickel, propre | nickel | propre | impeccable
+— | ask=Quel mot est du langage soutenu ? bosser, travailler, œuvrer | œuvrer | bosser | travailler
+— | ask=Quel mot est du langage courant ? comprendre, piger, saisir | comprendre | piger | saisir
+— | ask=Quel mot est du langage courant ? dingue, fou, insensé | fou | dingue | insensé
+— | ask=Quel mot est du langage courant ? dormir, roupiller, sommeiller | dormir | roupiller | sommeiller
+— | ask=Quel mot est du langage courant ? disgracieux, laid, moche | laid | moche | disgracieux

@@ -1,0 +1,147 @@
+== Les expressions | ch | hint=Je me demande si l’image est vraie.
+-- aide
+— | ask=Que veut dire « être né sous une bonne étoile » ? | hint=Ce n’est pas pour de vrai : « être né sous une bonne étoile », c’est avoir de la chance. | avoir de la chance | être né le soir | aimer les étoiles
+— | ask=Que veut dire « ne pas avoir froid aux yeux » ? | hint=Ce n’est pas pour de vrai : « ne pas avoir froid aux yeux », c’est être courageux. | être courageux | porter des lunettes | avoir chaud
+— | ask=Que veut dire « prendre ses jambes à son cou » ? | hint=Ce n’est pas pour de vrai : « prendre ses jambes à son cou », c’est s’enfuir en courant. | s’enfuir en courant | se faire mal au cou | faire de la gymnastique
+— | ask=Que veut dire « faire chou blanc » ? | hint=Ce n’est pas pour de vrai : « faire chou blanc », c’est ne rien trouver, échouer. | ne rien trouver, échouer | cuisiner un chou | planter des choux
+— | ask=Que veut dire « raconter des salades » ? | hint=Ce n’est pas pour de vrai : « raconter des salades », c’est raconter des mensonges. | raconter des mensonges | faire une salade | aimer les légumes
+— | ask=Que veut dire « avoir un coup de foudre » ? | hint=Ce n’est pas pour de vrai : « avoir un coup de foudre », c’est tomber amoureux tout de suite. | tomber amoureux tout de suite | être touché par l’orage | avoir peur de l’orage
+-- seul
+— | ask=Que veut dire « rouler sur l’or » ? | être très riche | rouler à vélo | porter des bijoux
+— | ask=Que veut dire « avoir le cafard » ? | être triste | avoir un insecte | avoir peur du noir
+— | ask=Que veut dire « avoir une langue de vipère » ? | dire du mal des autres | avoir mal à la langue | avoir peur des serpents
+— | ask=Que veut dire « tirer les vers du nez » ? | faire parler quelqu’un | se moucher | soigner un nez
+— | ask=Que veut dire « jeter un œil » ? | regarder rapidement | lancer quelque chose | fermer les yeux
+— | ask=Que veut dire « avoir plusieurs cordes à son arc » ? | savoir faire beaucoup de choses | tirer à l’arc | jouer de la guitare
+— | ask=Que veut dire « ce n’est pas la mer à boire » ? | ce n’est pas si difficile | l’eau de mer est salée | il fait beau
+— | ask=Que veut dire « avoir une peur bleue » ? | avoir très peur | aimer le bleu | être tout bleu
+— | ask=Que veut dire « se mettre le doigt dans l’œil » ? | se tromper complètement | se faire mal à l’œil | montrer du doigt
+— | ask=Que veut dire « être à côté de la plaque » ? | se tromper, ne pas comprendre | être près de la cuisinière | avoir mal au dos
+— | ask=Que veut dire « avoir la gorge serrée » ? | être ému, avoir envie de pleurer | porter une écharpe | avoir mal à la gorge
+— | ask=Que veut dire « c’est du gâteau » ? | c’est très facile | c’est un dessert | c’est sucré
+— | ask=Que veut dire « être pris la main dans le sac » ? | être surpris en train de faire une bêtise | chercher dans son sac | avoir un sac
+— | ask=Que veut dire « jeter l’argent par les fenêtres » ? | dépenser beaucoup sans compter | lancer des pièces dehors | ouvrir la fenêtre
+— | ask=Que veut dire « être sur les dents » ? | être très occupé, énervé | avoir mal aux dents | se brosser les dents
+— | ask=Que veut dire « être sur un petit nuage » ? | être très heureux | voler en avion | regarder le ciel
+— | ask=Que veut dire « en faire tout un fromage » ? | exagérer l’importance d’une chose | cuisiner du fromage | aimer le fromage
+— | ask=Que veut dire « être blanc comme un linge » ? | être très pâle | être bien lavé | porter du blanc
+— | ask=Que veut dire « s’en mordre les doigts » ? | regretter | avoir faim | se ronger les ongles
+— | ask=Que veut dire « tomber des nues » ? | être très surpris | tomber du ciel | tomber d’un arbre
+-- corrige
+— | ask=Que veut dire « prendre la poudre d’escampette » ? | s’enfuir | se maquiller | faire le ménage
+— | ask=Que veut dire « avoir le pied marin » ? | ne pas avoir le mal de mer | avoir de grands pieds | nager vite
+— | ask=Que veut dire « faire mouche » ? | viser juste | attraper une mouche | faire du bruit
+— | ask=Que veut dire « se faire un sang d’encre » ? | s’inquiéter beaucoup | se tacher d’encre | écrire beaucoup
+— | ask=Que veut dire « cracher le morceau » ? | avouer | recracher sa nourriture | manger trop vite
+— | ask=Que veut dire « tendre l’oreille » ? | écouter attentivement | avoir mal à l’oreille | tirer l’oreille
+
+== Sens propre | ch | hint=Je me demande si l’image est vraie.
+-- aide
+— | ask=Sens propre ou sens figuré ? La fusée part vers la lune. | hint=Les mots disent exactement ce qui se passe. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Le vélo roule sur la route. | hint=Les mots disent exactement ce qui se passe. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Tom a la tête dans les nuages. | hint=C’est une image : ce n’est pas pour de vrai. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le maître a une voix de velours. | hint=C’est une image : ce n’est pas pour de vrai. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Nous grimpons sur la montagne. | hint=Les mots disent exactement ce qui se passe. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Le ciel est en colère ce soir. | hint=C’est une image : ce n’est pas pour de vrai. | sens figuré | sens propre
+-- seul
+— | ask=Sens propre ou sens figuré ? Le chat joue avec une corde. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Je caresse le cou de mon poney. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? De gros nuages cachent le soleil. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Ce problème est un vrai casse-tête. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le soleil caresse mon visage. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Papi casse une pierre avec un marteau. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Le roi est en colère contre le chevalier. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? La souris file dans son trou. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Le temps file à toute vitesse. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Il pleut des cordes. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Cette nouvelle m’a glacé le sang. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le vent hurle dans la cheminée. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Je mets des glaçons dans le jus d’orange. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Mon frère a un cœur de pierre. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le casque protège la tête du cycliste. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Mamie coud un coussin en velours. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Ce film me casse les oreilles. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le chaton dort sur le canapé. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? La maison dort sous la neige. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le lapin a de longues oreilles. | sens propre | sens figuré
+-- corrige
+— | ask=Sens propre ou sens figuré ? Une montagne de cadeaux attend sous le sapin. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le bébé hurle dans son lit. | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Zoé a une mémoire d’éléphant. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Lina est dans la lune. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Hugo a la tête dure. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le lion dévore sa proie. | sens propre | sens figuré
+
+== Sens figuré | ch | hint=Je me demande si l’image est vraie.
+-- aide
+— | ask=Le vieux château a une histoire riche. — Que veut dire « riche » ici ? | hint=C’est une image : « riche » veut dire ici « pleine de choses ». | pleine de choses | avec beaucoup d’argent | très chère
+— | ask=Cette idée a germé dans sa tête. — Que veut dire « germé » ici ? | hint=C’est une image : « germé » veut dire ici « elle est née peu à peu ». | elle est née peu à peu | elle a poussé comme une graine | elle a disparu
+— | ask=La foule gronde devant le stade. — Que veut dire « gronde » ici ? | hint=C’est une image : « gronde » veut dire ici « elle fait un bruit sourd de colère ». | elle fait un bruit sourd de colère | elle punit | elle chante
+— | ask=Un torrent de larmes coule sur ses joues. — Que veut dire « torrent » ici ? | hint=C’est une image : « torrent » veut dire ici « une grande quantité ». | une grande quantité | une rivière de montagne | une goutte
+— | ask=Une vague de froid arrive sur la France. — Que veut dire « vague » ici ? | hint=C’est une image : « vague » veut dire ici « une grande quantité qui arrive d’un coup ». | une grande quantité qui arrive d’un coup | une vague de la mer | un nuage
+— | ask=La lune veille sur la ville. — Que veut dire « veille » ici ? | hint=C’est une image : « veille » veut dire ici « elle semble surveiller ». | elle semble surveiller | elle ne dort pas | elle se lève
+-- seul
+— | ask=Lucas dévore son livre. — Que veut dire « dévore » ici ? | il le lit avec passion | il le mange | il le déchire
+— | ask=Les mots lui manquent. — Que veut dire « manquent » ici ? | il ne trouve pas quoi dire | il a perdu ses livres | il oublie son nom
+— | ask=La colère monte en lui. — Que veut dire « monte » ici ? | elle grandit | elle grimpe à l’échelle | elle descend
+— | ask=Mon père a une faim de loup. — Que veut dire « faim de loup » ici ? | une très grande faim | un loup affamé | un petit creux
+— | ask=Le bruit m’a sauté aux oreilles. — Que veut dire « sauté aux oreilles » ici ? | il s’est entendu d’un coup | il a bondi | il m’a mordu
+— | ask=Le silence règne dans la classe. — Que veut dire « règne » ici ? | il est partout | il est roi | il pleut
+— | ask=La ville s’éveille doucement. — Que veut dire « s’éveille » ici ? | elle commence à s’animer | elle ouvre les yeux | elle s’endort
+— | ask=Le moteur de la voiture ronronne. — Que veut dire « ronronne » ici ? | il fait un bruit doux et régulier | il fait comme un chat | il est cassé
+— | ask=Le vent siffle dans les arbres. — Que veut dire « siffle » ici ? | il fait un bruit aigu | il joue d’un sifflet | il appelle un chien
+— | ask=Le prix des fraises a grimpé. — Que veut dire « grimpé » ici ? | il a augmenté | il est monté à l’arbre | il est tombé
+— | ask=Les feuilles dansent dans le vent. — Que veut dire « dansent » ici ? | elles bougent dans tous les sens | elles font un spectacle | elles chantent
+— | ask=Mon cœur bat la chamade. — Que veut dire « bat la chamade » ici ? | il bat très vite | il frappe quelqu’un | il s’arrête
+— | ask=Le gâteau a fondu dans ma bouche. — Que veut dire « fondu » ici ? | il était très tendre | il a coulé | il a brûlé
+— | ask=Les vagues se fâchent contre les rochers. — Que veut dire « se fâchent » ici ? | elles frappent fort | elles crient | elles boudent
+— | ask=La route serpente dans la montagne. — Que veut dire « serpente » ici ? | elle fait des virages | elle mord | elle rampe
+— | ask=La neige recouvre le village d’un manteau blanc. — Que veut dire « manteau » ici ? | une couche qui couvre tout | un vêtement chaud | un drap
+— | ask=Le soleil se couche derrière la colline. — Que veut dire « se couche » ici ? | il disparaît à l’horizon | il va au lit | il s’allonge
+— | ask=La rivière dort au fond de la vallée. — Que veut dire « dort » ici ? | elle est calme | elle ronfle | elle se couche
+— | ask=Le ruisseau chante sous les pierres. — Que veut dire « chante » ici ? | il fait un joli bruit | il fait un concert | il pleure
+— | ask=Le printemps frappe à la porte. — Que veut dire « frappe à la porte » ici ? | il arrive bientôt | il toque à la porte | il casse la porte
+-- corrige
+— | ask=Le jardin s’habille de fleurs au printemps. — Que veut dire « s’habille » ici ? | il se couvre | il met un manteau | il se lave
+— | ask=Le temps passe vite pendant les vacances. — Que veut dire « passe » ici ? | il s’écoule | il traverse la rue | il marche
+— | ask=Le chat a une fourrure de velours. — Que veut dire « de velours » ici ? | très douce | en tissu | très chaude
+— | ask=Le feu dévore la forêt. — Que veut dire « dévore » ici ? | il brûle tout | il mange | il éteint
+— | ask=Le ciel pleure depuis ce matin. — Que veut dire « pleure » ici ? | il pleut | il est triste | il crie
+— | ask=Ma sœur a les nerfs à vif. — Que veut dire « à vif » ici ? | elle s’énerve très vite | elle est blessée | elle court vite
+
+== Je m’entraîne encore | ch | hint=Je me demande si l’image est vraie.
+-- aide
+— | ask=Que veut dire « avoir des yeux derrière la tête » ? | hint=Ce n’est pas pour de vrai : « avoir des yeux derrière la tête », c’est tout voir. | tout voir | avoir quatre yeux | porter des lunettes
+— | ask=Que veut dire « avoir le moral dans les chaussettes » ? | hint=Ce n’est pas pour de vrai : « avoir le moral dans les chaussettes », c’est être triste, découragé. | être triste, découragé | avoir des chaussettes | avoir froid aux pieds
+— | ask=Que veut dire « être aux anges » ? | hint=Ce n’est pas pour de vrai : « être aux anges », c’est être très heureux. | être très heureux | voler dans le ciel | faire un rêve
+— | ask=Que veut dire « faire la sourde oreille » ? | hint=Ce n’est pas pour de vrai : « faire la sourde oreille », c’est faire semblant de ne pas entendre. | faire semblant de ne pas entendre | avoir mal aux oreilles | chanter faux
+— | ask=Que veut dire « se casser la tête » ? | hint=Ce n’est pas pour de vrai : « se casser la tête », c’est se donner beaucoup de mal pour trouver. | se donner beaucoup de mal pour trouver | tomber par terre | avoir mal à la tête
+— | ask=Que veut dire « il n’y a pas un chat » ? | hint=Ce n’est pas pour de vrai : « il n’y a pas un chat », c’est il n’y a personne. | il n’y a personne | les chats sont partis | il y a des chiens
+-- seul
+— | ask=Que veut dire « être comme deux gouttes d’eau » ? | se ressembler beaucoup | être mouillé | pleurer
+— | ask=Que veut dire « avoir l’eau à la bouche » ? | avoir très envie de manger | avoir soif | se brosser les dents
+— | ask=Que veut dire « passer du coq à l’âne » ? | changer de sujet sans raison | aller à la ferme | nourrir les animaux
+— | ask=Que veut dire « se serrer les coudes » ? | s’aider les uns les autres | se faire mal au coude | se tenir le bras
+— | ask=Que veut dire « avoir la grosse tête » ? | se croire meilleur que les autres | avoir mal à la tête | porter un gros chapeau
+— | ask=Que veut dire « avoir une araignée au plafond » ? | être un peu fou | avoir peur des araignées | ne pas faire le ménage
+— | ask=Que veut dire « tomber à pic » ? | arriver au bon moment | tomber d’une falaise | se faire mal
+— | ask=Que veut dire « revenir à ses moutons » ? | revenir au sujet | garder des moutons | rentrer à la ferme
+— | ask=Que veut dire « avoir la main lourde » ? | mettre trop de quelque chose | avoir une grosse main | porter des sacs
+— | ask=Que veut dire « mettre les pieds dans le plat » ? | dire une chose gênante sans le faire exprès | marcher dans une assiette | faire la cuisine
+— | ask=Que veut dire « rire jaune » ? | rire en se forçant | rire très fort | porter du jaune
+— | ask=Que veut dire « garder la tête froide » ? | rester calme | mettre un bonnet | avoir froid
+— | ask=Que veut dire « avoir la tête sur les épaules » ? | être raisonnable | avoir un long cou | être très grand
+— | ask=Que veut dire « mener quelqu’un par le bout du nez » ? | lui faire faire tout ce qu’on veut | lui tenir le nez | le moucher
+— | ask=Que veut dire « faire la grasse matinée » ? | se lever tard | manger beaucoup le matin | faire un gâteau
+— | ask=Que veut dire « avoir un œil de lynx » ? | voir très bien | avoir un œil malade | ressembler à un chat
+— | ask=Que veut dire « avoir le bras long » ? | connaître des gens importants | avoir de grands bras | être très grand
+— | ask=Que veut dire « avoir des doigts de fée » ? | être très habile de ses mains | avoir une baguette magique | avoir de longs doigts
+— | ask=Que veut dire « en mettre sa main au feu » ? | en être sûr | se brûler | allumer un feu
+— | ask=Que veut dire « faire l’école buissonnière » ? | ne pas aller à l’école sans permission | faire classe dehors | planter des buissons
+-- corrige
+— | ask=Que veut dire « coûter un bras » ? | coûter très cher | se casser le bras | ne rien coûter
+— | ask=Que veut dire « chercher une aiguille dans une botte de foin » ? | chercher une chose presque impossible à trouver | coudre un bouton | ranger la grange
+— | ask=Que veut dire « avoir la banane » ? | être de bonne humeur, sourire | manger une banane | avoir faim
+— | ask=Que veut dire « couper les cheveux en quatre » ? | compliquer les choses pour rien | aller chez le coiffeur | avoir les cheveux courts
+— | ask=Que veut dire « avoir la pêche » ? | être en pleine forme | manger un fruit | aller à la pêche
+— | ask=Que veut dire « faire d’une pierre deux coups » ? | réussir deux choses à la fois | lancer deux pierres | casser une pierre

@@ -1,0 +1,147 @@
+== La phrase m’aide | ch | hint=Je lis toute la phrase, puis je cherche un mot connu.
+-- aide
+— | ask=La sorcière mélange la potion dans sa grande marmite. — Que veut dire « marmite » ? | hint=Les mots autour m’aident : « marmite », c’est « une grande casserole ». | une grande casserole | un balai | un chapeau
+— | ask=Le loup s’approche à pas feutrés : personne ne l’entend. — Que veut dire « à pas feutrés » ? | hint=Les mots autour m’aident : « à pas feutrés », c’est « sans bruit ». | sans bruit | en courant | en criant
+— | ask=Au cirque, l’acrobate fait des cabrioles sur la piste. — Que veut dire « cabrioles » ? | hint=Les mots autour m’aident : « cabrioles », c’est « des sauts et des culbutes ». | des sauts et des culbutes | des grimaces | des chansons
+— | ask=Le marchand vante ses tomates : « Les meilleures du marché ! » — Que veut dire « vante » ? | hint=Les mots autour m’aident : « vante », c’est « il dit qu’elles sont très bonnes ». | il dit qu’elles sont très bonnes | il les jette | il les mange
+— | ask=Le chaton miaule devant sa gamelle vide : il a faim. — Que veut dire « gamelle » ? | hint=Les mots autour m’aident : « gamelle », c’est « le bol où il mange ». | le bol où il mange | son panier | son jouet
+— | ask=Le petit chien jappe joyeusement quand Nina rentre. — Que veut dire « jappe » ? | hint=Les mots autour m’aident : « jappe », c’est « il aboie avec une petite voix ». | il aboie avec une petite voix | il dort | il mange
+-- seul
+— | ask=Le serpent rampe sous les feuilles sans faire de bruit. — Que veut dire « rampe » ? | il avance en glissant sur le sol | il saute | il vole
+— | ask=Le berger rassemble son troupeau de moutons avant la nuit. — Que veut dire « troupeau » ? | un groupe d’animaux | une cabane | un chien
+— | ask=La pluie a détrempé le terrain de football : il est plein de boue. — Que veut dire « détrempé » ? | très mouillé | très sec | très propre
+— | ask=Nous avons pique-niqué à l’ombre d’un grand chêne. — Que veut dire « ombre » ? | un endroit sans soleil | une maison | une rivière
+— | ask=Après la course, Hugo est en sueur : son tee-shirt est tout mouillé. — Que veut dire « en sueur » ? | il transpire | il a froid | il a soif
+— | ask=Le singe se balance de branche en branche dans la jungle. — Que veut dire « jungle » ? | une forêt très épaisse des pays chauds | un désert | une ville
+— | ask=Le château est entouré de douves remplies d’eau. — Que veut dire « douves » ? | des fossés pleins d’eau | des murs | des tours
+— | ask=La foule applaudit le chanteur à la fin du concert. — Que veut dire « foule » ? | beaucoup de gens ensemble | un musicien | une salle vide
+— | ask=Le hibou hulule dans la nuit, perché sur une branche. — Que veut dire « hulule » ? | il pousse son cri | il vole | il mange
+— | ask=La rivière déborde : l’eau envahit les champs. — Que veut dire « déborde » ? | elle sort de son lit | elle gèle | elle sèche
+— | ask=Le vieux livre est poussiéreux : personne ne l’a ouvert depuis longtemps. — Que veut dire « poussiéreux » ? | couvert de poussière | tout neuf | mouillé
+— | ask=Le savant observe les étoiles avec une lunette. — Que veut dire « lunette » ? | un instrument pour voir loin | une loupe | un livre
+— | ask=Le potier façonne un vase avec de l’argile. — Que veut dire « façonne » ? | il lui donne une forme | il le casse | il le vend
+— | ask=La tortue avance à une allure très lente. — Que veut dire « allure » ? | la vitesse | la carapace | la maison
+— | ask=La fusée décolle dans un bruit assourdissant : on se bouche les oreilles. — Que veut dire « assourdissant » ? | très fort | très doux | très court
+— | ask=Le gardien verrouille la porte du musée tous les soirs. — Que veut dire « verrouille » ? | il la ferme à clé | il la peint | il l’ouvre
+— | ask=Inès est très soigneuse : son cahier est toujours propre. — Que veut dire « soigneuse » ? | elle fait attention à ses affaires | elle est malade | elle est rapide
+— | ask=Le vent souffle en rafales : il faut tenir son parapluie. — Que veut dire « rafales » ? | des coups de vent très forts | des gouttes | des nuages
+— | ask=L’explorateur traverse le désert à dos de chameau. — Que veut dire « explorateur » ? | celui qui part découvrir des pays | un marchand | un cuisinier
+— | ask=Le chef cuisinier goûte la sauce avant de la servir. — Que veut dire « servir » ? | la donner aux gens à table | la jeter | la cuire
+-- corrige
+— | ask=Le petit prince est le cadet de la famille : il est né en dernier. — Que veut dire « cadet » ? | le plus jeune | le plus vieux | le plus grand
+— | ask=Le bébé gazouille dans son lit en regardant le mobile. — Que veut dire « mobile » ? | les jouets qui tournent au-dessus du lit | un téléphone | une couverture
+— | ask=Tom est rassasié : il ne peut plus rien avaler. — Que veut dire « rassasié » ? | il n’a plus faim | il a très faim | il est malade
+— | ask=Le skieur dévale la piste à toute vitesse. — Que veut dire « dévale » ? | il descend très vite | il monte | il s’arrête
+— | ask=Le facteur glisse le courrier dans la boîte aux lettres. — Que veut dire « courrier » ? | les lettres et les paquets | le pain | le journal télévisé
+— | ask=L’ogre a un appétit féroce : il dévore trois poulets d’un coup. — Que veut dire « féroce » ? | très grand, terrible | tout petit | gentil
+
+== Un mot caché | ch | hint=Je cherche un mot que je connais dans le mot nouveau.
+-- aide
+— | ask=« patinoire » : quel mot connu reconnais-tu dedans ? | hint=Dans « patinoire », j’entends « patin ». | patin · l’endroit où l’on fait du patin | patte · la patte | pâtes · des pâtes
+— | ask=« plumier » : quel mot connu reconnais-tu dedans ? | hint=Dans « plumier », j’entends « plume ». | plume · une boîte pour les plumes et crayons | pluie · il pleut | pluriel · plusieurs
+— | ask=« lionceau » : quel mot connu reconnais-tu dedans ? | hint=Dans « lionceau », j’entends « lion ». | lion · un petit lion | lier · attacher | ligne · un trait
+— | ask=« dortoir » : quel mot connu reconnais-tu dedans ? | hint=Dans « dortoir », j’entends « dormir ». | dormir · la salle où l’on dort | dorer · rendre doré | dos · le dos
+— | ask=« bergerie » : quel mot connu reconnais-tu dedans ? | hint=Dans « bergerie », j’entends « berger ». | berger · où dorment les moutons du berger | berge · le bord de la rivière | bergère · un fauteuil
+— | ask=« dentiste » : quel mot connu reconnais-tu dedans ? | hint=Dans « dentiste », j’entends « dent ». | dent · le docteur des dents | dentelle · un tissu | dans · dans la maison
+-- seul
+— | ask=« poussin » : quel mot connu reconnais-tu dedans ? | pousser · il pousse | poule · le petit de la poule | pouce · le doigt
+— | ask=« fruitier » : quel mot connu reconnais-tu dedans ? | fruit · un arbre qui donne des fruits | frite · une frite | frit · cuit dans l’huile
+— | ask=« jardinier » : quel mot connu reconnais-tu dedans ? | jardin · celui qui s’occupe du jardin | jarre · un grand vase | jaune · une couleur
+— | ask=« sablier » : quel mot connu reconnais-tu dedans ? | sable · un objet pour mesurer le temps avec du sable | sabre · une épée | sablé · un biscuit
+— | ask=« lavabo » : quel mot connu reconnais-tu dedans ? | laver · où l’on se lave les mains | lave · la lave du volcan | lavande · une fleur
+— | ask=« porcelet » : quel mot connu reconnais-tu dedans ? | porc · un petit cochon | portail · une grande porte | porte · une porte
+— | ask=« saladier » : quel mot connu reconnais-tu dedans ? | salade · le plat pour la salade | salle · une salle | sale · pas propre
+— | ask=« poissonnier » : quel mot connu reconnais-tu dedans ? | poisson · celui qui vend du poisson | poison · un produit dangereux | poids · le poids
+— | ask=« encrier » : quel mot connu reconnais-tu dedans ? | encre · le petit pot pour l’encre | encore · encore une fois | ancre · l’ancre du bateau
+— | ask=« bijoutier » : quel mot connu reconnais-tu dedans ? | bijou · celui qui vend des bijoux | bille · une bille | biche · un animal
+— | ask=« pâtissier » : quel mot connu reconnais-tu dedans ? | pâte · celui qui fait les gâteaux | patte · une patte | pâté · du pâté
+— | ask=« éléphanteau » : quel mot connu reconnais-tu dedans ? | éléphant · un petit éléphant | élève · un élève | éléments · des éléments
+— | ask=« souricière » : quel mot connu reconnais-tu dedans ? | souris · le piège à souris | sourire · il sourit | sourcil · au-dessus de l’œil
+— | ask=« fleuriste » : quel mot connu reconnais-tu dedans ? | fleur · la personne qui vend des fleurs | fleuve · une grande rivière | flèche · une flèche
+— | ask=« louveteau » : quel mot connu reconnais-tu dedans ? | loup · un petit loup | loupe · une loupe pour voir | louer · louer un vélo
+— | ask=« chevalier » : quel mot connu reconnais-tu dedans ? | cheval · celui qui monte à cheval | cheveu · un cheveu | chèvre · une chèvre
+— | ask=« pommier » : quel mot connu reconnais-tu dedans ? | pomme · l’arbre qui donne des pommes | pommade · une crème | paume · la main
+— | ask=« ânon » : quel mot connu reconnais-tu dedans ? | âne · le petit de l’âne | année · une année | anneau · une bague
+— | ask=« ourson » : quel mot connu reconnais-tu dedans ? | ours · un petit ours | ourlet · le bord d’un pantalon | ouragan · une tempête
+— | ask=« boulangerie » : quel mot connu reconnais-tu dedans ? | boulanger · le magasin du boulanger | boule · une boule | bouleau · un arbre
+-- corrige
+— | ask=« glacier » : quel mot connu reconnais-tu dedans ? | glace · celui qui vend des glaces | glisser · il glisse | gland · le fruit du chêne
+— | ask=« laitier » : quel mot connu reconnais-tu dedans ? | lait · celui qui vend du lait | laid · pas beau | laisse · la laisse du chien
+— | ask=« poulailler » : quel mot connu reconnais-tu dedans ? | poule · la maison des poules | pouls · le cœur qui bat | poulie · une roue
+— | ask=« nageur » : quel mot connu reconnais-tu dedans ? | nager · la personne qui nage | neige · il neige | nez · le nez
+— | ask=« cerisier » : quel mot connu reconnais-tu dedans ? | cerise · l’arbre qui donne des cerises | cercle · un rond | cerf · un animal
+— | ask=« fermier » : quel mot connu reconnais-tu dedans ? | ferme · celui qui s’occupe de la ferme | fermer · fermer la porte | fer · le fer
+
+== Je vérifie | ch | hint=Je remplace le mot par son sens : la phrase doit rester juste.
+-- aide
+— | ask=Le lapin s’est réfugié dans son terrier pour échapper au renard. — Que veut dire « réfugié » ? | hint=Je remplace « réfugié » par « il s’est mis à l’abri » : ça va avec le reste. | il s’est mis à l’abri | il s’est perdu | il s’est endormi
+— | ask=Les enfants pataugent dans les flaques avec leurs bottes. — Que veut dire « pataugent » ? | hint=Je remplace « pataugent » par « ils marchent dans l’eau » : ça va avec le reste. | ils marchent dans l’eau | ils nagent | ils dorment
+— | ask=Après la neige, les enfants font une bataille de boules de neige : ils sont ravis. — Que veut dire « ravis » ? | hint=Je remplace « ravis » par « très contents » : ça va avec le reste. | très contents | très tristes | très fâchés
+— | ask=Les feuilles mortes tourbillonnent dans le vent d’automne. — Que veut dire « tourbillonnent » ? | hint=Je remplace « tourbillonnent » par « elles tournent en l’air » : ça va avec le reste. | elles tournent en l’air | elles poussent | elles brûlent
+— | ask=L’araignée tisse sa toile entre deux branches. — Que veut dire « tisse » ? | hint=Je remplace « tisse » par « elle fabrique avec des fils » : ça va avec le reste. | elle fabrique avec des fils | elle mange | elle casse
+— | ask=Le pâtissier saupoudre le gâteau de sucre glace. — Que veut dire « saupoudre » ? | hint=Je remplace « saupoudre » par « il en met un peu partout dessus » : ça va avec le reste. | il en met un peu partout dessus | il le coupe | il le cuit
+-- seul
+— | ask=La porte grince quand on l’ouvre : il faut mettre de l’huile. — Que veut dire « grince » ? | elle fait un bruit aigu | elle se ferme | elle se casse
+— | ask=Le vent est si fort que les branches ploient vers le sol. — Que veut dire « ploient » ? | elles se courbent | elles brillent | elles fleurissent
+— | ask=Le voleur s’est faufilé par la fenêtre ouverte. — Que veut dire « s’est faufilé » ? | il est passé en se glissant | il est tombé | il a crié
+— | ask=Le vent a emporté mon chapeau : je cours pour le rattraper. — Que veut dire « rattraper » ? | l’attraper de nouveau | le perdre | le laver
+— | ask=Le vieux pont est vermoulu : le bois est rongé par les vers. — Que veut dire « vermoulu » ? | abîmé, troué par les vers | tout neuf | peint en vert
+— | ask=Le chat a griffé le canapé : il y a des trous partout. — Que veut dire « griffé » ? | il l’a abîmé avec ses griffes | il l’a lavé | il l’a léché
+— | ask=Le prince galope jusqu’au château sur son destrier. — Que veut dire « destrier » ? | un cheval | un carrosse | un vélo
+— | ask=Le chien est fidèle : il suit son maître partout. — Que veut dire « fidèle » ? | il reste toujours avec lui | il est méchant | il est perdu
+— | ask=Le randonneur est exténué après dix kilomètres de marche. — Que veut dire « exténué » ? | très fatigué | très content | très en forme
+— | ask=Le clown fait rire les enfants avec ses pitreries. — Que veut dire « pitreries » ? | des blagues, des grimaces | des chansons tristes | des tours de magie
+— | ask=Au marché, la marchande emballe les fleurs dans du papier. — Que veut dire « emballe » ? | elle les entoure de papier | elle les jette | elle les arrose
+— | ask=Le chat a renversé le verre : il y a du lait partout sur la table. — Que veut dire « renversé » ? | il l’a fait tomber | il l’a rempli | il l’a lavé
+— | ask=Le petit oiseau est tombé du nid : il est sans défense. — Que veut dire « sans défense » ? | il ne peut pas se protéger | il est très fort | il est caché
+— | ask=Le marin jette l’ancre pour que son bateau ne bouge plus. — Que veut dire « ancre » ? | l’objet lourd qui retient le bateau | la voile | la rame
+— | ask=Les pompiers éteignent l’incendie avec leurs lances. — Que veut dire « incendie » ? | un grand feu | une fête | une inondation
+— | ask=Le vase est en porcelaine : il faut le manier avec précaution. — Que veut dire « avec précaution » ? | en faisant très attention | très vite | sans regarder
+— | ask=Le cheval s’abreuve à la rivière après la longue promenade. — Que veut dire « s’abreuve » ? | il boit | il se lave | il nage
+— | ask=La glace fond au soleil : il n’en reste qu’une flaque. — Que veut dire « flaque » ? | un peu d’eau par terre | un glaçon | une rivière
+— | ask=Nous avons cueilli des myrtilles dans la forêt pour faire une tarte. — Que veut dire « myrtilles » ? | de petits fruits bleus | des champignons | des fleurs
+— | ask=Le chien a déterré un vieil os au fond du jardin. — Que veut dire « déterré » ? | il l’a sorti de la terre | il l’a caché | il l’a mangé
+-- corrige
+— | ask=Le lion guette sa proie, caché dans les hautes herbes. — Que veut dire « proie » ? | l’animal qu’il veut attraper | sa maman | son abri
+— | ask=Le cerf brame dans la forêt : on l’entend de loin. — Que veut dire « brame » ? | il pousse son cri | il mange | il dort
+— | ask=Les hirondelles reviennent au printemps pour faire leur nid. — Que veut dire « hirondelles » ? | des oiseaux | des fleurs | des papillons
+— | ask=Après la tempête, le jardin est jonché de feuilles et de branches. — Que veut dire « jonché » ? | couvert | vide | propre
+— | ask=Mon frère est frileux : il porte toujours un gros pull. — Que veut dire « frileux » ? | il a vite froid | il a vite chaud | il est grand
+— | ask=La maman canard veille sur ses petits au bord de la mare. — Que veut dire « veille » ? | elle surveille | elle dort | elle mange
+
+== Je m’entraîne encore | ch | hint=Je lis toute la phrase, puis je cherche un mot connu.
+-- aide
+— | ask=La neige tombe à gros flocons sur le village. — Que veut dire « flocons » ? | hint=Les mots autour m’aident : « flocons », c’est « les petits morceaux de neige ». | les petits morceaux de neige | les nuages | les gouttes de pluie
+— | ask=La maîtresse distribue les cahiers : chaque élève reçoit le sien. — Que veut dire « distribue » ? | hint=Les mots autour m’aident : « distribue », c’est « elle les donne à chacun ». | elle les donne à chacun | elle les ramasse | elle les range
+— | ask=Le pirate enterre son coffre sur une île déserte. — Que veut dire « déserte » ? | hint=Les mots autour m’aident : « déserte », c’est « où il n’y a personne ». | où il n’y a personne | pleine de monde | très chaude
+— | ask=Le dragon crache des flammes et tout le village s’enfuit. — Que veut dire « s’enfuit » ? | hint=Les mots autour m’aident : « s’enfuit », c’est « il se sauve ». | il se sauve | il dort | il danse
+— | ask=Le ciel est menaçant : de gros nuages noirs arrivent. — Que veut dire « menaçant » ? | hint=Les mots autour m’aident : « menaçant », c’est « il annonce l’orage ». | il annonce l’orage | il est tout bleu | il est clair
+— | ask=Le boulanger se lève à l’aube, quand le jour se lève à peine. — Que veut dire « l’aube » ? | hint=Les mots autour m’aident : « l’aube », c’est « le tout début du jour ». | le tout début du jour | le soir | midi
+-- seul
+— | ask=Le maçon monte le mur avec des briques et du ciment. — Que veut dire « ciment » ? | une pâte qui colle les briques | de la peinture | du sable fin
+— | ask=Mamie raccommode la chaussette trouée avec du fil et une aiguille. — Que veut dire « raccommode » ? | elle la répare en cousant | elle la jette | elle la lave
+— | ask=La souris file dans son trou dès qu’elle voit le chat. — Que veut dire « file » ? | elle part très vite | elle dort | elle mange
+— | ask=La princesse vit dans un somptueux château plein de dorures. — Que veut dire « somptueux » ? | très beau et très riche | très petit | abandonné
+— | ask=Le bûcheron fend les bûches avec sa hache. — Que veut dire « fend » ? | il coupe en deux | il ramasse | il brûle
+— | ask=Il pleut : Lina enfile son ciré jaune pour ne pas être mouillée. — Que veut dire « ciré » ? | un manteau qui protège de la pluie | un bonnet | un parapluie
+— | ask=Le soleil est éblouissant : je mets mes lunettes noires. — Que veut dire « éblouissant » ? | si fort qu’il gêne les yeux | très froid | très faible
+— | ask=L’écureuil fait des provisions de noisettes pour l’hiver. — Que veut dire « provisions » ? | des réserves de nourriture | des cadeaux | des jouets
+— | ask=Le bébé sommeille dans son landau. — Que veut dire « sommeille » ? | il dort | il pleure | il joue
+— | ask=Le jardinier taille la haie avec de grands ciseaux. — Que veut dire « haie » ? | une rangée d’arbustes | une barrière en fer | une fleur
+— | ask=Le lutin malicieux joue des tours aux habitants du village. — Que veut dire « malicieux » ? | qui aime faire des farces | très triste | très gentil
+— | ask=Le pêcheur remonte son filet plein de poissons. — Que veut dire « filet » ? | un grand sac fait de fils | un seau | une canne
+— | ask=Le chevalier brandit son épée au-dessus de sa tête. — Que veut dire « brandit » ? | il la lève en l’agitant | il la range | il la casse
+— | ask=Le boulanger enfourne les baguettes dans le four très chaud. — Que veut dire « enfourne » ? | il les met au four | il les coupe | il les vend
+— | ask=Papi bricole dans son garage : il répare une vieille chaise. — Que veut dire « bricole » ? | il fait de petits travaux | il dort | il cuisine
+— | ask=Le chamois grimpe sur les rochers de la montagne. — Que veut dire « chamois » ? | un animal des montagnes | un oiseau | un poisson
+— | ask=Le gâteau embaume toute la maison : quelle bonne odeur ! — Que veut dire « embaume » ? | il sent très bon | il brûle | il refroidit
+— | ask=Le petit garçon trépigne de colère et tape des pieds. — Que veut dire « trépigne » ? | il frappe le sol avec ses pieds | il chante | il court vite
+— | ask=Les élèves chahutent dans le couloir : la directrice arrive. — Que veut dire « chahutent » ? | ils font du bruit et s’agitent | ils travaillent | ils dorment
+— | ask=Il fait sombre dans le grenier : on n’y voit presque rien. — Que veut dire « sombre » ? | il n’y a pas beaucoup de lumière | il fait chaud | c’est grand
+-- corrige
+— | ask=Ma petite sœur est espiègle : elle cache mes chaussons pour rire. — Que veut dire « espiègle » ? | coquine, farceuse | sage | triste
+— | ask=Lucas chuchote un secret à l’oreille de son ami. — Que veut dire « secret » ? | une chose qu’on ne dit à personne | une chanson | une blague
+— | ask=Zoé a égaré son écharpe : elle la cherche partout. — Que veut dire « égaré » ? | elle l’a perdue | elle l’a lavée | elle l’a donnée
+— | ask=Le vieil arbre est creux : une chouette y a fait son nid. — Que veut dire « creux » ? | vide à l’intérieur | plein | très jeune
+— | ask=Le chat s’étire au soleil, puis il se pelotonne sur le coussin. — Que veut dire « se pelotonne » ? | il se met en boule | il saute | il se lave
+— | ask=La fillette est intrépide : elle n’a peur de rien. — Que veut dire « intrépide » ? | très courageuse | très peureuse | très fatiguée
