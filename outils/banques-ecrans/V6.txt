@@ -1,0 +1,221 @@
+== Même son, autre sens | ch | hint=Même son, mais pas le même sens.
+-- aide
+— | ask=Lequel est un homonyme de « pain » ? | hint=Un arbre qui reste vert l’hiver. | pin | pont | pied
+— | ask=Lequel est un homonyme de « sel » ? | hint=On s’assoit dessus à cheval. | selle | seul | sol
+— | ask=Lequel est un homonyme de « cou » ? | hint=On le donne avec la main ou le pied. | coup | cour | col
+— | ask=Lequel est un homonyme de « chant » ? | hint=Le fermier y sème du blé. | champ | chat | chou
+— | ask=Lequel est un homonyme de « saut » ? | hint=On y met de l’eau. | seau | sou | sel
+— | ask=Lequel est un homonyme de « conte » ? | hint=On le fait avec des nombres. | compte | conque | côte
+-- seul
+— | ask=Lequel est un homonyme de « point » ? | poing | pont | pain
+— | ask=Lequel est un homonyme de « sang » ? | cent | son | seau
+— | ask=Lequel est un homonyme de « vin » ? | vingt | vent | vol
+— | ask=Lequel est un homonyme de « lait » ? | laid | lit | loup
+— | ask=Lequel est un homonyme de « tante » ? | tente | table | tasse
+— | ask=Lequel est un homonyme de « chêne » ? | chaîne | chien | chaise
+— | ask=Lequel est un homonyme de « pâte » ? | patte | pot | pâté
+— | ask=Lequel est un homonyme de « salle » ? | sale | sel | sol
+— | ask=Lequel est un homonyme de « cygne » ? | signe | singe | cigale
+— | ask=Lequel est un homonyme de « encre » ? | ancre | encore | antre
+— | ask=Lequel est un homonyme de « boue » ? | bout | bois | bus
+— | ask=Lequel est un homonyme de « mai » ? | mais | mot | mur
+— | ask=Lequel est un homonyme de « port » ? | porc | part | pot
+— | ask=Lequel est un homonyme de « voix » ? | voie | vie | vue
+— | ask=Lequel est un homonyme de « foie » ? | fois | feu | fée
+— | ask=Lequel est un homonyme de « temps » ? | taon | thé | toit
+— | ask=Lequel est un homonyme de « air » ? | aire | eau | or
+— | ask=Lequel est un homonyme de « cœur » ? | chœur | cour | car
+— | ask=Lequel est un homonyme de « pois » ? | poids | poil | puits
+— | ask=Lequel est un homonyme de « mot » ? | maux | mur | mou
+-- corrige
+— | ask=Lequel est un homonyme de « sot » ? | seau | sou | sol
+— | ask=Lequel est un homonyme de « cour » ? | court | car | cœur
+— | ask=Lequel est un homonyme de « roue » ? | roux | rue | rose
+— | ask=Lequel est un homonyme de « dé » ? | dés | dos | doux
+— | ask=Lequel est un homonyme de « faim » ? | fin | fan | fou
+— | ask=Lequel est un homonyme de « toit » ? | toi | tôt | tas
+
+== Écrits autrement | ch | ask=Complète avec le bon mot. | fill=circ | hint=Je lis la phrase : le mot doit avoir du sens.
+-- aide
+Je range mes cahiers dans mon ___. | hint=Ce qu’on porte sur le dos pour aller à l’école. | sac | sec
+Le fermier sème du blé dans son ___. | hint=Un terrain cultivé. | champ | chant
+Le boxeur donne un ___ de poing. | hint=Un choc. | coup | cou
+Nous dormons sous la ___ au camping. | hint=Un abri de toile. | tente | tante
+Le bateau jette l’___ dans le port. | hint=Un objet lourd qui retient le bateau. | ancre | encre
+Il remplit le ___ d’eau à la fontaine. | hint=Un récipient. | seau | saut
+-- seul
+Le chat a une ___ blessée. | patte | pâte
+Maman prépare une ___ à crêpes. | pâte | patte
+J’ai ___ ans aujourd’hui. | cinq | sain
+La girafe a un long ___. | cou | coup
+Le ___ pousse dans la forêt de montagne. | pin | pain
+Le boulanger fait cuire le ___. | pain | pin
+Ma ___ habite à Lyon avec mon oncle. | tante | tente
+Il écrit avec de l’___ bleue. | encre | ancre
+Le cheval porte une ___ en cuir. | selle | sel
+Ajoute un peu de ___ dans la soupe. | sel | selle
+Le ___ blanc nage sur le lac. | cygne | signe
+Il me fait un ___ de la main. | signe | cygne
+La ___ du chanteur est très belle. | voix | voie
+Le train roule sur la ___ ferrée. | voie | voix
+Le cochon est aussi appelé le ___. | porc | port
+Les bateaux sont amarrés au ___. | port | porc
+Il pleut : les chaussures sont pleines de ___. | boue | bout
+Je tiens la corde par un ___. | bout | boue
+Le ___ chante à l’église. | chœur | cœur
+Mon ___ bat très vite après la course. | cœur | chœur
+-- corrige
+Cette boîte pèse un gros ___. | poids | pois
+J’ai mangé des petits ___ avec du riz. | pois | poids
+Il serre le ___ de colère. | poing | point
+Je mets un ___ à la fin de la phrase. | point | poing
+La ___ de l’école est pleine d’enfants. | cour | court
+La salle de classe est ___ : il faut la nettoyer. | sale | salle
+
+== Écrits pareil | ch | hint=Le déterminant m’aide : « un » et « le » sont masculins ; « une » et « la » sont féminins.
+-- aide
+Papa verse la pâte dans le moule. | ask=Ici, « moule » veut dire… | hint=« le moule » : masculin. | un récipient pour la cuisson | un coquillage
+Nous avons mangé des moules au restaurant. | ask=Ici, « moules » veut dire… | hint=On les mange : ce sont des coquillages. | des coquillages | des récipients
+Le mousse nettoie le pont du bateau. | ask=Ici, « mousse » veut dire… | hint=« le mousse » : un jeune marin. | un jeune marin | de la mousse de savon
+La mousse pousse sur les rochers. | ask=Ici, « mousse » veut dire… | hint=« la mousse » : une petite plante. | une petite plante verte | un jeune marin
+Ouvre ton cahier à la page dix. | ask=Ici, « page » veut dire… | hint=« la page » : féminin. | un côté d’une feuille | un jeune serviteur du roi
+Le page apporte un message au roi. | ask=Ici, « page » veut dire… | hint=« le page » : masculin. | un jeune serviteur du roi | un côté d’une feuille
+-- seul
+Maman fait cuire les crêpes dans la poêle. | ask=Ici, « poêle » veut dire… | une casserole plate | un appareil de chauffage
+Le poêle chauffe toute la maison. | ask=Ici, « poêle » veut dire… | un appareil de chauffage | une casserole plate
+Le vent gonfle la voile du bateau. | ask=Ici, « voile » veut dire… | une grande toile | un tissu sur le visage
+La mariée porte un voile blanc. | ask=Ici, « voile » veut dire… | un tissu sur le visage | une grande toile de bateau
+J’ai taché la manche de mon pull. | ask=Ici, « manche » veut dire… | la partie qui couvre le bras | la partie qu’on tient d’un outil
+Le manche du balai est cassé. | ask=Ici, « manche » veut dire… | la partie qu’on tient | la partie d’un vêtement
+Les bottes rouges sont à la mode. | ask=Ici, « mode » veut dire… | ce qui plaît en ce moment | la façon de faire
+Lis le mode d’emploi avant de jouer. | ask=Ici, « mode » veut dire… | la façon de faire | ce qui plaît en ce moment
+Le vase est plein de tulipes. | ask=Ici, « vase » veut dire… | un récipient pour les fleurs | de la boue au fond de l’eau
+Nos pieds s’enfoncent dans la vase de l’étang. | ask=Ici, « vase » veut dire… | de la boue au fond de l’eau | un récipient pour les fleurs
+Papy fait un petit somme après le repas. | ask=Ici, « somme » veut dire… | une courte sieste | le résultat d’une addition
+La somme de deux et trois est cinq. | ask=Ici, « somme » veut dire… | le résultat d’une addition | une courte sieste
+La pendule sonne midi. | ask=Ici, « pendule » veut dire… | une horloge | un poids qui se balance
+Le pendule se balance de gauche à droite. | ask=Ici, « pendule » veut dire… | un poids qui se balance | une horloge
+Je poste une lettre à la poste. | ask=Ici, « la poste » veut dire… | le bureau où l’on envoie le courrier | une télévision
+Le poste de télévision est en panne. | ask=Ici, « poste » veut dire… | un appareil | le bureau du courrier
+Le cuisinier sort le gâteau du moule. | ask=Ici, « moule » veut dire… | un récipient pour la cuisson | un coquillage
+La moule s’accroche au rocher. | ask=Ici, « moule » veut dire… | un coquillage | un récipient pour la cuisson
+Au dessert, nous mangeons une mousse au chocolat. | ask=Ici, « mousse » veut dire… | une crème légère | un jeune marin
+Le page tient la traîne de la reine. | ask=Ici, « page » veut dire… | un jeune serviteur | un côté d’une feuille
+-- corrige
+Le capitaine appelle le mousse. | ask=Ici, « mousse » veut dire… | un jeune marin | une petite plante
+Il tourne la page de son album. | ask=Ici, « page » veut dire… | un côté d’une feuille | un jeune serviteur
+Le marin hisse la voile. | ask=Ici, « voile » veut dire… | une grande toile | un tissu sur le visage
+Il retrousse ses manches pour laver. | ask=Ici, « manches » veut dire… | les parties qui couvrent les bras | des parties d’outils
+La poêle est encore chaude. | ask=Ici, « poêle » veut dire… | une casserole plate | un appareil de chauffage
+Je mets la lettre dans la boîte de la poste. | ask=Ici, « poste » veut dire… | le service du courrier | un appareil
+
+== Un mot, plusieurs sens | ch | hint=La phrase m’aide.
+-- aide
+La souris grignote le fromage. | ask=Ici, « souris » veut dire… | hint=Elle mange du fromage. | un animal | un objet d’ordinateur
+Je clique avec la souris. | ask=Ici, « souris » veut dire… | hint=On clique avec. | un objet d’ordinateur | un animal
+Il se regarde dans la glace. | ask=Ici, « glace » veut dire… | hint=On s’y regarde. | un miroir | un dessert
+Je mange une glace à la fraise. | ask=Ici, « glace » veut dire… | hint=On la mange. | un dessert | un miroir
+Le pied de la table est cassé. | ask=Ici, « pied » veut dire… | hint=La table n’a pas de corps. | la partie qui soutient | la partie du corps
+L’avion a une aile abîmée. | ask=Ici, « aile » veut dire… | hint=Un avion n’a pas de plumes. | la partie qui le porte en l’air | une partie d’oiseau
+-- seul
+Je pose mes bras sur les bras du fauteuil. | ask=Ici, « les bras du fauteuil » veut dire… | les côtés où l’on s’appuie | des bras humains
+Le peigne a perdu une dent. | ask=Ici, « dent » veut dire… | une pointe du peigne | une dent de la bouche
+Léa est en tête de la course. | ask=Ici, « en tête » veut dire… | à la première place | sur la tête
+Le nez de l’avion est pointu. | ask=Ici, « nez » veut dire… | l’avant de l’avion | le nez du pilote
+Le cycliste monte le col. | ask=Ici, « col » veut dire… | un passage en montagne | le haut d’une chemise
+J’ai une pièce de deux euros. | ask=Ici, « pièce » veut dire… | une pièce de monnaie | une salle de la maison
+Notre maison a cinq pièces. | ask=Ici, « pièces » veut dire… | des salles | des pièces de monnaie
+Le facteur apporte une lettre. | ask=Ici, « lettre » veut dire… | un courrier | un signe de l’alphabet
+La lettre A est une voyelle. | ask=Ici, « lettre » veut dire… | un signe de l’alphabet | un courrier
+Elle a eu une bonne note en dictée. | ask=Ici, « note » veut dire… | un résultat | un son de musique
+Le piano joue une note aiguë. | ask=Ici, « note » veut dire… | un son de musique | un résultat
+Je trace un trait avec ma règle. | ask=Ici, « règle » veut dire… | un objet pour tracer | une loi du jeu
+Il ne respecte pas la règle du jeu. | ask=Ici, « règle » veut dire… | une loi du jeu | un objet pour tracer
+Nous faisons la queue à la cantine. | ask=Ici, « faire la queue » veut dire… | attendre en file | avoir une queue
+Le chien remue la queue. | ask=Ici, « queue » veut dire… | une partie de l’animal | une file d’attente
+Nous descendons par la bouche du métro. | ask=Ici, « bouche » veut dire… | l’entrée | la bouche d’une personne
+Le vélo a perdu sa chaîne. | ask=Ici, « chaîne » veut dire… | une suite d’anneaux | une chaîne de télévision
+Je regarde une émission sur la deuxième chaîne. | ask=Ici, « chaîne » veut dire… | une chaîne de télévision | une suite d’anneaux
+J’apprends la table de trois. | ask=Ici, « table » veut dire… | une table de multiplication | un meuble
+La cuisinière prépare le repas. | ask=Ici, « cuisinière » veut dire… | une personne qui cuisine | un appareil de cuisson
+-- corrige
+Maman a allumé la cuisinière. | ask=Ici, « cuisinière » veut dire… | un appareil de cuisson | une personne qui cuisine
+J’ai perdu la clé de la maison. | ask=Ici, « clé » veut dire… | un objet pour ouvrir | une solution
+Il étale la carte de France. | ask=Ici, « carte » veut dire… | un plan d’un pays | une carte à jouer
+Je tire une carte du jeu. | ask=Ici, « carte » veut dire… | une carte à jouer | un plan d’un pays
+La chèvre broute au pied de la montagne. | ask=Ici, « au pied » veut dire… | en bas | sur le pied
+Le menuisier a une scie aux dents pointues. | ask=Ici, « dents » veut dire… | des pointes de la scie | des dents de la bouche
+
+== La phrase m’aide | ch | ask=Complète avec le bon mot. | fill=circ | hint=Je lis toute la phrase.
+-- aide
+Mon pull est ___ comme l’herbe. | hint=Une couleur. | vert | verre | vers
+Je bois un ___ d’eau. | hint=On boit dedans. | verre | vert | vers
+Mon grand-père a ___ ans. | hint=Un nombre. | cent | sans | sang
+Il est parti ___ son manteau. | hint=Le contraire de « avec ». | sans | cent | sang
+Il fait beau ___ il fait froid. | hint=Un mot qui relie deux idées. | mais | mai | mes
+Je range ___ jouets dans le coffre. | hint=Les jouets sont à moi. | mes | mais | mai
+-- seul
+Le muguet fleurit au mois de ___. | mai | mais | mes
+Il a mis une heure : il a perdu beaucoup de ___. | temps | tant | taon
+Il a ___ mangé qu’il a mal au ventre. | tant | temps | taon
+Je t’ai appelé trois ___. | fois | foie | foi
+Le lion a les poils ___. | roux | roue | rue
+La ___ du vélo est crevée. | roue | roux | rue
+La grand-mère raconte un ___ de fées. | conte | compte | comte
+Le banquier ___ les billets. | compte | conte | comte
+Le ___ protège la maison de la pluie. | toit | toi | toits
+C’est à ___ de jouer ! | toi | toit | toits
+Il porte une ___ de chaussettes neuves. | paire | père | pair
+Mon ___ conduit la voiture. | père | paire | perd
+Il ___ toujours ses clés. | perd | père | paire
+Ce monstre est très ___. | laid | lait | les
+Le chat boit du ___. | lait | laid | les
+Le pantalon est trop ___ : il s’arrête au mollet. | court | cour | cours
+Le ___ de français commence à neuf heures. | cours | cour | court
+Les ___ de ce texte sont difficiles à lire. | mots | maux | mot
+Elle a des ___ de tête. | maux | mots | mal
+Les ___ de cette ville sont très larges. | rues | roues | roux
+-- corrige
+Il pleut, et le ___ souffle fort. | vent | vend | van
+Le marchand ___ des légumes. | vend | vent | van
+Elle lance deux ___ pour jouer. | dés | des | dé
+J’ai acheté ___ pommes. | des | dés | dé
+Nous allons à la plage en ___. | mai | mais | mes
+Mon frère a ___ le vase en jouant. | cassé | casser | cassez
+
+== Homonyme ou synonyme ? | ch | ask=Ces deux mots sont… | hint=Même son ? Même sens ?
+-- aide
+pin · pain | hint=Même son, sens différent. | des homonymes | des synonymes | des contraires
+rapide · vif | hint=Sons différents, même sens. | des synonymes | des homonymes | des contraires
+ouvrir · fermer | hint=Sens opposé. | des contraires | des homonymes | des synonymes
+sel · selle | hint=Même son, sens différent. | des homonymes | des synonymes | des contraires
+beau · joli | hint=Sons différents, même sens. | des synonymes | des homonymes | des contraires
+lent · rapide | hint=Sens opposé. | des contraires | des homonymes | des synonymes
+-- seul
+cou · coup | des homonymes | des synonymes | des contraires
+champ · chant | des homonymes | des synonymes | des contraires
+seau · saut | des homonymes | des synonymes | des contraires
+tante · tente | des homonymes | des synonymes | des contraires
+poids · pois | des homonymes | des synonymes | des contraires
+lait · laid | des homonymes | des synonymes | des contraires
+voix · voie | des homonymes | des synonymes | des contraires
+bateau · navire | des synonymes | des homonymes | des contraires
+vélo · bicyclette | des synonymes | des homonymes | des contraires
+finir · terminer | des synonymes | des homonymes | des contraires
+crier · hurler | des synonymes | des homonymes | des contraires
+peur · frayeur | des synonymes | des homonymes | des contraires
+maison · habitation | des synonymes | des homonymes | des contraires
+jour · nuit | des contraires | des homonymes | des synonymes
+entrer · sortir | des contraires | des homonymes | des synonymes
+plein · vide | des contraires | des homonymes | des synonymes
+gagner · perdre | des contraires | des homonymes | des synonymes
+propre · sale | des contraires | des homonymes | des synonymes
+acheter · vendre | des contraires | des homonymes | des synonymes
+dessus · dessous | des contraires | des homonymes | des synonymes
+-- corrige
+port · porc | des homonymes | des synonymes | des contraires
+cygne · signe | des homonymes | des synonymes | des contraires
+médecin · docteur | des synonymes | des homonymes | des contraires
+gentil · aimable | des synonymes | des homonymes | des contraires
+lourd · léger | des contraires | des homonymes | des synonymes
+jeune · vieux | des contraires | des homonymes | des synonymes
