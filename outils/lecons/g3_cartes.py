@@ -70,7 +70,7 @@ def carte(lid, chip, niveau, geo=None, cdy=26):
   <div style="margin-top:6px">une fleur jaune<br>&nbsp;&nbsp;<span class="arrow">→</span> de<span class="e">s</span> fleur<span class="e">s</span> jaune<span class="e">s</span></div>'''))
     if niveau == 'CE2':   # au CE2, les féminins qui s'entendent du programme (lecteur → lectrice, joyeux → joyeuse) ; grosse, douce : CM1 (comme les fiches, idée 329)
         accord = accord.replace('gros <span class="arrow">→</span> gro<span class="e">sse</span> · doux <span class="arrow">→</span> dou<span class="e">ce</span>',
-                                'joyeux <span class="arrow">→</span> joyeu<span class="e">se</span> · lecteur <span class="arrow">→</span> lect<span class="e">rice</span>')
+                                '<span style="font-size:16.5px;white-space:nowrap">joyeux <span class="arrow">→</span> joyeu<span class="e">se</span> · lecteur <span class="arrow">→</span> lect<span class="e">rice</span></span>')   # texte plus petit : « lectrice » dépassait du cadre (idée 335)
     att_extra = '<li style="margin-top:4px">Le complément du nom <b>ne s’accorde pas</b> : des pots <b>de confiture</b>.</li>' if cm2 else ''
     att = f'''<ul style="font-size:{'18' if cm2 else '19'}px;line-height:1.28;margin-top:-16px">
   <li>Pluriel en <span class="e">x</span> : des gâteau<span class="e">x</span>, des jeu<span class="e">x</span>.</li>
