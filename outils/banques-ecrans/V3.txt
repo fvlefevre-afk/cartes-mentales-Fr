@@ -1,0 +1,258 @@
+== Un mot en morceaux | ch | hint=Je sépare le préfixe ou le suffixe du mot de base.
+-- aide
+replacer | ask=Comment se découpe ce mot ? | hint=placer est un mot que je connais. | re + placer | rep + lacer | repla + cer
+fermier | ask=Comment se découpe ce mot ? | hint=ferme est un mot que je connais. | ferm(e) + ier | fer + mier | fermi + er
+décoiffer | ask=Comment se découpe ce mot ? | hint=coiffer est un mot que je connais. | dé + coiffer | déc + oiffer | décoif + fer
+lavage | ask=Comment se découpe ce mot ? | hint=laver est un mot que je connais. | lav(er) + age | la + vage | lava + ge
+revenir | ask=Où est le morceau ajouté ? | hint=re- est devant venir. | devant : c’est un préfixe | derrière : c’est un suffixe
+chanson | ask=Où est le morceau ajouté ? | hint=-son est derrière chant. | derrière : c’est un suffixe | devant : c’est un préfixe
+-- seul
+remonter | ask=Comment se découpe ce mot ? | re + monter | rem + onter | remon + ter
+nageur | ask=Comment se découpe ce mot ? | nag(er) + eur | na + geur | nage + ur
+défaire | ask=Comment se découpe ce mot ? | dé + faire | déf + aire | défai + re
+inutile | ask=Comment se découpe ce mot ? | in + utile | inu + tile | inut + ile
+tristement | ask=Comment se découpe ce mot ? | triste + ment | tris + tement | trist + ement
+nettoyage | ask=Comment se découpe ce mot ? | nettoy(er) + age | net + toyage | netto + yage
+pliable | ask=Comment se découpe ce mot ? | pli(er) + able | pl + iable | plia + ble
+camionnette | ask=Comment se découpe ce mot ? | camion + nette | cam + ionnette | camionne + tte
+démêler | ask=Comment se découpe ce mot ? | dé + mêler | dém + êler | démê + ler
+coiffeur | ask=Comment se découpe ce mot ? | coiff(er) + eur | coi + ffeur | coiffe + ur
+recoller | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
+boucher | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
+impoli | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
+fleuriste | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
+lentement | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
+déboucher | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
+malchance | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
+fourchette | ask=Quel est le mot de base ? | fourche | four | chette
+dentiste | ask=Quel est le mot de base ? | dent | dentis | tiste
+refermer | ask=Quel est le mot de base ? | fermer | fer | mer
+-- corrige
+découdre | ask=Comment se découpe ce mot ? | dé + coudre | déc + oudre | décou + dre
+pianiste | ask=Comment se découpe ce mot ? | pian(o) + iste | pia + niste | pi + aniste
+réchauffer | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
+glacier | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
+invisible | ask=Quel est le mot de base ? | visible | vis | sible
+balayage | ask=Quel est le mot de base ? | balayer | bal | âge
+
+== re- : à nouveau | ch | ask=Que veut dire ce mot ? | hint=re- devant un verbe : encore une fois.
+-- aide
+revenir | hint=Venir encore une fois. | venir encore une fois | ne pas venir | venir avant
+refermer | hint=Fermer encore une fois. | fermer encore une fois | ouvrir | fermer très fort
+redire | hint=Dire encore une fois. | dire encore une fois | ne rien dire | dire tout bas
+recompter | hint=Compter encore une fois. | compter encore une fois | ne pas compter | compter vite
+remonter | hint=Monter encore une fois. | monter encore une fois | descendre | monter très haut
+réessayer | hint=Essayer encore une fois. | essayer encore une fois | abandonner | essayer avant
+-- seul
+recommencer | commencer encore une fois | arrêter | commencer plus tard
+refaire | faire encore une fois | ne pas faire | faire très bien
+rejouer | jouer encore une fois | ne plus jouer | jouer seul
+relancer | lancer encore une fois | attraper | lancer loin
+réchauffer | chauffer encore une fois | refroidir | brûler
+recoudre | coudre encore une fois | découdre | couper
+repeindre | peindre encore une fois | effacer la peinture | peindre en blanc
+replanter | planter encore une fois | arracher | arroser
+reprendre | prendre encore une fois | laisser | donner
+reconstruire | construire encore une fois | démolir | dessiner
+redessiner | dessiner encore une fois | gommer | colorier
+réapprendre | apprendre encore une fois | oublier | enseigner
+recoller | coller encore une fois | décoller | découper
+rechercher | chercher encore une fois | trouver | perdre
+redemander | demander encore une fois | refuser | répondre
+réentendre | entendre encore une fois | ne pas entendre | entendre mal
+reboucher | boucher encore une fois | déboucher | percer
+revoir | voir encore une fois | ne pas voir | voir de loin
+reboire | boire encore une fois | avoir soif | verser
+réimprimer | imprimer encore une fois | effacer | découper
+-- corrige
+renouer | nouer encore une fois | dénouer | couper
+réinventer | inventer encore une fois | copier | oublier
+remanger | manger encore une fois | avoir faim | cuisiner
+refroidir | rendre plus froid | froid encore une fois | réchauffer
+redescendre | descendre encore une fois | monter | tomber
+retracer | tracer encore une fois | effacer | mesurer
+
+== dé-, in-, im-, mal- : le contraire | ch | ask=Quel est son contraire, avec un préfixe ? | hint=dé-, in-, im- ou mal- donnent le contraire.
+-- aide
+monter | hint=dé- : le contraire. | démonter | remonter | montage
+faire | hint=dé- : le contraire. | défaire | refaire | faiseur
+utile | hint=in- : pas. | inutile | utilité | utiliser
+patient | hint=im- devant p. | impatient | patience | patiemment
+habile | hint=mal- : pas. | malhabile | habileté | habiller
+boucher | hint=dé- : le contraire. | déboucher | reboucher | boucherie
+-- seul
+visible | invisible | visiter | vision
+juste | injuste | justement | justice
+poli | impoli | polir | politesse
+plier | déplier | replier | pliage
+brancher | débrancher | rebrancher | branche
+ranger | déranger | rangement | arranger
+mortel | immortel | mortellement | mort
+honnête | malhonnête | honnêteté | honnêtement
+chausser | déchausser | chaussure | chaussette
+capable | incapable | capacité | capitaine
+prudent | imprudent | prudence | prudemment
+nouer | dénouer | renouer | nœud
+complet | incomplet | compléter | complètement
+adroit | maladroit | adresse | droite
+mobile | immobile | mobilier | automobile
+ordre | désordre | ordinateur | ordonner
+habiller | déshabiller | rhabiller | habillement
+croyable | incroyable | croire | croyance
+couvrir | découvrir | recouvrir | couverture
+lisible | illisible | lire | lisiblement
+-- corrige
+content | mécontent | contenu | contenir
+égal | inégal | égalité | également
+accrocher | décrocher | raccrocher | crochet
+parfait | imparfait | parfaitement | perfection
+chargé | déchargé | rechargé | chargement
+traiter | maltraiter | traitement | traiteur
+
+== Les personnes et les métiers | ch | hint=-ier, -eur, -euse, -iste : la personne qui…
+-- aide
+nager | ask=La personne qui nage : | hint=nag(er) + eur. | un nageur | une nage | un navire
+ferme | ask=La personne qui s’occupe d’une ferme : | hint=ferm(e) + ier. | un fermier | un fermoir | une fermeture
+coiffer | ask=La personne qui coiffe : | hint=coiff(er) + eur. | un coiffeur | une coiffure | un coffre
+dent | ask=La personne qui soigne les dents : | hint=dent + iste. | un dentiste | un dentier | un dentifrice
+patiner | ask=La personne qui patine : | hint=patin(er) + euse. | une patineuse | une patinoire | un patin
+lait | ask=La personne qui vend du lait : | hint=lait + ier. | un laitier | une laiterie | un laitage
+-- seul
+piano | ask=La personne qui joue du piano : | un pianiste | un piano à queue | un tabouret
+pêcher | ask=La personne qui pêche : | un pêcheur | une pêche | un pêcher
+vendre | ask=La personne qui vend : | un vendeur | une vente | une vendange
+fleur | ask=La personne qui vend des fleurs : | un fleuriste | une floraison | un fleuron
+skier | ask=La personne qui skie : | une skieuse | une piste | un ski
+voyager | ask=La personne qui voyage : | un voyageur | un voyage | une valise
+bijou | ask=La personne qui vend des bijoux : | un bijoutier | une bijouterie | un bracelet
+lire | ask=La personne qui lit : | une lectrice | une lecture | un lecteur de DVD
+violon | ask=La personne qui joue du violon : | un violoniste | un violoncelle | un archet
+marcher | ask=La personne qui marche : | un marcheur | une marche | un marché
+glace | ask=La personne qui vend des glaces : | un glacier | un glaçon | une glacière
+plonger | ask=La personne qui plonge : | une plongeuse | un plongeon | un plongeoir
+cuisine | ask=La personne qui cuisine : | un cuisinier | une cuisinière à gaz | une cuisson
+dessiner | ask=La personne qui dessine : | un dessinateur | un dessin | un crayon
+boxer | ask=La personne qui boxe : | un boxeur | une boxe | un boxer
+jouer | ask=La personne qui joue : | une joueuse | un jouet | une joue
+banque | ask=La personne qui dirige une banque : | un banquier | une banquette | un banquet
+nettoyer | ask=La personne qui nettoie : | un nettoyeur | un nettoyage | un nettoyant
+conduire | ask=La personne qui conduit : | un conducteur | une conduite | un conduit
+chocolat | ask=La personne qui fabrique du chocolat : | un chocolatier | une chocolatine | un chocolat chaud
+-- corrige
+guitare | ask=La personne qui joue de la guitare : | un guitariste | une guitare électrique | un médiator
+courir | ask=La personne qui court : | une coureuse | une course | un courrier
+pompe | ask=La personne qui éteint les feux : | un pompier | une pompe | un pompon
+livrer | ask=La personne qui livre : | un livreur | un livre | une livraison
+serrure | ask=La personne qui répare les serrures : | un serrurier | une serre | un serrage
+danser | ask=La personne qui danse : | un danseur | une danse | une salle de danse
+
+== Petit, possible, manière | ch | hint=-ette : petit · -able : qu’on peut · -ment : de quelle manière.
+-- aide
+camion | ask=Un petit camion : | hint=-ette : petit. | une camionnette | un camionneur | un camping
+boire | ask=Qu’on peut boire : | hint=-able : qu’on peut. | buvable | buveur | boisson
+lent | ask=D’une manière lente : | hint=-ment : de quelle manière. | lentement | lenteur | ralentir
+chat | ask=Un petit chat : | hint=-on : petit. | un chaton | un chapeau | un château
+réparer | ask=Qu’on peut réparer : | hint=-able : qu’on peut. | réparable | réparation | réparateur
+sage | ask=D’une manière sage : | hint=-ment : de quelle manière. | sagement | sagesse | assagir
+-- seul
+cloche | ask=Une petite cloche : | une clochette | un clocher | une cloque
+côte | ask=Une petite côte : | une côtelette | un côté | une côtière
+âne | ask=Un petit âne : | un ânon | une ânesse | un ânier
+fourche | ask=Une petite fourche : | une fourchette | un fourchu | un fourgon
+porter | ask=Qu’on peut porter : | portable | porteur | portière
+aimer | ask=Qu’on peut aimer, gentil : | aimable | amour | aimant
+croire | ask=Qu’on peut croire : | croyable | croyance | croissant
+jeter | ask=Qu’on peut jeter : | jetable | jetée | jeton
+plier | ask=Qu’on peut plier : | pliable | pliage | repli
+calme | ask=D’une manière calme : | calmement | calmer | accalmie
+joyeux | ask=D’une manière joyeuse : | joyeusement | joie | réjouir
+léger | ask=D’une manière légère : | légèrement | légèreté | alléger
+fier | ask=D’une manière fière : | fièrement | fierté | se fier
+poli | ask=D’une manière polie : | poliment | politesse | polir
+cochon | ask=Un petit cochon : | un porcelet | une cochonnerie | un cocher
+tarte | ask=Une petite tarte : | une tartelette | une tartine | un tartare
+lion | ask=Un petit lion : | un lionceau | une lionne | un lion de mer
+vrai | ask=D’une manière vraie : | vraiment | vérité | vraisemblable
+habiter | ask=Qu’on peut habiter : | habitable | habitant | habitude
+rond | ask=Un petit rond : | une rondelle | une ronde | rondement
+-- corrige
+goutte | ask=Une petite goutte : | une gouttelette | une gouttière | un goûter
+laver | ask=Qu’on peut laver : | lavable | lavabo | lavoir
+doux | ask=D’une manière douce : | doucement | douceur | adoucir
+loup | ask=Un petit loup : | un louveteau | une louve | une loupe
+respirer | ask=Qu’on peut respirer : | respirable | respiration | respiratoire
+gentil | ask=D’une manière gentille : | gentiment | gentillesse | gentilhomme
+
+== Je comprends un mot inconnu | ch | hint=Je découpe le mot : préfixe, mot de base, suffixe.
+-- aide
+Ce paysage est inoubliable. | ask=« inoubliable » veut dire… | hint=in- : pas · oubli(er) · -able : qu’on peut. | qu’on ne peut pas oublier | qu’on oublie souvent | très oublié
+Le chien a déterré son os. | ask=« déterré » veut dire… | hint=dé- : le contraire · enterrer. | sorti de la terre | caché sous la terre | mangé
+Ce plat est immangeable : il est tout brûlé. | ask=« immangeable » veut dire… | hint=im- : pas · mange(r) · -able : qu’on peut. | qu’on ne peut pas manger | très bon | tout chaud
+Le joueur est malchanceux. | ask=« malchanceux » veut dire… | hint=mal- : pas · chance. | qui n’a pas de chance | qui a beaucoup de chance | qui joue mal
+Ce sac est réutilisable. | ask=« réutilisable » veut dire… | hint=ré- : à nouveau · utilis(er) · -able. | qu’on peut utiliser à nouveau | qu’on jette | tout neuf
+Le roi est un grand voyageur. | ask=« voyageur » veut dire… | hint=voyag(er) · -eur : la personne qui… | une personne qui voyage | un grand voyage | une valise
+-- seul
+Ce chemin est impraticable. | ask=« impraticable » veut dire… | où l’on ne peut pas passer | très pratique | très large
+Le magicien a fait réapparaître la colombe. | ask=« réapparaître » veut dire… | apparaître à nouveau | disparaître | voler
+Cette histoire est invraisemblable. | ask=« invraisemblable » veut dire… | qu’on a du mal à croire | très vraie | très courte
+Ce chemin de montagne est inaccessible. | ask=« inaccessible » veut dire… | où l’on ne peut pas aller | très facile d’accès | tout près
+Ma sœur est très bavarde : c’est une grande parleuse. | ask=« parleuse » veut dire… | une personne qui parle | une parole | une langue
+Le camion est déchargé. | ask=« déchargé » veut dire… | vidé de son chargement | rempli | réparé
+Cet enfant est désobéissant. | ask=« désobéissant » veut dire… | qui n’obéit pas | qui obéit toujours | qui écoute bien
+Cette tache est ineffaçable. | ask=« ineffaçable » veut dire… | qu’on ne peut pas effacer | facile à effacer | toute petite
+Le peintre a repeint la porte du garage. | ask=« repeint » veut dire… | peint à nouveau | lavé | cassé
+Il a répondu malpoliment. | ask=« malpoliment » veut dire… | d’une manière pas polie | très poliment | à voix basse
+Ce jouet est démontable. | ask=« démontable » veut dire… | qu’on peut démonter | qu’on ne peut pas monter | très grand
+Le skieur est un grand descendeur. | ask=« descendeur » veut dire… | une personne qui descend | une descente | une pente
+Le nageur avance silencieusement. | ask=« silencieusement » veut dire… | sans faire de bruit | très vite | en criant
+Ce pont est infranchissable. | ask=« infranchissable » veut dire… | qu’on ne peut pas traverser | très solide | très court
+La chanteuse a rechanté sa chanson préférée. | ask=« rechanté » veut dire… | chanté à nouveau | arrêté de chanter | écouté
+Le vent a décoiffé Lina. | ask=« décoiffé » veut dire… | a dérangé ses cheveux | a coiffé | a peigné
+Ce texte est relu par la maîtresse. | ask=« relu » veut dire… | lu à nouveau | pas lu | écrit
+La fillette est inséparable de son chien. | ask=« inséparable » veut dire… | qu’on ne peut pas séparer | souvent seule | très gentille
+Le fromage a un goût désagréable. | ask=« désagréable » veut dire… | pas agréable | très agréable | très salé
+Le marchand a remballé ses légumes. | ask=« remballé » veut dire… | emballé à nouveau | vendu | lavé
+-- corrige
+Ce tissu est infroissable. | ask=« infroissable » veut dire… | qu’on ne peut pas froisser | toujours froissé | très doux
+Le clown a défait son nœud. | ask=« défait » veut dire… | dénoué | serré | fait
+Ce livre est introuvable. | ask=« introuvable » veut dire… | qu’on ne peut pas trouver | facile à trouver | très lourd
+Le cycliste a regonflé son pneu. | ask=« regonflé » veut dire… | gonflé à nouveau | dégonflé | crevé
+Ce champignon est comestible : il est mangeable. | ask=« mangeable » veut dire… | qu’on peut manger | qu’on ne peut pas manger | très gros
+Le garçon est maladroit. | ask=« maladroit » veut dire… | pas adroit | très adroit | malade
+
+== Les pièges | ch | hint=Si j’enlève le morceau, il doit rester un mot de la même idée.
+-- aide
+repas | ask=Ce mot a-t-il un préfixe ? | hint=Sans re-, il reste « pas » : aucun rapport. | non | oui, re-
+défaire | ask=Ce mot a-t-il un préfixe ? | hint=Sans dé-, il reste « faire ». | oui, dé- | non
+insecte | ask=Ce mot a-t-il un préfixe ? | hint=Sans in-, il reste « secte » : aucun rapport. | non | oui, in-
+impatient | ask=Pourquoi écrit-on im- et non in- ? | hint=Regarde la première lettre de « patient ». | « patient » commence par p | on écrit toujours im- | le mot est long
+inutile | ask=Pourquoi écrit-on in- ? | hint=Regarde la première lettre de « utile ». | « utile » ne commence ni par p, ni par b, ni par m | on écrit toujours in- | le mot est court
+malade | ask=Ce mot a-t-il un préfixe ? | hint=Sans mal-, il reste « ade » : ce n’est pas un mot. | non | oui, mal-
+-- seul
+requin | ask=Ce mot a-t-il un préfixe ? | non | oui, re-
+retrouver | ask=Ce mot a-t-il un préfixe ? | oui, re- | non
+dehors | ask=Ce mot a-t-il un préfixe ? | non | oui, dé-
+démonter | ask=Ce mot a-t-il un préfixe ? | oui, dé- | non
+index | ask=Ce mot a-t-il un préfixe ? | non | oui, in-
+injuste | ask=Ce mot a-t-il un préfixe ? | oui, in- | non
+malle | ask=Ce mot a-t-il un préfixe ? | non | oui, mal-
+malchance | ask=Ce mot a-t-il un préfixe ? | oui, mal- | non
+reptile | ask=Ce mot a-t-il un préfixe ? | non | oui, re-
+replier | ask=Ce mot a-t-il un préfixe ? | oui, re- | non
+délice | ask=Ce mot a-t-il un préfixe ? | non | oui, dé-
+décrocher | ask=Ce mot a-t-il un préfixe ? | oui, dé- | non
+image | ask=Ce mot a-t-il un préfixe ? | non | oui, im-
+imprudent | ask=Pourquoi écrit-on im- et non in- ? | « prudent » commence par p | on écrit toujours im- | le mot est long
+immobile | ask=Pourquoi écrit-on im- et non in- ? | « mobile » commence par m | on écrit toujours im- | le mot est court
+immangeable | ask=Pourquoi écrit-on im- et non in- ? | « mangeable » commence par m | on écrit toujours im- | le mot est long
+incapable | ask=Pourquoi écrit-on in- ? | « capable » ne commence ni par p, ni par b, ni par m | on écrit toujours in- | le mot est long
+invisible | ask=Pourquoi écrit-on in- ? | « visible » ne commence ni par p, ni par b, ni par m | on écrit toujours in- | le mot est court
+impoli | ask=Pourquoi écrit-on im- et non in- ? | « poli » commence par p | on écrit toujours im- | le mot est court
+indien | ask=Ce mot a-t-il un préfixe ? | non | oui, in-
+-- corrige
+renne | ask=Ce mot a-t-il un préfixe ? | non | oui, re-
+débrancher | ask=Ce mot a-t-il un préfixe ? | oui, dé- | non
+malin | ask=Ce mot a-t-il un préfixe ? | non | oui, mal-
+incomplet | ask=Pourquoi écrit-on in- ? | « complet » ne commence ni par p, ni par b, ni par m | on écrit toujours in- | le mot est long
+imparfait | ask=Pourquoi écrit-on im- et non in- ? | « parfait » commence par p | on écrit toujours im- | le mot est long
+demain | ask=Ce mot a-t-il un préfixe ? | non | oui, dé-
