@@ -1,0 +1,147 @@
+== L’infinitif d’abord | ch | ask=Quelle forme du verbe ? | fill=v | hint=J’écris l’infinitif, puis je finis avec -ai, -as, -a, -ons, -ez, -ont.
+-- aide
+Dans deux jours, vous ___ (chercher) le chat. | fill=v | hint=Avec « vous » : -rez. | chercherez | chercherons | chercheront
+Bientôt, mes cousins ___ (dessiner) un bateau. | fill=v | hint=« mes cousins », c’est « ils » : -ront. | dessineront | dessinera | dessinerons
+Plus tard, je ___ (donner) du pain aux canards. | fill=v | hint=Avec « je » : -rai. | donnerai | donneras | donneront
+Bientôt, tu ___ (fabriquer) un cerf-volant. | fill=v | hint=Avec « tu » : -ras. | fabriqueras | fabriquera | fabriquerez
+Bientôt, Rose ___ (inviter) des amis. | fill=v | hint=« Rose », c’est « elle » : -ra. | invitera | inviterons | inviteront
+Plus tard, nous ___ (souffler) les bougies. | fill=v | hint=Avec « nous » : -rons. | soufflerons | soufflerez | souffleront
+-- seul
+Bientôt, vous ___ (regarder) un dessin animé. | fill=v | regarderez | regarderons | regarderont
+Demain, nos grands-parents ___ (toucher) la neige. | fill=v | toucheront | touchera | toucherons
+La semaine prochaine, je ___ (poser) une question. | fill=v | poserai | poseras | poseront
+La semaine prochaine, tu ___ (ramasser) les feuilles. | fill=v | ramasseras | ramassera | ramasserez
+Ce soir, ma cousine ___ (trouver) un trésor. | fill=v | trouvera | trouverons | trouveront
+Dans deux jours, nous ___ (goûter) la tarte. | fill=v | goûterons | goûterez | goûteront
+La semaine prochaine, vous ___ (décorer) le sapin. | fill=v | décorerez | décorerons | décoreront
+Samedi prochain, les filles ___ (arroser) les tomates. | fill=v | arroseront | arrosera | arroserons
+Samedi prochain, je ___ (cacher) un cadeau. | fill=v | cacherai | cacheras | cacheront
+Dans deux jours, tu ___ (fermer) la porte. | fill=v | fermeras | fermera | fermerez
+La semaine prochaine, Lina ___ (tirer) la corde. | fill=v | tirera | tirerons | tireront
+Samedi prochain, nous ___ (fermer) les volets. | fill=v | fermerons | fermerez | fermeront
+Demain, vous ___ (écouter) la radio. | fill=v | écouterez | écouterons | écouteront
+Ce soir, les filles ___ (gonfler) les ballons. | fill=v | gonfleront | gonflera | gonflerons
+Samedi prochain, je ___ (siffler) un air joyeux. | fill=v | sifflerai | siffleras | siffleront
+Samedi prochain, tu ___ (sauter) dans les flaques. | fill=v | sauteras | sautera | sauterez
+Plus tard, Noé ___ (parler) à la voisine. | fill=v | parlera | parlerons | parleront
+Plus tard, nous ___ (préparer) le goûter. | fill=v | préparerons | préparerez | prépareront
+Dans deux jours, vous ___ (pousser) le chariot. | fill=v | pousserez | pousserons | pousseront
+Plus tard, ils ___ (danser) dans le salon. | fill=v | danseront | dansera | danserons
+-- corrige
+Ce soir, je ___ (ranger) le placard. | fill=v | rangerai | rangeras | rangeront
+Demain, tu ___ (découper) des étoiles. | fill=v | découperas | découpera | découperez
+Dans deux jours, Lina ___ (cuisiner) une soupe. | fill=v | cuisinera | cuisinerons | cuisineront
+Dans deux jours, nous ___ (porter) un gros sac. | fill=v | porterons | porterez | porteront
+Bientôt, vous ___ (garder) le bébé. | fill=v | garderez | garderons | garderont
+Plus tard, les enfants ___ (tourner) la page. | fill=v | tourneront | tournera | tournerons
+
+== La terminaison | ch | ask=Quelle forme du verbe ? | fill=v | hint=J’écris l’infinitif, puis je finis avec -ai, -as, -a, -ons, -ez, -ont.
+-- aide
+Plus tard, tu ___ (gonfler) les ballons. | fill=v | hint=Avec « tu » : -ras. | gonfleras | gonflera | gonflerez
+Samedi prochain, Papi ___ (marcher) dans la forêt. | fill=v | hint=« Papi », c’est « il » : -ra. | marchera | marcherons | marcheront
+Plus tard, nous ___ (apporter) des fleurs. | fill=v | hint=Avec « nous » : -rons. | apporterons | apporterez | apporteront
+Plus tard, vous ___ (arroser) les tomates. | fill=v | hint=Avec « vous » : -rez. | arroserez | arroserons | arroseront
+Demain, les élèves ___ (poser) une question. | fill=v | hint=« les élèves », c’est « ils » : -ront. | poseront | posera | poserons
+Samedi prochain, je ___ (sauter) dans les flaques. | fill=v | hint=Avec « je » : -rai. | sauterai | sauteras | sauteront
+-- seul
+Dans deux jours, tu ___ (souffler) les bougies. | fill=v | souffleras | soufflera | soufflerez
+La semaine prochaine, la fillette ___ (laver) la voiture. | fill=v | lavera | laverons | laveront
+Demain, nous ___ (tourner) la page. | fill=v | tournerons | tournerez | tourneront
+Ce soir, vous ___ (dessiner) un bateau. | fill=v | dessinerez | dessinerons | dessineront
+Plus tard, je ___ (porter) un gros sac. | fill=v | porterai | porteras | porteront
+Plus tard, tu ___ (donner) du pain aux canards. | fill=v | donneras | donnera | donnerez
+Bientôt, Rose ___ (coller) des gommettes. | fill=v | collera | collerons | colleront
+La semaine prochaine, nous ___ (brosser) le cheval. | fill=v | brosserons | brosserez | brosseront
+Samedi prochain, vous ___ (fermer) la porte. | fill=v | fermerez | fermerons | fermeront
+La semaine prochaine, les filles ___ (siffler) un air joyeux. | fill=v | siffleront | sifflera | sifflerons
+Bientôt, je ___ (rouler) à vélo. | fill=v | roulerai | rouleras | rouleront
+La semaine prochaine, tu ___ (tirer) la corde. | fill=v | tireras | tirera | tirerez
+Bientôt, Tom ___ (réparer) le vélo. | fill=v | réparera | réparerons | répareront
+Samedi prochain, nous ___ (cuisiner) une soupe. | fill=v | cuisinerons | cuisinerez | cuisineront
+Plus tard, vous ___ (aider) le jardinier. | fill=v | aiderez | aiderons | aideront
+Demain, elles ___ (compter) les billes. | fill=v | compteront | comptera | compterons
+Samedi prochain, la fillette ___ (inviter) des amis. | fill=v | invitera | inviterons | inviteront
+Dans deux jours, tu ___ (parler) à la voisine. | fill=v | parleras | parlera | parlerez
+La semaine prochaine, il ___ (peigner) la poupée. | fill=v | peignera | peignerons | peigneront
+La semaine prochaine, nous ___ (visiter) le musée. | fill=v | visiterons | visiterez | visiteront
+-- corrige
+Bientôt, vous ___ (trouver) un trésor. | fill=v | trouverez | trouverons | trouveront
+Dans deux jours, les joueurs ___ (chercher) le chat. | fill=v | chercheront | cherchera | chercherons
+Ce soir, je ___ (fabriquer) un cerf-volant. | fill=v | fabriquerai | fabriqueras | fabriqueront
+La semaine prochaine, tu ___ (décorer) le sapin. | fill=v | décoreras | décorera | décorerez
+Plus tard, mon oncle ___ (goûter) la tarte. | fill=v | goûtera | goûterons | goûteront
+Samedi prochain, vous ___ (monter) une tente. | fill=v | monterez | monterons | monteront
+
+== Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir au futur : je les connais par cœur.
+-- aide
+Demain, tu ___ (avoir) sommeil. | fill=v | hint=Avec « tu » : « auras ». | auras | aura | aurez
+Ce soir, ma sœur ___ (être) très sage. | fill=v | hint=« ma sœur », c’est « elle » : « sera ». | sera | serons | seront
+Samedi prochain, nous ___ (avoir) un nouveau cartable. | fill=v | hint=Avec « nous » : « aurons ». | aurons | aurez | auront
+Ce soir, vous ___ (être) au cinéma. | fill=v | hint=Avec « vous » : « serez ». | serez | serons | seront
+Bientôt, mes parents ___ (avoir) froid. | fill=v | hint=« mes parents », c’est « ils » : « auront ». | auront | aura | aurons
+Demain, tu ___ (avoir) peur de l’orage. | fill=v | hint=Avec « tu » : « auras ». | auras | aura | aurez
+-- seul
+Dans deux jours, le petit garçon ___ (être) à la bibliothèque. | fill=v | sera | serons | seront
+Bientôt, nous ___ (avoir) un chat noir. | fill=v | aurons | aurez | auront
+Bientôt, mes cousins ___ (avoir) mal à la tête. | fill=v | auront | aura | aurons
+Ce soir, tu ___ (avoir) un cadeau. | fill=v | auras | aura | aurez
+Samedi prochain, Jade ___ (être) au marché. | fill=v | sera | serons | seront
+La semaine prochaine, nous ___ (avoir) sommeil. | fill=v | aurons | aurez | auront
+Demain, les élèves ___ (avoir) mal à la tête. | fill=v | auront | aura | aurons
+La semaine prochaine, tu ___ (avoir) un poisson rouge. | fill=v | auras | aura | aurez
+Dans deux jours, ma sœur ___ (être) en classe. | fill=v | sera | serons | seront
+Demain, vous ___ (être) sur la plage. | fill=v | serez | serons | seront
+Plus tard, mes amis ___ (avoir) une cabane. | fill=v | auront | aura | aurons
+Dans deux jours, tu ___ (avoir) froid. | fill=v | auras | aura | aurez
+Dans deux jours, Lina ___ (être) sur la plage. | fill=v | sera | serons | seront
+La semaine prochaine, nous ___ (avoir) faim. | fill=v | aurons | aurez | auront
+Ce soir, vous ___ (être) en vacances. | fill=v | serez | serons | seront
+Dans deux jours, les filles ___ (avoir) une idée. | fill=v | auront | aura | aurons
+Bientôt, on ___ (être) malade. | fill=v | sera | serons | seront
+Plus tard, nous ___ (avoir) mal à la tête. | fill=v | aurons | aurez | auront
+Ce soir, vous ___ (être) dans la cour. | fill=v | serez | serons | seront
+La semaine prochaine, les jumeaux ___ (avoir) un nouveau cartable. | fill=v | auront | aura | aurons
+-- corrige
+Demain, Zoé ___ (être) au cinéma. | fill=v | sera | serons | seront
+Samedi prochain, nous ___ (avoir) de la chance. | fill=v | aurons | aurez | auront
+Samedi prochain, mes sœurs ___ (avoir) faim. | fill=v | auront | aura | aurons
+La semaine prochaine, tu ___ (avoir) soif. | fill=v | auras | aura | aurez
+Samedi prochain, ma tante ___ (être) dans la cour. | fill=v | sera | serons | seront
+Ce soir, nous ___ (avoir) un poisson rouge. | fill=v | aurons | aurez | auront
+
+== Je m’entraîne encore | ch | ask=Quelle forme du verbe ? | fill=v | hint=J’écris l’infinitif, puis je finis avec -ai, -as, -a, -ons, -ez, -ont.
+-- aide
+La semaine prochaine, vous ___ (souffler) les bougies. | fill=v | hint=Avec « vous » : -rez. | soufflerez | soufflerons | souffleront
+La semaine prochaine, les voisins ___ (danser) dans le salon. | fill=v | hint=« les voisins », c’est « ils » : -ront. | danseront | dansera | danserons
+Demain, je ___ (préparer) le goûter. | fill=v | hint=Avec « je » : -rai. | préparerai | prépareras | prépareront
+Plus tard, le boulanger ___ (apporter) des fleurs. | fill=v | hint=« le boulanger », c’est « il » : -ra. | apportera | apporterons | apporteront
+Plus tard, nous ___ (écouter) la radio. | fill=v | hint=Avec « nous » : -rons. | écouterons | écouterez | écouteront
+La semaine prochaine, vous ___ (gonfler) les ballons. | fill=v | hint=Avec « vous » : -rez. | gonflerez | gonflerons | gonfleront
+-- seul
+Samedi prochain, les filles ___ (jouer) au ballon. | fill=v | joueront | jouera | jouerons
+Dans deux jours, je ___ (peigner) la poupée. | fill=v | peignerai | peigneras | peigneront
+La semaine prochaine, tu ___ (rouler) à vélo. | fill=v | rouleras | roulera | roulerez
+Samedi prochain, ma sœur ___ (planter) des fleurs. | fill=v | plantera | planterons | planteront
+Dans deux jours, vous ___ (couper) le pain. | fill=v | couperez | couperons | couperont
+Samedi prochain, les voisins ___ (inviter) des amis. | fill=v | inviteront | invitera | inviterons
+La semaine prochaine, tu ___ (porter) un gros sac. | fill=v | porteras | portera | porterez
+Ce soir, ma tante ___ (cuisiner) une soupe. | fill=v | cuisinera | cuisinerons | cuisineront
+Ce soir, nous ___ (chercher) le chat. | fill=v | chercherons | chercherez | chercheront
+Ce soir, les voisins ___ (parler) à la voisine. | fill=v | parleront | parlera | parlerons
+Dans deux jours, je ___ (brosser) le cheval. | fill=v | brosserai | brosseras | brosseront
+Plus tard, tu ___ (réparer) le vélo. | fill=v | répareras | réparera | réparerez
+Samedi prochain, Mamie ___ (monter) une tente. | fill=v | montera | monterons | monteront
+Bientôt, nous ___ (marcher) dans la forêt. | fill=v | marcherons | marcherez | marcheront
+Demain, vous ___ (découper) des étoiles. | fill=v | découperez | découperons | découperont
+Dans deux jours, mes amis ___ (donner) du pain aux canards. | fill=v | donneront | donnera | donnerons
+Samedi prochain, je ___ (fermer) les volets. | fill=v | fermerai | fermeras | fermeront
+Bientôt, mon oncle ___ (laver) la voiture. | fill=v | lavera | laverons | laveront
+La semaine prochaine, vous ___ (toucher) la neige. | fill=v | toucherez | toucherons | toucheront
+Samedi prochain, les jumeaux ___ (trouver) un trésor. | fill=v | trouveront | trouvera | trouverons
+-- corrige
+Bientôt, je ___ (décorer) le sapin. | fill=v | décorerai | décoreras | décoreront
+Dans deux jours, tu ___ (compter) les billes. | fill=v | compteras | comptera | compterez
+Ce soir, le jardinier ___ (sauter) dans les flaques. | fill=v | sautera | sauterons | sauteront
+Ce soir, nous ___ (dessiner) un bateau. | fill=v | dessinerons | dessinerez | dessineront
+Samedi prochain, vous ___ (caresser) le chien. | fill=v | caresserez | caresserons | caresseront
+Demain, mes sœurs ___ (aider) le jardinier. | fill=v | aideront | aidera | aiderons

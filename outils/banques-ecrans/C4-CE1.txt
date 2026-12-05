@@ -1,0 +1,147 @@
+== Autrefois | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je pars de « nous », j’enlève -ons, j’ajoute la terminaison.
+-- aide
+Quand il pleuvait, les voisins ___ (cuisiner) une soupe. | fill=v | hint=« les voisins », c’est « ils » : -aient. | cuisinaient | cuisinait | cuisinions
+Quand il pleuvait, je ___ (peigner) la poupée. | fill=v | hint=Avec « je » : -ais. | peignais | peignaient | peignions
+Pendant les vacances de l’an dernier, tu ___ (ranger) le placard. | fill=v | hint=Avec « tu » : -ais. | rangais | rangait | rangiez
+L’an passé, chaque mercredi, Mamie ___ (goûter) la tarte. | fill=v | hint=« Mamie », c’est « elle » : -ait. | goûtait | goûtions | goûtaient
+Pendant les vacances de l’an dernier, nous ___ (marcher) dans la forêt. | fill=v | hint=Avec « nous » : -ions. | marchions | marchiez | marchaient
+Pendant les vacances de l’an dernier, vous ___ (arroser) les tomates. | fill=v | hint=Avec « vous » : -iez. | arrosiez | arrosions | arrosaient
+-- seul
+Quand il pleuvait, les voisins ___ (gonfler) les ballons. | fill=v | gonflaient | gonflait | gonflions
+L’an dernier, chaque soir, je ___ (caresser) le chien. | fill=v | caressais | caressaient | caressions
+Il y a longtemps, le dimanche, tu ___ (découper) des étoiles. | fill=v | découpais | découpait | découpiez
+L’an dernier, chaque soir, Hugo ___ (brosser) le cheval. | fill=v | brossait | brossions | brossaient
+Quand il pleuvait, nous ___ (parler) à la voisine. | fill=v | parlions | parliez | parlaient
+Il y a longtemps, le dimanche, vous ___ (fermer) la porte. | fill=v | fermiez | fermions | fermaient
+Il y a longtemps, le dimanche, les filles ___ (dessiner) un bateau. | fill=v | dessinaient | dessinait | dessinions
+L’an passé, chaque mercredi, je ___ (danser) dans le salon. | fill=v | dansais | dansaient | dansions
+Il y a longtemps, le dimanche, tu ___ (porter) un gros sac. | fill=v | portais | portait | portiez
+L’an passé, chaque mercredi, la fillette ___ (pousser) le chariot. | fill=v | poussait | poussions | poussaient
+L’an dernier, chaque soir, nous ___ (tourner) la page. | fill=v | tournions | tourniez | tournaient
+Quand il pleuvait, vous ___ (rouler) à vélo. | fill=v | rouliez | roulions | roulaient
+Quand il pleuvait, les voisins ___ (apporter) des fleurs. | fill=v | apportaient | apportait | apportions
+L’an dernier, chaque soir, je ___ (couper) le pain. | fill=v | coupais | coupaient | coupions
+Quand il pleuvait, tu ___ (préparer) le goûter. | fill=v | préparais | préparait | prépariez
+L’an dernier, chaque soir, Zoé ___ (compter) les billes. | fill=v | comptait | comptions | comptaient
+Pendant les vacances de l’an dernier, nous ___ (aider) le jardinier. | fill=v | aidions | aidiez | aidaient
+Il y a longtemps, le dimanche, vous ___ (siffler) un air joyeux. | fill=v | siffliez | sifflions | sifflaient
+Avant, tous les jours, les élèves ___ (sauter) dans les flaques. | fill=v | sautaient | sautait | sautions
+L’an passé, chaque mercredi, je ___ (visiter) le musée. | fill=v | visitais | visitaient | visitions
+-- corrige
+Pendant les vacances de l’an dernier, tu ___ (écouter) la radio. | fill=v | écoutais | écoutait | écoutiez
+L’an passé, chaque mercredi, Adam ___ (toucher) la neige. | fill=v | touchait | touchions | touchaient
+Avant, tous les jours, nous ___ (laver) la voiture. | fill=v | lavions | laviez | lavaient
+Pendant les vacances de l’an dernier, vous ___ (coller) des gommettes. | fill=v | colliez | collions | collaient
+Avant, tous les jours, mes amis ___ (tirer) la corde. | fill=v | tiraient | tirait | tirions
+L’an dernier, chaque soir, je ___ (ramasser) les feuilles. | fill=v | ramassais | ramassaient | ramassions
+
+== La terminaison | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je pars de « nous », j’enlève -ons, j’ajoute la terminaison.
+-- aide
+Quand il pleuvait, mes cousins ___ (ramasser) les feuilles. | fill=v | hint=« mes cousins », c’est « ils » : -aient. | ramassaient | ramassait | ramassions
+Avant, tous les jours, je ___ (goûter) la tarte. | fill=v | hint=Avec « je » : -ais. | goûtais | goûtaient | goûtions
+L’an dernier, chaque soir, tu ___ (fermer) les volets. | fill=v | hint=Avec « tu » : -ais. | fermais | fermait | fermiez
+Avant, tous les jours, ma tante ___ (porter) un gros sac. | fill=v | hint=« ma tante », c’est « elle » : -ait. | portait | portions | portaient
+L’an passé, chaque mercredi, nous ___ (pousser) le chariot. | fill=v | hint=Avec « nous » : -ions. | poussions | poussiez | poussaient
+Il y a longtemps, le dimanche, vous ___ (laver) la voiture. | fill=v | hint=Avec « vous » : -iez. | laviez | lavions | lavaient
+-- seul
+Quand il pleuvait, les filles ___ (peigner) la poupée. | fill=v | peignaient | peignait | peignions
+L’an passé, chaque mercredi, mon voisin ___ (écouter) la radio. | fill=v | écoutait | écoutions | écoutaient
+Quand il pleuvait, tu ___ (danser) dans le salon. | fill=v | dansais | dansait | dansiez
+Avant, tous les jours, Noé ___ (donner) du pain aux canards. | fill=v | donnait | donnions | donnaient
+Avant, tous les jours, nous ___ (apporter) des fleurs. | fill=v | apportions | apportiez | apportaient
+Il y a longtemps, le dimanche, vous ___ (planter) des fleurs. | fill=v | plantiez | plantions | plantaient
+L’an dernier, chaque soir, les garçons ___ (dessiner) un bateau. | fill=v | dessinaient | dessinait | dessinions
+L’an passé, chaque mercredi, je ___ (rouler) à vélo. | fill=v | roulais | roulaient | roulions
+Quand il pleuvait, on ___ (coller) des gommettes. | fill=v | collait | collions | collaient
+L’an passé, chaque mercredi, nous ___ (garder) le bébé. | fill=v | gardions | gardiez | gardaient
+L’an dernier, chaque soir, vous ___ (marcher) dans la forêt. | fill=v | marchiez | marchions | marchaient
+L’an dernier, chaque soir, mes sœurs ___ (chercher) le chat. | fill=v | cherchaient | cherchait | cherchions
+Il y a longtemps, le dimanche, je ___ (ranger) le placard. | fill=v | rangais | rangaient | rangions
+Avant, tous les jours, tu ___ (tourner) la page. | fill=v | tournais | tournait | tourniez
+Quand il pleuvait, Lina ___ (découper) des étoiles. | fill=v | découpait | découpions | découpaient
+Pendant les vacances de l’an dernier, vous ___ (caresser) le chien. | fill=v | caressiez | caressions | caressaient
+Pendant les vacances de l’an dernier, les élèves ___ (fermer) la porte. | fill=v | fermaient | fermait | fermions
+L’an dernier, chaque soir, je ___ (sauter) dans les flaques. | fill=v | sautais | sautaient | sautions
+Il y a longtemps, le dimanche, tu ___ (brosser) le cheval. | fill=v | brossais | brossait | brossiez
+Pendant les vacances de l’an dernier, le docteur ___ (regarder) un dessin animé. | fill=v | regardait | regardions | regardaient
+-- corrige
+L’an dernier, chaque soir, nous ___ (visiter) le musée. | fill=v | visitions | visitiez | visitaient
+Il y a longtemps, le dimanche, vous ___ (aider) le jardinier. | fill=v | aidiez | aidions | aidaient
+Quand il pleuvait, mes amis ___ (arroser) les tomates. | fill=v | arrosaient | arrosait | arrosions
+L’an dernier, chaque soir, je ___ (tirer) la corde. | fill=v | tirais | tiraient | tirions
+Il y a longtemps, le dimanche, tu ___ (gonfler) les ballons. | fill=v | gonflais | gonflait | gonfliez
+Quand il pleuvait, Zoé ___ (couper) le pain. | fill=v | coupait | coupions | coupaient
+
+== Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir à l’imparfait : je les connais par cœur.
+-- aide
+Pendant les vacances de l’an dernier, Inès ___ (être) au cinéma. | fill=v | hint=« Inès », c’est « elle » : « était ». | était | étions | étaient
+L’an passé, chaque mercredi, nous ___ (avoir) un vélo rouge. | fill=v | hint=Avec « nous » : « avions ». | avions | aviez | avaient
+Il y a longtemps, le dimanche, vous ___ (être) à la piscine. | fill=v | hint=Avec « vous » : « étiez ». | étiez | étions | étaient
+Avant, tous les jours, les voisins ___ (avoir) de la chance. | fill=v | hint=« les voisins », c’est « ils » : « avaient ». | avaient | avait | avions
+Quand il pleuvait, le maître ___ (être) dans la cour. | fill=v | hint=« le maître », c’est « il » : « était ». | était | étions | étaient
+Avant, tous les jours, nous ___ (avoir) une cabane. | fill=v | hint=Avec « nous » : « avions ». | avions | aviez | avaient
+-- seul
+Il y a longtemps, le dimanche, vous ___ (être) malades. | fill=v | étiez | étions | étaient
+L’an passé, chaque mercredi, les voisins ___ (avoir) froid. | fill=v | avaient | avait | avions
+Il y a longtemps, le dimanche, Lina ___ (être) à la bibliothèque. | fill=v | était | étions | étaient
+Il y a longtemps, le dimanche, nous ___ (avoir) un chat noir. | fill=v | avions | aviez | avaient
+L’an passé, chaque mercredi, vous ___ (être) à la bibliothèque. | fill=v | étiez | étions | étaient
+Avant, tous les jours, les élèves ___ (avoir) soif. | fill=v | avaient | avait | avions
+L’an dernier, chaque soir, Noé ___ (être) dans la cour. | fill=v | était | étions | étaient
+Il y a longtemps, le dimanche, nous ___ (avoir) froid. | fill=v | avions | aviez | avaient
+Quand il pleuvait, vous ___ (être) en retard. | fill=v | étiez | étions | étaient
+Avant, tous les jours, les filles ___ (avoir) de la chance. | fill=v | avaient | avait | avions
+Avant, tous les jours, Mamie ___ (être) en vacances. | fill=v | était | étions | étaient
+L’an passé, chaque mercredi, vous ___ (être) dans le jardin. | fill=v | étiez | étions | étaient
+L’an passé, chaque mercredi, les jumeaux ___ (avoir) mal à la tête. | fill=v | avaient | avait | avions
+Quand il pleuvait, Jade ___ (être) à la piscine. | fill=v | était | étions | étaient
+L’an dernier, chaque soir, nous ___ (avoir) une idée. | fill=v | avions | aviez | avaient
+Avant, tous les jours, vous ___ (être) en avance. | fill=v | étiez | étions | étaient
+Quand il pleuvait, les élèves ___ (avoir) un vélo rouge. | fill=v | avaient | avait | avions
+Avant, tous les jours, Mamie ___ (être) très sage. | fill=v | était | étions | étaient
+Pendant les vacances de l’an dernier, vous ___ (être) chez mamie. | fill=v | étiez | étions | étaient
+L’an passé, chaque mercredi, mes cousins ___ (avoir) soif. | fill=v | avaient | avait | avions
+-- corrige
+Avant, tous les jours, Noé ___ (être) sur la plage. | fill=v | était | étions | étaient
+L’an dernier, chaque soir, elles ___ (avoir) un cadeau. | fill=v | avaient | avait | avions
+Pendant les vacances de l’an dernier, Zoé ___ (être) à la piscine. | fill=v | était | étions | étaient
+L’an dernier, chaque soir, nous ___ (avoir) chaud. | fill=v | avions | aviez | avaient
+L’an passé, chaque mercredi, ils ___ (avoir) un cadeau. | fill=v | avaient | avait | avions
+Quand il pleuvait, le pompier ___ (être) chez mamie. | fill=v | était | étions | étaient
+
+== Je m’entraîne encore | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je pars de « nous », j’enlève -ons, j’ajoute la terminaison.
+-- aide
+L’an dernier, chaque soir, tu ___ (parler) à la voisine. | fill=v | hint=Avec « tu » : -ais. | parlais | parlait | parliez
+Il y a longtemps, le dimanche, Emma ___ (découper) des étoiles. | fill=v | hint=« Emma », c’est « elle » : -ait. | découpait | découpions | découpaient
+Avant, tous les jours, nous ___ (cacher) un cadeau. | fill=v | hint=Avec « nous » : -ions. | cachions | cachiez | cachaient
+Quand il pleuvait, vous ___ (gonfler) les ballons. | fill=v | hint=Avec « vous » : -iez. | gonfliez | gonflions | gonflaient
+Quand il pleuvait, les enfants ___ (couper) le pain. | fill=v | hint=« les enfants », c’est « ils » : -aient. | coupaient | coupait | coupions
+Il y a longtemps, le dimanche, je ___ (marcher) dans la forêt. | fill=v | hint=Avec « je » : -ais. | marchais | marchaient | marchions
+-- seul
+Il y a longtemps, le dimanche, tu ___ (planter) des fleurs. | fill=v | plantais | plantait | plantiez
+L’an dernier, chaque soir, Sami ___ (chercher) le chat. | fill=v | cherchait | cherchions | cherchaient
+L’an dernier, chaque soir, vous ___ (visiter) le musée. | fill=v | visitiez | visitions | visitaient
+Il y a longtemps, le dimanche, elles ___ (regarder) un dessin animé. | fill=v | regardaient | regardait | regardions
+L’an dernier, chaque soir, la voisine ___ (aider) le jardinier. | fill=v | aidait | aidions | aidaient
+L’an passé, chaque mercredi, Rose ___ (siffler) un air joyeux. | fill=v | sifflait | sifflions | sifflaient
+Il y a longtemps, le dimanche, nous ___ (brosser) le cheval. | fill=v | brossions | brossiez | brossaient
+L’an dernier, chaque soir, vous ___ (ramasser) les feuilles. | fill=v | ramassiez | ramassions | ramassaient
+Quand il pleuvait, je ___ (compter) les billes. | fill=v | comptais | comptaient | comptions
+Quand il pleuvait, tu ___ (rouler) à vélo. | fill=v | roulais | roulait | rouliez
+L’an dernier, chaque soir, Adam ___ (jouer) au ballon. | fill=v | jouait | jouions | jouaient
+L’an passé, chaque mercredi, nous ___ (fermer) les volets. | fill=v | fermions | fermiez | fermaient
+L’an passé, chaque mercredi, les joueurs ___ (porter) un gros sac. | fill=v | portaient | portait | portions
+L’an dernier, chaque soir, je ___ (laver) la voiture. | fill=v | lavais | lavaient | lavions
+Quand il pleuvait, ma sœur ___ (garder) le bébé. | fill=v | gardait | gardions | gardaient
+Avant, tous les jours, nous ___ (préparer) le goûter. | fill=v | préparions | prépariez | préparaient
+Quand il pleuvait, les voisins ___ (toucher) la neige. | fill=v | touchaient | touchait | touchions
+L’an dernier, chaque soir, tu ___ (goûter) la tarte. | fill=v | goûtais | goûtait | goûtiez
+Avant, tous les jours, Mamie ___ (réparer) le vélo. | fill=v | réparait | réparions | réparaient
+Avant, tous les jours, nous ___ (sauter) dans les flaques. | fill=v | sautions | sautiez | sautaient
+-- corrige
+Quand il pleuvait, vous ___ (tourner) la page. | fill=v | tourniez | tournions | tournaient
+Il y a longtemps, le dimanche, les élèves ___ (tirer) la corde. | fill=v | tiraient | tirait | tirions
+L’an passé, chaque mercredi, ma cousine ___ (arroser) les tomates. | fill=v | arrosait | arrosions | arrosaient
+Quand il pleuvait, tu ___ (donner) du pain aux canards. | fill=v | donnais | donnait | donniez
+Pendant les vacances de l’an dernier, elle ___ (fermer) la porte. | fill=v | fermait | fermions | fermaient
+Avant, tous les jours, nous ___ (peigner) la poupée. | fill=v | peignions | peigniez | peignaient
