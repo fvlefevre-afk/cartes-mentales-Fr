@@ -1,0 +1,147 @@
+== Je range | ch | hint=Ce sont tous des… quoi ?
+-- aide
+— | ask=Quel mot range : un cochon, une poule, une vache ? | hint=Ce sont tous des animaux de la ferme. | les animaux de la ferme | les fleurs | les saisons
+— | ask=Quel mot range : le samedi, le jeudi, le mardi ? | hint=Ce sont tous des jours de la semaine. | les jours de la semaine | les légumes | les saisons
+— | ask=Quel mot range : le rose, le rouge, le blanc ? | hint=Ce sont tous des couleurs. | les couleurs | les vêtements | les jours de la semaine
+— | ask=Quel mot range : la salle de bains, le couloir, la cuisine ? | hint=Ce sont tous des pièces de la maison. | les pièces de la maison | les boissons | les couleurs
+— | ask=Quel mot range : le bleu, le noir, le blanc ? | hint=Ce sont tous des couleurs. | les couleurs | les vêtements | les instruments de musique
+— | ask=Quel mot range : une pelle, un clou, une pince ? | hint=Ce sont tous des outils. | les outils | les couleurs | les saisons
+-- seul
+— | ask=Quel mot range : un buffet, une armoire, un fauteuil ? | les meubles | les pièces de la maison | les fournitures scolaires
+— | ask=Quel mot range : une armoire, une commode, un buffet ? | les meubles | les métiers | les couleurs
+— | ask=Quel mot range : une guitare, une harpe, une trompette ? | les instruments de musique | les moyens de transport | les légumes
+— | ask=Quel mot range : un jardinier, une maîtresse, un coiffeur ? | les métiers | les insectes | les moyens de transport
+— | ask=Quel mot range : un camion, une moto, un bateau ? | les moyens de transport | les instruments de musique | les desserts
+— | ask=Quel mot range : une veste, une jupe, une chemise ? | les vêtements | les instruments de musique | les parties du corps
+— | ask=Quel mot range : un tournevis, un clou, un râteau ? | les outils | les sports | les boissons
+— | ask=Quel mot range : une corde à sauter, des billes, une peluche ? | les jouets | les animaux de la ferme | les insectes
+— | ask=Quel mot range : l’hiver, l’été, l’automne ? | les saisons | les couleurs | les jours de la semaine
+— | ask=Quel mot range : un manteau, une chemise, une veste ? | les vêtements | les desserts | les instruments de musique
+— | ask=Quel mot range : un pigeon, un moineau, un corbeau ? | les oiseaux | les moyens de transport | les couleurs
+— | ask=Quel mot range : un papillon, un criquet, une coccinelle ? | les insectes | les fournitures scolaires | les desserts
+— | ask=Quel mot range : du jus de raisin, du jus d’orange, du thé ? | les boissons | les arbres | les oiseaux
+— | ask=Quel mot range : le rose, le violet, le noir ? | les couleurs | les fleurs | les animaux sauvages
+— | ask=Quel mot range : l’été, l’hiver, le printemps ? | les saisons | les jours de la semaine | les boissons
+— | ask=Quel mot range : un platane, un hêtre, un bouleau ? | les arbres | les jours de la semaine | les boissons
+— | ask=Quel mot range : une trompette, un piano, un violon ? | les instruments de musique | les arbres | les oiseaux
+— | ask=Quel mot range : une mousse au chocolat, une crêpe, un yaourt ? | les desserts | les couleurs | les meubles
+— | ask=Quel mot range : un pigeon, un corbeau, un perroquet ? | les oiseaux | les meubles | les jouets
+— | ask=Quel mot range : une jonquille, une rose, un tournesol ? | les fleurs | les jouets | les couleurs
+-- corrige
+— | ask=Quel mot range : la tête, le dos, la jambe ? | les parties du corps | les meubles | les pièces de la maison
+— | ask=Quel mot range : un navet, une courgette, un radis ? | les légumes | les jouets | les insectes
+— | ask=Quel mot range : un singe, un ours, un tigre ? | les animaux sauvages | les métiers | les boissons
+— | ask=Quel mot range : le ventre, le pied, le dos ? | les parties du corps | les légumes | les couleurs
+— | ask=Quel mot range : une moto, une voiture, un avion ? | les moyens de transport | les insectes | les pièces de la maison
+— | ask=Quel mot range : une salade, un chou, une courgette ? | les légumes | les meubles | les oiseaux
+
+== L’intrus | ch | hint=Ce sont tous des… quoi ?
+-- aide
+— | ask=Quel est l’intrus ? un pantalon, une jupe, une salade, une veste | hint=Les autres sont des vêtements. | une salade | une jupe | un pantalon
+— | ask=Quel est l’intrus ? un pommier, un platane, un short, un peuplier | hint=Les autres sont des arbres. | un short | un pommier | un platane
+— | ask=Quel est l’intrus ? le lundi, un buffet, le dimanche, le mercredi | hint=Les autres sont des jours de la semaine. | un buffet | le lundi | le dimanche
+— | ask=Quel est l’intrus ? le samedi, le mardi, un mouton, le vendredi | hint=Les autres sont des jours de la semaine. | un mouton | le vendredi | le mardi
+— | ask=Quel est l’intrus ? une chèvre, un lapin, un canard, une fraise | hint=Les autres sont des animaux de la ferme. | une fraise | une chèvre | un canard
+— | ask=Quel est l’intrus ? un tournesol, une pâquerette, un coquelicot, un facteur | hint=Les autres sont des fleurs. | un facteur | un tournesol | une pâquerette
+-- seul
+— | ask=Quel est l’intrus ? une crêpe, une compote, l’hiver, une tarte | l’hiver | une crêpe | une compote
+— | ask=Quel est l’intrus ? un tambour, une harpe, un docteur, une trompette | un docteur | une harpe | un tambour
+— | ask=Quel est l’intrus ? un pommier, un bouleau, la cave, un cerisier | la cave | un bouleau | un pommier
+— | ask=Quel est l’intrus ? le cou, le ventre, le printemps, la main | le printemps | le ventre | le cou
+— | ask=Quel est l’intrus ? un singe, un lion, une carotte, un zèbre | une carotte | un lion | un singe
+— | ask=Quel est l’intrus ? une hirondelle, un haricot, un pigeon, un perroquet | un haricot | un pigeon | un perroquet
+— | ask=Quel est l’intrus ? un pantalon, un marteau, une perceuse, un tournevis | un pantalon | un marteau | un tournevis
+— | ask=Quel est l’intrus ? une banane, un ballon, une poupée, un puzzle | une banane | un ballon | une poupée
+— | ask=Quel est l’intrus ? une fourmi, un canard, une vache, un mouton | une fourmi | une vache | un mouton
+— | ask=Quel est l’intrus ? du jus de raisin, le rose, le jaune, le vert | du jus de raisin | le vert | le jaune
+— | ask=Quel est l’intrus ? l’été, l’automne, le printemps, une tarte | une tarte | le printemps | l’été
+— | ask=Quel est l’intrus ? un moineau, une pie, un merle, du jus d’orange | du jus d’orange | un moineau | un merle
+— | ask=Quel est l’intrus ? une fraise, un jardinier, une pêche, un citron | un jardinier | un citron | une fraise
+— | ask=Quel est l’intrus ? un moineau, un pantalon, un corbeau, un merle | un pantalon | un corbeau | un merle
+— | ask=Quel est l’intrus ? un flan, un buffet, une glace, un gâteau | un buffet | un gâteau | une glace
+— | ask=Quel est l’intrus ? une marguerite, un tournesol, une guêpe, une violette | une guêpe | un tournesol | une marguerite
+— | ask=Quel est l’intrus ? une orange, une cerise, une jupe, un abricot | une jupe | un abricot | une orange
+— | ask=Quel est l’intrus ? un poireau, le vert, un navet, un radis | le vert | un navet | un radis
+— | ask=Quel est l’intrus ? une trompette, un xylophone, une guitare, la salle de bains | la salle de bains | un xylophone | une guitare
+— | ask=Quel est l’intrus ? un pommier, un coquelicot, une jonquille, une rose | un pommier | une rose | un coquelicot
+-- corrige
+— | ask=Quel est l’intrus ? le blanc, un pompier, une maîtresse, un facteur | le blanc | un pompier | une maîtresse
+— | ask=Quel est l’intrus ? un pigeon, le pied, un merle, un moineau | le pied | un moineau | un merle
+— | ask=Quel est l’intrus ? une gomme, un moineau, un cahier, un taille-crayon | un moineau | un taille-crayon | un cahier
+— | ask=Quel est l’intrus ? la salle de bains, un policier, un docteur, un pompier | la salle de bains | un pompier | un policier
+— | ask=Quel est l’intrus ? du jus d’orange, le basket, du lait, du jus de raisin | le basket | du jus de raisin | du lait
+— | ask=Quel est l’intrus ? un haricot, une courgette, un robot, un chou | un robot | un chou | une courgette
+
+== Je dis vite | ch | hint=Ce sont tous des… quoi ?
+-- aide
+— | ask=Quel mot range : la chambre, le garage, le couloir ? | hint=Ce sont tous des pièces de la maison. | les pièces de la maison | les fleurs | les oiseaux
+— | ask=Quel mot range : une poupée, un puzzle, un robot ? | hint=Ce sont tous des jouets. | les jouets | les métiers | les desserts
+— | ask=Quel mot range : la salle de bains, le grenier, le garage ? | hint=Ce sont tous des pièces de la maison. | les pièces de la maison | les desserts | les sports
+— | ask=Quel mot range : l’hiver, l’automne, le printemps ? | hint=Ce sont tous des saisons. | les saisons | les pièces de la maison | les fruits
+— | ask=Quel mot range : une pâquerette, un tournesol, une rose ? | hint=Ce sont tous des fleurs. | les fleurs | les jouets | les insectes
+— | ask=Quel mot range : un gâteau, une tarte, une compote ? | hint=Ce sont tous des desserts. | les desserts | les métiers | les fleurs
+-- seul
+— | ask=Quel mot range : un perroquet, une mésange, une pie ? | les oiseaux | les parties du corps | les outils
+— | ask=Quel mot range : le mardi, le mercredi, le lundi ? | les jours de la semaine | les vêtements | les fruits
+— | ask=Quel mot range : l’été, l’hiver, l’automne ? | les saisons | les sports | les métiers
+— | ask=Quel mot range : le dos, la main, la jambe ? | les parties du corps | les desserts | les oiseaux
+— | ask=Quel mot range : le pied, la jambe, le ventre ? | les parties du corps | les couleurs | les moyens de transport
+— | ask=Quel mot range : un pigeon, une mésange, une hirondelle ? | les oiseaux | les desserts | les outils
+— | ask=Quel mot range : une glace, une mousse au chocolat, un flan ? | les desserts | les pièces de la maison | les outils
+— | ask=Quel mot range : un bateau, un train, une moto ? | les moyens de transport | les fleurs | les sports
+— | ask=Quel mot range : des billes, un puzzle, une poupée ? | les jouets | les jours de la semaine | les insectes
+— | ask=Quel mot range : le blanc, le rouge, le rose ? | les couleurs | les fruits | les jouets
+— | ask=Quel mot range : un merle, une pie, une mésange ? | les oiseaux | les outils | les fournitures scolaires
+— | ask=Quel mot range : un hêtre, un bouleau, un sapin ? | les arbres | les vêtements | les boissons
+— | ask=Quel mot range : le vert, le bleu, le blanc ? | les couleurs | les desserts | les jouets
+— | ask=Quel mot range : une commode, un lit, un fauteuil ? | les meubles | les métiers | les fruits
+— | ask=Quel mot range : une chemise, un pantalon, un short ? | les vêtements | les insectes | les parties du corps
+— | ask=Quel mot range : une harpe, un xylophone, un violon ? | les instruments de musique | les parties du corps | les outils
+— | ask=Quel mot range : le tennis, la danse, le basket ? | les sports | les moyens de transport | les parties du corps
+— | ask=Quel mot range : une pelle, un tournevis, un clou ? | les outils | les moyens de transport | les fleurs
+— | ask=Quel mot range : un coiffeur, un boulanger, un docteur ? | les métiers | les oiseaux | les fournitures scolaires
+— | ask=Quel mot range : le rose, le blanc, le violet ? | les couleurs | les sports | les insectes
+-- corrige
+— | ask=Quel mot range : une chemise, une robe, un pantalon ? | les vêtements | les instruments de musique | les outils
+— | ask=Quel mot range : un camion, un train, un bateau ? | les moyens de transport | les vêtements | les couleurs
+— | ask=Quel mot range : une trousse, des ciseaux, un cahier ? | les fournitures scolaires | les métiers | les oiseaux
+— | ask=Quel mot range : une mésange, un moineau, un pigeon ? | les oiseaux | les meubles | les fournitures scolaires
+— | ask=Quel mot range : une trousse, une règle, un cahier ? | les fournitures scolaires | les légumes | les couleurs
+— | ask=Quel mot range : une tarte, une compote, un yaourt ? | les desserts | les moyens de transport | les métiers
+
+== Je m’entraîne encore | ch | hint=Ce sont tous des… quoi ?
+-- aide
+— | ask=Quel mot range : un train, un bus, un bateau ? | hint=Ce sont tous des moyens de transport. | les moyens de transport | les arbres | les fournitures scolaires
+— | ask=Quel mot range : une guêpe, un papillon, une coccinelle ? | hint=Ce sont tous des insectes. | les insectes | les métiers | les parties du corps
+— | ask=Quel mot range : une girafe, un ours, un éléphant ? | hint=Ce sont tous des animaux sauvages. | les animaux sauvages | les jouets | les desserts
+— | ask=Quel est l’intrus ? un flan, une compote, une mousse au chocolat, la cuisine | hint=Les autres sont des desserts. | la cuisine | une mousse au chocolat | un flan
+— | ask=Quel est l’intrus ? un lion, une pie, un moineau, un corbeau | hint=Les autres sont des oiseaux. | un lion | un corbeau | une pie
+— | ask=Quel est l’intrus ? une glace, un flan, un merle, une compote | hint=Les autres sont des desserts. | un merle | une compote | une glace
+-- seul
+— | ask=Quel est l’intrus ? une hirondelle, un pantalon, un moineau, un pigeon | un pantalon | une hirondelle | un pigeon
+— | ask=Quel est l’intrus ? la jambe, le bras, une jupe, la main | une jupe | la jambe | la main
+— | ask=Quel mot range : une violette, un tournesol, une marguerite ? | les fleurs | les animaux de la ferme | les sports
+— | ask=Quel mot range : la chambre, la cave, la cuisine ? | les pièces de la maison | les moyens de transport | les insectes
+— | ask=Quel est l’intrus ? des billes, un puzzle, un canapé, une peluche | un canapé | des billes | une peluche
+— | ask=Quel est l’intrus ? une armoire, un singe, un tigre, un éléphant | une armoire | un singe | un éléphant
+— | ask=Quel est l’intrus ? une girafe, un radis, un tigre, un zèbre | un radis | un zèbre | une girafe
+— | ask=Quel est l’intrus ? un avion, l’hiver, un vélo, un bus | l’hiver | un vélo | un bus
+— | ask=Quel mot range : la chambre, le garage, la salle de bains ? | les pièces de la maison | les desserts | les boissons
+— | ask=Quel mot range : une abeille, un papillon, un criquet ? | les insectes | les sports | les jours de la semaine
+— | ask=Quel mot range : une mousse au chocolat, une compote, une crêpe ? | les desserts | les saisons | les meubles
+— | ask=Quel est l’intrus ? un vélo, un coiffeur, une maîtresse, un boulanger | un vélo | un boulanger | une maîtresse
+— | ask=Quel est l’intrus ? la natation, un tournesol, le tennis, le ski | un tournesol | le tennis | la natation
+— | ask=Quel est l’intrus ? du thé, l’été, l’automne, le printemps | du thé | l’automne | l’été
+— | ask=Quel mot range : la jambe, le bras, le cou ? | les parties du corps | les pièces de la maison | les vêtements
+— | ask=Quel mot range : une poupée, un robot, des billes ? | les jouets | les moyens de transport | les fleurs
+— | ask=Quel est l’intrus ? un short, un pantalon, une chemise, le garage | le garage | une chemise | un short
+— | ask=Quel est l’intrus ? une commode, le vert, le rose, le jaune | une commode | le rose | le jaune
+— | ask=Quel est l’intrus ? un cahier, un crayon, une voiture, une règle | une voiture | un crayon | une règle
+— | ask=Quel mot range : le blanc, le rose, le jaune ? | les couleurs | les meubles | les insectes
+-- corrige
+— | ask=Quel mot range : un fauteuil, une table, un canapé ? | les meubles | les instruments de musique | les saisons
+— | ask=Quel mot range : un cochon, une vache, un âne ? | les animaux de la ferme | les parties du corps | les desserts
+— | ask=Quel mot range : un train, une voiture, un bateau ? | les moyens de transport | les métiers | les fleurs
+— | ask=Quel est l’intrus ? un stylo, le rose, le bleu, le blanc | un stylo | le rose | le bleu
+— | ask=Quel mot range : une pie, un pigeon, un merle ? | les oiseaux | les vêtements | les moyens de transport
+— | ask=Quel mot range : un bateau, un vélo, une moto ? | les moyens de transport | les fournitures scolaires | les jouets

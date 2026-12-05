@@ -105,7 +105,7 @@ Nous ___. | brillons | brillez | brillent
 Vous ___. | dansez | dansons | dansent
 Elles ___. | grimpent | grimpons | grimpez
 Nous ___. | dessinons | dessinez | dessinent
-Vous ___. | trembez | trembons | trembent
+Vous ___. | tremblez | tremblons | tremblent
 Ils ___. | chantent | chantons | chantez
 Nous ___. | roulons | roulez | roulent
 

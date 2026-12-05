@@ -1,0 +1,147 @@
+== L’alphabet | ch | hint=Je regarde la première lettre : a avant b, b avant c.
+-- aide
+— | ask=Quel mot vient en premier dans le dictionnaire ? robe ou orange | hint=« o » vient avant « r ». | orange | robe
+— | ask=Quel mot vient en premier dans le dictionnaire ? mouton ou citron | hint=« c » vient avant « m ». | citron | mouton
+— | ask=Quel mot vient en premier dans le dictionnaire ? ours ou table | hint=« o » vient avant « t ». | ours | table
+— | ask=Quelle lettre vient juste avant « c » dans l’alphabet ? | hint=Je récite l’alphabet : … b, c … | b | l | f
+— | ask=Quelle lettre vient juste avant « u » dans l’alphabet ? | hint=Je récite l’alphabet : … t, u … | t | b | s
+— | ask=Quelle lettre vient juste après « n » dans l’alphabet ? | hint=Je récite l’alphabet : … n, o … | o | q | l
+-- seul
+— | ask=Quel mot vient en premier dans le dictionnaire ? koala ou neige | koala | neige
+— | ask=Quelle lettre vient juste avant « i » dans l’alphabet ? | h | p | q
+— | ask=Quel mot vient en premier dans le dictionnaire ? sapin ou citron | citron | sapin
+— | ask=Quel mot vient en premier dans le dictionnaire ? clé ou renard | clé | renard
+— | ask=Quelle lettre vient juste avant « o » dans l’alphabet ? | n | g | p
+— | ask=Quel mot vient en premier dans le dictionnaire ? main ou zèbre | main | zèbre
+— | ask=Quel mot vient en premier dans le dictionnaire ? camion ou train | camion | train
+— | ask=Quelle lettre vient juste après « o » dans l’alphabet ? | p | y | l
+— | ask=Quelle lettre vient juste après « f » dans l’alphabet ? | g | l | q
+— | ask=Quel mot vient en premier dans le dictionnaire ? main ou jardin | jardin | main
+— | ask=Quel mot vient en premier dans le dictionnaire ? ballon ou papa | ballon | papa
+— | ask=Quelle lettre vient juste après « g » dans l’alphabet ? | h | m | w
+— | ask=Quelle lettre vient juste après « x » dans l’alphabet ? | y | r | q
+— | ask=Quel mot vient en premier dans le dictionnaire ? fleur ou neige | fleur | neige
+— | ask=Quel mot vient en premier dans le dictionnaire ? soleil ou igloo | igloo | soleil
+— | ask=Quelle lettre vient juste après « d » dans l’alphabet ? | e | k | x
+— | ask=Quel mot vient en premier dans le dictionnaire ? vélo ou radis | radis | vélo
+— | ask=Quelle lettre vient juste avant « p » dans l’alphabet ? | o | x | r
+— | ask=Quelle lettre vient juste après « l » dans l’alphabet ? | m | f | t
+— | ask=Quelle lettre vient juste après « t » dans l’alphabet ? | u | i | s
+-- corrige
+— | ask=Quelle lettre vient juste après « g » dans l’alphabet ? | h | z | a
+— | ask=Quelle lettre vient juste après « f » dans l’alphabet ? | g | h | b
+— | ask=Quelle lettre vient juste après « c » dans l’alphabet ? | d | l | o
+— | ask=Quel mot vient en premier dans le dictionnaire ? ours ou avion | avion | ours
+— | ask=Quel mot vient en premier dans le dictionnaire ? igloo ou ours | igloo | ours
+— | ask=Quel mot vient en premier dans le dictionnaire ? tasse ou piano | piano | tasse
+
+== La première lettre | ch | hint=Je regarde la première lettre : a avant b, b avant c.
+-- aide
+— | ask=Quelle est la première lettre du mot « hibou » ? | hint=« hibou » commence par « h ». | h | f | y
+— | ask=Quelle est la première lettre du mot « camion » ? | hint=« camion » commence par « c ». | c | t | o
+— | ask=Quelle est la première lettre du mot « tigre » ? | hint=« tigre » commence par « t ». | t | y | g
+— | ask=Quelle est la première lettre du mot « cheval » ? | hint=« cheval » commence par « c ». | c | g | r
+— | ask=Quelle est la première lettre du mot « éléphant » ? | hint=« éléphant » commence par « e ». | e | w | g
+— | ask=Quelle est la première lettre du mot « papa » ? | hint=« papa » commence par « p ». | p | l | n
+-- seul
+— | ask=Quelle est la première lettre du mot « koala » ? | k | c | j
+— | ask=Quelle est la première lettre du mot « joue » ? | j | a | t
+— | ask=Quelle est la première lettre du mot « fleur » ? | f | c | j
+— | ask=Quelle est la première lettre du mot « yaourt » ? | y | k | f
+— | ask=Quelle est la première lettre du mot « vélo » ? | v | i | a
+— | ask=Quelle est la première lettre du mot « fusée » ? | f | a | r
+— | ask=Quelle est la première lettre du mot « avion » ? | a | m | s
+— | ask=Quelle est la première lettre du mot « oiseau » ? | o | w | f
+— | ask=Quelle est la première lettre du mot « mouton » ? | m | y | h
+— | ask=Quelle est la première lettre du mot « gâteau » ? | g | l | q
+— | ask=Quelle est la première lettre du mot « lune » ? | l | d | s
+— | ask=Quelle est la première lettre du mot « train » ? | t | l | j
+— | ask=Quelle est la première lettre du mot « pain » ? | p | g | k
+— | ask=Quelle est la première lettre du mot « zèbre » ? | z | e | k
+— | ask=Quelle est la première lettre du mot « wagon » ? | w | c | j
+— | ask=Quelle est la première lettre du mot « neige » ? | n | z | c
+— | ask=Quelle est la première lettre du mot « usine » ? | u | w | j
+— | ask=Quelle est la première lettre du mot « soleil » ? | s | b | c
+— | ask=Quelle est la première lettre du mot « orange » ? | o | b | h
+— | ask=Quelle est la première lettre du mot « gomme » ? | g | i | o
+-- corrige
+— | ask=Quelle est la première lettre du mot « ballon » ? | b | u | z
+— | ask=Quelle est la première lettre du mot « école » ? | e | g | x
+— | ask=Quelle est la première lettre du mot « loup » ? | l | z | n
+— | ask=Quelle est la première lettre du mot « jardin » ? | j | e | b
+— | ask=Quelle est la première lettre du mot « crayon » ? | c | t | f
+— | ask=Quelle est la première lettre du mot « ours » ? | o | w | x
+
+== Qui est avant ? | ch | hint=Je regarde la première lettre : a avant b, b avant c.
+-- aide
+— | ask=Quel mot vient en premier dans le dictionnaire ? bonnet ou joue | hint=« b » vient avant « j ». | bonnet | joue
+— | ask=Quel mot vient en premier dans le dictionnaire ? bateau ou souris | hint=« b » vient avant « s ». | bateau | souris
+— | ask=Quel mot vient en premier dans le dictionnaire ? fleur ou gâteau | hint=« f » vient avant « g ». | fleur | gâteau
+— | ask=Quel mot vient en premier dans le dictionnaire ? table ou dinde | hint=« d » vient avant « t ». | dinde | table
+— | ask=Quel mot vient en premier dans le dictionnaire ? usine ou soleil | hint=« s » vient avant « u ». | soleil | usine
+— | ask=Quel mot vient en premier dans le dictionnaire ? gâteau ou wagon | hint=« g » vient avant « w ». | gâteau | wagon
+-- seul
+— | ask=Quel mot vient en premier dans le dictionnaire ? kangourou ou école | école | kangourou
+— | ask=Quel mot vient en premier dans le dictionnaire ? poule ou livre | livre | poule
+— | ask=Quel mot vient en premier dans le dictionnaire ? clé ou loup | clé | loup
+— | ask=Quel mot vient en premier dans le dictionnaire ? table ou oiseau | oiseau | table
+— | ask=Quel mot vient en premier dans le dictionnaire ? livre ou nuage | livre | nuage
+— | ask=Quel mot vient en premier dans le dictionnaire ? clé ou gâteau | clé | gâteau
+— | ask=Quel mot vient en premier dans le dictionnaire ? dinde ou orange | dinde | orange
+— | ask=Quel mot vient en premier dans le dictionnaire ? train ou joue | joue | train
+— | ask=Quel mot vient en premier dans le dictionnaire ? tasse ou dragon | dragon | tasse
+— | ask=Quel mot vient en premier dans le dictionnaire ? dragon ou piano | dragon | piano
+— | ask=Quel mot vient en premier dans le dictionnaire ? joue ou gâteau | gâteau | joue
+— | ask=Quel mot vient en premier dans le dictionnaire ? orange ou piano | orange | piano
+— | ask=Quel mot vient en premier dans le dictionnaire ? souris ou gâteau | gâteau | souris
+— | ask=Quel mot vient en premier dans le dictionnaire ? lapin ou tasse | lapin | tasse
+— | ask=Quel mot vient en premier dans le dictionnaire ? poule ou nuage | nuage | poule
+— | ask=Quel mot vient en premier dans le dictionnaire ? mouton ou robe | mouton | robe
+— | ask=Quel mot vient en premier dans le dictionnaire ? poisson ou loup | loup | poisson
+— | ask=Quel mot vient en premier dans le dictionnaire ? bateau ou usine | bateau | usine
+— | ask=Quel mot vient en premier dans le dictionnaire ? train ou orange | orange | train
+— | ask=Quel mot vient en premier dans le dictionnaire ? étoile ou nuage | étoile | nuage
+-- corrige
+— | ask=Quel mot vient en premier dans le dictionnaire ? dinde ou maman | dinde | maman
+— | ask=Quel mot vient en premier dans le dictionnaire ? crayon ou soleil | crayon | soleil
+— | ask=Quel mot vient en premier dans le dictionnaire ? piano ou orange | orange | piano
+— | ask=Quel mot vient en premier dans le dictionnaire ? dragon ou vache | dragon | vache
+— | ask=Quel mot vient en premier dans le dictionnaire ? pain ou soleil | pain | soleil
+— | ask=Quel mot vient en premier dans le dictionnaire ? nuage ou règle | nuage | règle
+
+== Je m’entraîne encore | ch | hint=Je regarde la première lettre : a avant b, b avant c.
+-- aide
+— | ask=Quel mot vient en premier dans le dictionnaire ? fusée ou hibou | hint=« f » vient avant « h ». | fusée | hibou
+— | ask=Quel mot vient en premier dans le dictionnaire ? pain ou jardin | hint=« j » vient avant « p ». | jardin | pain
+— | ask=Quel mot vient en premier dans le dictionnaire ? robe ou crayon | hint=« c » vient avant « r ». | crayon | robe
+— | ask=Quel mot vient en premier dans le dictionnaire ? nez ou maman | hint=« m » vient avant « n ». | maman | nez
+— | ask=Quel mot vient en premier dans le dictionnaire ? ballon ou tortue | hint=« b » vient avant « t ». | ballon | tortue
+— | ask=Quel mot vient en premier dans le dictionnaire ? kangourou ou fusée | hint=« f » vient avant « k ». | fusée | kangourou
+-- seul
+— | ask=Quel mot vient en premier dans le dictionnaire ? livre ou tortue | livre | tortue
+— | ask=Quel mot vient en premier dans le dictionnaire ? nuage ou xylophone | nuage | xylophone
+— | ask=Quel mot vient en premier dans le dictionnaire ? hibou ou papa | hibou | papa
+— | ask=Quel mot vient en premier dans le dictionnaire ? poule ou sapin | poule | sapin
+— | ask=Quel mot vient en premier dans le dictionnaire ? neige ou lune | lune | neige
+— | ask=Quel mot vient en premier dans le dictionnaire ? règle ou joue | joue | règle
+— | ask=Quel mot vient en premier dans le dictionnaire ? main ou joue | joue | main
+— | ask=Quel mot vient en premier dans le dictionnaire ? sapin ou clé | clé | sapin
+— | ask=Quel mot vient en premier dans le dictionnaire ? lune ou oiseau | lune | oiseau
+— | ask=Quel mot vient en premier dans le dictionnaire ? gâteau ou train | gâteau | train
+— | ask=Quel mot vient en premier dans le dictionnaire ? robe ou kangourou | kangourou | robe
+— | ask=Quel mot vient en premier dans le dictionnaire ? nez ou xylophone | nez | xylophone
+— | ask=Quel mot vient en premier dans le dictionnaire ? piano ou table | piano | table
+— | ask=Quel mot vient en premier dans le dictionnaire ? avion ou papa | avion | papa
+— | ask=Quel mot vient en premier dans le dictionnaire ? neige ou éléphant | éléphant | neige
+— | ask=Quel mot vient en premier dans le dictionnaire ? tigre ou quille | quille | tigre
+— | ask=Quel mot vient en premier dans le dictionnaire ? soleil ou wagon | soleil | wagon
+— | ask=Quel mot vient en premier dans le dictionnaire ? poisson ou école | école | poisson
+— | ask=Quel mot vient en premier dans le dictionnaire ? maman ou tasse | maman | tasse
+— | ask=Quel mot vient en premier dans le dictionnaire ? sapin ou éléphant | éléphant | sapin
+-- corrige
+— | ask=Quel mot vient en premier dans le dictionnaire ? loup ou quille | loup | quille
+— | ask=Quel mot vient en premier dans le dictionnaire ? livre ou avion | avion | livre
+— | ask=Quel mot vient en premier dans le dictionnaire ? jardin ou wagon | jardin | wagon
+— | ask=Quel mot vient en premier dans le dictionnaire ? école ou souris | école | souris
+— | ask=Quel mot vient en premier dans le dictionnaire ? jardin ou tortue | jardin | tortue
+— | ask=Quel mot vient en premier dans le dictionnaire ? citron ou poule | citron | poule

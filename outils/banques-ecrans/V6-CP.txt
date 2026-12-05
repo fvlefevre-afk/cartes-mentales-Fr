@@ -1,0 +1,147 @@
+== Pour de faux | ch | hint=Je me demande : c’est pour de vrai ?
+-- aide
+— | ask=Que veut dire « avoir une faim de loup » ? | hint=Ce n’est pas pour de vrai : « avoir une faim de loup », c’est avoir très faim. | avoir très faim | manger un loup | avoir peur du loup
+— | ask=Que veut dire « avoir un chat dans la gorge » ? | hint=Ce n’est pas pour de vrai : « avoir un chat dans la gorge », c’est avoir du mal à parler. | avoir du mal à parler | avoir avalé un chat | aimer les chats
+— | ask=Que veut dire « poser un lapin » ? | hint=Ce n’est pas pour de vrai : « poser un lapin », c’est ne pas venir au rendez-vous. | ne pas venir au rendez-vous | poser un lapin par terre | donner un lapin
+— | ask=Que veut dire « avoir la tête dans les nuages » ? | hint=Ce n’est pas pour de vrai : « avoir la tête dans les nuages », c’est rêver, ne pas faire attention. | rêver, ne pas faire attention | voler dans le ciel | avoir mal à la tête
+— | ask=Que veut dire « avoir le cœur sur la main » ? | hint=Ce n’est pas pour de vrai : « avoir le cœur sur la main », c’est être très généreux. | être très généreux | avoir mal au cœur | tenir son cœur
+— | ask=Que veut dire « casser les pieds » ? | hint=Ce n’est pas pour de vrai : « casser les pieds », c’est embêter quelqu’un. | embêter quelqu’un | marcher sur les pieds | se faire mal aux pieds
+-- seul
+— | ask=Que veut dire « coûter les yeux de la tête » ? | coûter très cher | faire mal aux yeux | ne rien coûter
+— | ask=Que veut dire « tomber dans les pommes » ? | perdre connaissance | tomber sur des pommes | cueillir des pommes
+— | ask=Que veut dire « avoir la chair de poule » ? | avoir froid ou peur | avoir des plumes | manger du poulet
+— | ask=Que veut dire « donner sa langue au chat » ? | ne pas trouver la réponse | donner à manger au chat | tirer la langue
+— | ask=Que veut dire « être bavard comme une pie » ? | parler beaucoup | voler comme un oiseau | être tout noir et blanc
+— | ask=Que veut dire « avoir une mémoire d’éléphant » ? | se souvenir de tout | avoir de grandes oreilles | tout oublier
+— | ask=Que veut dire « être rusé comme un renard » ? | être malin | avoir une queue | courir vite
+— | ask=Que veut dire « être têtu comme une mule » ? | ne jamais changer d’avis | avoir de grandes oreilles | porter des sacs
+— | ask=Que veut dire « être fort comme un bœuf » ? | être très fort | manger de l’herbe | avoir des cornes
+— | ask=Que veut dire « il fait un froid de canard » ? | il fait très froid | il y a des canards | il pleut
+— | ask=Que veut dire « il pleut des cordes » ? | il pleut très fort | des cordes tombent du ciel | il fait beau
+— | ask=Que veut dire « avoir un poil dans la main » ? | être paresseux | avoir des poils | se raser
+— | ask=Que veut dire « avoir les yeux plus gros que le ventre » ? | se servir trop à manger | avoir de gros yeux | avoir mal au ventre
+— | ask=Que veut dire « être sage comme une image » ? | être très sage | être sur une photo | être dessiné
+— | ask=Que veut dire « être muet comme une carpe » ? | ne rien dire | nager très bien | faire des bulles
+— | ask=Que veut dire « se lever du pied gauche » ? | être de mauvaise humeur | se lever en sautant | marcher sur un pied
+— | ask=Que veut dire « en avoir plein le dos » ? | en avoir assez | porter un gros sac | avoir mal au dos
+— | ask=Que veut dire « avoir des fourmis dans les jambes » ? | avoir envie de bouger | avoir des fourmis sur soi | marcher sur des fourmis
+— | ask=Que veut dire « mettre la main à la pâte » ? | aider | faire un gâteau | se salir les mains
+— | ask=Que veut dire « avoir la main verte » ? | savoir faire pousser les plantes | avoir de la peinture verte | avoir mal à la main
+-- corrige
+— | ask=Que veut dire « prendre la mouche » ? | se fâcher vite | attraper une mouche | avoir peur des mouches
+— | ask=Que veut dire « être haut comme trois pommes » ? | être tout petit | être très grand | aimer les pommes
+— | ask=Que veut dire « tourner sept fois sa langue dans sa bouche » ? | réfléchir avant de parler | tirer la langue | manger trop vite
+— | ask=Que veut dire « avoir un appétit d’oiseau » ? | manger très peu | manger des graines | avoir très faim
+— | ask=Que veut dire « être rouge comme une tomate » ? | devenir tout rouge de honte | aimer les tomates | avoir chaud au soleil
+— | ask=Que veut dire « être léger comme une plume » ? | ne pas peser lourd | avoir des plumes | voler
+
+== Avec les copains | ch | hint=Je me demande : c’est pour de vrai ?
+-- aide
+— | ask=Quel mot dit-on avec les copains : la peur ou la trouille ? | hint=« la trouille » : un mot qu’on dit avec les copains. | la trouille | la peur
+— | ask=Quel mot dit-on avec les copains : une bagnole ou une voiture ? | hint=« une bagnole » : un mot qu’on dit avec les copains. | une bagnole | une voiture
+— | ask=Quel mot dit-on avec les copains : un bouquin ou un livre ? | hint=« un bouquin » : un mot qu’on dit avec les copains. | un bouquin | un livre
+— | ask=Quel mot dit-on avec les copains : un enfant ou un gamin ? | hint=« un gamin » : un mot qu’on dit avec les copains. | un gamin | un enfant
+— | ask=Quel mot dit-on avec les copains : embêter ou enquiquiner ? | hint=« enquiquiner » : un mot qu’on dit avec les copains. | enquiquiner | embêter
+— | ask=Quel mot dit-on avec les copains : le boulot ou le travail ? | hint=« le boulot » : un mot qu’on dit avec les copains. | le boulot | le travail
+-- seul
+— | ask=Quel mot dit-on avec les copains : des chaussures ou des godasses ? | des godasses | des chaussures
+— | ask=Quel mot dit-on avec les copains : la caboche ou la tête ? | la caboche | la tête
+— | ask=Quel mot dit-on avec les copains : des fringues ou des vêtements ? | des fringues | des vêtements
+— | ask=Quel mot dit-on avec les copains : se dépêcher ou se grouiller ? | se grouiller | se dépêcher
+— | ask=Quel mot dit-on avec les copains : dormir ou roupiller ? | roupiller | dormir
+— | ask=Quel mot dit-on avec les copains : une baraque ou une maison ? | une baraque | une maison
+— | ask=Quel mot dit-on avec les copains : un ami ou un pote ? | un pote | un ami
+— | ask=Quel mot dit-on avec les copains : bosser ou travailler ? | bosser | travailler
+— | ask=Quel mot dit-on avec les copains : être crevé ou être fatigué ? | être crevé | être fatigué
+— | ask=Quel mot dit-on avec les copains : la bouffe ou la nourriture ? | la bouffe | la nourriture
+— | ask=Quel mot dit-on avec les copains : beaucoup ou vachement ? | vachement | beaucoup
+— | ask=Quel mot dit-on avec les copains : avoir les jetons ou avoir peur ? | avoir les jetons | avoir peur
+— | ask=Quel mot dit-on avec les copains : le nez ou le pif ? | le pif | le nez
+— | ask=Quel mot dit-on avec les copains : un frangin ou un frère ? | un frangin | un frère
+— | ask=Quel mot dit-on avec les copains : une frangine ou une sœur ? | une frangine | une sœur
+— | ask=Quel mot dit-on avec les copains : piquer ou voler ? | piquer | voler
+— | ask=Quel mot dit-on avec les copains : la flotte ou l’eau ? | la flotte | l’eau
+— | ask=Quel mot dit-on avec les copains : se casser la figure ou tomber ? | se casser la figure | tomber
+— | ask=Quel mot dit-on avec les copains : la bouille ou le visage ? | la bouille | le visage
+— | ask=Quel mot dit-on avec les copains : partir ou se tirer ? | se tirer | partir
+-- corrige
+— | ask=Quel mot dit-on avec les copains : une bécane ou une moto ? | une bécane | une moto
+— | ask=Quel mot dit-on avec les copains : c’est trop cool ou c’est très bien ? | c’est trop cool | c’est très bien
+— | ask=Quel mot dit-on avec les copains : les guibolles ou les jambes ? | les guibolles | les jambes
+— | ask=Quel mot dit-on avec les copains : regarder ou zieuter ? | zieuter | regarder
+— | ask=Quel mot dit-on avec les copains : la bouche ou le bec ? | le bec | la bouche
+— | ask=Quel mot dit-on avec les copains : un chien ou un toutou ? | un toutou | un chien
+
+== En classe | ch | hint=Je me demande : c’est pour de vrai ?
+-- aide
+— | ask=En classe, tu dis : un chien ou un toutou ? | hint=En classe, je parle bien : « un chien ». | un chien | un toutou
+— | ask=En classe, tu dis : la bouche ou le bec ? | hint=En classe, je parle bien : « la bouche ». | la bouche | le bec
+— | ask=En classe, tu dis : regarder ou zieuter ? | hint=En classe, je parle bien : « regarder ». | regarder | zieuter
+— | ask=En classe, tu dis : les guibolles ou les jambes ? | hint=En classe, je parle bien : « les jambes ». | les jambes | les guibolles
+— | ask=En classe, tu dis : c’est trop cool ou c’est très bien ? | hint=En classe, je parle bien : « c’est très bien ». | c’est très bien | c’est trop cool
+— | ask=En classe, tu dis : une bécane ou une moto ? | hint=En classe, je parle bien : « une moto ». | une moto | une bécane
+-- seul
+— | ask=En classe, tu dis : partir ou se tirer ? | partir | se tirer
+— | ask=En classe, tu dis : la bouille ou le visage ? | le visage | la bouille
+— | ask=En classe, tu dis : se casser la figure ou tomber ? | tomber | se casser la figure
+— | ask=En classe, tu dis : la flotte ou l’eau ? | l’eau | la flotte
+— | ask=En classe, tu dis : piquer ou voler ? | voler | piquer
+— | ask=En classe, tu dis : une frangine ou une sœur ? | une sœur | une frangine
+— | ask=En classe, tu dis : un frangin ou un frère ? | un frère | un frangin
+— | ask=En classe, tu dis : le nez ou le pif ? | le nez | le pif
+— | ask=En classe, tu dis : avoir les jetons ou avoir peur ? | avoir peur | avoir les jetons
+— | ask=En classe, tu dis : beaucoup ou vachement ? | beaucoup | vachement
+— | ask=En classe, tu dis : la bouffe ou la nourriture ? | la nourriture | la bouffe
+— | ask=En classe, tu dis : être crevé ou être fatigué ? | être fatigué | être crevé
+— | ask=En classe, tu dis : bosser ou travailler ? | travailler | bosser
+— | ask=En classe, tu dis : un ami ou un pote ? | un ami | un pote
+— | ask=En classe, tu dis : une baraque ou une maison ? | une maison | une baraque
+— | ask=En classe, tu dis : dormir ou roupiller ? | dormir | roupiller
+— | ask=En classe, tu dis : se dépêcher ou se grouiller ? | se dépêcher | se grouiller
+— | ask=En classe, tu dis : des fringues ou des vêtements ? | des vêtements | des fringues
+— | ask=En classe, tu dis : la caboche ou la tête ? | la tête | la caboche
+— | ask=En classe, tu dis : des chaussures ou des godasses ? | des chaussures | des godasses
+-- corrige
+— | ask=En classe, tu dis : le boulot ou le travail ? | le travail | le boulot
+— | ask=En classe, tu dis : embêter ou enquiquiner ? | embêter | enquiquiner
+— | ask=En classe, tu dis : un enfant ou un gamin ? | un enfant | un gamin
+— | ask=En classe, tu dis : un bouquin ou un livre ? | un livre | un bouquin
+— | ask=En classe, tu dis : une bagnole ou une voiture ? | une voiture | une bagnole
+— | ask=En classe, tu dis : la peur ou la trouille ? | la peur | la trouille
+
+== Je m’entraîne encore | ch | hint=Je me demande : c’est pour de vrai ?
+-- aide
+— | ask=Que veut dire « faire la tête » ? | hint=Ce n’est pas pour de vrai : « faire la tête », c’est bouder. | bouder | dessiner une tête | faire une grimace
+— | ask=Que veut dire « avoir du pain sur la planche » ? | hint=Ce n’est pas pour de vrai : « avoir du pain sur la planche », c’est avoir beaucoup de travail. | avoir beaucoup de travail | faire du pain | couper du pain
+— | ask=Que veut dire « être dans la lune » ? | hint=Ce n’est pas pour de vrai : « être dans la lune », c’est rêver, ne pas écouter. | rêver, ne pas écouter | voyager dans l’espace | regarder la lune
+— | ask=Que veut dire « avoir la langue bien pendue » ? | hint=Ce n’est pas pour de vrai : « avoir la langue bien pendue », c’est parler beaucoup. | parler beaucoup | tirer la langue | avoir mal à la langue
+— | ask=Que veut dire « marcher sur des œufs » ? | hint=Ce n’est pas pour de vrai : « marcher sur des œufs », c’est faire très attention. | faire très attention | casser des œufs | faire une omelette
+— | ask=Que veut dire « quand les poules auront des dents » ? | hint=Ce n’est pas pour de vrai : « quand les poules auront des dents », c’est jamais. | jamais | demain | tout de suite
+-- seul
+— | ask=Que veut dire « avoir un trou de mémoire » ? | oublier quelque chose | avoir un trou dans la tête | se souvenir
+— | ask=Que veut dire « couper la parole » ? | parler pendant que l’autre parle | couper avec des ciseaux | se taire
+— | ask=Que veut dire « dormir debout » ? | être très fatigué | dormir sans lit | bien dormir
+— | ask=Que veut dire « avoir les jambes en coton » ? | se sentir tout faible | avoir des chaussettes | courir vite
+— | ask=Que veut dire « être comme chien et chat » ? | se disputer souvent | avoir des animaux | être très amis
+— | ask=Que veut dire « donner un coup de main » ? | aider | taper quelqu’un | serrer la main
+— | ask=Que veut dire « passer une nuit blanche » ? | ne pas dormir de la nuit | voir de la neige | dormir dans un lit blanc
+— | ask=Que veut dire « être fier comme un paon » ? | être très fier de soi | avoir des plumes | être très timide
+— | ask=Que veut dire « être rapide comme l’éclair » ? | être très rapide | faire de l’orage | briller
+— | ask=Que veut dire « donner le feu vert » ? | dire oui, permettre | allumer un feu | traverser la rue
+— | ask=Que veut dire « voir la vie en rose » ? | être toujours content | aimer le rose | porter des lunettes
+— | ask=Que veut dire « broyer du noir » ? | être triste | écraser du charbon | peindre en noir
+— | ask=Que veut dire « avoir les oreilles qui sifflent » ? | sentir qu’on parle de soi | avoir un sifflet | entendre un oiseau
+— | ask=Que veut dire « mettre son grain de sel » ? | donner son avis sans qu’on le demande | saler la soupe | semer des graines
+— | ask=Que veut dire « avoir le nez fin » ? | deviner les choses | avoir un petit nez | sentir mauvais
+— | ask=Que veut dire « être doux comme un agneau » ? | être très gentil | avoir de la laine | être tout blanc
+— | ask=Que veut dire « avoir un cœur de pierre » ? | ne pas être gentil | avoir mal au cœur | ramasser des pierres
+— | ask=Que veut dire « se creuser la tête » ? | réfléchir très fort | faire un trou | se gratter la tête
+— | ask=Que veut dire « avoir la bougeotte » ? | ne pas tenir en place | avoir une bougie | avoir sommeil
+— | ask=Que veut dire « être un cordon bleu » ? | bien cuisiner | porter un ruban bleu | aimer le bleu
+-- corrige
+— | ask=Que veut dire « mettre les bouchées doubles » ? | aller plus vite | manger deux fois | ouvrir la bouche
+— | ask=Que veut dire « avoir le fou rire » ? | ne pas pouvoir s’arrêter de rire | être fou | être triste
+— | ask=Que veut dire « être une poule mouillée » ? | avoir peur de tout | être sous la pluie | avoir des plumes
+— | ask=Que veut dire « rentrer dans sa coquille » ? | se cacher, ne plus parler | devenir escargot | manger un œuf
+— | ask=Que veut dire « être comme un poisson dans l’eau » ? | être très à l’aise | nager très vite | avoir froid
+— | ask=Que veut dire « avoir un caractère de cochon » ? | avoir mauvais caractère | être tout sale | aimer la boue
