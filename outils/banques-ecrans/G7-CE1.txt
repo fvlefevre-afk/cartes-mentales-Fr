@@ -1,0 +1,147 @@
+== Que fait la phrase ? | ch | ask=Que fait la phrase ?
+-- aide
+Il neige sur la montagne. | hint=Elle finit par un point : elle raconte. | je raconte | je demande | j’ordonne
+La maîtresse écrit la date au tableau. | hint=Elle finit par un point : elle raconte. | je raconte | je demande | j’ordonne
+Veux-tu un morceau de gâteau ? | hint=Elle pose une question : un point d’interrogation. | je demande | je raconte | j’ordonne
+Comment s’appelle ton chien ? | hint=Elle pose une question : un point d’interrogation. | je demande | je raconte | j’ordonne
+Attends-moi à la sortie. | hint=Elle donne un ordre : « fais… ». | j’ordonne | je raconte | je demande
+Ferme la porte, s’il te plaît. | hint=Elle donne un ordre : « fais… ». | j’ordonne | je raconte | je demande
+-- seul
+Les oiseaux font leur nid. | je raconte | je demande | j’ordonne
+Maman prépare une soupe. | je raconte | je demande | j’ordonne
+Les enfants jouent au loup. | je raconte | je demande | j’ordonne
+Où as-tu mis ton cartable ? | je demande | je raconte | j’ordonne
+Mets ton bonnet. | j’ordonne | je raconte | je demande
+Tu as fini tes devoirs ? | je demande | je raconte | j’ordonne
+Est-ce que la piscine est ouverte ? | je demande | je raconte | j’ordonne
+Lave-toi les mains. | j’ordonne | je raconte | je demande
+As-tu vu mon écharpe ? | je demande | je raconte | j’ordonne
+Brosse-toi les dents. | j’ordonne | je raconte | je demande
+Est-ce que tu viens au parc ? | je demande | je raconte | j’ordonne
+Combien de billes as-tu ? | je demande | je raconte | j’ordonne
+Où habite ton cousin ? | je demande | je raconte | j’ordonne
+Le vent souffle très fort. | je raconte | je demande | j’ordonne
+Le train part à huit heures. | je raconte | je demande | j’ordonne
+Pourquoi le ciel est bleu ? | je demande | je raconte | j’ordonne
+Donne-moi ton cahier. | j’ordonne | je raconte | je demande
+Tiens bien la rampe. | j’ordonne | je raconte | je demande
+Le lapin mange une carotte. | je raconte | je demande | j’ordonne
+Est-ce qu’il pleut dehors ? | je demande | je raconte | j’ordonne
+-- corrige
+Le chien aboie dans le jardin. | je raconte | je demande | j’ordonne
+Sors les poubelles. | j’ordonne | je raconte | je demande
+Écoute bien la consigne. | j’ordonne | je raconte | je demande
+Qui a gagné la course ? | je demande | je raconte | j’ordonne
+Viens manger. | j’ordonne | je raconte | je demande
+Rends-moi mon crayon. | j’ordonne | je raconte | je demande
+
+== Oui ou non | ch | ask=Pour dire non : | hint=ne avant le verbe, pas après.
+-- aide
+Tom ___ joue pas au ballon. | hint=ne se met avant le verbe. | ne | pas | non
+Ma sœur ne lit ___ le journal. | hint=pas se met après le verbe. | pas | ne | non
+Le bébé ___ dort pas bien. | hint=ne se met avant le verbe. | ne | pas | non
+Papi ne conduit ___ la voiture. | hint=pas se met après le verbe. | pas | ne | non
+Le chien ___ mange pas sa pâtée. | hint=ne se met avant le verbe. | ne | pas | non
+Nina ne boit ___ son lait. | hint=pas se met après le verbe. | pas | ne | non
+-- seul
+Le maître ___ crie pas fort. | ne | pas | non
+Mon frère ne range ___ sa chambre. | pas | ne | non
+La poule ___ pond pas d’œufs. | ne | pas | non
+Le bus ne passe ___ ici. | pas | ne | non
+Lucas ___ court pas vite. | ne | pas | non
+Zoé ne porte ___ de lunettes. | pas | ne | non
+Le soleil ___ brille pas ce matin. | ne | pas | non
+Maman ne travaille ___ le mercredi. | pas | ne | non
+Le chat ___ griffe pas le canapé. | ne | pas | non
+Hugo ne fait ___ ses devoirs. | pas | ne | non
+Le magasin ___ ferme pas à midi. | ne | pas | non
+Jade ne pleure ___ souvent. | pas | ne | non
+La neige ___ tombe pas aujourd’hui. | ne | pas | non
+Le train ne part ___ à l’heure. | pas | ne | non
+Le lapin ___ saute pas haut. | ne | pas | non
+Inès ne dessine ___ bien. | pas | ne | non
+Le boulanger ___ vend pas de croissants. | ne | pas | non
+Le vent ne souffle ___ fort. | pas | ne | non
+Paul ___ prend pas le bus. | ne | pas | non
+Le chiot ne mord ___ ses jouets. | pas | ne | non
+-- corrige
+— | ask=Laquelle dit non ? | Rose ne connaît pas la réponse. | Rose connaît la réponse.
+— | ask=Laquelle dit non ? | Le robinet ne coule pas encore. | Le robinet coule encore.
+— | ask=Laquelle dit non ? | Mon vélo ne roule pas vite. | Mon vélo roule vite.
+— | ask=Laquelle dit non ? | La cloche ne sonne pas à dix heures. | La cloche sonne à dix heures.
+— | ask=Laquelle dit non ? | Le pompier ne dort pas à la caserne. | Le pompier dort à la caserne.
+— | ask=Laquelle dit non ? | Ma tante ne coud pas une robe. | Ma tante coud une robe.
+
+== Une émotion | ch | ask=Quel signe à la fin ? | hint=Une émotion : un point d’exclamation. | fill=v
+-- aide
+Oh, il neige ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
+Est-ce que tu viens au parc ___ | hint=Une question : un point d’interrogation. | ? | . | !
+Hourra, nous avons fini ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
+Attention, ça glisse ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
+Comme tu es grand ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
+Tu as fini tes devoirs ___ | hint=Une question : un point d’interrogation. | ? | . | !
+-- seul
+Que ce gâteau est bon ___ | ! | . | ?
+Comme il fait chaud ___ | ! | . | ?
+Quelle bonne idée ___ | ! | . | ?
+Que la mer est belle ___ | ! | . | ?
+Où as-tu mis ton cartable ___ | ? | . | !
+Qui a gagné la course ___ | ? | . | !
+Comme ce film est drôle ___ | ! | . | ?
+Oh là là, quel désordre ___ | ! | . | ?
+Quelle jolie robe ___ | ! | . | ?
+Youpi, on va à la mer ___ | ! | . | ?
+Pourquoi le ciel est bleu ___ | ? | . | !
+Le train part à huit heures ___ | . | ! | ?
+Quelle peur j’ai eue ___ | ! | . | ?
+Comme c’est gentil ___ | ! | . | ?
+Super, c’est les vacances ___ | ! | . | ?
+Que tu cours vite ___ | ! | . | ?
+Quelle heure est-il ___ | ? | . | !
+Aïe, je me suis cogné ___ | ! | . | ?
+Oh, un arc-en-ciel ___ | ! | . | ?
+Ma sœur lit une bande dessinée ___ | . | ! | ?
+-- corrige
+Quel temps magnifique | fill= | un point d’exclamation | un point | un point d’interrogation
+Comme ce chiot est mignon | fill= | un point d’exclamation | un point | un point d’interrogation
+Quelle belle étoile | fill= | un point d’exclamation | un point | un point d’interrogation
+Oh, une étoile filante | fill= | un point d’exclamation | un point | un point d’interrogation
+Bravo, quelle belle course | fill= | un point d’exclamation | un point | un point d’interrogation
+Comme la neige est blanche | fill= | un point d’exclamation | un point | un point d’interrogation
+
+== Je transforme | ch | hint=ne … pas : je dis non.
+-- aide
+— | ask=Laquelle dit non ? | hint=Ne … pas autour du verbe : je dis non. | Le clown ne fait pas rire. | Le clown fait rire.
+— | ask=Laquelle dit oui ? | hint=Ne … pas autour du verbe : je dis non. | Le cheval galope dans le pré. | Le cheval ne galope pas dans le pré.
+— | ask=Laquelle dit non ? | hint=Ne … pas autour du verbe : je dis non. | Le perroquet ne parle pas beaucoup. | Le perroquet parle beaucoup.
+— | ask=Laquelle dit oui ? | hint=Ne … pas autour du verbe : je dis non. | Ma copine danse bien. | Ma copine ne danse pas bien.
+— | ask=Laquelle dit non ? | hint=Ne … pas autour du verbe : je dis non. | Le robot ne marche pas tout seul. | Le robot marche tout seul.
+— | ask=Laquelle dit oui ? | hint=Ne … pas autour du verbe : je dis non. | Le gardien ferme la grille. | Le gardien ne ferme pas la grille.
+-- seul
+— | ask=Laquelle dit non ? | Le pêcheur ne prend pas de poisson. | Le pêcheur prend du poisson.
+— | ask=Laquelle dit oui ? | Mon cousin nage vite. | Mon cousin ne nage pas vite.
+— | ask=Laquelle dit non ? | La sorcière ne vole pas sur son balai. | La sorcière vole sur son balai.
+— | ask=Laquelle dit oui ? | Le marchand vend des fleurs. | Le marchand ne vend pas de fleurs.
+— | ask=Laquelle dit non ? | Mon papi ne porte pas de chapeau. | Mon papi porte un chapeau.
+— | ask=Laquelle dit oui ? | Le canard nage sur la mare. | Le canard ne nage pas sur la mare.
+— | ask=Laquelle dit non ? | Le bébé ne pleure pas la nuit. | Le bébé pleure la nuit.
+— | ask=Laquelle dit oui ? | Le facteur sonne à la porte. | Le facteur ne sonne pas à la porte.
+— | ask=Laquelle dit non ? | Le jardinier ne coupe pas l’herbe. | Le jardinier coupe l’herbe.
+— | ask=Laquelle dit oui ? | Le singe grimpe à l’arbre. | Le singe ne grimpe pas à l’arbre.
+— | ask=Laquelle dit non ? | Le docteur ne soigne pas le chien. | Le docteur soigne le chien.
+— | ask=Laquelle dit oui ? | Le bateau part ce soir. | Le bateau ne part pas ce soir.
+— | ask=Laquelle dit non ? | Le loup ne sort pas du bois. | Le loup sort du bois.
+— | ask=Laquelle dit oui ? | Ma sœur fait la vaisselle. | Ma sœur ne fait pas la vaisselle.
+— | ask=Laquelle dit non ? | Le hibou ne dort pas le jour. | Le hibou dort le jour.
+— | ask=Laquelle dit oui ? | Le pirate cherche le trésor. | Le pirate ne cherche pas le trésor.
+— | ask=Laquelle dit non ? | La tortue ne court pas vite. | La tortue court vite.
+— | ask=Laquelle dit oui ? | Le roi porte sa couronne. | Le roi ne porte pas sa couronne.
+— | ask=Laquelle dit non ? | Le boulanger ne fait pas de gâteaux. | Le boulanger fait des gâteaux.
+— | ask=Laquelle dit oui ? | Le maître corrige les cahiers. | Le maître ne corrige pas les cahiers.
+-- corrige
+— | ask=Laquelle dit non ? | Mon voisin ne tond pas la pelouse. | Mon voisin tond la pelouse.
+— | ask=Laquelle dit oui ? | La fée perd sa baguette. | La fée ne perd pas sa baguette.
+— | ask=Laquelle dit non ? | Le chat ne boit pas de lait. | Le chat boit du lait.
+— | ask=Laquelle dit oui ? | Le petit ours mange du miel. | Le petit ours ne mange pas de miel.
+— | ask=Laquelle dit non ? | Le vent ne pousse pas le bateau. | Le vent pousse le bateau.
+— | ask=Laquelle dit oui ? | Mon frère siffle en marchant. | Mon frère ne siffle pas en marchant.

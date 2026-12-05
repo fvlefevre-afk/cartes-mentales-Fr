@@ -1,0 +1,147 @@
+== Déterminant, nom, nom propre | ch
+-- aide
+Mon voisin chante une chanson samedi matin. | ask=« Mon » : quelle classe ? | hint=Il est devant le nom : un déterminant. | déterminant | nom commun | nom propre
+Son frère coupe le pain le soir. | ask=« frère » : quelle classe ? | hint=On peut dire « un » ou « une » devant : un nom commun. | nom commun | déterminant | nom propre
+Une fillette joue du piano chaque semaine. | ask=« Une » : quelle classe ? | hint=Il est devant le nom : un déterminant. | déterminant | nom commun | nom propre
+Paul écrit une lettre mercredi. | ask=« Paul » : quelle classe ? | hint=Une majuscule au milieu de la phrase : un nom propre. | nom propre | déterminant | nom commun
+Le facteur décore sa chambre tous les jours. | ask=« facteur » : quelle classe ? | hint=On peut dire « un » ou « une » devant : un nom commun. | nom commun | déterminant | nom propre
+Mon oncle gonfle les ballons à midi. | ask=« oncle » : quelle classe ? | hint=On peut dire « un » ou « une » devant : un nom commun. | nom commun | déterminant | nom propre
+-- seul
+Tom écrit une lettre pendant les vacances. | ask=« Tom » : quelle classe ? | nom propre | déterminant | nom commun
+Cette dame garde le bébé ce matin. | ask=« dame » : quelle classe ? | nom commun | déterminant | nom propre
+Mes parents construisent une cabane tous les jours. | ask=« parents » : quelle classe ? | nom commun | déterminant | nom propre
+Les enfants ouvrent la fenêtre ce week-end. | ask=« enfants » : quelle classe ? | nom commun | déterminant | nom propre
+Emma caresse le poney après l’école. | ask=« Emma » : quelle classe ? | nom propre | déterminant | nom commun
+Le jardinier ouvre la fenêtre ce week-end. | ask=« Le » : quelle classe ? | déterminant | nom commun | nom propre
+Des élèves dessinent un château tous les jours. | ask=« Des » : quelle classe ? | déterminant | nom commun | nom propre
+Le jardinier écrit une lettre dimanche. | ask=« jardinier » : quelle classe ? | nom commun | déterminant | nom propre
+Adam regarde un film avant le dîner. | ask=« Adam » : quelle classe ? | nom propre | déterminant | nom commun
+Une fillette trie les papiers tous les jours. | ask=« fillette » : quelle classe ? | nom commun | déterminant | nom propre
+Les enfants ramassent les feuilles à midi. | ask=« enfants » : quelle classe ? | nom commun | déterminant | nom propre
+La maîtresse trie les papiers tous les jours. | ask=« La » : quelle classe ? | déterminant | nom commun | nom propre
+Cette dame joue du piano après l’école. | ask=« dame » : quelle classe ? | nom commun | déterminant | nom propre
+Noé achète du pain chaque semaine. | ask=« Noé » : quelle classe ? | nom propre | déterminant | nom commun
+Mes parents aident la voisine le soir. | ask=« parents » : quelle classe ? | nom commun | déterminant | nom propre
+Paul écrit une lettre ce week-end. | ask=« Paul » : quelle classe ? | nom propre | déterminant | nom commun
+Le facteur nettoie la cuisine pendant les vacances. | ask=« facteur » : quelle classe ? | nom commun | déterminant | nom propre
+Paul joue du piano ce matin. | ask=« Paul » : quelle classe ? | nom propre | déterminant | nom commun
+Noé nettoie la cuisine chaque semaine. | ask=« Noé » : quelle classe ? | nom propre | déterminant | nom commun
+Des élèves ouvrent la fenêtre ce matin. | ask=« Des » : quelle classe ? | déterminant | nom commun | nom propre
+-- corrige
+Ce garçon caresse le poney après l’école. | ask=« Ce » : quelle classe ? | déterminant | nom commun | nom propre
+Des élèves prennent le bus mercredi. | ask=« Des » : quelle classe ? | déterminant | nom commun | nom propre
+Mes parents lisent une histoire tous les jours. | ask=« Mes » : quelle classe ? | déterminant | nom commun | nom propre
+Une fillette chante une chanson cet après-midi. | ask=« Une » : quelle classe ? | déterminant | nom commun | nom propre
+Ce garçon attrape le ballon ce matin. | ask=« Ce » : quelle classe ? | déterminant | nom commun | nom propre
+Le docteur caresse le poney après l’école. | ask=« docteur » : quelle classe ? | nom commun | déterminant | nom propre
+
+== L’adjectif | ch
+-- aide
+Le vieux voisin arrose. | ask=« vieux » : quelle classe ? | hint=Il dit comment est le nom : un adjectif. | adjectif | verbe | nom commun
+Une grande fille saute. | ask=« grande » : quelle classe ? | hint=Il dit comment est le nom : un adjectif. | adjectif | verbe | nom commun
+Le gros chien aboie. | ask=« gros » : quelle classe ? | hint=Il dit comment est le nom : un adjectif. | adjectif | verbe | nom commun
+La jolie maison a un grand jardin. | ask=« jolie » : quelle classe ? | hint=Il dit comment est le nom : un adjectif. | adjectif | verbe | nom commun
+Un méchant loup hurle. | ask=« méchant » : quelle classe ? | hint=Il dit comment est le nom : un adjectif. | adjectif | verbe | nom commun
+La gentille maîtresse sourit. | ask=« gentille » : quelle classe ? | hint=Il dit comment est le nom : un adjectif. | adjectif | verbe | nom commun
+-- seul
+Le jeune facteur arrive. | ask=« jeune » : quelle classe ? | adjectif | verbe | nom commun
+Une belle dame chante. | ask=« belle » : quelle classe ? | adjectif | verbe | nom commun
+Le grand frère lit. | ask=« grand » : quelle classe ? | adjectif | verbe | nom commun
+La vieille voisine tricote. | ask=« vieille » : quelle classe ? | adjectif | verbe | nom commun
+Le joyeux clown jongle. | ask=« joyeux » : quelle classe ? | adjectif | verbe | nom commun
+Un gentil garçon court. | ask=« gentil » : quelle classe ? | adjectif | verbe | nom commun
+Le pauvre oiseau tremble. | ask=« pauvre » : quelle classe ? | adjectif | verbe | nom commun
+La grosse vache broute. | ask=« grosse » : quelle classe ? | adjectif | verbe | nom commun
+Mon nouveau voisin arrose. | ask=« nouveau » : quelle classe ? | adjectif | verbe | nom commun
+Les jeunes élèves travaillent. | ask=« jeunes » : quelle classe ? | adjectif | verbe | nom commun
+Le beau prince galope. | ask=« beau » : quelle classe ? | adjectif | verbe | nom commun
+Le bon docteur soigne Tom. | ask=« bon » : quelle classe ? | adjectif | verbe | nom commun
+Ma meilleure amie rit. | ask=« meilleure » : quelle classe ? | adjectif | verbe | nom commun
+La robe bleue sèche. | ask=« bleue » : quelle classe ? | adjectif | verbe | nom commun
+Le ciel gris annonce la pluie. | ask=« gris » : quelle classe ? | adjectif | verbe | nom commun
+La soupe chaude fume. | ask=« chaude » : quelle classe ? | adjectif | verbe | nom commun
+Le lait froid est dans le verre. | ask=« froid » : quelle classe ? | adjectif | verbe | nom commun
+Les pommes rouges tombent. | ask=« rouges » : quelle classe ? | adjectif | verbe | nom commun
+Le chien mouillé se secoue. | ask=« mouillé » : quelle classe ? | adjectif | verbe | nom commun
+La voiture rapide dépasse le bus. | ask=« rapide » : quelle classe ? | adjectif | verbe | nom commun
+-- corrige
+Le sac lourd tombe. | ask=« lourd » : quelle classe ? | adjectif | verbe | nom commun
+L’eau glacée coule. | ask=« glacée » : quelle classe ? | adjectif | verbe | nom commun
+Le gâteau délicieux sort du four. | ask=« délicieux » : quelle classe ? | adjectif | verbe | nom commun
+La route longue monte. | ask=« longue » : quelle classe ? | adjectif | verbe | nom commun
+Les feuilles mortes craquent. | ask=« mortes » : quelle classe ? | adjectif | verbe | nom commun
+Le pain frais sent bon. | ask=« frais » : quelle classe ? | adjectif | verbe | nom commun
+
+== Le verbe | ch
+-- aide
+Jade coupe le pain ce week-end. | ask=« coupe » : quelle classe ? | hint=Il change avec le moment : hier, il … ; c’est le verbe. | verbe | nom commun | adjectif
+Ma sœur plie le linge le lundi. | ask=« plie » : quelle classe ? | hint=Il change avec le moment : hier, il … ; c’est le verbe. | verbe | nom commun | adjectif
+Zoé apprend une poésie chaque semaine. | ask=« apprend » : quelle classe ? | hint=Il change avec le moment : hier, il … ; c’est le verbe. | verbe | nom commun | adjectif
+Tom lave la voiture le soir. | ask=« lave » : quelle classe ? | hint=Il change avec le moment : hier, il … ; c’est le verbe. | verbe | nom commun | adjectif
+Rose aide la voisine le lundi. | ask=« aide » : quelle classe ? | hint=Il change avec le moment : hier, il … ; c’est le verbe. | verbe | nom commun | adjectif
+Lina promène le chien cet après-midi. | ask=« promène » : quelle classe ? | hint=Il change avec le moment : hier, il … ; c’est le verbe. | verbe | nom commun | adjectif
+-- seul
+Zoé écrit une lettre ce matin. | ask=« écrit » : quelle classe ? | verbe | nom commun | adjectif
+La voisine construit une cabane à midi. | ask=« construit » : quelle classe ? | verbe | nom commun | adjectif
+Lina mange une crêpe dimanche. | ask=« mange » : quelle classe ? | verbe | nom commun | adjectif
+Mamie prépare le goûter samedi matin. | ask=« prépare » : quelle classe ? | verbe | nom commun | adjectif
+Mamie gonfle les ballons dimanche. | ask=« gonfle » : quelle classe ? | verbe | nom commun | adjectif
+Mon frère lit une histoire après l’école. | ask=« lit » : quelle classe ? | verbe | nom commun | adjectif
+Tom construit une cabane le lundi. | ask=« construit » : quelle classe ? | verbe | nom commun | adjectif
+Mon oncle cherche ses clés pendant les vacances. | ask=« cherche » : quelle classe ? | verbe | nom commun | adjectif
+Inès boit un jus d’orange dimanche. | ask=« boit » : quelle classe ? | verbe | nom commun | adjectif
+Lina boit un jus d’orange à midi. | ask=« boit » : quelle classe ? | verbe | nom commun | adjectif
+Noé dessine un château tous les jours. | ask=« dessine » : quelle classe ? | verbe | nom commun | adjectif
+Le facteur cherche ses clés à midi. | ask=« cherche » : quelle classe ? | verbe | nom commun | adjectif
+Sami prépare le goûter à midi. | ask=« prépare » : quelle classe ? | verbe | nom commun | adjectif
+Sami lit une histoire le soir. | ask=« lit » : quelle classe ? | verbe | nom commun | adjectif
+Jade ramasse les feuilles le lundi. | ask=« ramasse » : quelle classe ? | verbe | nom commun | adjectif
+Rose ramasse les feuilles avant le dîner. | ask=« ramasse » : quelle classe ? | verbe | nom commun | adjectif
+Nina écoute de la musique mercredi. | ask=« écoute » : quelle classe ? | verbe | nom commun | adjectif
+Nina joue du piano ce matin. | ask=« joue » : quelle classe ? | verbe | nom commun | adjectif
+Ma sœur coupe le pain avant le dîner. | ask=« coupe » : quelle classe ? | verbe | nom commun | adjectif
+Le pompier prend le bus ce matin. | ask=« prend » : quelle classe ? | verbe | nom commun | adjectif
+-- corrige
+La voisine caresse le poney pendant les vacances. | ask=« caresse » : quelle classe ? | verbe | nom commun | adjectif
+Mon frère décore sa chambre mercredi. | ask=« décore » : quelle classe ? | verbe | nom commun | adjectif
+Nina range ses affaires samedi matin. | ask=« range » : quelle classe ? | verbe | nom commun | adjectif
+Papi boit un jus d’orange ce week-end. | ask=« boit » : quelle classe ? | verbe | nom commun | adjectif
+Adam promène le chien pendant les vacances. | ask=« promène » : quelle classe ? | verbe | nom commun | adjectif
+Jade trie les papiers cet après-midi. | ask=« trie » : quelle classe ? | verbe | nom commun | adjectif
+
+== Le pronom sujet | ch
+-- aide
+Tu cours très vite après l’école. | ask=« Tu » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
+Vous dessinez un château chaque semaine. | ask=« Vous » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
+Inès arrose les tomates pendant les vacances. | ask=« Inès » : quelle classe ? | hint=Une majuscule : un nom propre. | nom propre | pronom personnel sujet | déterminant
+Il répare son vélo mercredi. | ask=« Il » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
+Je lis une bande dessinée tous les jours. | ask=« Je » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
+Nous rangeons nos affaires ce week-end. | ask=« Nous » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
+-- seul
+Vous cherchez vos clés ce week-end. | ask=« Vous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Vous ouvrez la fenêtre avant le dîner. | ask=« Vous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Ils promènent le chien ce week-end. | ask=« Ils » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Il lit une histoire ce week-end. | ask=« Il » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Elles dansent dans le salon mercredi. | ask=« Elles » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Vous écoutez la musique samedi matin. | ask=« Vous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Tom coupe le pain chaque semaine. | ask=« Tom » : quelle classe ? | nom propre | pronom personnel sujet | déterminant
+Noé colorie un dessin le soir. | ask=« Noé » : quelle classe ? | nom propre | pronom personnel sujet | déterminant
+Je écris une lettre chaque semaine. | ask=« Je » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Nous jouons au ballon ce matin. | ask=« Nous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Tu tries les papiers ce week-end. | ask=« Tu » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Zoé coupe le pain mercredi. | ask=« Zoé » : quelle classe ? | nom propre | pronom personnel sujet | déterminant
+Elles apprennent une poésie le lundi. | ask=« Elles » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Nous plantons des fleurs dimanche. | ask=« Nous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Nous regardons un film ce matin. | ask=« Nous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Je range mes jouets cet après-midi. | ask=« Je » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Hugo attrape le ballon pendant les vacances. | ask=« Hugo » : quelle classe ? | nom propre | pronom personnel sujet | déterminant
+Je fais un puzzle le soir. | ask=« Je » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Nous préparons un gâteau à midi. | ask=« Nous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Tu attrapes le ballon avant le dîner. | ask=« Tu » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+-- corrige
+Elles cueillent des cerises ce week-end. | ask=« Elles » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Ils construisent une cabane pendant les vacances. | ask=« Ils » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Il prépare le goûter le lundi. | ask=« Il » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Il arrose les fleurs le soir. | ask=« Il » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Ils ramassent les feuilles ce matin. | ask=« Ils » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Elles plient le linge après l’école. | ask=« Elles » : quelle classe ? | pronom personnel sujet | déterminant | nom propre

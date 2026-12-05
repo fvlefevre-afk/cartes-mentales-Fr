@@ -1,0 +1,147 @@
+== Je cherche le verbe | v | hint=Je change le moment : « Hier, … ». Le mot qui change est le verbe.
+-- aide
+Mamie (prépare) le goûter à midi.
+Papi (cueille) des cerises ce week-end.
+Emma (joue) du piano chaque semaine.
+Lina (construit) une cabane le soir.
+Paul (dessine) un château le lundi.
+Lina (attrape) le ballon samedi matin.
+-- seul
+Mon frère (gonfle) les ballons à midi.
+Lucas (écrit) une lettre pendant les vacances.
+Ma sœur (dessine) un château ce matin.
+Mon frère (décore) sa chambre chaque semaine.
+Inès (attrape) le ballon avant le dîner.
+Ma sœur (plie) le linge après l’école.
+Emma (cueille) des cerises cet après-midi.
+Lucas (prend) le bus après l’école.
+Lucas (apprend) une poésie à midi.
+Ma sœur (achète) du pain le lundi.
+Le boulanger (mange) une crêpe chaque semaine.
+Mon oncle (regarde) un film avant le dîner.
+Sami (trie) les papiers tous les jours.
+Hugo (ramasse) les feuilles à midi.
+Paul (trie) les papiers tous les jours.
+Le maître (joue) du piano après l’école.
+Le pompier (achète) du pain chaque semaine.
+Nina (aide) la voisine cet après-midi.
+Noé (arrose) les tomates mercredi.
+Le boulanger (cherche) ses clés cet après-midi.
+-- corrige
+Le pompier (aide) la voisine mercredi.
+Ma sœur (joue) du piano ce matin.
+Ma tante (nettoie) la cuisine chaque semaine.
+Tom (cherche) ses clés cet après-midi.
+Lucas (lit) une histoire ce week-end.
+Hugo (garde) le bébé le lundi.
+
+== Je cherche le groupe sujet | sv | hint=Qui est-ce qui fait l’action ? C’est le groupe sujet.
+-- aide
+[Les enfants] (arrosent) les tomates le soir.
+[Noé] (cherche) ses clés avant le dîner.
+[Ma tante] (coupe) le pain samedi matin.
+[Mes parents] (rangent) leurs affaires samedi matin.
+[Tom] (attrape) le ballon chaque semaine.
+[Le pompier] (trie) les papiers pendant les vacances.
+-- seul
+[Nos grands-parents] (gonflent) les ballons cet après-midi.
+[La fillette] (range) ses affaires le lundi.
+[Ma sœur] (aide) la voisine mercredi.
+[Les garçons] (décorent) leur chambre tous les jours.
+[Tom] (caresse) le poney dimanche.
+[Zoé] (ouvre) la fenêtre ce matin.
+[Les élèves] (écoutent) de la musique dimanche.
+[Mamie] (trie) les papiers cet après-midi.
+[Noé] (trie) les papiers chaque semaine.
+[Nos grands-parents] (mangent) une crêpe mercredi.
+[La voisine] (plie) le linge ce week-end.
+[Noé] (prend) le bus pendant les vacances.
+[Les voisins] (cherchent) leurs clés ce week-end.
+[Le pompier] (apprend) une poésie chaque semaine.
+[Zoé] (cueille) des cerises à midi.
+[Les voisins] (trient) les papiers cet après-midi.
+[Jade] (apprend) une poésie mercredi.
+[Jade] (caresse) le poney avant le dîner.
+[Les voisins] (cueillent) des cerises chaque semaine.
+[Lucas] (écoute) de la musique le lundi.
+-- corrige
+[Tom] (fait) un gâteau ce week-end.
+[Les voisins] (ramassent) les feuilles à midi.
+[La voisine] (ramasse) les feuilles avant le dîner.
+[Inès] (cueille) des cerises cet après-midi.
+[Les garçons] (préparent) le goûter ce week-end.
+[Sami] (lit) une histoire le lundi.
+
+== Je supprime un complément | ch | ask=Que peut-on supprimer ? | hint=Je barre le groupe : la phrase doit rester juste.
+-- aide
+Mes parents gardent le bébé dimanche. | hint=Je barre « dimanche » : « Mes parents gardent le bébé. » La phrase reste juste. | dimanche | Mes parents | gardent
+Noé joue du piano chaque semaine. | hint=Je barre « chaque semaine » : « Noé joue du piano. » La phrase reste juste. | chaque semaine | Noé | joue
+Mon voisin lit une histoire le lundi. | hint=Je barre « le lundi » : « Mon voisin lit une histoire. » La phrase reste juste. | le lundi | Mon voisin | lit
+Les voisins coupent le pain cet après-midi. | hint=Je barre « cet après-midi » : « Les voisins coupent le pain. » La phrase reste juste. | cet après-midi | Les voisins | coupent
+Lucas boit un jus d’orange avant le dîner. | hint=Je barre « avant le dîner » : « Lucas boit un jus d’orange. » La phrase reste juste. | avant le dîner | Lucas | boit
+Rose garde le bébé le lundi. | hint=Je barre « le lundi » : « Rose garde le bébé. » La phrase reste juste. | le lundi | Rose | garde
+-- seul
+Nos grands-parents jouent du piano tous les jours. | tous les jours | Nos grands-parents | jouent
+Le facteur ouvre la fenêtre chaque semaine. | chaque semaine | Le facteur | ouvre
+Le facteur plie le linge tous les jours. | tous les jours | Le facteur | plie
+Les joueurs lisent une histoire chaque semaine. | chaque semaine | Les joueurs | lisent
+Mon voisin cherche ses clés ce week-end. | ce week-end | Mon voisin | cherche
+Le maître ramasse les feuilles ce week-end. | ce week-end | Le maître | ramasse
+Les enfants font un gâteau mercredi. | mercredi | Les enfants | font
+Lina attrape le ballon tous les jours. | tous les jours | Lina | attrape
+Emma chante une chanson pendant les vacances. | pendant les vacances | Emma | chante
+Mes cousins rangent leurs affaires dimanche. | dimanche | Mes cousins | rangent
+Paul construit une cabane à midi. | à midi | Paul | construit
+Le docteur ramasse les feuilles tous les jours. | tous les jours | Le docteur | ramasse
+Nos grands-parents décorent leur chambre samedi matin. | samedi matin | Nos grands-parents | décorent
+Jade garde le bébé samedi matin. | samedi matin | Jade | garde
+La voisine ouvre la fenêtre pendant les vacances. | pendant les vacances | La voisine | ouvre
+Mes sœurs dessinent un château le lundi. | le lundi | Mes sœurs | dessinent
+La fillette cherche ses clés avant le dîner. | avant le dîner | La fillette | cherche
+Le jardinier garde le bébé samedi matin. | samedi matin | Le jardinier | garde
+Les jumeaux écrivent une lettre avant le dîner. | avant le dîner | Les jumeaux | écrivent
+Inès fait un gâteau à midi. | à midi | Inès | fait
+-- corrige
+Papi prépare le goûter mercredi. | mercredi | Papi | prépare
+Jade prépare le goûter tous les jours. | tous les jours | Jade | prépare
+Le facteur dessine un château à midi. | à midi | Le facteur | dessine
+Mes amis achètent du pain le lundi. | le lundi | Mes amis | achètent
+Papi range ses affaires samedi matin. | samedi matin | Papi | range
+Le maître décore sa chambre avant le dîner. | avant le dîner | Le maître | décore
+
+== Je déplace un complément | ch | ask=Quelle phrase met le complément au début ? | hint=Je déplace le groupe qui dit quand.
+-- aide
+Le pompier joue du piano dimanche. | hint=Je mets « dimanche » au début, avec une virgule. | Dimanche, le pompier joue du piano. | Le pompier joue dimanche du piano.
+Ma cousine prépare le goûter ce matin. | hint=Je mets « ce matin » au début, avec une virgule. | Ce matin, ma cousine prépare le goûter. | Ma cousine prépare ce matin le goûter.
+Mes amis caressent le poney à midi. | hint=Je mets « à midi » au début, avec une virgule. | À midi, mes amis caressent le poney. | Mes amis caressent à midi le poney.
+La maîtresse ouvre la fenêtre cet après-midi. | hint=Je mets « cet après-midi » au début, avec une virgule. | Cet après-midi, la maîtresse ouvre la fenêtre. | La maîtresse ouvre cet après-midi la fenêtre.
+Noé fait un gâteau ce week-end. | hint=Je mets « ce week-end » au début, avec une virgule. | Ce week-end, Noé fait un gâteau. | Noé fait ce week-end un gâteau.
+Les élèves écrivent une lettre à midi. | hint=Je mets « à midi » au début, avec une virgule. | À midi, les élèves écrivent une lettre. | Les élèves écrivent à midi une lettre.
+-- seul
+Inès dessine un château le lundi. | Le lundi, Inès dessine un château. | Inès dessine le lundi un château.
+Le petit garçon fait un gâteau après l’école. | Après l’école, le petit garçon fait un gâteau. | Le petit garçon fait après l’école un gâteau.
+Les élèves ramassent les feuilles à midi. | À midi, les élèves ramassent les feuilles. | Les élèves ramassent à midi les feuilles.
+Noé arrose les tomates le lundi. | Le lundi, Noé arrose les tomates. | Noé arrose le lundi les tomates.
+Sami décore sa chambre cet après-midi. | Cet après-midi, Sami décore sa chambre. | Sami décore cet après-midi sa chambre.
+Mes parents mangent une crêpe après l’école. | Après l’école, mes parents mangent une crêpe. | Mes parents mangent après l’école une crêpe.
+Ma tante lit une histoire à midi. | À midi, ma tante lit une histoire. | Ma tante lit à midi une histoire.
+Les jumeaux ramassent les feuilles le lundi. | Le lundi, les jumeaux ramassent les feuilles. | Les jumeaux ramassent le lundi les feuilles.
+Hugo achète du pain tous les jours. | Tous les jours, Hugo achète du pain. | Hugo achète tous les jours du pain.
+Mon oncle attrape le ballon mercredi. | Mercredi, mon oncle attrape le ballon. | Mon oncle attrape mercredi le ballon.
+Les élèves ouvrent la fenêtre à midi. | À midi, les élèves ouvrent la fenêtre. | Les élèves ouvrent à midi la fenêtre.
+Le maître apprend une poésie chaque semaine. | Chaque semaine, le maître apprend une poésie. | Le maître apprend chaque semaine une poésie.
+Les filles plient le linge cet après-midi. | Cet après-midi, les filles plient le linge. | Les filles plient cet après-midi le linge.
+Rose plante des fleurs dimanche. | Dimanche, Rose plante des fleurs. | Rose plante dimanche des fleurs.
+Hugo prépare le goûter tous les jours. | Tous les jours, Hugo prépare le goûter. | Hugo prépare tous les jours le goûter.
+Mes parents gonflent les ballons à midi. | À midi, mes parents gonflent les ballons. | Mes parents gonflent à midi les ballons.
+Nina prend le bus tous les jours. | Tous les jours, Nina prend le bus. | Nina prend tous les jours le bus.
+Le jardinier caresse le poney après l’école. | Après l’école, le jardinier caresse le poney. | Le jardinier caresse après l’école le poney.
+Les garçons écrivent une lettre le lundi. | Le lundi, les garçons écrivent une lettre. | Les garçons écrivent le lundi une lettre.
+La maîtresse ouvre la fenêtre à midi. | À midi, la maîtresse ouvre la fenêtre. | La maîtresse ouvre à midi la fenêtre.
+-- corrige
+Zoé regarde un film pendant les vacances. | Pendant les vacances, Zoé regarde un film. | Zoé regarde pendant les vacances un film.
+Les élèves colorient un dessin mercredi. | Mercredi, les élèves colorient un dessin. | Les élèves colorient mercredi un dessin.
+Ma sœur range ses affaires pendant les vacances. | Pendant les vacances, ma sœur range ses affaires. | Ma sœur range pendant les vacances ses affaires.
+Ma cousine colorie un dessin avant le dîner. | Avant le dîner, ma cousine colorie un dessin. | Ma cousine colorie avant le dîner un dessin.
+Mes sœurs écoutent de la musique ce matin. | Ce matin, mes sœurs écoutent de la musique. | Mes sœurs écoutent ce matin de la musique.
+Le jardinier colorie un dessin pendant les vacances. | Pendant les vacances, le jardinier colorie un dessin. | Le jardinier colorie pendant les vacances un dessin.

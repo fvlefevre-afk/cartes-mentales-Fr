@@ -1,0 +1,147 @@
+== Je trouve le sujet | sv | hint=Qui est-ce qui fait l’action ? C’est le sujet. Puis le verbe.
+-- aide
+[Mon voisin] (chante) une chanson samedi matin.
+[Les voisins] (coupent) le pain le soir.
+[Mes amis] (écrivent) une lettre mercredi.
+[Mon frère] (attrape) le ballon samedi matin.
+[Lucas] (gonfle) les ballons à midi.
+[Lina] (garde) le bébé ce matin.
+-- seul
+[Lucas] (construit) une cabane tous les jours.
+[Jade] (gonfle) les ballons mercredi.
+[Les voisins] (ouvrent) la fenêtre chaque semaine.
+[Nos grands-parents] (colorient) un dessin ce matin.
+[Mon oncle] (écrit) une lettre dimanche.
+[Les joueurs] (regardent) un film avant le dîner.
+[Hugo] (trie) les papiers tous les jours.
+[Paul] (ramasse) les feuilles à midi.
+[Le maître] (trie) les papiers tous les jours.
+[Le pompier] (joue) du piano après l’école.
+[Nos grands-parents] (achètent) du pain chaque semaine.
+[Nos grands-parents] (aident) la voisine le soir.
+[Mes amis] (écrivent) une lettre ce week-end.
+[Rose] (aide) la voisine mercredi.
+[Le pompier] (range) ses affaires à midi.
+[Mon frère] (cherche) ses clés dimanche.
+[Lucas] (boit) un jus d’orange cet après-midi.
+[Les jumeaux] (nettoient) la cuisine cet après-midi.
+[Mon frère] (prend) le bus mercredi.
+[Mamie] (décore) sa chambre ce week-end.
+-- corrige
+[Le docteur] (plie) le linge ce week-end.
+[Hugo] (lave) la voiture mercredi.
+[Les garçons] (trient) les papiers tous les jours.
+[Nos grands-parents] (achètent) du pain pendant les vacances.
+[Lucas] (plante) des fleurs mercredi.
+[Ma cousine] (mange) une crêpe cet après-midi.
+
+== Je change le sujet | ch | ask=Quelle forme ? | hint=je -e, tu -es, nous -ons, vous -ez, ils -ent. | fill=v
+-- aide
+Nous ___ le secret. | hint=Avec nous : -ons. | gardons | gardez | gardent
+Vous ___ dans la piscine. | hint=Avec vous : -ez. | nagez | nageons | nagent
+Ils ___ la corde. | hint=Avec ils : -ent. | tirent | tirons | tirez
+Je ___ du pain. | hint=Avec je : -e. | coupe | coupons | coupez
+Tu ___ le chien. | hint=Avec tu : -es. | brosses | brossons | brossez
+Nous ___ la classe. | hint=Avec nous : -ons. | rangeons | rangez | rangent
+-- seul
+Ils ___ la vaisselle. | lavent | lavons | lavez
+Nous ___ en retard. | arrivons | arrivez | arrivent
+Elles ___ les billes. | comptent | comptons | comptez
+Vous ___ un sac. | portez | portons | portent
+Nous ___ aux cartes. | jouons | jouez | jouent
+Vous ___ la corde. | tirez | tirons | tirent
+Nous ___ sur la glace. | glissons | glissez | glissent
+Ils ___ en retard. | arrivent | arrivons | arrivez
+Ils ___ un sac. | portent | portons | portez
+Tu ___ jusqu’à l’école. | marches | marchons | marchez
+Ils ___ dans la cour. | dansent | dansons | dansez
+Ils ___ sur la glace. | glissent | glissons | glissez
+Elles ___ à vélo. | roulent | roulons | roulez
+Ils ___ la maîtresse. | écoutent | écoutons | écoutez
+Vous ___ aux cartes. | jouez | jouons | jouent
+Nous ___ les billes. | comptons | comptez | comptent
+Elles ___ du pain. | coupent | coupons | coupez
+Nous ___ un air. | sifflons | sifflez | sifflent
+Vous ___ le chariot. | poussez | poussons | poussent
+Tu ___ une banane. | manges | mangeons | mangez
+-- corrige
+Je ___ les étoiles. | regarde | regardons | regardez
+Elles ___ les étoiles. | regardent | regardons | regardez
+Vous ___ la porte. | fermez | fermons | ferment
+Tu ___ les étoiles. | regardes | regardons | regardez
+Je ___ aux cartes. | joue | jouons | jouez
+Vous ___ des graines. | donnez | donnons | donnent
+
+== Un seul ou plusieurs | ch | ask=Quelle forme du verbe ? | hint=Un seul : -e ; plusieurs : -ent. | fill=v
+-- aide
+Noé ___ le chien samedi matin. | hint=« Noé » : un seul. | promène | promènent
+Mon frère ___ du piano chaque semaine. | hint=« Mon frère » : un seul. | joue | jouent
+Hugo ___ du piano à midi. | hint=« Hugo » : un seul. | joue | jouent
+Rose ___ du piano cet après-midi. | hint=« Rose » : un seul. | joue | jouent
+Lucas ___ la cuisine chaque semaine. | hint=« Lucas » : un seul. | nettoie | nettoient
+Lina ___ le vélo le lundi. | hint=« Lina » : un seul. | répare | réparent
+-- seul
+Tom ___ une histoire chaque semaine. | lit | lisent
+La fillette ___ ses affaires à midi. | range | rangent
+Lina ___ du piano samedi matin. | joue | jouent
+Emma ___ le ballon tous les jours. | attrape | attrapent
+Les élèves ___ une chanson pendant les vacances. | chantent | chante
+Mes sœurs ___ des cerises après l’école. | cueillent | cueille
+Ma tante ___ le ballon ce week-end. | attrape | attrapent
+Jade ___ du pain cet après-midi. | achète | achètent
+Mes parents ___ le bébé samedi matin. | gardent | garde
+Ma sœur ___ des fleurs chaque semaine. | plante | plantent
+Tom ___ un gâteau samedi matin. | fait | font
+Le boulanger ___ de la musique cet après-midi. | écoute | écoutent
+La fillette ___ une cabane chaque semaine. | construit | construisent
+Mes sœurs ___ un dessin le soir. | colorient | colorie
+Mes cousins ___ du piano le soir. | jouent | joue
+Mes amis ___ du pain dimanche. | achètent | achète
+Les jumeaux ___ du pain le lundi. | achètent | achète
+Sami ___ ses affaires tous les jours. | range | rangent
+Le maître ___ le poney à midi. | caresse | caressent
+Les jumeaux ___ les feuilles ce matin. | ramassent | ramasse
+-- corrige
+La voisine ___ le bébé ce matin. | garde | gardent
+Les joueurs ___ un dessin samedi matin. | colorient | colorie
+Les garçons ___ leurs affaires le lundi. | rangent | range
+Les voisins ___ une chanson le lundi. | chantent | chante
+Le boulanger ___ le linge tous les jours. | plie | plient
+Les joueurs ___ les papiers à midi. | trient | trie
+
+== Radical et terminaison | ch | hint=Radical + terminaison ; l’infinitif finit par -er.
+-- aide
+— | ask=Le radical de « tournez » : | hint=J’enlève la terminaison : il reste « tourn ». | tourn | tourne | tournez
+— | ask=Le radical de « portes » : | hint=J’enlève la terminaison : il reste « port ». | port | porte | portes
+— | ask=Le radical de « roulent » : | hint=J’enlève la terminaison : il reste « roul ». | roul | roule | roulent
+— | ask=Le radical de « tremblent » : | hint=J’enlève la terminaison : il reste « trembl ». | trembl | tremble | tremblent
+— | ask=Le radical de « collez » : | hint=J’enlève la terminaison : il reste « coll ». | coll | colle | collez
+— | ask=Le radical de « brossent » : | hint=J’enlève la terminaison : il reste « bross ». | bross | brosse | brossent
+-- seul
+— | ask=L’infinitif de « sautez » : | sauter | saute | sautez
+— | ask=Le radical de « dessinons » : | dessin | dessine | dessinons
+— | ask=L’infinitif de « regardent » : | regarder | regarde | regardent
+— | ask=Le radical de « grattes » : | gratt | gratte | grattes
+— | ask=Le radical de « brossons » : | bross | brosse | brossons
+— | ask=L’infinitif de « siffle » : | siffler | sifflent | siffle
+— | ask=Le radical de « dansez » : | dans | danse | dansez
+— | ask=Le radical de « galope » : | galop | galopes | galopent
+— | ask=Le radical de « range » : | rang | ranges | rangent
+— | ask=Le radical de « fermons » : | ferm | ferme | fermons
+— | ask=Le radical de « arrivent » : | arriv | arrive | arrivent
+— | ask=Le radical de « poussez » : | pouss | pousse | poussez
+— | ask=Le radical de « coupez » : | coup | coupe | coupez
+— | ask=Le radical de « dessinent » : | dessin | dessine | dessinent
+— | ask=Le radical de « dessines » : | dessin | dessine | dessines
+— | ask=L’infinitif de « cherches » : | chercher | cherche | cherches
+— | ask=Le radical de « brille » : | brill | brilles | brillent
+— | ask=L’infinitif de « brillent » : | briller | brille | brillent
+— | ask=L’infinitif de « tirez » : | tirer | tire | tirez
+— | ask=Le radical de « tournent » : | tourn | tourne | tournent
+-- corrige
+— | ask=Le radical de « brossez » : | bross | brosse | brossez
+— | ask=L’infinitif de « criez » : | crier | crie | criez
+— | ask=Le radical de « tremblez » : | trembl | tremble | tremblez
+— | ask=L’infinitif de « tremblez » : | trembler | tremble | tremblez
+— | ask=L’infinitif de « lave » : | laver | lavent | lave
+— | ask=L’infinitif de « roulez » : | rouler | roule | roulez

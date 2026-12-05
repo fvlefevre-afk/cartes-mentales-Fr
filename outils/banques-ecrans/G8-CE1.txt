@@ -1,0 +1,147 @@
+== Le nom commande | ch | ask=Quel nom va dans le groupe ? | hint=Je regarde le petit mot et l’adjectif. | fill=circ
+-- aide
+un ___ noir | hint=un … noir : au masculin. | loup | jupe
+une ___ grise | hint=une … grise : au féminin. | tour | vélo
+une vieille ___ | hint=une … vieille : au féminin. | poule | ballon
+une belle ___ | hint=une … belle : au féminin. | valise | vélo
+une belle ___ | hint=une … belle : au féminin. | voiture | ballon
+une ___ gentille | hint=une … gentille : au féminin. | chèvre | cartable
+-- seul
+une ___ méchante | vache | cartable
+une ___ grise | poule | vélo
+un ___ gentil | chien | tortue
+une ___ noire | tortue | loup
+une ___ gentille | souris | mouton
+un ___ lourd | camion | vache
+un joli ___ | vélo | poule
+une vieille ___ | voiture | bateau
+une ___ grise | souris | lapin
+un grand ___ | cartable | tour
+un beau ___ | chien | vache
+une ___ brune | souris | ballon
+une ___ grise | chèvre | crayon
+un vieux ___ | bateau | vache
+un ___ rond | manteau | vache
+un ___ noir | ours | chèvre
+un ___ gris | ours | maison
+un ___ noir | mouton | robe
+un vieux ___ | ballon | voiture
+une belle ___ | jupe | manteau
+-- corrige
+une jolie ___ | maison | bonnet
+un ___ blanc | chien | tortue
+une grosse ___ | voiture | lapin
+une grosse ___ | tour | vélo
+une ___ grise | tortue | ours
+un joli ___ | lapin | robe
+
+== Le féminin | ch | ask=Quel adjectif ? | hint=Au féminin : un e. | fill=circ
+-- aide
+une ___ poule | hint=« une poule » : au féminin, j’ajoute un e. | grosse | gros | grosses
+une ___ tour | hint=« une tour » : au féminin, j’ajoute un e. | grosse | gros | grosses
+une tortue ___ | hint=« une tortue » : au féminin, j’ajoute un e. | noire | noir | noires
+une ___ trousse | hint=« une trousse » : au féminin, j’ajoute un e. | grande | grand | grandes
+une vache ___ | hint=« une vache » : au féminin, j’ajoute un e. | brune | brun | brunes
+une souris ___ | hint=« une souris » : au féminin, j’ajoute un e. | méchante | méchant | méchantes
+-- seul
+une ___ robe | grande | grand | grandes
+une ___ maison | belle | beau | belles
+une ___ tortue | belle | beau | belles
+une maison ___ | lourde | lourd | lourdes
+une ___ valise | belle | beau | belles
+une poule ___ | méchante | méchant | méchantes
+une vache ___ | gentille | gentil | gentilles
+une ___ poule | jolie | joli | jolies
+une tour ___ | verte | vert | vertes
+une robe ___ | bleue | bleu | bleues
+une ___ girafe | belle | beau | belles
+une table ___ | verte | vert | vertes
+une girafe ___ | grise | gris | grises
+une robe ___ | noire | noir | noires
+une ___ souris | jolie | joli | jolies
+une ___ maison | jolie | joli | jolies
+une ___ jupe | vieille | vieux | vieilles
+une trousse ___ | bleue | bleu | bleues
+une ___ tortue | grande | grand | grandes
+une ___ boîte | grosse | gros | grosses
+-- corrige
+une girafe ___ | noire | noir | noires
+une ___ baleine | grosse | gros | grosses
+une ___ vache | grande | grand | grandes
+une valise ___ | verte | vert | vertes
+une tortue ___ | blanche | blanc | blanches
+une boîte ___ | lourde | lourd | lourdes
+
+== Le pluriel | ch | ask=Quel adjectif ? | hint=Au pluriel : un s. | fill=circ
+-- aide
+des ours ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | noirs | noir | noire
+des ballons ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | lourds | lourd | lourde
+des ___ ours | hint=des … : au pluriel, j’ajoute un s (ou un x). | beaux | beau | belle
+des ___ cartables | hint=des … : au pluriel, j’ajoute un s (ou un x). | gros | grosse | grosses
+des livres ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | bleus | bleu | bleue
+des tours ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | lourdes | lourde | lourd
+-- seul
+des ___ ballons | vieux | vieille | vieilles
+des ___ chiens | beaux | beau | belle
+des crayons ___ | ronds | rond | ronde
+des ___ boîtes | jolies | jolie | joli
+des ___ tortues | belles | belle | beau
+des tortues ___ | méchantes | méchante | méchant
+des ___ baleines | jolies | jolie | joli
+des ___ trousses | jolies | jolie | joli
+des cochons ___ | noirs | noir | noire
+des chevals ___ | noirs | noir | noire
+des vaches ___ | méchantes | méchante | méchant
+des souris ___ | grises | grise | gris
+des ___ trousses | vieilles | vieille | vieux
+des moutons ___ | gentils | gentil | gentille
+des vaches ___ | blanches | blanche | blanc
+des ours ___ | gentils | gentil | gentille
+des robes ___ | blanches | blanche | blanc
+des ___ cartables | vieux | vieille | vieilles
+des ___ tortues | vieilles | vieille | vieux
+des vélos ___ | verts | vert | verte
+-- corrige
+des robes ___ | bleues | bleue | bleu
+des ___ voitures | jolies | jolie | joli
+des jupes ___ | bleues | bleue | bleu
+des ___ crayons | beaux | beau | belle
+des ___ bonnets | vieux | vieille | vieilles
+des bateaux ___ | gris | grise | grises
+
+== Je devine | ch | ask=Qui suis-je ? | hint=L’adjectif m’aide : masculin ou féminin, un ou plusieurs ?
+-- aide
+Je suis haute. | hint=« haute » : je regarde la fin de l’adjectif. | la tour | le sapin
+Je suis grand. | hint=« grand » : je regarde la fin de l’adjectif. | le lion | la girafe
+Je suis ronde. | hint=« ronde » : je regarde la fin de l’adjectif. | la balle | le ballon
+Je suis sucré. | hint=« sucré » : je regarde la fin de l’adjectif. | le bonbon | la tarte
+Je suis lente. | hint=« lente » : je regarde la fin de l’adjectif. | la tortue | l’escargot
+Je suis gris. | hint=« gris » : je regarde la fin de l’adjectif. | le nuage | la souris
+-- seul
+Je suis froide. | la neige | le glaçon
+Je suis chaud. | le soleil | la soupe
+Je suis noire. | la nuit | le corbeau
+Je suis vert. | le sapin | la salade
+Je suis blanche. | la neige | le lait
+Je suis gentil. | le chien | la chatte
+Je suis lourde. | la valise | le sac
+Je suis longue. | la route | le chemin
+Je suis fort. | le lion | la fourmi
+Je suis grise. | la souris | l’éléphant
+Nous sommes rouges. | les cerises | la fraise
+Nous sommes ronds. | les ballons | la bille
+Je suis mouillée. | la serviette | le parapluie
+Je suis brune. | la noisette | le chocolat
+Nous sommes blanches. | les marguerites | le nuage
+Je suis joli. | le papillon | la fleur
+Je suis grosse. | la baleine | le requin
+Nous sommes noirs. | les corbeaux | la nuit
+Je suis douce. | la plume | le coussin
+Je suis légère. | la feuille | le ballon
+-- corrige
+Nous sommes hautes. | les montagnes | le sapin
+Je suis piquant. | le hérisson | la rose
+Je suis sucrée. | la confiture | le miel
+Nous sommes vertes. | les feuilles | le sapin
+Je suis bavarde. | la pie | le perroquet
+Nous sommes jolies. | les fleurs | le papillon
