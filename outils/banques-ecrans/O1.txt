@@ -1,0 +1,221 @@
+== La règle | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
+-- aide
+une o___bre | hint=Après, il y a un b : j’écris m. | m | n
+le ja___bon | hint=Après, il y a un b : j’écris m. | m | n
+une po___pe | hint=Après, il y a un p : j’écris m. | m | n
+une colo___be | hint=Après, il y a un b : j’écris m. | m | n
+tre___bler | hint=Après, il y a un b : j’écris m. | m | n
+la ca___pagne | hint=Après, il y a un p : j’écris m. | m | n
+-- seul
+un co___bat | m | n
+la te___pête | m | n
+un e___ballage | m | n
+un conco___bre | m | n
+nove___bre | m | n
+septe___bre | m | n
+e___porter | m | n
+i___primer | m | n
+une fra___boise | m | n
+un ba___bou | m | n
+un cha___pion | m | n
+une cra___pe | m | n
+la tro___pe de l’éléphant | m | n
+co___bien | m | n
+la co___pote | m | n
+si___ple | m | n
+un exe___ple | m | n
+re___plir | m | n
+ga___bader | m | n
+un te___ple | m | n
+-- corrige
+une ombre | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un b. | La lettre qui suit est un t. | C’est un mot court.
+un membre | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un b. | La lettre qui suit est un d. | C’est un nom.
+emprunter | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un p. | La lettre qui suit est un r. | C’est un verbe.
+une rampe | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un p. | La lettre qui suit est un e. | Le mot finit par e.
+une bombe | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un b. | La lettre qui suit est un o. | C’est un mot court.
+comparer | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un p. | La lettre qui suit est un a. | C’est un verbe.
+
+== Devant m aussi | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
+-- aide
+i___mobile | hint=Après, il y a un m : j’écris m. | m | n
+e___ménager | hint=Après, il y a un m : j’écris m. | m | n
+co___mencer | hint=Après, il y a un m : j’écris m. | m | n
+i___mangeable | hint=Après, il y a un m : j’écris m. | m | n
+e___mitoufler | hint=Après, il y a un m : j’écris m. | m | n
+i___mortel | hint=Après, il y a un m : j’écris m. | m | n
+-- seul
+co___mander | m | n
+co___ment | m | n
+une co___mune | m | n
+le co___merce | m | n
+i___médiat | m | n
+co___muniquer | m | n
+co___mun | m | n
+le co___mencement | m | n
+i___mobiliser | m | n
+un co___mentaire | m | n
+une co___mode | m | n
+co___me | m | n
+le co___missariat | m | n
+un co___mandant | m | n
+une co___mande | m | n
+la co___munication | m | n
+un co___merçant | m | n
+un i___meuble | m | n
+i___mense | m | n
+l’i___mobilité | m | n
+-- corrige
+immobile | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un o. | C’est un mot long.
+commencer | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un c. | C’est un verbe.
+emménager | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un n. | C’est un verbe.
+comment | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un t. | C’est une question.
+immense | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un s. | C’est un mot court.
+le commerce | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un r. | C’est un nom.
+
+== Ailleurs : n | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
+-- aide
+une ta___te | hint=Après, il y a un t : j’écris n. | n | m
+un ga___t | hint=Après, il y a un t : j’écris n. | n | m
+une ro___de | hint=Après, il y a un d : j’écris n. | n | m
+la ma___che | hint=Après, il y a un c : j’écris n. | n | m
+un pi___ceau | hint=Après, il y a un c : j’écris n. | n | m
+un do___jon | hint=Après, il y a un j : j’écris n. | n | m
+-- seul
+le ve___dredi | n | m
+une pe___te | n | m
+un mo___stre | n | m
+la la___gue | n | m
+un o___cle | n | m
+un co___te | n | m
+une le___tille | n | m
+une i___vitation | n | m
+un ma___teau | n | m
+la ca___tine | n | m
+une a___tenne | n | m
+vi___gt | n | m
+bla___c | n | m
+un pi___gouin | n | m
+un se___tier | n | m
+la da___se | n | m
+un i___secte | n | m
+une pla___te | n | m
+le me___ton | n | m
+le fro___t | n | m
+-- corrige
+un pantalon | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot long.
+un singe | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un g : ni m, ni b, ni p. | La lettre qui suit est un p. | C’est un nom.
+rond | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un d : ni m, ni b, ni p. | La lettre qui suit est un m. | C’est un mot court.
+lancer | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un c : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un verbe.
+un danger | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un g : ni m, ni b, ni p. | La lettre qui suit est un p. | Le mot finit par r.
+le ventilateur | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un m. | C’est un mot long.
+
+== Tous ces sons | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
+-- aide
+une a___poule | hint=Après, il y a un p : j’écris m. | m | n
+la ce___dre | hint=Après, il y a un d : j’écris n. | n | m
+i___portant | hint=Après, il y a un p : j’écris m. | m | n
+la co___fiture | hint=Après, il y a un f : j’écris n. | n | m
+un e___ployé | hint=Après, il y a un p : j’écris m. | m | n
+une fo___taine | hint=Après, il y a un t : j’écris n. | n | m
+-- seul
+e___bêter | m | n
+une pe___sée | n | m
+i___patient | m | n
+un co___cert | n | m
+une e___preinte | m | n
+un de___tiste | n | m
+co___plet | m | n
+une ba___de | n | m
+le ca___ping | m | n
+une ma___darine | n | m
+e___pêcher | m | n
+un i___stant | n | m
+une o___brelle | m | n
+la co___fiance | n | m
+re___bourser | m | n
+un a___ge | n | m
+un po___pon | m | n
+un di___don | n | m
+e___barquer | m | n
+une mo___tagne | n | m
+-- corrige
+la tempête | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un p. | La lettre qui suit est un t. | C’est un mot court.
+un pinceau | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un c : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un nom.
+simple | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un p. | La lettre qui suit est un l. | Le mot finit par e.
+la danse | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un s : ni m, ni b, ni p. | La lettre qui suit est un p. | C’est un mot court.
+un timbre | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un b. | La lettre qui suit est un r. | C’est un nom.
+un monstre | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un s : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot long.
+
+== Je prouve | ch | ask=Pourquoi « {x} » s’écrit-il avec m ? | hint=Je regarde la lettre qui suit.
+-- aide
+— | x=ombre | hint=Dans « ombre », je regarde la lettre après le m. | La lettre qui suit est un b. | La lettre qui suit est un t. | C’est un nom.
+— | x=tante | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « tante », je regarde la lettre après le n. | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | Le mot finit par e.
+— | x=pompier | hint=Dans « pompier », je regarde la lettre après le m. | La lettre qui suit est un p. | La lettre qui suit est un i. | C’est un métier.
+— | x=conte | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « conte », je regarde la lettre après le n. | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un p. | C’est un mot court.
+— | x=nombril | hint=Dans « nombril », je regarde la lettre après le m. | La lettre qui suit est un b. | La lettre qui suit est un d. | C’est un mot court.
+— | x=lundi | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « lundi », je regarde la lettre après le n. | La lettre qui suit est un d : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un jour.
+-- seul
+— | x=chambre | La lettre qui suit est un b. | La lettre qui suit est un r. | C’est un nom.
+— | x=pantalon | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot long.
+— | x=timbre | La lettre qui suit est un b. | La lettre qui suit est un t. | C’est un mot court.
+— | x=monde | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un d : ni m, ni b, ni p. | La lettre qui suit est un p. | Le mot finit par e.
+— | x=sombre | La lettre qui suit est un b. | La lettre qui suit est un s. | Le mot finit par e.
+— | x=ronde | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un d : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot court.
+— | x=campagne | La lettre qui suit est un p. | La lettre qui suit est un g. | C’est un nom.
+— | x=plante | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un p. | C’est un nom.
+— | x=trompette | La lettre qui suit est un p. | La lettre qui suit est un t. | C’est un mot long.
+— | x=cinq | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un q : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un nombre.
+— | x=tempête | La lettre qui suit est un p. | La lettre qui suit est un ê. | C’est un nom.
+— | x=langue | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un g : ni m, ni b, ni p. | La lettre qui suit est un p. | Le mot finit par e.
+— | x=simple | La lettre qui suit est un p. | La lettre qui suit est un l. | C’est un mot court.
+— | x=singe | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un g : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un animal.
+— | x=membre | La lettre qui suit est un b. | La lettre qui suit est un r. | C’est un nom.
+— | x=menton | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un p. | C’est un nom.
+— | x=emporter | La lettre qui suit est un p. | La lettre qui suit est un o. | C’est un verbe.
+— | x=fontaine | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot long.
+— | x=bambou | La lettre qui suit est un b. | La lettre qui suit est un o. | C’est une plante.
+— | x=danse | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un s : ni m, ni b, ni p. | La lettre qui suit est un p. | Le mot finit par e.
+-- corrige
+— | x=jambon | La lettre qui suit est un b. | La lettre qui suit est un o. | C’est un nom.
+— | x=gant | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot court.
+— | x=colombe | La lettre qui suit est un b. | La lettre qui suit est un e. | C’est un oiseau.
+— | x=oncle | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un c : ni m, ni b, ni p. | La lettre qui suit est un p. | Le mot finit par e.
+— | x=champion | La lettre qui suit est un p. | La lettre qui suit est un i. | C’est un mot long.
+— | x=ange | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un g : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot court.
+
+== Attention ! | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n. Quelques mots font exception.
+-- aide
+une bo___bonnière | hint=Exception, comme le mot « bonbon » : n devant b. | n | m
+déce___bre | hint=Après, il y a un b : j’écris m. | m | n
+e___semble | hint=Après, il y a un s : j’écris n. | n | m
+le no___bril | hint=Après, il y a un b : j’écris m. | m | n
+un i___perméable | hint=Après, il y a un p : j’écris m. | m | n
+une e___veloppe | hint=Après, il y a un v : j’écris n. | n | m
+-- seul
+la te___pérature | m | n
+un e___pire | m | n
+le ca___pement | m | n
+une ra___donnée | n | m
+e___core | n | m
+une ba___quette | n | m
+i___venter | n | m
+un ta___bourin | m | n
+e___caisser | n | m
+la co___préhension | m | n
+e___dormi | n | m
+co___battre | m | n
+i___terrompre | n | m
+un e___bouteillage | m | n
+le cha___pionnat | m | n
+e___trer | n | m
+le de___tifrice | n | m
+un co___combre | n | m
+une pe___dule | n | m
+une i___pression | m | n
+-- corrige
+une bonbonnière | fill= | ask=Pourquoi j’écris n devant b dans ce mot ? | C’est une exception : je la mémorise. | La lettre qui suit est un t. | C’est un verbe.
+le nombril | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un b. | La lettre qui suit est un r. | C’est une exception.
+une enveloppe | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un v : ni m, ni b, ni p. | C’est une exception. | La lettre qui suit est un p.
+la température | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un p. | La lettre qui suit est un é. | C’est une exception.
+un dentifrice | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est une exception.
+un embouteillage | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un b. | La lettre qui suit est un o. | C’est une exception.
