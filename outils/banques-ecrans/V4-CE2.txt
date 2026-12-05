@@ -1,0 +1,216 @@
+== Une famille de mots | ch | hint=Il a une partie commune et il parle du même sujet.
+-- aide
+— | ask=Quel mot est de la famille de « terre » ? | hint=terr… et on parle du sol. | terrain | tarte | tirer
+— | ask=Quel mot est de la famille de « jour » ? | hint=jour… et on parle du temps qui passe. | journée | jouer | joue
+— | ask=Quel mot est de la famille de « fleur » ? | hint=fleur… et on parle des fleurs. | fleuriste | flûte | fleuve
+— | ask=Quel mot est de la famille de « lait » ? | hint=lait… et on parle du lait. | laitage | laid | laisse
+— | ask=Quel mot est de la famille de « mer » ? | hint=mar… et on parle de la mer. | marin | mère | mardi
+— | ask=Quel mot est de la famille de « froid » ? | hint=froid… et on parle du froid. | refroidir | froisser | fromage
+-- seul
+— | ask=Quel mot est de la famille de « jardin » ? | jardinier | jarre | jars
+— | ask=Quel mot est de la famille de « sel » ? | salière | selle | salade
+— | ask=Quel mot est de la famille de « nage » ? | nageoire | neige | nuage
+— | ask=Quel mot est de la famille de « long » ? | longueur | loup | lion
+— | ask=Quel mot est de la famille de « dormir » ? | dortoir | dorer | doré
+— | ask=Quel mot est de la famille de « pain » ? | panier | peindre | pince
+— | ask=Quel mot est de la famille de « bois » ? | boiserie | boire | boîte
+— | ask=Quel mot est de la famille de « neige » ? | enneigé | nager | nièce
+— | ask=Quel mot est de la famille de « grand » ? | grandir | graine | grange
+— | ask=Quel mot est de la famille de « vent » ? | ventilateur | vendre | ventre
+— | ask=Quel mot est de la famille de « rouge » ? | rougir | rouler | route
+— | ask=Quel mot est de la famille de « lune » ? | lunaire | lunettes | lutin
+— | ask=Quel mot est de la famille de « école » ? | écolier | écorce | écureuil
+— | ask=Quel mot est de la famille de « montagne » ? | montagnard | moustache | mouton
+— | ask=Quel mot est de la famille de « chat » ? | chaton | château | chapeau
+— | ask=Quel mot est de la famille de « soleil » ? | ensoleillé | sommeil | seul
+— | ask=Quel mot est de la famille de « nuit » ? | nuitée | nuire | nuage
+— | ask=Quel mot est de la famille de « goutte » ? | gouttelette | goûter | gourde
+— | ask=Quel mot est de la famille de « porte » ? | portail | portrait | porc
+— | ask=Quel mot est de la famille de « pluie » ? | pluvieux | plume | pluriel
+-- corrige
+— | ask=Quel mot est de la famille de « hiver » ? | hivernal | hibou | hier
+— | ask=Quel mot est de la famille de « glace » ? | glacier | glisser | glaïeul
+— | ask=Quel mot est de la famille de « dos » ? | dossier | dose | dodo
+— | ask=Quel mot est de la famille de « sable » ? | sablier | sabot | salade
+— | ask=Quel mot est de la famille de « ferme » ? | fermier | fer | ferraille
+— | ask=Quel mot est de la famille de « cheval » ? | chevalier | cheveu | chevalet
+== Nom, verbe, adjectif | ch
+-- aide
+— | ask=Dans la famille de « chant », « chanter » est… | hint=On peut le conjuguer : je chante. | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « nager », « nageur » est… | hint=On peut dire « un nageur ». | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « froid », « refroidir » est… | hint=On peut le conjuguer : il refroidit. | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « beau », « beauté » est… | hint=On peut dire « la beauté ». | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « sale », « salir » est… | hint=On peut le conjuguer : je salis. | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « fleur », « fleuri » est… | hint=Il dit comment est un nom : un jardin fleuri. | un adjectif | un nom | un verbe
+-- seul
+— | ask=Dans la famille de « jardin », « jardiner » est… | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « laver », « lavable » est… | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « peur », « peureux » est… | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « glisser », « glissade » est… | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « blanc », « blanchir » est… | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « neige », « neigeux » est… | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « dormir », « dortoir » est… | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « lent », « ralentir » est… | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « sucre », « sucré » est… | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « pêcher », « pêcheur » est… | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « soleil », « ensoleillé » est… | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « rouge », « rougir » est… | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « coiffer », « coiffure » est… | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « nuage », « nuageux » est… | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « long », « allonger » est… | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « voler », « voleur » est… | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « courage », « courageux » est… | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « grand », « grandir » est… | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « patin », « patiner » est… | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « dessiner », « dessin » est… | un nom | un verbe | un adjectif
+-- corrige
+— | ask=Dans la famille de « gourmand », « gourmandise » est… | hint=On peut dire « la gourmandise ». | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « bruit », « bruyant » est… | hint=Il dit comment est un nom : une rue bruyante. | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « noir », « noircir » est… | hint=On peut le conjuguer : je noircis. | un verbe | un nom | un adjectif
+— | ask=Dans la famille de « jouer », « joueur » est… | hint=On peut dire « un joueur ». | un nom | un verbe | un adjectif
+— | ask=Dans la famille de « pluie », « pluvieux » est… | hint=Il dit comment est un nom : un temps pluvieux. | un adjectif | un nom | un verbe
+— | ask=Dans la famille de « calme », « calmer » est… | hint=On peut le conjuguer : je calme. | un verbe | un nom | un adjectif
+== Je fabrique des mots | ch | ask=Quel mot est fabriqué avec ce mot ? | hint=J’ajoute un morceau devant ou derrière.
+-- aide
+fleur | hint=J’ajoute -iste derrière. | fleuriste | flûte | flamme
+jour | hint=J’ajoute -nal derrière. | journal | joue | jouet
+poisson | hint=J’ajoute -nier derrière. | poissonnier | poison | poireau
+monter | hint=J’ajoute dé- devant. | démonter | montre | mouton
+chaud | hint=J’ajoute ré- devant. | réchauffer | chameau | chaussure
+plume | hint=J’ajoute -er derrière. | plumer | pluie | plus
+-- seul
+nuage | nuageux | nager | nuque
+lent | ralentir | lentille | lance
+dent | dentiste | dans | danse
+glace | glaçon | glisser | gland
+sable | sablier | sabot | sabre
+pierre | pierreux | pirate | pied
+ferme | fermier | fer | fesse
+gros | grossir | grotte | groseille
+couper | découper | couple | coupole
+coiffer | coiffeur | coffre | coin
+lire | relire | lit | lilas
+bras | brassard | brave | brouette
+pomme | pommier | pompier | pommade
+peur | peureux | peuple | pneu
+neige | enneigé | nièce | nez
+fruit | fruitier | frire | frite
+mer | marin | mardi | marche
+nuit | nuitée | nuire | huit
+long | allonger | loger | lombric
+arbre | arbuste | arbitre | arche
+-- corrige
+sel | salière | selle | salle
+vent | ventilateur | ventre | vendre
+porte | portail | portrait | porc
+roue | rouler | rouge | route
+cloche | clochette | clown | clou
+boire | buvable | bouder | bouée
+== L’intrus | x | ask=Clique sur l’intrus. | hint=Il ressemble, mais il ne parle pas de la même chose.
+-- aide
+mer · marin · <mardi> · marée | hint=Mardi est un jour : il ne parle pas de la mer.
+fleur · fleuriste · <flûte> · fleurir | hint=Une flûte n’a rien à voir avec les fleurs.
+dent · dentiste · <danse> · dentifrice | hint=La danse ne parle pas des dents.
+lait · laitier · <laid> · laitage | hint=Laid veut dire « pas beau ».
+jour · journée · <jouet> · journal | hint=Un jouet ne parle pas du jour.
+neige · neiger · <nièce> · enneigé | hint=Une nièce ne parle pas de la neige.
+-- seul
+fruit · fruitier · <frite> · fruité
+froid · refroidir · <fromage> · froidement
+porte · portail · <porc> · portière
+sel · salière · <selle> · saler
+pluie · pluvieux · <plume> · pleuvoir
+glace · glacier · <glisser> · glaçon
+terre · terrain · <tarte> · enterrer
+bois · boiserie · <boire> · boisé
+nuit · nuitée · <nuire> · minuit
+pain · panier · <peindre> · panure
+sable · sablier · <sabot> · sableux
+long · longueur · <loup> · allonger
+roue · rouler · <rouge> · roulette
+grand · grandir · <grange> · agrandir
+vent · ventilateur · <ventre> · venteux
+ferme · fermier · <fer> · fermière
+lune · lunaire · <lunettes> · alunir
+rouge · rougir · <route> · rougeur
+pomme · pommier · <pompier> · pommeraie
+mont · montagne · <montre> · montagnard
+-- corrige
+ch: soleil · ensoleillé · sommeil · solaire | ask=Quel est l’intrus ? | sommeil | ensoleillé | solaire
+ch: dormir · dortoir · dorer · endormi | ask=Quel est l’intrus ? | dorer | dortoir | endormi
+ch: école · écolier · écorce · écolière | ask=Quel est l’intrus ? | écorce | écolier | écolière
+ch: chat · chaton · château · chatte | ask=Quel est l’intrus ? | château | chaton | chatte
+ch: goutte · gouttelette · goûter · égoutter | ask=Quel est l’intrus ? | goûter | gouttelette | égoutter
+ch: cheval · chevalier · cheveu · chevaucher | ask=Quel est l’intrus ? | cheveu | chevalier | chevaucher
+== La famille m’aide à écrire | ch | hint=J’entends la lettre muette dans un mot de la famille.
+-- aide
+— | ask=« chant » finit par t, car on dit… | hint=J’entends le t dans un mot de la famille. | chanter | chanson | chaise
+— | ask=« bord » finit par d, car on dit… | hint=J’entends le d dans un mot de la famille. | border | bol | bonbon
+— | ask=« sport » finit par t, car on dit… | hint=J’entends le t dans un mot de la famille. | sportif | sapin | soupe
+— | ask=« gros » finit par s, car on dit… | hint=J’entends le s dans un mot de la famille. | grosse | grotte | grue
+— | ask=« camp » finit par p, car on dit… | hint=J’entends le p dans un mot de la famille. | camper | canal | cape
+— | ask=« rang » finit par g, car on dit… | hint=J’entends le g dans un mot de la famille. | ranger | rame | ruban
+-- seul
+— | ask=« dos » finit par s, car on dit… | dossier | dodo | doux
+— | ask=« bond » finit par d, car on dit… | bondir | bouton | bocal
+— | ask=« tricot » finit par t, car on dit… | tricoter | tricycle | tribu
+— | ask=« sirop » finit par p, car on dit… | siroter | sirène | souris
+— | ask=« regard » finit par d, car on dit… | regarder | regret | règle
+— | ask=« repos » finit par s, car on dit… | reposer | repas | ruban
+— | ask=« refus » finit par s, car on dit… | refuser | refrain | renard
+— | ask=« éclat » finit par t, car on dit… | éclater | écran | école
+— | ask=« toit » finit par t, car on dit… | toiture | tomate | tortue
+— | ask=« lit » finit par t, car on dit… | literie | lime | liste
+— | ask=« fruit » finit par t, car on dit… | fruitier | frite | fromage
+— | ask=« gourmand » finit par d, car on dit… | gourmandise | gourde | gorge
+— | ask=« rond » finit par d, car on dit… | ronde | rose | ronce
+— | ask=« blanc » finit par c, car on dit… | blanche | blé | blond
+— | ask=« long » finit par g, car on dit… | longue | loin | lourd
+— | ask=« sang » finit par g, car on dit… | sanguin | sage | santé
+— | ask=« tabac » finit par c, car on dit… | tabatière | table | tablier
+— | ask=« banc » finit par c, car on dit… | banquette | bateau | balle
+— | ask=« gris » finit par s, car on dit… | grise | grille | grimace
+— | ask=« tard » finit par d, car on dit… | tarder | tarte | tasse
+-- corrige
+— | ask=« petit » finit par t, car on dit… | petite | pétale | pêche
+— | ask=« accord » finit par d, car on dit… | accorder | accrocher | acteur
+— | ask=« plomb » finit par b, car on dit… | plombier | plonger | plume
+— | ask=« bras » finit par s, car on dit… | brassard | brave | brin
+— | ask=« chocolat » finit par t, car on dit… | chocolatier | chose | chorale
+— | ask=« tas » finit par s, car on dit… | tasser | tache | tapis
+== Des morceaux que je connais | ch | hint=Je cherche le préfixe ou le suffixe.
+-- aide
+lavable | ask=Le morceau ajouté est… | hint=lav(er) + able. | -able, à la fin | lav-, au début
+replanter | ask=Le morceau ajouté est… | hint=re + planter. | re-, au début | -er, à la fin
+fleuriste | ask=Que veut dire le morceau ajouté « -iste » ? | hint=Le fleuriste vend des fleurs. | la personne qui s’occupe de… | le contraire | petit
+déboucher | ask=Que veut dire le morceau ajouté « dé- » ? | hint=Déboucher, c’est enlever le bouchon. | le contraire | à nouveau | qu’on peut
+fillette | ask=Que veut dire le morceau ajouté « -ette » ? | hint=Une fillette est une petite fille. | petit | qu’on peut | le contraire
+lentement | ask=Le morceau ajouté est… | hint=lente + ment. | -ment, à la fin | len-, au début
+-- seul
+boulangerie | ask=Le morceau ajouté est… | -erie, à la fin | boul-, au début
+défaire | ask=Le morceau ajouté est… | dé-, au début | -re, à la fin
+impoli | ask=Le morceau ajouté est… | im-, au début | -li, à la fin
+nageur | ask=Le morceau ajouté est… | -eur, à la fin | na-, au début
+recoudre | ask=Le morceau ajouté est… | re-, au début | -dre, à la fin
+pliable | ask=Le morceau ajouté est… | -able, à la fin | pli-, au début
+chaton | ask=Le morceau ajouté est… | -on, à la fin | cha-, au début
+malhabile | ask=Le morceau ajouté est… | mal-, au début | -bile, à la fin
+fermier | ask=Que veut dire le morceau ajouté « -ier » ? | la personne qui s’occupe de… | à nouveau | petit
+revenir | ask=Que veut dire le morceau ajouté « re- » ? | à nouveau | le contraire | petit
+invisible | ask=Que veut dire le morceau ajouté « in- » ? | pas, le contraire | à nouveau | petit
+camionnette | ask=Que veut dire le morceau ajouté « -ette » ? | petit | la personne qui… | le contraire
+buvable | ask=Que veut dire le morceau ajouté « -able » ? | qu’on peut | petit | à nouveau
+joyeusement | ask=Que veut dire le morceau ajouté « -ment » ? | de quelle manière | petit | le contraire
+découdre | ask=Que veut dire le morceau ajouté « dé- » ? | le contraire | à nouveau | qu’on peut
+coiffeuse | ask=Que veut dire le morceau ajouté « -euse » ? | la personne qui… | petit | qu’on peut
+rechercher | ask=Que veut dire le morceau ajouté « re- » ? | à nouveau | le contraire | petit
+injuste | ask=Que veut dire le morceau ajouté « in- » ? | pas, le contraire | à nouveau | qu’on peut
+maisonnette | ask=Le morceau ajouté est… | -ette, à la fin | mai-, au début
+réchauffer | ask=Le morceau ajouté est… | ré-, au début | -er, à la fin
+-- corrige
+dentiste | ask=Le morceau ajouté est… | -iste, à la fin | den-, au début
+déplier | ask=Le morceau ajouté est… | dé-, au début | -er, à la fin
+pianiste | ask=Que veut dire le morceau ajouté « -iste » ? | la personne qui joue de… | le contraire | petit
+remonter | ask=Que veut dire le morceau ajouté « re- » ? | à nouveau | le contraire | qu’on peut
+jetable | ask=Que veut dire le morceau ajouté « -able » ? | qu’on peut | la personne qui… | à nouveau
+calmement | ask=Que veut dire le morceau ajouté « -ment » ? | de quelle manière | qu’on peut | petit

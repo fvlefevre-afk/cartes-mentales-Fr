@@ -1,0 +1,180 @@
+== Même sens : les synonymes | ch | hint=Un synonyme garde le même sens.
+-- aide
+— | ask=Un synonyme de « joli » : | hint=Joli et ce mot veulent dire la même chose. | beau | laid | petit
+— | ask=Un synonyme de « rapide » : | hint=Qui va vite. | vif | lent | lourd
+— | ask=Un synonyme de « maison » : | hint=Un endroit où l’on habite. | habitation | jardin | route
+— | ask=Un synonyme de « regarder » : | hint=Je me sers de mes yeux. | observer | écouter | sentir
+— | ask=Un synonyme de « peur » : | hint=Ce qu’on ressent devant un danger. | frayeur | courage | colère
+— | ask=Un synonyme de « finir » : | hint=Arriver au bout. | terminer | démarrer | continuer
+-- seul
+— | ask=Un synonyme de « gentil » : | aimable | méchant | bavard
+— | ask=Un synonyme de « parler » : | discuter | se taire | dormir
+— | ask=Un synonyme de « vite » : | rapidement | lentement | souvent
+— | ask=Un synonyme de « un vélo » : | une bicyclette | une moto | une trottinette
+— | ask=Un synonyme de « crier » : | hurler | chuchoter | chanter
+— | ask=Un synonyme de « une voiture » : | une automobile | un camion | un garage
+— | ask=Un synonyme de « mince » : | fin | épais | large
+— | ask=Un synonyme de « bâtir » : | construire | détruire | dessiner
+— | ask=Un synonyme de « drôle » : | amusant | ennuyeux | sérieux
+— | ask=Un synonyme de « un enfant » : | un gamin | un adulte | un bébé chat
+— | ask=Un synonyme de « sale » : | crasseux | propre | mouillé
+— | ask=Un synonyme de « aider » : | secourir | gêner | punir
+— | ask=Un synonyme de « vieux » : | âgé | jeune | neuf
+— | ask=Un synonyme de « un bateau » : | un navire | un avion | un port
+— | ask=Un synonyme de « jeter » : | lancer | attraper | ramasser
+— | ask=Un synonyme de « calme » : | tranquille | agité | bruyant
+— | ask=Un synonyme de « un cadeau » : | un présent | un paquet | un anniversaire
+— | ask=Un synonyme de « effrayé » : | apeuré | rassuré | courageux
+— | ask=Un synonyme de « brave » : | courageux | peureux | fatigué
+— | ask=Un synonyme de « se dépêcher » : | se presser | traîner | se reposer
+-- corrige
+— | ask=Un synonyme de « beau » : | magnifique | affreux | moyen
+— | ask=Un synonyme de « une route » : | une chaussée | un trottoir | un pont
+— | ask=Un synonyme de « attraper » : | saisir | lâcher | jeter
+— | ask=Un synonyme de « fatigué » : | épuisé | reposé | malade
+— | ask=Un synonyme de « un médecin » : | un docteur | une infirmière | un dentiste
+— | ask=Un synonyme de « bavarder » : | papoter | se taire | écrire
+== Du plus faible au plus fort | ch
+-- aide
+— | ask=Lequel est le plus petit ? | hint=Je range du plus faible au plus fort. | minuscule | petit | moyen
+— | ask=Lequel est le plus grand ? | hint=Je range du plus faible au plus fort. | immense | grand | moyen
+— | ask=Lequel est le plus froid ? | hint=Je range du plus faible au plus fort. | glacé | froid | frais
+— | ask=Lequel est le plus fort ? | hint=Je range du plus faible au plus fort. | crier | parler | murmurer
+— | ask=Lequel est le plus fort ? | hint=Je range du plus faible au plus fort. | adorer | aimer | bien aimer
+— | ask=Lequel est le plus fort ? | hint=Je range du plus faible au plus fort. | épuisé | fatigué | un peu fatigué
+-- seul
+— | ask=Lequel est le plus fort ? | trempé | mouillé | humide
+— | ask=Lequel est le meilleur ? | délicieux | bon | mangeable
+— | ask=Lequel est le plus sale ? | crasseux | sale | un peu sale
+— | ask=Lequel est le plus fort ? | furieux | fâché | un peu fâché
+— | ask=Lequel a le plus faim ? | affamé | qui a faim | qui a un petit creux
+— | ask=Lequel est le plus beau ? | magnifique | beau | pas mal
+— | ask=Lequel est le plus fort ? | désespéré | triste | un peu triste
+— | ask=Laquelle est la plus forte ? | un orage | une averse | quelques gouttes
+— | ask=Lequel est le plus fort ? | une tempête | un vent fort | une brise
+— | ask=Lequel est le plus fort ? | un vacarme | un bruit | un murmure
+— | ask=Lequel est le plus fort ? | éclater de rire | rire | sourire
+— | ask=Lequel est le plus fort ? | dévorer | manger | grignoter
+— | ask=Lequel est le plus propre ? | impeccable | propre | presque propre
+— | ask=Lequel est le plus rapide ? | une fusée | une voiture | un vélo
+— | ask=Lequel est le plus gros ? | une baleine | un dauphin | un poisson rouge
+— | ask=Laquelle est la plus haute ? | une montagne | une colline | une butte
+— | ask=Lequel est le plus grand ? | un fleuve | une rivière | un ruisseau
+— | ask=Lequel est le plus grand ? | un château | une maison | une cabane
+— | ask=Lequel est le plus fort ? | frapper | taper | toucher
+— | ask=Lequel est le plus sombre ? | tout noir | sombre | un peu sombre
+-- corrige
+— | ask=Lequel est le plus fort ? | hint=Je range du plus faible au plus fort. | ravi | content | assez content
+— | ask=Lequel est le plus fort ? | hint=Je range du plus faible au plus fort. | paniqué | inquiet | un peu inquiet
+— | ask=Lequel va le plus vite ? | hint=Je range du plus faible au plus fort. | foncer | courir | marcher
+— | ask=Lequel est le plus gros ? | hint=Je range du plus faible au plus fort. | énorme | gros | moyen
+— | ask=Lequel est le plus grand ? | hint=Je range du plus faible au plus fort. | une grande ville | un village | une ferme
+— | ask=Lequel est le plus fort ? | hint=Je range du plus faible au plus fort. | hurler de rage | se fâcher | bouder
+== Le bon synonyme pour la phrase | ch | hint=Je regarde la phrase.
+-- aide
+un sac léger | ask=Ici, « léger » veut dire… | hint=Le sac se porte facilement. | peu lourd | peu copieux | peu cher
+un repas léger | ask=Ici, « léger » veut dire… | hint=On n’a pas beaucoup mangé. | peu copieux | peu cher | peu sucré
+un pain dur | ask=Ici, « dur » veut dire… | hint=Le pain d’hier n’est plus mou. | rassis | difficile | sévère
+un exercice dur | ask=Ici, « dur » veut dire… | hint=On a du mal à le faire. | difficile | rassis | solide
+une pièce claire | ask=Ici, « claire » veut dire… | hint=Le soleil entre dans la pièce. | lumineuse | facile à comprendre | transparente
+une explication claire | ask=Ici, « claire » veut dire… | hint=On la comprend bien. | facile à comprendre | lumineuse | pâle
+-- seul
+un pull doux | ask=Ici, « doux » veut dire… | moelleux | sucré | calme
+un temps doux | ask=Ici, « doux » veut dire… | tiède | moelleux | sucré
+un vieux monsieur | ask=Ici, « vieux » veut dire… | âgé | ancien | usé
+une vieille voiture | ask=Ici, « vieille » veut dire… | ancienne | âgée | sage
+un verre plein | ask=Ici, « plein » veut dire… | rempli | entier | fragile
+un pain frais | ask=Ici, « frais » veut dire… | du jour | froid | propre
+un vent frais | ask=Ici, « frais » veut dire… | un peu froid | du jour | nouveau
+un bon gâteau | ask=Ici, « bon » veut dire… | délicieux | gentil | juste
+une bonne réponse | ask=Ici, « bonne » veut dire… | juste | délicieuse | gentille
+une rue animée | ask=Ici, « animée » veut dire… | pleine de monde | vivante comme un animal | dessinée
+un dessin animé | ask=Ici, « animé » veut dire… | qui bouge | plein de monde | joyeux
+monter un escalier | ask=Ici, « monter » veut dire… | gravir | assembler | porter en haut
+monter une tente | ask=Ici, « monter » veut dire… | installer | gravir | soulever
+prendre le bus | ask=Ici, « prendre » veut dire… | utiliser | attraper | voler
+prendre froid | ask=Ici, « prendre froid » veut dire… | tomber malade | attraper le froid avec la main | geler
+une note haute | ask=Ici, « haute » veut dire… | aiguë | grande | élevée en mètres
+un mur haut | ask=Ici, « haut » veut dire… | élevé | aigu | bruyant
+une mer calme | ask=Ici, « calme » veut dire… | sans vagues | sage | silencieuse
+un élève calme | ask=Ici, « calme » veut dire… | sage | sans vagues | lent
+un tissu fin | ask=Ici, « fin » veut dire… | mince | rusé | délicieux
+-- corrige
+un renard fin | ask=Ici, « fin » veut dire… | rusé | mince | maigre
+un livre épais | ask=Ici, « épais » veut dire… | qui a beaucoup de pages | collant | lourd
+un brouillard épais | ask=Ici, « épais » veut dire… | dense | qui a beaucoup de pages | collant
+des mains propres | ask=Ici, « propres » veut dire… | lavées | à soi | rangées
+une glace fondue | ask=Ici, « fondue » veut dire… | devenue liquide | cuite | disparue
+un enfant sage | ask=Ici, « sage » veut dire… | obéissant | savant | lent
+== Les niveaux de langue | ch
+-- aide
+— | ask=« les godasses » est du langage… | hint=Entre copains. | familier | courant | soutenu
+— | ask=« un policier » est du langage… | hint=On le dit tous les jours. | courant | familier | soutenu
+— | ask=« roupiller » est du langage… | hint=Entre copains. | familier | courant | soutenu
+— | ask=« les chaussures » est du langage… | hint=On le dit tous les jours. | courant | familier | soutenu
+— | ask=« une baraque » est du langage… | hint=Entre copains. | familier | courant | soutenu
+— | ask=« un enfant » est du langage… | hint=On le dit tous les jours. | courant | familier | soutenu
+-- seul
+— | ask=« un ami » est du langage… | courant | familier | soutenu
+— | ask=« le travail » est du langage… | courant | familier | soutenu
+— | ask=« l’eau » est du langage… | courant | familier | soutenu
+— | ask=« la flotte, pour l’eau » est du langage… | familier | courant | soutenu
+— | ask=« les vêtements » est du langage… | courant | familier | soutenu
+— | ask=« les fringues » est du langage… | familier | courant | soutenu
+— | ask=« un flic » est du langage… | familier | courant | soutenu
+— | ask=« s’assoupir » est du langage… | soutenu | courant | familier
+— | ask=« dérober » est du langage… | soutenu | courant | familier
+— | ask=« une demeure » est du langage… | soutenu | courant | familier
+— | ask=« la bouffe » est du langage… | familier | courant | soutenu
+— | ask=« un logis » est du langage… | soutenu | courant | familier
+— | ask=« la nourriture » est du langage… | courant | familier | soutenu
+— | ask=« un toubib » est du langage… | familier | courant | soutenu
+— | ask=« un gamin » est du langage… | familier | courant | soutenu
+— | ask=« un médecin » est du langage… | courant | familier | soutenu
+— | ask=« le boulot » est du langage… | familier | courant | soutenu
+— | ask=« converser » est du langage… | soutenu | courant | familier
+— | ask=« rire » est du langage… | courant | familier | soutenu
+— | ask=« un repas » est du langage… | courant | familier | soutenu
+-- corrige
+— | ask=« rigoler » est du langage… | hint=Entre copains. | familier | courant | soutenu
+— | ask=« se vêtir » est du langage… | hint=Dans un livre, un discours. | soutenu | courant | familier
+— | ask=« un pote » est du langage… | hint=Entre copains. | familier | courant | soutenu
+— | ask=« bosser » est du langage… | hint=Entre copains. | familier | courant | soutenu
+— | ask=« travailler » est du langage… | hint=On le dit tous les jours. | courant | familier | soutenu
+— | ask=« dormir » est du langage… | hint=On le dit tous les jours. | courant | familier | soutenu
+== Sens opposé : les contraires | ch | hint=Le contraire veut dire l’inverse.
+-- aide
+— | ask=Le contraire de « ouvrir » : | hint=Ouvrir une porte, puis… | fermer | pousser | entrer
+— | ask=Le contraire de « jour » : | hint=Le soir vient, puis… | nuit | matin | soleil
+— | ask=Le contraire de « rapide » : | hint=La tortue n’est pas rapide. | lent | vif | pressé
+— | ask=Le contraire de « vide » : | hint=Un verre rempli est… | plein | creux | propre
+— | ask=Le contraire de « gagner » : | hint=À la fin du match, l’un gagne, l’autre… | perdre | jouer | courir
+— | ask=Le contraire de « jeune » : | hint=Un grand-père n’est plus jeune. | vieux | neuf | joli
+-- seul
+— | ask=Le contraire de « dur » : | mou | solide | lourd
+— | ask=Le contraire de « entrer » : | sortir | rentrer | passer
+— | ask=Le contraire de « lourd » : | léger | épais | gros
+— | ask=Le contraire de « allumer » : | éteindre | briller | brûler
+— | ask=Le contraire de « propre » : | sale | net | lavé
+— | ask=Le contraire de « avant » : | après | devant | pendant
+— | ask=Le contraire de « mouillé » : | sec | trempé | humide
+— | ask=Le contraire de « acheter » : | vendre | payer | prendre
+— | ask=Le contraire de « large » : | étroit | long | gros
+— | ask=Le contraire de « dessus » : | dessous | devant | dedans
+— | ask=Le contraire de « riche » : | pauvre | heureux | avare
+— | ask=Le contraire de « commencer » : | finir | démarrer | continuer
+— | ask=Le contraire de « bruyant » : | silencieux | sonore | criard
+— | ask=Le contraire de « courageux » : | peureux | brave | fort
+— | ask=Le contraire de « donner » : | recevoir | offrir | prêter
+— | ask=Le contraire de « toujours » : | jamais | souvent | parfois
+— | ask=Le contraire de « dedans » : | dehors | dessus | devant
+— | ask=Le contraire de « réveiller » : | endormir | lever | secouer
+— | ask=Le contraire de « gentil » : | méchant | aimable | poli
+— | ask=Le contraire de « haut » : | bas | long | loin
+-- corrige
+— | ask=Le contraire de « rire » : | pleurer | sourire | parler
+— | ask=Le contraire de « loin » : | près | long | lent
+— | ask=Le contraire de « doux » : | rugueux | lisse | tendre
+— | ask=Le contraire de « attacher » : | détacher | accrocher | serrer
+— | ask=Le contraire de « facile » : | difficile | simple | rapide
+— | ask=Le contraire de « la guerre » : | la paix | la bataille | le soldat

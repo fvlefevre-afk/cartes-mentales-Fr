@@ -1,0 +1,144 @@
+== Pour parler de demain | ch | ask=Complète avec le verbe au futur. | fill=t | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont.
+-- aide
+Demain, nous ___ nos grands-parents. | hint=Avec « nous » : -rons. | visiterons | visiterez | visiteront
+Ce soir, je ___ mes affaires. | hint=Avec « je » : -rai. | rangerai | rangeras | rangeront
+La semaine prochaine, tu ___ ton vélo. | hint=Avec « tu » : -ras. | répareras | réparera | réparerai
+Bientôt, les feuilles ___ des arbres. | hint=Avec « elles » : -ront. | tomberont | tombera | tomberez
+Après le repas, vous ___ la table. | hint=Avec « vous » : -rez. | débarrasserez | débarrasseront | débarrasserons
+Mercredi, mon père ___ un gâteau. | hint=Avec « il » : -ra. | préparera | prépareras | préparerai
+-- seul
+Demain, je ___ mon cartable. | porterai | porteras | porteront
+Dimanche, nous ___ nos cousins. | retrouverons | retrouverez | retrouveront
+Tout à l’heure, tu ___ ta chambre. | décoreras | décorera | décorerai
+L’an prochain, ma sœur ___ au collège. | entrera | entreras | entreront
+Ce soir, mes parents ___ un film. | regarderont | regardera | regarderez
+Dans une semaine, vous ___ vos amis. | inviterez | inviteront | inviterons
+Cet été, nous ___ au bord d’une rivière. | camperons | camperez | camperont
+Bientôt, le bébé ___ tout seul. | marchera | marcheras | marcherai
+Après la récréation, tu ___ ta poésie. | réciteras | récitera | réciterai
+Demain matin, le boulanger ___ très tôt. | travaillera | travailleras | travailleront
+La semaine prochaine, les élèves ___ leur exposé. | présenteront | présentera | présenterez
+Ce soir, je ___ mes plantes. | arroserai | arroseras | arroseront
+Dans deux jours, vous ___ votre spectacle. | donnerez | donneront | donnerons
+Plus tard, mon frère ___ des avions. | pilotera | piloteras | piloterai
+Lundi, la maîtresse ___ nos cahiers. | ramassera | ramasseras | ramasseront
+Pendant les vacances, tu ___ à tes cousins. | téléphoneras | téléphonera | téléphonerai
+Ce soir, les étoiles ___ dans le ciel. | brilleront | brillera | brillerez
+Tout à l’heure, nous ___ la classe. | quitterons | quitterez | quitteront
+Mardi, vous ___ en car. | voyagerez | voyageront | voyagerons
+Bientôt, je ___ mes neuf ans. | fêterai | fêteras | fêteront
+-- corrige
+Demain, tu ___ le chat. | caresseras | caressera | caresserai
+Ce soir, nous ___ des crêpes. | mangerons | mangerez | mangeront
+Bientôt, mes amis ___ de vacances. | rentreront | rentrera | rentrerons
+La semaine prochaine, je ___ ma tante. | aiderai | aideras | aideront
+Samedi, vous ___ au football. | jouerez | joueront | jouerons
+Plus tard, ma cousine ___ des robes. | dessinera | dessineras | dessinerai
+== Présent ou futur ? | ch | ask=Complète avec le bon temps. | fill=t | hint=Je regarde les mots qui disent quand.
+-- aide
+Demain, ma mère ___ la voiture. | hint=« Demain » : c’est le futur. | lavera | lave
+En ce moment, les enfants ___ dans la cour. | hint=« En ce moment » : c’est le présent. | jouent | joueront
+L’an prochain, nous ___ en CM1. | hint=« L’an prochain » : c’est le futur. | serons | sommes
+Maintenant, tu ___ ton manteau. | hint=« Maintenant » : c’est le présent. | enlèves | enlèveras
+Dans une semaine, vous ___ vos cousins. | hint=« Dans une semaine » : c’est le futur. | verrez | voyez
+Chaque soir, je ___ une histoire à ma petite sœur. | hint=« Chaque soir » : cela arrive tous les jours, c’est le présent. | raconte | raconterai
+-- seul
+Tous les matins, le facteur ___ le courrier. | apporte | apportera
+La semaine prochaine, nous ___ au cinéma. | irons | allons
+Aujourd’hui, le vent ___ très fort. | souffle | soufflera
+Bientôt, les hirondelles ___ du sud. | reviendront | reviennent
+D’habitude, tu ___ à pied. | viens | viendras
+Plus tard, mon frère ___ vétérinaire. | sera | est
+En ce moment, vous ___ un exercice. | faites | ferez
+Demain soir, je ___ mes valises. | ferai | fais
+Chaque mercredi, ma grand-mère ___ des crêpes. | prépare | préparera
+Cet été, mes parents ___ un bateau. | loueront | louent
+Actuellement, nous ___ les fractions. | étudions | étudierons
+Dans deux jours, tu ___ ton anniversaire. | fêteras | fêtes
+Le dimanche, mon oncle ___ dans le parc. | marche | marchera
+L’année prochaine, je ___ du piano. | jouerai | joue
+Maintenant, le chien ___ sa balle. | rapporte | rapportera
+Tout à l’heure, vous ___ la réponse. | trouverez | trouvez
+En ce moment, ma sœur ___ au téléphone. | parle | parlera
+Lundi prochain, les élèves ___ en sortie. | iront | vont
+Aujourd’hui, je ___ en avance. | suis | serai
+Demain, tu ___ ta chambre. | rangeras | ranges
+-- corrige
+Demain, nous ___ un pique-nique. | ferons | faisons
+Chaque jour, le boulanger ___ du pain frais. | fabrique | fabriquera
+L’été prochain, vous ___ à la mer. | irez | allez
+En ce moment, je ___ mes chaussures. | cherche | chercherai
+Bientôt, les tulipes ___ dans le jardin. | pousseront | poussent
+Tous les soirs, tu ___ tes dents. | brosses | brosseras
+== Les terminaisons du futur | ch | ask=Complète avec le verbe au futur. | fill=t | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont.
+-- aide
+Demain, je ___ mon livre. | hint=Avec « je » : -rai. | terminerai | termineras | termineront
+Ce soir, tu ___ la vaisselle. | hint=Avec « tu » : -ras. | laveras | lavera | laverai
+Dimanche, papa ___ le jardin. | hint=Avec « il » : -ra. | bêchera | bêcheras | bêcherai
+Bientôt, nous ___ notre classe. | hint=Avec « nous » : -rons. | décorerons | décorerez | décoreront
+La semaine prochaine, vous ___ une maquette. | hint=Avec « vous » : -rez. | fabriquerez | fabriqueront | fabriquerons
+Cet hiver, les oiseaux ___ vers le sud. | hint=Avec « ils » : -ront. | voleront | volera | volerez
+-- seul
+Demain, je ___ le chien des voisins. | garderai | garderas | garderont
+Ce soir, tu ___ ton pyjama. | enfileras | enfilera | enfilerai
+Mardi, la directrice ___ les parents. | rencontrera | rencontreras | rencontrerai
+Bientôt, nous ___ la frontière. | traverserons | traverserez | traverseront
+Après l’école, vous ___ le goûter. | partagerez | partageront | partagerons
+L’an prochain, mes cousins ___ dans notre ville. | habiteront | habitera | habiterez
+Tout à l’heure, je ___ le chat. | brosserai | brosseras | brosseront
+Samedi, tu ___ ton match. | gagneras | gagnera | gagnerai
+Ce soir, la lune ___ le jardin. | éclairera | éclaireras | éclairerai
+Bientôt, nous ___ nos correspondants. | inviterons | inviterez | inviteront
+Demain, vous ___ le train de huit heures. | attraperez | attraperont | attraperons
+Pendant les vacances, mes sœurs ___ des photos dans un album. | colleront | collera | collerez
+Demain matin, je ___ mon frère. | réveillerai | réveilleras | réveilleront
+Bientôt, tu ___ à lire l’heure. | arriveras | arrivera | arriverai
+Lundi, le maçon ___ le mur. | montera | monteras | monterai
+La semaine prochaine, nous ___ des tomates. | planterons | planterez | planteront
+Plus tard, vous ___ cette photo. | retrouverez | retrouveront | retrouverons
+Cet après-midi, les enfants ___ dans la neige. | glisseront | glissera | glisserez
+Demain, la maîtresse ___ nos dictées. | corrigera | corrigeras | corrigerai
+Ce week-end, tu ___ ta grand-mère. | aideras | aidera | aiderai
+-- corrige
+Demain, tu ___ ton cahier. | apporteras | apportera | apporterai
+Ce soir, nous ___ le dîner. | préparerons | préparerez | prépareront
+Bientôt, vous ___ un poisson rouge. | adopterez | adopteront | adopterons
+Samedi, mes voisins ___ leur maison. | quitteront | quittera | quitterez
+Mercredi, je ___ mes amis au parc. | retrouverai | retrouveras | retrouveront
+L’an prochain, ma cousine ___ à Paris. | déménagera | déménageras | déménagerai
+== être et avoir | ch | ask=Complète avec le verbe au futur. | fill=t | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont.
+-- aide
+Demain, tu ___ ton nouveau manteau. | hint=avoir avec « tu » : aur- + as. | auras | aura | aurai
+Ce soir, nous ___ fatigués. | hint=être avec « nous » : ser- + ons. | serons | serez | seront
+L’an prochain, mon frère ___ dix ans. | hint=avoir avec « il » : aur- + a. | aura | auras | auront
+Bientôt, vous ___ en vacances. | hint=être avec « vous » : ser- + ez. | serez | seront | serons
+Samedi, les magasins ___ fermés. | hint=être avec « ils » : ser- + ont. | seront | sera | serez
+Demain matin, je ___ prêt à partir. | hint=être avec « je » : ser- + ai. | serai | seras | seront
+-- seul
+Ce soir, tu ___ en pyjama. | seras | sera | serai
+Bientôt, nous ___ un nouveau maître. | aurons | aurez | auront
+Dans une heure, le gâteau ___ cuit. | sera | seras | serai
+L’an prochain, mes cousins ___ un chien. | auront | aura | aurez
+Demain, vous ___ une dictée. | aurez | auront | aurons
+Après la course, je ___ très soif. | aurai | auras | auront
+Cet été, la piscine ___ ouverte tous les jours. | sera | seras | seront
+Ce soir, les enfants ___ sages. | seront | sera | serez
+La semaine prochaine, tu ___ une surprise. | auras | aura | aurai
+Plus tard, nous ___ grands. | serons | serez | seront
+Bientôt, ma tante ___ un bébé. | aura | auras | aurai
+Demain, je ___ à l’heure. | serai | seras | seront
+Dans un mois, vous ___ des vacances. | aurez | auront | aurons
+Lundi, les élèves ___ une sortie. | auront | aura | aurez
+Bientôt, tu ___ capable de nager seul. | seras | sera | serai
+Ce week-end, nous ___ chez mamie. | serons | serez | seront
+Avec ce manteau, ton frère ___ chaud. | aura | auras | aurai
+Demain, la cantine ___ fermée. | sera | seras | seront
+Ce soir, je ___ mal aux jambes. | aurai | auras | auront
+Mercredi, vous ___ au stade. | serez | seront | serons
+-- corrige
+Ce soir, nous ___ une histoire. | aurons | aurez | auront
+Bientôt, tu ___ en vacances. | seras | sera | serai
+Samedi, mes parents ___ contents. | seront | sera | serez
+L’an prochain, je ___ un vélo. | aurai | auras | auront
+Tout à l’heure, vous ___ la réponse. | aurez | auront | aurons
+Ce soir, la lune ___ pleine. | sera | seras | seront

@@ -1,0 +1,252 @@
+== Plus que sujet + verbe | sv
+-- aide
+Ce soir, [mon oncle] (répare) la barrière au fond du jardin.
+Dans la forêt, [les bûcherons] (coupent) des arbres.
+Le dimanche, [ma grand-mère] (prépare) une tarte aux prunes.
+Hier, [nous] (avons visité) un château avec nos cousins.
+Sur la plage, [les enfants] (construisent) un château de sable.
+Pendant la récréation, [Nina] (prête) sa corde à sauter à son amie.
+-- seul
+Chaque été, [mes parents] (louent) une maison à la campagne.
+Au marché, [le marchand] (vend) des fruits et des légumes.
+Après l’école, [Samir] (fait) ses devoirs dans sa chambre.
+Dans le ciel, [un aigle] (survole) la vallée.
+Ce soir, [papa] (raconte) une histoire à mon petit frère.
+Le mercredi, [les élèves] (vont) à la piscine.
+En hiver, [les écureuils] (mangent) leurs réserves.
+Avec ses pinceaux, [le peintre] (décore) le mur de l’école.
+Demain, [nous] (partirons) en vacances.
+Dans l’atelier, [le menuisier] (fabrique) une table.
+Au zoo, [le gardien] (nourrit) les lions chaque jour.
+Pendant la nuit, [la neige] (a recouvert) le village.
+Sous le pont, [les canards] (cherchent) de la nourriture.
+Tous les soirs, [ma sœur] (écrit) dans son journal.
+À la fin du match, [les supporters] (applaudissent) les joueurs.
+Au bord de la rivière, [un pêcheur] (attend) patiemment.
+Ce jour-là, [le maître] (a lu) un conte aux élèves.
+Dans la cour, [les filles] (jouent) à la marelle.
+Lundi prochain, [la classe] (visitera) un musée.
+Avant le repas, [Hugo] (met) la table.
+-- corrige
+Ce soir, [la lune] (éclaire) le jardin.
+Dans le grenier, [mon frère] (a trouvé) une vieille malle.
+En automne, [les feuilles] (tombent) des arbres.
+Le samedi, [maman] (fait) les courses au supermarché.
+Au cinéma, [nous] (avons vu) un dessin animé.
+Près de la fontaine, [deux pigeons] (picorent) des miettes.
+== Ce qui s’ajoute au sujet et au verbe | ch | ask=Quels groupes ne sont ni le sujet ni le verbe ? | hint=Je trouve d’abord le sujet et le verbe : ce qui reste, ce sont les compléments.
+-- aide
+Ce midi, Nina déguste une salade. | Ce midi, une salade | Nina, déguste | Nina, une salade
+Mon oncle repeint sa cuisine en été. | sa cuisine, en été | Mon oncle, repeint | Mon oncle, sa cuisine
+Au parc, les chiens courent après la balle. | Au parc, après la balle | les chiens, courent | les chiens, après la balle
+Samedi, Hugo nettoie son vélo. | Samedi, son vélo | Hugo, nettoie | Hugo, son vélo
+Le maître corrige les cahiers à son bureau. | les cahiers, à son bureau | Le maître, corrige | Le maître, les cahiers
+Dans le pré, les vaches broutent l’herbe. | Dans le pré, l’herbe | les vaches, broutent | les vaches, l’herbe
+-- seul
+Le matin, maman boit un café. | Le matin, un café | maman, boit | maman, un café
+Ma voisine promène son chien au bord du lac. | son chien, au bord du lac | Ma voisine, promène | Ma voisine, son chien
+Pendant les vacances, nous visitons Paris. | Pendant les vacances, Paris | nous, visitons | nous, Paris
+Les pompiers éteignent l’incendie rapidement. | l’incendie, rapidement | Les pompiers, éteignent | Les pompiers, l’incendie
+Demain, Inès apportera un gâteau. | Demain, un gâteau | Inès, apportera | Inès, un gâteau
+Le jardinier plante des tulipes au printemps. | des tulipes, au printemps | Le jardinier, plante | Le jardinier, des tulipes
+Sous la table, le chat croque ses croquettes. | Sous la table, ses croquettes | le chat, croque | le chat, ses croquettes
+Mon frère écoute de la musique dans sa chambre. | de la musique, dans sa chambre | Mon frère, écoute | Mon frère, de la musique
+Chaque jour, le facteur apporte le courrier. | Chaque jour, le courrier | le facteur, apporte | le facteur, le courrier
+Les élèves préparent un spectacle pour Noël. | un spectacle, pour Noël | Les élèves, préparent | Les élèves, un spectacle
+À la ferme, le fermier trait les vaches. | À la ferme, les vaches | le fermier, trait | le fermier, les vaches
+Papi répare la porte avec un marteau. | la porte, avec un marteau | Papi, répare | Papi, la porte
+Hier, ma cousine a perdu sa montre. | Hier, sa montre | ma cousine, a perdu | ma cousine, sa montre
+Le boulanger cuit le pain très tôt. | le pain, très tôt | Le boulanger, cuit | Le boulanger, le pain
+Au cirque, le clown jongle avec des balles. | Au cirque, avec des balles | le clown, jongle | le clown, avec des balles
+Mes amis regardent un film au cinéma. | un film, au cinéma | Mes amis, regardent | Mes amis, un film
+En hiver, nous fabriquons des bonhommes de neige. | En hiver, des bonhommes de neige | nous, fabriquons | nous, des bonhommes de neige
+Le pilote pose l’avion sur la piste. | l’avion, sur la piste | Le pilote, pose | Le pilote, l’avion
+Ce matin, la maîtresse distribue les fiches. | Ce matin, les fiches | la maîtresse, distribue | la maîtresse, les fiches
+Les abeilles butinent les fleurs dans le pré. | les fleurs, dans le pré | Les abeilles, butinent | Les abeilles, les fleurs
+-- corrige
+Lundi, Samir range son cartable. | Lundi, son cartable | Samir, range | Samir, son cartable
+Le singe épluche une banane avec soin. | une banane, avec soin | Le singe, épluche | Le singe, une banane
+Dans la cuisine, papa coupe les légumes. | Dans la cuisine, les légumes | papa, coupe | papa, les légumes
+Ma tante achète du pain à la boulangerie. | du pain, à la boulangerie | Ma tante, achète | Ma tante, du pain
+Cet après-midi, nous peignons des masques. | Cet après-midi, des masques | nous, peignons | nous, des masques
+Les oiseaux construisent leur nid au printemps. | leur nid, au printemps | Les oiseaux, construisent | Les oiseaux, leur nid
+== Groupe sujet, groupe verbal | ch
+-- aide
+Mon oncle répare la voiture. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | répare la voiture | Mon oncle | la voiture
+La fillette dessine un soleil. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | La fillette | dessine | un soleil
+Les pompiers éteignent le feu. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | éteignent le feu | Les pompiers | le feu
+Le boulanger prépare le pain. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | Le boulanger | prépare | le pain
+Ma grand-mère tricote une écharpe. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | tricote une écharpe | Ma grand-mère | une écharpe
+Les vaches broutent l’herbe. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | Les vaches | broutent | l’herbe
+-- seul
+Le facteur apporte une lettre. | ask=Quel est le groupe verbal ? | apporte une lettre | Le facteur | une lettre
+Mes cousins construisent une cabane. | ask=Quel est le groupe sujet ? | Mes cousins | construisent | une cabane
+La pluie tombe sur le toit. | ask=Quel est le groupe verbal ? | tombe sur le toit | La pluie | sur le toit
+Le bébé boit son biberon. | ask=Quel est le groupe sujet ? | Le bébé | boit | son biberon
+Papa lave la vaisselle. | ask=Quel est le groupe verbal ? | lave la vaisselle | Papa | la vaisselle
+Les abeilles fabriquent du miel. | ask=Quel est le groupe sujet ? | Les abeilles | fabriquent | du miel
+Le pilote conduit l’avion. | ask=Quel est le groupe verbal ? | conduit l’avion | Le pilote | l’avion
+Ma voisine arrose ses fleurs. | ask=Quel est le groupe sujet ? | Ma voisine | arrose | ses fleurs
+Le lion rugit dans la savane. | ask=Quel est le groupe verbal ? | rugit dans la savane | Le lion | dans la savane
+Les enfants regardent un film. | ask=Quel est le groupe sujet ? | Les enfants | regardent | un film
+Mon frère range sa chambre. | ask=Quel est le groupe verbal ? | range sa chambre | Mon frère | sa chambre
+La maîtresse lit une histoire. | ask=Quel est le groupe sujet ? | La maîtresse | lit | une histoire
+Le jardinier plante des tomates. | ask=Quel est le groupe verbal ? | plante des tomates | Le jardinier | des tomates
+Les oiseaux volent dans le ciel. | ask=Quel est le groupe sujet ? | Les oiseaux | volent | dans le ciel
+Mamie fait une tarte. | ask=Quel est le groupe verbal ? | fait une tarte | Mamie | une tarte
+Les joueurs marquent un but. | ask=Quel est le groupe sujet ? | Les joueurs | marquent | un but
+Le chien garde la maison. | ask=Quel est le groupe verbal ? | garde la maison | Le chien | la maison
+Mon père conduit le bus. | ask=Quel est le groupe sujet ? | Mon père | conduit | le bus
+La lune éclaire la nuit. | ask=Quel est le groupe verbal ? | éclaire la nuit | La lune | la nuit
+Les poissons nagent dans l’eau. | ask=Quel est le groupe sujet ? | Les poissons | nagent | dans l’eau
+-- corrige
+Ma sœur écoute de la musique. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | écoute de la musique | Ma sœur | de la musique
+Le cuisinier coupe des légumes. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | Le cuisinier | coupe | des légumes
+Les touristes visitent le château. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | visitent le château | Les touristes | le château
+Le singe grimpe à l’arbre. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | Le singe | grimpe | à l’arbre
+Les poules picorent des graines. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | picorent des graines | Les poules | des graines
+Le vent souffle très fort. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | Le vent | souffle | très fort
+== Je déplace | ch | ask=Quelle phrase déplace bien le complément ? | hint=Le complément circonstanciel peut changer de place.
+-- aide
+Nina dessine dans sa chambre. | Dans sa chambre, Nina dessine. | Nina dans sa chambre dessine. | Dessine Nina dans sa chambre.
+Le bus arrive à huit heures. | À huit heures, le bus arrive. | Le bus à huit heures arrive. | Arrive le bus à huit heures.
+Nous dînons sur la terrasse. | Sur la terrasse, nous dînons. | Nous sur la terrasse dînons. | Dînons nous sur la terrasse.
+Papa lave la voiture le samedi. | Le samedi, papa lave la voiture. | Papa le samedi lave la voiture. | La voiture, papa lave le samedi.
+Les lapins mangent des carottes dans le clapier. | Dans le clapier, les lapins mangent des carottes. | Les lapins dans le clapier mangent des carottes. | Des carottes, les lapins mangent dans le clapier.
+Ma sœur fait du vélo après l’école. | Après l’école, ma sœur fait du vélo. | Ma sœur après l’école fait du vélo. | Du vélo, ma sœur fait après l’école.
+-- seul
+Le chien dort sous la table. | Sous la table, le chien dort. | Le chien sous la table dort. | Dort le chien sous la table.
+Hugo joue du piano le mercredi. | Le mercredi, Hugo joue du piano. | Hugo le mercredi joue du piano. | Du piano, Hugo joue le mercredi.
+Les cigognes reviennent au printemps. | Au printemps, les cigognes reviennent. | Les cigognes au printemps reviennent. | Reviennent les cigognes au printemps.
+Maman lit le journal au petit déjeuner. | Au petit déjeuner, maman lit le journal. | Maman au petit déjeuner lit le journal. | Le journal, maman lit au petit déjeuner.
+Nous partons en randonnée demain. | Demain, nous partons en randonnée. | Nous demain partons en randonnée. | Partons nous en randonnée demain.
+Le boulanger ouvre sa boutique à six heures. | À six heures, le boulanger ouvre sa boutique. | Le boulanger à six heures ouvre sa boutique. | Sa boutique, le boulanger ouvre à six heures.
+Les enfants font un bonhomme de neige dans le jardin. | Dans le jardin, les enfants font un bonhomme de neige. | Les enfants dans le jardin font un bonhomme de neige. | Un bonhomme de neige, les enfants font dans le jardin.
+Samir range ses livres avant de partir. | Avant de partir, Samir range ses livres. | Samir avant de partir range ses livres. | Ses livres, Samir range avant de partir.
+Le chat chasse les souris la nuit. | La nuit, le chat chasse les souris. | Le chat la nuit chasse les souris. | Les souris, le chat chasse la nuit.
+Mon oncle pêche au bord de l’étang. | Au bord de l’étang, mon oncle pêche. | Mon oncle au bord de l’étang pêche. | Pêche mon oncle au bord de l’étang.
+La maîtresse distribue les cahiers après la récréation. | Après la récréation, la maîtresse distribue les cahiers. | La maîtresse après la récréation distribue les cahiers. | Les cahiers, la maîtresse distribue après la récréation.
+Les hirondelles partent en automne. | En automne, les hirondelles partent. | Les hirondelles en automne partent. | Partent les hirondelles en automne.
+Inès fait ses devoirs dans la cuisine. | Dans la cuisine, Inès fait ses devoirs. | Inès dans la cuisine fait ses devoirs. | Ses devoirs, Inès fait dans la cuisine.
+Le soleil se couche derrière la colline. | Derrière la colline, le soleil se couche. | Le soleil derrière la colline se couche. | Se couche le soleil derrière la colline.
+Mes parents boivent un thé l’après-midi. | L’après-midi, mes parents boivent un thé. | Mes parents l’après-midi boivent un thé. | Un thé, mes parents boivent l’après-midi.
+Le hibou chasse pendant la nuit. | Pendant la nuit, le hibou chasse. | Le hibou pendant la nuit chasse. | Chasse le hibou pendant la nuit.
+Nina promène son chien avant le dîner. | Avant le dîner, Nina promène son chien. | Nina avant le dîner promène son chien. | Son chien, Nina promène avant le dîner.
+Les joueurs courent sur le terrain. | Sur le terrain, les joueurs courent. | Les joueurs sur le terrain courent. | Courent les joueurs sur le terrain.
+Papi arrose le potager chaque soir. | Chaque soir, papi arrose le potager. | Papi chaque soir arrose le potager. | Le potager, papi arrose chaque soir.
+Nous mangeons des crêpes à la Chandeleur. | À la Chandeleur, nous mangeons des crêpes. | Nous à la Chandeleur mangeons des crêpes. | Des crêpes, nous mangeons à la Chandeleur.
+-- corrige
+Le bébé dort dans son berceau. | Dans son berceau, le bébé dort. | Le bébé dans son berceau dort. | Dort le bébé dans son berceau.
+Mon frère lave la vaisselle après le repas. | Après le repas, mon frère lave la vaisselle. | Mon frère après le repas lave la vaisselle. | La vaisselle, mon frère lave après le repas.
+Les marmottes dorment en hiver. | En hiver, les marmottes dorment. | Les marmottes en hiver dorment. | Dorment les marmottes en hiver.
+Hugo lit une BD dans son lit. | Dans son lit, Hugo lit une BD. | Hugo dans son lit lit une BD. | Une BD, Hugo lit dans son lit.
+Le marchand installe son stand au marché. | Au marché, le marchand installe son stand. | Le marchand au marché installe son stand. | Son stand, le marchand installe au marché.
+Ma cousine arrive lundi. | Lundi, ma cousine arrive. | Ma cousine lundi arrive. | Arrive ma cousine lundi.
+== Je supprime, j’ajoute | ch
+-- aide
+Papa lit le journal dans le salon. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | dans le salon | Papa | lit
+— | ask=Quelle phrase est enrichie ? | hint=On a ajouté des mots : elle est plus précise. | La grande maison blanche brille au soleil. | La maison brille.
+Hier, Tom a mangé une pomme. | ask=Quel mot peut-on supprimer ? | hint=La phrase doit garder son sens. | Hier | Tom | a mangé
+Le soir, ma sœur prend un bain. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | Le soir | ma sœur | prend
+— | ask=Quelle phrase est enrichie ? | hint=On a ajouté des mots : elle est plus précise. | Le jeune lapin gris saute très vite. | Le lapin saute.
+Les canards nagent sur l’étang. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | sur l’étang | Les canards | nagent
+-- seul
+Mon cousin joue au foot avec ses amis. | ask=Quel groupe peut-on supprimer ? | avec ses amis | Mon cousin | joue
+Le dimanche, nous allons au marché. | ask=Quel groupe peut-on supprimer ? | Le dimanche | nous | allons
+Le train arrive en gare à midi. | ask=Quel groupe peut-on supprimer ? | à midi | Le train | arrive
+Dans le jardin, Papi plante des fleurs. | ask=Quel groupe peut-on supprimer ? | Dans le jardin | Papi | plante
+Le lapin creuse un terrier sous la haie. | ask=Quel groupe peut-on supprimer ? | sous la haie | Le lapin | creuse
+Après le repas, Maman boit un café. | ask=Quel groupe peut-on supprimer ? | Après le repas | Maman | boit
+Les étoiles brillent dans le ciel. | ask=Quel groupe peut-on supprimer ? | dans le ciel | Les étoiles | brillent
+Mon chien aboie la nuit. | ask=Quel groupe peut-on supprimer ? | la nuit | Mon chien | aboie
+Au printemps, les arbres fleurissent. | ask=Quel groupe peut-on supprimer ? | Au printemps | les arbres | fleurissent
+Le facteur passe devant l’école. | ask=Quel groupe peut-on supprimer ? | devant l’école | Le facteur | passe
+— | ask=Quelle phrase est enrichie ? | Ma vieille voisine sourit gentiment. | Ma voisine sourit.
+— | ask=Quelle phrase est enrichie ? | Le gros camion rouge roule lentement. | Le camion roule.
+— | ask=Quelle phrase est enrichie ? | Un oiseau bleu chante dans l’arbre. | Un oiseau chante.
+— | ask=Quelle phrase est enrichie ? | Le bébé rit très fort. | Le bébé rit.
+— | ask=Quelle phrase est enrichie ? | La pluie froide tombe toute la nuit. | La pluie tombe.
+— | ask=Quelle phrase est enrichie ? | Mon grand frère nage très bien. | Mon frère nage.
+Demain, nous irons à la piscine. | ask=Quel mot peut-on supprimer ? | Demain | nous | irons
+Aujourd’hui, il pleut beaucoup. | ask=Quel mot peut-on supprimer ? | Aujourd’hui | il | pleut
+Maintenant, Inès range ses jouets. | ask=Quel mot peut-on supprimer ? | Maintenant | Inès | range
+Soudain, le loup hurle. | ask=Quel mot peut-on supprimer ? | Soudain | le loup | hurle
+-- corrige
+Mes parents travaillent toute la journée. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | toute la journée | Mes parents | travaillent
+— | ask=Quelle phrase est enrichie ? | hint=On a ajouté des mots : elle est plus précise. | Le vieux bateau en bois flotte sur l’eau. | Le bateau flotte.
+Ensuite, Sami lave ses mains. | ask=Quel mot peut-on supprimer ? | hint=La phrase doit garder son sens. | Ensuite | Sami | lave
+Le soleil se couche derrière la colline. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | derrière la colline | Le soleil | se couche
+— | ask=Quelle phrase est enrichie ? | hint=On a ajouté des mots : elle est plus précise. | Une belle fleur rose pousse au jardin. | Une fleur pousse.
+En hiver, les ours dorment. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | En hiver | les ours | dorment
+== Je remplace | ch
+-- aide
+Le facteur passe. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « le facteur » par « il ». | Il passe. | Elle passe. | Ils passent.
+La voisine arrose. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « la voisine » par « elle ». | Elle arrose. | Il arrose. | Elles arrosent.
+Les garçons courent. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « les garçons » par « ils ». | Ils courent. | Elles courent. | Il court.
+Les fleurs poussent. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « les fleurs » par « elles ». | Elles poussent. | Ils poussent. | Elle pousse.
+Mon oncle chante. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « mon oncle » par « il ». | Il chante. | Elle chante. | Ils chantent.
+Ma tante cuisine. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « ma tante » par « elle ». | Elle cuisine. | Il cuisine. | Elles cuisinent.
+-- seul
+Le train arrive. | ask=Je remplace le groupe sujet par un pronom : | Il arrive. | Elle arrive. | Ils arrivent.
+La pluie tombe. | ask=Je remplace le groupe sujet par un pronom : | Elle tombe. | Il tombe. | Elles tombent.
+Les oiseaux chantent. | ask=Je remplace le groupe sujet par un pronom : | Ils chantent. | Elles chantent. | Il chante.
+Les poules picorent. | ask=Je remplace le groupe sujet par un pronom : | Elles picorent. | Ils picorent. | Elle picore.
+Le bébé pleure. | ask=Je remplace le groupe sujet par un pronom : | Il pleure. | Elle pleure. | Ils pleurent.
+La maîtresse écrit. | ask=Je remplace le groupe sujet par un pronom : | Elle écrit. | Il écrit. | Elles écrivent.
+Mes cousins arrivent. | ask=Je remplace le groupe sujet par un pronom : | Ils arrivent. | Elles arrivent. | Il arrive.
+Mes sœurs dansent. | ask=Je remplace le groupe sujet par un pronom : | Elles dansent. | Ils dansent. | Elle danse.
+Le soleil brille. | ask=Je remplace le groupe sujet par un pronom : | Il brille. | Elle brille. | Ils brillent.
+La lune se lève. | ask=Je remplace le groupe sujet par un pronom : | Elle se lève. | Il se lève. | Elles se lèvent.
+Les chevaux galopent. | ask=Je remplace le groupe sujet par un pronom : | Ils galopent. | Elles galopent. | Il galope.
+Les vagues roulent. | ask=Je remplace le groupe sujet par un pronom : | Elles roulent. | Ils roulent. | Elle roule.
+Papa travaille. | ask=Je remplace le groupe sujet par un pronom : | Il travaille. | Elle travaille. | Ils travaillent.
+Maman téléphone. | ask=Je remplace le groupe sujet par un pronom : | Elle téléphone. | Il téléphone. | Elles téléphonent.
+Les élèves écoutent. | ask=Je remplace le groupe sujet par un pronom : | Ils écoutent. | Elles écoutent. | Il écoute.
+Les feuilles tombent. | ask=Je remplace le groupe sujet par un pronom : | Elles tombent. | Ils tombent. | Elle tombe.
+Le lion rugit. | ask=Je remplace le groupe sujet par un pronom : | Il rugit. | Elle rugit. | Ils rugissent.
+La cloche sonne. | ask=Je remplace le groupe sujet par un pronom : | Elle sonne. | Il sonne. | Elles sonnent.
+Les camions roulent. | ask=Je remplace le groupe sujet par un pronom : | Ils roulent. | Elles roulent. | Il roule.
+Les abeilles volent. | ask=Je remplace le groupe sujet par un pronom : | Elles volent. | Ils volent. | Elle vole.
+-- corrige
+Le cuisinier goûte. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « le cuisinier » par « il ». | Il goûte. | Elle goûte. | Ils goûtent.
+La vache meugle. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « la vache » par « elle ». | Elle meugle. | Il meugle. | Elles meuglent.
+Tom et Hugo nagent. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « Tom et Hugo » par « ils ». | Ils nagent. | Elles nagent. | Il nage.
+Léa et Zoé rient. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « Léa et Zoé » par « elles ». | Elles rient. | Ils rient. | Elle rit.
+Le loup hurle. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « le loup » par « il ». | Il hurle. | Elle hurle. | Ils hurlent.
+Les pompiers sortent. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « les pompiers » par « ils ». | Ils sortent. | Elles sortent. | Il sort.
+== La virgule | ch | ask=Pourquoi y a-t-il une virgule ? | hint=En début de phrase, le complément circonstanciel est suivi d’une virgule.
+-- aide
+Ce soir, nous irons au cinéma. | Elle sépare le complément « Ce soir », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Sur la plage, les enfants courent. | Elle sépare le complément « Sur la plage », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Pendant la nuit, il a neigé. | Elle sépare le complément « Pendant la nuit », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Au marché, maman achète des fruits. | Elle sépare le complément « Au marché », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Chaque dimanche, papi fait des crêpes. | Elle sépare le complément « Chaque dimanche », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Dans la classe, les élèves lisent. | Elle sépare le complément « Dans la classe », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+-- seul
+L’été dernier, nous sommes allés à la mer. | Elle sépare le complément « L’été dernier », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Après l’école, Hugo fait ses devoirs. | Elle sépare le complément « Après l’école », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Sous le pont, un canard nage. | Elle sépare le complément « Sous le pont », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+En automne, les feuilles tombent. | Elle sépare le complément « En automne », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Avec ses amis, Nina joue aux cartes. | Elle sépare le complément « Avec ses amis », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Tout à coup, le tonnerre gronde. | Elle sépare le complément « Tout à coup », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Dans le grenier, papa a trouvé une malle. | Elle sépare le complément « Dans le grenier », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Au printemps, les arbres fleurissent. | Elle sépare le complément « Au printemps », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Avant le repas, je me lave les mains. | Elle sépare le complément « Avant le repas », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Le samedi, ma sœur fait de la danse. | Elle sépare le complément « Le samedi », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Dans la forêt, nous ramassons des châtaignes. | Dans la forêt nous, ramassons des châtaignes. | Dans, la forêt nous ramassons des châtaignes.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | En hiver, les ours dorment. | En hiver les ours, dorment. | En, hiver les ours dorment.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Demain, Samir partira en voyage. | Demain Samir, partira en voyage. | Demain Samir partira, en voyage.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Au zoo, les lions rugissent. | Au zoo les lions, rugissent. | Au, zoo les lions rugissent.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Chaque jour, le facteur passe. | Chaque jour le facteur, passe. | Chaque, jour le facteur passe.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Pendant le film, Hugo a mangé du pop-corn. | Pendant le film Hugo, a mangé du pop-corn. | Pendant le film Hugo a mangé, du pop-corn.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Sur la table, il y a un vase. | Sur la table il y a, un vase. | Sur, la table il y a un vase.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | À midi, nous mangeons à la cantine. | À midi nous, mangeons à la cantine. | À midi nous mangeons, à la cantine.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Depuis lundi, il pleut. | Depuis lundi il, pleut. | Depuis, lundi il pleut.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Le soir, maman lit une histoire. | Le soir maman, lit une histoire. | Le soir maman lit, une histoire.
+-- corrige
+Cet hiver, nous irons à la montagne. | Elle sépare le complément « Cet hiver », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Au bord du lac, papa pêche. | Elle sépare le complément « Au bord du lac », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Hier soir, j’ai vu une étoile filante. | Elle sépare le complément « Hier soir », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Au cirque, le clown fait rire. | Au cirque le clown, fait rire. | Au, cirque le clown fait rire.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément placé au début. | Ce midi, nous mangeons des frites. | Ce midi nous, mangeons des frites. | Ce midi nous mangeons, des frites.
+Tous les jours, Nina promène son chien. | Elle sépare le complément « Tous les jours », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.

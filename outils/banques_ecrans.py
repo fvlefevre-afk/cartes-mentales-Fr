@@ -157,7 +157,7 @@ def main():
     for f in sorted((ICI / 'banques-ecrans').glob('*.txt')):
         id_ = f.stem; B = lire(f); tout[id_] = B
         for titre, E in B.items():
-            if not any(c in html for c in cles(titre)): sys.exit(f'{f.name} : écran introuvable dans index.html : « {titre} »')
+            if not any(c in html for t in {titre, titre.replace('nom', 'noyau')} for c in cles(t)): sys.exit(f'{f.name} : écran introuvable dans index.html : « {titre} »')
             vus = {}
             for part, L in E.items():
                 if len(L) != NB[part]: print(f'⚠ {id_} « {titre} » {part} : {len(L)} phrases (prévu {NB[part]})'); alertes += 1

@@ -91,7 +91,7 @@ une ban___e | qu | c | k
 une bri___e | qu | c | k
 le plasti___e | qu | c | k
 une bouti___e | qu | c | k
-une biblioth___e | qu | c | k
+une bibliothè___e | qu | c | k
 une fla___e | qu | c | k
 une éti___ette | qu | c | k
 un li___ide | qu | c | k

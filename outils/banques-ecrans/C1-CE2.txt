@@ -2,36 +2,36 @@
 -- aide
 vous parlez | -ez | parl- | vous
 ils marchent | -ent | march- | ils
-nous grandissons | -issons | grand- | nous
+nous grimpons | -ons | grimp- | nous
 tu ranges | -es | rang- | tu
 je travaille | -e | travaill- | je
-elles choisissent | -issent | chois- | elles
+elles sifflent | -ent | siffl- | elles
 -- seul
 nous dessinons | -ons | dessin- | nous
 tu remplis | -is | rempl- | tu
 mes amis arrivent | -ent | arriv- | mes amis
-vous obéissez | -issez | obé- | vous
+vous comptez | -ez | compt- | vous
 il nage | -e | nag- | il
 tu cherches | -es | cherch- | tu
 nous écoutons | ask=Quel est le radical ? | écout- | -ons | nous
-vous rougissez | ask=Quel est le radical ? | roug- | -issez | vous
+vous toussez | ask=Quel est le radical ? | touss- | -ez | vous
 elles sautent | ask=Quel est le radical ? | saut- | -ent | elles
 je bâtis | ask=Quel est le radical ? | bât- | -is | je
 nous plantons | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | planter | plantons | plant
-ils réfléchissent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | réfléchir | réfléchissent | réfléch
+ils bougent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | bouger | bougent | boug
 tu cuisines | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | cuisiner | cuisines | cuisin
-vous applaudissez | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | applaudir | applaudissez | applaud
+vous collez | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | coller | collez | coll
 le chien grogne | -e | grogn- | le chien
-nous réussissons | -issons | réuss- | nous
+nous rêvons | -ons | rêv- | nous
 mes sœurs dansent | -ent | dans- | mes sœurs
 tu bavardes | -es | bavard- | tu
-vous nourrissez | -issez | nourr- | vous
+vous tirez | -ez | tir- | vous
 elle rêve | -e | rêv- | elle
 -- corrige
 vous montez | -ez | mont- | vous
-ils guérissent | -issent | guér- | ils
+ils sonnent | -ent | sonn- | ils
 nous jouons | ask=Quel est le radical ? | jou- | -ons | nous
-elles ralentissent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | ralentir | ralentissent | ralent
+elles brillent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | briller | brillent | brill
 tu gonfles | -es | gonfl- | tu
 je salis | -is | sal- | je
 == La terminaison change avec le sujet | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
