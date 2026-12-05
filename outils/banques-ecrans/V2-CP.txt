@@ -37,7 +37,7 @@
 
 == Plusieurs sens | ch | hint=J’écoute toute la phrase : les mots autour m’aident.
 -- aide
-— | ask=La souris mange du fromage. — Je clique avec la souris de l’ordinateur. — Que veut dire « souris » dans la 2e phrase ? | hint=Dans la 2e phrase : « Je clique avec la souris de l’ordinateur. » | l’objet qui sert à cliquer | un petit animal | un fromage
+— | ask=La souris mange du fromage. — La souris de l’ordinateur est sur la table. — Que veut dire « souris » dans la 2e phrase ? | hint=Dans la 2e phrase : « La souris de l’ordinateur est sur la table. » | un objet de l’ordinateur | un petit animal | un fromage
 — | ask=Je mange une glace à la fraise. — Je me regarde dans la glace. — Que veut dire « glace » dans la 2e phrase ? | hint=Dans la 2e phrase : « Je me regarde dans la glace. » | un miroir | un dessert froid | de la neige
 — | ask=Le lit est dans la chambre. — Papa lit le journal. — Que veut dire « lit » dans la 2e phrase ? | hint=Dans la 2e phrase : « Papa lit le journal. » | il regarde les mots du journal | un meuble pour dormir | il se couche
 — | ask=Le livre est sur la table. — Le marchand vend une livre de cerises. — Que veut dire « livre » dans la 2e phrase ? | hint=Dans la 2e phrase : « Le marchand vend une livre de cerises. » | un poids | un objet pour lire | un cahier
