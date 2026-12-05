@@ -1,0 +1,147 @@
+== m devant b, p | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant b ou p, j’écris m ; sinon, j’écris n.
+-- aide
+une o___bre | hint=Après, il y a un b : j’écris m. | m | n
+co___plet | hint=Après, il y a un p : j’écris m. | m | n
+un tro___bone | hint=Après, il y a un b : j’écris m. | m | n
+e___porter | hint=Après, il y a un p : j’écris m. | m | n
+un cha___pignon | hint=Après, il y a un p : j’écris m. | m | n
+une a___bulance | hint=Après, il y a un b : j’écris m. | m | n
+-- seul
+tre___bler | m | n
+se___bler | m | n
+une po___pe | m | n
+co___pter | m | n
+un tra___poline | m | n
+e___brasser | m | n
+i___patient | m | n
+déce___bre | m | n
+un cha___pion | m | n
+i___primer | m | n
+co___bien | m | n
+un la___padaire | m | n
+le ja___bon | m | n
+le ca___ping | m | n
+un plo___bier | m | n
+une tro___pette | m | n
+une colo___be | m | n
+le te___ps | m | n
+e___baller | m | n
+un va___pire | m | n
+-- corrige
+une ampoule | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+simple | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+important | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+un combat | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+une rampe | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+il tombe | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+
+== n ailleurs | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant b ou p, j’écris m ; sinon, j’écris n.
+-- aide
+le li___ge | hint=Après, il y a un g : j’écris n. | n | m
+te___dre | hint=Après, il y a un d : j’écris n. | n | m
+le lu___di | hint=Après, il y a un d : j’écris n. | n | m
+un lapi___ | hint=Rien après : j’écris n. | n | m
+la mo___tagne | hint=Après, il y a un t : j’écris n. | n | m
+une bra___che | hint=Après, il y a un c : j’écris n. | n | m
+-- seul
+pe___ser | n | m
+une ta___te | n | m
+co___tent | n | m
+une fo___taine | n | m
+un co___te | n | m
+une mo___tre | n | m
+le mati___ | n | m
+le mouto___ | n | m
+un serpe___t | n | m
+un si___ge | n | m
+le jardi___ | n | m
+le pri___temps | n | m
+bo___jour | n | m
+vi___gt | n | m
+une cha___son | n | m
+la via___de | n | m
+i___viter | n | m
+le me___ton | n | m
+une pe___dule | n | m
+un ca___ard | n | m
+-- corrige
+une orange | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+le pantalon | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+la langue | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+un insecte | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un s : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+un banc | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un c : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+vendre | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un d : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+
+== Je prouve | ch | hint=Je regarde la lettre qui suit.
+-- aide
+un conte | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un t : ni b ni p. | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+le matin | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Rien après le n : ni b ni p. | Rien après le n : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+le linge | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un g : ni b ni p. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+embrasser | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Après le m, il y a un b. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+penser | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un s : ni b ni p. | Après le n, il y a un s : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+trembler | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Après le m, il y a un b. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+-- seul
+tendre | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un d : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+content | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+un champignon | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+une branche | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un c : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+un trampoline | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+la montagne | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+impatient | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+emporter | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+une ambulance | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+le lundi | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un d : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+un lapin | fill= | ask=Pourquoi j’écris n dans ce mot ? | Rien après le n : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+une fontaine | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+sembler | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+un trombone | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+compter | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+une tante | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+une pompe | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+complet | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+une montre | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+une ombre | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+-- corrige
+imprimer | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+décembre | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+le mouton | fill= | ask=Pourquoi j’écris n dans ce mot ? | Rien après le n : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+un champion | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+un serpent | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+un singe | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+
+== Je m’entraîne encore | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant b ou p, j’écris m ; sinon, j’écris n.
+-- aide
+un élépha___t | hint=Après, il y a un t : j’écris n. | n | m
+da___ser | hint=Après, il y a un s : j’écris n. | n | m
+e___prunter | hint=Après, il y a un p : j’écris m. | m | n
+une co___pote | hint=Après, il y a un p : j’écris m. | m | n
+un gla___d | hint=Après, il y a un d : j’écris n. | n | m
+so___bre | hint=Après, il y a un b : j’écris m. | m | n
+-- seul
+ga___bader | m | n
+la ca___pagne | m | n
+ense___ble | m | n
+un ga___t | n | m
+un po___t | n | m
+une te___pête | m | n
+une ja___be | m | n
+une co___ptine | m | n
+le pai___ | n | m
+la ma___che | n | m
+un ti___bre | m | n
+une ce___taine | n | m
+un po___pon | m | n
+pre___dre | n | m
+cha___ter | n | m
+un te___ple | m | n
+une ave___ture | n | m
+un trai___ | n | m
+i___possible | m | n
+lo___gue | n | m
+-- corrige
+une framboise | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+un ange | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+ranger | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+septembre | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+empêcher | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+manger | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.

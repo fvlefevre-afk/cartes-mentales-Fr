@@ -19,7 +19,9 @@ fin_annee = datetime.datetime(auj.year + (1 if auj.month >= 7 else 0), 6, 30, 12
 IMAGES_OK = "[...document.querySelectorAll('.sheet img')].every(i=>i.complete&&i.naturalWidth>0)"
 
 with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1300, 'height': 900}, reduced_motion='reduce')   # pas d'animation : sinon Playwright juge les boutons « instables »
+    try: b = p.chromium.launch()
+    except Exception: b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium')   # navigateur préinstallé d'une autre version de Playwright
+    pg = b.new_page(viewport={'width': 1300, 'height': 900}, reduced_motion='reduce')   # pas d'animation : sinon Playwright juge les boutons « instables »
     pg.clock.set_system_time(fin_annee)
     if os.environ.get('CLASSES_TEST'):   # classes montrées pour le test (CP et CE1 sont cachées d'origine : CLASSES_TEST=CP,CE1,CE2,CM1,CM2)
         import json as _j; pg.add_init_script("localStorage.setItem('francais-classes-locales', JSON.stringify(%s))" % _j.dumps(os.environ['CLASSES_TEST'].split(',')))

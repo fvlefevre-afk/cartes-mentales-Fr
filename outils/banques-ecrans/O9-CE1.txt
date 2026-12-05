@@ -1,0 +1,147 @@
+== g ou gu ? | ch | ask=Complète : g ou gu ? | fill=hl | hint=Devant e, i, pour [g], j’écris gu.
+-- aide
+le ___oûter | hint=J’entends [g] : j’écris g, sans u. | g | gu
+le ___azon | hint=J’entends [g] : j’écris g, sans u. | g | gu
+un ___amin | hint=J’entends [g] : j’écris g, sans u. | g | gu
+dé___iser | hint=Après, il y a un i : sans u, on lirait [j]. | gu | g
+une merin___e | hint=Après, il y a un e : sans u, on lirait [j]. | gu | g
+une bla___e | hint=Après, il y a un e : sans u, on lirait [j]. | gu | g
+-- seul
+un ___épard | gu | g
+un ___alop | g | gu
+le ___idon | gu | g
+une ___enon | gu | g
+un ___obelet | g | gu
+un ___ide | gu | g
+un wa___on | g | gu
+un ma___asin | g | gu
+une ___outte | g | gu
+un ___orille | g | gu
+la fati___e | gu | g
+une ba___ette | gu | g
+un ___ichet | gu | g
+une ___orgée | g | gu
+une fi___e | gu | g
+une di___e | gu | g
+une ___itare | gu | g
+un ___oéland | g | gu
+une man___e | gu | g
+un dra___on | g | gu
+-- corrige
+une vague | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un e : sans u, on lirait [j]. | Après, il y a un a. | On écrit toujours gu.
+la langue | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un e : sans u, on lirait [j]. | Après, il y a un a. | On écrit toujours gu.
+guérir | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un é : sans u, on lirait [j]. | Après, il y a un a. | On écrit toujours gu.
+une galette | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+un garage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+une cigale | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+
+== g ou ge ? | ch | ask=Complète : g ou ge ? | fill=hl | hint=Devant a, o, pour [j], j’écris ge.
+-- aide
+un ___ant | hint=J’entends [g] : j’écris g, sans e. | g | ge
+il nei___ait | hint=Après, il y a un a : sans e, on lirait [g]. | ge | g
+nous déména___ons | hint=Après, il y a un o : sans e, on lirait [g]. | ge | g
+nous man___ons | hint=Après, il y a un o : sans e, on lirait [g]. | ge | g
+nous bou___ons | hint=Après, il y a un o : sans e, on lirait [g]. | ge | g
+un ___âteau | hint=J’entends [g] : j’écris g, sans e. | g | ge
+-- seul
+nous plon___ons | ge | g
+il man___ait | ge | g
+une ___aufre | g | ge
+nous ron___ons | ge | g
+une ___rotte | g | ge
+une oran___ade | ge | g
+elle parta___ait | ge | g
+nous voya___ons | ge | g
+une fi___ure | g | ge
+nous parta___ons | ge | g
+il chan___ait | ge | g
+nous na___ons | ge | g
+il plon___ait | ge | g
+un plon___on | ge | g
+une ___ourde | g | ge
+elle bou___ait | ge | g
+coura___ux | ge | g
+un bour___on | ge | g
+un lé___ume | g | ge
+un kan___ourou | g | ge
+-- corrige
+une nageoire | fill= | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un o : sans e, on lirait [g]. | Après, il y a un i. | On écrit toujours ge.
+nous rangeons | fill= | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un o : sans e, on lirait [g]. | Après, il y a un i. | On écrit toujours ge.
+nous arrangeons | fill= | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un o : sans e, on lirait [g]. | Après, il y a un i. | On écrit toujours ge.
+rigoler | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un o : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+un garçon | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+une bagarre | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+
+== [g] ou [j] ? | ch | hint=Je regarde la lettre qui suit le g.
+-- aide
+une image | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+le collège | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+un voyage | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+le linge | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+gentil | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+le fromage | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+-- seul
+le gymnase | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+le gel | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un village | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+bouger | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+une bougie | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un singe | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un génie | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un escargot | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gardien | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+regarder | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+la gauche | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+la gorge | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+le goût | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un galop | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+le gazon | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gorille | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un magasin | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un goéland | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gamin | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gobelet | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+-- corrige
+ranger | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un gendarme | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+une page | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un garage | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une cigale | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gâteau | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+
+== Je m’entraîne encore | ch | ask=Complète avec g, gu ou ge. | fill=hl | hint=Je regarde la lettre qui suit.
+-- aide
+une ___irlande | hint=Après, il y a un i : sans u, on lirait [j]. | gu | g
+la nei___e | hint=J’entends [j] : j’écris g, sans u. | g | gu
+un ___enou | hint=J’entends [j] : j’écris g, sans u. | g | gu
+elle na___ait | hint=Après, il y a un a : sans e, on lirait [g]. | ge | g
+un nua___e | hint=J’entends [j] : j’écris g, sans u. | g | gu
+un visa___e | hint=J’entends [j] : j’écris g, sans u. | g | gu
+-- seul
+il ran___ait | ge | g
+un éta___e | g | gu
+un piè___e | g | gu
+un ___ilet | g | gu
+ils voya___aient | ge | g
+une ca___e | g | gu
+le dan___er | g | gu
+la ___erre | gu | g
+lon___e | gu | g
+sa___e | g | gu
+une ___êpe | gu | g
+un ma___icien | g | gu
+man___er | g | gu
+na___er | g | gu
+nous chan___ons | ge | g
+une auber___ine | g | gu
+un mu___et | gu | g
+une man___oire | ge | g
+la ___elée | g | gu
+une pla___e | g | gu
+-- corrige
+une cage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un e : g fait [j]. | Après, il y a un a. | Le g fait toujours [j].
+un gilet | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un i : g fait [j]. | Après, il y a un a. | Le g fait toujours [j].
+un géant | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un é : g fait [j]. | Après, il y a un a. | Le g fait toujours [j].
+un bourgeon | fill= | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un o : sans e, on lirait [g]. | Après, il y a un i. | On écrit toujours ge.
+elle partageait | fill= | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un a : sans e, on lirait [g]. | Après, il y a un i. | On écrit toujours ge.
+il mangeait | fill= | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un a : sans e, on lirait [g]. | Après, il y a un i. | On écrit toujours ge.

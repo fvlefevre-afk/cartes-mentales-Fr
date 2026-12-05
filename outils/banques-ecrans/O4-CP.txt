@@ -1,0 +1,147 @@
+== g + a, o, u | ch | hint=Devant a, o, u, le g fait [g] ; devant e, i, il fait [j].
+-- aide
+rigoler | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un o : il fait [g]. | [g] : gue | [j] : je
+le gazon | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un a : il fait [g]. | [g] : gue | [j] : je
+la gauche | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un a : il fait [g]. | [g] : gue | [j] : je
+un gamin | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un a : il fait [g]. | [g] : gue | [j] : je
+un gorille | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un o : il fait [g]. | [g] : gue | [j] : je
+une cigale | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un a : il fait [g]. | [g] : gue | [j] : je
+-- seul
+un dragon | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+le goût | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une grotte | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gant | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gobelet | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une figure | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un galop | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un garage | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une gorgée | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un légume | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une gourde | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un magasin | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+bouger | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un nuage | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+une image | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+gentil | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+une aubergine | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un gilet | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un singe | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+le gel | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+-- corrige
+une goutte | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gâteau | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+la gorge | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+regarder | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une bougie | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un étage | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+
+== g + e, i | ch | hint=Devant a, o, u, le g fait [g] ; devant e, i, il fait [j].
+-- aide
+un village | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+ranger | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+le linge | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+un géant | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un é : il fait [j]. | [j] : je | [g] : gue
+un voyage | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+un gendarme | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait [j]. | [j] : je | [g] : gue
+-- seul
+une orange | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un genou | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un visage | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un piège | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+une girouette | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+le potage | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un magicien | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+nager | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+la gelée | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+sage | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+une plage | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+la neige | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un goéland | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un garçon | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une gaufre | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une galette | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+une bagarre | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un gardien | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un wagon | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un kangourou | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+-- corrige
+le fromage | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+un génie | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+manger | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+le gymnase | fill= | ask=Dans ce mot, le g se lit… | [j] : je | [g] : gue
+le goûter | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+un escargot | fill= | ask=Dans ce mot, le g se lit… | [g] : gue | [j] : je
+
+== gu | ch | ask=Complète : g ou gu ? | fill=hl | hint=Devant e, i, pour [g], j’écris gu.
+-- aide
+la fati___e | hint=Après, il y a un e : sans u, on lirait [j]. | gu | g
+une ba___ette | hint=Après, il y a un e : sans u, on lirait [j]. | gu | g
+le ___idon | hint=Après, il y a un i : sans u, on lirait [j]. | gu | g
+une man___e | hint=Après, il y a un e : sans u, on lirait [j]. | gu | g
+un ___épard | hint=Après, il y a un é : sans u, on lirait [j]. | gu | g
+une merin___e | hint=Après, il y a un e : sans u, on lirait [j]. | gu | g
+-- seul
+une di___e | gu | g
+une bla___e | gu | g
+une va___e | gu | g
+un mu___et | gu | g
+un ___ichet | gu | g
+dé___iser | gu | g
+___érir | gu | g
+une fi___e | gu | g
+la ___erre | gu | g
+lon___e | gu | g
+ri___oler | g | gu
+le ___azon | g | gu
+la ___auche | g | gu
+un ___amin | g | gu
+un ___orille | g | gu
+une ci___ale | g | gu
+un dra___on | g | gu
+le ___oût | g | gu
+une ___rotte | g | gu
+un ___ant | g | gu
+-- corrige
+une guêpe | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un ê : sans u, on lirait [j]. | Après, il y a un a. | On écrit toujours gu.
+une guitare | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un i : sans u, on lirait [j]. | Après, il y a un a. | On écrit toujours gu.
+un guide | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un i : sans u, on lirait [j]. | Après, il y a un a. | On écrit toujours gu.
+un gobelet | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un o : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+une figure | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un u : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+un galop | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+
+== Je m’entraîne encore | ch | ask=Complète : g ou gu ? | fill=hl | hint=Devant e, i, pour [g], j’écris gu.
+-- aide
+___entil | hint=J’entends [j] : j’écris g, sans u. | g | gu
+un ___endarme | hint=J’entends [j] : j’écris g, sans u. | g | gu
+un ma___icien | hint=J’entends [j] : j’écris g, sans u. | g | gu
+ran___er | hint=J’entends [j] : j’écris g, sans u. | g | gu
+un éta___e | hint=J’entends [j] : j’écris g, sans u. | g | gu
+bou___er | hint=J’entends [j] : j’écris g, sans u. | g | gu
+-- seul
+une auber___ine | g | gu
+un piè___e | g | gu
+un ___enou | g | gu
+un visa___e | g | gu
+le pota___e | g | gu
+un voya___e | g | gu
+une ___enon | gu | g
+un sin___e | g | gu
+la lan___e | gu | g
+un ___éant | g | gu
+un villa___e | g | gu
+une ima___e | g | gu
+une ___irlande | gu | g
+le ___el | g | gu
+une oran___e | g | gu
+un ___ilet | g | gu
+un nua___e | g | gu
+une bou___ie | g | gu
+le lin___e | g | gu
+une ___irouette | g | gu
+-- corrige
+une plage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un e : g fait [j]. | Après, il y a un a. | Le g fait toujours [j].
+la neige | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un e : g fait [j]. | Après, il y a un a. | Le g fait toujours [j].
+le fromage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un e : g fait [j]. | Après, il y a un a. | Le g fait toujours [j].
+un garage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+une gorgée | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un o : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.
+un légume | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un u : g fait déjà [g]. | Après, il y a un e. | On n’écrit jamais gu.

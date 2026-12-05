@@ -1,0 +1,147 @@
+== s ou ss ? | ch | ask=Complète : s ou ss ? | fill=hl | hint=Entre deux voyelles : s fait [z], ss fait [s].
+-- aide
+une voi___ine | hint=Entre deux voyelles, un seul s fait [z]. | s | ss
+une blou___e | hint=Entre deux voyelles, un seul s fait [z]. | s | ss
+une ca___ette | hint=Pour [s] entre deux voyelles, j’écris ss. | ss | s
+un pré___ent | hint=Entre deux voyelles, un seul s fait [z]. | s | ss
+une cou___ine | hint=Entre deux voyelles, un seul s fait [z]. | s | ss
+un ba___in | hint=Pour [s] entre deux voyelles, j’écris ss. | ss | s
+-- seul
+la vite___e | ss | s
+pa___er | ss | s
+une ca___e | s | ss
+une bro___e | ss | s
+un pa___age | ss | s
+un va___e | s | ss
+la pare___e | ss | s
+pou___er | ss | s
+le dé___ert | s | ss
+la maître___e | ss | s
+une ro___e | s | ss
+une chemi___e | s | ss
+une mai___on | s | ss
+une boi___on | ss | s
+une bo___e | ss | s
+un ca___is | ss | s
+pre___é | ss | s
+une ceri___e | s | ss
+un mu___ée | s | ss
+une mé___ange | s | ss
+-- corrige
+un trésor | fill= | ask=Pourquoi j’écris s dans ce mot ? | J’entends [z] entre deux voyelles : un seul s. | J’entends [s] entre deux voyelles. | On écrit toujours un seul s.
+une caisse | fill= | ask=Pourquoi j’écris ss dans ce mot ? | J’entends [s] entre deux voyelles : avec un seul s, on lirait [z]. | J’entends [z] entre deux voyelles. | On écrit toujours deux s.
+une phrase | fill= | ask=Pourquoi j’écris s dans ce mot ? | J’entends [z] entre deux voyelles : un seul s. | J’entends [s] entre deux voyelles. | On écrit toujours un seul s.
+casser | fill= | ask=Pourquoi j’écris ss dans ce mot ? | J’entends [s] entre deux voyelles : avec un seul s, on lirait [z]. | J’entends [z] entre deux voyelles. | On écrit toujours deux s.
+un dessert | fill= | ask=Pourquoi j’écris ss dans ce mot ? | J’entends [s] entre deux voyelles : avec un seul s, on lirait [z]. | J’entends [z] entre deux voyelles. | On écrit toujours deux s.
+la cuisine | fill= | ask=Pourquoi j’écris s dans ce mot ? | J’entends [z] entre deux voyelles : un seul s. | J’entends [s] entre deux voyelles. | On écrit toujours un seul s.
+
+== c ou ç ? | ch | ask=Complète : c ou ç ? | fill=hl | hint=Devant a, o, u, pour [s], j’écris ç.
+-- aide
+un ma___on | hint=Après, il y a un o : sans cédille, on lirait [k]. | ç | c
+la poli___e | hint=Après, il y a un e : le c fait déjà [s]. | c | ç
+re___u | hint=Après, il y a un u : sans cédille, on lirait [k]. | ç | c
+nous effa___ons | hint=Après, il y a un o : sans cédille, on lirait [k]. | ç | c
+un ___il | hint=Après, il y a un i : le c fait déjà [s]. | c | ç
+une ___itrouille | hint=Après, il y a un i : le c fait déjà [s]. | c | ç
+-- seul
+un lima___on | ç | c
+le ___erveau | c | ç
+elle commen___ait | ç | c
+un cale___on | ç | c
+fran___ais | ç | c
+une ___ible | c | ç
+nous commen___ons | ç | c
+la pla___e | c | ç
+une le___on | ç | c
+un gla___on | ç | c
+une niè___e | c | ç
+un hame___on | ç | c
+il lan___ait | ç | c
+une balan___oire | ç | c
+la sau___e | c | ç
+___a va | ç | c
+un ___erf | c | ç
+nous lan___ons | ç | c
+il avan___ait | ç | c
+une ___einture | c | ç
+-- corrige
+nous avançons | fill= | ask=Pourquoi j’écris ç dans ce mot ? | Après, il y a un o : sans cédille, on lirait [k]. | Après, il y a un e. | On met toujours une cédille sous le c.
+le pouce | fill= | ask=Pourquoi le c n’a-t-il pas de cédille ici ? | Après, il y a un e : le c fait déjà [s]. | Après, il y a un o. | Le c n’a jamais de cédille.
+déçu | fill= | ask=Pourquoi j’écris ç dans ce mot ? | Après, il y a un u : sans cédille, on lirait [k]. | Après, il y a un e. | On met toujours une cédille sous le c.
+un cercle | fill= | ask=Pourquoi le c n’a-t-il pas de cédille ici ? | Après, il y a un e : le c fait déjà [s]. | Après, il y a un o. | Le c n’a jamais de cédille.
+une cerise | fill= | ask=Pourquoi le c n’a-t-il pas de cédille ici ? | Après, il y a un e : le c fait déjà [s]. | Après, il y a un o. | Le c n’a jamais de cédille.
+nous plaçons | fill= | ask=Pourquoi j’écris ç dans ce mot ? | Après, il y a un o : sans cédille, on lirait [k]. | Après, il y a un e. | On met toujours une cédille sous le c.
+
+== [s] ou [k] ? | ch | hint=Je regarde la lettre qui suit le c.
+-- aide
+un ancien | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un i : il fait [s]. | [s] : sss | [k] : k
+merci | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un i : il fait [s]. | [s] : sss | [k] : k
+douce | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un e : il fait [s]. | [s] : sss | [k] : k
+une glace | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un e : il fait [s]. | [s] : sss | [k] : k
+une cigogne | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un i : il fait [s]. | [s] : sss | [k] : k
+un exercice | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un i : il fait [s]. | [s] : sss | [k] : k
+-- seul
+une puce | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+un médecin | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+une bicyclette | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+ici | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+le centre | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+le cirque | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+cent | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+un cochon | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+le coton | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+un coq | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+un canard | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+un couteau | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+le café | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+une culotte | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+un cahier | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+un coude | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+la caisse | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+une corde | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+un copain | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+la compote | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+-- corrige
+une cigale | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+une face | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+facile | fill= | ask=Dans ce mot, le c se lit… | [s] : sss | [k] : k
+une école | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+un camion | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+la colle | fill= | ask=Dans ce mot, le c se lit… | [k] : k | [s] : sss
+
+== Je m’entraîne encore | ch | ask=Complète : s ou ss ? | fill=hl | hint=Entre deux voyelles : s fait [z], ss fait [s].
+-- aide
+des ci___eaux | hint=Entre deux voyelles, un seul s fait [z]. | s | ss
+une ardoi___e | hint=Entre deux voyelles, un seul s fait [z]. | s | ss
+une adre___e | hint=Pour [s] entre deux voyelles, j’écris ss. | ss | s
+un chau___on | hint=Pour [s] entre deux voyelles, j’écris ss. | ss | s
+lai___er | hint=Pour [s] entre deux voyelles, j’écris ss. | ss | s
+une pri___on | hint=Entre deux voyelles, un seul s fait [z]. | s | ss
+-- seul
+gli___er | ss | s
+une pau___e | s | ss
+un poi___on | ss | s
+pe___er | s | ss
+une ro___ée | s | ss
+la mou___e | ss | s
+le poi___on | s | ss
+un cou___in | ss | s
+une a___iette | ss | s
+un héri___on | ss | s
+un maga___in | s | ss
+un cou___in | s | ss
+un ra___oir | s | ss
+une prince___e | ss | s
+un de___in | ss | s
+une sai___on | s | ss
+une cho___e | s | ss
+une ma___e | ss | s
+une u___ine | s | ss
+une sauci___e | ss | s
+-- corrige
+une pelouse | fill= | ask=Pourquoi j’écris s dans ce mot ? | J’entends [z] entre deux voyelles : un seul s. | J’entends [s] entre deux voyelles. | On écrit toujours un seul s.
+un voisin | fill= | ask=Pourquoi j’écris s dans ce mot ? | J’entends [z] entre deux voyelles : un seul s. | J’entends [s] entre deux voyelles. | On écrit toujours un seul s.
+le dessous | fill= | ask=Pourquoi j’écris ss dans ce mot ? | J’entends [s] entre deux voyelles : avec un seul s, on lirait [z]. | J’entends [z] entre deux voyelles. | On écrit toujours deux s.
+tousser | fill= | ask=Pourquoi j’écris ss dans ce mot ? | J’entends [s] entre deux voyelles : avec un seul s, on lirait [z]. | J’entends [z] entre deux voyelles. | On écrit toujours deux s.
+un ruisseau | fill= | ask=Pourquoi j’écris ss dans ce mot ? | J’entends [s] entre deux voyelles : avec un seul s, on lirait [z]. | J’entends [z] entre deux voyelles. | On écrit toujours deux s.
+un raisin | fill= | ask=Pourquoi j’écris s dans ce mot ? | J’entends [z] entre deux voyelles : un seul s. | J’entends [s] entre deux voyelles. | On écrit toujours un seul s.
