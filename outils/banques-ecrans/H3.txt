@@ -1,0 +1,258 @@
+== ce, cet, cette | ch | ask=Complète avec le bon mot. | fill=circ | hint=ce : masculin ; cet : masculin devant une voyelle ou un h muet ; cette : féminin.
+-- aide
+___ gâteau est délicieux. | hint=« un gâteau » : masculin → ce. | Ce | Cet | Cette
+___ école est neuve. | hint=« une école » : féminin → cette. | Cette | Cet | Ce
+___ éléphant est énorme. | hint=« un éléphant » : masculin, et « é » au début → cet. | Cet | Ce | Cette
+___ robe te va bien. | hint=« une robe » : féminin → cette. | Cette | Ce | Cet
+___ hôtel a une piscine. | hint=« un hôtel » : le h ne se prononce pas → cet. | Cet | Ce | Cette
+___ cahier est à moi. | hint=« un cahier » : masculin → ce. | Ce | Cet | Cette
+-- seul
+___ chanson me plaît. | Cette | Ce | Cet
+J’aime ___ tableau. | ce | cet | cette
+___ avion part à midi. | Cet | Ce | Cette
+Regarde ___ étoile ! | cette | cet | ce
+___ homme est mon oncle. | Cet | Ce | Cette
+Je connais ___ garçon. | ce | cet | cette
+___ histoire fait peur. | Cette | Cet | Ce
+Prends ___ crayon. | ce | cet | cette
+___ ordinateur est lent. | Cet | Ce | Cette
+___ pomme est sucrée. | Cette | Ce | Cet
+Tu vois ___ insecte ? | cet | ce | cette
+___ film est drôle. | Ce | Cet | Cette
+___ année, je suis en CM1. | Cette | Cet | Ce
+___ hôpital est très grand. | Cet | Ce | Cette
+Ferme ___ porte. | cette | ce | cet
+___ escargot avance lentement. | Cet | Ce | Cette
+___ jardin est fleuri. | Ce | Cet | Cette
+Écoute ___ musique. | cette | ce | cet
+___ exercice est facile. | Cet | Ce | Cette
+___ bateau navigue vers l’île. | Ce | Cet | Cette
+-- corrige
+___ orange est juteuse. | Cette | Cet | Ce
+___ ballon est crevé. | Ce | Cet | Cette
+___ animal vit dans la forêt. | Cet | Ce | Cette
+Range ___ trousse. | cette | ce | cet
+___ hélicoptère vole bas. | Cet | Ce | Cette
+___ train est en retard. | Ce | Cet | Cette
+
+== ces : au pluriel | ch | ask=Complète avec le bon mot. | fill=circ | hint=Devant un nom au pluriel : ces.
+-- aide
+Range ___ jouets. | hint=Plusieurs jouets : ces. | ces | ce | cet
+___ pommes sont mûres. | hint=Plusieurs pommes : ces. | Ces | Cette | Ce
+J’aime ___ chansons. | hint=Plusieurs chansons : ces. | ces | cette | ce
+___ élèves sont sages. | hint=Plusieurs élèves : ces. | Ces | Cet | Cette
+Regarde ___ nuages. | hint=Plusieurs nuages : ces. | ces | ce | cet
+___ chaussures sont neuves. | hint=Plusieurs chaussures : ces. | Ces | Cette | Ce
+-- seul
+___ gâteaux sont délicieux. | Ces | Ce | Cet
+Je lave ___ assiettes. | ces | cette | cet
+___ chats dorment au soleil. | Ces | Ce | Cet
+Écoute ___ musiciens. | ces | ce | cet
+___ maisons sont anciennes. | Ces | Cette | Ce
+Prends ___ crayons. | ces | ce | cet
+___ montagnes sont hautes. | Ces | Cette | Ce
+Je connais ___ garçons. | ces | ce | cet
+___ étoiles brillent. | Ces | Cette | Cet
+Tu ranges ___ cahiers. | ces | ce | cet
+___ bonbons sont acides. | Ces | Ce | Cet
+J’ai lu ___ livres. | ces | ce | cet
+___ animaux vivent en Afrique. | Ces | Cet | Ce
+Mets ___ bottes. | ces | cette | ce
+___ voitures roulent vite. | Ces | Cette | Ce
+Regarde ___ papillons ! | ces | ce | cet
+___ filles chantent bien. | Ces | Cette | Ce
+Ferme ___ fenêtres. | ces | cette | ce
+___ exercices sont faciles. | Ces | Cet | Ce
+J’adore ___ vacances. | ces | cette | ce
+-- corrige
+___ lunettes sont cassées. | Ces | Cette | Ce
+Range ___ ballons. | ces | ce | cet
+___ insectes piquent. | Ces | Cet | Ce
+J’aime ___ couleurs. | ces | cette | ce
+___ crêpes sont bonnes. | Ces | Cette | Ce
+Lave ___ verres. | ces | ce | cet
+
+== Je change le nombre | ch | ask=Complète avec le bon mot. | fill=circ | hint=Je passe du singulier au pluriel (ou l’inverse) pour vérifier.
+-- aide
+___ chat dort. Ces chats dorment. | hint=Au pluriel « ces chats », au singulier « ce chat ». | Ce | Cet | Ces
+Cette robe est jolie. ___ robes sont jolies. | hint=Plusieurs robes : ces. | Ces | Cette | Ce
+___ enfant rit. Ces enfants rient. | hint=« un enfant » commence par une voyelle : cet. | Cet | Ce | Ces
+Ce livre est lourd. ___ livres sont lourds. | hint=Plusieurs livres : ces. | Ces | Ce | Cet
+___ pomme est rouge. Ces pommes sont rouges. | hint=« une pomme » : cette. | Cette | Ce | Ces
+Cet animal est rapide. ___ animaux sont rapides. | hint=Plusieurs animaux : ces. | Ces | Cet | Ce
+-- seul
+___ garçon court. Ces garçons courent. | Ce | Cet | Ces
+Cette fille lit. ___ filles lisent. | Ces | Cette | Ce
+___ élève écoute. Ces élèves écoutent. | Cet | Ce | Ces
+Ce cahier est neuf. ___ cahiers sont neufs. | Ces | Ce | Cet
+___ maison est grande. Ces maisons sont grandes. | Cette | Ce | Ces
+Cet arbre pousse. ___ arbres poussent. | Ces | Cet | Ce
+___ ballon roule. Ces ballons roulent. | Ce | Cet | Ces
+Cette étoile brille. ___ étoiles brillent. | Ces | Cette | Cet
+___ ours dort. Ces ours dorment. | Cet | Ce | Ces
+Ce gâteau est bon. ___ gâteaux sont bons. | Ces | Ce | Cet
+___ voiture démarre. Ces voitures démarrent. | Cette | Ce | Ces
+Cet homme travaille. ___ hommes travaillent. | Ces | Cet | Ce
+___ chien aboie. Ces chiens aboient. | Ce | Cet | Ces
+Cette chanson est triste. ___ chansons sont tristes. | Ces | Cette | Ce
+___ insecte vole. Ces insectes volent. | Cet | Ce | Ces
+Ces bateaux partent. ___ bateau part. | Ce | Ces | Cet
+___ porte grince. Ces portes grincent. | Cette | Ce | Ces
+Ces avions décollent. ___ avion décolle. | Cet | Ces | Ce
+___ crayon est cassé. Ces crayons sont cassés. | Ce | Cet | Ces
+Ces tables sont propres. ___ table est propre. | Cette | Ces | Ce
+-- corrige
+___ lapin mange. Ces lapins mangent. | Ce | Cet | Ces
+Cette tasse est pleine. ___ tasses sont pleines. | Ces | Cette | Ce
+___ exercice est long. Ces exercices sont longs. | Cet | Ce | Ces
+Ces trains arrivent. ___ train arrive. | Ce | Ces | Cet
+___ plante pousse. Ces plantes poussent. | Cette | Ce | Ces
+Ces élèves rient. ___ élève rit. | Cet | Ces | Ce
+
+== à : le petit mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=À est un petit mot qui ne change jamais.
+-- aide
+Nous partons ___ la mer. | hint=Pour dire où : « à la mer ». | à | ce | ces
+Le film commence ___ huit heures. | hint=Pour dire quand : « à huit heures ». | à | ce | ces
+J’écris une lettre ___ mon cousin. | hint=On écrit à quelqu’un. | à | ce | ces
+Mon oncle habite ___ Lyon. | hint=Pour dire où : « à Lyon ». | à | ce | ces
+Je pense ___ mes vacances. | hint=On pense à quelque chose. | à | ce | ces
+Il rentre ___ la maison. | hint=Pour dire où : « à la maison ». | à | ce | ces
+-- seul
+Nous dînons ___ sept heures. | à | ce | ces
+Elle parle ___ sa voisine. | à | ce | ces
+Mon père travaille ___ Marseille. | à | ce | ces
+Je rends le livre ___ la maîtresse. | à | ce | ces
+Les élèves vont ___ la bibliothèque. | à | ce | ces
+Il a mal ___ la tête. | à | ce | ces
+On se retrouve ___ la gare. | à | ce | ces
+Je téléphone ___ ma grand-mère. | à | ce | ces
+Le magasin ferme ___ dix-neuf heures. | à | ce | ces
+Nous jouons ___ la marelle. | à | ce | ces
+Elle ressemble ___ sa mère. | à | ce | ces
+Je dis bonjour ___ la boulangère. | à | ce | ces
+Ils partent ___ la montagne. | à | ce | ces
+Le cours de judo est ___ cinq heures. | à | ce | ces
+Tu as donné ta place ___ ton frère. | à | ce | ces
+Nous habitons ___ la campagne. | à | ce | ces
+J’apprends ___ nager. | à | ce | ces
+Il est arrivé ___ l’heure. | à | ce | ces
+Je montre mon dessin ___ papa. | à | ce | ces
+Elle rentre ___ pied. | à | ce | ces
+-- corrige
+Il part ___ Nice. | à | ce | ces
+Je prête ma gomme ___ Léo. | à | ce | ces
+Le car arrive ___ neuf heures. | à | ce | ces
+Nous allons ___ la plage. | à | ce | ces
+Elle pense ___ son chien. | à | ce | ces
+Ils jouent ___ chat perché. | à | ce | ces
+
+== à ne change jamais | ch | ask=Complète avec le bon mot. | fill=circ | hint=À ne change jamais.
+-- aide
+Mon frère écrit ___ son ami. | hint=Avec « il » : à. | à | ce | ces
+Mes frères écrivent ___ leur ami. | hint=Avec « ils », toujours à. | à | ce | ces
+Nous allons ___ cinéma. | hint=à + le = au : « au cinéma ». | au | à | ce
+Tu parles ___ ta sœur. | hint=Avec « tu », toujours à. | à | ce | ces
+Les filles sautent ___ la corde. | hint=Avec « elles », toujours à. | à | ce | ces
+Ils pensent ___ goûter. | hint=à + le = au : « au goûter ». | au | à | ce
+-- seul
+Je pense ___ toi. | à | ce | ces
+Nous pensons ___ toi. | à | ce | ces
+Elle offre un livre ___ sa sœur. | à | ce | ces
+Elles offrent des fleurs ___ leur mère. | à | ce | ces
+Vous parlez ___ la directrice. | à | ce | ces
+Tu vas ___ stade. | au | à | ce
+Le chat grimpe ___ l’arbre. | à | ce | ces
+Les chats grimpent ___ l’arbre. | à | ce | ces
+Mon père va ___ travail. | au | à | ce
+J’apprends ___ lire. | à | ce | ces
+Mes cousins apprennent ___ nager. | à | ce | ces
+Nous parlons ___ facteur. | au | à | ce
+Ma sœur répond ___ la question. | à | ce | ces
+Mes amis répondent ___ la lettre. | à | ce | ces
+Tu goûtes ___ dessert. | au | à | ce
+Le bébé sourit ___ sa maman. | à | ce | ces
+Les bébés sourient ___ leur maman. | à | ce | ces
+Il obéit ___ maître. | au | à | ce
+Vous jouez ___ foot. | au | à | ce
+Elles téléphonent ___ leur grand-mère. | à | ce | ces
+-- corrige
+Ils pensent ___ leurs vacances. | à | ce | ces
+Tu cours ___ parc. | au | à | ce
+Ma tante écrit ___ ma mère. | à | ce | ces
+Nous rendons visite ___ voisin. | au | à | ce
+Les élèves obéissent ___ la maîtresse. | à | ce | ces
+Tu parles ___ ton chien. | à | ce | ces
+
+== Je choisis le bon mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=ce, cet, cette : devant un nom ; ces : devant un nom au pluriel ; à : le petit mot qui ne change pas.
+-- aide
+___ soir, nous dînons à la maison. | hint=« un soir » : ce. | Ce | Ces | À
+Je donne ___ bonbons à ma sœur. | hint=Plusieurs bonbons : ces. | ces | ce | à
+Nous partons ___ la mer cet été. | hint=Le petit mot qui ne change pas : à. | à | ce | ces
+___ semaine, nous avons piscine. | hint=« une semaine » : cette. | Cette | Ces | À
+J’offre ___ dessin à papa. | hint=« un dessin » : ce. | ce | ces | à
+Elle parle ___ ses amies. | hint=Le petit mot qui ne change pas : à. | à | ces | ce
+-- seul
+___ chaussures sont à moi. | Ces | Ce | À
+Je prête ma gomme ___ Lucas. | à | ce | ces
+___ hiver, il a beaucoup neigé. | Cet | Ces | À
+Nous allons ___ Paris en train. | à | ce | ces
+Regarde ___ papillons ! | ces | ce | à
+___ gâteau est pour toi. | Ce | Ces | À
+Il pense ___ sa grand-mère. | à | ces | ce
+J’aime ___ chanson. | cette | ces | à
+___ arbres perdent leurs feuilles. | Ces | Cet | À
+Le cours finit ___ quatre heures. | à | ce | ces
+Range ___ cahier dans ton sac. | ce | ces | à
+___ week-end, nous allons chez mamie. | Ce | Ces | À
+Tu écris ___ ton correspondant. | à | ce | ces
+___ ordinateur est neuf. | Cet | Ce | À
+Je montre ___ photos à mon frère. | ces | ce | à
+Elle habite ___ la campagne. | à | ce | ces
+___ histoire est drôle. | Cette | Ces | À
+Les élèves rendent leurs cahiers ___ la maîtresse. | à | ces | ce
+J’ai acheté ___ pantalon. | ce | ces | à
+Nous rentrons ___ la maison. | à | ce | ces
+-- corrige
+___ glace est délicieuse. | Cette | Ces | À
+Je donne ___ cartes à mon ami. | ces | ce | à
+Nous dînons ___ huit heures. | à | ce | ces
+___ avion est immense. | Cet | Ces | À
+Tu parles ___ ton frère. | à | ce | ces
+___ fleurs sentent bon. | Ces | Cette | À
+
+== Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Je vérifie chaque mot.
+-- aide
+___ ours est énorme. | hint=« ours » commence par une voyelle : cet. | Cet | Ce
+___ île est déserte. | hint=« une île » : féminin → cette. | Cette | Cet
+___ hôpital est neuf. | hint=« hôpital » : le h ne se prononce pas → cet. | Cet | Ce
+Ces ___ sont mûrs. | hint=Après ces : un nom au pluriel. | fruits | fruit
+___ bientôt ! | hint=En début de phrase, À s’écrit avec son accent. | À | A
+___ armoire est lourde. | hint=« une armoire » : féminin → cette. | Cette | Cet
+-- seul
+___ oiseau siffle. | Cet | Ce
+___ idée est géniale. | Cette | Cet
+Ces ___ sont sales. | assiettes | assiette
+___ homme porte un chapeau. | Cet | Ce
+___ autruche court vite. | Cette | Cet
+___ tout à l’heure ! | À | A
+Ces ___ sont pointus. | crayons | crayon
+___ hôtel est complet. | Cet | Ce
+___ horloge sonne. | Cette | Cet
+___ éléphant barrit. | Cet | Ce
+Ces ___ miaulent. | chats | chat
+___ affiche est déchirée. | Cette | Cet
+___ lundi ! | À | A
+___ escalier est raide. | Cet | Ce
+___ abeille butine. | Cette | Cet
+Ces ___ roulent vite. | voitures | voiture
+___ habitant est gentil. | Cet | Ce
+___ odeur est agréable. | Cette | Cet
+___ insecte pique. | Cet | Ce
+Ces ___ sont fermées. | portes | porte
+-- corrige
+___ arbre est très vieux. | fill=t | Cet | Ce
+___ image est belle. | fill=t | Cette | Cet
+Ces ___ sont en retard. | fill=t | trains | train
+___ orage fait peur. | fill=t | Cet | Ce
+___ église est ancienne. | fill=t | Cette | Cet
+___ ogre est terrible. | fill=t | Cet | Ce
