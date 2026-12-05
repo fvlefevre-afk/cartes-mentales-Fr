@@ -1,0 +1,396 @@
+== Plus que sujet + verbe | sv
+-- aide
+Ce soir, [mon oncle] (répare) la barrière au fond du jardin.
+Dans la forêt, [les bûcherons] (coupent) des arbres.
+Le dimanche, [ma grand-mère] (prépare) une tarte aux prunes.
+Hier, [nous] (avons visité) un château avec nos cousins.
+Sur la plage, [les enfants] (construisent) un château de sable.
+Pendant la récréation, [Nina] (prête) sa corde à sauter à son amie.
+-- seul
+Chaque été, [mes parents] (louent) une maison à la campagne.
+Au marché, [le marchand] (vend) des fruits et des légumes.
+Après l’école, [Samir] (fait) ses devoirs dans sa chambre.
+Dans le ciel, [un aigle] (survole) la vallée.
+Ce soir, [papa] (raconte) une histoire à mon petit frère.
+Le mercredi, [les élèves] (vont) à la piscine.
+En hiver, [les écureuils] (mangent) leurs réserves.
+Avec ses pinceaux, [le peintre] (décore) le mur de l’école.
+Demain, [nous] (partirons) en vacances.
+Dans l’atelier, [le menuisier] (fabrique) une table.
+Au zoo, [le gardien] (nourrit) les lions chaque jour.
+Pendant la nuit, [la neige] (a recouvert) le village.
+Sous le pont, [les canards] (cherchent) de la nourriture.
+Tous les soirs, [ma sœur] (écrit) dans son journal.
+À la fin du match, [les supporters] (applaudissent) les joueurs.
+Au bord de la rivière, [un pêcheur] (attend) patiemment.
+Ce jour-là, [le maître] (a lu) un conte aux élèves.
+Dans la cour, [les filles] (jouent) à la marelle.
+Lundi prochain, [la classe] (visitera) un musée.
+Avant le repas, [Hugo] (met) la table.
+-- corrige
+Ce soir, [la lune] (éclaire) le jardin.
+Dans le grenier, [mon frère] (a trouvé) une vieille malle.
+En automne, [les feuilles] (tombent) des arbres.
+Le samedi, [maman] (fait) les courses au supermarché.
+Au cinéma, [nous] (avons vu) un dessin animé.
+Près de la fontaine, [deux pigeons] (picorent) des miettes.
+== Ce qui s’ajoute au sujet et au verbe | ch | ask=Quels groupes ne sont ni le sujet ni le verbe ? | hint=Je trouve d’abord le sujet et le verbe : ce qui reste, ce sont les compléments.
+-- aide
+Ce midi, Nina déguste une salade. | Ce midi, une salade | Nina, déguste | Nina, une salade
+Mon oncle repeint sa cuisine en été. | sa cuisine, en été | Mon oncle, repeint | Mon oncle, sa cuisine
+Au parc, les chiens courent après la balle. | Au parc, après la balle | les chiens, courent | les chiens, après la balle
+Samedi, Hugo nettoie son vélo. | Samedi, son vélo | Hugo, nettoie | Hugo, son vélo
+Le maître corrige les cahiers à son bureau. | les cahiers, à son bureau | Le maître, corrige | Le maître, les cahiers
+Dans le pré, les vaches broutent l’herbe. | Dans le pré, l’herbe | les vaches, broutent | les vaches, l’herbe
+-- seul
+Le matin, maman boit un café. | Le matin, un café | maman, boit | maman, un café
+Ma voisine promène son chien au bord du lac. | son chien, au bord du lac | Ma voisine, promène | Ma voisine, son chien
+Pendant les vacances, nous visitons Paris. | Pendant les vacances, Paris | nous, visitons | nous, Paris
+Les pompiers éteignent l’incendie rapidement. | l’incendie, rapidement | Les pompiers, éteignent | Les pompiers, l’incendie
+Demain, Inès apportera un gâteau. | Demain, un gâteau | Inès, apportera | Inès, un gâteau
+Le jardinier plante des tulipes au printemps. | des tulipes, au printemps | Le jardinier, plante | Le jardinier, des tulipes
+Sous la table, le chat croque ses croquettes. | Sous la table, ses croquettes | le chat, croque | le chat, ses croquettes
+Mon frère écoute de la musique dans sa chambre. | de la musique, dans sa chambre | Mon frère, écoute | Mon frère, de la musique
+Chaque jour, le facteur apporte le courrier. | Chaque jour, le courrier | le facteur, apporte | le facteur, le courrier
+Les élèves préparent un spectacle pour Noël. | un spectacle, pour Noël | Les élèves, préparent | Les élèves, un spectacle
+À la ferme, le fermier trait les vaches. | À la ferme, les vaches | le fermier, trait | le fermier, les vaches
+Papi répare la porte avec un marteau. | la porte, avec un marteau | Papi, répare | Papi, la porte
+Hier, ma cousine a perdu sa montre. | Hier, sa montre | ma cousine, a perdu | ma cousine, sa montre
+Le boulanger cuit le pain très tôt. | le pain, très tôt | Le boulanger, cuit | Le boulanger, le pain
+Au cirque, le clown jongle avec des balles. | Au cirque, avec des balles | le clown, jongle | le clown, avec des balles
+Mes amis regardent un film au cinéma. | un film, au cinéma | Mes amis, regardent | Mes amis, un film
+En hiver, nous fabriquons des bonhommes de neige. | En hiver, des bonhommes de neige | nous, fabriquons | nous, des bonhommes de neige
+Le pilote pose l’avion sur la piste. | l’avion, sur la piste | Le pilote, pose | Le pilote, l’avion
+Ce matin, la maîtresse distribue les fiches. | Ce matin, les fiches | la maîtresse, distribue | la maîtresse, les fiches
+Les abeilles butinent les fleurs dans le pré. | les fleurs, dans le pré | Les abeilles, butinent | Les abeilles, les fleurs
+-- corrige
+Lundi, Samir range son cartable. | Lundi, son cartable | Samir, range | Samir, son cartable
+Le singe épluche une banane avec soin. | une banane, avec soin | Le singe, épluche | Le singe, une banane
+Dans la cuisine, papa coupe les légumes. | Dans la cuisine, les légumes | papa, coupe | papa, les légumes
+Ma tante achète du pain à la boulangerie. | du pain, à la boulangerie | Ma tante, achète | Ma tante, du pain
+Cet après-midi, nous peignons des masques. | Cet après-midi, des masques | nous, peignons | nous, des masques
+Les oiseaux construisent leur nid au printemps. | leur nid, au printemps | Les oiseaux, construisent | Les oiseaux, leur nid
+== Le complément d’objet | x | ask=Clique sur le complément d’objet. | hint=Il complète le verbe : « qu’est-ce que… ? » ou « à qui… ? ».
+-- aide
+Mon cousin lave <sa voiture> le dimanche.
+Nina téléphone <à son grand-père> tous les soirs.
+Le chien ronge <un os> dans sa niche.
+Les touristes admirent <le paysage> depuis la tour.
+Ce soir, papa raconte <une histoire>.
+Nous pensons <à nos vacances>.
+-- seul
+Le peintre choisit <ses couleurs> avec soin.
+Ma sœur obéit <à ses parents>.
+Les enfants regardent <les étoiles> dans le ciel.
+Le facteur distribue <les lettres> chaque matin.
+Je rêve <de la mer> souvent.
+Les joueurs écoutent <l’entraîneur> attentivement.
+Au marché, maman achète <des fraises>.
+Samir ressemble <à son père>.
+Le cuisinier goûte <la sauce> avant de servir.
+Dans la forêt, nous ramassons <des champignons>.
+Hugo profite <de ses vacances>.
+Le maître félicite <les élèves> pour leur travail.
+Ma tante tricote <une écharpe> pour l’hiver.
+Les élèves répondent <à la question>.
+Mon frère collectionne <les timbres> depuis longtemps.
+Ce matin, le vent a cassé <une branche>.
+Les spectateurs applaudissent <les acrobates>.
+Nous écrivons <à nos correspondants>.
+Le chat poursuit <une souris> dans le grenier.
+Inès joue <du piano> chaque soir.
+-- corrige
+ch: Le boulanger pétrit la pâte dans son fournil. | ask=Quel est le complément d’objet ? | hint=Il complète le verbe : « qu’est-ce que… ? » ou « à qui… ? ». | la pâte | dans son fournil | Le boulanger
+ch: Ma cousine écrit à son amie pendant les vacances. | ask=Quel est le complément d’objet ? | hint=Il complète le verbe : « qu’est-ce que… ? » ou « à qui… ? ». | à son amie | pendant les vacances | Ma cousine
+ch: Le soir, papi lit le journal. | ask=Quel est le complément d’objet ? | hint=Il complète le verbe : « qu’est-ce que… ? » ou « à qui… ? ». | le journal | Le soir | papi
+ch: Les enfants obéissent à la maîtresse. | ask=Quel est le complément d’objet ? | hint=Il complète le verbe : « qu’est-ce que… ? » ou « à qui… ? ». | à la maîtresse | Les enfants | obéissent
+ch: Au printemps, le jardinier taille les rosiers. | ask=Quel est le complément d’objet ? | hint=Il complète le verbe : « qu’est-ce que… ? » ou « à qui… ? ». | les rosiers | Au printemps | le jardinier
+ch: Nous discutons de notre voyage à table. | ask=Quel est le complément d’objet ? | hint=Il complète le verbe : « qu’est-ce que… ? » ou « de quoi… ? ». | de notre voyage | à table | Nous
+== Il est collé au verbe | ch | ask=Quel est le complément d’objet ? | hint=Il est placé après le verbe : on ne peut pas le déplacer.
+-- aide
+Mamie arrose ses plantes chaque matin. | ses plantes | chaque matin | Mamie
+Les élèves rangent leurs affaires en silence. | leurs affaires | en silence | Les élèves
+Le facteur dépose un colis devant la porte. | un colis | devant la porte | Le facteur
+Mon frère savoure une glace au parc. | une glace | au parc | Mon frère
+Le pêcheur attrape un poisson dans la rivière. | un poisson | dans la rivière | Le pêcheur
+Ce soir, ma tante prépare une soupe. | une soupe | Ce soir | ma tante
+-- seul
+Le jardinier coupe l’herbe le lundi. | l’herbe | le lundi | Le jardinier
+Les enfants construisent une cabane dans les bois. | une cabane | dans les bois | Les enfants
+Papa lave la voiture devant le garage. | la voiture | devant le garage | Papa
+En classe, nous lisons une poésie. | une poésie | En classe | nous
+Le vétérinaire soigne le chien avec douceur. | le chien | avec douceur | Le vétérinaire
+La maîtresse écrit la date au tableau. | la date | au tableau | La maîtresse
+Ma sœur peint un tableau dans sa chambre. | un tableau | dans sa chambre | Ma sœur
+Demain, nous visiterons le musée. | le musée | Demain | nous
+Le singe cueille une banane dans l’arbre. | une banane | dans l’arbre | Le singe
+Les pompiers sauvent un chaton ce matin. | un chaton | ce matin | Les pompiers
+Mon oncle conduit un camion la nuit. | un camion | la nuit | Mon oncle
+Pendant la récréation, Hugo perd son bonnet. | son bonnet | Pendant la récréation | Hugo
+Le maçon construit un mur avec des briques. | un mur | avec des briques | Le maçon
+Les oiseaux picorent des graines sur le balcon. | des graines | sur le balcon | Les oiseaux
+Au restaurant, papa commande une pizza. | une pizza | Au restaurant | papa
+Nina dessine un cheval sur son cahier. | un cheval | sur son cahier | Nina
+Le boulanger vend des croissants le dimanche. | des croissants | le dimanche | Le boulanger
+Chaque soir, maman lit une histoire. | une histoire | Chaque soir | maman
+Les footballeurs gagnent le match à la dernière minute. | le match | à la dernière minute | Les footballeurs
+Le vent emporte les feuilles dans la rue. | les feuilles | dans la rue | Le vent
+-- corrige
+La souris grignote un fromage dans la cave. | un fromage | dans la cave | La souris
+Le samedi, mon frère tond la pelouse. | la pelouse | Le samedi | mon frère
+Les élèves écoutent une chanson en classe. | une chanson | en classe | Les élèves
+Ma grand-mère cuisine un gâteau pour mon anniversaire. | un gâteau | pour mon anniversaire | Ma grand-mère
+Le renard guette les poules la nuit. | les poules | la nuit | Le renard
+Ce matin, Samir oublie son goûter. | son goûter | Ce matin | Samir
+== COD ou COI ? | ch | ask=« {x} » est… | hint=Avec un petit mot (à, de…) entre le verbe et le complément : COI. Sans petit mot : COD.
+-- aide
+Nina téléphone à son oncle. | x=à son oncle | un COI | un COD
+Hugo range sa chambre. | x=sa chambre | un COD | un COI
+Les enfants obéissent à leurs parents. | x=à leurs parents | un COI | un COD
+Le chien ronge son os. | x=son os | un COD | un COI
+Je pense à mes amis. | x=à mes amis | un COI | un COD
+Le peintre choisit une couleur. | x=une couleur | un COD | un COI
+-- seul
+Samir écrit à sa cousine. | x=à sa cousine | un COI | un COD
+Maman achète des légumes. | x=des légumes | un COD | un COI
+Mon frère rêve de dragons. | x=de dragons | un COI | un COD
+Les élèves écoutent la directrice. | x=la directrice | un COD | un COI
+Le bébé ressemble à son père. | x=à son père | un COI | un COD
+Nous préparons le dîner. | x=le dîner | un COD | un COI
+Ma sœur joue du violon. | x=du violon | hint=« du » = « de le » : il y a le petit mot « de ». | un COI | un COD
+Papa boit du café. | x=du café | hint=Ici, « du » veut dire « un peu de » : il n’y a pas de petit mot après « boit ». Papa boit quoi ? | un COD | un COI
+Inès répond au maître. | x=au maître | hint=« au » = « à le » : il y a le petit mot « à ». | un COI | un COD
+Le lion chasse une gazelle. | x=une gazelle | un COD | un COI
+Nous parlons de nos vacances. | x=de nos vacances | un COI | un COD
+Le facteur apporte un colis. | x=un colis | un COD | un COI
+Les touristes profitent du soleil. | x=du soleil | hint=« du » = « de le » : profiter de quelque chose. | un COI | un COD
+Je regarde les nuages. | x=les nuages | un COD | un COI
+Les élèves participent à la course. | x=à la course | un COI | un COD
+Mamie tricote un pull. | x=un pull | un COD | un COI
+Le voleur échappe aux policiers. | x=aux policiers | hint=« aux » = « à les » : il y a le petit mot « à ». | un COI | un COD
+Nina cherche ses clés. | x=ses clés | un COD | un COI
+Le maître sourit aux élèves. | x=aux élèves | hint=« aux » = « à les » : il y a le petit mot « à ». | un COI | un COD
+Le jardinier arrose les fleurs. | x=les fleurs | un COD | un COI
+-- corrige
+Le pilote obéit à la tour de contrôle. | x=à la tour de contrôle | un COI | un COD
+Ma cousine cueille des cerises. | x=des cerises | un COD | un COI
+Nous discutons de notre projet. | x=de notre projet | un COI | un COD
+Le maçon construit une maison. | x=une maison | un COD | un COI
+Hugo écrit au Père Noël. | x=au Père Noël | hint=« au » = « à le » : il y a le petit mot « à ». | un COI | un COD
+Les enfants regardent un dessin animé. | x=un dessin animé | un COD | un COI
+== Des précisions en plus | ch | ask=Quel groupe est un complément circonstanciel ? | hint=Je peux le déplacer ou le supprimer : la phrase garde son sens.
+-- aide
+Le train part dans cinq minutes. | dans cinq minutes | Le train | part
+Ma sœur danse avec grâce. | avec grâce | Ma sœur | danse
+Nous pique-niquons au bord du lac. | au bord du lac | Nous | pique-niquons
+Le chat dort près du radiateur. | près du radiateur | Le chat | dort
+En été, les cigales chantent. | En été | les cigales | chantent
+Mon père travaille à l’hôpital. | à l’hôpital | Mon père | travaille
+-- seul
+La maîtresse lit une histoire après la récréation. | après la récréation | une histoire | La maîtresse
+Le vent souffle avec violence. | avec violence | Le vent | souffle
+Mes cousins arrivent ce soir. | ce soir | Mes cousins | arrivent
+Papa répare la lampe avec un tournevis. | avec un tournevis | la lampe | Papa
+Les poissons nagent dans l’aquarium. | dans l’aquarium | Les poissons | nagent
+Pendant l’orage, le chien se cache. | Pendant l’orage | le chien | se cache
+Ma grand-mère prépare une soupe dans la cuisine. | dans la cuisine | une soupe | Ma grand-mère
+Le bébé dort paisiblement. | paisiblement | Le bébé | dort
+Nous partirons demain. | demain | Nous | partirons
+Les élèves écrivent une lettre en silence. | en silence | une lettre | Les élèves
+Le soleil brille depuis ce matin. | depuis ce matin | Le soleil | brille
+Hugo mange sa soupe sans bruit. | sans bruit | sa soupe | Hugo
+Au printemps, les arbres fleurissent. | Au printemps | les arbres | fleurissent
+Le skieur descend la piste à toute vitesse. | à toute vitesse | la piste | Le skieur
+Les oiseaux migrent en automne. | en automne | Les oiseaux | migrent
+Mon oncle lave sa voiture le dimanche. | le dimanche | sa voiture | Mon oncle
+Le chanteur salue le public sur la scène. | sur la scène | le public | Le chanteur
+Nina court très vite. | très vite | Nina | court
+Chaque soir, papa ferme les volets. | Chaque soir | les volets | papa
+Le chat guette un oiseau derrière la fenêtre. | derrière la fenêtre | un oiseau | Le chat
+-- corrige
+La neige tombe depuis hier. | depuis hier | La neige | tombe
+Les enfants chantent avec entrain. | avec entrain | Les enfants | chantent
+Maman range les courses dans le placard. | dans le placard | les courses | Maman
+Pendant la nuit, le hibou chasse. | Pendant la nuit | le hibou | chasse
+Le boulanger prépare le pain avant l’aube. | avant l’aube | le pain | Le boulanger
+Mon frère joue sous la pluie. | sous la pluie | Mon frère | joue
+== Je supprime | ch | ask=Quel groupe peut-on supprimer ? | hint=Un complément circonstanciel peut être supprimé.
+-- aide
+Les enfants dessinent sur le trottoir. | sur le trottoir | Les enfants | dessinent
+Mon oncle arrive ce soir. | ce soir | Mon oncle | arrive
+Le chien aboie toute la nuit. | toute la nuit | Le chien | aboie
+Nous dînons dans le jardin. | dans le jardin | Nous | dînons
+Papa met la table avant le repas. | avant le repas | la table | Papa
+En hiver, les ours dorment. | En hiver | les ours | dorment
+-- seul
+Ma cousine nage à la piscine. | à la piscine | Ma cousine | nage
+Le bébé pleure depuis une heure. | depuis une heure | Le bébé | pleure
+Le dimanche, nous pique-niquons. | Le dimanche | nous | pique-niquons
+Les vaches broutent dans le pré. | dans le pré | Les vaches | broutent
+Le magicien disparaît en un éclair. | en un éclair | Le magicien | disparaît
+Mamie prend son thé à cinq heures. | à cinq heures | son thé | Mamie
+Les feuilles tombent en automne. | en automne | Les feuilles | tombent
+Le train ralentit avant la gare. | avant la gare | Le train | ralentit
+Mes amis jouent au foot après l’école. | après l’école | Mes amis | jouent
+Le chat dort sur le coussin. | sur le coussin | Le chat | dort
+Hugo range ses jouets avant de dormir. | avant de dormir | ses jouets | Hugo
+La pluie tombe sans arrêt. | sans arrêt | La pluie | tombe
+Au cinéma, les spectateurs rient. | Au cinéma | les spectateurs | rient
+Le facteur passe vers dix heures. | vers dix heures | Le facteur | passe
+Les canards nagent sur l’étang. | sur l’étang | Les canards | nagent
+Nina prend son vélo pour aller à l’école. | pour aller à l’école | son vélo | Nina
+Mon frère travaille avec sérieux. | avec sérieux | Mon frère | travaille
+Pendant les vacances, nous dormons sous une tente. | Pendant les vacances | nous | dormons
+Le maître ouvre la fenêtre à cause de la chaleur. | à cause de la chaleur | la fenêtre | Le maître
+Les lions dorment à l’ombre. | à l’ombre | Les lions | dorment
+-- corrige
+Ma tante arrive en train. | en train | Ma tante | arrive
+Le coq chante à l’aube. | à l’aube | Le coq | chante
+Les enfants plongent dans la piscine. | dans la piscine | Les enfants | plongent
+Samir prend le bus tous les jours. | tous les jours | le bus | Samir
+Au zoo, les singes grimpent. | Au zoo | les singes | grimpent
+La neige fond au soleil. | au soleil | La neige | fond
+== Je déplace | ch | ask=Quelle phrase déplace bien le complément ? | hint=Le complément circonstanciel peut changer de place.
+-- aide
+Nina dessine dans sa chambre. | Dans sa chambre, Nina dessine. | Nina dans sa chambre dessine. | Dessine Nina dans sa chambre.
+Le bus arrive à huit heures. | À huit heures, le bus arrive. | Le bus à huit heures arrive. | Arrive le bus à huit heures.
+Nous dînons sur la terrasse. | Sur la terrasse, nous dînons. | Nous sur la terrasse dînons. | Dînons nous sur la terrasse.
+Papa lave la voiture le samedi. | Le samedi, papa lave la voiture. | Papa le samedi lave la voiture. | La voiture, papa lave le samedi.
+Les lapins mangent des carottes dans le clapier. | Dans le clapier, les lapins mangent des carottes. | Les lapins dans le clapier mangent des carottes. | Des carottes, les lapins mangent dans le clapier.
+Ma sœur fait du vélo après l’école. | Après l’école, ma sœur fait du vélo. | Ma sœur après l’école fait du vélo. | Du vélo, ma sœur fait après l’école.
+-- seul
+Le chien dort sous la table. | Sous la table, le chien dort. | Le chien sous la table dort. | Dort le chien sous la table.
+Hugo joue du piano le mercredi. | Le mercredi, Hugo joue du piano. | Hugo le mercredi joue du piano. | Du piano, Hugo joue le mercredi.
+Les cigognes reviennent au printemps. | Au printemps, les cigognes reviennent. | Les cigognes au printemps reviennent. | Reviennent les cigognes au printemps.
+Maman lit le journal au petit déjeuner. | Au petit déjeuner, maman lit le journal. | Maman au petit déjeuner lit le journal. | Le journal, maman lit au petit déjeuner.
+Nous partons en randonnée demain. | Demain, nous partons en randonnée. | Nous demain partons en randonnée. | Partons nous en randonnée demain.
+Le boulanger ouvre sa boutique à six heures. | À six heures, le boulanger ouvre sa boutique. | Le boulanger à six heures ouvre sa boutique. | Sa boutique, le boulanger ouvre à six heures.
+Les enfants font un bonhomme de neige dans le jardin. | Dans le jardin, les enfants font un bonhomme de neige. | Les enfants dans le jardin font un bonhomme de neige. | Un bonhomme de neige, les enfants font dans le jardin.
+Samir range ses livres avant de partir. | Avant de partir, Samir range ses livres. | Samir avant de partir range ses livres. | Ses livres, Samir range avant de partir.
+Le chat chasse les souris la nuit. | La nuit, le chat chasse les souris. | Le chat la nuit chasse les souris. | Les souris, le chat chasse la nuit.
+Mon oncle pêche au bord de l’étang. | Au bord de l’étang, mon oncle pêche. | Mon oncle au bord de l’étang pêche. | Pêche mon oncle au bord de l’étang.
+La maîtresse distribue les cahiers après la récréation. | Après la récréation, la maîtresse distribue les cahiers. | La maîtresse après la récréation distribue les cahiers. | Les cahiers, la maîtresse distribue après la récréation.
+Les hirondelles partent en automne. | En automne, les hirondelles partent. | Les hirondelles en automne partent. | Partent les hirondelles en automne.
+Inès fait ses devoirs dans la cuisine. | Dans la cuisine, Inès fait ses devoirs. | Inès dans la cuisine fait ses devoirs. | Ses devoirs, Inès fait dans la cuisine.
+Le soleil se couche derrière la colline. | Derrière la colline, le soleil se couche. | Le soleil derrière la colline se couche. | Se couche le soleil derrière la colline.
+Mes parents boivent un thé l’après-midi. | L’après-midi, mes parents boivent un thé. | Mes parents l’après-midi boivent un thé. | Un thé, mes parents boivent l’après-midi.
+Le hibou chasse pendant la nuit. | Pendant la nuit, le hibou chasse. | Le hibou pendant la nuit chasse. | Chasse le hibou pendant la nuit.
+Nina promène son chien avant le dîner. | Avant le dîner, Nina promène son chien. | Nina avant le dîner promène son chien. | Son chien, Nina promène avant le dîner.
+Les joueurs courent sur le terrain. | Sur le terrain, les joueurs courent. | Les joueurs sur le terrain courent. | Courent les joueurs sur le terrain.
+Papi arrose le potager chaque soir. | Chaque soir, papi arrose le potager. | Papi chaque soir arrose le potager. | Le potager, papi arrose chaque soir.
+Nous mangeons des crêpes à la Chandeleur. | À la Chandeleur, nous mangeons des crêpes. | Nous à la Chandeleur mangeons des crêpes. | Des crêpes, nous mangeons à la Chandeleur.
+-- corrige
+Le bébé dort dans son berceau. | Dans son berceau, le bébé dort. | Le bébé dans son berceau dort. | Dort le bébé dans son berceau.
+Mon frère lave la vaisselle après le repas. | Après le repas, mon frère lave la vaisselle. | Mon frère après le repas lave la vaisselle. | La vaisselle, mon frère lave après le repas.
+Les marmottes dorment en hiver. | En hiver, les marmottes dorment. | Les marmottes en hiver dorment. | Dorment les marmottes en hiver.
+Hugo lit une BD dans son lit. | Dans son lit, Hugo lit une BD. | Hugo dans son lit lit une BD. | Une BD, Hugo lit dans son lit.
+Le marchand installe son stand au marché. | Au marché, le marchand installe son stand. | Le marchand au marché installe son stand. | Son stand, le marchand installe au marché.
+Ma cousine arrive lundi. | Lundi, ma cousine arrive. | Ma cousine lundi arrive. | Arrive ma cousine lundi.
+== Complément d’objet ou circonstanciel ? | ch | ask=Quel est le complément d’objet ? | hint=Il est placé après le verbe : on ne peut pas le déplacer.
+-- aide
+Nina boit un chocolat dans la cuisine. | un chocolat | dans la cuisine
+Le matin, papa prépare le café. | le café | Le matin
+Mon frère joue au foot après l’école. | au foot | après l’école
+Le chat attrape un papillon dans l’herbe. | un papillon | dans l’herbe
+Au parc, les enfants lancent un frisbee. | un frisbee | Au parc
+Ma tante téléphone à sa sœur le dimanche. | à sa sœur | le dimanche
+-- seul
+Hugo range ses crayons dans sa trousse. | ses crayons | dans sa trousse
+En classe, nous écoutons une chanson. | une chanson | En classe
+Le fermier nourrit les poules chaque matin. | les poules | chaque matin
+Samir écrit à son cousin pendant les vacances. | à son cousin | pendant les vacances
+Le boulanger vend du pain dans sa boutique. | du pain | dans sa boutique
+Ce soir, maman regarde un film. | un film | Ce soir
+Les élèves préparent une exposition pour la fête. | une exposition | pour la fête
+Dans la forêt, nous observons les écureuils. | les écureuils | Dans la forêt
+Mamie raconte une histoire avant le coucher. | une histoire | avant le coucher
+Le pompier sauve un chat sur le toit. | un chat | sur le toit
+Avec son pinceau, Inès peint un arbre. | un arbre | Avec son pinceau
+Le chien obéit à son maître sans hésiter. | à son maître | sans hésiter
+Mes parents achètent une voiture cette année. | une voiture | cette année
+Au restaurant, mon oncle commande un poisson. | un poisson | Au restaurant
+Les singes mangent des bananes dans leur cage. | des bananes | dans leur cage
+Pendant la récréation, Nina prête son ballon. | son ballon | Pendant la récréation
+Le peintre repeint la porte avec soin. | la porte | avec soin
+Nous pensons à nos amis pendant le voyage. | à nos amis | pendant le voyage
+Chaque été, les touristes visitent ce château. | ce château | Chaque été
+Le maître corrige les copies à la maison. | les copies | à la maison
+-- corrige
+Mon père répare le toit cet après-midi. | le toit | cet après-midi
+Sur la plage, les enfants ramassent des coquillages. | des coquillages | Sur la plage
+Le hérisson mange des insectes la nuit. | ask=Quel est le complément circonstanciel ? | hint=Je peux le déplacer : complément circonstanciel. | la nuit | des insectes
+Ma sœur écrit une lettre à son bureau. | une lettre | à son bureau
+Dans la cour, Samir cherche son bonnet. | ask=Quel est le complément circonstanciel ? | hint=Je peux le déplacer : complément circonstanciel. | Dans la cour | son bonnet
+Le vétérinaire soigne un cheval à l’écurie. | un cheval | à l’écurie
+== La virgule | ch | ask=Pourquoi y a-t-il une virgule ? | hint=En début de phrase, le complément circonstanciel est suivi d’une virgule.
+-- aide
+Ce soir, nous irons au cinéma. | Elle sépare le complément « Ce soir », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Sur la plage, les enfants courent. | Elle sépare le complément « Sur la plage », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Pendant la nuit, il a neigé. | Elle sépare le complément « Pendant la nuit », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Au marché, maman achète des fruits. | Elle sépare le complément « Au marché », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Chaque dimanche, papi fait des crêpes. | Elle sépare le complément « Chaque dimanche », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Dans la classe, les élèves lisent. | Elle sépare le complément « Dans la classe », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+-- seul
+L’été dernier, nous sommes allés à la mer. | Elle sépare le complément « L’été dernier », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Après l’école, Hugo fait ses devoirs. | Elle sépare le complément « Après l’école », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Sous le pont, un canard nage. | Elle sépare le complément « Sous le pont », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+En automne, les feuilles tombent. | Elle sépare le complément « En automne », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Avec ses amis, Nina joue aux cartes. | Elle sépare le complément « Avec ses amis », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Tout à coup, le tonnerre gronde. | Elle sépare le complément « Tout à coup », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Dans le grenier, papa a trouvé une malle. | Elle sépare le complément « Dans le grenier », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Au printemps, les arbres fleurissent. | Elle sépare le complément « Au printemps », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Avant le repas, je me lave les mains. | Elle sépare le complément « Avant le repas », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Le samedi, ma sœur fait de la danse. | Elle sépare le complément « Le samedi », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Dans la forêt, nous ramassons des châtaignes. | Dans la forêt nous, ramassons des châtaignes. | Dans, la forêt nous ramassons des châtaignes.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | En hiver, les ours dorment. | En hiver les ours, dorment. | En, hiver les ours dorment.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Demain, Samir partira en voyage. | Demain Samir, partira en voyage. | Demain Samir partira, en voyage.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Au zoo, les lions rugissent. | Au zoo les lions, rugissent. | Au, zoo les lions rugissent.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Chaque jour, le facteur passe. | Chaque jour le facteur, passe. | Chaque, jour le facteur passe.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Pendant le film, Hugo a mangé du pop-corn. | Pendant le film Hugo, a mangé du pop-corn. | Pendant le film Hugo a mangé, du pop-corn.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Sur la table, il y a un vase. | Sur la table il y a, un vase. | Sur, la table il y a un vase.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | À midi, nous mangeons à la cantine. | À midi nous, mangeons à la cantine. | À midi nous mangeons, à la cantine.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Depuis lundi, il pleut. | Depuis lundi il, pleut. | Depuis, lundi il pleut.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Le soir, maman lit une histoire. | Le soir maman, lit une histoire. | Le soir maman lit, une histoire.
+-- corrige
+Cet hiver, nous irons à la montagne. | Elle sépare le complément « Cet hiver », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Au bord du lac, papa pêche. | Elle sépare le complément « Au bord du lac », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Hier soir, j’ai vu une étoile filante. | Elle sépare le complément « Hier soir », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Au cirque, le clown fait rire. | Au cirque le clown, fait rire. | Au, cirque le clown fait rire.
+— | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Ce midi, nous mangeons des frites. | Ce midi nous, mangeons des frites. | Ce midi nous mangeons, des frites.
+Tous les jours, Nina promène son chien. | Elle sépare le complément « Tous les jours », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+== Plusieurs compléments | ch | ask=Combien de compléments circonstanciels ? | hint=Je cherche les groupes que je peux déplacer ou supprimer.
+-- aide
+Le dimanche, mon oncle lave sa voiture dans la rue. | 2 | 1 | 3
+Le bébé dort. | 0 | 1 | 2
+Pendant la récréation, les enfants jouent dans la cour avec un ballon. | 3 | 2 | 1
+Nina dessine un chat. | 0 | 1 | 2
+Ce soir, nous dînons dehors. | 2 | 1 | 0
+Papa répare la lampe avec un tournevis. | 1 | 2 | 0
+-- seul
+Hier, ma sœur a peint un tableau dans sa chambre. | 2 | 1 | 3
+Le chat dort sur le coussin. | 1 | 2 | 0
+En hiver, les ours dorment dans leur tanière. | 2 | 1 | 3
+Le facteur apporte une lettre. | 0 | 1 | 2
+Chaque soir, maman lit une histoire. | 1 | 2 | 0
+Ce matin, dans la cour, les élèves jouent avec une corde. | 3 | 2 | 1
+Les poissons nagent dans l’aquarium. | 1 | 0 | 2
+Mon frère range sa chambre. | 0 | 1 | 2
+Au printemps, les oiseaux construisent leur nid dans les arbres. | 2 | 1 | 3
+Le boulanger prépare le pain très tôt. | 1 | 2 | 0
+Demain, nous visiterons un château avec nos cousins. | 2 | 1 | 3
+Hugo mange une banane. | 0 | 1 | 2
+Pendant l’orage, le chien se cache sous le lit en tremblant. | 3 | 2 | 1
+La maîtresse écrit au tableau. | 1 | 0 | 2
+Les enfants construisent une cabane. | 0 | 1 | 2
+Le soir, sur la terrasse, mes parents boivent un thé. | 2 | 1 | 3
+Le skieur descend la piste à toute vitesse. | 1 | 2 | 0
+Dans la forêt, nous cherchons des champignons avec notre grand-père. | 2 | 1 | 3
+Le vent souffle très fort. | 1 | 0 | 2
+Inès écrit une lettre à sa grand-mère. | hint=« à sa grand-mère » complète le verbe : on ne peut pas le déplacer. Ce n’est pas un complément circonstanciel. | 0 | 1 | 2
+-- corrige
+L’an dernier, nous avons visité Paris en train. | 2 | 1 | 3
+Le chien ronge un os. | 0 | 1 | 2
+Le matin, le coq chante dans la ferme. | 2 | 1 | 3
+Mon oncle pêche près du pont. | 1 | 2 | 0
+Cet été, à la campagne, nous ferons du vélo avec nos amis. | 3 | 2 | 1
+Ma tante tricote un bonnet. | 0 | 1 | 2
