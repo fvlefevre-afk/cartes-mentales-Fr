@@ -1,0 +1,184 @@
+== être + participe passé | ch | ask=Complète avec le passé composé. | fill=v | hint=Au passé composé : l’auxiliaire au présent + le participe passé.
+-- aide
+Ce matin, nous ___ à l’école à pied. | hint=Avec « nous » : nous sommes. | sommes venus | êtes venus | est venus
+Samedi, ma tante ___ chez nous. | hint=Avec « elle » : elle est. | est venue | es venue | sont venue
+La semaine dernière, les élèves ___ au musée. | hint=Avec « ils » : ils sont. | sont allés | est allés | êtes allés
+Pendant les vacances, tu ___ à la mer. | hint=Avec « tu » : tu es. | es allé | est allé | êtes allé
+Tout à l’heure, le chat ___ du placard. | hint=Avec « il » : il est. | est sorti | es sorti | sont sorti
+Dimanche, vous ___ au sommet de la colline. | hint=Avec « vous » : vous êtes. | êtes montés | sommes montés | sont montés
+-- seul
+Ce midi, je ___ à la cantine. | suis allé | es allé | sommes allé
+L’an dernier, mes cousins ___ en Bretagne. | sont allés | est allés | êtes allés
+Mardi soir, Paul ___ très tard. | est rentré | es rentré | sont rentré
+Avant-hier, nous ___ dans la grotte. | sommes descendus | êtes descendus | est descendus
+Ce matin, les feuilles ___ de l’arbre. | sont tombées | est tombées | êtes tombées
+Samedi, tu ___ à la maison. | es resté | est resté | êtes resté
+La semaine dernière, Lucie ___ à la piscine. | est allée | es allée | sont allée
+Dimanche, vous ___ dans la boulangerie. | êtes entrés | sommes entrés | sont entrés
+Pendant la nuit, la neige ___ sur le village. | est tombée | es tombée | sont tombée
+Ce matin, mes parents ___ en voiture. | sont revenus | est revenus | êtes revenus
+Tout à l’heure, je ___ dans ma chambre. | suis monté | es monté | sommes monté
+L’été dernier, nous ___ au camping. | sommes allés | êtes allés | est allés
+À la fin du conte, le prince ___ roi. | est devenu | es devenu | sont devenu
+Mercredi, les filles ___ au parc. | sont allées | est allées | êtes allées
+Ce matin, vous ___ en retard. | êtes venus | sommes venus | sont venus
+Lundi, tu ___ de ton vélo. | es tombé | est tombé | êtes tombé
+Samedi, mon chien ___ dehors toute la nuit. | est resté | es resté | sont resté
+Ce midi, nous ___ à la maison pour manger. | sommes rentrés | êtes rentrés | est rentrés
+Pendant les vacances, ma sœur ___ chez sa marraine. | est restée | es restée | sont restée
+Cet hiver, le vieux rosier ___ de froid. | est mort | es mort | sont mort
+-- corrige
+Ce matin, les oiseaux ___ du nid. | sont sortis | est sortis | êtes sortis
+Samedi, Inès ___ en ville. | est descendue | es descendue | sont descendue
+La semaine dernière, vous ___ au cinéma. | êtes allés | sommes allés | sont allés
+Tout à l’heure, je ___ de l’école. | suis revenu | es revenu | sommes revenu
+Dimanche, nous ___ chez mamie. | sommes allés | êtes allés | est allés
+Mardi, ma petite cousine ___. | est née | es née | sont née
+
+== Les verbes avec être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Les verbes de mouvement se conjuguent avec être.
+-- aide
+Samedi, Marc ___ resté à la maison. | hint=rester : un verbe avec être. | est | a
+Ce matin, nous ___ venus à vélo. | hint=venir : un verbe de mouvement, avec être. | sommes | avons
+Ce matin, nous ___ mangé des crêpes. | hint=manger : avec avoir. | avons | sommes
+Dimanche, les enfants ___ allés au zoo. | hint=aller : un verbe de mouvement, avec être. | sont | ont
+Lundi, tu ___ chanté une chanson. | hint=chanter : avec avoir. | as | es
+Tout à l’heure, le ballon ___ tombé dans l’eau. | hint=tomber : avec être. | est | a
+-- seul
+Ce midi, je ___ rentré en courant. | suis | ai
+Samedi, vous ___ entrés dans le magasin. | êtes | avez
+La semaine dernière, mes voisins ___ partis en voyage. | sont | ont
+Ce matin, ma sœur ___ partie tôt. | est | a
+Ce matin, tu ___ descendu à la cave. | es | as
+Mardi, nous ___ montés au grenier. | sommes | avons
+Dimanche, les poules ___ sorties du poulailler. | sont | ont
+Hier soir, Julie ___ revenue de vacances. | est | a
+Avant-hier, vous ___ restés au chaud. | êtes | avez
+Cette nuit, la chenille ___ devenue un papillon. | est | a
+Ce midi, nous ___ allés au marché. | sommes | avons
+Samedi, les feuilles ___ tombées. | sont | ont
+Ce matin, mon père ___ lu le journal. | a | est
+Samedi, tu ___ dessiné un cheval. | as | es
+Dimanche, nous ___ joué aux cartes. | avons | sommes
+Mardi, vous ___ regardé un film. | avez | êtes
+Ce matin, les élèves ___ écrit une lettre. | ont | sont
+Tout à l’heure, Paul ___ fini son puzzle. | a | est
+Lundi, mes parents ___ acheté du pain. | ont | sont
+Ce midi, tu ___ goûté la soupe. | as | es
+-- corrige
+Samedi, Emma ___ allée au cirque. | est | a
+Ce matin, nous ___ arrivés les premiers. | sommes | avons
+Dimanche, tu ___ rangé ta chambre. | as | es
+Mardi, les garçons ___ sortis en récréation. | sont | ont
+Ce midi, vous ___ mangé à la cantine. | avez | êtes
+Tout à l’heure, le voleur ___ entré par la fenêtre. | est | a
+
+== J’accorde avec le sujet | ch | ask=Complète avec le participe passé. | fill=t | hint=Avec être, le participe passé s’accorde avec le sujet.
+-- aide
+Ce matin, Zoé est ___ dans l’escalier. | hint=« Zoé » est féminin : -e. | tombée | tombé | tombés
+Samedi, mes frères sont ___ au stade. | hint=« mes frères » : masculin pluriel, -s. | allés | allé | allée
+Ce midi, les filles sont ___ de la cantine. | hint=« les filles » : féminin pluriel, -es. | sorties | sorti | sortie
+Dimanche, papa est ___ du travail. | hint=« papa » : masculin singulier, rien à ajouter. | rentré | rentrée | rentrés
+Mardi, ma grand-mère est ___ nous voir. | hint=« ma grand-mère » est féminin : -e. | venue | venu | venus
+Ce matin, les élèves sont ___ en classe. | hint=« les élèves » : masculin pluriel, -s. | entrés | entré | entrée
+-- seul
+Samedi, Clara est ___ à la plage. | allée | allé | allés
+Ce matin, les voitures sont ___ du garage. | sorties | sorti | sortie
+Dimanche, mes oncles sont ___ chez nous. | venus | venu | venue
+Lundi, la lettre est ___ en retard. | arrivée | arrivé | arrivés
+Ce midi, le facteur est ___ très vite. | passé | passée | passés
+Mardi, mes cousines sont ___ à la ferme. | restées | resté | restée
+Tout à l’heure, la balle est ___ sur le toit. | tombée | tombé | tombés
+Ce matin, les nuages sont ___ sans faire de bruit. | partis | parti | partie
+Samedi, Lou et Maya sont ___ au cinéma. | allées | allé | allée
+Cette nuit, les chatons sont ___ sans faire de bruit. | nés | né | née
+Dimanche, ma maman est ___ en voiture. | rentrée | rentré | rentrés
+Ce matin, le soleil est ___ derrière la colline. | monté | montée | montés
+Mercredi, les sœurs sont ___ dans la piscine. | descendues | descendu | descendue
+Samedi, les garçons sont ___ au gymnase. | entrés | entré | entrée
+Ce matin, ma tortue est ___ de sa caisse. | sortie | sorti | sortis
+Mardi, les feuilles sont ___ par terre. | tombées | tombé | tombée
+Dimanche, mon parrain est ___ dîner. | venu | venue | venus
+Ce midi, les poussins sont ___ dans la cour. | sortis | sorti | sortie
+Lundi, la maîtresse est ___ à l’école à vélo. | venue | venu | venus
+Samedi, les invités sont ___ tard. | restés | resté | restée
+-- corrige
+Ce matin, Nina est ___ à l’école. | allée | allé | allés
+Samedi, les chiens sont ___ dans le jardin. | sortis | sorti | sortie
+Dimanche, mes tantes sont ___ chez nous. | venues | venu | venue
+Mardi, le bus est ___ en avance. | arrivé | arrivée | arrivés
+Ce midi, la pluie est ___ très fort. | tombée | tombé | tombés
+Lundi, les filles sont ___ dans le car. | montées | monté | montée
+
+== L’auxiliaire être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=L’auxiliaire être se conjugue au présent.
+-- aide
+Ce matin, je ___ allé à la boulangerie. | hint=Avec « je » : je suis. | suis | es | sommes
+Samedi, tu ___ venu me voir. | hint=Avec « tu » : tu es. | es | est | êtes
+Dimanche, mon frère ___ resté au lit. | hint=Mon frère = il : il est. | est | es | sont
+Mardi, nous ___ montés sur la tour. | hint=Avec « nous » : nous sommes. | sommes | êtes | est
+Ce midi, vous ___ rentrés à pied. | hint=Avec « vous » : vous êtes. | êtes | sommes | sont
+Lundi, mes amis ___ partis en classe verte. | hint=Mes amis = ils : ils sont. | sont | est | êtes
+-- seul
+Ce matin, nous ___ arrivés à l’heure. | sommes | êtes | est
+Samedi, je ___ tombé dans la boue. | suis | es | sommes
+Dimanche, les touristes ___ venus en bus. | sont | est | êtes
+Ce midi, tu ___ sorti en premier. | es | est | êtes
+Mardi, vous ___ allés à la bibliothèque. | êtes | sommes | sont
+Lundi, ma cousine ___ née à l’hôpital. | est | es | sont
+Ce matin, les lapins ___ entrés dans le potager. | sont | est | êtes
+Samedi, nous ___ restés à l’ombre. | sommes | êtes | est
+Tout à l’heure, tu ___ monté dans le bus. | es | est | êtes
+Dimanche, je ___ descendu à la plage. | suis | es | sommes
+Ce matin, vous ___ venus très tôt. | êtes | sommes | sont
+Samedi, le cheval ___ sorti du pré. | est | es | sont
+Mercredi, nous ___ partis à la montagne. | sommes | êtes | est
+Ce midi, les oiseaux ___ revenus dans le jardin. | sont | est | êtes
+Lundi, tu ___ arrivé le dernier. | es | est | êtes
+Mardi, vous ___ tombés dans la neige. | êtes | sommes | sont
+Ce matin, je ___ entré sans frapper. | suis | es | sommes
+Samedi, ma voisine ___ venue nous aider. | est | es | sont
+Dimanche, les pompiers ___ arrivés vite. | sont | est | êtes
+Ce matin, nous ___ sortis sous la pluie. | sommes | êtes | est
+-- corrige
+Ce matin, tu ___ allé à la piscine. | es | est | êtes
+Samedi, nous ___ venus à la fête. | sommes | êtes | est
+Dimanche, mes grands-parents ___ arrivés à midi. | sont | est | êtes
+Ce midi, je ___ resté en classe. | suis | es | sommes
+Mardi, vous ___ montés en haut de l’arbre. | êtes | sommes | sont
+Lundi, la neige ___ tombée sur la ville. | est | es | sont
+
+== être ou avoir ? | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Avec être, j’accorde ; avec avoir, pas d’accord avec le sujet.
+-- aide
+Ce matin, Maëlle ___ venue à vélo. | hint=venir : avec être. | est | a
+Ce matin, Maëlle ___ chanté à la chorale. | hint=chanter : avec avoir. | a | est
+Ce matin, Lisa s’est ___ dans le miroir. | fill=t | ask=Complète avec le participe passé. | hint=Avec se : être, j’accorde : Lisa → -e. | regardée | regardé | regardées
+Ce matin, Lisa s’est ___ très tôt. | fill=t | ask=Complète avec le participe passé. | hint=Les verbes avec se : avec être, j’accorde : Lisa → -e. | réveillée | réveillé | réveillés
+Samedi, les enfants ___ couru dans le parc. | hint=courir : avec avoir. | ont | sont
+Samedi, mes frères se sont ___ dans le jardin. | fill=t | ask=Complète avec le participe passé. | hint=Avec se : être, et j’accorde : mes frères → -s. | cachés | caché | cachées
+-- seul
+Dimanche, ma tante ___ arrivée en train. | est | a
+Dimanche, ma tante ___ préparé un gâteau. | a | est
+Ce midi, nous ___ rentrés pour manger. | sommes | avons
+Ce midi, nous ___ rangé la classe. | avons | sommes
+Mardi, les filles ___ dansé toute la soirée. | ont | sont
+Mardi, les filles ___ montées sur scène. | sont | ont
+Samedi, tu ___ dormi chez ton ami. | as | es
+Samedi, tu ___ parti très tôt. | es | as
+Lundi, vous ___ entrés dans le musée. | êtes | avez
+Lundi, vous ___ visité le musée. | avez | êtes
+Ce matin, Inès s’est ___ vite. | fill=t | ask=Complète avec le participe passé. | habillée | habillé | habillées
+Samedi, les garçons se sont ___ en rentrant. | fill=t | ask=Complète avec le participe passé. | douchés | douché | douchées
+Dimanche, ma sœur s’est ___ au soleil. | fill=t | ask=Complète avec le participe passé. | reposée | reposé | reposées
+Ce midi, nous nous sommes ___ à table. | fill=t | ask=Complète avec le participe passé. | assis | assise | assises
+Mardi, les filles se sont ___ dans la cour. | fill=t | ask=Complète avec le participe passé. | disputées | disputé | disputés
+Ce soir-là, papa s’est ___ tard. | fill=t | ask=Complète avec le participe passé. | couché | couchée | couchés
+Ce matin, les chats se sont ___ au soleil. | fill=t | ask=Complète avec le participe passé. | étirés | étiré | étirées
+Lundi, la maîtresse s’est ___ de la date. | fill=t | ask=Complète avec le participe passé. | trompée | trompé | trompées
+Ce matin, le bébé ___ pleuré longtemps. | a | est
+Cette nuit, le poulain ___ né à la ferme. | est | a
+-- corrige
+Samedi, Chloé ___ allée au marché. | est | a
+Samedi, Chloé ___ acheté des fruits. | a | est
+Ce matin, les enfants se sont ___ tôt. | fill=t | ask=Complète avec le participe passé. | réveillés | réveillé | réveillées
+Dimanche, ma mère s’est ___ dans le jardin. | fill=t | ask=Complète avec le participe passé. | promenée | promené | promenées
+Mardi, nous ___ sortis du cinéma. | sommes | avons
+Mardi, nous ___ regardé un dessin animé. | avons | sommes
