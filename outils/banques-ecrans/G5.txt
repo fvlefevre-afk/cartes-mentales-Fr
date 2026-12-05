@@ -1,0 +1,360 @@
+== Le sujet commande le verbe | ch | fill=v
+-- aide
+Les oiseaux ___ dans l’arbre. | hint=Les oiseaux : plusieurs, comme « ils ». | chantent | chante | chantes
+Ma sœur ___ un dessin. | hint=Ma sœur : une seule, comme « elle ». | colorie | colorient | colories
+Tu ___ la fenêtre. | hint=Avec « tu », le verbe finit par -es. | fermes | ferme | ferment
+Nous ___ nos chaussures. | hint=Avec « nous », le verbe finit par -ons. | cherchons | cherchez | cherchent
+Le boulanger ___ le pain. | hint=Le boulanger : un seul, comme « il ». | découpe | découpent | découpes
+Vous ___ la musique. | hint=Avec « vous », le verbe finit par -ez. | écoutez | écoutons | écoutent
+-- seul
+Les chevaux ___ dans le pré. | hint=Les chevaux : plusieurs, comme « ils ». | galopent | galope | galopes
+Mon oncle ___ la voiture. | hint=Mon oncle : un seul, comme « il ». | lave | lavent | laves
+Tu ___ trop vite. | hint=Avec « tu », le verbe finit par -es. | manges | mange | mangent
+Les nuages ___ le soleil. | hint=Les nuages : plusieurs, comme « ils ». | cachent | cache | caches
+Nous ___ le bus. | hint=Avec « nous », le verbe finit par -ons. | attendons | attendez | attendent
+La maîtresse ___ les cahiers. | hint=La maîtresse : une seule, comme « elle ». | ramasse | ramassent | ramasses
+Vous ___ la table. | hint=Avec « vous », le verbe finit par -ez. | rangez | rangeons | rangent
+Je ___ mon vélo. | hint=Avec « je », le verbe finit par -e. | gonfle | gonfles | gonflent
+Les poules ___ des graines. | hint=Les poules : plusieurs, comme « elles ». | picorent | picore | picores
+Mon frère ___ la vaisselle. | hint=Mon frère : un seul, comme « il ». | essuie | essuient | essuies
+Tu ___ ta chambre. | hint=Avec « tu », le verbe finit par -es. | ranges | range | rangent
+Les touristes ___ le musée. | hint=Les touristes : plusieurs, comme « ils ». | visitent | visite | visites
+Nous ___ une cabane. | hint=Avec « nous », le verbe finit par -ons. | construisons | construisez | construisent
+Le bébé ___ dans son lit. | hint=Le bébé : un seul, comme « il ». | pleure | pleurent | pleures
+Vous ___ des crêpes. | hint=Avec « vous », le verbe finit par -ez. | cuisinez | cuisinons | cuisinent
+Les abeilles ___ autour des fleurs. | hint=Les abeilles : plusieurs, comme « elles ». | volent | vole | voles
+Ma tante ___ une écharpe. | hint=Ma tante : une seule, comme « elle ». | tricote | tricotent | tricotes
+Je ___ mes amis. | hint=Avec « je », le verbe finit par -e. | salue | salues | saluent
+Les pompiers ___ le feu. | hint=Les pompiers : plusieurs, comme « ils ». | éteignent | éteint | éteins
+Tu ___ une lettre. | hint=Avec « tu », le verbe finit par -s. | écris | écrit | écrivent
+-- corrige
+Les grenouilles ___ dans la mare. | hint=Les grenouilles : plusieurs, comme « elles ». | sautent | saute | sautes
+Mon cousin ___ un trou dans le sable. | hint=Mon cousin : un seul, comme « il ». | creuse | creusent | creuses
+Tu ___ ton manteau. | hint=Avec « tu », le verbe finit par -es. | accroches | accroche | accrochent
+Nous ___ la rivière. | hint=Avec « nous », le verbe finit par -ons. | traversons | traversez | traversent
+Vous ___ vos devoirs. | hint=Avec « vous », le verbe finit par -ez. | terminez | terminons | terminent
+Les vaches ___ de l’herbe. | hint=Les vaches : plusieurs, comme « elles ». | mangent | mange | manges
+== Les terminaisons à connaître | ch | fill=v
+-- aide
+Nous ___ la porte. | hint=Avec « nous » : -ons. | poussons | poussez | poussent
+Vous ___ une chanson. | hint=Avec « vous » : -ez. | chantez | chantons | chantent
+Ils ___ le train. | hint=Avec « ils » : -ent. | attrapent | attrape | attrapez
+Tu ___ ton goûter. | hint=Avec « tu » : -s. | apportes | apporte | apportent
+Elles ___ dans la piscine. | hint=Avec « elles » : -ent. | plongent | plonge | plongez
+Je ___ mon sac. | hint=Avec « je » : -e. | prépare | prépares | préparent
+-- seul
+Vous ___ la radio. | hint=Avec « vous » : -ez. | allumez | allumons | allument
+Nous ___ des fleurs. | hint=Avec « nous » : -ons. | cueillons | cueillez | cueillent
+Ils ___ la rivière. | hint=Avec « ils » : -ent. | traversent | traverse | traversez
+Tu ___ le chien. | hint=Avec « tu » : -s. | promènes | promène | promènent
+Nous ___ en classe. | hint=Avec « nous » : -ons. | entrons | entrez | entrent
+Vous ___ les fenêtres. | hint=Avec « vous » : -ez. | ouvrez | ouvrons | ouvrent
+Elles ___ leurs vélos. | hint=Avec « elles » : -ent. | réparent | répare | réparez
+Je ___ une chanson. | hint=Avec « je » : -e. | fredonne | fredonnes | fredonnent
+Tu ___ la lumière. | hint=Avec « tu » : -s. | allumes | allume | allument
+Nous ___ la table. | hint=Avec « nous » : -ons. | débarrassons | débarrassez | débarrassent
+Ils ___ le gâteau. | hint=Avec « ils » : -ent. | partagent | partage | partagez
+Vous ___ vos mains. | hint=Avec « vous » : -ez. | lavez | lavons | lavent
+Tu ___ ta grand-mère. | hint=Avec « tu » : -s. | embrasses | embrasse | embrassent
+Elles ___ un film. | hint=Avec « elles » : -ent. | regardent | regarde | regardez
+Nous ___ la neige. | hint=Avec « nous » : -ons. | admirons | admirez | admirent
+Je ___ la porte. | hint=Avec « je » : -e. | ferme | fermes | ferment
+Vous ___ le pique-nique. | hint=Avec « vous » : -ez. | organisez | organisons | organisent
+Ils ___ les poules. | hint=Avec « ils » : -ent. | nourrissent | nourrit | nourrissez
+Tu ___ le dessert. | hint=Avec « tu » : -s. | goûtes | goûte | goûtent
+Nous ___ nos affaires. | hint=Avec « nous » : -ons (on garde le e : rangeons). | rangeons | rangez | rangent
+-- corrige
+Vous ___ un bateau. | hint=Avec « vous » : -ez. | dessinez | dessinons | dessinent
+Nous ___ la directrice. | hint=Avec « nous » : -ons. | saluons | saluez | saluent
+Ils ___ le mur. | hint=Avec « ils » : -ent. | décorent | décore | décorez
+Tu ___ ton frère. | hint=Avec « tu » : -s. | appelles | appelle | appellent
+Elles ___ la montagne. | hint=Avec « elles » : -ent. | escaladent | escalade | escaladez
+Je ___ mes lacets. | hint=Avec « je » : -e. | noue | noues | nouent
+== Je remplace le sujet | ch | fill=v
+-- aide
+Mon grand-père ___ ses tomates. | hint=Je remplace « Mon grand-père » par « il ». | arrose | arrosent | arroses
+Les roses ___ bon. | hint=Je remplace « Les roses » par « elles ». | sentent | sent | sens
+Les garçons ___ dans le ballon. | hint=Je remplace « Les garçons » par « ils ». | tapent | tape | tapes
+La voiture ___ doucement. | hint=Je remplace « La voiture » par « elle ». | freine | freinent | freines
+Les vagues ___ les rochers. | hint=Je remplace « Les vagues » par « elles ». | frappent | frappe | frappes
+Le lapin ___ une carotte. | hint=Je remplace « Le lapin » par « il ». | grignote | grignotent | grignotes
+-- seul
+Ma cousine ___ le piano. | hint=Je remplace « Ma cousine » par « elle ». | apprend | apprennent | apprends
+Les enfants ___ un bonhomme de neige. | hint=Je remplace « Les enfants » par « ils ». | fabriquent | fabrique | fabriques
+Mes amies ___ des bracelets. | hint=Je remplace « Mes amies » par « elles ». | tressent | tresse | tresses
+Le chat ___ la souris. | hint=Je remplace « Le chat » par « il ». | attrape | attrapent | attrapes
+Les pêcheurs ___ leurs filets. | hint=Je remplace « Les pêcheurs » par « ils ». | réparent | répare | répares
+La neige ___ les toits. | hint=Je remplace « La neige » par « elle ». | recouvre | recouvrent | recouvres
+Mes frères ___ leurs chambres. | hint=Je remplace « Mes frères » par « ils ». | rangent | range | ranges
+Le singe ___ à l’arbre. | hint=Je remplace « Le singe » par « il ». | grimpe | grimpent | grimpes
+Les étoiles ___ dans le ciel. | hint=Je remplace « Les étoiles » par « elles ». | brillent | brille | brilles
+Ma mère ___ la voiture. | hint=Je remplace « Ma mère » par « elle ». | conduit | conduisent | conduis
+Les joueurs ___ l’arbitre. | hint=Je remplace « Les joueurs » par « ils ». | écoutent | écoute | écoutes
+Le cuisinier ___ les légumes. | hint=Je remplace « Le cuisinier » par « il ». | coupe | coupent | coupes
+Mes parents ___ une maison. | hint=Je remplace « Mes parents » par « ils ». | achètent | achète | achètes
+La maîtresse ___ une histoire. | hint=Je remplace « La maîtresse » par « elle ». | raconte | racontent | racontes
+Les moutons ___ dans le pré. | hint=Je remplace « Les moutons » par « ils ». | broutent | broute | broutes
+Le vent ___ les feuilles. | hint=Je remplace « Le vent » par « il ». | emporte | emportent | emportes
+Les élèves ___ leur classe. | hint=Je remplace « Les élèves » par « ils ». | décorent | décore | décores
+Mon oncle ___ des oiseaux. | hint=Je remplace « Mon oncle » par « il ». | observe | observent | observes
+Les camions ___ sur l’autoroute. | hint=Je remplace « Les camions » par « ils ». | circulent | circule | circules
+Ma voisine ___ son jardin. | hint=Je remplace « Ma voisine » par « elle ». | nettoie | nettoient | nettoies
+-- corrige
+Les hiboux ___ la nuit. | hint=Je remplace « Les hiboux » par « ils ». | chassent | chasse | chasses
+Ma sœur ___ une poésie. | hint=Je remplace « Ma sœur » par « elle ». | récite | récitent | récites
+Les vaches ___ du lait. | hint=Je remplace « Les vaches » par « elles ». | donnent | donne | donnes
+Le pilote ___ l’avion. | hint=Je remplace « Le pilote » par « il ». | dirige | dirigent | diriges
+Mes cousines ___ des crêpes. | hint=Je remplace « Mes cousines » par « elles ». | préparent | prépare | prépares
+Le train ___ en gare. | hint=Je remplace « Le train » par « il ». | entre | entrent | entres
+== Plusieurs sujets | ch | fill=v
+-- aide
+Samir et Inès ___ au ballon. | hint=Je remplace « Samir et Inès » par « ils ». | jouent | joue | jouons
+Ma sœur et moi ___ la table. | hint=Je remplace « Ma sœur et moi » par « nous ». | mettons | mettent | mettez
+Toi et ton frère ___ vite. | hint=Je remplace « Toi et ton frère » par « vous ». | courez | courent | courons
+Le lion et la lionne ___ à l’ombre. | hint=Je remplace « Le lion et la lionne » par « ils ». | restent | reste | restons
+Papa et moi ___ le gâteau. | hint=Je remplace « Papa et moi » par « nous ». | décorons | décorent | décorez
+Les filles et les garçons ___ ensemble. | hint=Je remplace « Les filles et les garçons » par « ils ». | chantent | chante | chantons
+-- seul
+Toi et Nina ___ un dessin. | hint=Je remplace « Toi et Nina » par « vous ». | faites | font | faisons
+Mon cousin et moi ___ au foot. | hint=Je remplace « Mon cousin et moi » par « nous ». | jouons | jouent | jouez
+Le cheval et l’âne ___ dans le pré. | hint=Je remplace « Le cheval et l’âne » par « ils ». | broutent | broute | broutons
+Hugo et toi ___ en retard. | hint=Je remplace « Hugo et toi » par « vous ». | arrivez | arrivent | arrivons
+Maman et moi ___ des courses. | hint=Je remplace « Maman et moi » par « nous ». | faisons | font | faites
+Ma tante et mon oncle ___ en voiture. | hint=Je remplace « Ma tante et mon oncle » par « ils ». | partent | part | partons
+Toi et moi ___ une cabane. | hint=Je remplace « Toi et moi » par « nous ». | construisons | construisez | construisent
+La pluie et le vent ___ les arbres. | hint=Je remplace « La pluie et le vent » par « ils ». | secouent | secoue | secouons
+Vous et vos amis ___ au cinéma. | hint=Je remplace « Vous et vos amis » par « vous ». | allez | vont | allons
+Inès et moi ___ une histoire. | hint=Je remplace « Inès et moi » par « nous ». | inventons | inventent | inventez
+Le maître et la directrice ___ la classe. | hint=Je remplace « Le maître et la directrice » par « ils ». | visitent | visite | visitons
+Toi et ta sœur ___ le chien. | hint=Je remplace « Toi et ta sœur » par « vous ». | promenez | promènent | promenons
+Mes parents et moi ___ en vacances. | hint=Je remplace « Mes parents et moi » par « nous ». | partons | partent | partez
+Le soleil et la lune ___ dans le ciel. | hint=Je remplace « Le soleil et la lune » par « ils ». | brillent | brille | brillons
+Nina et toi ___ les fleurs. | hint=Je remplace « Nina et toi » par « vous ». | arrosez | arrosent | arrosons
+Mon père et ma grand-mère ___ le repas. | hint=Je remplace « Mon père et ma grand-mère » par « ils ». | cuisinent | cuisine | cuisinons
+Toi et tes cousins ___ sur la glace. | hint=Je remplace « Toi et tes cousins » par « vous ». | patinez | patinent | patinons
+Mon ami et moi ___ des cartes. | hint=Je remplace « Mon ami et moi » par « nous ». | échangeons | échangent | échangez
+La poule et ses poussins ___ dans la cour. | hint=Je remplace « La poule et ses poussins » par « ils ». | picorent | picore | picorons
+Le facteur et moi ___ bonjour. | hint=Je remplace « Le facteur et moi » par « nous ». | disons | disent | dites
+-- corrige
+Ma mère et moi ___ la vaisselle. | hint=Je remplace « Ma mère et moi » par « nous ». | lavons | lavent | lavez
+Toi et Hugo ___ trop fort. | hint=Je remplace « Toi et Hugo » par « vous ». | criez | crient | crions
+Les canards et les cygnes ___ sur le lac. | hint=Je remplace « Les canards et les cygnes » par « ils ». | nagent | nage | nageons
+Samir et moi ___ le chemin. | hint=Je remplace « Samir et moi » par « nous ». | cherchons | cherchent | cherchez
+Mon frère et ma sœur ___ leurs devoirs. | hint=Je remplace « Mon frère et ma sœur » par « ils ». | terminent | termine | terminons
+Toi et ton chien ___ dans le jardin. | hint=Je remplace « Toi et ton chien » par « vous ». | jouez | jouent | jouons
+== Le sujet est loin du verbe | ch | fill=v
+-- aide
+Le cartable de mes sœurs ___ très lourd. | hint=Le sujet est « le cartable » : singulier. | pèse | pèsent | pèses
+Les fleurs du jardin ___ bon. | hint=Le sujet est « les fleurs » : pluriel. | sentent | sent | sens
+La maman des chatons ___ ses petits. | hint=Le sujet est « la maman » : singulier. | lèche | lèchent | lèches
+Les joueurs de l’équipe ___ le match. | hint=Le sujet est « les joueurs » : pluriel. | gagnent | gagne | gagnes
+Le bruit des voitures ___ le bébé. | hint=Le sujet est « le bruit » : singulier. | réveille | réveillent | réveilles
+Les feuilles de l’arbre ___ en automne. | hint=Le sujet est « les feuilles » : pluriel. | tombent | tombe | tombes
+-- seul
+Le sac de mes amis ___ sur le banc. | hint=Le sujet est « le sac » : singulier. | traîne | traînent | traînes
+Les branches du sapin ___ sous la neige. | hint=Le sujet est « les branches » : pluriel. | plient | plie | plies
+Le chien de mes cousins ___ beaucoup. | hint=Le sujet est « le chien » : singulier. | grogne | grognent | grognes
+Les jouets de mon frère ___ partout. | hint=Le sujet est « les jouets » : pluriel. | traînent | traîne | traînes
+La couleur des feuilles ___ en automne. | hint=Le sujet est « la couleur » : singulier. | change | changent | changes
+Les amis de ma sœur ___ ce soir. | hint=Le sujet est « les amis » : pluriel. | arrivent | arrive | arrives
+Le bateau des pêcheurs ___ au port. | hint=Le sujet est « le bateau » : singulier. | rentre | rentrent | rentres
+Les vitres de la classe ___ au soleil. | hint=Le sujet est « les vitres » : pluriel. | brillent | brille | brilles
+La voix des enfants ___ dans la cour. | hint=Le sujet est « la voix » : singulier. | résonne | résonnent | résonnes
+Les clés de la voiture ___ sur la table. | hint=Le sujet est « les clés » : pluriel. | sont | est | es
+Le nid des oiseaux ___ de la branche. | hint=Le sujet est « le nid » : singulier. | pend | pendent | pends
+Les pages de ce vieux livre ___ . | hint=Le sujet est « les pages » : pluriel. | jaunissent | jaunit | jaunis
+Le gâteau de mes grands-parents ___ bon. | hint=Le sujet est « le gâteau » : singulier. | sent | sentent | sens
+Les rideaux de la chambre ___ la lumière. | hint=Le sujet est « les rideaux » : pluriel. | cachent | cache | caches
+La sirène des pompiers ___ fort. | hint=Le sujet est « la sirène » : singulier. | hurle | hurlent | hurles
+Les enfants du village ___ le car. | hint=Le sujet est « les enfants » : pluriel. | attendent | attend | attends
+Le chant des oiseaux ___ la forêt. | hint=Le sujet est « le chant » : singulier. | remplit | remplissent | remplis
+Les roues de mon vélo ___ . | hint=Le sujet est « les roues » : pluriel. | grincent | grince | grinces
+La maîtresse des CM1 ___ un projet. | hint=Le sujet est « la maîtresse » : singulier. | prépare | préparent | prépares
+Les tableaux du musée ___ très anciens. | hint=Le sujet est « les tableaux » : pluriel. | paraissent | paraît | parais
+-- corrige
+Le toit des maisons ___ sous la pluie. | hint=Le sujet est « le toit » : singulier. | brille | brillent | brilles
+Les chaussures de ma mère ___ neuves. | hint=Le sujet est « les chaussures » : pluriel. | sont | est | es
+Le panier de pommes ___ par terre. | hint=Le sujet est « le panier » : singulier. | tombe | tombent | tombes
+Les cris des supporters ___ le stade. | hint=Le sujet est « les cris » : pluriel. | remplissent | remplit | remplis
+La lampe du salon ___ mal. | hint=Le sujet est « la lampe » : singulier. | éclaire | éclairent | éclaires
+Les crayons de ma trousse ___ cassés. | hint=Le sujet est « les crayons » : pluriel. | sont | est | es
+== Le petit mot devant le verbe | ch | fill=v
+-- aide
+Ma mère nous ___ au cinéma. | hint=Le sujet est « ma mère », pas « nous ». | emmène | emmènent
+Les enfants le ___ . | hint=Le sujet est « les enfants », pas « le ». | cherchent | cherche
+Je leur ___ une carte. | hint=Le sujet est « je », pas « leur ». | envoie | envoient
+Mes grands-parents me ___ souvent. | hint=Le sujet est « mes grands-parents », pas « me ». | gâtent | gâte
+Tom les ___ dans son cartable. | hint=Le sujet est « Tom », pas « les ». | range | rangent
+La maîtresse leur ___ un livre. | hint=Le sujet est « la maîtresse », pas « leur ». | prête | prêtent
+-- seul
+Mon frère les ___ . | hint=Le sujet est « mon frère », pas « les ». | ramasse | ramassent
+Nos voisins nous ___ bonjour. | hint=Le sujet est « nos voisins », pas « nous ». | disent | dit
+Je les ___ dans le placard. | hint=Le sujet est « je », pas « les ». | cache | cachent
+Le chien les ___ . | hint=Le sujet est « le chien », pas « les ». | suit | suivent
+Mes parents leur ___ une lettre. | hint=Le sujet est « mes parents », pas « leur ». | écrivent | écrit
+Elle nous ___ une chanson. | hint=Le sujet est « elle », pas « nous ». | chante | chantent
+Les élèves la ___ . | hint=Le sujet est « les élèves », pas « la ». | saluent | salue
+Mon oncle me ___ un livre. | hint=Le sujet est « mon oncle », pas « me ». | donne | donnent
+Tu les ___ . | hint=Le sujet est « tu », pas « les ». | appelles | appellent
+Le facteur leur ___ un colis. | hint=Le sujet est « le facteur », pas « leur ». | apporte | apportent
+Nina le ___ . | hint=Le sujet est « Nina », pas « le ». | caresse | caressent
+Mes amies me ___ au parc. | hint=Le sujet est « mes amies », pas « me ». | retrouvent | retrouve
+Papa nous ___ à l’école. | hint=Le sujet est « papa », pas « nous ». | conduit | conduisent
+Les oiseaux les ___ . | hint=Le sujet est « les oiseaux », pas « les ». | mangent | mange
+Je te ___ mon secret. | hint=Le sujet est « je », pas « te ». | confie | confient
+Ma tante leur ___ un gâteau. | hint=Le sujet est « ma tante », pas « leur ». | prépare | préparent
+Vous les ___ . | hint=Le sujet est « vous », pas « les ». | écoutez | écoutent
+Le maître nous ___ des exercices. | hint=Le sujet est « le maître », pas « nous ». | propose | proposent
+Les pompiers les ___ . | hint=Le sujet est « les pompiers », pas « les ». | sauvent | sauve
+Mon cousin vous ___ demain. | hint=Le sujet est « mon cousin », pas « vous ». | rejoint | rejoignent
+-- corrige
+Ma grand-mère nous ___ une histoire. | hint=Le sujet est « ma grand-mère », pas « nous ». | lit | lisent
+Les enfants la ___ . | hint=Le sujet est « les enfants », pas « la ». | félicitent | félicite
+Je leur ___ la main. | hint=Le sujet est « je », pas « leur ». | serre | serrent
+Le boulanger nous ___ du pain. | hint=Le sujet est « le boulanger », pas « nous ». | vend | vendent
+Tu me ___ ton vélo. | hint=Le sujet est « tu », pas « me ». | prêtes | prêtent
+Mes cousins les ___ . | hint=Le sujet est « mes cousins », pas « les ». | invitent | invite
+== Le 2e groupe : -ir avec -iss- | ch | fill=v
+-- aide
+Nous ___ la bonne réponse. | hint=Avec « nous » : -issons. | choisissons | choisissez | choisirons
+Les spectateurs ___ les acteurs. | hint=Avec « ils » : -issent. | applaudissent | applaudit | applaudissons
+Tu ___ quand tu as honte. | hint=Avec « tu » : -is. | rougis | rougit | rougissent
+L’avion ___ sur la piste. | hint=Avec « il » : -it. | atterrit | atterris | atterrissent
+Vous ___ à la maîtresse. | hint=Avec « vous » : -issez. | obéissez | obéissons | obéissent
+Je ___ mon verre d’eau. | hint=Avec « je » : -is. | remplis | remplit | remplissent
+-- seul
+Les enfants ___ vite. | hint=Avec « ils » : -issent. | grandissent | grandit | grandissons
+Nous ___ une cabane. | hint=Avec « nous » : -issons. | bâtissons | bâtissez | bâtissent
+Elle ___ ses poules. | hint=Avec « elle » : -it. | nourrit | nourris | nourrissent
+Tu ___ ton exercice. | hint=Avec « tu » : -is. | réussis | réussit | réussissent
+Les fleurs ___ au printemps. | hint=Avec « elles » : -issent. | fleurissent | fleurit | fleurissons
+Vous ___ avant le virage. | hint=Avec « vous » : -issez. | ralentissez | ralentissons | ralentissent
+Je ___ avant de répondre. | hint=Avec « je » : -is. | réfléchis | réfléchit | réfléchissent
+Le malade ___ lentement. | hint=Avec « il » : -it. | guérit | guéris | guérissent
+Ils ___ leurs chaussures dans la boue. | hint=Avec « ils » : -issent. | salissent | salit | salissez
+Mon grand-père ___ . | hint=Avec « il » : -it. | vieillit | vieillis | vieillissent
+Nous ___ nos verres. | hint=Avec « nous » : -issons. | remplissons | remplissez | remplissent
+Tu ___ ton gâteau de fraises. | hint=Avec « tu » : -is. | garnis | garnit | garnissent
+Les feuilles ___ en automne. | hint=Avec « elles » : -issent. | jaunissent | jaunit | jaunissez
+Vous ___ un dessert. | hint=Avec « vous » : -issez. | choisissez | choisissons | choisissent
+La tomate ___ au soleil. | hint=Avec « elle » : -it. | rougit | rougis | rougissent
+Le public ___ le chanteur. | hint=Avec « il » : -it. | applaudit | applaudis | applaudissent
+Nous ___ à nos parents. | hint=Avec « nous » : -issons. | obéissons | obéissez | obéissent
+Le ciel ___ avant l’orage. | hint=Avec « il » : -it. | noircit | noircis | noircissent
+Le cuisinier ___ le poulet. | hint=Avec « il » : -it. | rôtit | rôtis | rôtissent
+Les avions ___ à l’aéroport. | hint=Avec « ils » : -issent. | atterrissent | atterrit | atterrissez
+-- corrige
+Nous ___ tous les jours. | hint=Avec « nous » : -issons. | grandissons | grandissez | grandissent
+Tu ___ ton bol de lait. | hint=Avec « tu » : -is. | remplis | remplit | remplissent
+Les arbres ___ au printemps. | hint=Avec « ils » : -issent. | fleurissent | fleurit | fleurissons
+Vous ___ bien. | hint=Avec « vous » : -issez. | réfléchissez | réfléchissons | réfléchissent
+Il ___ le plus gros gâteau. | hint=Avec « il » : -it. | choisit | choisis | choisissent
+Je ___ mon dessin. | hint=Avec « je » : -is. | réussis | réussit | réussissent
+== Pas tous les verbes en -ir | ch | ask=Lequel est du 2e groupe ? | hint=Je dis « nous… » : j’entends -iss- ?
+-- aide
+— | applaudir | sortir | venir
+— | obéir | courir | dormir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous ouvrons : pas de -iss-. | ouvrir | bâtir | nourrir
+— | réussir | tenir | mentir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous venons : pas de -iss-. | venir | guérir | ralentir
+— | fleurir | offrir | servir
+-- seul
+— | atterrir | sentir | courir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous dormons : pas de -iss-. | dormir | salir | jaunir
+— | vieillir | sortir | tenir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous courons : pas de -iss-. | courir | bâtir | punir
+— | réfléchir | mourir | venir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous servons : pas de -iss-. | servir | noircir | maigrir
+— | punir | ouvrir | sentir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous mentons : pas de -iss-. | mentir | guérir | rôtir
+— | maigrir | offrir | dormir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous sortons : pas de -iss-. | sortir | garnir | obéir
+— | ralentir | couvrir | tenir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous tenons : pas de -iss-. | tenir | nourrir | salir
+— | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | nous bâtissons | nous courons | nous sortons
+— | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | ils obéissent | ils dorment | ils viennent
+— | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | vous guérissez | vous servez | vous ouvrez
+— | ask=Avec « nous », « dormir » devient… | hint=Dormir n’est pas du 2e groupe : pas de -iss-. | nous dormons | nous dormissons
+— | ask=Avec « nous », « bâtir » devient… | hint=Bâtir est du 2e groupe : -iss-. | nous bâtissons | nous bâtons
+— | ask=Avec « nous », « sortir » devient… | hint=Sortir n’est pas du 2e groupe : pas de -iss-. | nous sortons | nous sortissons
+— | ask=Avec « nous », « obéir » devient… | hint=Obéir est du 2e groupe : -iss-. | nous obéissons | nous obéons
+— | ask=Avec « nous », « courir » devient… | hint=Courir n’est pas du 2e groupe : pas de -iss-. | nous courons | nous courissons
+-- corrige
+— | salir | venir | ouvrir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous offrons : pas de -iss-. | offrir | jaunir | punir
+— | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | elles nourrissent | elles sortent | elles courent
+— | ask=Avec « nous », « guérir » devient… | hint=Guérir est du 2e groupe : -iss-. | nous guérissons | nous guérons
+— | ask=Avec « nous », « servir » devient… | hint=Servir n’est pas du 2e groupe : pas de -iss-. | nous servons | nous servissons
+— | garnir | mentir | tenir
+== Ma méthode en 4 étapes | ch | fill=v
+-- aide
+Les joueurs de l’équipe ___ fort. | hint=Verbe, sujet, pronom : ils crient. | crient | crie
+Le frère de mes amis ___ au foot. | hint=Le sujet : je remplace « le frère » par « il ». | joue | jouent
+Toi et moi ___ un puzzle. | hint=Je remplace « Toi et moi » par « nous ». | faisons | faites | font
+Mes cousins nous ___ une carte. | hint=Le sujet est « mes cousins », pas « nous ». | envoient | envoie
+La directrice de l’école ___ les parents. | hint=Le sujet : je remplace « la directrice » par « elle ». | reçoit | reçoivent
+Nina et Samir ___ le bus. | hint=Je remplace « Nina et Samir » par « ils ». | attendent | attend
+-- seul
+Les fleurs de ma grand-mère ___ bon. | hint=Le sujet : je remplace « les fleurs » par « elles ». | sentent | sent
+Le gardien du zoo ___ les lions. | hint=Le sujet : je remplace « le gardien » par « il ». | nourrit | nourrissent
+Ton frère et toi ___ très vite. | hint=Je remplace « Ton frère et toi » par « vous ». | courez | courent | courons
+Mon père les ___ au marché. | hint=Le sujet est « mon père », pas « les ». | achète | achètent
+Les amies de ma sœur ___ ici ce soir. | hint=Le sujet : je remplace « les amies » par « elles ». | dînent | dîne
+Le cheval de mon oncle ___ dans le pré. | hint=Le sujet : je remplace « le cheval » par « il ». | galope | galopent
+Mes parents et moi ___ la mer. | hint=Je remplace « Mes parents et moi » par « nous ». | aimons | aiment | aimez
+Le maître leur ___ une poésie. | hint=Le sujet est « le maître », pas « leur ». | apprend | apprennent
+Les chiens du berger ___ les moutons. | hint=Le sujet : je remplace « les chiens » par « ils ». | gardent | garde
+La lumière des phares ___ la route. | hint=Le sujet : je remplace « la lumière » par « elle ». | éclaire | éclairent
+Ma sœur et toi ___ bien. | hint=Je remplace « Ma sœur et toi » par « vous ». | dessinez | dessinent | dessinons
+Les enfants nous ___ . | hint=Le sujet est « les enfants », pas « nous ». | saluent | salue
+Le bruit des vagues ___ le bébé. | hint=Le sujet : je remplace « le bruit » par « il ». | berce | bercent
+Mon ami et moi ___ des timbres. | hint=Je remplace « Mon ami et moi » par « nous ». | collectionnons | collectionnent | collectionnez
+Le vélo de mes cousins ___ dans le garage. | hint=Le sujet : je remplace « le vélo » par « il ». | reste | restent
+Les poules de la ferme ___ des œufs. | hint=Le sujet : je remplace « les poules » par « elles ». | pondent | pond
+Je les ___ demain. | hint=Le sujet est « je », pas « les ». | retrouve | retrouvent
+Le gâteau de Mamie ___ au four. | hint=Le sujet : je remplace « le gâteau » par « il ». | cuit | cuisent
+Les rues de la ville ___ calmes. | hint=Le sujet : je remplace « les rues » par « elles ». | sont | est
+La fille de nos voisins nous ___ . | hint=Le sujet est « la fille », pas « nous » ni « nos voisins ». | aide | aident
+-- corrige
+Les livres de mon frère ___ par terre. | hint=Le sujet : je remplace « les livres » par « ils ». | traînent | traîne
+La mère des poussins ___ dans la cour. | hint=Le sujet : je remplace « la mère » par « elle ». | picore | picorent
+Hugo et moi ___ des châteaux de sable. | hint=Je remplace « Hugo et moi » par « nous ». | construisons | construisent | construisez
+Le chef nous ___ un bon repas. | hint=Le sujet est « le chef », pas « nous ». | prépare | préparent
+Les arbres de la forêt ___ très hauts. | hint=Le sujet : je remplace « les arbres » par « ils ». | sont | est
+Le loup des contes ___ peur. | hint=Le sujet : je remplace « le loup » par « il ». | fait | font
+== Je vérifie ma phrase | ch | ask=Complète la phrase. | fill=hl
+-- aide
+Les amis de mon frère ___ au cinéma. | hint=Je remplace le sujet par un pronom : ils vont. | vont | va | allez
+Ma cousine et moi ___ un gâteau. | hint=Je remplace « Ma cousine et moi » par « nous ». | préparons | préparent | prépare
+Le chien de nos amis ___ dans le jardin. | hint=Le sujet est « le chien » : il court. | court | courent | cours
+Tu ___ tes devoirs. | hint=Avec « tu » : -s. | finis | finit | finissent
+Mes sœurs les ___ . | hint=Le sujet est « mes sœurs », pas « les » : elles appellent. | appellent | appelle | appelles
+Vous ___ une chanson. | hint=Avec « vous » : -ez. | chantez | chantons | chantent
+-- seul
+Les élèves de CM1 ___ à la piscine. | hint=Je remplace le sujet par un pronom : ils vont. | vont | va | allons
+La maman des canetons ___ sur l’étang. | hint=Le sujet est « la maman » : elle nage. | nage | nagent | nages
+Mon père et ma mère ___ en voiture. | hint=Je remplace le sujet par « ils ». | partent | part | partons
+Les roses du jardin ___ . | hint=Le sujet est « les roses » : elles fanent. | fanent | fane | fanes
+Tu ___ ton vélo. | hint=Avec « tu » : -es. | répares | répare | réparent
+Le directeur nous ___ bonjour. | hint=Le sujet est « le directeur », pas « nous » : il dit. | dit | disent | dis
+Toi et ton ami ___ trop fort. | hint=Je remplace « Toi et ton ami » par « vous ». | parlez | parlent | parlons
+Les branches de l’arbre ___ avec le vent. | hint=Le sujet est « les branches » : elles bougent. | bougent | bouge | bouges
+Nous ___ la bonne réponse. | hint=Avec « nous » : -issons. | choisissons | choisissent | choisissez
+Le sac de mes amies ___ lourd. | hint=Le sujet est « le sac » : il est. | est | sont | es
+Je leur ___ un message. | hint=Le sujet est « je », pas « leur » : j’écris. | écris | écrivent | écrit
+Les vagues de la mer ___ sur la plage. | hint=Le sujet est « les vagues » : elles roulent. | roulent | roule | roules
+Mon cousin et moi ___ un château. | hint=Je remplace « Mon cousin et moi » par « nous ». | dessinons | dessinent | dessine
+La voix du chanteur ___ dans la salle. | hint=Le sujet est « la voix » : elle résonne. | résonne | résonnent | résonnes
+Vous ___ vos chaussures. | hint=Avec « vous » : -ez. | enlevez | enlevons | enlèvent
+Les chats de ma tante ___ toute la journée. | hint=Le sujet est « les chats » : ils dorment. | dorment | dort | dors
+Elle les ___ dans le placard. | hint=Le sujet est « elle », pas « les » : elle range. | range | rangent | ranges
+La lampe de ma chambre ___ mal. | hint=Le sujet est « la lampe » : elle éclaire. | éclaire | éclairent | éclaires
+Les arbres du parc ___ au printemps. | hint=Le sujet est « les arbres » : ils fleurissent. | fleurissent | fleurit | fleuris
+Tu ___ ton goûter. | hint=Avec « tu » : -es. | manges | mange | mangent
+-- corrige
+Les camarades de ma sœur ___ ce soir. | fill=v | hint=Le sujet est « les camarades » : ils arrivent. | arrivent | arrive | arrives
+Le bateau des pirates ___ au loin. | fill=v | hint=Le sujet est « le bateau » : il navigue. | navigue | naviguent | navigues
+Ma mère et moi ___ des fleurs. | fill=v | hint=Je remplace « Ma mère et moi » par « nous ». | plantons | plantent | plante
+Tu ___ ton ballon. | fill=v | hint=Avec « tu » : -es. | gonfles | gonfle | gonflent
+Mon oncle les ___ . | fill=v | hint=Le sujet est « mon oncle », pas « les » : il accompagne. | accompagne | accompagnent | accompagnes
+Les feuilles des arbres ___ par terre. | fill=v | hint=Le sujet est « les feuilles » : elles tombent. | tombent | tombe | tombes
