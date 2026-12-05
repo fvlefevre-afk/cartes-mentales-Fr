@@ -1,0 +1,147 @@
+== La majuscule | ch | ask=Où est la majuscule ? | hint=La majuscule est la grande lettre, au début.
+-- aide
+Le chien court vite. | hint=La grande lettre au début : L. | L | c | h
+Maman lit une histoire. | hint=La grande lettre au début : M. | M | n | l
+Tom joue dans la cour. | hint=La grande lettre au début : T. | T | m | j
+La poule pond un œuf. | hint=La grande lettre au début : L. | L | p | o
+Le bébé rit. | hint=La grande lettre au début : L. | L | b | é
+Lucas saute dans la flaque. | hint=La grande lettre au début : L. | L | c | a
+-- seul
+Le soleil brille. | L | s | o
+Nina boit du lait. | N | a | b
+Le lapin a de grandes oreilles. | L | a | p
+Papi coupe le pain. | P | i | c
+La vache donne du lait. | L | v | c
+Le train part à midi. | L | t | r
+Inès dessine une fleur. | I | è | s
+Le loup a faim. | L | o | u
+La neige tombe. | L | n | e
+Mamie fait un gâteau. | M | i | e
+Le poisson nage. | L | p | o
+Hugo met son manteau. | H | g | o
+La lune est ronde. | L | u | n
+Le cheval galope. | L | c | h
+Zoé chante une chanson. | Z | é | c
+Le vent souffle fort. | L | v | n
+Mon frère lave la voiture. | M | n | f
+Le canard nage sur la mare. | L | c | a
+Sami ferme la fenêtre. | S | m | i
+La maîtresse écrit au tableau. | L | m | î
+-- corrige
+Le petit ours a froid. | L | p | t
+Lina ramasse des feuilles. | L | n | a
+Le coq chante le matin. | L | c | o
+Le facteur apporte une lettre. | L | f | a
+Noé range ses jouets. | N | é | r
+La tortue avance doucement. | L | t | o
+
+== Le point | ch | ask=Quel signe à la fin ? | hint=La phrase raconte : un point. | fill=v
+-- aide
+Emma colle une image ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
+Il pleut sur la ville ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
+Le singe grimpe à l’arbre ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
+Ma sœur porte une robe ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
+Le bateau est sur l’eau ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
+Adam lance la balle ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
+-- seul
+La grenouille saute dans l’eau ___ | . | ? | !
+Le boulanger fait du pain ___ | . | ? | !
+Jade arrose les fleurs ___ | . | ? | !
+Le pompier monte à l’échelle ___ | . | ? | !
+Le bus arrive ___ | . | ? | !
+Paul a un vélo bleu ___ | . | ? | !
+L’oiseau fait son nid ___ | . | ? | !
+Rose a perdu sa clé ___ | . | ? | !
+Le roi porte une couronne ___ | . | ? | !
+La fusée part dans le ciel ___ | . | ? | !
+Le hibou vole la nuit ___ | . | ? | !
+Maman ouvre la porte ___ | . | ? | !
+Le garçon tape dans le ballon ___ | . | ? | !
+La fée a une baguette ___ | . | ? | !
+Léo prend son cartable ___ | . | ? | !
+La pluie mouille le jardin ___ | . | ? | !
+Le mouton a de la laine ___ | . | ? | !
+Mila met ses bottes ___ | . | ? | !
+Le clown fait rire les enfants ___ | . | ? | !
+Le dragon crache du feu ___ | . | ? | !
+-- corrige
+Sacha lave ses mains | fill= | un point | un point d’interrogation | une virgule
+Le renard court dans le bois | fill= | un point | un point d’interrogation | une virgule
+La sorcière a un balai | fill= | un point | un point d’interrogation | une virgule
+Le chaton boit du lait | fill= | un point | un point d’interrogation | une virgule
+Tim fait du vélo | fill= | un point | un point d’interrogation | une virgule
+La princesse danse | fill= | un point | un point d’interrogation | une virgule
+
+== Des mots qui disent quelque chose | ch | ask=Laquelle est une phrase ? | hint=Une phrase dit qui fait quoi.
+-- aide
+— | hint=« Lucas saute dans la flaque. » dit qui fait quoi : c’est une phrase. | Lucas saute dans la flaque. | un gros ballon
+— | hint=« Le soleil brille. » dit qui fait quoi : c’est une phrase. | Le soleil brille. | la petite maison
+— | hint=« Nina boit du lait. » dit qui fait quoi : c’est une phrase. | Nina boit du lait. | un chien noir
+— | hint=« Le lapin a de grandes oreilles. » dit qui fait quoi : c’est une phrase. | Le lapin a de grandes oreilles. | une belle fleur
+— | hint=« Papi coupe le pain. » dit qui fait quoi : c’est une phrase. | Papi coupe le pain. | le vélo bleu
+— | hint=« La vache donne du lait. » dit qui fait quoi : c’est une phrase. | La vache donne du lait. | une grande tour
+-- seul
+— | Le train part à midi. | le pain chaud
+— | Inès dessine une fleur. | un ours brun
+— | Le loup a faim. | la jolie robe
+— | La neige tombe. | un vieux livre
+— | Mamie fait un gâteau. | le gâteau au chocolat
+— | Le poisson nage. | une boîte vide
+— | Hugo met son manteau. | la voiture verte
+— | La lune est ronde. | un petit lapin
+— | Le cheval galope. | le ciel bleu
+— | Zoé chante une chanson. | une souris grise
+— | Le vent souffle fort. | le grand arbre
+— | Mon frère lave la voiture. | une glace à la fraise
+— | Le canard nage sur la mare. | la chaise cassée
+— | Sami ferme la fenêtre. | un bonnet de laine
+— | La maîtresse écrit au tableau. | le lait froid
+— | Le petit ours a froid. | une étoile jaune
+— | Lina ramasse des feuilles. | un bateau blanc
+— | Le coq chante le matin. | la porte ouverte
+— | Le facteur apporte une lettre. | le loup méchant
+— | Noé range ses jouets. | une tasse de thé
+-- corrige
+— | La tortue avance doucement. | le camion du facteur
+— | Emma colle une image. | un sac lourd
+— | Il pleut sur la ville. | la cour de l’école
+— | Le singe grimpe à l’arbre. | une poule blanche
+— | Ma sœur porte une robe. | le chapeau du clown
+— | Le bateau est sur l’eau. | un nid d’oiseau
+
+== Les trois choses d’une phrase | ch | ask=Laquelle est une phrase ? | hint=Une phrase a une majuscule, un point et du sens.
+-- aide
+— | hint=Une majuscule, un point, et les mots dans le bon ordre. | Le docteur soigne Tom. | tom le soigne docteur
+— | hint=Une majuscule, un point, et les mots dans le bon ordre. | La petite fille pleure. | la petite pleure fille
+— | hint=Une majuscule, un point, et les mots dans le bon ordre. | Mon oncle conduit un camion. | oncle un conduit mon camion
+— | hint=Une majuscule, un point, et les mots dans le bon ordre. | Le pirate cherche un trésor. | pirate le trésor cherche un
+— | hint=Une majuscule, un point, et les mots dans le bon ordre. | L’âne porte un sac. | l’âne sac un porte
+— | hint=Une majuscule, un point, et les mots dans le bon ordre. | Le crocodile ouvre la bouche. | ouvre le crocodile la bouche
+-- seul
+— | La princesse danse. | princesse danse la
+— | Le chaton boit du lait. | chaton le boit du lait
+— | La sorcière a un balai. | un balai a sorcière la
+— | Le dragon crache du feu. | du feu dragon le crache
+— | La pluie mouille le jardin. | mouille pluie la jardin le
+— | La fée a une baguette. | a fée une baguette la
+— | Le hibou vole la nuit. | le nuit la vole hibou
+— | Le roi porte une couronne. | le roi couronne une porte
+— | L’oiseau fait son nid. | l’oiseau fait nid son
+— | Le bus arrive. | bus le arrive
+— | Le pompier monte à l’échelle. | l’échelle à pompier le monte
+— | Le boulanger fait du pain. | boulanger du pain le fait
+— | La grenouille saute dans l’eau. | dans la grenouille saute l’eau
+— | Le bateau est sur l’eau. | l’eau bateau est sur le
+— | Ma sœur porte une robe. | une sœur robe porte ma
+— | Le singe grimpe à l’arbre. | à grimpe l’arbre le singe
+— | Il pleut sur la ville. | pleut sur ville il la
+— | La tortue avance doucement. | tortue la doucement avance
+— | Le facteur apporte une lettre. | facteur une lettre apporte le
+— | Le coq chante le matin. | chante coq le matin le
+-- corrige
+le petit ours a froid. | ask=Que manque-t-il à cette phrase ? | la majuscule | le point | rien
+La maîtresse écrit au tableau | ask=Que manque-t-il à cette phrase ? | le point | la majuscule | rien
+mon frère lave la voiture. | ask=Que manque-t-il à cette phrase ? | la majuscule | le point | rien
+Le vent souffle fort | ask=Que manque-t-il à cette phrase ? | le point | la majuscule | rien
+le cheval galope. | ask=Que manque-t-il à cette phrase ? | la majuscule | le point | rien
+La lune est ronde | ask=Que manque-t-il à cette phrase ? | le point | la majuscule | rien

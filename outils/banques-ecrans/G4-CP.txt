@@ -1,0 +1,147 @@
+== Les noms | ch | ask=Lequel est un nom ? | hint=Je mets « un » ou « une » devant : si ça marche, c’est un nom.
+-- aide
+— | hint=On dit : un lapin. | lapin | boit | le
+— | hint=On dit : un vélo. | vélo | saute | la
+— | hint=On dit : une poule. | poule | choisit | un
+— | hint=On dit : un gâteau. | gâteau | gagne | une
+— | hint=On dit : une table. | table | finit | les
+— | hint=On dit : un cahier. | cahier | crie | des
+-- seul
+— | soleil | pleure | mon
+— | train | siffle | ma
+— | robe | regarde | le
+— | bateau | miaule | la
+— | lune | répond | un
+— | arbre | lave | une
+— | crayon | rit | les
+— | vache | dessine | des
+— | école | cherche | mon
+— | tasse | aboie | ma
+— | oiseau | écoute | le
+— | camion | tousse | la
+— | fusée | chante | un
+— | jardin | grimpe | une
+— | ballon | parle | les
+— | poisson | bondit | des
+— | étoile | prend | mon
+— | bonnet | vient | ma
+— | tortue | court | le
+— | cheval | roule | la
+-- corrige
+— | pain | arrive | un
+— | bonbon | sourit | une
+— | pomme | perd | les
+— | loup | sort | des
+— | clé | mange | mon
+— | main | boit | ma
+
+== Les verbes | ch | ask=Lequel est un verbe ? | hint=Le verbe dit ce que l’on fait.
+-- aide
+— | hint=« Il chante » : c’est ce qu’il fait. | chante | cahier | une
+— | hint=« Il rit » : c’est ce qu’il fait. | rit | robe | les
+— | hint=« Il pleure » : c’est ce qu’il fait. | pleure | arbre | des
+— | hint=« Il boit » : c’est ce qu’il fait. | boit | école | mon
+— | hint=« Il roule » : c’est ce qu’il fait. | roule | camion | ma
+— | hint=« Il grimpe » : c’est ce qu’il fait. | grimpe | ballon | le
+-- seul
+— | dessine | bonnet | la
+— | siffle | pain | un
+— | saute | loup | une
+— | arrive | lapin | les
+— | parle | gâteau | des
+— | cherche | soleil | mon
+— | regarde | bateau | ma
+— | choisit | crayon | le
+— | sourit | tasse | la
+— | bondit | fusée | un
+— | aboie | poisson | une
+— | miaule | tortue | les
+— | gagne | bonbon | des
+— | perd | clé | mon
+— | prend | vélo | ma
+— | écoute | table | le
+— | répond | train | la
+— | finit | lune | un
+— | sort | vache | une
+— | vient | oiseau | les
+-- corrige
+— | tousse | jardin | des
+— | lave | étoile | mon
+— | crie | cheval | ma
+— | chante | pomme | le
+— | rit | main | la
+— | pleure | poule | un
+
+== Les petits mots | ch | ask=Lequel est un petit mot ? | hint=le, la, un, une, les, des : petits mots devant le nom.
+-- aide
+— | hint=« le » se met devant un nom. | le | vélo | pleure
+— | hint=« la » se met devant un nom. | la | soleil | grimpe
+— | hint=« un » se met devant un nom. | un | arbre | saute
+— | hint=« une » se met devant un nom. | une | oiseau | cherche
+— | hint=« les » se met devant un nom. | les | poisson | sourit
+— | hint=« des » se met devant un nom. | des | pain | miaule
+-- seul
+— | mon | main | prend
+— | ma | table | finit
+— | le | bateau | tousse
+— | la | école | mange
+— | un | jardin | rit
+— | une | tortue | roule
+— | les | loup | siffle
+— | des | poule | parle
+— | mon | train | choisit
+— | ma | crayon | aboie
+— | le | camion | perd
+— | la | étoile | répond
+— | un | bonbon | vient
+— | une | lapin | crie
+— | les | cahier | chante
+— | des | lune | boit
+— | mon | tasse | dessine
+— | ma | ballon | arrive
+— | le | cheval | regarde
+— | la | clé | bondit
+-- corrige
+— | un | gâteau | gagne
+— | une | robe | écoute
+— | les | vache | sort
+— | des | fusée | lave
+— | mon | bonnet | court
+— | ma | pomme | pleure
+
+== Je range dans la bonne boîte | ch | ask={x} : nom, verbe ou petit mot ?
+-- aide
+— | x=train | hint=On peut dire : un ou une train. | nom | verbe | petit mot
+— | x=arrive | hint=C’est ce que l’on fait : il arrive. | verbe | nom | petit mot
+— | x=des | hint=Il se met devant un nom. | petit mot | nom | verbe
+— | x=bateau | hint=On peut dire : un ou une bateau. | nom | verbe | petit mot
+— | x=cherche | hint=C’est ce que l’on fait : il cherche. | verbe | nom | petit mot
+— | x=mon | hint=Il se met devant un nom. | petit mot | nom | verbe
+-- seul
+— | x=arbre | nom | verbe | petit mot
+— | x=choisit | verbe | nom | petit mot
+— | x=ma | petit mot | nom | verbe
+— | x=vache | nom | verbe | petit mot
+— | x=bondit | verbe | nom | petit mot
+— | x=le | petit mot | nom | verbe
+— | x=tasse | nom | verbe | petit mot
+— | x=miaule | verbe | nom | petit mot
+— | x=la | petit mot | nom | verbe
+— | x=camion | nom | verbe | petit mot
+— | x=perd | verbe | nom | petit mot
+— | x=un | petit mot | nom | verbe
+— | x=jardin | nom | verbe | petit mot
+— | x=écoute | verbe | nom | petit mot
+— | x=une | petit mot | nom | verbe
+— | x=poisson | nom | verbe | petit mot
+— | x=finit | verbe | nom | petit mot
+— | x=les | petit mot | nom | verbe
+— | x=bonnet | nom | verbe | petit mot
+— | x=vient | verbe | nom | petit mot
+-- corrige
+— | x=cheval | nom | verbe | petit mot
+— | x=lave | verbe | nom | petit mot
+— | x=bonbon | nom | verbe | petit mot
+— | x=mange | verbe | nom | petit mot
+— | x=loup | nom | verbe | petit mot
+— | x=chante | verbe | nom | petit mot

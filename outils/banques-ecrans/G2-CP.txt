@@ -1,0 +1,147 @@
+== Je raconte | ch | ask=Quel signe à la fin ? | hint=Je raconte : un point. | fill=v
+-- aide
+Le chien court vite ___ | hint=Je raconte quelque chose : un point. | . | ? | !
+Maman lit une histoire ___ | hint=Je raconte quelque chose : un point. | . | ? | !
+Tom joue dans la cour ___ | hint=Je raconte quelque chose : un point. | . | ? | !
+La poule pond un œuf ___ | hint=Je raconte quelque chose : un point. | . | ? | !
+Le bébé rit ___ | hint=Je raconte quelque chose : un point. | . | ? | !
+Lucas saute dans la flaque ___ | hint=Je raconte quelque chose : un point. | . | ? | !
+-- seul
+Le soleil brille ___ | . | ? | !
+Nina boit du lait ___ | . | ? | !
+Le lapin a de grandes oreilles ___ | . | ? | !
+Papi coupe le pain ___ | . | ? | !
+La vache donne du lait ___ | . | ? | !
+Le train part à midi ___ | . | ? | !
+Inès dessine une fleur ___ | . | ? | !
+Le loup a faim ___ | . | ? | !
+La neige tombe ___ | . | ? | !
+Mamie fait un gâteau ___ | . | ? | !
+Le poisson nage ___ | . | ? | !
+Hugo met son manteau ___ | . | ? | !
+La lune est ronde ___ | . | ? | !
+Le cheval galope ___ | . | ? | !
+Zoé chante une chanson ___ | . | ? | !
+Le vent souffle fort ___ | . | ? | !
+Mon frère lave la voiture ___ | . | ? | !
+Le canard nage sur la mare ___ | . | ? | !
+La maîtresse écrit au tableau ___ | . | ? | !
+Le petit ours a froid ___ | . | ? | !
+-- corrige
+Lina ramasse des feuilles | fill= | un point | un point d’interrogation | une virgule
+Le coq chante le matin | fill= | un point | un point d’interrogation | une virgule
+Le facteur apporte une lettre | fill= | un point | un point d’interrogation | une virgule
+Noé range ses jouets | fill= | un point | un point d’interrogation | une virgule
+La tortue avance doucement | fill= | un point | un point d’interrogation | une virgule
+Emma colle une image | fill= | un point | un point d’interrogation | une virgule
+
+== Je demande | ch | ask=Quel signe à la fin ? | hint=Je demande : un point d’interrogation. | fill=v
+-- aide
+Où est mon ballon ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
+Qui veut du gâteau ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
+Tu viens jouer ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
+Où sont mes bottes ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
+Est-ce que tu as faim ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
+Quel âge as-tu ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
+-- seul
+Qui a pris ma gomme ___ | ? | . | !
+Qui a ouvert la fenêtre ___ | ? | . | !
+Tu as vu le loup ___ | ? | . | !
+Où va le train ___ | ? | . | !
+Qui chante si fort ___ | ? | . | !
+Tu aimes les frites ___ | ? | . | !
+Où habite ta mamie ___ | ? | . | !
+Qui a mangé le pain ___ | ? | . | !
+Tu veux un bonbon ___ | ? | . | !
+Comment tu t’appelles ___ | ? | . | !
+Où est le chien ___ | ? | . | !
+Tu as fini ton dessin ___ | ? | . | !
+Est-ce que la mer est froide ___ | ? | . | !
+Pourquoi tu pleures ___ | ? | . | !
+Tu as un vélo ___ | ? | . | !
+Où se cache la souris ___ | ? | . | !
+Qui a un crayon bleu ___ | ? | . | !
+Quand part le bus ___ | ? | . | !
+Tu joues avec moi ___ | ? | . | !
+Où sont les clés ___ | ? | . | !
+-- corrige
+Qui a peur du noir | fill= | un point d’interrogation | un point | une virgule
+Tu as vu mon doudou | fill= | un point d’interrogation | un point | une virgule
+Est-ce que le lapin saute | fill= | un point d’interrogation | un point | une virgule
+Où vit le hibou | fill= | un point d’interrogation | un point | une virgule
+Tu veux de l’eau | fill= | un point d’interrogation | un point | une virgule
+Tu as froid | fill= | un point d’interrogation | un point | une virgule
+
+== J’ordonne | ch | ask=Laquelle donne un ordre ? | hint=Un ordre dit : « fais quelque chose ».
+-- aide
+— | hint=« Prends ton manteau. » : on demande de faire quelque chose. | Prends ton manteau. | Zoé chante une chanson.
+— | hint=« Mange ta soupe. » : on demande de faire quelque chose. | Mange ta soupe. | Le vent souffle fort.
+— | hint=« Range tes jouets. » : on demande de faire quelque chose. | Range tes jouets. | Mon frère lave la voiture.
+— | hint=« Viens ici. » : on demande de faire quelque chose. | Viens ici. | Le canard nage sur la mare.
+— | hint=« Lave tes mains. » : on demande de faire quelque chose. | Lave tes mains. | La maîtresse écrit au tableau.
+— | hint=« Assieds-toi. » : on demande de faire quelque chose. | Assieds-toi. | Le petit ours a froid.
+-- seul
+— | Écoute bien. | Lina ramasse des feuilles.
+— | Donne-moi la balle. | Le coq chante le matin.
+— | Ouvre la boîte. | Le facteur apporte une lettre.
+— | Tiens la rampe. | Noé range ses jouets.
+— | Mets ton bonnet. | La tortue avance doucement.
+— | Lève la main. | Emma colle une image.
+— | Va au lit. | Il pleut sur la ville.
+— | Bois ton lait. | Le singe grimpe à l’arbre.
+— | Cours vite. | Le bateau est sur l’eau.
+— | Tourne la page. | Adam lance la balle.
+— | Colle l’image. | La grenouille saute dans l’eau.
+— | Écris ton prénom. | Le boulanger fait du pain.
+— | Fais un dessin. | Jade arrose les fleurs.
+— | Saute dans l’eau. | Le pompier monte à l’échelle.
+— | Éteins la lumière. | Le bus arrive.
+— | Chante avec nous. | Paul a un vélo bleu.
+— | Lis ce livre. | L’oiseau fait son nid.
+— | Attends ton frère. | Rose a perdu sa clé.
+— | Range ton cartable. | La fusée part dans le ciel.
+— | Arrose les fleurs. | Ali mange une banane.
+-- corrige
+— | Brosse tes dents. | Le hibou vole la nuit.
+— | Montre ton cahier. | Le garçon tape dans le ballon.
+— | Ramasse les papiers. | La fée a une baguette.
+— | Tape dans tes mains. | Léo prend son cartable.
+— | Dis bonjour. | La pluie mouille le jardin.
+— | Prends ta gourde. | Le mouton a de la laine.
+
+== Je dis non | ch | ask=Pour dire non : | hint=ne avant le verbe, pas après.
+-- aide
+Le chien ___ bouge pas. | hint=ne avant « bouge », pas après. | ne | pas | non
+Le bébé ne pleure ___. | hint=ne avant « pleure », pas après. | pas | ne | non
+Tom ___ court pas. | hint=ne avant « court », pas après. | ne | pas | non
+La poule ne chante ___. | hint=ne avant « chante », pas après. | pas | ne | non
+Le loup ___ mange pas. | hint=ne avant « mange », pas après. | ne | pas | non
+Nina ne danse ___. | hint=ne avant « danse », pas après. | pas | ne | non
+-- seul
+Le soleil ___ brille pas. | ne | pas | non
+Le train ne part ___. | pas | ne | non
+Maman ___ lit pas. | ne | pas | non
+La tortue ne saute ___. | pas | ne | non
+Le poisson ___ vole pas. | ne | pas | non
+Papi ne chante ___. | pas | ne | non
+La neige ___ tombe pas. | ne | pas | non
+Le bus ne roule ___. | pas | ne | non
+Le vent ___ souffle pas. | ne | pas | non
+Lucas ne pleure ___. | pas | ne | non
+La vache ___ nage pas. | ne | pas | non
+Zoé ne joue ___. | pas | ne | non
+Le lapin ___ boude pas. | ne | pas | non
+La lune ne brille ___. | pas | ne | non
+Le clown ___ rit pas. | ne | pas | non
+Inès ne crie ___. | pas | ne | non
+Le bateau ___ coule pas. | ne | pas | non
+Le cheval ne galope ___. | pas | ne | non
+Mon frère ___ triche pas. | ne | pas | non
+La fusée ne vole ___. | pas | ne | non
+-- corrige
+— | ask=Laquelle dit non ? | Le roi ne danse pas. | Le roi danse.
+— | ask=Laquelle dit non ? | Le hibou ne chante pas. | Le hibou chante.
+— | ask=Laquelle dit non ? | Hugo ne tombe pas. | Hugo tombe.
+— | ask=Laquelle dit non ? | La pluie ne tombe pas. | La pluie tombe.
+— | ask=Laquelle dit non ? | Le pompier ne court pas. | Le pompier court.
+— | ask=Laquelle dit non ? | Le singe ne grimpe pas. | Le singe grimpe.

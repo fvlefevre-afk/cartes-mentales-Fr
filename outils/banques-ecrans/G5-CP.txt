@@ -1,0 +1,147 @@
+== Qui fait l’action ? | ch | ask=Quelle forme du verbe ? | hint=Un seul : le verbe finit par e. | fill=v
+-- aide
+Le bébé ___. | hint=« Le bébé » : un seul. | pleure | pleurent
+La poule ___. | hint=« La poule » : un seul. | chante | chantent
+Le cheval ___. | hint=« Le cheval » : un seul. | galope | galopent
+Le bus ___. | hint=« Le bus » : un seul. | roule | roulent
+Le singe ___. | hint=« Le singe » : un seul. | grimpe | grimpent
+L’oiseau ___. | hint=« L’oiseau » : un seul. | vole | volent
+-- seul
+La cloche ___. | sonne | sonnent
+Le train ___. | siffle | sifflent
+Le poisson ___. | nage | nagent
+Le clown ___. | danse | dansent
+La fille ___. | joue | jouent
+Le lapin ___. | saute | sautent
+Le soleil ___. | brille | brillent
+La feuille ___. | tombe | tombent
+Le garçon ___. | crie | crient
+Le loup ___. | marche | marchent
+Le perroquet ___. | parle | parlent
+Le pirate ___. | cherche | cherchent
+La toupie ___. | tourne | tournent
+Le facteur ___. | arrive | arrivent
+La luge ___. | glisse | glissent
+Le marin ___. | rame | rament
+Le canard ___. | nage | nagent
+Le bébé ___. | joue | jouent
+La maîtresse ___. | parle | parlent
+Le coq ___. | chante | chantent
+-- corrige
+Le ballon ___. | roule | roulent
+Le petit ours ___. | tremble | tremblent
+La cheminée ___. | fume | fument
+Le papillon ___. | vole | volent
+Le singe ___. | saute | sautent
+Le cochon ___. | rentre | rentrent
+
+== Plusieurs sujets | ch | ask=Quelle forme du verbe ? | hint=Plusieurs : le verbe finit par -ent. | fill=v
+-- aide
+Les bébés ___. | hint=« Les bébés » : plusieurs, -ent. | pleurent | pleure
+Les poules ___. | hint=« Les poules » : plusieurs, -ent. | chantent | chante
+Les chevaux ___. | hint=« Les chevaux » : plusieurs, -ent. | galopent | galope
+Les bus ___. | hint=« Les bus » : plusieurs, -ent. | roulent | roule
+Les singes ___. | hint=« Les singes » : plusieurs, -ent. | grimpent | grimpe
+Les oiseaux ___. | hint=« Les oiseaux » : plusieurs, -ent. | volent | vole
+-- seul
+Les cloches ___. | sonnent | sonne
+Les trains ___. | sifflent | siffle
+Les poissons ___. | nagent | nage
+Les clowns ___. | dansent | danse
+Les filles ___. | jouent | joue
+Les lapins ___. | sautent | saute
+Les étoiles ___. | brillent | brille
+Les feuilles ___. | tombent | tombe
+Les garçons ___. | crient | crie
+Les loups ___. | marchent | marche
+Les perroquets ___. | parlent | parle
+Les pirates ___. | cherchent | cherche
+Les toupies ___. | tournent | tourne
+Les élèves ___. | arrivent | arrive
+Les luges ___. | glissent | glisse
+Les marins ___. | rament | rame
+Les canards ___. | nagent | nage
+Les enfants ___. | dansent | danse
+Les mamans ___. | parlent | parle
+Les coqs ___. | chantent | chante
+-- corrige
+Les billes ___. | roulent | roule
+Les moutons ___. | rentrent | rentre
+Les fusées ___. | volent | vole
+Les papillons ___. | volent | vole
+Les grenouilles ___. | sautent | saute
+Les cochons ___. | crient | crie
+
+== La fin du verbe | ch | ask=Quelle forme ? | hint=nous -ons, vous -ez, ils -ent. | fill=v
+-- aide
+Nous ___. | hint=Avec nous : -ons. | chantons | chantez | chantent
+Vous ___. | hint=Avec vous : -ez. | roulez | roulons | roulent
+Ils ___. | hint=Avec ils : -ent. | sonnent | sonnons | sonnez
+Nous ___. | hint=Avec nous : -ons. | arrivons | arrivez | arrivent
+Vous ___. | hint=Avec vous : -ez. | grattez | grattons | grattent
+Elles ___. | hint=Avec elles : -ent. | crient | crions | criez
+-- seul
+Tu ___. | marches | marchons | marchez
+Nous ___. | tirons | tirez | tirent
+Vous ___. | fumez | fumons | fument
+Ils ___. | sautent | sautons | sautez
+Je ___. | tombe | tombons | tombez
+Nous ___. | ramons | ramez | rament
+Vous ___. | galopez | galopons | galopent
+Elles ___. | jouent | jouons | jouez
+Nous ___. | sifflons | sifflez | sifflent
+Vous ___. | brossez | brossons | brossent
+Ils ___. | rentrent | rentrons | rentrez
+Nous ___. | cherchons | cherchez | cherchent
+Vous ___. | pleurez | pleurons | pleurent
+Elles ___. | parlent | parlons | parlez
+Tu ___. | tournes | tournons | tournez
+Nous ___. | passons | passez | passent
+Vous ___. | nagez | nageons | nagent
+Ils ___. | volent | volons | volez
+Je ___. | glisse | glissons | glissez
+Nous ___. | brillons | brillez | brillent
+-- corrige
+Vous ___. | dansez | dansons | dansent
+Elles ___. | grimpent | grimpons | grimpez
+Nous ___. | dessinons | dessinez | dessinent
+Vous ___. | trembez | trembons | trembent
+Ils ___. | chantent | chantons | chantez
+Nous ___. | roulons | roulez | roulent
+
+== Je remplace le sujet | ch | ask=Quelle forme du verbe ? | hint=Un seul : -e ; plusieurs : -ent. | fill=v
+-- aide
+La poule ___. | hint=« La poule » : un seul. | chante | chantent
+Les chevaux ___. | hint=« Les chevaux » : plusieurs, -ent. | galopent | galope
+Le singe ___. | hint=« Le singe » : un seul. | grimpe | grimpent
+Les oiseaux ___. | hint=« Les oiseaux » : plusieurs, -ent. | volent | vole
+Le train ___. | hint=« Le train » : un seul. | siffle | sifflent
+Les poissons ___. | hint=« Les poissons » : plusieurs, -ent. | nagent | nage
+-- seul
+La fille ___. | joue | jouent
+Les lapins ___. | sautent | saute
+La feuille ___. | tombe | tombent
+Les garçons ___. | crient | crie
+Le perroquet ___. | parle | parlent
+Les pirates ___. | cherchent | cherche
+Le facteur ___. | arrive | arrivent
+Les luges ___. | glissent | glisse
+Le canard ___. | nage | nagent
+Les enfants ___. | dansent | danse
+Le coq ___. | chante | chantent
+Les billes ___. | roulent | roule
+La cheminée ___. | fume | fument
+Les papillons ___. | volent | vole
+Le cochon ___. | rentre | rentrent
+Les bébés ___. | pleurent | pleure
+Le cheval ___. | galope | galopent
+Les bus ___. | roulent | roule
+L’oiseau ___. | vole | volent
+Les cloches ___. | sonnent | sonne
+-- corrige
+Le poisson ___. | nage | nagent
+Les clowns ___. | dansent | danse
+Le lapin ___. | saute | sautent
+Les étoiles ___. | brillent | brille
+Le garçon ___. | crie | crient
+Les loups ___. | marchent | marche

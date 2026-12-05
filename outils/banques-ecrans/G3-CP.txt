@@ -1,0 +1,147 @@
+== Masculin ou féminin | ch | ask={x} : masculin ou féminin ? | hint=un, le, mon : masculin ; une, la, ma : féminin.
+-- aide
+— | x=un gros ballon | hint=« un » : masculin. | masculin | féminin
+— | x=une jolie robe | hint=« une » : féminin. | féminin | masculin
+— | x=le vélo | hint=« le » : masculin. | masculin | féminin
+— | x=la table | hint=« la » : féminin. | féminin | masculin
+— | x=ma trousse | hint=« ma » : féminin. | féminin | masculin
+— | x=un camion | hint=« un » : masculin. | masculin | féminin
+-- seul
+— | x=une poule | féminin | masculin
+— | x=le soleil | masculin | féminin
+— | x=la lune | féminin | masculin
+— | x=un livre | masculin | féminin
+— | x=une tasse | féminin | masculin
+— | x=le gâteau | masculin | féminin
+— | x=ma poupée | féminin | masculin
+— | x=un lapin | masculin | féminin
+— | x=la neige | féminin | masculin
+— | x=un crayon | masculin | féminin
+— | x=une fleur | féminin | masculin
+— | x=le loup | masculin | féminin
+— | x=une moto | féminin | masculin
+— | x=le chien | masculin | féminin
+— | x=la fenêtre | féminin | masculin
+— | x=un bateau | masculin | féminin
+— | x=une souris | féminin | masculin
+— | x=le train | masculin | féminin
+— | x=ma maman | féminin | masculin
+— | x=un oiseau | masculin | féminin
+-- corrige
+— | x=une étoile | féminin | masculin
+— | x=le pain | masculin | féminin
+— | x=la mer | féminin | masculin
+— | x=un arbre | masculin | féminin
+— | x=une vache | féminin | masculin
+— | x=le roi | masculin | féminin
+
+== Un ou plusieurs | ch | ask={x} : un seul ou plusieurs ? | hint=des, les : plusieurs ; un, une, le, la : un seul.
+-- aide
+— | x=un ballon | hint=« un » : un seul. | un seul | plusieurs
+— | x=des fleurs | hint=« des » : plusieurs. | plusieurs | un seul
+— | x=une poule | hint=« une » : un seul. | un seul | plusieurs
+— | x=les enfants | hint=« les » : plusieurs. | plusieurs | un seul
+— | x=le cheval | hint=« le » : un seul. | un seul | plusieurs
+— | x=des étoiles | hint=« des » : plusieurs. | plusieurs | un seul
+-- seul
+— | x=la voiture | un seul | plusieurs
+— | x=des bonbons | plusieurs | un seul
+— | x=un oiseau | un seul | plusieurs
+— | x=les vaches | plusieurs | un seul
+— | x=une maison | un seul | plusieurs
+— | x=des crayons | plusieurs | un seul
+— | x=le bateau | un seul | plusieurs
+— | x=des livres | plusieurs | un seul
+— | x=une fourmi | un seul | plusieurs
+— | x=les arbres | plusieurs | un seul
+— | x=un loup | un seul | plusieurs
+— | x=des billes | plusieurs | un seul
+— | x=la lune | un seul | plusieurs
+— | x=des chaussettes | plusieurs | un seul
+— | x=un gâteau | un seul | plusieurs
+— | x=les poissons | plusieurs | un seul
+— | x=une tortue | un seul | plusieurs
+— | x=des bottes | plusieurs | un seul
+— | x=le soleil | un seul | plusieurs
+— | x=les moutons | plusieurs | un seul
+-- corrige
+— | x=une fusée | un seul | plusieurs
+— | x=des cerises | plusieurs | un seul
+— | x=un camion | un seul | plusieurs
+— | x=les nuages | plusieurs | un seul
+— | x=une souris | un seul | plusieurs
+— | x=des gommes | plusieurs | un seul
+
+== Tous les mots changent | ch | ask=Quel mot va dans le groupe ? | hint=Tous les mots du groupe vont ensemble. | fill=circ
+-- aide
+une grande ___ | hint=Les mots du groupe vont ensemble : une grande tour. | tour | arbre | bateaux
+un gros ___ | hint=Les mots du groupe vont ensemble : un gros chien. | chien | poule | souris
+des jolies ___ | hint=Les mots du groupe vont ensemble : des jolies fleurs. | fleurs | fleur | ballon
+une grosse ___ | hint=Les mots du groupe vont ensemble : une grosse vache. | vache | cochon | lapins
+un grand ___ | hint=Les mots du groupe vont ensemble : un grand arbre. | arbre | maison | fleurs
+des gros ___ | hint=Les mots du groupe vont ensemble : des gros camions. | camions | camion | tortue
+-- seul
+une jolie ___ | robe | bonnet | robes
+un joli ___ | dessin | image | dessins
+des grands ___ | arbres | arbre | table
+une belle ___ | étoile | soleil | étoiles
+un beau ___ | bateau | fusée | bateaux
+des belles ___ | fleurs | fleur | gâteau
+une ___ maman | gentille | gentil | gentils
+un ___ papi | gentil | gentille | gentilles
+une souris ___ | grise | gris | grises
+un chien ___ | noir | noire | noires
+une voiture ___ | verte | vert | verts
+un vélo ___ | vert | verte | vertes
+des ballons ___ | bleus | bleu | bleue
+une robe ___ | bleue | bleu | bleus
+des poules ___ | noires | noire | noir
+un gros ___ | lapin | tortue | lapins
+une grosse ___ | pomme | melon | pommes
+des ___ crayons | grands | grand | grande
+une ___ tasse | grande | grand | grands
+un ___ loup | gros | grosse | grosses
+-- corrige
+des ___ étoiles | jolies | joli | jolie
+une table ___ | ronde | rond | ronds
+un ballon ___ | rond | ronde | rondes
+des ___ maisons | grandes | grand | grande
+une ___ vache | grosse | gros | grosses
+un ___ gâteau | bon | bonne | bonnes
+
+== Les trois petits mots | ch | hint=un, une : un seul ; des : plusieurs.
+-- aide
+— | ask=Où y a-t-il plusieurs lapins ? | hint=« des » : plusieurs. | des lapins | un lapin
+— | ask=Où y a-t-il une seule poule ? | hint=« une » : un seul. | une poule | des poules
+— | ask=Où y a-t-il plusieurs ballons ? | hint=« des » : plusieurs. | des ballons | un ballon
+— | ask=Où y a-t-il une seule fleur ? | hint=« une » : un seul. | une fleur | des fleurs
+— | ask=Où y a-t-il plusieurs chiens ? | hint=« des » : plusieurs. | des chiens | un chien
+— | ask=Où y a-t-il un seul vélo ? | hint=« un » : un seul. | un vélo | des vélos
+-- seul
+— | ask=Où y a-t-il plusieurs étoiles ? | des étoiles | une étoile
+— | ask=Où y a-t-il un seul loup ? | un loup | des loups
+— | ask=Où y a-t-il plusieurs vaches ? | des vaches | une vache
+— | ask=Où y a-t-il une seule tortue ? | une tortue | des tortues
+— | ask=Où y a-t-il plusieurs gâteaux ? | des gâteaux | un gâteau
+— | ask=Où y a-t-il un seul crayon ? | un crayon | des crayons
+— | ask=Où y a-t-il plusieurs robes ? | des robes | une robe
+— | ask=Où y a-t-il une seule voiture ? | une voiture | des voitures
+— | ask=Où y a-t-il plusieurs arbres ? | des arbres | un arbre
+— | ask=Où y a-t-il plusieurs bateaux ? | des bateaux | un bateau
+— | ask=Où y a-t-il une seule lune ? | une lune | des lunes
+— | ask=Où y a-t-il plusieurs moutons ? | des moutons | un mouton
+— | ask=Où y a-t-il une seule tasse ? | une tasse | des tasses
+— | ask=Où y a-t-il plusieurs livres ? | des livres | un livre
+— | ask=Où y a-t-il un seul cheval ? | un cheval | des chevaux
+— | ask=Où y a-t-il plusieurs billes ? | des billes | une bille
+— | ask=Où y a-t-il un seul oiseau ? | un oiseau | des oiseaux
+— | ask=Où y a-t-il plusieurs trains ? | des trains | un train
+— | ask=Où y a-t-il une seule fusée ? | une fusée | des fusées
+— | ask=Où y a-t-il plusieurs poissons ? | des poissons | un poisson
+-- corrige
+— | ask=Où y a-t-il une seule clé ? | une clé | des clés
+— | ask=Où y a-t-il plusieurs camions ? | des camions | un camion
+— | ask=Où y a-t-il un seul bonnet ? | un bonnet | des bonnets
+— | ask=Où y a-t-il plusieurs cerises ? | des cerises | une cerise
+— | ask=Où y a-t-il une seule fourmi ? | une fourmi | des fourmis
+— | ask=Où y a-t-il plusieurs ours ? | des ours | un ours
