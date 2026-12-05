@@ -1,0 +1,216 @@
+== J’écris -tion | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Le plus fréquent : -tion.
+-- aide
+une addi___ | hint=Le plus fréquent : -tion. | tion | sion | ssion
+une puni___ | hint=Le plus fréquent : -tion. | tion | sion | ssion
+la récréa___ | hint=Le plus fréquent : -tion. | tion | sion | ssion
+la nata___ | hint=Le plus fréquent : -tion. | tion | sion | ssion
+une solu___ | hint=Le plus fréquent : -tion. | tion | sion | ssion
+une émo___ | hint=Le plus fréquent : -tion. | tion | sion | ssion
+-- seul
+une opéra___ | tion | sion | ssion
+une soustrac___ | tion | sion | ssion
+une multiplica___ | tion | sion | ssion
+une situa___ | tion | sion | ssion
+la respira___ | tion | sion | ssion
+une collec___ | tion | sion | ssion
+la direc___ | tion | sion | ssion
+une construc___ | tion | sion | ssion
+une posi___ | tion | sion | ssion
+une condi___ | tion | sion | ssion
+une por___ de gâteau | tion | sion | ssion
+une po___ magique | tion | sion | ssion
+une sta___ de métro | tion | sion | ssion
+une frac___ | tion | sion | ssion
+une créa___ | tion | sion | ssion
+la prépara___ | tion | sion | ssion
+l’imagina___ | tion | sion | ssion
+une réac___ | tion | sion | ssion
+la protec___ | tion | sion | ssion
+une correc___ | tion | sion | ssion
+-- corrige
+une information | fill= | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+l’éducation | fill= | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une invitation | fill= | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une récitation | fill= | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une observation | fill= | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une définition | fill= | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+== J’écris -sion | ch | ask=Complète avec la bonne fin. | fill=hl | hint=J’entends « z » ou « s » ?
+-- aide
+la vi___ | hint=Après i, j’entends « z » : -sion. | sion | tion | ssion
+la télévi___ | hint=Après i, j’entends « z » : -sion. | sion | tion | ssion
+une explo___ | hint=Après o, j’entends « z » : -sion. | sion | tion | ssion
+une divi___ | hint=Après i, j’entends « z » : -sion. | sion | tion | ssion
+une occa___ | hint=Après a, j’entends « z » : -sion. | sion | tion | ssion
+une inten___ | hint=Après n : -tion. | tion | sion | ssion
+-- seul
+une révi___ | sion | tion | ssion
+une conclu___ | sion | tion | ssion
+une illu___ | sion | tion | ssion
+la confu___ | sion | tion | ssion
+une colli___ | sion | tion | ssion
+des provi___s | sion | tion | ssion
+la préci___ | sion | tion | ssion
+une éva___ | sion | tion | ssion
+la fu___ | sion | tion | ssion
+l’éro___ | sion | tion | ssion
+une éclo___ | sion | tion | ssion
+une allu___ | sion | tion | ssion
+la persua___ | sion | tion | ssion
+une inci___ | sion | tion | ssion
+une men___ | tion | sion | ssion
+une conven___ | tion | sion | ssion
+la préven___ | tion | sion | ssion
+une interven___ | tion | sion | ssion
+une préten___ | tion | sion | ssion
+une fonc___ | tion | sion | ssion
+-- corrige
+une invasion | fill= | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+la division | fill= | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une explosion | fill= | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une intention | fill= | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une mention | fill= | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une conclusion | fill= | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+== J’écris -ssion | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Entre deux voyelles, le son « s » s’écrit ss.
+-- aide
+une émi___ | hint=Entre deux voyelles : ss. | ssion | tion | sion
+une admi___ | hint=Entre deux voyelles : ss. | ssion | tion | sion
+une discu___ | hint=Entre deux voyelles : ss. | ssion | tion | sion
+une impre___ | hint=Entre deux voyelles : ss. | ssion | tion | sion
+une expre___ | hint=Entre deux voyelles : ss. | ssion | tion | sion
+une profe___ | hint=Entre deux voyelles : ss. | ssion | tion | sion
+-- seul
+une commi___ | ssion | tion | sion
+une démi___ | ssion | tion | sion
+la transmi___ | ssion | tion | sion
+une soumi___ | ssion | tion | sion
+la compre___ | ssion | tion | sion
+une progre___ | ssion | tion | sion
+la percu___ | ssion | tion | sion
+une posse___ | ssion | tion | sion
+une se___ d’examen | ssion | tion | sion
+une succe___ | ssion | tion | sion
+une proce___ | ssion | tion | sion
+une confe___ | ssion | tion | sion
+une agre___ | ssion | tion | sion
+une conce___ | ssion | tion | sion
+une obse___ | ssion | tion | sion
+une régre___ | ssion | tion | sion
+la dépre___ | ssion | tion | sion
+une omi___ | ssion | tion | sion
+une rémi___ | ssion | tion | sion
+une répre___ | ssion | tion | sion
+-- corrige
+une émission | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+la discussion | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une expression | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une profession | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une admission | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une impression | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+== Le verbe m’aide | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Je pense au verbe.
+-- aide
+respirer → la respira___ | hint=Un verbe en -er : -tion. | tion | sion | ssion
+diviser → une divi___ | hint=Diviser : j’entends « z ». | sion | tion | ssion
+émettre → une émi___ | hint=-mettre donne -mission. | ssion | tion | sion
+réparer → une répara___ | hint=Un verbe en -er : -tion. | tion | sion | ssion
+exploser → une explo___ | hint=Exploser : j’entends « z ». | sion | tion | ssion
+discuter → une discu___ | hint=J’entends « s » entre deux voyelles. | ssion | tion | sion
+-- seul
+additionner → une addi___ | tion | sion | ssion
+punir → une puni___ | tion | sion | ssion
+créer → une créa___ | tion | sion | ssion
+préparer → une prépara___ | tion | sion | ssion
+opérer → une opéra___ | tion | sion | ssion
+imaginer → l’imagina___ | tion | sion | ssion
+informer → une informa___ | tion | sion | ssion
+inviter → une invita___ | tion | sion | ssion
+diriger → la direc___ | tion | sion | ssion
+corriger → une correc___ | tion | sion | ssion
+définir → une défini___ | tion | sion | ssion
+composer → une composi___ | tion | sion | ssion
+réviser → une révi___ | sion | tion | ssion
+conclure → une conclu___ | sion | tion | ssion
+préciser → la préci___ | sion | tion | ssion
+s’évader → une éva___ | sion | tion | ssion
+admettre → une admi___ | ssion | tion | sion
+transmettre → la transmi___ | ssion | tion | sion
+exprimer → une expre___ | ssion | tion | sion
+posséder → une posse___ | ssion | tion | sion
+-- corrige
+une observation | fill= | ask=Quel verbe m’aide à écrire ce nom ? | observer | obéir | oublier
+une soumission | fill= | ask=Quel verbe m’aide à écrire ce nom ? | soumettre | sourire | souffler
+une confusion | fill= | ask=Quel verbe m’aide à écrire ce nom ? | confondre | confier | conduire
+une progression | fill= | ask=Quel verbe m’aide à écrire ce nom ? | progresser | promener | protéger
+une récitation | fill= | ask=Quel verbe m’aide à écrire ce nom ? | réciter | recevoir | réussir
+une impression | fill= | ask=Quel verbe m’aide à écrire ce nom ? | imprimer | imiter | inviter
+== Le verbe de la famille décide | ch | ask=Complète avec la bonne fin. | fill=hl
+-- aide
+une expli___ | hint=Je pense au verbe « expliquer » : -quer donne -cation. | cation | tion | sion
+une appli___ | hint=Je pense au verbe « appliquer » : -quer donne -cation. | cation | tion | sion
+la fabri___ | hint=Je pense au verbe « fabriquer » : -quer donne -cation. | cation | tion | sion
+une compli___ | hint=Je pense au verbe « compliquer » : -quer donne -cation. | cation | tion | sion
+une revendi___ | hint=Je pense au verbe « revendiquer » : -quer donne -cation. | cation | tion | ssion
+une adop___ | hint=Je pense au verbe « adopter » : -ter donne -tion. | tion | sion | ssion
+-- seul
+une inscrip___ | tion | sion | ssion
+une édi___ | tion | sion | ssion
+une permi___ | ssion | sion | tion
+une émi___ | ssion | sion | tion
+une transmi___ | ssion | sion | tion
+une omi___ | ssion | sion | tion
+une démi___ | ssion | sion | tion
+une exclu___ | sion | tion | ssion
+une inclu___ | sion | tion | ssion
+une déci___ | sion | tion | ssion
+une divi___ | sion | tion | ssion
+une révi___ | sion | tion | ssion
+la télévi___ | sion | tion | ssion
+une percu___ | ssion | sion | tion
+une compre___ | ssion | sion | tion
+une suppre___ | ssion | sion | tion
+une récep___ | tion | sion | ssion
+une décep___ | tion | sion | ssion
+une percep___ | tion | sion | ssion
+une inva___ | sion | tion | ssion
+-- corrige
+une purification | fill= | ask=Quel verbe m’aide à écrire ce nom ? | purifier | punir | pousser
+une vérification | fill= | ask=Quel verbe m’aide à écrire ce nom ? | vérifier | verser | venir
+une compromission | fill= | ask=Quel verbe m’aide à écrire ce nom ? | compromettre | comprendre | compter
+une éclosion | fill= | ask=Quel verbe m’aide à écrire ce nom ? | éclore | éclairer | écouter
+une conception | fill= | ask=Quel verbe m’aide à écrire ce nom ? | concevoir | conduire | connaître
+une régression | fill= | ask=Quel verbe m’aide à écrire ce nom ? | régresser | regarder | réussir
+== Je prouve | ch | hint=J’écoute le son et je regarde la lettre d’avant.
+-- aide
+une addition | hint=Le plus fréquent. | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une invasion | hint=Après a, j’entends « z ». | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une émission | hint=J’entends « s » entre deux voyelles. | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+la natation | hint=Le plus fréquent. | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+la télévision | hint=Après i, j’entends « z ». | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une discussion | hint=J’entends « s » entre deux voyelles. | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+-- seul
+une punition | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+la récréation | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une solution | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une émotion | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une fraction | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une position | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une portion | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une explosion | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une division | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une révision | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une collision | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une illusion | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une occasion | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une admission | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une expression | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une profession | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une commission | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+la percussion | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une procession | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+la construction | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+-- corrige
+une opération | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une conclusion | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une impression | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.
+une situation | ask=Pourquoi ce nom finit-il par -tion ? | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+la précision | ask=Pourquoi ce nom finit-il par -sion ? | J’entends « z » après la voyelle : -sion. | C’est l’écriture la plus fréquente : -tion. | Entre deux voyelles, le son « s » s’écrit ss : -ssion.
+une possession | ask=Pourquoi ce nom finit-il par -ssion ? | Entre deux voyelles, le son « s » s’écrit ss : -ssion. | C’est l’écriture la plus fréquente : -tion. | J’entends « z » après la voyelle : -sion.

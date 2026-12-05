@@ -1,0 +1,252 @@
+== on remplace des personnes | ch | ask=Complète avec le bon mot. | fill=circ | hint=On remplace des personnes.
+-- aide
+Le dimanche, ___ dîne chez mamie. | hint=Je peux dire « quelqu’un dîne » : on. | on | là | où
+À la cantine, ___ sert des frites le vendredi. | hint=Je peux dire « quelqu’un sert » : on. | on | là | où
+Dans la cour, ___ entend des cris. | hint=Je peux dire « quelqu’un entend » : on. | on | là | où
+Au marché, ___ trouve de bons fruits. | hint=Je peux dire « quelqu’un trouve » : on. | on | là | où
+Le matin, ___ se lave les dents. | hint=Je peux dire « quelqu’un se lave » : on. | on | là | où
+En hiver, ___ met des gants. | hint=Je peux dire « quelqu’un met » : on. | on | là | où
+-- seul
+Pendant la récréation, ___ court partout. | on | là | où
+Au cinéma, ___ doit rester calme. | on | là | où
+Ce soir, ___ fête l’anniversaire de papa. | on | là | où
+À la piscine, ___ porte un bonnet. | on | là | où
+Dans notre village, ___ connaît tout le monde. | on | là | où
+Le mercredi, ___ fait des crêpes. | on | là | où
+En classe, ___ lève le doigt pour parler. | on | là | où
+À la bibliothèque, ___ parle tout bas. | on | là | où
+Pendant les vacances, ___ se couche tard. | on | là | où
+Au restaurant, ___ commande une pizza. | on | là | où
+Dans la forêt, ___ ramasse des champignons. | on | là | où
+Le samedi, ___ range la maison. | on | là | où
+Ce midi, ___ pique-nique au bord du lac. | on | là | où
+À la plage, ___ construit des châteaux de sable. | on | là | où
+Au zoo, ___ observe les singes. | on | là | où
+En été, ___ boit beaucoup d’eau. | on | là | où
+Chez le dentiste, ___ ouvre grand la bouche. | on | là | où
+Le lundi, ___ commence par la dictée. | on | là | où
+Dans le train, ___ regarde le paysage. | on | là | où
+Au stade, ___ encourage les joueurs. | on | là | où
+-- corrige
+Au parc, ___ promène le chien. | on | là | où
+Le soir, ___ lit une histoire. | on | là | où
+À Noël, ___ décore le sapin. | on | là | où
+Dans le bus, ___ attend son arrêt. | on | là | où
+Au printemps, ___ plante des fleurs. | on | là | où
+En automne, ___ ramasse les feuilles mortes. | on | là | où
+== on : le verbe au singulier | ch | fill=v | hint=Avec on, le verbe se conjugue comme avec il.
+-- aide
+Le dimanche, on ___ des crêpes. | hint=Je remplace « on » par « il » : il fait. | fait | font | faisons
+On ___ le bus à huit heures. | hint=Je remplace « on » par « il » : il attend. | attend | attendent | attendons
+Le soir, on ___ le chien. | hint=Je remplace « on » par « il » : il promène. | promène | promènent | promenons
+Ce soir, on ___ chez mamie. | hint=Je remplace « on » par « il » : il dîne. | dîne | dînent | dînons
+En classe, on ___ en silence. | hint=Je remplace « on » par « il » : il travaille. | travaille | travaillent | travaillons
+Demain, on ___ à la piscine. | hint=Je remplace « on » par « il » : il va. | va | vont | allons
+-- seul
+On ___ nos devoirs. | termine | terminent | terminons
+Le soir, on ___ une histoire. | lit | lisent | lisons
+À la récréation, on ___ à la corde. | saute | sautent | sautons
+Chez nous, on ___ du thé. | boit | boivent | buvons
+Ce matin, on ___ en retard. | est | sont | sommes
+Dans la forêt, on ___ des champignons. | cherche | cherchent | cherchons
+En été, on ___ à la plage. | va | vont | allons
+On ___ un chien et un chat. | a | ont | avons
+Ce soir, on ___ la table. | met | mettent | mettons
+Pendant le match, on ___ fort. | crie | crient | crions
+Le mercredi, on ___ du judo. | fait | font | faisons
+On ___ beaucoup en voiture. | voyage | voyagent | voyageons
+Au marché, on ___ des légumes. | achète | achètent | achetons
+En classe, on ___ la main pour parler. | lève | lèvent | levons
+Ce soir, on ___ un gâteau. | prépare | préparent | préparons
+Le samedi, on ___ nos cousins. | voit | voient | voyons
+À la piscine, on ___ sous l’eau. | plonge | plongent | plongeons
+Ce soir, on ___ tard. | rentre | rentrent | rentrons
+En hiver, on ___ des bonshommes de neige. | fabrique | fabriquent | fabriquons
+On ___ la porte à clé. | ferme | ferment | fermons
+-- corrige
+On ___ au cinéma ce soir. | va | vont | allons
+Le soir, on ___ la télévision. | regarde | regardent | regardons
+Chez mamie, on ___ des jeux de société. | fait | font | faisons
+On ___ nos amis à la fête. | invite | invitent | invitons
+En classe, on ___ la maîtresse. | écoute | écoutent | écoutons
+On ___ en vacances. | est | sont | sommes
+== là : un lieu | ch | ask=Complète avec le bon mot. | fill=circ | hint=Là indique un lieu : je peux dire « ici ».
+-- aide
+Mets tes bottes ___, devant la porte. | hint=Je peux dire « ici » : là. | là | on | où
+Le chat dort ___, sur le canapé. | hint=Je peux dire « ici » : là. | là | on | où
+Attends-moi ___, je reviens. | hint=Je peux dire « ici » : là. | là | on | où
+Ta trousse est ___, dans ton cartable. | hint=Je peux dire « ici » : là. | là | on | où
+Assieds-toi ___, à côté de moi. | hint=Je peux dire « ici » : là. | là | on | où
+Range tes jouets ___, dans le coffre. | hint=Je peux dire « ici » : là. | là | on | où
+-- seul
+Le bus s’arrête ___, au coin de la rue. | là | on | où
+Mes lunettes sont ___, sur la table. | là | on | où
+Viens ___, tout près de moi. | là | on | où
+Le trésor est caché ___, sous l’arbre. | là | on | où
+Ma maison est ___, derrière l’église. | là | on | où
+Accroche ton manteau ___, au portemanteau. | là | on | où
+Le chien attend ___, devant la porte. | là | on | où
+Mets la lettre ___, dans la boîte. | là | on | où
+Il y a un nid ___, en haut du sapin. | là | on | où
+Je t’attends ___, à la sortie de l’école. | là | on | où
+Les ciseaux sont ___, dans le tiroir. | là | on | où
+Range ton vélo ___, dans le garage. | là | on | où
+Reste ___, ne bouge pas ! | là | on | où
+La boulangerie est ___, au bout de la rue. | là | on | où
+Le ballon est tombé ___, dans la piscine. | là | on | où
+Mon frère est ___, dans sa chambre. | là | on | où
+Écris ton nom ___, en haut de la feuille. | là | on | où
+Le chat se cache ___, sous le lit. | là | on | où
+Ta veste est ___, sur la chaise. | là | on | où
+Nous habitons ___, près de la gare. | là | on | où
+-- corrige
+Mets ton cahier ___, sur le bureau. | là | on | où
+Le parc est ___, derrière l’école. | là | on | où
+Attends ___, je vais chercher mon sac. | là | on | où
+Mon cartable est ___, dans l’entrée. | là | on | où
+Le gâteau est ___, dans le four. | là | on | où
+Assieds-toi ___, près de la fenêtre. | là | on | où
+== où : le lieu | ch | ask=Complète avec le bon mot. | fill=circ | hint=Où pose une question sur le lieu.
+-- aide
+___ sont mes chaussons ? | hint=On demande un lieu : où. | Où | On | Là
+___ as-tu mis ta veste ? | hint=On demande un lieu : où. | Où | On | Là
+Je cherche ___ est la gare. | hint=On cherche un lieu : où. | où | on | là
+La ville ___ habite mon oncle est loin. | hint=Un lieu : la ville où il habite. | où | on | là
+___ allez-vous demain ? | hint=On demande un lieu : où. | Où | On | Là
+Montre-moi ___ tu as mal. | hint=On cherche un lieu : où. | où | on | là
+-- seul
+___ se cache le chat ? | Où | On | Là
+___ part ce train ? | Où | On | Là
+Je me demande ___ est passé mon stylo. | où | on | là
+La plage ___ nous allons est belle. | où | on | là
+___ as-tu trouvé ce coquillage ? | Où | On | Là
+Dis-moi ___ tu habites. | où | on | là
+La maison ___ je suis né est blanche. | où | on | là
+___ est ton école ? | Où | On | Là
+Je ne sais pas ___ est mon cahier. | où | on | là
+___ vont les oiseaux en hiver ? | Où | On | Là
+La rue ___ nous habitons est calme. | où | on | là
+___ dort ton chien ? | Où | On | Là
+Explique-moi ___ se trouve la piscine. | où | on | là
+___ avez-vous rangé les ciseaux ? | Où | On | Là
+Le pays ___ vit ma tante est l’Italie. | où | on | là
+___ est passée ma sœur ? | Où | On | Là
+Je te montre ___ je cache mes billes. | où | on | là
+___ allons-nous ce week-end ? | Où | On | Là
+La forêt ___ nous marchons est immense. | où | on | là
+___ as-tu acheté ce pain ? | Où | On | Là
+-- corrige
+___ est la boulangerie ? | Où | On | Là
+Je ne sais pas ___ habite Julie. | où | on | là
+___ vas-tu cet été ? | Où | On | Là
+La salle ___ nous mangeons est bruyante. | où | on | là
+___ sont les toilettes ? | Où | On | Là
+Dis-moi ___ tu as caché le cadeau. | où | on | là
+== Je choisis le bon mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=on : quelqu’un ; où : une question sur le lieu ; là : ici.
+-- aide
+___ sonne à la porte. Qui est-ce ? | hint=Je peux dire « quelqu’un sonne » : on. | On | Où | Là
+___ as-tu rangé mes clés ? | hint=On demande un lieu : où. | Où | On | Là
+Mon cahier est ___, sur ton bureau. | hint=Je peux dire « ici » : là. | là | on | où
+Le jardin ___ nous mangeons est fleuri. | hint=Un lieu : le jardin où nous mangeons. | où | on | là
+Le soir, ___ raconte des blagues. | hint=Je peux dire « quelqu’un raconte » : on. | on | où | là
+Reste ___, je reviens. | hint=Je peux dire « ici » : là. | là | on | où
+-- seul
+___ est ton manteau ? | Où | On | Là
+Ton manteau est ___, sur la chaise. | là | on | où
+Au cinéma, ___ éteint son téléphone. | on | où | là
+___ dort le bébé ? | Où | On | Là
+Laisse tes chaussures ___, dans l’entrée. | là | on | où
+Chez nous, ___ dîne à sept heures. | on | où | là
+Le village ___ vit mon grand-père est petit. | où | on | là
+Regarde ___, au-dessus de la colline : un arc-en-ciel ! | là | on | où
+En été, ___ mange des glaces. | on | où | là
+___ as-tu mal ? | Où | On | Là
+Je suis ___, derrière toi. | là | on | où
+___ entend la pluie sur le toit. | On | Où | Là
+La cabane ___ nous jouons est cachée. | où | on | là
+Mets ton sac ___, sous ta chaise. | là | on | où
+Dans ma classe, ___ travaille en groupes. | on | où | là
+___ se trouve la poste ? | Où | On | Là
+Le chat est ___, sur le toit ! | là | on | où
+À la montagne, ___ fait du ski. | on | où | là
+Je ne sais plus ___ j’ai mis mon pull. | où | on | là
+___ toque à la porte ! | On | Où | Là
+-- corrige
+___ habite ton cousin ? | Où | On | Là
+Le soir, ___ se brosse les dents. | on | où | là
+Ton ballon est ___, dans le jardin. | là | on | où
+La ville ___ je suis né est au bord de la mer. | où | on | là
+___ entend les oiseaux chanter. | On | Où | Là
+Attends-moi ___, devant la boulangerie. | là | on | où
+== qu’elle : que + elle | ch | ask=Complète. | fill=circ
+-- aide
+Ma mère dit ___ est fatiguée. | hint=Je prouve : « qu’il ». | qu’elle | qu’elles
+Les filles crient ___ ont gagné. | hint=Je prouve : « qu’ils ». | qu’elles | qu’elle
+Je sais ___ aime le chocolat, ta sœur. | hint=Je prouve : « qu’il ». | qu’elle | qu’elles
+Mes tantes écrivent ___ viendront cet été. | hint=Je prouve : « qu’ils ». | qu’elles | qu’elle
+Lina s’aperçoit ___ a perdu sa clé. | hint=Je prouve : « qu’il ». | qu’elle | qu’elles
+On raconte ___ sont très riches, ces dames. | hint=Je prouve : « qu’ils ». | qu’elles | qu’elle
+-- seul
+La maîtresse annonce ___ part en voyage. | qu’elle | qu’elles
+Les joueuses espèrent ___ gagneront le match. | qu’elles | qu’elle
+Je devine ___ dort encore, la petite. | qu’elle | qu’elles
+Mes cousines disent ___ adorent la mer. | qu’elles | qu’elle
+Il faut ___ range sa chambre, Inès. | qu’elle | qu’elles
+Ces chattes miaulent parce ___ ont faim. | qu’elles | qu’elle
+Mamie répète ___ était jeune autrefois. | qu’elle | qu’elles
+Les élèves pensent ___ ont réussi. | qu’elles | qu’elle
+Je vois bien ___ est triste, ma voisine. | qu’elle | qu’elles
+Mes sœurs promettent ___ seront sages. | qu’elles | qu’elle
+Nina explique ___ a raté le bus. | qu’elle | qu’elles
+Les infirmières disent ___ travaillent la nuit. | qu’elles | qu’elle
+Je trouve ___ chante bien, cette fille. | qu’elle | qu’elles
+Les danseuses savent ___ doivent s’entraîner. | qu’elles | qu’elle
+Ma tante affirme ___ a vu un renard. | qu’elle | qu’elles
+On dit ___ sont gentilles, tes amies. | qu’elles | qu’elle
+La reine ordonne ___ vienne au château. | qu’elle | qu’elles
+Les fourmis travaillent pendant ___ ont du soleil. | qu’elles | qu’elle
+Zoé crie ___ a trouvé un trésor. | qu’elle | qu’elles
+Mes amies chuchotent ___ ont un secret. | qu’elles | qu’elle
+-- corrige
+Je sais ___ arrive bientôt, Mamie. | hint=Je prouve : « qu’il ». | qu’elle | qu’elles
+Les poules caquettent dès ___ pondent. | hint=Je prouve : « qu’ils ». | qu’elles | qu’elle
+Ma sœur soupire ___ a trop de devoirs. | hint=Je prouve : « qu’il ». | qu’elle | qu’elles
+Les sorcières jurent ___ ne mentent pas. | hint=Je prouve : « qu’ils ». | qu’elles | qu’elle
+La boulangère dit ___ ouvre à sept heures. | hint=Je prouve : « qu’il ». | qu’elle | qu’elles
+Ces filles disent ___ ont froid. | hint=Je prouve : « qu’ils ». | qu’elles | qu’elle
+== Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Avec on, le verbe est comme avec il.
+-- aide
+On ___ dans la cour. | hint=Je remplace « on » par « il » : il court. | court | courent | courons
+Voil___ ma maison. | ask=Complète avec la bonne lettre. | hint=Voilà prend un accent grave. | à | a
+Ce soir, on ___ au restaurant. | hint=Je remplace « on » par « il » : il dîne. | dîne | dînent | dînons
+Mes cousins habitent l___bas. | ask=Complète avec les bonnes lettres. | hint=Là-bas : accent grave et trait d’union. | à- | a
+Le dimanche, on ___ nos grands-parents. | hint=Je remplace « on » par « il » : il voit. | voit | voient | voyons
+Cette robe-l___ est jolie. | ask=Complète avec la bonne lettre. | hint=Comme « là », avec l’accent grave. | à | a
+-- seul
+On ___ très vite. | nage | nagent | nageons
+Voil___ le facteur ! | ask=Complète avec la bonne lettre. | hint=Voilà prend un accent grave. | à | a
+Au marché, on ___ des pommes. | vend | vendent | vendons
+Ce livre-l___ est passionnant. | ask=Complète avec la bonne lettre. | hint=Comme « là », avec l’accent grave. | à | a
+Le matin, on ___ tôt. | part | partent | partons
+Regarde l___bas, un bateau ! | ask=Complète avec les bonnes lettres. | hint=Là-bas : accent grave et trait d’union. | à- | a
+Le samedi, on ___ du vélo. | fait | font | faisons
+Voil___ enfin les vacances ! | ask=Complète avec la bonne lettre. | hint=Voilà prend un accent grave. | à | a
+On ___ nos leçons ensemble. | révise | révisent | révisons
+Ces chaussures-l___ sont trop petites. | ask=Complète avec la bonne lettre. | hint=Comme « là », avec l’accent grave. | à | a
+En été, on ___ sous la tente. | dort | dorment | dormons
+Le chien court l___bas, près de l’étang. | ask=Complète avec les bonnes lettres. | hint=Là-bas : accent grave et trait d’union. | à- | a
+Chez nous, on ___ à midi. | déjeune | déjeunent | déjeunons
+Voil___ ton écharpe. | ask=Complète avec la bonne lettre. | hint=Voilà prend un accent grave. | à | a
+À la fête, on ___ jusqu’à minuit. | danse | dansent | dansons
+Ce jour-l___, il neigeait. | ask=Complète avec la bonne lettre. | hint=Comme « là », avec l’accent grave. | à | a
+On ___ une surprise à maman. | prépare | préparent | préparons
+Mes amis s’amusent l___bas, au fond de la cour. | ask=Complète avec les bonnes lettres. | hint=Là-bas : accent grave et trait d’union. | à- | a
+Après le repas, on ___ la vaisselle. | essuie | essuient | essuyons
+Voil___ le bus qui arrive. | ask=Complète avec la bonne lettre. | hint=Voilà prend un accent grave. | à | a
+-- corrige
+On ___ la porte. | fill=t | ferme | ferment | fermons
+Le soir, on ___ une histoire. | fill=t | lit | lisent | lisons
+Ce matin, on ___ le train. | fill=t | prend | prennent | prenons
+En classe, on ___ bien. | fill=t | travaille | travaillent | travaillons
+On ___ au cinéma ce soir. | fill=t | va | vont | allons
+Dans la cour, on ___ des billes. | fill=t | échange | échangent | échangeons

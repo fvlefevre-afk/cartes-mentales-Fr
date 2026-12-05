@@ -1,0 +1,252 @@
+== Même sens : les synonymes | ch | hint=Un synonyme garde le même sens.
+-- aide
+— | ask=Un synonyme de « joli » : | hint=Joli et ce mot veulent dire la même chose. | beau | laid | petit
+— | ask=Un synonyme de « rapide » : | hint=Qui va vite. | vif | lent | lourd
+— | ask=Un synonyme de « maison » : | hint=Un endroit où l’on habite. | habitation | jardin | route
+— | ask=Un synonyme de « regarder » : | hint=Je me sers de mes yeux. | observer | écouter | sentir
+— | ask=Un synonyme de « peur » : | hint=Ce qu’on ressent devant un danger. | frayeur | courage | colère
+— | ask=Un synonyme de « finir » : | hint=Arriver au bout. | terminer | démarrer | continuer
+-- seul
+— | ask=Un synonyme de « gentil » : | aimable | méchant | bavard
+— | ask=Un synonyme de « parler » : | discuter | se taire | dormir
+— | ask=Un synonyme de « vite » : | rapidement | lentement | souvent
+— | ask=Un synonyme de « un vélo » : | une bicyclette | une moto | une trottinette
+— | ask=Un synonyme de « crier » : | hurler | chuchoter | chanter
+— | ask=Un synonyme de « une voiture » : | une automobile | un camion | un garage
+— | ask=Un synonyme de « mince » : | fin | épais | large
+— | ask=Un synonyme de « bâtir » : | construire | détruire | dessiner
+— | ask=Un synonyme de « drôle » : | amusant | ennuyeux | sérieux
+— | ask=Un synonyme de « un enfant » : | un gamin | un adulte | un bébé chat
+— | ask=Un synonyme de « sale » : | crasseux | propre | mouillé
+— | ask=Un synonyme de « aider » : | secourir | gêner | punir
+— | ask=Un synonyme de « vieux » : | âgé | jeune | neuf
+— | ask=Un synonyme de « un bateau » : | un navire | un avion | un port
+— | ask=Un synonyme de « jeter » : | lancer | attraper | ramasser
+— | ask=Un synonyme de « calme » : | tranquille | agité | bruyant
+— | ask=Un synonyme de « un cadeau » : | un présent | un paquet | un anniversaire
+— | ask=Un synonyme de « effrayé » : | apeuré | rassuré | courageux
+— | ask=Un synonyme de « brave » : | courageux | peureux | fatigué
+— | ask=Un synonyme de « se dépêcher » : | se presser | traîner | se reposer
+-- corrige
+— | ask=Un synonyme de « beau » : | magnifique | affreux | moyen
+— | ask=Un synonyme de « une route » : | une chaussée | un trottoir | un pont
+— | ask=Un synonyme de « attraper » : | saisir | lâcher | jeter
+— | ask=Un synonyme de « fatigué » : | épuisé | reposé | malade
+— | ask=Un synonyme de « un médecin » : | un docteur | une infirmière | un dentiste
+— | ask=Un synonyme de « bavarder » : | papoter | se taire | écrire
+== Le champ lexical | ch
+-- aide
+— | ask=Quel mot n’appartient pas au champ lexical du cirque ? | hint=Un mot parle d’autre chose. | mijoter | dompteur | funambule
+— | ask=Quel mot appartient au champ lexical du sport ? | hint=Pense à tout ce qui va avec ce thème. | ballon | fermier | tableau
+— | ask=Quel mot appartient au champ lexical de la forêt ? | hint=Pense à tout ce qui va avec ce thème. | champignon | équipe | bonnet
+— | ask=Quel mot appartient au champ lexical du sport ? | hint=Pense à tout ce qui va avec ce thème. | arbitre | louche | crabe
+— | ask=Quel mot appartient au champ lexical de la cuisine ? | hint=Pense à tout ce qui va avec ce thème. | four | élève | mousse
+— | ask=Quel mot appartient au champ lexical du cirque ? | hint=Pense à tout ce qui va avec ce thème. | chapiteau | équipe | élève
+-- seul
+— | ask=Quel mot appartient au champ lexical de l’école ? | cahier | courir | écureuil
+— | ask=Quel mot n’appartient pas au champ lexical de l’école ? | piste | élève | leçon
+— | ask=Quel mot appartient au champ lexical de la mer ? | marée | dompteur | louche
+— | ask=Quel mot n’appartient pas au champ lexical du sport ? | mijoter | équipe | sifflet
+— | ask=« fermier, grange, labourer, vache » : quel champ lexical ? | la ferme | le sport | le cirque
+— | ask=Quel mot n’appartient pas au champ lexical de l’hiver ? | sentier | bonnet | gelé
+— | ask=« voilier, crabe, pêcheur, algue » : quel champ lexical ? | la mer | la forêt | la cuisine
+— | ask=Quel mot appartient au champ lexical de la ferme ? | tracteur | tablier | glaçon
+— | ask=Quel mot appartient au champ lexical de la ferme ? | étable | dompteur | louche
+— | ask=Quel mot appartient au champ lexical du cirque ? | clown | tablier | fermier
+— | ask=« courir, équipe, médaille, sifflet » : quel champ lexical ? | le sport | l’hiver | la forêt
+— | ask=Quel mot appartient au champ lexical de la forêt ? | chêne | tablier | trapèze
+— | ask=Quel mot n’appartient pas au champ lexical de la mer ? | cantine | crabe | algue
+— | ask=« trapèze, dompteur, piste, funambule » : quel champ lexical ? | le cirque | la forêt | le sport
+— | ask=Quel mot n’appartient pas au champ lexical de la cuisine ? | patinoire | louche | poêle
+— | ask=« tablier, louche, mijoter, poêle » : quel champ lexical ? | la cuisine | l’hiver | la mer
+— | ask=Quel mot appartient au champ lexical de l’hiver ? | luge | louche | équipe
+— | ask=Quel mot appartient au champ lexical de la mer ? | plongeur | fermier | trapèze
+— | ask=Quel mot n’appartient pas au champ lexical de la ferme ? | mijoter | grange | vache
+— | ask=« écureuil, mousse, sentier, feuillage » : quel champ lexical ? | la forêt | le cirque | l’école
+-- corrige
+— | ask=« glaçon, bonnet, patinoire, gelé » : quel champ lexical ? | hint=Ces mots parlent tous de la même chose. | l’hiver | la ferme | la forêt
+— | ask=Quel mot n’appartient pas au champ lexical de la forêt ? | hint=Un mot parle d’autre chose. | patinoire | mousse | feuillage
+— | ask=Quel mot appartient au champ lexical de l’hiver ? | hint=Pense à tout ce qui va avec ce thème. | flocon | fermier | courir
+— | ask=Quel mot appartient au champ lexical de l’école ? | hint=Pense à tout ce qui va avec ce thème. | récréation | bonnet | mousse
+— | ask=Quel mot appartient au champ lexical de la cuisine ? | hint=Pense à tout ce qui va avec ce thème. | casserole | glaçon | tableau
+— | ask=« tableau, élève, cantine, leçon » : quel champ lexical ? | hint=Ces mots parlent tous de la même chose. | l’école | l’hiver | la mer
+== Le bon synonyme pour la phrase | ch | hint=Je regarde la phrase.
+-- aide
+un sac léger | ask=Ici, « léger » veut dire… | hint=Le sac se porte facilement. | peu lourd | peu copieux | peu grave
+un repas léger | ask=Ici, « léger » veut dire… | hint=On n’a pas beaucoup mangé. | peu copieux | peu lourd | peu grave
+un pain dur | ask=Ici, « dur » veut dire… | hint=Le pain d’hier n’est plus mou. | rassis | difficile | sévère
+un exercice dur | ask=Ici, « dur » veut dire… | hint=On a du mal à le faire. | difficile | rassis | solide
+une pièce claire | ask=Ici, « claire » veut dire… | hint=Le soleil entre dans la pièce. | lumineuse | facile à comprendre | transparente
+une explication claire | ask=Ici, « claire » veut dire… | hint=On la comprend bien. | facile à comprendre | lumineuse | pâle
+-- seul
+un pull doux | ask=Ici, « doux » veut dire… | moelleux | sucré | calme
+un temps doux | ask=Ici, « doux » veut dire… | tiède | moelleux | sucré
+un vieux monsieur | ask=Ici, « vieux » veut dire… | âgé | ancien | usé
+une vieille voiture | ask=Ici, « vieille » veut dire… | ancienne | âgée | sage
+un verre plein | ask=Ici, « plein » veut dire… | rempli | entier | gros
+un pain frais | ask=Ici, « frais » veut dire… | du jour | froid | propre
+un vent frais | ask=Ici, « frais » veut dire… | un peu froid | du jour | nouveau
+un bon gâteau | ask=Ici, « bon » veut dire… | délicieux | gentil | juste
+une bonne réponse | ask=Ici, « bonne » veut dire… | juste | délicieuse | gentille
+une rue animée | ask=Ici, « animée » veut dire… | pleine de monde | vivante comme un animal | dessinée
+un dessin animé | ask=Ici, « animé » veut dire… | qui bouge | plein de monde | joyeux
+monter un escalier | ask=Ici, « monter » veut dire… | gravir | assembler | porter en haut
+monter une tente | ask=Ici, « monter » veut dire… | installer | gravir | soulever
+prendre le bus | ask=Ici, « prendre » veut dire… | utiliser | attraper | voler
+prendre froid | ask=Ici, « prendre froid » veut dire… | tomber malade | attraper le froid avec la main | geler
+une note haute | ask=Ici, « haute » veut dire… | aiguë | grande | élevée en mètres
+un mur haut | ask=Ici, « haut » veut dire… | élevé | aigu | bruyant
+une mer calme | ask=Ici, « calme » veut dire… | sans vagues | sage | silencieuse
+un élève calme | ask=Ici, « calme » veut dire… | sage | sans vagues | lent
+un tissu fin | ask=Ici, « fin » veut dire… | mince | rusé | délicieux
+-- corrige
+un renard fin | ask=Ici, « fin » veut dire… | rusé | mince | maigre
+un livre épais | ask=Ici, « épais » veut dire… | qui a beaucoup de pages | collant | lourd
+un brouillard épais | ask=Ici, « épais » veut dire… | dense | qui a beaucoup de pages | collant
+des mains propres | ask=Ici, « propres » veut dire… | lavées | à soi | rangées
+une glace fondue | ask=Ici, « fondue » veut dire… | devenue liquide | cuite | disparue
+un enfant sage | ask=Ici, « sage » veut dire… | obéissant | savant | lent
+== Sens opposé : les contraires | ch | hint=Le contraire veut dire l’inverse.
+-- aide
+— | ask=Le contraire de « ouvrir » : | hint=Ouvrir une porte, puis… | fermer | pousser | entrer
+— | ask=Le contraire de « jour » : | hint=Le soir vient, puis… | nuit | matin | soleil
+— | ask=Le contraire de « rapide » : | hint=La tortue n’est pas rapide. | lent | vif | pressé
+— | ask=Le contraire de « vide » : | hint=Un verre rempli est… | plein | creux | propre
+— | ask=Le contraire de « gagner » : | hint=À la fin du match, l’un gagne, l’autre… | perdre | jouer | courir
+— | ask=Le contraire de « jeune » : | hint=Un grand-père n’est plus jeune. | vieux | neuf | joli
+-- seul
+— | ask=Le contraire de « dur » : | mou | solide | lourd
+— | ask=Le contraire de « entrer » : | sortir | rentrer | passer
+— | ask=Le contraire de « lourd » : | léger | épais | gros
+— | ask=Le contraire de « allumer » : | éteindre | briller | brûler
+— | ask=Le contraire de « propre » : | sale | net | lavé
+— | ask=Le contraire de « avant » : | après | devant | pendant
+— | ask=Le contraire de « mouillé » : | sec | trempé | humide
+— | ask=Le contraire de « acheter » : | vendre | payer | prendre
+— | ask=Le contraire de « large » : | étroit | long | gros
+— | ask=Le contraire de « dessus » : | dessous | devant | dedans
+— | ask=Le contraire de « riche » : | pauvre | heureux | avare
+— | ask=Le contraire de « commencer » : | finir | démarrer | continuer
+— | ask=Le contraire de « bruyant » : | silencieux | sonore | criard
+— | ask=Le contraire de « courageux » : | peureux | brave | fort
+— | ask=Le contraire de « donner » : | recevoir | offrir | prêter
+— | ask=Le contraire de « toujours » : | jamais | souvent | parfois
+— | ask=Le contraire de « dedans » : | dehors | dessus | devant
+— | ask=Le contraire de « réveiller » : | endormir | lever | secouer
+— | ask=Le contraire de « gentil » : | méchant | aimable | poli
+— | ask=Le contraire de « haut » : | bas | long | loin
+-- corrige
+— | ask=Le contraire de « rire » : | pleurer | sourire | parler
+— | ask=Le contraire de « loin » : | près | long | lent
+— | ask=Le contraire de « doux » : | rugueux | lisse | tendre
+— | ask=Le contraire de « attacher » : | détacher | accrocher | serrer
+— | ask=Le contraire de « facile » : | difficile | simple | rapide
+— | ask=Le contraire de « la guerre » : | la paix | la bataille | le soldat
+== Un préfixe pour le contraire | ch | hint=Je pense au préfixe : in-, im-, dé-, mal-.
+-- aide
+— | ask=Le contraire de « poli » : | hint=im- devant p. | impoli | repoli | polissant
+— | ask=Le contraire de « utile » : | hint=in- : pas. | inutile | utilisé | utilité
+— | ask=Le contraire de « plier » : | hint=dé- : le contraire. | déplier | replier | pliage
+— | ask=Le contraire de « adroit » : | hint=mal- : pas. | maladroit | adresse | droitier
+— | ask=Le contraire de « patient » : | hint=im- devant p. | impatient | patience | patiemment
+— | ask=Le contraire de « boucher » : | hint=dé- : le contraire. | déboucher | reboucher | boucherie
+-- seul
+— | ask=Le contraire de « juste » : | injuste | justice | ajuster
+— | ask=Le contraire de « monter » : | démonter | remonter | montagne
+— | ask=Le contraire de « honnête » : | malhonnête | honnêteté | honnêtement
+— | ask=Le contraire de « prudent » : | imprudent | prudence | prudemment
+— | ask=Le contraire de « ranger » : | déranger | rangement | arranger
+— | ask=Le contraire de « capable » : | incapable | capacité | capitaine
+— | ask=Le contraire de « brancher » : | débrancher | rebrancher | branche
+— | ask=Le contraire de « mobile » : | immobile | mobilier | automobile
+— | ask=Le contraire de « couvrir » : | découvrir | recouvrir | couverture
+— | ask=Le contraire de « complet » : | incomplet | compléter | complètement
+— | ask=Le contraire de « habiller » : | déshabiller | rhabiller | habillement
+— | ask=Le contraire de « croyable » : | incroyable | croyance | croire
+— | ask=Le contraire de « nouer » : | dénouer | renouer | nœud
+— | ask=Le contraire de « content » : | mécontent | contenu | contenir
+— | ask=Le contraire de « parfait » : | imparfait | parfaitement | perfection
+— | ask=Le contraire de « chausser » : | déchausser | chaussure | rechausser
+— | ask=Le contraire de « égal » : | inégal | égalité | également
+— | ask=Le contraire de « accrocher » : | décrocher | raccrocher | crochet
+— | ask=Le contraire de « mortel » : | immortel | mortellement | mortalité
+— | ask=Le contraire de « charger » : | décharger | recharger | chargement
+-- corrige
+— | ask=Le contraire de « exact » : | inexact | exactement | exactitude
+— | ask=Le contraire de « ordre » : | désordre | ordinateur | ordonner
+— | ask=Le contraire de « lisible » : | illisible | lisiblement | lire
+— | ask=Le contraire de « gonfler » : | dégonfler | regonfler | gonflable
+— | ask=Le contraire de « traiter » : | maltraiter | traitement | traiteur
+— | ask=Le contraire de « attentif » : | inattentif | attention | attentivement
+== La même classe de mots | ch | hint=Le contraire est de la même classe : verbe, nom ou adjectif.
+-- aide
+— | ask=Le contraire du verbe « ouvrir » : | hint=Un verbe ↔ un verbe. | fermer | fermé | la fermeture
+— | ask=Le contraire du nom « le jour » : | hint=Un nom ↔ un nom. | la nuit | nocturne | noircir
+— | ask=Le contraire de l’adjectif « rapide » : | hint=Un adjectif ↔ un adjectif. | lent | lentement | la lenteur
+— | ask=Le contraire du verbe « gagner » : | hint=Un verbe ↔ un verbe. | perdre | perdu | la défaite
+— | ask=Le contraire du nom « la paix » : | hint=Un nom ↔ un nom. | la guerre | guerrier | combattre
+— | ask=Le contraire de l’adjectif « lourd » : | hint=Un adjectif ↔ un adjectif. | léger | légèrement | la légèreté
+-- seul
+— | ask=Le contraire du verbe « entrer » : | sortir | sorti | la sortie
+— | ask=Le contraire du verbe « allumer » : | éteindre | éteint | l’extinction
+— | ask=Le contraire du verbe « acheter » : | vendre | vendu | la vente
+— | ask=Le contraire du verbe « aimer » : | détester | détesté | la haine
+— | ask=Le contraire du verbe « rire » : | pleurer | les larmes | pleureur
+— | ask=Le contraire du verbe « se lever » : | se coucher | couché | le coucher
+— | ask=Le contraire du nom « le courage » : | la peur | peureux | avoir peur
+— | ask=Le contraire du nom « la richesse » : | la pauvreté | pauvre | appauvrir
+— | ask=Le contraire du nom « le début » : | la fin | final | finir
+— | ask=Le contraire du nom « la victoire » : | la défaite | vaincu | perdre
+— | ask=Le contraire du nom « l’amour » : | la haine | haïr | haineux
+— | ask=Le contraire du nom « la vérité » : | le mensonge | mentir | menteur
+— | ask=Le contraire du nom « le bruit » : | le silence | silencieux | se taire
+— | ask=Le contraire de l’adjectif « propre » : | sale | salir | la saleté
+— | ask=Le contraire de l’adjectif « vide » : | plein | remplir | le plein
+— | ask=Le contraire de l’adjectif « gentil » : | méchant | méchamment | la méchanceté
+— | ask=Le contraire de l’adjectif « jeune » : | vieux | vieillir | la vieillesse
+— | ask=Le contraire de l’adjectif « sec » : | mouillé | mouiller | l’humidité
+— | ask=Le contraire de l’adjectif « riche » : | pauvre | la pauvreté | appauvrir
+— | ask=Le contraire de l’adjectif « calme » : | agité | s’agiter | l’agitation
+-- corrige
+— | ask=Le contraire du verbe « donner » : | recevoir | reçu | la réception
+— | ask=Le contraire du verbe « réussir » : | échouer | raté | l’échec
+— | ask=Le contraire du nom « la chaleur » : | la fraîcheur | frais | rafraîchir
+— | ask=Le contraire du nom « l’arrivée » : | le départ | partir | parti
+— | ask=Le contraire de l’adjectif « fort » : | faible | faiblir | la faiblesse
+— | ask=Le contraire de l’adjectif « dur » : | mou | ramollir | la mollesse
+== Avec une famille de mots | ch | hint=Chaque mot a son contraire, de la même classe.
+-- aide
+— | ask=Le contraire de « lentement » : | hint=Lent ↔ rapide, donc lentement ↔ … | rapidement | rapide | rapidité
+— | ask=Le contraire de « la propreté » : | hint=Propre ↔ sale, donc la propreté ↔ … | la saleté | sale | salir
+— | ask=Le contraire de « allonger » : | hint=Long ↔ court, donc allonger ↔ … | raccourcir | court | la courte paille
+— | ask=Le contraire de « la jeunesse » : | hint=Jeune ↔ vieux, donc la jeunesse ↔ … | la vieillesse | vieux | vieillir
+— | ask=Le contraire de « richement » : | hint=Riche ↔ pauvre, donc richement ↔ … | pauvrement | pauvre | la pauvreté
+— | ask=Le contraire de « grossir » : | hint=Gros ↔ maigre, donc grossir ↔ … | maigrir | maigre | la maigreur
+-- seul
+— | ask=Le contraire de « la lenteur » : | la rapidité | rapide | rapidement
+— | ask=Le contraire de « salir » : | nettoyer | propre | la propreté
+— | ask=Le contraire de « vieillir » : | rajeunir | jeune | la jeunesse
+— | ask=Le contraire de « la gentillesse » : | la méchanceté | méchant | méchamment
+— | ask=Le contraire de « gentiment » : | méchamment | méchant | la méchanceté
+— | ask=Le contraire de « la force » : | la faiblesse | faible | faiblement
+— | ask=Le contraire de « fortement » : | faiblement | faible | la faiblesse
+— | ask=Le contraire de « la pauvreté » : | la richesse | riche | richement
+— | ask=Le contraire de « s’enrichir » : | s’appauvrir | pauvre | la pauvreté
+— | ask=Le contraire de « la beauté » : | la laideur | laid | enlaidir
+— | ask=Le contraire de « embellir » : | enlaidir | laid | la laideur
+— | ask=Le contraire de « la chaleur » : | la froideur | froid | refroidir
+— | ask=Le contraire de « réchauffer » : | refroidir | froid | la froideur
+— | ask=Le contraire de « calmement » : | nerveusement | nerveux | la nervosité
+— | ask=Le contraire de « la largeur » : | l’étroitesse | étroit | étroitement
+— | ask=Le contraire de « élargir » : | rétrécir | étroit | l’étroitesse
+— | ask=Le contraire de « la douceur » : | la dureté | dur | durcir
+— | ask=Le contraire de « adoucir » : | durcir | dur | la dureté
+— | ask=Le contraire de « légèrement » : | lourdement | lourd | la lourdeur
+— | ask=Le contraire de « facilement » : | difficilement | difficile | la difficulté
+-- corrige
+— | ask=Le contraire de « la facilité » : | la difficulté | difficile | difficilement
+— | ask=Le contraire de « vivement » : | mollement | mou | la mollesse
+— | ask=Le contraire de « agrandir » : | rapetisser | grand | la grandeur
+— | ask=Le contraire de « la vérité » : | le mensonge | mentir | menteur
+— | ask=Le contraire de « durement » : | doucement | doux | la douceur
+— | ask=Le contraire de « la sagesse » : | la sottise | sot | sottement

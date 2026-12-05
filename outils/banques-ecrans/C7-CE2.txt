@@ -1,0 +1,184 @@
+== Au futur | ch | fill=t | hint=Au futur : le radical, puis -ai, -as, -a, -ons, -ez, -ont.
+-- aide
+Demain, nous ___ à la piscine. | ask=Complète avec « aller » au futur. | hint=Futur : ir- + ons. | irons | iras | ira
+L’an prochain, je ___ du judo. | ask=Complète avec « faire » au futur. | hint=Futur : fer- + ai. | ferai | feras | fera
+Samedi, mes cousins ___ dormir à la maison. | ask=Complète avec « venir » au futur. | hint=Futur : viendr- + ont. | viendront | viendras | viendra
+Ce soir, tu ___ le bus. | ask=Complète avec « prendre » au futur. | hint=Futur : prendr- + as. | prendras | prendra | prendrons
+Bientôt, vous ___ lire tout seuls. | ask=Complète avec « pouvoir » au futur. | hint=Futur : pourr- + ez. | pourrez | pourras | pourra
+Cet été, Léo ___ la mer. | ask=Complète avec « voir » au futur. | hint=Futur : verr- + a. | verra | verras | verrons
+-- seul
+Demain, tu ___ chez le coiffeur. | ask=Complète avec « aller » au futur. | iras | ira | irons
+Ce soir, nous ___ une crêpe. | ask=Complète avec « faire » au futur. | ferons | feras | fera
+Dimanche, je ___ te chercher. | ask=Complète avec « venir » au futur. | viendrai | viendras | viendra
+Bientôt, les élèves ___ leur cahier. | ask=Complète avec « prendre » au futur. | prendront | prendras | prendra
+Plus tard, je ___ conduire. | ask=Complète avec « pouvoir » au futur. | pourrai | pourras | pourra
+Demain, vous ___ le spectacle. | ask=Complète avec « voir » au futur. | verrez | verras | verra
+Lundi, ma tante ___ au marché. | ask=Complète avec « aller » au futur. | ira | iras | irons
+Ce week-end, vous ___ du vélo. | ask=Complète avec « faire » au futur. | ferez | feras | fera
+Ce soir, le facteur ___ plus tard. | ask=Complète avec « venir » au futur. | viendra | viendras | viendrons
+Demain, je ___ mon temps. | ask=Complète avec « prendre » au futur. | prendrai | prendras | prendra
+Bientôt, nous ___ sortir. | ask=Complète avec « pouvoir » au futur. | pourrons | pourras | pourra
+Cet hiver, tu ___ la neige. | ask=Complète avec « voir » au futur. | verras | verra | verrons
+L’an prochain, les filles ___ au collège. | ask=Complète avec « aller » au futur. | iront | iras | ira
+Demain, tu ___ tes devoirs. | ask=Complète avec « faire » au futur. | feras | fera | ferons
+Dimanche, vous ___ avec nous. | ask=Complète avec « venir » au futur. | viendrez | viendras | viendra
+Ce midi, nous ___ un dessert. | ask=Complète avec « prendre » au futur. | prendrons | prendras | prendra
+Demain, les enfants ___ jouer dehors. | ask=Complète avec « pouvoir » au futur. | pourront | pourras | pourra
+Ce soir, je ___ un film. | ask=Complète avec « voir » au futur. | verrai | verras | verra
+Plus tard, vous ___ en Italie. | ask=Complète avec « aller » au futur. | irez | iras | ira
+Bientôt, il ___ beau. | ask=Complète avec « faire » au futur. | fera | feras | ferons
+-- corrige
+Samedi, nous ___ au zoo. | ask=Complète avec « aller » au futur. | irons | iras | ira
+Demain, papa ___ des crêpes. | ask=Complète avec « faire » au futur. | fera | feras | ferons
+Ce soir, tu ___ dîner. | ask=Complète avec « venir » au futur. | viendras | viendra | viendrons
+Demain, vous ___ le métro. | ask=Complète avec « prendre » au futur. | prendrez | prendras | prendra
+Bientôt, tu ___ nager. | ask=Complète avec « pouvoir » au futur. | pourras | pourra | pourrons
+Ce soir, nous ___ les étoiles. | ask=Complète avec « voir » au futur. | verrons | verras | verra
+
+== À l’imparfait | ch | fill=t | hint=À l’imparfait : le radical de « nous », puis -ais, -ais, -ait, -ions, -iez, -aient.
+-- aide
+Autrefois, nous ___ à l’école à pied. | ask=Complète avec « aller » à l’imparfait. | hint=Imparfait : all- + ions. | allions | allais | allait
+Quand j’étais petit, je ___ des cabanes. | ask=Complète avec « faire » à l’imparfait. | hint=Imparfait : fais- + ais. | faisais | faisait | faisions
+Avant, mes voisins ___ souvent. | ask=Complète avec « venir » à l’imparfait. | hint=Imparfait : ven- + aient. | venaient | venais | venait
+Autrefois, tu ___ le train. | ask=Complète avec « prendre » à l’imparfait. | hint=Imparfait : pren- + ais. | prenais | prenait | prenions
+Avant, vous ___ courir longtemps. | ask=Complète avec « pouvoir » à l’imparfait. | hint=Imparfait : pouv- + iez. | pouviez | pouvais | pouvait
+Autrefois, Lina ___ un cheval. | ask=Complète avec « vouloir » à l’imparfait. | hint=Imparfait : voul- + ait. | voulait | voulais | voulions
+-- seul
+Autrefois, tu ___ au marché. | ask=Complète avec « aller » à l’imparfait. | allais | allait | allions
+Avant, nous ___ du ski. | ask=Complète avec « faire » à l’imparfait. | faisions | faisais | faisait
+Quand j’étais petit, je ___ souvent chez mamie. | ask=Complète avec « venir » à l’imparfait. | venais | venait | venions
+Autrefois, les gens ___ la diligence. | ask=Complète avec « prendre » à l’imparfait. | prenaient | prenais | prenait
+Avant, je ___ grimper aux arbres. | ask=Complète avec « pouvoir » à l’imparfait. | pouvais | pouvait | pouvions
+Autrefois, vous ___ la mer de la maison. | ask=Complète avec « voir » à l’imparfait. | voyiez | voyais | voyait
+Avant, mes grands-parents ___ au bal. | ask=Complète avec « aller » à l’imparfait. | allaient | allais | allait
+Autrefois, tu ___ des gâteaux. | ask=Complète avec « faire » à l’imparfait. | faisais | faisait | faisions
+Chaque été, mon oncle ___ nous voir. | ask=Complète avec « venir » à l’imparfait. | venait | venais | venions
+Avant, je ___ le bus. | ask=Complète avec « prendre » à l’imparfait. | prenais | prenait | prenions
+Autrefois, nous ___ jouer dans la rue. | ask=Complète avec « pouvoir » à l’imparfait. | pouvions | pouvais | pouvait
+Avant, tu ___ un chien. | ask=Complète avec « vouloir » à l’imparfait. | voulais | voulait | voulions
+Autrefois, les chevaliers ___ à la guerre. | ask=Complète avec « aller » à l’imparfait. | allaient | allais | allait
+Avant, vous ___ du théâtre. | ask=Complète avec « faire » à l’imparfait. | faisiez | faisais | faisait
+Chaque soir, la lune ___ derrière la colline. | ask=Complète avec « venir » à l’imparfait. | venait | venais | venions
+Autrefois, nous ___ le tramway. | ask=Complète avec « prendre » à l’imparfait. | prenions | prenais | prenait
+Avant, les enfants ___ jouer dehors. | ask=Complète avec « pouvoir » à l’imparfait. | pouvaient | pouvais | pouvait
+Autrefois, je ___ tout de ma fenêtre. | ask=Complète avec « voir » à l’imparfait. | voyais | voyait | voyions
+Avant, vous ___ au bord de la mer. | ask=Complète avec « aller » à l’imparfait. | alliez | allais | allait
+Autrefois, le roi ___ des lois. | ask=Complète avec « faire » à l’imparfait. | faisait | faisais | faisions
+-- corrige
+Avant, mes parents ___ à la campagne. | ask=Complète avec « aller » à l’imparfait. | allaient | allais | allait
+Autrefois, ma mère ___ du piano. | ask=Complète avec « faire » à l’imparfait. | faisait | faisais | faisions
+Avant, nous ___ ici en vacances. | ask=Complète avec « venir » à l’imparfait. | venions | venais | venait
+Autrefois, vous ___ le bateau. | ask=Complète avec « prendre » à l’imparfait. | preniez | prenais | prenait
+Avant, tu ___ voir le phare. | ask=Complète avec « pouvoir » à l’imparfait. | pouvais | pouvait | pouvions
+Autrefois, je ___ devenir pompier. | ask=Complète avec « vouloir » à l’imparfait. | voulais | voulait | voulions
+
+== Le participe passé | ch | fill=t | hint=Au passé composé, il faut connaître le participe passé.
+-- aide
+Ce matin, j’ai ___ mon lit. | ask=Complète avec le participe passé de « faire ». | hint=faire → fait. | fait | faire | fais
+Samedi, nous avons ___ un film. | ask=Complète avec le participe passé de « voir ». | hint=voir → vu. | vu | voir | vois
+Tout à l’heure, tu as ___ le bus. | ask=Complète avec le participe passé de « prendre ». | hint=prendre → pris. | pris | prendre | prend
+Ce midi, elle a ___ merci. | ask=Complète avec le participe passé de « dire ». | hint=dire → dit. | dit | dire | dis
+Dimanche, ils ont ___ un chiot. | ask=Complète avec le participe passé de « vouloir ». | hint=vouloir → voulu. | voulu | vouloir | veut
+Hier, je n’ai pas ___ dormir. | ask=Complète avec le participe passé de « pouvoir ». | hint=pouvoir → pu. | pu | pouvoir | peut
+-- seul
+Ce matin, nous avons ___ du sport. | ask=Complète avec le participe passé de « faire ». | fait | faire | fais
+Samedi, j’ai ___ un arc-en-ciel. | ask=Complète avec le participe passé de « voir ». | vu | voir | vois
+Mardi, vous avez ___ le métro. | ask=Complète avec le participe passé de « prendre ». | pris | prendre | prend
+Tout à l’heure, il a ___ bonjour. | ask=Complète avec le participe passé de « dire ». | dit | dire | dis
+Ce midi, tu as ___ des frites. | ask=Complète avec le participe passé de « vouloir ». | voulu | vouloir | veut
+Dimanche, nous n’avons pas ___ sortir. | ask=Complète avec le participe passé de « pouvoir ». | pu | pouvoir | peut
+Lundi, mes amis ont ___ un gâteau. | ask=Complète avec le participe passé de « faire ». | fait | faire | fais
+Ce matin, tu as ___ le facteur. | ask=Complète avec le participe passé de « voir ». | vu | voir | vois
+Samedi, papa a ___ sa voiture. | ask=Complète avec le participe passé de « prendre ». | pris | prendre | prend
+Ce midi, j’ai ___ la vérité. | ask=Complète avec le participe passé de « dire ». | dit | dire | dis
+Mardi, elle a ___ dessiner. | ask=Complète avec le participe passé de « vouloir ». | voulu | vouloir | veut
+Ce matin, ils ont ___ rentrer à temps. | ask=Complète avec le participe passé de « pouvoir ». | pu | pouvoir | peut
+Dimanche, tu as ___ un puzzle. | ask=Complète avec le participe passé de « faire ». | fait | faire | fais
+Lundi, nous avons ___ des biches. | ask=Complète avec le participe passé de « voir ». | vu | voir | vois
+Ce matin, j’ai ___ mon parapluie. | ask=Complète avec le participe passé de « prendre ». | pris | prendre | prend
+Samedi, vous avez ___ au revoir. | ask=Complète avec le participe passé de « dire ». | dit | dire | dis
+Ce soir-là, il a ___ dormir. | ask=Complète avec le participe passé de « vouloir ». | voulu | vouloir | veut
+Mardi, tu as ___ porter le carton. | ask=Complète avec le participe passé de « pouvoir ». | pu | pouvoir | peut
+Samedi, Léa est ___ au cinéma. | ask=Complète avec le participe passé de « aller ». | allée | aller | allé
+Ce matin, mes cousins sont ___ jouer chez nous. | ask=Complète avec le participe passé de « venir ». | venus | venir | venu
+-- corrige
+Ce matin, vous avez ___ la vaisselle. | ask=Complète avec le participe passé de « faire ». | fait | faire | fais
+Samedi, ils ont ___ un spectacle. | ask=Complète avec le participe passé de « voir ». | vu | voir | vois
+Dimanche, j’ai ___ le train. | ask=Complète avec le participe passé de « prendre ». | pris | prendre | prend
+Ce midi, nous avons ___ merci. | ask=Complète avec le participe passé de « dire ». | dit | dire | dis
+Mardi, nous sommes ___ à la piscine. | ask=Complète avec le participe passé de « aller ». | allés | aller | allé
+Lundi, ma tante est ___ dîner. | ask=Complète avec le participe passé de « venir ». | venue | venir | venu
+
+== Avec avoir ou être | ch | ask=Complète avec le passé composé. | fill=v | hint=Au passé composé : l’auxiliaire au présent + le participe passé.
+-- aide
+Samedi, Léa ___ à la piscine. | hint=aller : avec être, et j’accorde. | est allée | es allée | sont allée
+Ce matin, nous ___ un gâteau. | hint=faire : avec avoir. | avons fait | avez fait | a fait
+Dimanche, mes cousins ___ dîner. | hint=venir : avec être, et j’accorde. | sont venus | est venus | êtes venus
+Ce midi, tu ___ le bus. | hint=prendre : avec avoir. | as pris | a pris | avez pris
+Mardi, vous ___ un film. | hint=voir : avec avoir. | avez vu | avons vu | ont vu
+Tout à l’heure, je ___ au parc. | hint=aller : avec être. | suis allé | es allé | sommes allé
+-- seul
+Samedi, nous ___ au marché. | sommes allés | êtes allés | est allés
+Ce matin, tu ___ ton lit. | as fait | a fait | avez fait
+Dimanche, ma tante ___ nous voir. | est venue | es venue | sont venue
+Ce midi, les enfants ___ leur goûter. | ont pris | a pris | avez pris
+Lundi, je ___ un hérisson. | ai vu | as vu | avons vu
+Mardi, vous ___ merci. | avez dit | avons dit | ont dit
+Ce matin, les filles ___ à l’école. | sont allées | est allées | êtes allées
+Samedi, papa ___ la cuisine. | a fait | as fait | ont fait
+Dimanche, tu ___ à ma fête. | es venu | est venu | êtes venu
+Ce midi, nous ___ un dessert. | avons pris | avez pris | a pris
+Lundi, les élèves ___ la vérité. | ont dit | a dit | avez dit
+Ce matin, je ___ la neige. | ai vu | as vu | avons vu
+Samedi, vous ___ au cirque. | êtes allés | sommes allés | sont allés
+Mardi, mon frère ___ du judo. | a fait | as fait | ont fait
+Ce soir-là, nous ___ en retard. | sommes venus | êtes venus | est venus
+Dimanche, tu ___ ton vélo. | as pris | a pris | avez pris
+Lundi, Inès ___ chez le dentiste. | est allée | es allée | sont allée
+Ce midi, je ___ un château de sable. | ai fait | as fait | avons fait
+Samedi, les voisins ___ un renard. | ont vu | a vu | avez vu
+Mardi, vous ___ de loin. | êtes venus | sommes venus | sont venus
+-- corrige
+Samedi, Emma ___ au musée. | est allée | es allée | sont allée
+Ce matin, vous ___ vos devoirs. | avez fait | avons fait | ont fait
+Dimanche, nous ___ à la fête. | sommes venus | êtes venus | est venus
+Lundi, je ___ le train. | ai pris | as pris | avons pris
+Mardi, tu ___ un arc-en-ciel. | as vu | a vu | avez vu
+Ce midi, mes amis ___ à la cantine. | sont allés | est allés | êtes allés
+
+== Les pièges | ch | fill=t | hint=Je regarde le moment, puis l’auxiliaire.
+-- aide
+Demain, je ___ venir. (pouvoir) | ask=Complète avec le verbe au futur. | hint=Futur de pouvoir : deux r. | pourrai | pourrais | peux
+Ce soir, je ___ mes cousins. (voir) | ask=Complète avec le verbe au futur. | hint=Futur de voir : deux r. | verrai | verrais | vois
+Maintenant, il ___ un gâteau. (faire) | ask=Complète avec le verbe au présent. | hint=Maintenant : le présent. | fait | faisait | fera
+Ce matin, il a ___ un gâteau. (faire) | ask=Complète avec le participe passé. | hint=Avec « a », c’est le passé composé : fait. | fait | faire | fais
+Demain, nous ___ la mer. (voir) | ask=Complète avec le verbe au futur. | hint=Futur de voir : verr- + ons. | verrons | voyons | voyions
+Demain, tu ___ sortir. (pouvoir) | ask=Complète avec le verbe au futur. | hint=Futur de pouvoir : pourr- + as. | pourras | peux | pouvais
+-- seul
+Samedi, je ___ jouer avec toi. (pouvoir) | ask=Complète avec le verbe au futur. | pourrai | pourrais | peux
+Plus tard, je ___ le monde. (voir) | ask=Complète avec le verbe au futur. | verrai | verrais | vois
+Demain, vous ___ venir. (pouvoir) | ask=Complète avec le verbe au futur. | pourrez | pouvez | pourriez
+Bientôt, ils ___ la neige. (voir) | ask=Complète avec le verbe au futur. | verront | voient | verraient
+Ce soir, tu ___ la lune. (voir) | ask=Complète avec le verbe au futur. | verras | vois | voyais
+Demain, elle ___ nager. (pouvoir) | ask=Complète avec le verbe au futur. | pourra | peut | pouvait
+En ce moment, papa ___ la vaisselle. (faire) | ask=Complète avec le verbe au présent. | fait | a fait | faisait
+Ce matin, papa a ___ la vaisselle. (faire) | ask=Complète avec le participe passé. | fait | faire | fais
+Maintenant, Lina ___ la vérité. (dire) | ask=Complète avec le verbe au présent. | dit | disait | dira
+Ce midi, Lina a ___ la vérité. (dire) | ask=Complète avec le participe passé. | dit | dire | dis
+En ce moment, le chat ___ son lait. (prendre) | ask=Complète avec le verbe au présent. | prend | prends | prenait
+Ce matin, le chat a ___ son lait. (prendre) | ask=Complète avec le participe passé. | pris | prendre | prend
+Maintenant, tu ___ du piano. (faire) | ask=Complète avec le verbe au présent. | fais | fait | faisais
+Ce matin, tu as ___ du piano. (faire) | ask=Complète avec le participe passé. | fait | faire | fais
+Demain, nous ___ partir tôt. (pouvoir) | ask=Complète avec le verbe au futur. | pourrons | pouvons | pouvions
+Plus tard, vous ___ ce film. (voir) | ask=Complète avec le verbe au futur. | verrez | voyez | voyiez
+Maintenant, il ___ un mot gentil. (dire) | ask=Complète avec le verbe au présent. | dit | dira | disait
+Samedi, il a ___ un mot gentil. (dire) | ask=Complète avec le participe passé. | dit | dire | dis
+Demain, je ___ mieux avec mes lunettes. (voir) | ask=Complète avec le verbe au futur. | verrai | verrais | vois
+Lundi, ils ont ___ la route. (prendre) | ask=Complète avec le participe passé. | pris | prendre | prennent
+-- corrige
+Bientôt, je ___ lire seul. (pouvoir) | ask=Complète avec le verbe au futur. | pourrai | pourrais | peux
+Dimanche, je ___ mamie. (voir) | ask=Complète avec le verbe au futur. | verrai | verrais | vois
+En ce moment, maman ___ du vélo. (faire) | ask=Complète avec le verbe au présent. | fait | faisait | fera
+Ce matin, maman a ___ du vélo. (faire) | ask=Complète avec le participe passé. | fait | faire | fais
+Demain, tu ___ voir le match. (pouvoir) | ask=Complète avec le verbe au futur. | pourras | peux | pouvais
+Ce soir, nous ___ le feu d’artifice. (voir) | ask=Complète avec le verbe au futur. | verrons | voyons | voyions

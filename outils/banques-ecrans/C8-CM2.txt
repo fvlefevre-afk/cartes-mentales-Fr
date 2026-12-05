@@ -1,0 +1,216 @@
+== Encore avant | ch
+-- aide
+Le chat avait mangé : il dormait. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Le chat a mangé. | Le chat dormait.
+Quand Papa est rentré, nous avions mis la table. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Nous avons mis la table. | Papa est rentré.
+Il avait beaucoup couru : il était fatigué. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Il a beaucoup couru. | Il était fatigué.
+Le train était parti quand nous sommes arrivés à la gare. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Le train est parti. | Nous sommes arrivés à la gare.
+J’avais bien révisé : j’ai réussi l’évaluation. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | J’ai bien révisé. | J’ai réussi l’évaluation.
+Quand le maître est entré, les élèves s’étaient assis. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Les élèves se sont assis. | Le maître est entré.
+-- seul
+La neige avait fondu : les rues étaient mouillées. | ask=Qu’est-ce qui s’est passé en premier ? | La neige a fondu. | Les rues étaient mouillées.
+Le voleur s’était enfui quand la police est arrivée. | ask=Qu’est-ce qui s’est passé en premier ? | Le voleur s’est enfui. | La police est arrivée.
+Mamie avait préparé une soupe : nous l’avons mangée. | ask=Qu’est-ce qui s’est passé en premier ? | Mamie a préparé une soupe. | Nous avons mangé la soupe.
+Le magasin avait fermé quand nous sommes passés. | ask=Qu’est-ce qui s’est passé en premier ? | Le magasin a fermé. | Nous sommes passés.
+Tom avait perdu sa clé : il ne pouvait pas entrer. | ask=Qu’est-ce qui s’est passé en premier ? | Tom a perdu sa clé. | Tom ne pouvait pas entrer.
+Le vent avait soufflé toute la nuit : des branches étaient tombées. | ask=Qu’est-ce qui s’est passé en premier ? | Le vent a soufflé. | Des branches sont tombées.
+Quand je me suis réveillé, mon frère était parti. | ask=Qu’est-ce qui s’est passé en premier ? | Mon frère est parti. | Je me suis réveillé.
+Les oiseaux avaient construit un nid : ils y ont pondu. | ask=Qu’est-ce qui s’est passé en premier ? | Les oiseaux ont construit un nid. | Ils ont pondu.
+Elle avait oublié son parapluie : elle a été trempée. | ask=Qu’est-ce qui s’est passé en premier ? | Elle a oublié son parapluie. | Elle a été trempée.
+Le spectacle avait commencé quand nous sommes entrés. | ask=Qu’est-ce qui s’est passé en premier ? | Le spectacle a commencé. | Nous sommes entrés.
+Il avait trop mangé : il avait mal au ventre. | ask=Qu’est-ce qui s’est passé en premier ? | Il a trop mangé. | Il avait mal au ventre.
+Les pompiers avaient éteint le feu quand les voisins sont sortis. | ask=Qu’est-ce qui s’est passé en premier ? | Les pompiers ont éteint le feu. | Les voisins sont sortis.
+J’avais rangé ma chambre : Maman était contente. | ask=Qu’est-ce qui s’est passé en premier ? | J’ai rangé ma chambre. | Maman était contente.
+Le bébé s’était endormi quand Papa a fini l’histoire. | ask=Qu’est-ce qui s’est passé en premier ? | Le bébé s’est endormi. | Papa a fini l’histoire.
+Nous avions marché longtemps : nous avions soif. | ask=Qu’est-ce qui s’est passé en premier ? | Nous avons marché longtemps. | Nous avions soif.
+Quand l’arbitre a sifflé, l’équipe avait marqué deux buts. | ask=Qu’est-ce qui s’est passé en premier ? | L’équipe a marqué deux buts. | L’arbitre a sifflé.
+Le jardinier avait planté des tulipes : elles ont fleuri. | ask=Qu’est-ce qui s’est passé en premier ? | Le jardinier a planté des tulipes. | Les tulipes ont fleuri.
+Ils avaient raté le bus : ils sont venus à pied. | ask=Qu’est-ce qui s’est passé en premier ? | Ils ont raté le bus. | Ils sont venus à pied.
+La fête était finie quand mon oncle est arrivé. | ask=Qu’est-ce qui s’est passé en premier ? | La fête s’est finie. | Mon oncle est arrivé.
+Lina avait gagné la course : elle souriait. | ask=Qu’est-ce qui s’est passé en premier ? | Lina a gagné la course. | Lina souriait.
+-- corrige
+Quand le soleil s’est levé, les pêcheurs étaient partis. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Les pêcheurs sont partis. | Le soleil s’est levé.
+Le chien avait creusé un trou : le jardin était abîmé. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Le chien a creusé un trou. | Le jardin était abîmé.
+Les enfants avaient fait du bruit : le voisin s’est fâché. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Les enfants ont fait du bruit. | Le voisin s’est fâché.
+Le facteur était passé quand j’ai ouvert la boîte. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Le facteur est passé. | J’ai ouvert la boîte.
+Il avait plu toute la journée : le match a été annulé. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | Il a plu toute la journée. | Le match a été annulé.
+Quand nous sommes rentrés, la neige avait recouvert le jardin. | ask=Qu’est-ce qui s’est passé en premier ? | hint=Le plus-que-parfait dit ce qui s’est passé avant. | La neige a recouvert le jardin. | Nous sommes rentrés.
+== Deux parties | ch | fill=v
+-- aide
+Avant le repas, Lina ___ une pomme. | ask=Complète avec « manger » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avait mangé | avais mangé | avions mangé
+Avant la récréation, nous ___ ses devoirs. | ask=Complète avec « finir » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avions fini | avait fini | avaient fini
+Ce jour-là, mes parents ___ la chambre. | ask=Complète avec « ranger » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avaient rangé | aviez rangé | avions rangé
+Avant ton arrivée, tu ___ une histoire. | ask=Complète avec « lire » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avais lu | aviez lu | avaient lu
+Déjà la veille, j’ ___ le goûter. | ask=Complète avec « préparer » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avais préparé | aviez préparé | avions préparé
+Avant la pluie, vous ___ un livre. | ask=Complète avec « choisir » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | aviez choisi | avait choisi | avions choisi
+-- seul
+Avant midi, les élèves ___ une lettre. | ask=Complète avec « écrire » au plus-que-parfait. | avaient écrit | aviez écrit | avions écrit
+Avant le goûter, mon frère ___ la leçon. | ask=Complète avec « apprendre » au plus-que-parfait. | avait appris | avaient appris | avais appris
+Ce matin-là, mes cousines ___ ce film. | ask=Complète avec « voir » au plus-que-parfait. | avaient vu | avait vu | avais vu
+Avant la nuit, le fermier ___ du pain. | ask=Complète avec « acheter » au plus-que-parfait. | avait acheté | avions acheté | avaient acheté
+Avant de partir, nous ___ une cabane. | ask=Complète avec « construire » au plus-que-parfait. | avions construit | aviez construit | avait construit
+Avant le film, vous ___ un verre d’eau. | ask=Complète avec « boire » au plus-que-parfait. | aviez bu | avais bu | avions bu
+Avant l’orage, les oiseaux ___ le bus. | ask=Complète avec « prendre » au plus-que-parfait. | avaient pris | avait pris | aviez pris
+Avant la fête, ma tante ___ un gâteau. | ask=Complète avec « faire » au plus-que-parfait. | avait fait | aviez fait | avaient fait
+Avant l’hiver, tu ___ la vérité. | ask=Complète avec « dire » au plus-que-parfait. | avais dit | aviez dit | avait dit
+Déjà avant, j’ ___ les verres. | ask=Complète avec « remplir » au plus-que-parfait. | avais rempli | aviez rempli | avions rempli
+Avant le repas, Lina ___ ce film. | ask=Complète avec « voir » au plus-que-parfait. | avait vu | avions vu | avais vu
+Avant la récréation, nous ___ un verre d’eau. | ask=Complète avec « boire » au plus-que-parfait. | avions bu | aviez bu | avait bu
+Ce jour-là, mes parents ___ la chambre. | ask=Complète avec « ranger » au plus-que-parfait. | avaient rangé | aviez rangé | avais rangé
+Avant ton arrivée, tu ___ une lettre. | ask=Complète avec « écrire » au plus-que-parfait. | avais écrit | avaient écrit | aviez écrit
+Déjà la veille, j’ ___ le goûter. | ask=Complète avec « préparer » au plus-que-parfait. | avais préparé | aviez préparé | avaient préparé
+Avant la pluie, vous ___ le bus. | ask=Complète avec « prendre » au plus-que-parfait. | aviez pris | avait pris | avais pris
+Avant midi, les élèves ___ la leçon. | ask=Complète avec « apprendre » au plus-que-parfait. | avaient appris | aviez appris | avait appris
+Avant le goûter, mon frère ___ un gâteau. | ask=Complète avec « faire » au plus-que-parfait. | avait fait | avaient fait | aviez fait
+Ce matin-là, mes cousines ___ un livre. | ask=Complète avec « choisir » au plus-que-parfait. | avaient choisi | avait choisi | avais choisi
+Avant la nuit, le fermier ___ une cabane. | ask=Complète avec « construire » au plus-que-parfait. | avait construit | avaient construit | avions construit
+-- corrige
+Avant de partir, nous ___ les verres. | ask=Complète avec « remplir » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avions rempli | aviez rempli | avait rempli
+Avant le film, vous ___ la vérité. | ask=Complète avec « dire » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | aviez dit | avaient dit | avais dit
+Avant l’orage, les oiseaux ___ ses devoirs. | ask=Complète avec « finir » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avaient fini | avais fini | avait fini
+Avant la fête, ma tante ___ une pomme. | ask=Complète avec « manger » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avait mangé | aviez mangé | avaient mangé
+Avant l’hiver, tu ___ du pain. | ask=Complète avec « acheter » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avais acheté | aviez acheté | avaient acheté
+Déjà avant, j’ ___ une histoire. | ask=Complète avec « lire » au plus-que-parfait. | hint=Au plus-que-parfait : avoir à l’imparfait + le participe passé. | avais lu | avaient lu | avait lu
+== avoir à l’imparfait | ch | fill=v
+-- aide
+Avant le repas, Lina ___ mangé une pomme. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avait | avais | avions
+Avant la récréation, nous ___ fini ses devoirs. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avions | avait | avaient
+Ce jour-là, mes parents ___ rangé la chambre. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avaient | aviez | avions
+Avant ton arrivée, tu ___ lu une histoire. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avais | aviez | avaient
+Déjà la veille, j’ ___ préparé le goûter. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avais | aviez | avions
+Avant la pluie, vous ___ choisi un livre. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | aviez | avait | avions
+-- seul
+Avant midi, les élèves ___ écrit une lettre. | ask=Complète avec l’auxiliaire. | avaient | aviez | avions
+Avant le goûter, mon frère ___ appris la leçon. | ask=Complète avec l’auxiliaire. | avait | avaient | avais
+Ce matin-là, mes cousines ___ vu ce film. | ask=Complète avec l’auxiliaire. | avaient | avait | avais
+Avant la nuit, le fermier ___ acheté du pain. | ask=Complète avec l’auxiliaire. | avait | avions | avaient
+Avant de partir, nous ___ construit une cabane. | ask=Complète avec l’auxiliaire. | avions | aviez | avait
+Avant le film, vous ___ bu un verre d’eau. | ask=Complète avec l’auxiliaire. | aviez | avais | avions
+Avant l’orage, les oiseaux ___ pris le bus. | ask=Complète avec l’auxiliaire. | avaient | avait | aviez
+Avant la fête, ma tante ___ fait un gâteau. | ask=Complète avec l’auxiliaire. | avait | aviez | avaient
+Avant l’hiver, tu ___ dit la vérité. | ask=Complète avec l’auxiliaire. | avais | aviez | avait
+Déjà avant, j’ ___ rempli les verres. | ask=Complète avec l’auxiliaire. | avais | aviez | avions
+Avant le repas, Lina ___ vu ce film. | ask=Complète avec l’auxiliaire. | avait | avions | avais
+Avant la récréation, nous ___ bu un verre d’eau. | ask=Complète avec l’auxiliaire. | avions | aviez | avait
+Ce jour-là, mes parents ___ rangé la chambre. | ask=Complète avec l’auxiliaire. | avaient | aviez | avais
+Avant ton arrivée, tu ___ écrit une lettre. | ask=Complète avec l’auxiliaire. | avais | avaient | aviez
+Déjà la veille, j’ ___ préparé le goûter. | ask=Complète avec l’auxiliaire. | avais | aviez | avaient
+Avant la pluie, vous ___ pris le bus. | ask=Complète avec l’auxiliaire. | aviez | avait | avais
+Avant midi, les élèves ___ appris la leçon. | ask=Complète avec l’auxiliaire. | avaient | aviez | avait
+Avant le goûter, mon frère ___ fait un gâteau. | ask=Complète avec l’auxiliaire. | avait | avaient | aviez
+Ce matin-là, mes cousines ___ choisi un livre. | ask=Complète avec l’auxiliaire. | avaient | avait | avais
+Avant la nuit, le fermier ___ construit une cabane. | ask=Complète avec l’auxiliaire. | avait | avaient | avions
+-- corrige
+Avant de partir, nous ___ rempli les verres. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avions | aviez | avait
+Avant le film, vous ___ dit la vérité. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | aviez | avaient | avais
+Avant l’orage, les oiseaux ___ fini ses devoirs. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avaient | avais | avait
+Avant la fête, ma tante ___ mangé une pomme. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avait | aviez | avaient
+Avant l’hiver, tu ___ acheté du pain. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avais | aviez | avaient
+Déjà avant, j’ ___ lu une histoire. | ask=Complète avec l’auxiliaire. | hint=L’auxiliaire avoir se conjugue à l’imparfait. | avais | avaient | avait
+== Avec être, j’accorde | ch | ask=Complète avec le participe passé. | fill=t
+-- aide
+Avant notre arrivée, ma sœur était ___. | hint=Avec être, j’accorde avec le sujet : ma sœur : féminin singulier. | partie | parti | parties
+La veille, les enfants étaient ___ tard. | hint=Avec être, j’accorde avec le sujet : les enfants : masculin pluriel. | rentrés | rentré | rentrées
+Ce jour-là, mes tantes étaient ___ en train. | hint=Avec être, j’accorde avec le sujet : mes tantes : féminin pluriel. | venues | venu | venus
+Avant midi, le facteur était ___. | hint=Avec être, j’accorde avec le sujet : le facteur : masculin singulier. | passé | passée | passés
+Avant l’orage, les hirondelles étaient ___. | hint=Avec être, j’accorde avec le sujet : les hirondelles : féminin pluriel. | parties | parti | partis
+Déjà hier, mon cousin était ___ malade. | hint=Avec être, j’accorde avec le sujet : mon cousin : masculin singulier. | tombé | tombée | tombés
+-- seul
+Avant la nuit, la neige était ___. | tombée | tombé | tombées
+Avant le film, nous étions ___ au cinéma. | arrivés | arrivé | arrivée
+Ce matin-là, Léa était ___ de bonne heure. | sortie | sorti | sorties
+Avant la fête, mes frères étaient ___ au grenier. | montés | monté | montées
+Avant le repas, ma grand-mère était ___ au marché. | allée | allé | allées
+La veille, les voyageurs étaient ___ à l’hôtel. | restés | resté | restées
+Avant la rentrée, mes amies étaient ___ en vacances. | parties | parti | partis
+Déjà avant, le chat était ___ sur le toit. | monté | montée | montés
+Avant notre visite, la reine était ___ au château. | revenue | revenu | revenues
+Avant l’hiver, les cigognes étaient ___. | parties | parti | partis
+Avant la pluie, mon père était ___. | rentré | rentrée | rentrés
+Ce soir-là, les invités étaient ___ très tard. | arrivés | arrivé | arrivées
+Avant le spectacle, la chanteuse était ___ sur scène. | montée | monté | montées
+Avant l’école, les garçons étaient ___ dans la cour. | entrés | entré | entrées
+Déjà hier, ma voisine était ___ à l’hôpital. | allée | allé | allées
+Avant le dîner, les poules étaient ___ au poulailler. | rentrées | rentré | rentrés
+Avant l’aube, le pêcheur était ___ en mer. | parti | partie | partis
+Avant le goûter, mes sœurs étaient ___ du bain. | sorties | sorti | sortis
+La veille, le bébé était ___. | né | née | nés
+Avant la sonnerie, la maîtresse était ___ dans la classe. | entrée | entré | entrées
+-- corrige
+Avant la tempête, les bateaux étaient ___ au port. | hint=Avec être, j’accorde avec le sujet : les bateaux : masculin pluriel. | revenus | revenu | revenues
+Ce jour-là, ma cousine était ___ à Paris. | hint=Avec être, j’accorde avec le sujet : ma cousine : féminin singulier. | restée | resté | restées
+Avant la nuit, les randonneurs étaient ___ au refuge. | hint=Avec être, j’accorde avec le sujet : les randonneurs : masculin pluriel. | arrivés | arrivé | arrivées
+Avant le match, les joueuses étaient ___ sur le terrain. | hint=Avec être, j’accorde avec le sujet : les joueuses : féminin pluriel. | entrées | entré | entrés
+Déjà avant, mon oncle était ___ pour Lyon. | hint=Avec être, j’accorde avec le sujet : mon oncle : masculin singulier. | parti | partie | partis
+Avant ton appel, Mamie était ___. | hint=Avec être, j’accorde avec le sujet : Mamie : féminin singulier. | sortie | sorti | sorties
+== À la forme négative | ch | ask=Dans cette phrase, la négation encadre…
+-- aide
+Avant notre arrivée, je n’avais pas rangé ma chambre. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « avais » | le participe passé « rangé »
+Mon frère n’avait pas fini son assiette. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « avait » | le participe passé « fini »
+Nous n’avions pas entendu la sonnerie. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « avions » | le participe passé « entendu »
+Vous n’aviez pas vu le panneau. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « aviez » | le participe passé « vu »
+Les enfants n’avaient pas compris la consigne. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « avaient » | le participe passé « compris »
+Elle n’était pas venue à la fête. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « était » | le participe passé « venue »
+-- seul
+Ils n’étaient pas partis à l’heure. | l’auxiliaire « étaient » | le participe passé « partis »
+Tu n’avais jamais vu la mer. | l’auxiliaire « avais » | le participe passé « vu »
+Le chat n’avait rien mangé. | l’auxiliaire « avait » | le participe passé « mangé »
+Nous n’étions pas allés au cinéma. | l’auxiliaire « étions » | le participe passé « allés »
+Ma tante n’avait pas reçu la lettre. | l’auxiliaire « avait » | le participe passé « reçu »
+Je n’avais jamais pris l’avion. | l’auxiliaire « avais » | le participe passé « pris »
+Les oiseaux n’étaient pas revenus. | l’auxiliaire « étaient » | le participe passé « revenus »
+Tu n’avais pas fermé la porte. | l’auxiliaire « avais » | le participe passé « fermé »
+Le facteur n’était pas encore passé. | l’auxiliaire « était » | le participe passé « passé »
+Vous n’aviez rien dit. | l’auxiliaire « aviez » | le participe passé « dit »
+Mes cousines n’étaient pas arrivées. | l’auxiliaire « étaient » | le participe passé « arrivées »
+Il n’avait pas plu depuis un mois. | l’auxiliaire « avait » | le participe passé « plu »
+Le bébé n’avait pas dormi. | l’auxiliaire « avait » | le participe passé « dormi »
+Je n’étais jamais monté sur un cheval. | l’auxiliaire « étais » | le participe passé « monté »
+Nous n’avions pas trouvé la clé. | l’auxiliaire « avions » | le participe passé « trouvé »
+Lina n’avait pas appris sa poésie. | l’auxiliaire « avait » | le participe passé « appris »
+Les élèves n’avaient pas terminé. | l’auxiliaire « avaient » | le participe passé « terminé »
+Tu n’étais pas resté longtemps. | l’auxiliaire « étais » | le participe passé « resté »
+Le magasin n’avait pas ouvert. | l’auxiliaire « avait » | le participe passé « ouvert »
+Mes parents n’étaient pas rentrés. | l’auxiliaire « étaient » | le participe passé « rentrés »
+-- corrige
+Je n’avais pas écrit la date. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « avais » | le participe passé « écrit »
+Vous n’étiez pas sortis. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « étiez » | le participe passé « sortis »
+Elle n’avait jamais goûté ce fruit. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « avait » | le participe passé « goûté »
+Ils n’avaient rien acheté. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « avaient » | le participe passé « acheté »
+Le train n’était pas encore arrivé. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « était » | le participe passé « arrivé »
+Nous n’avions pas éteint la lumière. | hint=La négation encadre l’auxiliaire. | l’auxiliaire « avions » | le participe passé « éteint »
+== Passé composé ou plus-que-parfait ? | ch
+-- aide
+Avant le repas, j’avais lavé mes mains. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est à l’imparfait : le plus-que-parfait. | le plus-que-parfait | le passé composé
+Ce matin, j’ai lavé mes mains. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est au présent : le passé composé. | le passé composé | le plus-que-parfait
+Avant la nuit, ils étaient rentrés. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est à l’imparfait : le plus-que-parfait. | le plus-que-parfait | le passé composé
+Hier soir, ils sont rentrés. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est au présent : le passé composé. | le passé composé | le plus-que-parfait
+La veille, nous avions préparé nos sacs. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est à l’imparfait : le plus-que-parfait. | le plus-que-parfait | le passé composé
+Aujourd’hui, nous avons préparé nos sacs. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est au présent : le passé composé. | le passé composé | le plus-que-parfait
+-- seul
+Avant ton arrivée, elle avait rangé la cuisine. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Tout à l’heure, elle a rangé la cuisine. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+Déjà hier, tu avais fini ce livre. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Hier, tu as fini ce livre. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+Avant la pluie, les vaches étaient rentrées. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Ce soir, les vaches sont rentrées. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+Avant le match, vous aviez mangé des pâtes. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Ce midi, vous avez mangé des pâtes. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+La veille, mon oncle était parti. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Hier, mon oncle est parti. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+Avant l’hiver, nous avions coupé du bois. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Ce matin, nous avons coupé du bois. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+Avant midi, le boulanger avait vendu tout son pain. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Ce matin, le boulanger a vendu tout son pain. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+Avant la fête, j’étais allé chez le coiffeur. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Samedi, je suis allé chez le coiffeur. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+Avant l’école, elles avaient joué dehors. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Ce matin, elles ont joué dehors. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+Avant le film, tu avais acheté du pop-corn. | ask=Quel est le temps de cette phrase ? | le plus-que-parfait | le passé composé
+Tout à l’heure, tu as acheté du pop-corn. | ask=Quel est le temps de cette phrase ? | le passé composé | le plus-que-parfait
+-- corrige
+Déjà avant, il avait neigé. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est à l’imparfait : le plus-que-parfait. | le plus-que-parfait | le passé composé
+Cette nuit, il a neigé. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est au présent : le passé composé. | le passé composé | le plus-que-parfait
+Avant l’orage, les pêcheurs étaient revenus. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est à l’imparfait : le plus-que-parfait. | le plus-que-parfait | le passé composé
+Ce soir, les pêcheurs sont revenus. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est au présent : le passé composé. | le passé composé | le plus-que-parfait
+La veille, Mamie avait fait une tarte. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est à l’imparfait : le plus-que-parfait. | le plus-que-parfait | le passé composé
+Dimanche, Mamie a fait une tarte. | ask=Quel est le temps de cette phrase ? | hint=L’auxiliaire est au présent : le passé composé. | le passé composé | le plus-que-parfait

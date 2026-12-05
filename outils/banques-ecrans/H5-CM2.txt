@@ -1,0 +1,252 @@
+== la : un déterminant | ch | ask=Complète avec le bon mot. | fill=circ | hint=Devant un nom féminin : la.
+-- aide
+Je bois ___ soupe. | hint=« une soupe » : féminin → la. | la | le | les
+___ lune brille ce soir. | hint=« une lune » : féminin → la. | La | Le | Les
+Tom lave ___ voiture. | hint=« une voiture » : féminin → la. | la | le | les
+J’ouvre ___ fenêtre. | hint=« une fenêtre » : féminin → la. | la | le | les
+___ neige tombe sur le toit. | hint=« la neige » : féminin → la. | La | Le | Les
+Ferme bien ___ boîte. | hint=« une boîte » : féminin → la. | la | le | les
+-- seul
+Je prends ___ cuillère. | la | le | les
+___ cloche sonne. | La | Le | Les
+Il traverse ___ rue. | la | le | les
+Mon père coupe ___ viande. | la | le | les
+___ pluie mouille le jardin. | La | Le | Les
+Nous visitons ___ ville. | la | le | les
+Elle allume ___ bougie. | la | le | les
+___ mer est calme. | La | Le | Les
+Je lis ___ page dix. | la | le | les
+Tu vides ___ poubelle. | la | le | les
+___ chèvre mange de l’herbe. | La | Le | Les
+Il monte sur ___ chaise. | la | le | les
+Je cherche ___ clé. | la | le | les
+___ souris court vite. | La | Le | Les
+Nous chantons ___ chanson du matin. | la | le | les
+Elle tient ___ rampe. | la | le | les
+___ tortue avance doucement. | La | Le | Les
+Je dessine ___ montagne. | la | le | les
+___ cour est pleine d’élèves. | La | Le | Les
+Il pousse ___ brouette. | la | le | les
+-- corrige
+___ vache broute. | La | Le | Les
+Je beurre ___ tartine. | la | le | les
+Il range ___ vaisselle. | la | le | les
+___ plage est déserte. | La | Le | Les
+Tu ranges ___ trousse. | la | le | les
+Nous suivons ___ route. | la | le | les
+== la : un pronom | ch | ask=Complète avec le bon mot. | fill=circ | hint=Devant un verbe, la remplace un groupe nominal féminin.
+-- aide
+Ma veste ? Je ___ ferme. | hint=La remplace « ma veste ». | la | le | les
+Ta lettre ? Je ___ lis ce soir. | hint=La remplace « ta lettre ». | la | le | les
+Mes bottes ? Je ___ cire. | hint=Les remplace « mes bottes » : pluriel. | la | le | les
+Mon gâteau ? Je ___ partage. | hint=Le remplace « mon gâteau » : masculin. | la | le | les
+La soupe ? Papa ___ réchauffe. | hint=La remplace « la soupe ». | la | le | les
+Cette fleur, je ___ cueille. | hint=La remplace « cette fleur ». | la | le | les
+-- seul
+Ma tante ? Je ___ vois dimanche. | la | le | les
+Ta chambre ? Tu ___ ranges. | la | le | les
+Mon cahier ? Je ___ range. | la | le | les
+La chatte ? Lucas ___ caresse. | la | le | les
+Ces cartes ? Je ___ mélange. | la | le | les
+Cette photo, je ___ garde. | la | le | les
+Mon pull ? Je ___ plie. | la | le | les
+La salade ? Maman ___ lave. | la | le | les
+Ta trottinette ? Tu ___ prêtes ? | la | le | les
+Mes billes ? Je ___ compte. | la | le | les
+Cette pomme, je ___ coupe. | la | le | les
+La maîtresse ? Nous ___ saluons. | la | le | les
+Ce film ? Je ___ connais. | la | le | les
+Ta copine ? Tu ___ invites ? | la | le | les
+Cette lampe, je ___ répare. | la | le | les
+La musique ? Je ___ baisse. | la | le | les
+Mes chaussettes ? Je ___ cherche. | la | le | les
+Ta chanson ? Je ___ fredonne. | la | le | les
+La bouteille ? Je ___ remplis. | la | le | les
+Ta voisine ? Tu ___ salues. | la | le | les
+-- corrige
+Ma cousine ? Je ___ rejoins. | la | le | les
+Ton vélo ? Tu ___ répares. | la | le | les
+La radio ? Je ___ coupe. | la | le | les
+Ces feuilles ? Je ___ ramasse. | la | le | les
+Cette tarte, Paul ___ dévore. | la | le | les
+Ma gourde ? Je ___ remplis. | la | le | les
+== c’est : cela est | ch | ask=Complète la phrase. | fill=hl | hint=« C’est » veut dire « cela est ».
+-- aide
+___ un joli dessin. | hint=Je peux dire : cela est un joli dessin. | C’est | S’est | Ses
+___ mon tour. | hint=Je peux dire : cela est mon tour. | C’est | S’est | Ses
+Je pense que ___ juste. | hint=Je peux dire : cela est juste. | c’est | s’est | ses
+___ trop loin. | hint=Je peux dire : cela est trop loin. | C’est | S’est | Ses
+Tu sais, ___ facile. | hint=Je peux dire : cela est facile. | c’est | s’est | ses
+___ le chat du voisin. | hint=Je peux dire : cela est le chat du voisin. | C’est | S’est | Ses
+-- seul
+___ ton crayon. | C’est | S’est | Ses
+___ l’heure de manger. | C’est | S’est | Ses
+Je crois que ___ vrai. | c’est | s’est | ses
+___ un beau château. | C’est | S’est | Ses
+Dis-moi si ___ possible. | c’est | s’est | ses
+___ mon oncle. | C’est | S’est | Ses
+Je ris parce que ___ drôle. | c’est | s’est | ses
+___ la récréation ! | C’est | S’est | Ses
+___ un secret. | C’est | S’est | Ses
+___ très chaud. | C’est | S’est | Ses
+Je sais que ___ ton anniversaire. | c’est | s’est | ses
+___ le meilleur gâteau. | C’est | S’est | Ses
+Attention, ___ glissant ! | c’est | s’est | ses
+___ notre classe. | C’est | S’est | Ses
+___ un bon livre. | C’est | S’est | Ses
+Je trouve que ___ bruyant. | c’est | s’est | ses
+___ dimanche demain. | C’est | S’est | Ses
+Viens vite, ___ prêt ! | c’est | s’est | ses
+___ mon jeu favori. | C’est | S’est | Ses
+Écoute, ___ la cloche ! | c’est | s’est | ses
+-- corrige
+___ une bonne idée. | fill=circ | C’est | S’est | Ses
+___ ton sac. | fill=circ | C’est | S’est | Ses
+Je pense que ___ fini. | fill=circ | c’est | s’est | ses
+___ trop petit. | fill=circ | C’est | S’est | Ses
+___ la fête ! | fill=circ | C’est | S’est | Ses
+Je vois que ___ ouvert. | fill=circ | c’est | s’est | ses
+== c’est au passé : c’était | ch | ask=Complète avec le bon mot. | fill=circ | hint=Au passé, c’est devient c’était.
+-- aide
+L’an dernier, ___ mon maître. | hint=« L’an dernier » : au passé → c’était. | c’était | c’est | s’était
+Autrefois, ___ une ferme. | hint=« Autrefois » : au passé → c’était. | c’était | c’est | s’était
+Ce matin, ___ calme. | hint=« Ce matin » est passé : c’était. | c’était | c’est | s’était
+Quand j’étais petit, ___ mon jouet. | hint=« Quand j’étais petit » : au passé → c’était. | c’était | c’est | s’était
+La semaine dernière, ___ la fête. | hint=« La semaine dernière » : au passé → c’était. | c’était | c’est | s’était
+Avant, ___ un champ. | hint=« Avant » : au passé → c’était. | c’était | c’est | s’était
+-- seul
+L’été dernier, ___ génial. | c’était | c’est | s’était
+Il y a deux ans, ___ ma classe. | c’était | c’est | s’était
+Autrefois, ___ un moulin. | c’était | c’est | s’était
+Ce matin, ___ difficile. | c’était | c’est | s’était
+Tout petit, il avait un doudou : ___ un lapin. | c’était | c’est | s’était
+L’an passé, ___ la même maîtresse. | c’était | c’est | s’était
+Autrefois, ___ un village. | c’était | c’est | s’était
+La nuit dernière, ___ la tempête. | c’était | c’est | s’était
+Il y a longtemps, ___ une forêt. | c’était | c’est | s’était
+Dimanche dernier, ___ jour de fête. | c’était | c’est | s’était
+Quand nous étions petits, ___ notre jeu. | c’était | c’est | s’était
+Le mois dernier, ___ Noël. | c’était | c’est | s’était
+Au temps des rois, ___ un château. | c’était | c’est | s’était
+Lundi dernier, ___ la rentrée. | c’était | c’est | s’était
+Ce matin, ___ froid. | c’était | c’est | s’était
+L’hiver dernier, ___ très long. | c’était | c’est | s’était
+Avant, ___ une boulangerie. | c’était | c’est | s’était
+En juin dernier, ___ la kermesse. | c’était | c’est | s’était
+Samedi dernier, ___ mon anniversaire. | c’était | c’est | s’était
+Tout à l’heure, ___ trop tard. | c’était | c’est | s’était
+-- corrige
+L’an dernier, ___ mon copain. | c’était | c’est | s’était
+Autrefois, ___ une école. | c’était | c’est | s’était
+Ce matin, ___ amusant. | c’était | c’est | s’était
+Il y a cent ans, ___ un jardin. | c’était | c’est | s’était
+Quand j’avais trois ans, ___ ma chambre. | c’était | c’est | s’était
+La veille, ___ dimanche. | c’était | c’est | s’était
+== Je choisis le bon mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=« La » devant un nom ou un verbe ; « c’est » veut dire « cela est ».
+-- aide
+Prends ___ gomme. | hint=Devant le nom « gomme » : la. | la | c’est | le
+___ mon cousin. | hint=Je peux dire : cela est mon cousin. | C’est | La | Le
+Ma sœur ? Je ___ connais. | hint=La remplace « ma sœur ». | la | c’est | le
+___ trop bon ! | hint=Je peux dire : cela est trop bon. | C’est | La | Le
+Ta carte ? Je ___ signe. | hint=La remplace « ta carte ». | la | c’est | le
+Je crois que ___ midi. | hint=Je peux dire : cela est midi. | c’est | la | le
+-- seul
+___ une surprise. | C’est | La | Le
+Je pose ___ tasse. | la | c’est | le
+Sa veste ? Il ___ boutonne. | la | c’est | le
+Je sais que ___ loin. | c’est | la | le
+___ cabane est en bois. | La | C’est | Le
+___ mon équipe. | C’est | La | Le
+Ta bague ? Tu ___ caches. | la | c’est | le
+Vite, ___ l’heure ! | c’est | la | le
+Il éteint ___ lumière. | la | c’est | le
+___ un oiseau rare. | C’est | La | Le
+La glace ? Je ___ goûte. | la | c’est | le
+___ son chien. | C’est | La | Le
+Nous lavons ___ voiture. | la | c’est | le
+Je trouve que ___ joli. | c’est | la | le
+Cette histoire, je ___ raconte. | la | c’est | le
+___ ma place. | C’est | La | Le
+___ fusée décolle. | La | C’est | Le
+Oui, ___ moi ! | c’est | la | le
+___ un bon match. | C’est | La | Le
+Ma grand-mère ? Je ___ serre fort. | la | c’est | le
+-- corrige
+___ ton tour. | C’est | La | Le
+Je plie ___ serviette. | la | c’est | le
+Ta casquette ? Tu ___ portes. | la | c’est | le
+Je pense que ___ bien. | c’est | la | le
+___ brosse est sale. | La | C’est | Le
+___ un cadeau. | C’est | La | Le
+== dont : de + le nom | ch | ask=Complète. | fill=circ
+-- aide
+C’est le chanteur ___ je t’ai parlé. | hint=Je t’ai parlé de ce chanteur. | dont | que | qui
+Voici l’arbre ___ les feuilles tombent. | hint=Les feuilles de l’arbre. | dont | que | qui
+C’est un film ___ je me souviens. | hint=Je me souviens de ce film. | dont | que | qui
+J’ai un ami ___ le père est pilote. | hint=Le père de cet ami. | dont | que | qui
+C’est le dictionnaire ___ j’ai besoin. | hint=J’ai besoin de ce dictionnaire. | dont | que | qui
+Voici la ville ___ je viens. | hint=Je viens de cette ville. | dont | que | qui
+-- seul
+C’est le gâteau ___ je rêve. | dont | que | qui
+Je connais une fille ___ le frère est champion. | dont | que | qui
+C’est le jouet ___ tu as envie ? | dont | que | qui
+Voici la boîte ___ le couvercle est cassé. | dont | que | qui
+C’est l’histoire ___ tout le monde parle. | dont | que | qui
+J’ai vu un oiseau ___ les plumes sont bleues. | dont | que | qui
+C’est le chat ___ j’ai peur. | dont | que | qui
+Voici le château ___ les murs sont hauts. | dont | que | qui
+C’est la chanson ___ je t’ai parlé. | dont | que | qui
+J’ai un vélo ___ les roues sont neuves. | dont | que | qui
+C’est le livre ___ je lis. | que | dont | qui
+C’est l’ami ___ m’aide. | qui | dont | que
+Voici la robe ___ je porte. | que | dont | qui
+C’est le garçon ___ court le plus vite. | qui | dont | que
+C’est la maison ___ je préfère. | que | dont | qui
+Voici le chien ___ aboie. | qui | dont | que
+C’est la fête ___ je me souviens le mieux. | dont | que | qui
+C’est le dessin ___ je suis fier. | dont | que | qui
+Voici le jeu ___ je connais les règles. | dont | que | qui
+C’est la voiture ___ Papa a achetée. | que | dont | qui
+-- corrige
+C’est un pays ___ la capitale est Rome. | hint=La capitale de ce pays. | dont | que | qui
+C’est l’élève ___ la maîtresse est contente. | hint=La maîtresse est contente de cet élève. | dont | que | qui
+Voici le pull ___ je t’ai parlé. | hint=Je t’ai parlé de ce pull. | dont | que | qui
+C’est la dame ___ habite en face. | hint=Qui habite en face ? La dame : c’est le sujet. | qui | dont | que
+C’est un animal ___ on ne voit que la nuit. | hint=On ne voit cet animal que la nuit : pas de « de ». | que | dont | qui
+Voici la fleur ___ le parfum est doux. | hint=Le parfum de la fleur. | dont | que | qui
+== Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Je vérifie chaque mot.
+-- aide
+Ma copine ? Je ne ___ vois pas. | hint=Dans une phrase négative, la est toujours devant le verbe. | la | le | les
+Cette chemise, je vais ___ laver. | hint=La est devant le verbe « laver » : il remplace « cette chemise ». | la | le | les
+Je suis content parce que ___ samedi. | hint=Je peux dire : cela est samedi. | c’est | s’est | ses
+___ grande tour est haute. | hint=Un adjectif se glisse entre la et le nom « tour ». | La | Le | Les
+L’an dernier, ___ ma voisine. | hint=Au passé : c’était, avec une apostrophe. | c’était | c’est | s’était
+Les fraises ? Je ___ lave. | hint=« Les fraises » : au pluriel → les. | la | le | les
+-- seul
+Ta règle ? Je ne ___ trouve pas. | la | le | les
+Cette assiette, je vais ___ sécher. | la | le | les
+Ta montre ? Tu peux ___ retirer. | la | le | les
+Cette lettre, il ne ___ lit pas. | la | le | les
+Les cerises ? Je ___ mange. | la | le | les
+Le journal ? Papa ___ lit. | la | le | les
+___ vieille horloge sonne. | La | Le | Les
+Je pleure parce que ___ triste. | c’est | s’est | ses
+Je crois que ___ fermé. | c’est | s’est | ses
+Viens, ___ l’heure. | c’est | s’est | ses
+___ un lapin ou un lièvre ? | C’est | S’est | Ses
+L’été dernier, ___ la canicule. | c’était | c’est | s’était
+Autrefois, ___ une gare. | c’était | c’est | s’était
+Ce matin, ___ la panique. | c’était | c’est | s’était
+Je ne ___ connais pas. | la | c’est | le
+___ toujours pareil ! | C’est | La | Le
+___ petite chienne aboie. | La | C’est | Le
+Oui, ___ bien lui. | c’est | la | le
+___ jolie jupe bleue est à toi. | La | Le | Les
+Sa trousse ? Il ___ perd souvent. | la | c’est | le
+-- corrige
+Ta veste ? Je ne ___ prends pas. | fill=circ | la | le | les
+Cette pomme, je vais ___ couper. | fill=circ | la | le | les
+Je rentre parce que ___ tard. | fill=circ | c’est | s’est | ses
+___ belle étoile brille. | fill=circ | La | Le | Les
+Autrefois, ___ un pont. | fill=circ | c’était | c’est | s’était
+Les pâtes ? Je ___ goûte. | fill=circ | la | le | les

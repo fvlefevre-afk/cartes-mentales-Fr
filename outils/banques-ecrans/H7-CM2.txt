@@ -1,0 +1,252 @@
+== se : devant un verbe | ch | ask=Complète avec le bon mot. | fill=circ | hint=Se est devant un verbe conjugué.
+-- aide
+Le bébé ___ réveille. | hint=Devant le verbe « réveille » : se. | se | s’est | ce
+Paul ___ brosse les dents. | hint=Devant le verbe « brosse » : se. | se | s’est | ce
+La chatte ___ couche au soleil. | hint=Devant le verbe « couche » : se. | se | s’est | ce
+Les feuilles ___ détachent. | hint=Devant le verbe « détachent » : se. | se | s’est | ce
+Nina ___ peigne. | hint=Devant le verbe « peigne » : se. | se | s’est | ce
+Le soleil ___ couche. | hint=Devant le verbe « couche » : se. | se | s’est | ce
+-- seul
+Mon oncle ___ rase. | se | s’est | ce
+Les élèves ___ mettent en rang. | se | s’est | ce
+Le chien ___ gratte. | se | s’est | ce
+Ma sœur ___ maquille. | se | s’est | ce
+Les joueurs ___ serrent la main. | se | s’est | ce
+Le hibou ___ perche sur la branche. | se | s’est | ce
+Lucas ___ trompe souvent. | se | s’est | ce
+Les poissons ___ nourrissent d’algues. | se | s’est | ce
+Papi ___ repose au salon. | se | s’est | ce
+La porte ___ ferme toute seule. | se | s’est | ce
+Les vagues ___ brisent sur les rochers. | se | s’est | ce
+Ma tante ___ promène au parc. | se | s’est | ce
+Le lézard ___ chauffe au soleil. | se | s’est | ce
+Les enfants ___ disputent. | se | s’est | ce
+Le bus ___ remplit vite. | se | s’est | ce
+Inès ___ penche à la fenêtre. | se | s’est | ce
+Les nuages ___ forment. | se | s’est | ce
+Le coureur ___ prépare. | se | s’est | ce
+Mes copines ___ parlent tout bas. | se | s’est | ce
+Le lion ___ secoue. | se | s’est | ce
+-- corrige
+Le chat ___ lèche les pattes. | se | s’est | ce
+Ma voisine ___ dépêche. | se | s’est | ce
+Les fleurs ___ fanent. | se | s’est | ce
+Le maître ___ tourne vers nous. | se | s’est | ce
+Les oiseaux ___ baignent. | se | s’est | ce
+Mon frère ___ couche tard. | se | s’est | ce
+== je me, tu te, il se | ch | ask=Complète avec le bon mot. | fill=circ | hint=je me, tu te, il se, elle se, ils se.
+-- aide
+Je ___ brosse les dents. | hint=Avec je : me. | me | te | se
+Tu ___ peignes. | hint=Avec tu : te. | te | se | me
+Ils ___ dépêchent. | hint=Avec ils : se. | se | me | te
+Je ___ repose un peu. | hint=Avec je : me. | me | te | se
+Elle ___ promène. | hint=Avec elle : se. | se | me | te
+Tu ___ couches tôt. | hint=Avec tu : te. | te | se | me
+-- seul
+Je ___ réveille. | me | te | se
+Tu ___ trompes. | te | se | me
+On ___ retrouve au parc. | se | me | te
+Je ___ couche. | me | te | se
+Elles ___ parlent. | se | me | te
+Tu ___ rases ? | te | se | me
+Je ___ penche. | me | te | se
+Il ___ gratte la tête. | se | me | te
+Tu ___ dépêches. | te | se | me
+Je ___ mouche. | me | te | se
+Les fourmis ___ suivent. | se | me | te
+Tu ___ sèches les cheveux. | te | se | me
+Je ___ trompe de route. | me | te | se
+Il ___ fâche. | se | me | te
+Tu ___ reposes. | te | se | me
+Je ___ baigne dans la mer. | me | te | se
+Elle ___ maquille. | se | me | te
+Tu ___ salis. | te | se | me
+Je ___ sers à boire. | me | te | se
+Ils ___ battent. | se | me | te
+-- corrige
+Je ___ dépêche. | me | te | se
+Tu ___ penches. | te | se | me
+Ils ___ promènent. | se | me | te
+Je ___ sèche. | me | te | se
+Tu ___ réveilles. | te | se | me
+Elle ___ coupe les ongles. | se | me | te
+== s’est : au passé composé | ch | ask=Complète avec le bon mot. | fill=circ | hint=Au passé composé : s’est.
+-- aide
+Ce matin, Paul ___ rasé. | hint=« rasé » est un participe passé : s’est. | s’est | se | c’est
+La chatte ___ couchée. | hint=« couchée » est un participe passé : s’est. | s’est | se | c’est
+Mon oncle ___ trompé. | hint=« trompé » est un participe passé : s’est. | s’est | se | c’est
+Nina ___ réveillée tard. | hint=« réveillée » est un participe passé : s’est. | s’est | se | c’est
+Le bébé ___ endormi. | hint=« endormi » est un participe passé : s’est. | s’est | se | c’est
+Le vase ___ brisé. | hint=« brisé » est un participe passé : s’est. | s’est | se | c’est
+-- seul
+Le chien ___ gratté. | s’est | se | c’est
+Ma sœur ___ maquillée. | s’est | se | c’est
+Le hibou ___ perché sur le toit. | s’est | se | c’est
+Lucas ___ blessé au genou. | s’est | se | c’est
+Papi ___ reposé. | s’est | se | c’est
+La porte ___ fermée. | s’est | se | c’est
+Ma tante ___ promenée. | s’est | se | c’est
+Le lézard ___ chauffé au soleil. | s’est | se | c’est
+Le bus ___ rempli. | s’est | se | c’est
+Inès ___ penchée. | s’est | se | c’est
+Le coureur ___ préparé. | s’est | se | c’est
+Le lion ___ secoué. | s’est | se | c’est
+Mon père ___ coupé le doigt. | s’est | se | c’est
+La neige ___ mise à tomber. | s’est | se | c’est
+Le maître ___ fâché. | s’est | se | c’est
+Le voleur ___ sauvé. | s’est | se | c’est
+La princesse ___ réveillée. | s’est | se | c’est
+Mon frère ___ baigné. | s’est | se | c’est
+La voiture ___ arrêtée. | s’est | se | c’est
+Le pirate ___ battu. | s’est | se | c’est
+-- corrige
+Ma voisine ___ dépêchée. | s’est | se | c’est
+Le chat ___ couché. | s’est | se | c’est
+Mon cousin ___ perdu. | s’est | se | c’est
+La fleur ___ fanée. | s’est | se | c’est
+Le garçon ___ sali. | s’est | se | c’est
+Mamie ___ assise. | s’est | se | c’est
+== se ou s’est ? | ch | ask=Complète avec le bon mot. | fill=circ | hint=Un verbe conjugué ? se. Un participe passé ? s’est.
+-- aide
+Maintenant, Paul ___ rase. | hint=« rase » est conjugué : se. | se | s’est | ce
+Ce matin, Paul ___ rasé. | hint=« rasé » est un participe passé : s’est. | s’est | se | c’est
+Chaque soir, Nina ___ couche tôt. | hint=« couche » est conjugué : se. | se | s’est | ce
+La veille, Nina ___ couchée tard. | hint=« couchée » est un participe passé : s’est. | s’est | se | c’est
+En ce moment, le chat ___ gratte. | hint=« gratte » est conjugué : se. | se | s’est | ce
+Tout à l’heure, le chat ___ gratté. | hint=« gratté » est un participe passé : s’est. | s’est | se | c’est
+-- seul
+Le bébé ___ réveille. | se | s’est | ce
+Le bébé ___ réveillé. | s’est | se | c’est
+Ma sœur ___ peigne. | se | s’est | ce
+Ma sœur ___ peignée. | s’est | se | c’est
+Le chien ___ secoue. | se | s’est | ce
+Le chien ___ secoué. | s’est | se | c’est
+Mon oncle ___ repose. | se | s’est | ce
+Mon oncle ___ reposé. | s’est | se | c’est
+La foule ___ presse. | se | s’est | ce
+La foule ___ pressée. | s’est | se | c’est
+Il ___ trompe de chemin. | se | s’est | ce
+Il ___ trompé de chemin. | s’est | se | c’est
+Elle ___ promène. | se | s’est | ce
+Elle ___ promenée. | s’est | se | c’est
+Le singe ___ balance. | se | s’est | ce
+Le singe ___ balancé. | s’est | se | c’est
+La glace ___ casse. | se | s’est | ce
+La glace ___ cassée. | s’est | se | c’est
+Le joueur ___ blesse. | se | s’est | ce
+Le joueur ___ blessé. | s’est | se | c’est
+-- corrige
+Le coq ___ perche. | se | s’est | ce
+Le coq ___ perché. | s’est | se | c’est
+Ma tante ___ fâche. | se | s’est | ce
+Ma tante ___ fâchée. | s’est | se | c’est
+Le roi ___ penche. | se | s’est | ce
+Le roi ___ penché. | s’est | se | c’est
+== s’en : se + en | ch | ask=Complète. | fill=circ
+-- aide
+Le voleur ___ va en courant. | hint=Je prouve : « je m’en vais ». | s’en | se
+Mon grand-père ___ réjouit. | hint=Je prouve : « je m’en réjouis ». | s’en | se
+Elle ___ occupe tous les jours. | hint=Je prouve : « je m’en occupe ». | s’en | se
+Le bateau ___ éloigne du port. | hint=Il s’éloigne : pas de « en » ici. | s’ | s’en
+Les oiseaux ___ vont vers le sud. | hint=Je prouve : « je m’en vais ». | s’en | se
+Il ___ moque complètement. | hint=Je prouve : « je m’en moque ». | s’en | s’est
+-- seul
+Le chien ___ approche doucement. | s’en | s’est
+Le chat ___ lave les pattes. | se | s’en
+Ma sœur ___ sert pour dessiner. | s’en | se
+Les enfants ___ vont à l’école. | s’en | se
+Le pirate ___ empare. | s’en | s’est
+Il ___ doutait un peu. | s’en | se
+Lina ___ prépare pour sortir. | se | s’en
+Le loup ___ retourne dans les bois. | s’en | se
+Papa ___ va au travail. | s’en | se
+Elle ___ souviendra toute sa vie. | s’en | se
+Mon frère ___ réveille tôt. | se | s’en
+Le facteur ___ va. | s’en | se
+Il ___ fiche ! | s’en | se
+Le bébé ___ amuse beaucoup. | s’en | s’est
+Elle ___ coiffe devant la glace. | se | s’en
+Le chat a vu la souris : il ___ approche. | s’en | se
+Ce gâteau est bon : il ___ régale. | s’en | se
+Le soir, le jardinier ___ repose. | se | s’en
+Mamie a des lunettes : elle ___ sert pour lire. | s’en | se
+Les touristes ___ vont ce soir. | s’en | se
+-- corrige
+Il a trop de travail : il ne ___ sort pas. | hint=Je prouve : « je ne m’en sors pas ». | s’en | se
+Ma tante ___ promène au parc. | hint=Elle se promène : pas de « en » ici. | se | s’en
+Le renard a vu les poules : il ___ approche. | hint=Je prouve : « je m’en approche ». | s’en | se
+Elle a perdu son ballon : elle ne ___ console pas. | hint=Je prouve : « je ne m’en console pas ». | s’en | se
+Le soldat ___ va en guerre. | hint=Je prouve : « je m’en vais ». | s’en | se
+Le garçon ___ cache derrière l’arbre. | hint=Il se cache : pas de « en » ici. | se | s’en
+== L’accord avec s’est | ch | ask=Complète avec le bon participe passé. | hint=Le participe s’accorde avec le sujet.
+-- aide
+Nina s’est ___. | fill=v | hint=« Nina » : féminin singulier → -ée. | réveillée | réveillé | réveillés
+Le bébé s’est ___. | fill=v | hint=« Le bébé » : masculin singulier → -é. | calmé | calmée | calmés
+Mes cousines se sont ___. | fill=v | hint=« Mes cousines » : féminin pluriel → -ées. | reposées | reposé | reposée
+Les garçons se sont ___. | fill=v | hint=« Les garçons » : masculin pluriel → -és. | dépêchés | dépêché | dépêchée
+Ma grand-mère s’est ___. | fill=v | hint=« Ma grand-mère » : féminin singulier → -ée. | coiffée | coiffé | coiffés
+Mon oncle s’est ___. | fill=v | hint=« Mon oncle » : masculin singulier → -é. | rasé | rasée | rasés
+-- seul
+La princesse s’est ___. | fill=v | réveillée | réveillé | réveillés
+Le chat s’est ___. | fill=v | gratté | grattée | grattés
+Les filles se sont ___. | fill=v | maquillées | maquillé | maquillée
+Les joueurs se sont ___. | fill=v | blessés | blessé | blessée
+Ma voisine s’est ___. | fill=v | promenée | promené | promenés
+Le coureur s’est ___. | fill=v | préparé | préparée | préparés
+Les fleurs se sont ___. | fill=v | fanées | fané | fanée
+Les oiseaux se sont ___. | fill=v | posés | posé | posée
+La chatte s’est ___. | fill=v | couchée | couché | couchés
+Mon frère s’est ___. | fill=v | trompé | trompée | trompés
+Mes tantes se sont ___. | fill=v | fâchées | fâché | fâchée
+Les enfants se sont ___. | fill=v | dispersés | dispersé | dispersée
+Ma sœur s’est ___. | fill=v | peignée | peigné | peignés
+Le singe s’est ___. | fill=v | balancé | balancée | balancés
+Les élèves se sont ___. | fill=v | alignés | aligné | alignée
+Les vagues se sont ___. | fill=v | calmées | calmé | calmée
+La maîtresse s’est ___. | fill=v | tournée | tourné | tournés
+Le voleur s’est ___. | fill=v | sauvé | sauvée | sauvés
+Les poules se sont ___. | fill=v | perchées | perché | perchée
+Les chiens se sont ___. | fill=v | secoués | secoué | secouée
+-- corrige
+Ma cousine s’est ___. | fill=v | brossée | brossé | brossés
+Le lézard s’est ___. | fill=v | chauffé | chauffée | chauffés
+Les sœurs se sont ___. | fill=v | dépêchées | dépêché | dépêchée
+Les garçons se sont ___. | fill=v | bagarrés | bagarré | bagarrée
+La reine s’est ___. | fill=v | reposée | reposé | reposés
+Papi s’est ___. | fill=v | rhabillé | rhabillée | rhabillés
+== Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Je vérifie chaque mot.
+-- aide
+Elle ___ coupée. | hint=« coupée » est un participe passé : s’est. | s’est | c’est
+___ ma place. | hint=Je peux dire : cela est ma place. | C’est | S’est
+Les filles ___ assises. | hint=Au pluriel : se sont. | se sont | s’est
+Je me ___ dépêché. | hint=Avec je : me suis. | suis | est
+Il ___ mouche. | hint=« mouche » est conjugué : se. | se | s’est | ce
+Le garçon ___ assis. | hint=Un seul garçon : s’est. | s’est | se sont
+-- seul
+Il ___ blessé. | s’est | c’est
+___ un bon film. | C’est | S’est
+La tasse ___ cassée. | s’est | c’est
+Je crois que ___ fini. | c’est | s’est
+Mon oncle ___ endormi. | s’est | c’est
+___ trop tard. | C’est | S’est
+Les oiseaux ___ envolés. | se sont | s’est
+La porte ___ ouverte. | s’est | se sont
+Je me ___ trompé. | suis | est
+Je me ___ coupé. | suis | est
+Il ___ en retard. | est | suis
+Il ___ penche. | se | s’est | ce
+Elle ___ dépêche. | se | s’est | ce
+Elle ___ dépêchée. | s’est | se | c’est
+Le loup ___ approché. | s’est | se | c’est
+Mon père ___ assis. | s’est | se | c’est
+Le pneu ___ dégonflé. | s’est | se sont
+Mes copines ___ amusées. | se sont | s’est
+Le loup ___ couche. | se | s’est | ce
+Le renard ___ faufile. | se | s’est | ce
+-- corrige
+Il ___ sauvé. | fill=circ | s’est | c’est
+___ mon cahier. | fill=circ | C’est | S’est
+Les chevaux ___ couchés. | fill=circ | se sont | s’est
+Je me ___ baigné. | fill=circ | suis | est
+Elle ___ coiffe. | fill=circ | se | s’est | ce
+Le vent ___ calmé. | fill=circ | s’est | se | c’est

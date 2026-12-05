@@ -1,0 +1,184 @@
+== aller et faire | ch | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
+-- aide
+Le samedi, je ___ au marché avec papa. | ask=Complète avec « aller » au présent. | hint=Avec « je » : je vais. | vais | vas | va
+Ce soir, nous ___ une tarte aux pommes. | ask=Complète avec « faire » au présent. | hint=Avec « nous » : nous faisons. | faisons | fais | fait
+Chaque matin, tu ___ ton lit. | ask=Complète avec « faire » au présent. | hint=Avec « tu » : tu fais. | fais | fait | faisons
+Mes cousins ___ à la montagne cet hiver. | ask=Complète avec « aller » au présent. | hint=Avec « ils » : ils vont. | vont | vas | va
+Vous ___ un exposé sur les volcans. | ask=Complète avec « faire » au présent. | hint=Avec « vous » : vous faites. | faites | fais | fait
+Où ___-vous ce week-end ? | ask=Complète avec « aller » au présent. | hint=Avec « vous » : vous allez. | allez | vas | va
+-- seul
+Tous les mercredis, Lina ___ au judo. | ask=Complète avec « aller » au présent. | va | vas | allons
+Le dimanche, je ___ du vélo. | ask=Complète avec « faire » au présent. | fais | fait | faisons
+Les élèves ___ un dessin pour la fête. | ask=Complète avec « faire » au présent. | font | fais | fait
+Tu ___ chez le dentiste demain. | ask=Complète avec « aller » au présent. | vas | va | allons
+Nous ___ au cinéma ce soir. | ask=Complète avec « aller » au présent. | allons | vas | va
+Papa ___ la cuisine. | ask=Complète avec « faire » au présent. | fait | fais | faisons
+Vous ___ du bruit dans le couloir. | ask=Complète avec « faire » au présent. | faites | fais | fait
+Les oiseaux ___ vers le sud en automne. | ask=Complète avec « aller » au présent. | vont | vas | va
+Je ___ à l’école à pied. | ask=Complète avec « aller » au présent. | vais | vas | va
+Nous ___ nos devoirs ensemble. | ask=Complète avec « faire » au présent. | faisons | fais | fait
+Tu ___ attention en traversant. | ask=Complète avec « faire » au présent. | fais | fait | faisons
+Mon frère ___ au collège. | ask=Complète avec « aller » au présent. | va | vas | allons
+Vous ___ à la piscine le mardi. | ask=Complète avec « aller » au présent. | allez | vas | va
+Les pompiers ___ un exercice. | ask=Complète avec « faire » au présent. | font | fais | fait
+Ce soir, je ___ un gâteau. | ask=Complète avec « faire » au présent. | fais | fait | faisons
+Les vaches ___ au pré. | ask=Complète avec « aller » au présent. | vont | vas | va
+Le chat ___ sa toilette. | ask=Complète avec « faire » au présent. | fait | fais | faisons
+Tu ___ voir ta grand-mère. | ask=Complète avec « aller » au présent. | vas | va | allons
+Nous ___ une cabane dans le jardin. | ask=Complète avec « faire » au présent. | faisons | fais | fait
+Comment ___-tu ? | ask=Complète avec « aller » au présent. | vas | va | allons
+-- corrige
+Le lundi, nous ___ à la bibliothèque. | ask=Complète avec « aller » au présent. | allons | vas | va
+Ma sœur ___ de la danse. | ask=Complète avec « faire » au présent. | fait | fais | faisons
+Vous ___ un bonhomme de neige. | ask=Complète avec « faire » au présent. | faites | fais | fait
+Je ___ me coucher. | ask=Complète avec « aller » au présent. | vais | vas | va
+Les enfants ___ la sieste. | ask=Complète avec « faire » au présent. | font | fais | fait
+Tu ___ au parc avec ton chien. | ask=Complète avec « aller » au présent. | vas | va | allons
+
+== dire et venir | ch | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
+-- aide
+Le matin, je ___ bonjour à la maîtresse. | ask=Complète avec « dire » au présent. | hint=Avec « je » : je dis. | dis | dit | disons
+Mes amis ___ jouer chez moi. | ask=Complète avec « venir » au présent. | hint=Avec « ils » : ils viennent. | viennent | viens | vient
+Tu ___ toujours la vérité. | ask=Complète avec « dire » au présent. | hint=Avec « tu » : tu dis. | dis | dit | disons
+Nous ___ de la piscine. | ask=Complète avec « venir » au présent. | hint=Avec « nous » : nous venons. | venons | viens | vient
+Les enfants ___ merci. | ask=Complète avec « dire » au présent. | hint=Avec « ils » : ils disent. | disent | dis | dit
+Ma tante ___ dîner ce soir. | ask=Complète avec « venir » au présent. | hint=Avec « il » : il vient. | vient | viens | venons
+-- seul
+Vous ___ avec nous au cirque ? | ask=Complète avec « venir » au présent. | venez | viens | vient
+Je ___ te voir demain. | ask=Complète avec « venir » au présent. | viens | vient | venons
+Papa ___ que le repas est prêt. | ask=Complète avec « dire » au présent. | dit | dis | disons
+Nous ___ un poème à la classe. | ask=Complète avec « dire » au présent. | disons | dis | dit
+Tu ___ de loin ! | ask=Complète avec « venir » au présent. | viens | vient | venons
+Les hirondelles ___ au printemps. | ask=Complète avec « venir » au présent. | viennent | viens | vient
+Vous ___ toujours « s’il vous plaît ». | ask=Complète avec « dire » au présent. | dites | dis | dit
+Le facteur ___ à dix heures. | ask=Complète avec « venir » au présent. | vient | viens | venons
+Je ___ au revoir à mes amis. | ask=Complète avec « dire » au présent. | dis | dit | disons
+Mes grands-parents ___ souvent. | ask=Complète avec « venir » au présent. | viennent | viens | vient
+Tu ___ des blagues. | ask=Complète avec « dire » au présent. | dis | dit | disons
+Nous ___ te chercher à la gare. | ask=Complète avec « venir » au présent. | venons | viens | vient
+Le maître ___ de ranger les cahiers. | ask=Complète avec « dire » au présent. | dit | dis | disons
+Vous ___ de très loin. | ask=Complète avec « venir » au présent. | venez | viens | vient
+Les élèves ___ leur poésie. | ask=Complète avec « dire » au présent. | disent | dis | dit
+Je ___ avec mon frère. | ask=Complète avec « venir » au présent. | viens | vient | venons
+Que ___-tu ? | ask=Complète avec « dire » au présent. | dis | dit | disons
+Le printemps ___ après l’hiver. | ask=Complète avec « venir » au présent. | vient | viens | venons
+Nous ___ toujours merci. | ask=Complète avec « dire » au présent. | disons | dis | dit
+Vous ___ des choses drôles. | ask=Complète avec « dire » au présent. | dites | dis | dit
+-- corrige
+Mes cousines ___ pour les vacances. | ask=Complète avec « venir » au présent. | viennent | viens | vient
+Je ___ la réponse. | ask=Complète avec « dire » au présent. | dis | dit | disons
+Tu ___ à ma fête ? | ask=Complète avec « venir » au présent. | viens | vient | venons
+Nous ___ bonsoir aux voisins. | ask=Complète avec « dire » au présent. | disons | dis | dit
+Vous ___ chez nous dimanche. | ask=Complète avec « venir » au présent. | venez | viens | vient
+Le perroquet ___ des mots. | ask=Complète avec « dire » au présent. | dit | dis | disons
+
+== pouvoir et vouloir | ch | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
+-- aide
+Je ___ porter ce sac tout seul. | ask=Complète avec « pouvoir » au présent. | hint=Avec « je » : je peux. | peux | peut | pouvons
+Tu ___ du gâteau ? | ask=Complète avec « vouloir » au présent. | hint=Avec « tu » : tu veux. | veux | veut | voulons
+Nous ___ jouer dehors. | ask=Complète avec « pouvoir » au présent. | hint=Avec « nous » : nous pouvons. | pouvons | peux | peut
+Mes amis ___ aller au parc. | ask=Complète avec « vouloir » au présent. | hint=Avec « ils » : ils veulent. | veulent | veux | veut
+Vous ___ entrer. | ask=Complète avec « pouvoir » au présent. | hint=Avec « vous » : vous pouvez. | pouvez | peux | peut
+Ma sœur ___ un chiot. | ask=Complète avec « vouloir » au présent. | hint=Avec « il » : il veut. | veut | veux | voulons
+-- seul
+Le chat ___ sauter très haut. | ask=Complète avec « pouvoir » au présent. | peut | peux | pouvons
+Je ___ devenir pilote. | ask=Complète avec « vouloir » au présent. | veux | veut | voulons
+Tu ___ m’aider ? | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+Nous ___ un chocolat chaud. | ask=Complète avec « vouloir » au présent. | voulons | veux | veut
+Les oiseaux ___ voler loin. | ask=Complète avec « pouvoir » au présent. | peuvent | peux | peut
+Vous ___ du pain ? | ask=Complète avec « vouloir » au présent. | voulez | veux | veut
+Je ___ courir longtemps. | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+Mon frère ___ regarder un film. | ask=Complète avec « vouloir » au présent. | veut | veux | voulons
+Tu ___ venir avec nous. | ask=Complète avec « vouloir » au présent. | veux | veut | voulons
+Nous ___ lire seuls. | ask=Complète avec « pouvoir » au présent. | pouvons | peux | peut
+Les enfants ___ une histoire. | ask=Complète avec « vouloir » au présent. | veulent | veux | veut
+Vous ___ partir maintenant. | ask=Complète avec « pouvoir » au présent. | pouvez | peux | peut
+Je ___ une glace à la fraise. | ask=Complète avec « vouloir » au présent. | veux | veut | voulons
+Ma grand-mère ___ tricoter un pull. | ask=Complète avec « pouvoir » au présent. | peut | peux | pouvons
+Tu ___ ouvrir la fenêtre. | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+Nous ___ gagner le match. | ask=Complète avec « vouloir » au présent. | voulons | veux | veut
+Les poissons ___ respirer sous l’eau. | ask=Complète avec « pouvoir » au présent. | peuvent | peux | peut
+Vous ___ jouer aux cartes ? | ask=Complète avec « vouloir » au présent. | voulez | veux | veut
+Le bébé ___ son biberon. | ask=Complète avec « vouloir » au présent. | veut | veux | voulons
+Je ___ nager sans bouée. | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+-- corrige
+Tu ___ une pomme ? | ask=Complète avec « vouloir » au présent. | veux | veut | voulons
+Nous ___ sortir en récréation. | ask=Complète avec « pouvoir » au présent. | pouvons | peux | peut
+Les filles ___ chanter. | ask=Complète avec « vouloir » au présent. | veulent | veux | veut
+Le kangourou ___ faire de grands bonds. | ask=Complète avec « pouvoir » au présent. | peut | peux | pouvons
+Vous ___ un verre d’eau ? | ask=Complète avec « vouloir » au présent. | voulez | veux | veut
+Je ___ compter jusqu’à mille. | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+
+== voir et prendre | ch | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
+-- aide
+Je ___ la mer depuis ma fenêtre. | ask=Complète avec « voir » au présent. | hint=Avec « je » : je vois. | vois | voit | voyons
+Tu ___ ton parapluie. | ask=Complète avec « prendre » au présent. | hint=Avec « tu » : tu prends. | prends | prend | prenons
+Nous ___ les étoiles. | ask=Complète avec « voir » au présent. | hint=Avec « nous » : nous voyons. | voyons | vois | voit
+Les enfants ___ le car. | ask=Complète avec « prendre » au présent. | hint=Avec « ils » : ils prennent. | prennent | prends | prend
+Vous ___ la tour Eiffel ? | ask=Complète avec « voir » au présent. | hint=Avec « vous » : vous voyez. | voyez | vois | voit
+Papa ___ sa voiture. | ask=Complète avec « prendre » au présent. | hint=Avec « il » : il prend. | prend | prends | prenons
+-- seul
+Mon chien ___ dans le noir. | ask=Complète avec « voir » au présent. | voit | vois | voyons
+Je ___ une douche. | ask=Complète avec « prendre » au présent. | prends | prend | prenons
+Tu ___ bien sans lunettes ? | ask=Complète avec « voir » au présent. | vois | voit | voyons
+Nous ___ le train à huit heures. | ask=Complète avec « prendre » au présent. | prenons | prends | prend
+Les chats ___ la nuit. | ask=Complète avec « voir » au présent. | voient | vois | voit
+Vous ___ des photos. | ask=Complète avec « prendre » au présent. | prenez | prends | prend
+Je ___ un nuage en forme de cœur. | ask=Complète avec « voir » au présent. | vois | voit | voyons
+Lina ___ son goûter. | ask=Complète avec « prendre » au présent. | prend | prends | prenons
+Tu ___ un livre à la bibliothèque. | ask=Complète avec « prendre » au présent. | prends | prend | prenons
+Nous ___ nos cousins à Noël. | ask=Complète avec « voir » au présent. | voyons | vois | voit
+Les élèves ___ leur cahier. | ask=Complète avec « prendre » au présent. | prennent | prends | prend
+Vous ___ la différence ? | ask=Complète avec « voir » au présent. | voyez | vois | voit
+Je ___ mon temps. | ask=Complète avec « prendre » au présent. | prends | prend | prenons
+Le pilote ___ la piste. | ask=Complète avec « voir » au présent. | voit | vois | voyons
+Tu ___ le chemin de l’école. | ask=Complète avec « prendre » au présent. | prends | prend | prenons
+Nous ___ un arc-en-ciel. | ask=Complète avec « voir » au présent. | voyons | vois | voit
+Les touristes ___ le bateau. | ask=Complète avec « prendre » au présent. | prennent | prends | prend
+Vous ___ du sucre ? | ask=Complète avec « prendre » au présent. | prenez | prends | prend
+La chouette ___ dans l’obscurité. | ask=Complète avec « voir » au présent. | voit | vois | voyons
+Je ___ le dernier gâteau. | ask=Complète avec « prendre » au présent. | prends | prend | prenons
+-- corrige
+Tu ___ la lune ? | ask=Complète avec « voir » au présent. | vois | voit | voyons
+Nous ___ le métro. | ask=Complète avec « prendre » au présent. | prenons | prends | prend
+Les marins ___ le phare. | ask=Complète avec « voir » au présent. | voient | vois | voit
+Ma mère ___ un taxi. | ask=Complète avec « prendre » au présent. | prend | prends | prenons
+Vous ___ le bus ce soir. | ask=Complète avec « prendre » au présent. | prenez | prends | prend
+Je ___ mal de loin. | ask=Complète avec « voir » au présent. | vois | voit | voyons
+
+== Les pièges | ch | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
+-- aide
+Vous ___ un château de sable. | ask=Complète avec « faire » au présent. | hint=Avec vous : faites, pas de -ez. | faites | fais | fait
+Vous ___ toujours la vérité. | ask=Complète avec « dire » au présent. | hint=Avec vous : dites, pas de -ez. | dites | dis | dit
+Les garçons ___ au stade. | ask=Complète avec « aller » au présent. | hint=Avec ils : vont, pas de -ent. | vont | vas | va
+Mes parents ___ les courses. | ask=Complète avec « faire » au présent. | hint=Avec ils : font, pas de -ent. | font | fais | fait
+Tu ___ sortir maintenant. | ask=Complète avec « pouvoir » au présent. | hint=Avec tu : un x. | peux | peut | pouvons
+Tu ___ une crêpe ? | ask=Complète avec « vouloir » au présent. | hint=Avec tu : un x. | veux | veut | voulons
+-- seul
+Vous ___ de la peinture. | ask=Complète avec « faire » au présent. | faites | fais | fait
+Vous ___ « bonjour » en anglais ? | ask=Complète avec « dire » au présent. | dites | dis | dit
+Les filles ___ au théâtre. | ask=Complète avec « aller » au présent. | vont | vas | va
+Les voisins ___ un barbecue. | ask=Complète avec « faire » au présent. | font | fais | fait
+Tu ___ porter ma valise ? | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+Tu ___ un câlin ? | ask=Complète avec « vouloir » au présent. | veux | veut | voulons
+Vous ___ attention à la route. | ask=Complète avec « faire » au présent. | faites | fais | fait
+Vous ___ des mots gentils. | ask=Complète avec « dire » au présent. | dites | dis | dit
+Les nuages ___ vers l’est. | ask=Complète avec « aller » au présent. | vont | vas | va
+Les enfants ___ une ronde. | ask=Complète avec « faire » au présent. | font | fais | fait
+Je ___ venir demain. | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+Je ___ un vélo rouge. | ask=Complète avec « vouloir » au présent. | veux | veut | voulons
+Le lion ___ dormir toute la journée. | ask=Complète avec « pouvoir » au présent. | peut | peux | pouvons
+Mon frère ___ un ballon. | ask=Complète avec « vouloir » au présent. | veut | veux | voulons
+Il ___ son sac. | ask=Complète avec « prendre » au présent. | prend | prends | prenons
+Ma cousine ___ le train. | ask=Complète avec « prendre » au présent. | prend | prends | prenons
+Vous ___ du piano. | ask=Complète avec « faire » au présent. | faites | fais | fait
+Les canards ___ sur l’étang. | ask=Complète avec « aller » au présent. | vont | vas | va
+Tu ___ jouer avec nous. | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+Le chat ___ son lait. | ask=Complète avec « vouloir » au présent. | veut | veux | voulons
+-- corrige
+Vous ___ un puzzle. | ask=Complète avec « faire » au présent. | faites | fais | fait
+Vous ___ un secret. | ask=Complète avec « dire » au présent. | dites | dis | dit
+Les élèves ___ en classe verte. | ask=Complète avec « aller » au présent. | vont | vas | va
+Les maçons ___ un mur. | ask=Complète avec « faire » au présent. | font | fais | fait
+Tu ___ rester ici. | ask=Complète avec « pouvoir » au présent. | peux | peut | pouvons
+Le boulanger ___ sa farine. | ask=Complète avec « prendre » au présent. | prend | prends | prenons

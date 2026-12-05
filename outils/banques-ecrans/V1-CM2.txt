@@ -1,0 +1,252 @@
+== Un mot qui regroupe | ch | ask=Quel est le mot-étiquette ? | hint=Quel mot regroupe tous les autres ?
+-- aide
+chien · lapin · cheval | hint=Ce sont tous des êtres vivants qui bougent. | animaux | légumes | outils
+carotte · poireau · navet | hint=On les cultive au potager. | légumes | fleurs | meubles
+tulipe · rose · marguerite | hint=On les met dans un vase. | fleurs | arbres | insectes
+table · chaise · armoire | hint=On les trouve dans une maison. | meubles | vêtements | jouets
+pantalon · robe · manteau | hint=On les porte sur soi. | vêtements | meubles | bijoux
+marteau · scie · tournevis | hint=Ils servent à bricoler. | outils | instruments | jouets
+-- seul
+piano · guitare · violon | instruments de musique | outils | sports
+football · tennis · natation | sports | métiers | jeux vidéo
+boulanger · coiffeur · médecin | métiers | magasins | animaux
+printemps · été · automne | saisons | mois | jours
+janvier · avril · juillet | mois | saisons | jours
+lundi · jeudi · samedi | jours de la semaine | mois | saisons
+voiture · camion · moto | véhicules | outils | maisons
+fourmi · abeille · papillon | insectes | oiseaux | poissons
+moineau · pigeon · merle | oiseaux | insectes | poissons
+truite · saumon · sardine | poissons | oiseaux | légumes
+chêne · sapin · bouleau | arbres | fleurs | légumes
+eau · jus · lait | boissons | desserts | légumes
+bague · collier · bracelet | bijoux | vêtements | outils
+poupée · toupie · puzzle | jouets | outils | bijoux
+France · Italie · Espagne | pays | villes | fleuves
+Paris · Lyon · Marseille | villes | pays | montagnes
+carré · cercle · triangle | formes | couleurs | nombres
+cinq · huit · douze | nombres | lettres | formes
+cuisine · salon · chambre | pièces de la maison | meubles | magasins
+vache · mouton · cochon | animaux de la ferme | animaux sauvages | insectes
+-- corrige
+lion · tigre · éléphant | animaux sauvages | animaux de la ferme | oiseaux
+Europe · Afrique · Asie | continents | pays | villes
+crayon · gomme · cahier | fournitures scolaires | jouets | outils
+bottes · sandales · baskets | chaussures | bijoux | jouets
+gâteau · glace · crème | desserts | boissons | légumes
+Mars · Vénus · Jupiter | planètes | pays | métiers
+== Les mots rangés dessous | x | hint=Quel mot appartient à cette étiquette ?
+-- aide
+lampe · <renard> · cahier · nuage | ask=Clique sur le mot qui va sous « animaux ». | hint=Un renard vit dans la forêt.
+<tulipe> · chaise · stylo · route | ask=Clique sur le mot qui va sous « fleurs ». | hint=On met une tulipe dans un vase.
+pont · <marteau> · nuage · lapin | ask=Clique sur le mot qui va sous « outils ». | hint=Le marteau sert à planter des clous.
+cheval · <robe> · fenêtre · étoile | ask=Clique sur le mot qui va sous « vêtements ». | hint=On porte une robe.
+<lundi> · avion · tasse · loup | ask=Clique sur le mot qui va sous « jours ». | hint=Lundi est un jour de la semaine.
+ballon · <carotte> · oreille · mur | ask=Clique sur le mot qui va sous « légumes ». | hint=La carotte pousse dans le potager.
+-- seul
+porte · <sapin> · gomme · livre | ask=Clique sur le mot qui va sous « arbres ».
+<camion> · fraise · lune · nez | ask=Clique sur le mot qui va sous « véhicules ».
+neige · <fourmi> · vase · tableau | ask=Clique sur le mot qui va sous « insectes ».
+<boulanger> · sucre · tapis · forêt | ask=Clique sur le mot qui va sous « métiers ».
+verre · plage · <violon> · chausson | ask=Clique sur le mot qui va sous « instruments ».
+<automne> · soleil · bouton · lit | ask=Clique sur le mot qui va sous « saisons ».
+fusée · <canapé> · oignon · pluie | ask=Clique sur le mot qui va sous « meubles ».
+<collier> · pomme de terre · ciel · vélo | ask=Clique sur le mot qui va sous « bijoux ».
+tigre · <tennis> · bougie · seau | ask=Clique sur le mot qui va sous « sports ».
+<mars> · nuage · cuillère · chèvre | ask=Clique sur le mot qui va sous « mois ».
+<moineau> · bateau · ciseaux · tasse | ask=Clique sur le mot qui va sous « oiseaux ».
+fenêtre · rivière · <saumon> · balai | ask=Clique sur le mot qui va sous « poissons ».
+<toupie> · salade · route · nuit | ask=Clique sur le mot qui va sous « jouets ».
+dent · <Espagne> · bonnet · sable | ask=Clique sur le mot qui va sous « pays ».
+<triangle> · loup · soupe · drap | ask=Clique sur le mot qui va sous « formes ».
+<eau> · pierre · bouteille · banc | ask=Clique sur le mot qui va sous « boissons ».
+<salon> · manteau · chou · train | ask=Clique sur le mot qui va sous « pièces de la maison ».
+<Lyon> · Italie · fleuve · forêt | ask=Clique sur le mot qui va sous « villes ».
+genou · <tournevis> · lit · pain | ask=Clique sur le mot qui va sous « outils ».
+herbe · <éléphant> · placard · stylo | ask=Clique sur le mot qui va sous « animaux sauvages ».
+-- corrige
+ch: — | ask=Quel mot va sous l’étiquette « meubles » ? | armoire | pantalon | navet
+ch: — | ask=Quel mot va sous l’étiquette « insectes » ? | abeille | merle | sardine
+ch: — | ask=Quel mot va sous l’étiquette « sports » ? | natation | piano | médecin
+ch: — | ask=Quel mot va sous l’étiquette « métiers » ? | coiffeur | coiffure | peigne
+ch: — | ask=Quel mot va sous l’étiquette « véhicules » ? | moto | route | garage
+ch: — | ask=Quel mot va sous l’étiquette « fleurs » ? | marguerite | chêne | poireau
+== Des exemples | ch | hint=Cherche un mot qui appartient à cette famille de sens.
+-- aide
+— | ask=Quel mot va sous l’étiquette « animaux » ? | hint=Un animal vit, respire et bouge. | lapin | table | nuage
+— | ask=Quel mot va sous l’étiquette « vêtements » ? | hint=Un vêtement se porte sur le corps. | pull | lampe | carotte
+— | ask=Quel mot va sous l’étiquette « outils » ? | hint=Un outil sert à travailler. | scie | tulipe | gâteau
+— | ask=Quels mots vont sous l’étiquette « légumes » ? | hint=On les cultive au potager et on les mange. | navet – poireau – chou | chaise – lit – table | rose – lilas – tulipe
+— | ask=Quels mots vont sous l’étiquette « saisons » ? | hint=L’année en a quatre. | printemps – été – hiver | janvier – mars – juin | matin – midi – soir
+— | ask=Quel mot va sous l’étiquette « fleurs » ? | hint=Une fleur pousse sur une plante. | tulipe | chêne | haricot
+-- seul
+— | ask=Quel mot va sous l’étiquette « meubles » ? | buffet | manteau | ciseaux
+— | ask=Quel mot va sous l’étiquette « métiers » ? | pompier | camion | caserne
+— | ask=Quel mot va sous l’étiquette « oiseaux » ? | hirondelle | papillon | chauve-souris
+— | ask=Quel mot va sous l’étiquette « insectes » ? | coccinelle | escargot | grenouille
+— | ask=Quel mot va sous l’étiquette « bijoux » ? | bracelet | ceinture | chaussette
+— | ask=Quel mot va sous l’étiquette « boissons » ? | limonade | yaourt | biscuit
+— | ask=Quel mot va sous l’étiquette « sports » ? | judo | ballon | stade
+— | ask=Quel mot va sous l’étiquette « arbres » ? | platane | lierre | ortie
+— | ask=Quel mot va sous l’étiquette « instruments de musique » ? | flûte | radio | casque
+— | ask=Quel mot va sous l’étiquette « véhicules » ? | autobus | parking | volant
+— | ask=Quels mots vont sous l’étiquette « mois » ? | avril – mai – juin | jeudi – vendredi – samedi | été – hiver – automne
+— | ask=Quels mots vont sous l’étiquette « animaux de la ferme » ? | vache – poule – cochon | lion – zèbre – girafe | merle – pie – corbeau
+— | ask=Quels mots vont sous l’étiquette « meubles » ? | lit – commode – canapé | robe – jupe – short | marteau – pince – scie
+— | ask=Quels mots vont sous l’étiquette « métiers » ? | facteur – infirmier – maçon | lettre – piqûre – brique | poste – hôpital – maison
+— | ask=Quels mots vont sous l’étiquette « poissons » ? | truite – thon – carpe | baleine – dauphin – phoque | crabe – moule – huître
+— | ask=Quels mots vont sous l’étiquette « formes » ? | carré – cercle – losange | cinq – huit – dix | règle – compas – équerre
+— | ask=Quels mots vont sous l’étiquette « pays » ? | Belgique – Suisse – Portugal | Paris – Lille – Nantes | Loire – Seine – Rhône
+— | ask=Quel mot va sous l’étiquette « desserts » ? | tarte | soupe | omelette
+— | ask=Quel mot va sous l’étiquette « fournitures scolaires » ? | trousse | ballon | télévision
+— | ask=Quel mot va sous l’étiquette « chaussures » ? | sandale | chaussette | bonnet
+-- corrige
+— | ask=Quel mot va sous l’étiquette « animaux sauvages » ? | renard | chien | vache
+— | ask=Quel mot va sous l’étiquette « légumes » ? | courgette | fraise | biscuit
+— | ask=Quel mot va sous l’étiquette « jouets » ? | poupée | cartable | cahier
+— | ask=Quel mot va sous l’étiquette « pièces de la maison » ? | cuisine | fourchette | jardin
+— | ask=Quels mots vont sous l’étiquette « oiseaux » ? | pie – merle – mésange | guêpe – mouche – abeille | chat – souris – rat
+— | ask=Quels mots vont sous l’étiquette « vêtements » ? | jupe – chemise – gilet | bague – collier – broche | lit – armoire – chaise
+== Du général au précis | ch | hint=Je pars du mot qui regroupe le plus, vers le plus précis.
+-- aide
+— | ask=Quelle échelle va du plus général au plus précis ? | hint=Une fleur est une plante ; une tulipe est une fleur. | plante → fleur → tulipe | tulipe → fleur → plante | fleur → plante → tulipe
+— | ask=Quelle échelle va du plus général au plus précis ? | hint=Un légume est un aliment ; une carotte est un légume. | aliment → légume → carotte | carotte → légume → aliment | légume → carotte → aliment
+— | ask=Quelle échelle va du plus général au plus précis ? | hint=Une chaussure est un vêtement ; une botte est une chaussure. | vêtement → chaussure → botte | botte → chaussure → vêtement | chaussure → vêtement → botte
+— | ask=Quel mot est le plus précis ? | hint=Le plus précis désigne une seule sorte. | moineau | oiseau | être vivant
+— | ask=Quel mot est le plus général ? | hint=Le plus général regroupe tous les autres. | véhicule | voiture | taxi
+— | ask=Quel mot est le plus précis ? | hint=Le plus précis désigne une seule sorte. | sapin | arbre | plante
+-- seul
+— | ask=Quelle échelle va du plus général au plus précis ? | meuble → siège → tabouret | tabouret → siège → meuble | siège → meuble → tabouret
+— | ask=Quelle échelle va du plus général au plus précis ? | insecte → papillon → piéride | piéride → papillon → insecte | papillon → insecte → piéride
+— | ask=Quelle échelle va du plus général au plus précis ? | instrument → instrument à cordes → violon | violon → instrument à cordes → instrument | instrument à cordes → violon → instrument
+— | ask=Quelle échelle va du plus général au plus précis ? | sport → sport de ballon → handball | handball → sport de ballon → sport | sport de ballon → sport → handball
+— | ask=Quelle échelle va du plus général au plus précis ? | boisson → jus → jus d’orange | jus d’orange → jus → boisson | jus → boisson → jus d’orange
+— | ask=Quelle échelle va du plus général au plus précis ? | métier → soignant → infirmier | infirmier → soignant → métier | soignant → métier → infirmier
+— | ask=Quelle échelle va du plus général au plus précis ? | dessert → gâteau → éclair | éclair → gâteau → dessert | gâteau → dessert → éclair
+— | ask=Quelle échelle va du plus général au plus précis ? | oiseau → rapace → aigle | aigle → rapace → oiseau | rapace → oiseau → aigle
+— | ask=Quelle échelle va du plus général au plus précis ? | bâtiment → maison → chalet | chalet → maison → bâtiment | maison → bâtiment → chalet
+— | ask=Quelle échelle va du plus général au plus précis ? | arbre → arbre fruitier → cerisier | cerisier → arbre fruitier → arbre | arbre fruitier → arbre → cerisier
+— | ask=Quel mot est le plus précis ? | marguerite | fleur | plante
+— | ask=Quel mot est le plus précis ? | baskets | chaussures | vêtements
+— | ask=Quel mot est le plus précis ? | truite | poisson | être vivant
+— | ask=Quel mot est le plus précis ? | piano | instrument | objet
+— | ask=Quel mot est le plus précis ? | tabouret | siège | meuble
+— | ask=Quel mot est le plus général ? | insecte | fourmi | fourmi rouge
+— | ask=Quel mot est le plus général ? | aliment | fromage | camembert
+— | ask=Quel mot est le plus général ? | métier | pompier | pompier volontaire
+— | ask=Quel mot est le plus général ? | jeu | jeu de société | jeu de l’oie
+— | ask=Quel mot est le plus général ? | plante | arbre | chêne
+-- corrige
+— | ask=Quelle échelle va du plus général au plus précis ? | véhicule → bateau → voilier | voilier → bateau → véhicule | bateau → véhicule → voilier
+— | ask=Quelle échelle va du plus général au plus précis ? | fruit → agrume → citron | citron → agrume → fruit | agrume → fruit → citron
+— | ask=Quel mot est le plus précis ? | mésange | oiseau | être vivant
+— | ask=Quel mot est le plus précis ? | casquette | chapeau | vêtement
+— | ask=Quel mot est le plus général ? | légume | haricot | haricot vert
+— | ask=Quel mot est le plus général ? | boisson | lait | lait chocolaté
+== Générique ou spécifique ? | ch
+-- aide
+— | ask=Quel est le mot générique ? | hint=Il regroupe les autres. | fruit | cerise | abricot
+— | ask=Quel est le mot générique ? | hint=Il regroupe les autres. | meuble | armoire | commode
+— | ask=Quel est le mot générique ? | hint=Il regroupe les autres. | vêtement | chemise | pantalon
+— | ask=Quel est le mot générique ? | hint=Il regroupe les autres. | oiseau | merle | moineau
+— | ask=Quel est le mot générique ? | hint=Il regroupe les autres. | fleur | tulipe | marguerite
+— | ask=Quel est le mot générique ? | hint=Il regroupe les autres. | sport | natation | judo
+-- seul
+— | ask=Quel est le mot générique ? | insecte | fourmi | coccinelle
+— | ask=Quel est le mot générique ? | métier | boulanger | plombier
+— | ask=Quel est le mot générique ? | arbre | chêne | sapin
+— | ask=Quel est le mot générique ? | boisson | limonade | jus
+— | ask=Quel est le mot générique ? | couleur | violet | orange
+— | ask=Quel est le mot générique ? | jeu | marelle | dominos
+— | ask=Quel est le mot générique ? | reptile | lézard | serpent
+— | ask=Quel est le mot générique ? | bijou | bague | collier
+— | ask=Quel est le mot générique ? | poisson | truite | saumon
+— | ask=Quel est le mot générique ? | chaussure | botte | sandale
+— | ask=Quel est le mot générique ? | pays | Italie | Espagne
+— | ask=Quel est le mot générique ? | planète | Mars | Vénus
+— | ask=Quel est le mot générique ? | dessert | tarte | crème
+— | ask=Quel est le mot générique ? | habitation | chalet | igloo
+— | ask=Quel mot est spécifique pour « récipient » ? | bol | poterie | vaisselle
+— | ask=Quel mot est spécifique pour « saison » ? | printemps | année | temps
+— | ask=Quel mot est spécifique pour « arme » ? | épée | outil | objet
+— | ask=Quel mot est spécifique pour « bateau » ? | voilier | véhicule | moyen de transport
+— | ask=Quel mot est spécifique pour « félin » ? | tigre | animal | mammifère
+— | ask=Quel mot est spécifique pour « céréale » ? | blé | plante | aliment
+-- corrige
+— | ask=Dans « animal → oiseau → mésange », quel mot est à la fois spécifique et générique ? | hint=Il est sous le premier mot et au-dessus du dernier. | oiseau | animal | mésange
+— | ask=Dans « aliment → fruit → pomme », quel mot est à la fois spécifique et générique ? | hint=Il est sous le premier mot et au-dessus du dernier. | fruit | aliment | pomme
+— | ask=Dans « véhicule → bateau → voilier », quel mot est à la fois spécifique et générique ? | hint=Il est sous le premier mot et au-dessus du dernier. | bateau | véhicule | voilier
+— | ask=Dans « plante → arbre → érable », quel mot est à la fois spécifique et générique ? | hint=Il est sous le premier mot et au-dessus du dernier. | arbre | plante | érable
+— | ask=Dans « objet → meuble → tabouret », quel mot est à la fois spécifique et générique ? | hint=Il est sous le premier mot et au-dessus du dernier. | meuble | objet | tabouret
+— | ask=Dans « vêtement → manteau → anorak », quel mot est à la fois spécifique et générique ? | hint=Il est sous le premier mot et au-dessus du dernier. | manteau | vêtement | anorak
+== Convenir à tous les mots | x | ask=Clique sur l’intrus. | hint=Quel mot ne va pas avec les autres ?
+-- aide
+lapin · <tabouret> · renard · ours | hint=Un tabouret n’est pas un animal.
+pantalon · jupe · <brosse> · pull | hint=Une brosse n’est pas un vêtement.
+<marteau> · violon · flûte · piano | hint=Un marteau n’est pas un instrument de musique.
+judo · <ballon> · tennis · natation | hint=Un ballon n’est pas un sport : c’est un objet.
+lundi · mardi · <mai> · vendredi | hint=Mai n’est pas un jour : c’est un mois.
+moineau · merle · <mouche> · pie | hint=Une mouche n’est pas un oiseau.
+-- seul
+sapin · chêne · <rose> · bouleau
+table · lit · <assiette> · buffet
+carotte · navet · <fraise> · poireau
+coiffeur · facteur · <ciseaux> · pompier
+voiture · camion · <garage> · moto
+bague · <chaussette> · collier · bracelet
+<hiver> · janvier · juillet · octobre
+truite · <dauphin> · sardine · thon
+abeille · fourmi · <araignée> · guêpe
+<lait> · gâteau · tarte · glace
+cercle · carré · <cube> · triangle
+cuisine · chambre · <jardin> · salon
+<Rome> · France · Italie · Belgique
+lion · tigre · <chat> · panthère
+poupée · toupie · <cartable> · puzzle
+crayon · gomme · <jouet> · règle
+vache · <loup> · mouton · poule
+Lyon · Lille · <Loire> · Nantes
+sandale · <chapeau> · botte · basket
+jus · eau · <biscuit> · limonade
+-- corrige
+ch: lion · tigre · panthère | ask=Quelle étiquette convient à tous ces mots ? | animaux sauvages | animaux de la ferme | oiseaux
+ch: tulipe · lilas · rose | ask=Quelle étiquette convient à tous ces mots ? | fleurs | arbres | légumes
+ch: guitare · trompette · tambour | ask=Quelle étiquette convient à tous ces mots ? | instruments de musique | outils | jouets
+ch: facteur · maçon · boulanger | ask=Quelle étiquette convient à tous ces mots ? | métiers | magasins | bâtiments
+ch: juin · août · décembre | ask=Quelle étiquette convient à tous ces mots ? | mois | saisons | jours
+ch: avion · bateau · train | ask=Quelle étiquette convient à tous ces mots ? | moyens de transport | animaux | outils
+== Éviter les répétitions | ch | fill=et | hint=Je choisis un mot qui évite la répétition : l’étiquette.
+-- aide
+Lina a un chaton. Elle caresse le petit ___. | hint=Un chaton est un animal. | animal | chaton | chien
+Mamie cueille des tulipes. Elle met les ___ dans un vase. | hint=Une tulipe est une fleur. | fleurs | tulipes | légumes
+Sami joue du violon. Cet ___ a quatre cordes. | hint=Un violon est un instrument. | instrument | violon | outil
+Nous avons vu un aigle. L’___ volait très haut. | hint=Un aigle est un oiseau. | oiseau | aigle | insecte
+Papa répare la tondeuse. Cette ___ fait beaucoup de bruit. | hint=Une tondeuse est une machine. | machine | tondeuse | voiture
+Le menuisier prend son rabot. Il range ensuite cet ___. | hint=Un rabot est un outil. | outil | rabot | jouet
+-- seul
+Léo a enfilé son anorak. Ce ___ est bien chaud. | vêtement | anorak | meuble
+Mon oncle a acheté un camion. Le ___ est garé devant la maison. | véhicule | camion | vélo
+Clara mange des cerises. Ces ___ sont bien sucrés. | fruits | cerises | légumes
+Le chêne a perdu ses feuilles. Cet ___ est très vieux. | arbre | chêne | sapin
+Le chien aboie très fort. L’___ a vu un chat. | animal | chien | oiseau
+Maman a acheté un canapé. Ce ___ est très confortable. | meuble | canapé | vêtement
+Paul a perdu sa bague. Ce ___ venait de sa grand-mère. | bijou | bague | jouet
+Nous jouons au football. Ce ___ se joue avec un ballon. | sport | football | métier
+Le docteur soigne les malades. Ce ___ est très utile. | métier | docteur | sport
+Une coccinelle se pose sur ma main. Cet ___ a des points noirs. | insecte | coccinelle | oiseau
+Inès boit un jus d’orange. Cette ___ est très fraîche. | boisson | jus | soupe
+Tom a reçu une toupie. Ce ___ tourne très vite. | jouet | toupie | outil
+Nous visitons Lyon. Cette ___ est traversée par deux fleuves. | ville | Lyon | région
+Le requin nage près du bateau. Ce ___ est dangereux. | poisson | requin | mammifère
+Grand-père cultive des poireaux. Ces ___ poussent bien. | légumes | poireaux | fruits
+Mon frère a pris le train. Ce ___ va très vite. | moyen de transport | train | métier
+La girafe mange des feuilles. Cet ___ a un très long cou. | animal | girafe | oiseau
+Ma sœur porte une jupe bleue. Ce ___ lui va très bien. | vêtement | jupe | bijou
+Le piano est dans le salon. Cet ___ est lourd. | instrument | piano | outil
+Le hibou chasse la nuit. Cet ___ voit dans le noir. | oiseau | hibou | insecte
+-- corrige
+Le boulanger fait du pain. Ce ___ commence très tôt le matin. | commerçant | boulanger | client
+Le lilas sent bon. Cette ___ fleurit au printemps. | plante | lilas | légume
+Maman range la perceuse. Cet ___ est dangereux. | outil | perceuse | jouet
+Nous avons vu un dauphin. Cet ___ saute hors de l’eau. | animal | dauphin | oiseau
+Léa porte des bottes. Ces ___ la protègent de la pluie. | chaussures | bottes | chaussettes
+Papa conduit la moto. Ce ___ est très bruyant. | véhicule | moto | vélo

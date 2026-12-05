@@ -1,0 +1,252 @@
+== et : j’ajoute | ch | ask=Complète avec le bon mot. | fill=circ | hint=Et ajoute.
+-- aide
+J’ai un chien ___ un chat. | hint=J’ai les deux : et ajoute. | et | ou | mais
+Nina ___ Hugo sont amis. | hint=Nina, plus Hugo : et. | et | ou | mais
+Il ouvre la porte ___ il entre. | hint=Il fait une chose, puis une autre : et. | et | ou | mais
+Je mets mon bonnet ___ mes gants. | hint=Je mets les deux : et. | et | ou | mais
+Le ciel est bleu ___ le soleil brille. | hint=Deux idées qui s’ajoutent : et. | et | ou | mais
+Maman achète des pommes ___ des poires. | hint=Elle achète les deux : et. | et | ou | mais
+-- seul
+Le lion ___ le tigre sont des félins. | et | ou | mais
+Je lis ___ j’écris. | et | ou | mais
+Il mange une crêpe ___ boit un jus. | et | ou | mais
+Mon frère ___ ma sœur font un puzzle. | et | ou | mais
+Le chat miaule ___ ronronne. | et | ou | mais
+Nous avons des crayons ___ des feutres. | et | ou | mais
+Elle chante ___ elle danse. | et | ou | mais
+J’aime le chocolat ___ la vanille. | et | ou | mais
+La maîtresse sourit ___ nous félicite. | et | ou | mais
+Il monte sur son vélo ___ il pédale. | et | ou | mais
+Les poules ___ les canards sont dans la cour. | et | ou | mais
+Je me lave les mains ___ je passe à table. | et | ou | mais
+Paul ___ Inès vont au parc. | et | ou | mais
+Il fait chaud ___ sec. | et | ou | mais
+Le bébé rit ___ applaudit. | et | ou | mais
+J’ai une gomme ___ une règle. | et | ou | mais
+Le chien court ___ saute. | et | ou | mais
+Je ferme les yeux ___ je m’endors. | et | ou | mais
+Il y a des tulipes ___ des roses. | et | ou | mais
+Nous rangeons ___ nous balayons. | et | ou | mais
+-- corrige
+Lisa ___ Malo font un gâteau. | et | ou | mais
+Je prends une fourchette ___ un couteau. | et | ou | mais
+Il sort ___ il ferme la porte. | et | ou | mais
+Le renard ___ le loup vivent dans la forêt. | et | ou | mais
+Elle lave ___ essuie la vaisselle. | et | ou | mais
+J’ai faim ___ soif. | et | ou | mais
+== ou : je choisis | ch | ask=Complète avec le bon mot. | fill=circ | hint=Ou propose un choix : je peux dire « ou bien ».
+-- aide
+Tu préfères la mer ___ la montagne ? | hint=Je choisis l’une ou l’autre : ou bien. | ou | et | mais
+On joue aux cartes ___ aux dés ? | hint=Un choix : ou bien. | ou | et | mais
+Tu viens à pied ___ en vélo ? | hint=Un choix : ou bien. | ou | et | mais
+Je mettrai une jupe ___ un pantalon. | hint=Je choisirai : ou bien. | ou | et | mais
+Ce chat est gris ___ noir ? | hint=Une question : l’un ou l’autre. | ou | et | mais
+Tu dessines un chat ___ un chien ? | hint=Un choix : ou bien. | ou | et | mais
+-- seul
+Tu prends une pomme ___ une banane ? | ou | et | mais
+On va au cinéma ___ à la piscine ? | ou | et | mais
+Il viendra lundi ___ mardi. | ou | et | mais
+C’est vrai ___ faux ? | ou | et | mais
+Tu as un frère ___ une sœur ? | ou | et | mais
+On part ce matin ___ ce soir ? | ou | et | mais
+Je lirai un conte ___ une bande dessinée. | ou | et | mais
+Tu bois de l’eau ___ du sirop ? | ou | et | mais
+Ce sera rouge ___ vert ? | ou | et | mais
+Il est à la maison ___ à l’école ? | ou | et | mais
+Tu préfères les fraises ___ les cerises ? | ou | et | mais
+On mange des pâtes ___ du riz ? | ou | et | mais
+Je prendrai le car ___ le train. | ou | et | mais
+Est-ce un garçon ___ une fille ? | ou | et | mais
+Tu joues dehors ___ dedans ? | ou | et | mais
+Il faut gagner ___ perdre. | ou | et | mais
+Tu dors en haut ___ en bas ? | ou | et | mais
+Elle choisira le violon ___ la flûte. | ou | et | mais
+On se voit samedi ___ dimanche ? | ou | et | mais
+Tu as dix ___ onze ans ? | ou | et | mais
+-- corrige
+Tu préfères la soupe ___ la salade ? | ou | et | mais
+On peint en bleu ___ en jaune ? | ou | et | mais
+Il est grand ___ petit ? | ou | et | mais
+Tu pars en avion ___ en bateau ? | ou | et | mais
+Nous irons au zoo ___ au musée. | ou | et | mais
+C’est un lapin ___ un lièvre ? | ou | et | mais
+== mais : je m’oppose | ch | ask=Complète avec le bon mot. | fill=circ | hint=Mais oppose deux idées.
+-- aide
+Il fait beau, ___ il y a du vent. | hint=Du beau temps… avec du vent : une opposition. | mais | et | ou
+Je suis fatigué, ___ je continue. | hint=On s’attendrait à ce que j’arrête : mais. | mais | et | ou
+Le chien est gros, ___ il est gentil. | hint=Gros… et pourtant gentil : mais. | mais | et | ou
+J’ai couru, ___ j’ai raté le bus. | hint=J’ai couru, et pourtant je l’ai raté : mais. | mais | et | ou
+Ce gâteau est joli, ___ il n’est pas bon. | hint=Joli… et pourtant pas bon : mais. | mais | et | ou
+Elle est petite, ___ très forte. | hint=Petite… et pourtant forte : mais. | mais | et | ou
+-- seul
+J’ai cherché, ___ je n’ai rien trouvé. | mais | et | ou
+Il est tard, ___ je n’ai pas sommeil. | mais | et | ou
+Le film est long, ___ il est passionnant. | mais | et | ou
+Je voulais venir, ___ j’étais malade. | mais | et | ou
+La soupe est chaude, ___ pas brûlante. | mais | et | ou
+Le chat est vieux, ___ il joue encore. | mais | et | ou
+J’aime la mer, ___ l’eau est froide. | mais | et | ou
+Il a crié, ___ personne ne l’a entendu. | mais | et | ou
+C’est difficile, ___ j’y arriverai. | mais | et | ou
+Le magasin est ouvert, ___ il est vide. | mais | et | ou
+Ma sœur est jeune, ___ elle lit déjà. | mais | et | ou
+Il a neigé, ___ la neige a fondu. | mais | et | ou
+Je n’aime pas les épinards, ___ je les mange. | mais | et | ou
+Le chemin est étroit, ___ on passe. | mais | et | ou
+Il pleuvait, ___ nous avons joué dehors. | mais | et | ou
+Mon vélo est vieux, ___ il roule bien. | mais | et | ou
+J’ai appelé, ___ tu n’as pas répondu. | mais | et | ou
+Le lion rugit, ___ il ne fait pas peur. | mais | et | ou
+Elle a révisé, ___ elle a oublié. | mais | et | ou
+Le sac est lourd, ___ je le porte. | mais | et | ou
+-- corrige
+Il fait froid, ___ le soleil brille. | mais | et | ou
+Je suis jeune, ___ je suis rapide. | mais | et | ou
+Le bébé pleure, ___ il n’a pas faim. | mais | et | ou
+Nous avons gagné, ___ de justesse. | mais | et | ou
+Le puzzle est dur, ___ je l’ai fini. | mais | et | ou
+Il est riche, ___ il n’est pas heureux. | mais | et | ou
+== Des mots qui ne changent jamais | ch | hint=Et, ou, mais relient : ils ne changent jamais.
+-- aide
+Les chiens et les chats dorment. | ask=Quel mot relie les deux parties ? | hint=Le mot entre les deux groupes : et. | et | les | dorment
+Les filles ou les garçons commencent. | ask=Quel mot relie les deux parties ? | hint=Le mot entre les deux groupes : ou. | ou | les | commencent
+Mes cousines sont petites, mais rapides. | ask=Quel mot relie les deux parties ? | hint=Le mot qui oppose : mais. | mais | mes | petites
+Mes amis et mes voisins arrivent. | ask=Quel mot relie les deux parties ? | hint=Le mot entre les deux groupes : et. | et | mes | arrivent
+Les tulipes ou les roses fleurissent. | ask=Quel mot relie les deux parties ? | hint=Le mot entre les deux groupes : ou. | ou | les | fleurissent
+Mes bottes sont usées, mais chaudes. | ask=Quel mot relie les deux parties ? | hint=Le mot qui oppose : mais. | mais | usées | bottes
+-- seul
+Les poules et les canards picorent. | ask=Quel mot relie les deux parties ? | et | les | picorent
+Tes stylos ou tes crayons sont là. | ask=Quel mot relie les deux parties ? | ou | tes | sont
+Les élèves sont fatigués, mais contents. | ask=Quel mot relie les deux parties ? | mais | sont | contents
+Les tigres et les lions rugissent. | ask=Quel mot relie les deux parties ? | et | rugissent | les
+Les vaches ou les moutons rentrent. | ask=Quel mot relie les deux parties ? | ou | rentrent | les
+Mes frères sont grands, mais gentils. | ask=Quel mot relie les deux parties ? | mais | grands | mes
+Nos parents et nos grands-parents viennent. | ask=Quel mot relie les deux parties ? | et | nos | viennent
+Les pommes ou les poires sont mûres. | ask=Quel mot relie les deux parties ? | ou | mûres | les
+Les rues sont étroites, mais propres. | ask=Quel mot relie les deux parties ? | mais | étroites | rues
+Mes sœurs et leurs copines chantent. | ask=Quel mot relie les deux parties ? | et | leurs | chantent
+Les bus ou les trains partent. | ask=Quel mot relie les deux parties ? | ou | partent | bus
+Les chiots sont petits, mais bruyants. | ask=Quel mot relie les deux parties ? | mais | petits | chiots
+Les oiseaux et les papillons volent. | ask=Quel mot relie les deux parties ? | et | volent | oiseaux
+Tes cahiers ou tes livres traînent. | ask=Quel mot relie les deux parties ? | ou | traînent | tes
+Les vagues sont hautes, mais calmes. | ask=Quel mot relie les deux parties ? | mais | hautes | vagues
+Les pompiers et les policiers arrivent. | ask=Quel mot relie les deux parties ? | et | arrivent | pompiers
+Les fraises ou les cerises sont rouges. | ask=Quel mot relie les deux parties ? | ou | rouges | fraises
+Les routes sont longues, mais belles. | ask=Quel mot relie les deux parties ? | mais | longues | routes
+Les vélos et les trottinettes roulent. | ask=Quel mot relie les deux parties ? | et | roulent | vélos
+Les cartes ou les dés sont rangés. | ask=Quel mot relie les deux parties ? | ou | rangés | cartes
+-- corrige
+Les lapins et les hamsters mangent. | ask=Quel mot relie les deux parties ? | et | mangent | lapins
+Les rideaux ou les volets sont fermés. | ask=Quel mot relie les deux parties ? | ou | fermés | rideaux
+Mes chaussures sont vieilles, mais solides. | ask=Quel mot relie les deux parties ? | mais | vieilles | solides
+Les loups et les renards chassent. | ask=Quel mot relie les deux parties ? | et | chassent | loups
+Les filles ou les garçons gagneront. | ask=Quel mot relie les deux parties ? | ou | gagneront | filles
+Les nuits sont froides, mais claires. | ask=Quel mot relie les deux parties ? | mais | froides | nuits
+== Je choisis selon le sens | ch | ask=Complète avec le bon mot. | fill=circ | hint=J’ajoute : et ; je choisis : ou ; je m’oppose : mais.
+-- aide
+Nous sautons ___ nous courons. | hint=J’ajoute : et. | et | ou | mais
+Tu pars en train ___ en voiture ? | hint=Je choisis : ou. | ou | et | mais
+J’avais faim, ___ il n’y avait rien. | hint=Je m’oppose : mais. | mais | et | ou
+Il prend un crayon ___ une feuille. | hint=J’ajoute : et. | et | ou | mais
+Tu restes ___ tu pars ? | hint=Je choisis : ou. | ou | et | mais
+Il est fort, ___ il a perdu. | hint=Je m’oppose : mais. | mais | et | ou
+-- seul
+Je range ma chambre ___ je fais mon lit. | et | ou | mais
+Tu veux jouer au ballon ___ à la corde ? | ou | et | mais
+J’ai bien dormi, ___ je suis fatigué. | mais | et | ou
+Le soleil se couche ___ la lune se lève. | et | ou | mais
+On dîne chez toi ___ chez moi ? | ou | et | mais
+Le chat a faim, ___ il refuse sa pâtée. | mais | et | ou
+Elle met ses bottes ___ son manteau. | et | ou | mais
+Tu choisis le rouge ___ le bleu ? | ou | et | mais
+La glace est bonne, ___ trop froide. | mais | et | ou
+Les enfants crient ___ courent. | et | ou | mais
+Il viendra en juin ___ en juillet. | ou | et | mais
+Il a beaucoup de jouets, ___ il s’ennuie. | mais | et | ou
+Je souffle ___ j’éteins les bougies. | et | ou | mais
+C’est un oui ___ un non ? | ou | et | mais
+La route est longue, ___ le paysage est beau. | mais | et | ou
+Papa coupe le jambon ___ le fromage. | et | ou | mais
+Tu dors ___ tu lis ? | ou | et | mais
+Le chiot est sage, ___ il mâchouille tout. | mais | et | ou
+Il fait ses devoirs ___ il joue. | et | ou | mais
+On part maintenant ___ plus tard ? | ou | et | mais
+-- corrige
+Nous lisons ___ nous écrivons. | et | ou | mais
+Tu veux un sandwich ___ une pizza ? | ou | et | mais
+Il a froid, ___ il ne met pas de pull. | mais | et | ou
+Elle sourit ___ dit bonjour. | et | ou | mais
+Tu passes par là ___ par ici ? | ou | et | mais
+Je cours vite, ___ il court plus vite. | mais | et | ou
+== donc : la conséquence | ch | ask=Complète. | fill=circ
+-- aide
+Il neige, ___ nous faisons un bonhomme. | hint=Je prouve : je remplace par « alors ». | donc | ou
+Le bus est en retard, ___ nous attendons. | hint=Je prouve : je remplace par « alors ». | donc | ou
+Tu veux du jus ___ de l’eau ? | hint=Je prouve : je remplace par « ou bien ». | ou | donc
+J’ai sommeil, ___ je vais me coucher. | hint=Je prouve : je remplace par « alors ». | donc | ou
+Le film est fini, ___ nous rentrons. | hint=Je prouve : je remplace par « alors ». | donc | ou
+Préfères-tu le rouge ___ le bleu ? | hint=Je prouve : je remplace par « ou bien ». | ou | donc
+-- seul
+Ma sœur est malade, ___ elle reste au lit. | donc | ou
+Il fait nuit, ___ j’allume la lampe. | donc | ou
+On joue aux cartes ___ aux dames ? | ou | donc
+Le chien a soif, ___ il boit. | donc | ou
+La route est glissante, ___ Papa roule doucement. | donc | ou
+Tu viens à pied ___ à vélo ? | ou | donc
+Le magasin est fermé, ___ nous reviendrons demain. | donc | ou
+J’ai bien travaillé, ___ je suis content. | donc | ou
+Veux-tu une pomme ___ une poire ? | ou | donc
+Il a couru, ___ il est essoufflé. | donc | ou
+Le gâteau est brûlé, ___ nous en faisons un autre. | donc | ou
+On part lundi ___ mardi ? | ou | donc
+La neige a fondu, ___ la rivière déborde. | donc | ou
+Elle a oublié son livre, ___ elle emprunte le mien. | donc | ou
+Tu dessines ___ tu peins ? | ou | donc
+Il pleuvait, ___ le match a été annulé. | donc | ou
+Je n’ai plus de pain, ___ je vais à la boulangerie. | donc | ou
+C’est un garçon ___ une fille ? | ou | donc
+Le réveil n’a pas sonné, ___ je suis en retard. | donc | ou
+Mon frère est grand, ___ il attrape le pot. | donc | ou
+-- corrige
+Tu bois du lait ___ du chocolat ? | hint=Je prouve : je remplace par « ou bien ». | ou | donc
+La porte est ouverte, ___ le chat est sorti. | hint=Je prouve : je remplace par « alors ». | donc | ou
+Le soleil brille, ___ nous allons à la plage. | hint=Je prouve : je remplace par « alors ». | donc | ou
+Il a perdu son ticket, ___ il en rachète un. | hint=Je prouve : je remplace par « alors ». | donc | ou
+Je lis ___ je regarde la télévision ? | hint=Je prouve : je remplace par « ou bien ». | ou | donc
+Le vent souffle fort, ___ les volets claquent. | hint=Je prouve : je remplace par « alors ». | donc | ou
+== Les pièges | ch | ask=Complète avec le bon mot. | fill=circ | hint=Souvent une virgule avant mais ; en général, pas de virgule avant et.
+-- aide
+Il fait beau, mais il fait froid. | fill= | ask=Où se place la virgule ? | hint=Une virgule avant mais. | Avant « mais ». | Après « mais ».
+Je bois de l’eau et du jus. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | hint=En général, pas de virgule avant et. | Non, pas de virgule. | Oui, une virgule.
+Le gâteau est cuit, ___ il est trop chaud. | hint=Une virgule, puis mais : je m’oppose. | mais | et | ou
+Elle est timide, mais elle chante. | fill= | ask=Où se place la virgule ? | hint=La virgule est juste avant mais. | Avant « mais ». | Après « mais ».
+Le chat et le chien dorment. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | hint=En général, pas de virgule avant et. | Non, pas de virgule. | Oui, une virgule.
+J’ai mangé des frites ___ du poisson. | hint=Pas de virgule : j’ajoute avec et. | et | ou | mais
+-- seul
+Le film est court, mais drôle. | fill= | ask=Où se place la virgule ? | Avant « mais ». | Après « mais ».
+Il est malade, mais il vient. | fill= | ask=Où se place la virgule ? | Avant « mais ». | Après « mais ».
+Je cours, mais je tombe. | fill= | ask=Où se place la virgule ? | Avant « mais ». | Après « mais ».
+La pomme est verte, mais sucrée. | fill= | ask=Où se place la virgule ? | Avant « mais ». | Après « mais ».
+Il fait nuit, mais je n’ai pas peur. | fill= | ask=Où se place la virgule ? | Avant « mais ». | Après « mais ».
+Le chemin est raide, mais nous montons. | fill= | ask=Où se place la virgule ? | Avant « mais ». | Après « mais ».
+J’ai un stylo et une gomme. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | Non, pas de virgule. | Oui, une virgule.
+Nina et Hugo chantent. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | Non, pas de virgule. | Oui, une virgule.
+Il ouvre la boîte et regarde dedans. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | Non, pas de virgule. | Oui, une virgule.
+J’attrape mon cartable et je pars. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | Non, pas de virgule. | Oui, une virgule.
+Le ciel est gris et triste. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | Non, pas de virgule. | Oui, une virgule.
+Il est tard, ___ je lis encore. | mais | et | ou
+J’ai des billes ___ des cartes. | et | ou | mais
+Elle est jeune, ___ elle nage bien. | mais | et | ou
+Tu préfères le chaud ___ le froid ? | ou | et | mais
+Le chien aboie, ___ il ne mord pas. | mais | et | ou
+Je me brosse les dents ___ je me couche. | et | ou | mais
+Il pleure, ___ il n’a pas mal. | mais | et | ou
+Tu restes ici ___ tu viens avec moi ? | ou | et | mais
+Les arbres ___ les fleurs poussent. | et | ou | mais
+-- corrige
+Il est petit, mais il est fort. | fill= | ask=Où se place la virgule ? | Avant « mais ». | Après « mais ».
+Je mange une poire et une pomme. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | Non, pas de virgule. | Oui, une virgule.
+Il fait gris, ___ il fait doux. | mais | et | ou
+La mer est belle, mais froide. | fill= | ask=Où se place la virgule ? | Avant « mais ». | Après « mais ».
+Tu veux jouer dedans ___ dehors ? | ou | et | mais
+Lucas et Jade lisent. | fill= | ask=Faut-il une virgule avant « et » dans cette phrase ? | Non, pas de virgule. | Oui, une virgule.

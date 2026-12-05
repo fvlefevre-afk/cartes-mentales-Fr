@@ -1,0 +1,252 @@
+== Début du mot | ch | ask=Complète : consonne simple ou double ? | fill=hl | hint=Après a-, la consonne se double.
+-- aide
+a___orter | hint=Le mot commence par a-. | pp | p
+a___laudir | hint=Le mot commence par a-. | pp | p
+a___rocher | hint=Le mot commence par a-. | cc | c
+une a___iche | hint=Le mot commence par a-. | ff | f
+a___umer | hint=Le mot commence par a-. | ll | l
+a___oser | hint=Le mot commence par a-. | rr | r
+-- seul
+a___rendre | pp | p
+a___rouver | pp | p
+un a___artement | pp | p
+a___uyer | pp | p
+a___ompagner | cc | c
+a___epter | cc | c
+un a___ord | cc | c
+une a___aire | ff | f
+a___reux | ff | f
+a___onger | ll | l
+a___oncer | nn | n
+un a___iversaire | nn | n
+a___iver | rr | r
+a___êter | rr | r
+une a___iette | ss | s
+a___ez | ss | s
+a___acher | tt | t
+a___raper | tt | t
+a___errir | tt | t
+faire a___ention | tt | t
+-- corrige
+un appareil | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+accourir | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+affamé | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+alléger | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+assembler | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+attirer | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+== e-, o-, com- | ch | ask=Complète : consonne simple ou double ? | fill=hl | hint=e-, o-, com- : la consonne se double.
+-- aide
+e___acer | hint=Le mot commence par e-. | ff | f
+e___ayer | hint=Le mot commence par e-. | ss | s
+o___uper | hint=Le mot commence par o-. | cc | c
+co___encer | hint=Le mot commence par com-. | mm | m
+e___ener | hint=Le mot commence par e-. | mm | m
+une o___asion | hint=Le mot commence par o-. | cc | c
+-- seul
+un e___et | ff | f
+e___rayer | ff | f
+e___icace | ff | f
+l’e___ence | ss | s
+e___uyer | ss | s
+e___entiel | ss | s
+un e___emi | nn | n
+e___êler | mm | m
+une o___re | ff | f
+un o___icier | ff | f
+o___oser | pp | p
+co___un | mm | m
+co___ander | mm | m
+le co___erce | mm | m
+une co___ode | mm | m
+co___ent | mm | m
+la co___une | mm | m
+co___uniquer | mm | m
+s’e___ondrer | ff | f
+un e___roi | ff | f
+-- corrige
+une commission | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+un commentaire | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+un commerçant | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+effeuiller | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+occupé | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+essorer | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+== Quelques exceptions | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Une exception : une seule consonne.
+-- aide
+a___aiser | p | pp
+un a___ome | t | tt
+une a___arme | l | ll
+une a___ande | m | mm
+un a___imal | n | nn
+un o___age | r | rr
+-- seul
+a___euré | p | pp
+a___latir | p | pp
+une a___ostrophe | p | pp
+un a___out | t | tt
+un a___iment | l | ll
+une a___erte | l | ll
+a___igner | l | ll
+a___ener | m | mm
+a___ical | m | mm
+a___énager | m | mm
+un a___orak | n | nn
+une a___alyse | n | nn
+a___onyme | n | nn
+l’a___ôme | r | rr
+une a___ène | r | rr
+a___ide | r | rr
+une a___ête | r | rr
+une o___ive | l | ll
+une co___ète | m | mm
+une co___édie | m | mm
+-- corrige
+un aromate | fill= | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+comique | fill= | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+un alibi | fill= | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+l’amidon | fill= | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+un apéritif | fill= | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+une alouette | fill= | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+== La famille m’aide | ch | ask=Complète : consonne simple ou double ? | fill=hl | hint=Je pense à un mot de la même famille.
+-- aide
+un cha___eur | hint=Je pense à chasser. | ss | s
+une so___erie | hint=Je pense à sonner. | nn | n
+une gou___ière | hint=Je pense à une goutte. | tt | t
+une ba___ière | hint=Je pense à une barre. | rr | r
+une fi___ette | hint=Je pense à une fille. | ll | l
+un cla___eur | hint=Je pense à une classe. | ss | s
+-- seul
+un pa___age | ss | s
+un cai___ier | ss | s
+un poi___onnier | ss | s
+tre___er ses cheveux | ss | s
+une bo___ine | tt | t
+le flo___eur | tt | t
+go___er une faute | mm | m
+un na___eron | pp | p
+un tra___eur | pp | p
+envelo___er | pp | p
+chi___onner | ff | f
+sou___ler | ff | f
+une coi___ure | ff | f
+un ca___eau | rr | r
+une se___ure | rr | r
+un gue___ier | rr | r
+un ma___onnier | rr | r
+bo___u | ss | s
+une ca___erole | ss | s
+de___iner | ss | s
+-- corrige
+griffer | fill= | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+un frappeur | fill= | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+la verrerie | fill= | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+grossir | fill= | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+une gommette | fill= | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+un coiffeur | fill= | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+== il-, ir-, im-, in- | ch | ask=Complète : consonne simple ou double ? | fill=hl
+-- aide
+i___égal | hint=in- + légal. | ll | l
+i___imité | hint=in- + limité. | ll | l
+i___ogique | hint=in- + logique. | ll | l
+i___ettré | hint=in- + lettré. | ll | l
+i___icite | hint=in- + licite. | ll | l
+i___égulier | hint=in- + régulier. | rr | r
+-- seul
+i___emplaçable | rr | r
+i___esponsable | rr | r
+i___éparable | rr | r
+i___ésistible | rr | r
+i___espirable | rr | r
+i___angeable | mm | m
+i___ortel | mm | m
+i___odeste | mm | m
+i___obilier | mm | m
+i___ature | mm | m
+i___ombrable | nn | n
+i___ommable | nn | n
+i___utile | n | nn
+i___actif | n | nn
+i___attendu | n | nn
+i___oubliable | n | nn
+i___exact | n | nn
+i___buvable | m | mm
+i___possible | m | mm
+i___patient | m | mm
+-- corrige
+illégitime | fill= | ask=Pourquoi une consonne double dans ce mot ? | in- devient il-, ir-, im- devant l, r, m : la consonne se double. | Un mot de la même famille a la consonne doublée. | C’est une exception : une seule consonne.
+irrationnel | fill= | ask=Pourquoi une consonne double dans ce mot ? | in- devient il-, ir-, im- devant l, r, m : la consonne se double. | Un mot de la même famille a la consonne doublée. | C’est une exception : une seule consonne.
+immuable | fill= | ask=Pourquoi une consonne double dans ce mot ? | in- devient il-, ir-, im- devant l, r, m : la consonne se double. | Un mot de la même famille a la consonne doublée. | C’est une exception : une seule consonne.
+irréfléchi | fill= | ask=Pourquoi une consonne double dans ce mot ? | in- devient il-, ir-, im- devant l, r, m : la consonne se double. | Un mot de la même famille a la consonne doublée. | C’est une exception : une seule consonne.
+illogisme | fill= | ask=Pourquoi une consonne double dans ce mot ? | in- devient il-, ir-, im- devant l, r, m : la consonne se double. | Un mot de la même famille a la consonne doublée. | C’est une exception : une seule consonne.
+immesurable | fill= | ask=Pourquoi une consonne double dans ce mot ? | in- devient il-, ir-, im- devant l, r, m : la consonne se double. | Un mot de la même famille a la consonne doublée. | C’est une exception : une seule consonne.
+== Je vérifie | ch | hint=Je cherche un mot de la même famille.
+-- aide
+un tonneau | fill= | hint=Il a deux n. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une tonne | un ton | une tortue
+une sonnette | fill= | hint=Il a deux n. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | sonner | un son | le sommeil
+une gouttelette | fill= | hint=Il a deux t. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une goutte | un goûter | la gorge
+une fillette | fill= | hint=Il a deux l. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une fille | un fil | une figue
+ranger son classeur | fill= | hint=Il a deux s. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une classe | un clou | une clé
+le chasseur | fill= | hint=Il a deux s. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | chasser | un chat | une chaise
+-- seul
+un caissier | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une caisse | une cage | un caillou
+un passage | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | passer | une page | un pavé
+une barrière | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une barre | un bar | un bateau
+la verrerie | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | le verre | vert | un ver
+un poissonnier | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | un poisson | un poison | une poire
+une bottine | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une botte | un bol | un bouton
+un flotteur | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | flotter | une flûte | un flocon
+un napperon | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une nappe | un nain | la neige
+un trappeur | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une trappe | un train | une trace
+envelopper | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une enveloppe | envoyer | un vélo
+chiffonner | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | un chiffon | un chiffre | une chèvre
+souffler | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | un souffle | une soupe | un sou
+une coiffure | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | coiffer | un coin | une coquille
+un carreau | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | un carré | une carte | un car
+une serrure | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | serrer | un serpent | une sirène
+un guerrier | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | la guerre | un guide | la guêpe
+un marronnier | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | un marron | la marée | le marché
+bossu | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une bosse | un bois | une boîte
+une casserole | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | casser | un casque | une cave
+dessiner | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | un dessin | un dessert | une dent
+-- corrige
+une gommette | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une gomme | un gobelet | une goutte
+un frappeur | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | frapper | un frelon | la fraise
+grossir | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | grosse | une grotte | une grue
+un brossage | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une brosse | une broche | un bras
+une griffure | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une griffe | un grillon | la grêle
+un collage | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | la colle | un col | une colline
+== Je prouve | ch | hint=Je regarde le début du mot ou sa famille.
+-- aide
+applaudir | hint=Il commence par a-. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+commencer | hint=Il commence par com-. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+une alarme | hint=Je mémorise ce mot. | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+la sonnerie | hint=Je pense à sonner. | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+effacer | hint=Il commence par e-. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+attraper | hint=Il commence par a-. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+-- seul
+accrocher | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+allumer | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+arroser | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+une assiette | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+apprendre | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+attacher | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+essuyer | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+occuper | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+commander | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+une offre | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+opposer | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+un aliment | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+amical | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+une comète | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+un atout | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+une olive | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+un chasseur | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+une barrière | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+une fillette | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+un caissier | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+-- corrige
+affreux | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+une commode | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+un anorak | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+une gouttière | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+arriver | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+essayer | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
