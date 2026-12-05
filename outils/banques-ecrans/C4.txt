@@ -1,0 +1,221 @@
+== Une action terminée | ch | ask=Complète avec le passé composé. | fill=v | hint=Au passé composé : l’auxiliaire au présent + le participe passé.
+-- aide
+Ce matin, tu ___ ta chambre. | hint=Avec « tu » : tu as rangé. | as rangé | a rangé | avez rangé
+Hier soir, mes parents ___ un gâteau. | hint=Avec « ils » : ils ont acheté. | ont acheté | a acheté | avons acheté
+La semaine dernière, nous ___ le musée. | hint=Avec « nous » : nous avons visité. | avons visité | avez visité | ont visité
+Samedi, vous ___ vos amis. | hint=Avec « vous » : vous avez invité. | avez invité | avons invité | ont invité
+Hier, ma sœur ___ son exposé. | hint=Avec « elle » : elle a présenté. | a présenté | as présenté | ont présenté
+Pendant les vacances, mon oncle ___ une cabane. | hint=Avec « il » : il a bâti. | a bâti | as bâti | ont bâti
+-- seul
+Hier, le facteur ___ un colis. | a apporté | as apporté | ont apporté
+Ce matin, tu ___ ton bus. | as raté | a raté | avez raté
+Lundi dernier, les élèves ___ une poésie. | ont récité | a récité | avez récité
+L’été dernier, nous ___ dans la mer. | avons nagé | avez nagé | ont nagé
+Tout à l’heure, vous ___ à la porte. | avez frappé | avons frappé | ont frappé
+Hier soir, mon père ___ la vaisselle. | a lavé | as lavé | ont lavé
+Samedi, tu ___ un but. | as marqué | a marqué | avez marqué
+La semaine dernière, mes cousins ___ chez nous. | ont dîné | a dîné | avons dîné
+Ce midi, nous ___ des frites. | avons mangé | avez mangé | ont mangé
+Hier, la maîtresse ___ nos cahiers. | a corrigé | as corrigé | ont corrigé
+Dimanche, vous ___ vos grands-parents. | avez appelé | avons appelé | ont appelé
+Ce matin, le chat ___ une souris. | a attrapé | as attrapé | ont attrapé
+Pendant la récréation, les filles ___ à la corde. | ont sauté | a sauté | avez sauté
+Hier, tu ___ ta leçon. | as révisé | a révisé | avez révisé
+Mardi, nous ___ des tomates. | avons planté | avez planté | ont planté
+L’an dernier, mon frère ___ le judo. | a commencé | as commencé | ont commencé
+Ce matin, vous ___ le bon chemin. | avez choisi | avons choisi | ont choisi
+Hier soir, les pompiers ___ un chat dans un arbre. | ont sauvé | a sauvé | avez sauvé
+Samedi, ma cousine ___ son anniversaire. | a fêté | as fêté | ont fêté
+Tout à l’heure, tu ___ ton goûter. | as oublié | a oublié | avez oublié
+-- corrige
+Hier, nous ___ un bonhomme de neige. | avons fabriqué | avez fabriqué | ont fabriqué
+Ce matin, mon frère ___ son petit déjeuner. | a préparé | as préparé | ont préparé
+Lundi dernier, vous ___ le train. | avez manqué | avons manqué | ont manqué
+Samedi, tu ___ ton cousin. | as aidé | a aidé | avez aidé
+Hier soir, les voisins ___ très tard. | ont dansé | a dansé | avons dansé
+La semaine dernière, la directrice ___ les parents. | a réuni | as réuni | ont réuni
+
+== Quel temps ? | ch | ask=Quel est le temps de cette phrase ? | hint=Je regarde les mots qui disent quand et la forme du verbe.
+-- aide
+Hier, mon frère a rangé sa chambre. | hint=« a rangé » : avoir au présent + participe passé. | le passé composé | le présent | le futur
+Demain, nous visiterons le château. | hint=« Demain » et la terminaison -rons. | le futur | le passé composé | l’imparfait
+En ce moment, tu dessines un cheval. | hint=« En ce moment » : c’est maintenant. | le présent | le futur | l’imparfait
+Avant, mes parents habitaient à Lyon. | hint=« Avant » et la terminaison -aient. | l’imparfait | le passé composé | le présent
+Ce matin, vous avez fini vos exercices. | hint=« avez fini » : avoir au présent + participe passé. | le passé composé | l’imparfait | le futur
+La semaine prochaine, ma tante viendra. | hint=« La semaine prochaine » et la terminaison -ra. | le futur | le présent | le passé composé
+-- seul
+Hier soir, nous avons regardé les étoiles. | le passé composé | l’imparfait | le futur
+Quand j’étais petit, je dessinais beaucoup. | l’imparfait | le passé composé | le présent
+Bientôt, les feuilles tomberont. | le futur | le présent | l’imparfait
+Maintenant, la maîtresse lit une histoire. | le présent | le passé composé | le futur
+Samedi dernier, tu as marqué un but. | le passé composé | le présent | l’imparfait
+L’an prochain, vous serez en CM2. | le futur | l’imparfait | le présent
+Il y a longtemps, les gens lavaient leur linge à la rivière. | l’imparfait | le passé composé | le futur
+Ce midi, mes cousins ont mangé des crêpes. | le passé composé | le futur | l’imparfait
+Tous les matins, je prends le bus. | le présent | l’imparfait | le passé composé
+Dimanche prochain, nous irons à la mer. | le futur | le passé composé | le présent
+L’été dernier, j’ai appris à nager. | le passé composé | l’imparfait | le présent
+Avant, ma grand-mère avait des poules. | l’imparfait | le présent | le futur
+Aujourd’hui, le soleil brille. | le présent | le futur | l’imparfait
+Tout à l’heure, tu as oublié ton écharpe. | le passé composé | le futur | le présent
+Plus tard, je serai vétérinaire. | le futur | le présent | l’imparfait
+Au Moyen Âge, les chevaliers portaient des armures. | l’imparfait | le passé composé | le futur
+Hier, la maîtresse a rendu nos cahiers. | le passé composé | l’imparfait | le présent
+En ce moment, nous préparons la fête. | le présent | le futur | le passé composé
+Dans une semaine, les élèves partiront en classe verte. | le futur | l’imparfait | le passé composé
+L’hiver dernier, il neigeait souvent. | l’imparfait | le présent | le passé composé
+-- corrige
+Ce matin, j’ai raté le bus. | le passé composé | l’imparfait | le futur
+Demain, tu rangeras ta chambre. | le futur | le présent | le passé composé
+Avant, nous habitions à la campagne. | l’imparfait | le passé composé | le présent
+Chaque soir, mon père lit le journal. | le présent | l’imparfait | le futur
+Lundi dernier, vous avez visité un musée. | le passé composé | le présent | le futur
+Quand il était petit, mon frère avait peur du noir. | l’imparfait | le passé composé | le futur
+
+== L’auxiliaire avoir | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=L’auxiliaire se conjugue au présent.
+-- aide
+Hier, tu ___ perdu ton gant. | hint=Avec « tu » : as. | as | a | ont
+Ce matin, nous ___ rangé la classe. | hint=Avec « nous » : avons. | avons | avez | ont
+Samedi, mes cousins ___ dîné chez nous. | hint=Mes cousins = ils → ont. | ont | a | avez
+Hier soir, vous ___ regardé un film. | hint=Avec « vous » : avez. | avez | avons | ont
+Lundi, la maîtresse ___ distribué les livres. | hint=La maîtresse = elle → a. | a | as | ont
+Ce midi, mes amies ___ partagé leur goûter. | hint=Mes amies = elles → ont. | ont | a | avons
+-- seul
+Hier, mon père ___ réparé la porte. | a | as | ont
+Ce matin, tu ___ oublié ta trousse. | as | a | avez
+La semaine dernière, nous ___ visité une ferme. | avons | avez | ont
+Samedi, les joueurs ___ gagné le match. | ont | a | avons
+Tout à l’heure, vous ___ crié trop fort. | avez | avons | ont
+Hier soir, ma sœur ___ préparé une salade. | a | as | ont
+Pendant les vacances, tu ___ nagé tous les jours. | as | a | ont
+Ce matin, les oiseaux ___ réveillé toute la maison. | ont | a | avez
+Lundi dernier, nous ___ fêté l’anniversaire de mamie. | avons | avez | ont
+Hier, vous ___ aidé votre voisine. | avez | avons | ont
+Ce midi, le cuisinier ___ cuisiné des lasagnes. | a | as | ont
+Dimanche, mes grands-parents ___ invité toute la famille. | ont | a | avez
+Hier soir, tu ___ fini ton livre. | as | a | avez
+La semaine dernière, la classe ___ planté un arbre. | a | as | ont
+Ce matin, nous ___ attendu le bus longtemps. | avons | avez | ont
+Mardi, vous ___ choisi un livre. | avez | avons | ont
+Hier, les pompiers ___ sauvé un chaton. | ont | a | avez
+Tout à l’heure, mon frère ___ cassé un verre. | a | as | ont
+Samedi, tu ___ gagné une médaille. | as | a | avez
+Ce matin, Lucas et Inès ___ apporté des fleurs. | ont | a | avons
+-- corrige
+Hier, nous ___ marché en forêt. | avons | avez | ont
+Ce matin, tu ___ réveillé ton frère. | as | a | ont
+Samedi, les voisins ___ lavé leur voiture. | ont | a | avez
+Hier soir, vous ___ dîné au restaurant. | avez | avons | ont
+Lundi, le maître ___ expliqué la leçon. | a | as | ont
+Ce midi, mes copains ___ mangé à la cantine. | ont | a | avons
+
+== Le participe passé | ch | ask=Complète avec le participe passé. | fill=t | hint=Avec avoir, le participe passé ne s’accorde pas avec le sujet.
+-- aide
+Hier, nous avons ___ la rivière. | hint=traverser (1er groupe) : -é. | traversé | traverser | traversent
+Ce matin, tu as ___ ton dessert. | hint=choisir (2e groupe) : -i. | choisi | choisir | choisissent
+Samedi, mes parents ont ___ la cuisine. | hint=nettoyer (1er groupe) : -é. | nettoyé | nettoyer | nettoient
+Hier soir, j’ai ___ mon assiette. | hint=remplir (2e groupe) : -i. | rempli | remplir | remplissent
+Lundi, vous avez ___ à la maîtresse. | hint=obéir (2e groupe) : -i. | obéi | obéir | obéissent
+La semaine dernière, ma sœur a ___ une lettre. | hint=envoyer (1er groupe) : -é. | envoyé | envoyer | envoient
+-- seul
+Hier, les spectateurs ont ___ les artistes. | applaudi | applaudir | applaudissent
+Ce matin, j’ai ___ mes lacets. | noué | nouer | nouent
+Samedi, nous avons ___ un pique-nique. | organisé | organiser | organisent
+Tout à l’heure, tu as ___ avant de répondre. | réfléchi | réfléchir | réfléchissent
+Hier soir, mon père a ___ un bon repas. | cuisiné | cuisiner | cuisinent
+Lundi dernier, vous avez ___ votre exercice. | réussi | réussir | réussissent
+Ce midi, les élèves ont ___ leur repas. | terminé | terminer | terminent
+Pendant l’hiver, le chiot a beaucoup ___. | grossi | grossir | grossissent
+Hier, tu as ___ ta tante. | embrassé | embrasser | embrassent
+Ce matin, le car a ___ devant l’école. | ralenti | ralentir | ralentissent
+Samedi, j’ai ___ mon chien. | lavé | laver | lavent
+La semaine dernière, nous avons ___ les oiseaux. | nourri | nourrir | nourrissent
+Hier soir, ils ont ___ la télévision. | allumé | allumer | allument
+Ce matin, ma tante a ___ ses rosiers. | arrosé | arroser | arrosent
+Tout à l’heure, vous avez ___ de plaisir. | rougi | rougir | rougissent
+Lundi, j’ai ___ mon prénom au tableau. | recopié | recopier | recopient
+Cette semaine, les bananes ont ___ dans le panier. | mûri | mûrir | mûrissent
+Dimanche, tu as ___ ta chambre. | décoré | décorer | décorent
+Ce matin, le maître a ___ les bavards. | puni | punir | punissent
+Hier, nous avons ___ le bus. | raté | rater | ratent
+-- corrige
+Hier, tu as ___ ta veste. | oublié | oublier | oublient
+Ce matin, nous avons ___ la bonne réponse. | trouvé | trouver | trouvent
+Samedi, mes cousines ont ___ des bracelets. | fabriqué | fabriquer | fabriquent
+Lundi, j’ai ___ ma gourde. | vidé | vider | vident
+Hier soir, vous avez ___ très vite. | réagi | réagir | réagissent
+Pendant les vacances, ma peau a ___ au soleil. | bruni | brunir | brunissent
+
+== À la forme négative | ch | ask=Dans cette phrase, la négation encadre… | hint=La négation encadre l’auxiliaire.
+-- aide
+Hier, tu n’as pas rangé ta chambre. | hint=« n’ » est juste avant « as », « pas » juste après. | l’auxiliaire « as » | le participe passé « rangé »
+Ce matin, nous n’avons pas raté le bus. | hint=« n’ » est juste avant « avons », « pas » juste après. | l’auxiliaire « avons » | le participe passé « raté »
+Mon frère n’a jamais visité Paris. | hint=Ne… jamais encadre aussi l’auxiliaire : « n’a jamais ». | l’auxiliaire « a » | le participe passé « visité »
+Vous n’avez pas oublié vos cahiers. | hint=« n’ » est juste avant « avez », « pas » juste après. | l’auxiliaire « avez » | le participe passé « oublié »
+Depuis lundi, le chien n’a plus aboyé. | hint=Ne… plus encadre aussi l’auxiliaire : « n’a plus ». | l’auxiliaire « a » | le participe passé « aboyé »
+Hier soir, je n’ai pas réussi l’exercice. | hint=« n’ » est juste avant « ai », « pas » juste après. | l’auxiliaire « ai » | le participe passé « réussi »
+-- seul
+Samedi, les joueurs n’ont pas gagné le match. | l’auxiliaire « ont » | le participe passé « gagné »
+Ce matin, tu n’as pas mangé ton pain. | l’auxiliaire « as » | le participe passé « mangé »
+Hier, ma sœur n’a pas dansé à la fête. | l’auxiliaire « a » | le participe passé « dansé »
+Pendant la sortie, nous n’avons jamais crié. | l’auxiliaire « avons » | le participe passé « crié »
+Hier soir, vous n’avez pas regardé la télévision. | l’auxiliaire « avez » | le participe passé « regardé »
+Je n’ai pas compris la consigne. | l’auxiliaire « ai » | le participe passé « compris »
+Le facteur n’a pas apporté de colis. | l’auxiliaire « a » | le participe passé « apporté »
+Depuis ce matin, il n’a plus neigé. | l’auxiliaire « a » | le participe passé « neigé »
+Tu n’as jamais goûté les escargots. | l’auxiliaire « as » | le participe passé « goûté »
+Mes cousins n’ont pas aimé le film. | l’auxiliaire « ont » | le participe passé « aimé »
+Ce midi, nous n’avons pas terminé nos frites. | l’auxiliaire « avons » | le participe passé « terminé »
+Vous n’avez jamais vu la neige. | l’auxiliaire « avez » | le participe passé « vu »
+Hier, je n’ai pas trouvé mes clés. | l’auxiliaire « ai » | le participe passé « trouvé »
+Depuis l’an dernier, ma grand-mère n’a plus conduit. | l’auxiliaire « a » | le participe passé « conduit »
+Ce matin, les oiseaux n’ont pas mangé les graines. | l’auxiliaire « ont » | le participe passé « mangé »
+Tu n’as pas fermé la porte. | l’auxiliaire « as » | le participe passé « fermé »
+Samedi, nous n’avons pas pris le bus. | l’auxiliaire « avons » | le participe passé « pris »
+Le bébé n’a pas pleuré cette nuit. | l’auxiliaire « a » | le participe passé « pleuré »
+Hier, vous n’avez pas répondu au téléphone. | l’auxiliaire « avez » | le participe passé « répondu »
+Je n’ai jamais oublié mon cartable. | l’auxiliaire « ai » | le participe passé « oublié »
+-- corrige
+Ce matin, je n’ai pas déjeuné. | l’auxiliaire « ai » | le participe passé « déjeuné »
+Hier, tu n’as pas écouté la consigne. | l’auxiliaire « as » | le participe passé « écouté »
+Mon père n’a jamais perdu ses clés. | l’auxiliaire « a » | le participe passé « perdu »
+Samedi, nous n’avons pas dormi chez mamie. | l’auxiliaire « avons » | le participe passé « dormi »
+Vous n’avez plus appelé depuis lundi. | l’auxiliaire « avez » | le participe passé « appelé »
+Les filles n’ont pas voulu sortir. | l’auxiliaire « ont » | le participe passé « voulu »
+
+== é ou er ? | ch | ask=Complète avec le bon mot. | fill=t | hint=Après l’auxiliaire avoir : le participe passé. Je vérifie avec « vendu ».
+-- aide
+Hier, tu as ___ le bus. | hint=Après « as », je peux dire « tu as vendu » : -é. | raté | rater | ratez
+Ce matin, nous avons ___ nos chaussures. | hint=Je peux dire « nous avons vendu » : -é. | lacé | lacer | lacez
+Je vais ___ mes devoirs. | hint=Après « vais », je dis « je vais vendre » : -er. | terminer | terminé | terminez
+Samedi, mes parents ont ___ la voiture. | hint=Je peux dire « ils ont vendu » : -é. | garé | garer | garez
+Tu dois ___ ta chambre. | hint=Après « dois », je dis « tu dois vendre » : -er. | ranger | rangé | rangez
+Hier soir, ma sœur a ___ une histoire. | hint=Je peux dire « elle a vendu » : -é. | raconté | raconter | racontez
+-- seul
+Ce matin, j’ai ___ mon frère. | réveillé | réveiller | réveillez
+Il faut ___ les plantes. | hint=Je dis « il faut vendre » : -er. | arroser | arrosé | arrosez
+Hier, vous avez ___ la porte. | poussé | pousser | poussez
+Nous allons ___ au parc. | hint=Je dis « nous allons vendre » : -er. | jouer | joué | jouez
+Samedi, tu as ___ un cheval. | dessiné | dessiner | dessinez
+Lundi, les élèves ont ___ une affiche. | collé | coller | collez
+Je veux ___ mon goûter. | hint=Je dis « je veux vendre » : -er. | partager | partagé | partagez
+Hier soir, mon père a ___ la table. | débarrassé | débarrasser | débarrassez
+Ce matin, nous avons ___ le car de justesse. | rattrapé | rattraper | rattrapez
+Peux-tu ___ la fenêtre ? | hint=Je dis « peux-tu vendre » : -er. | fermer | fermé | fermez
+Tout à l’heure, vous avez ___ très fort. | crié | crier | criez
+Hier, ma tante a ___ un gâteau. | commandé | commander | commandez
+Mes amis vont ___ en train. | hint=Je dis « ils vont vendre » : -er. | voyager | voyagé | voyagez
+Samedi, nous avons ___ nos cousins. | invité | inviter | invitez
+Ce midi, tu as ___ ton verre. | renversé | renverser | renversez
+Je dois ___ mon cartable. | hint=Je dis « je dois vendre » : -er. | préparer | préparé | préparez
+Hier soir, les voisins ont ___ leur chien. | promené | promener | promenez
+Lundi, j’ai ___ ma tante. | appelé | appeler | appelez
+Il faut ___ les mains avant le repas. | hint=Je dis « il faut vendre » : -er. | laver | lavé | lavez
+La semaine dernière, mon frère a ___ son vélo. | réparé | réparer | réparez
+-- corrige
+Hier, tu as ___ ton parapluie. | oublié | oublier | oubliez
+Je vais ___ mon chat. | hint=Je dis « je vais vendre » : -er. | caresser | caressé | caressez
+Ce matin, le chat a ___ une souris. | attrapé | attraper | attrapez
+Samedi, vous avez ___ au restaurant. | dîné | dîner | dînez
+Tu dois ___ ta veste. | hint=Je dis « tu dois vendre » : -er. | boutonner | boutonné | boutonnez
+Hier soir, mes parents ont ___ un film. | loué | louer | louez
