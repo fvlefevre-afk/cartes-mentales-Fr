@@ -145,3 +145,33 @@ mon frère lave la voiture. | ask=Que manque-t-il à cette phrase ? | la majuscu
 Le vent souffle fort | ask=Que manque-t-il à cette phrase ? | le point | la majuscule | rien
 le cheval galope. | ask=Que manque-t-il à cette phrase ? | la majuscule | le point | rien
 La lune est ronde | ask=Que manque-t-il à cette phrase ? | le point | la majuscule | rien
+
+== Je remets en ordre | mo | hint=Le mot avec la majuscule d’abord, le mot avec le point à la fin.
+-- aide
+Papa lit un livre.
+Léa mange une pomme.
+Le bébé rit fort.
+Tom joue au ballon.
+La poule picore.
+Mamie fait un gâteau.
+-- seul
+Le lapin court vite.
+Nina boit du lait.
+Le soleil brille.
+Hugo ferme la porte.
+La vache mange.
+Mon frère dessine.
+Le chien aboie.
+Zoé lave ses mains.
+Le train arrive.
+Papi coupe le pain.
+La lune brille.
+Sami range sa chambre.
+Le canard nage.
+Inès chante une chanson.
+Le vent souffle.
+Maman ouvre la fenêtre.
+La fille saute.
+Le loup a faim.
+Noé regarde la mer.
+Le coq chante.

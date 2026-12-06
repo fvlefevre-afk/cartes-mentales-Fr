@@ -19,6 +19,8 @@ Sortes :
   ordre  ___ phrase | tu / nous / vous | bonne | autre | autre → ordre donné à tu, nous ou vous
   nn  phrase avec ___ | n’ / ne                              → « Quel mot faut-il écrire ? »
   x   phrase avec <mots à cliquer> | clé=valeur… (ask, hint, n) → clic sur les mots marqués
+  mo  Le chat dort. | clé=valeur… (hint)                     → étiquettes (une par mot) à remettre dans l'ordre (05/12/2026, CP : toucher ou glisser) ;
+                                                               « Avec aide » : le premier mot est déjà posé ; jamais dans « Je corrige »
 L'en-tête d'écran peut donner des valeurs par défaut : == Titre | sorte | ask=… | hint=… | fill=…
 Une ligne peut changer de sorte avec un préfixe : « ch: », « x: », « ty: », « enc: »…
 « Je corrige » : seulement des exercices à choix dont tous les choix sont bien écrits (pas de signe, de tiret, de n’ / ne à compléter), jamais « x ».
@@ -42,6 +44,7 @@ DEF = {
     'ordre': {'fill': 'v'},
     'x': {},
     'ch': {},
+    'mo': {},
 }
 ORDRE = {'tu': 'Avec « tu », le verbe est écrit sans sujet : Prends, Écoute…', 'nous': 'Avec « nous » : la terminaison -ons.', 'vous': 'Avec « vous » : la terminaison -ez.'}
 VOY = 'aeiouyàâéèêëîïôûùœ'
@@ -70,10 +73,20 @@ def tache_choix(rep, opt):
     return t
 
 def exo(sorte, ligne, tete=None):
-    m = re.match(r'^(ch|x|ty|forme|enc|ordre|nn|sv|v|s|cq|pr|json):\s*(.*)$', ligne)
+    m = re.match(r'^(ch|x|ty|forme|enc|ordre|nn|sv|v|s|cq|pr|json|mo):\s*(.*)$', ligne)
     if m: sorte, ligne = m.group(1), m.group(2)
     tete = tete if (tete and tete.get('_sorte') == sorte) else {}
     if sorte == 'json': return json.loads(ligne)
+    if sorte == 'mo':
+        p, opt, rep = champs(ligne)
+        if rep: raise ValueError('mo : une phrase seule (et hint=…)')
+        if not re.match(r'^[A-ZÀÂÇÉÈÊÎÔ]', p) or not re.search(r'[.!?]$', p): raise ValueError('mo : une phrase avec majuscule et point')
+        if not 2 <= len(p.split()) <= 7: raise ValueError('mo : 2 à 7 mots')
+        if re.search(r'[\[\](){}<>^~%#|*§_]', p): raise ValueError('mo : pas de marque dans la phrase')
+        t = {'ordre': p}
+        h = opt.get('hint') or tete.get('hint')
+        if h: t['hint'] = h
+        return {'p': '', 'tasks': [t]}
     if sorte in ('sv', 'v', 's'):
         t = {'sv': [{'click': 's'}, {'click': 'v'}], 'v': [{'click': 'v'}], 's': [{'click': 's'}]}[sorte]
         if ('s' in sorte and not re.search(r'\[[^\]]+\]', ligne)) or ('v' in sorte and not re.search(r'\([^)]+\)', ligne)):
@@ -175,7 +188,7 @@ def main():
                 for part, L in E.items():
                     for x in L:
                         # une phrase : ses mots ; sans phrase (mots isolés) : les réponses proposées
-                        c = md & mots(x.get('p', '') or ' '.join(' '.join(k.get('choose', [])) for k in x['tasks']))
+                        c = md & mots(x.get('p', '') or ' '.join(' '.join(k.get('choose', [])) + ' ' + k.get('ordre', '') for k in x['tasks']))
                         if c: print(f'⚠ {id_} « {titre} » {part} : mot de la démonstration repris ({", ".join(sorted(c))}) : {x.get("p")}'); alertes += 1
             n = sum(len(L) for L in E.values())
             print(f'{id_} « {titre} » : {len(E["aide"])} + {len(E["seul"])} + {len(E["corrige"])} = {n}')

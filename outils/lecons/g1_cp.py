@@ -55,6 +55,10 @@ ecrans = [
    Q('', ['Le chat dort.', 'dort chat le'], 'Une phrase a une majuscule, un point et du sens.', 'Laquelle est une phrase ?'),
    [Q('', ['Tom saute.', 'saute le'], 'Une phrase a une majuscule, un point et du sens.', 'Laquelle est une phrase ?'),
     Q('', ['Léa chante.', 'la chante'], 'Une phrase a une majuscule, un point et du sens.', 'Laquelle est une phrase ?')]),
+ E('sens', 'liste', 'Je remets en ordre', 'girl', 'Je remets les mots dans l’ordre : la phrase veut dire quelque chose.',
+   ['chat · dort · Le', ('Le chat dort.', 'Je commence par la majuscule et je finis par le point.')],
+   {'p': '', 'tasks': [{'ordre': 'Papa lit un livre.', 'hint': 'Le mot avec la majuscule d’abord, le mot avec le point à la fin.'}]},
+   [{'p': '', 'tasks': [{'ordre': 'Léa mange une pomme.'}]}, {'p': '', 'tasks': [{'ordre': 'Tom joue au ballon.'}]}]),   # 05/12/2026 : étiquettes à toucher ou à glisser
 ]
 for _e in ecrans:
     _e['cumul'] = True
