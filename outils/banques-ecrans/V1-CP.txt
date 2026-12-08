@@ -145,3 +145,40 @@
 — | ask=Quel est l’intrus ? un stylo, le rose, le bleu, le blanc | un stylo | le rose | le bleu
 — | ask=Quel mot range : une pie, un pigeon, un merle ? | les oiseaux | les vêtements | les moyens de transport
 — | ask=Quel mot range : un bateau, un vélo, une moto ? | les moyens de transport | les fournitures scolaires | les jouets
+
+== J’écoute et je touche l’image | im | ask=Écoute le mot. Touche la bonne image. | hint=J’écoute le mot jusqu’au bout.
+-- aide
+chat | chien | canard
+chien | chat | abeille
+cheval | chèvre | canard
+chèvre | cheval | abeille
+canard | chat | chien
+abeille | cheval | chèvre
+-- seul
+chat | chien | cheval | chèvre
+chat | cheval | canard | abeille
+chat | chèvre | chien | canard
+chien | chat | cheval | chèvre
+chien | chèvre | canard | abeille
+chien | cheval | chat | abeille
+cheval | chèvre | chat | chien
+cheval | chat | canard | abeille
+cheval | chien | chèvre | canard
+chèvre | cheval | chien | chat
+chèvre | chat | abeille | canard
+chèvre | chien | cheval | abeille
+canard | chat | cheval | chèvre
+canard | abeille | chien | chat
+canard | cheval | chien | abeille
+abeille | chat | chien | canard
+abeille | cheval | chèvre | chat
+abeille | canard | chien | cheval
+chat | canard | chien | chèvre
+chien | canard | abeille | cheval
+-- corrige
+chat | cheval | chien | abeille
+chien | chèvre | chat | canard
+cheval | chien | chat | chèvre
+chèvre | canard | cheval | chat
+canard | chien | chèvre | abeille
+abeille | chien | cheval | canard

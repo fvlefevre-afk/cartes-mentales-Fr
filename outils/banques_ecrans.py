@@ -21,6 +21,8 @@ Sortes :
   x   phrase avec <mots à cliquer> | clé=valeur… (ask, hint, n) → clic sur les mots marqués
   mo  Le chat dort. | clé=valeur… (hint)                     → étiquettes (une par mot) à remettre dans l'ordre (05/12/2026, CP : toucher ou glisser) ;
                                                                « Avec aide » : le premier mot est déjà posé ; jamais dans « Je corrige »
+  im  chat | chien | cheval | chèvre                         → « Écoute le mot. Touche la bonne image. » (08/12/2026, CP) : le mot est dit (🔊), jamais écrit ;
+                                                               la bonne réponse en premier ; 2 à 4 mots, chacun avec une image dans IMG['MOTS-CP'] (outils/images_mots_cp.py)
 L'en-tête d'écran peut donner des valeurs par défaut : == Titre | sorte | ask=… | hint=… | fill=…
 Une ligne peut changer de sorte avec un préfixe : « ch: », « x: », « ty: », « enc: »…
 « Je corrige » : seulement des exercices à choix dont tous les choix sont bien écrits (pas de signe, de tiret, de n’ / ne à compléter), jamais « x ».
@@ -45,7 +47,14 @@ DEF = {
     'x': {},
     'ch': {},
     'mo': {},
+    'im': {},
 }
+def mots_images():
+    """mots qui ont une image (clé MOTS-CP de l'objet IMG d'index.html)"""
+    for l in INDEX.read_text(encoding='utf-8').split('\n'):
+        if l.startswith('const IMG='): return set(json.loads(l[len('const IMG='):].rstrip().rstrip(';')).get('MOTS-CP', {}))
+    return set()
+MOTS_IMG = None
 ORDRE = {'tu': 'Avec « tu », le verbe est écrit sans sujet : Prends, Écoute…', 'nous': 'Avec « nous » : la terminaison -ons.', 'vous': 'Avec « vous » : la terminaison -ez.'}
 VOY = 'aeiouyàâéèêëîïôûùœ'
 
@@ -73,7 +82,7 @@ def tache_choix(rep, opt):
     return t
 
 def exo(sorte, ligne, tete=None):
-    m = re.match(r'^(ch|x|ty|forme|enc|ordre|nn|sv|v|s|cq|pr|json|mo):\s*(.*)$', ligne)
+    m = re.match(r'^(ch|x|ty|forme|enc|ordre|nn|sv|v|s|cq|pr|json|mo|im):\s*(.*)$', ligne)
     if m: sorte, ligne = m.group(1), m.group(2)
     tete = tete if (tete and tete.get('_sorte') == sorte) else {}
     if sorte == 'json': return json.loads(ligne)
@@ -86,6 +95,20 @@ def exo(sorte, ligne, tete=None):
         t = {'ordre': p}
         h = opt.get('hint') or tete.get('hint')
         if h: t['hint'] = h
+        return {'p': '', 'tasks': [t]}
+    if sorte == 'im':
+        global MOTS_IMG
+        if MOTS_IMG is None: MOTS_IMG = mots_images()
+        p, opt, rep = champs(ligne)
+        rep = [p] + rep
+        if not 2 <= len(rep) <= 4: raise ValueError('im : 2 à 4 mots, le bon en premier')
+        if len(set(rep)) != len(rep): raise ValueError('im : mot en double')
+        sans = [m for m in rep if m not in MOTS_IMG]
+        if sans: raise ValueError('im : pas d’image pour ' + ', '.join(sans) + ' (outils/images_mots_cp.py)')
+        t = {'choose': rep, 'ok': 0, 'img': 1}
+        for k in ('ask', 'hint'):
+            v = opt.get(k) or tete.get(k)
+            if v: t[k] = v
         return {'p': '', 'tasks': [t]}
     if sorte in ('sv', 'v', 's'):
         t = {'sv': [{'click': 's'}, {'click': 'v'}], 'v': [{'click': 'v'}], 's': [{'click': 's'}]}[sorte]

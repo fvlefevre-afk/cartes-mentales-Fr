@@ -78,6 +78,19 @@ carte('V14-CE1', 'Verte', 'Les niveaux de langue', 'familier, courant, soutenu',
 COUL = {'vert': '#23845a', 'rouge': '#c62828', 'bleu': '#1f5fc4', 'orange': '#e67e22', 'violet': '#7b3fa0'}
 GUIDE = {'a': 'girl', 'b': 'boy', 'c': 'girl'}
 PICTO = {'a': 'loupe', 'b': 'etiquette', 'c': 'liste'}
+# « Écoute le mot, touche la bonne image » (08/12/2026, idée 397 du tableau de bord) : le mot est dit, jamais écrit ; images IMG['MOTS-CP']
+# (outils/images_mots_cp.py) ; mauvais choix proches par le son (chat, chien, cheval, chèvre). Réserve : outils/banques-ecrans/<id>.txt, sorte im.
+IMAGE_ASK = 'Écoute le mot. Touche la bonne image.'
+def QI(*mots, hint='J’écoute le mot jusqu’au bout.'):
+    return {'p': '', 'tasks': [{'choose': list(mots), 'ok': 0, 'img': 1, 'ask': IMAGE_ASK, 'hint': hint}]}
+IMAGES_ECOUTE = {
+  'V1-CP': ('c', 'J’écoute et je touche l’image', [QI('chat', 'chien', 'cheval', 'chèvre'), QI('chèvre', 'cheval', 'chien', 'chat'), QI('cheval', 'chèvre', 'chat', 'canard'),
+            QI('chien', 'chat', 'chèvre', 'abeille'), QI('canard', 'chat', 'cheval', 'abeille'), QI('abeille', 'canard', 'chèvre', 'chien')]),
+}
+def ecran_images(k, titre, qs):
+    return E(k, 'loupe', titre, 'boy', 'J’écoute le mot jusqu’au bout.',
+             [('J’écoute le mot.', 'Je touche 🔊 pour l’entendre encore.'), ('Je regarde toutes les images.', 'Des mots se ressemblent : j’écoute bien le début et la fin.')], qs[0], qs[1:], cumul=True)
+
 def faire(c):
     lid = c['lid']; code, niv = lid.split('-'); n = int(code[1:])
     interne = 'V%d' % (100 + n); banque = (VCP.V_CP if niv == 'CP' else VCE.V_CE1)[interne]
@@ -101,6 +114,7 @@ def faire(c):
     for k, titre, qs in plans:
         ex, t = exemples[k]
         ecrans.append(E(k, PICTO[k] if titre != 'Je m’entraîne encore' else 'coche', titre, GUIDE[k], c['indice'], [(net(ex), net(t.capitalize() + '.'))], qs[0], qs[1:], cumul=True))
+    if lid in IMAGES_ECOUTE: ecrans.append(ecran_images(*IMAGES_ECOUTE[lid]))
     sections = [{'id': k, 'nom': t, 'couleur': COUL[col]} for k, t, col, *_ in c['cadres']]
     save(lid, {'id': lid, 'f': 'V', 'lesson': True, 'niveau': niv, 'code': code, 'ceinture': c['belt'], 'titre': c['titre'], 'sous': c['sous']}, sections, ecrans, zones)
 
