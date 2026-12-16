@@ -1,0 +1,147 @@
+== Je trouve le pronom | x | ask=Clique sur le pronom sujet. | hint=je, tu, il, elle, nous, vous, ils, elles : qui fait l’action ?
+-- aide
+<Ils> regardent la mer. | hint=Qui regarde ? Ils.
+<Tu> as faim. | hint=Qui a faim ? Tu.
+Le matin, <elle> court. | hint=Le pronom n’est pas toujours au début. Qui court ? Elle.
+<Nous> partons demain. | hint=Qui part ? Nous.
+À midi, <vous> mangez ici. | hint=Qui mange ? Vous.
+Ce soir, <je> lis. | hint=Qui lit ? Je.
+-- seul
+<Il> joue au ballon.
+<Elles> dessinent un bateau.
+<Je> range ma chambre.
+Demain, <nous> irons au parc.
+<Vous> lavez la voiture.
+En été, <ils> nagent.
+<Elle> porte un panier.
+<Tu> cherches ta gomme.
+Dans le jardin, <vous> sautez.
+<Il> fait un dessin.
+Aujourd’hui, <elles> dansent.
+<Nous> écoutons la maîtresse.
+Chaque soir, <il> arrose les fleurs.
+Puis, <je> ferme la porte.
+<Ils> montent dans le train.
+Le mercredi, <tu> joues du piano.
+<Elles> cueillent des cerises.
+Après la pluie, <nous> sortons.
+<Je> prépare mon sac.
+Parfois, <elle> rêve en classe.
+-- corrige
+ch: Vous riez beaucoup. | ask=Quel mot est le pronom sujet ? | Vous | riez | beaucoup
+ch: Il saute haut. | ask=Quel mot est le pronom sujet ? | Il | saute | haut
+ch: Hier, elles jouaient dehors. | ask=Quel mot est le pronom sujet ? | elles | Hier | jouaient
+ch: Le soir, nous lisons. | ask=Quel mot est le pronom sujet ? | nous | Le | lisons
+ch: Tu ouvres la fenêtre. | ask=Quel mot est le pronom sujet ? | Tu | ouvres | la
+ch: Maintenant, ils dorment. | ask=Quel mot est le pronom sujet ? | ils | Maintenant | dorment
+
+== Il remplace le sujet | ch | ask=Quel pronom remplace le sujet ? | hint=Un seul ou plusieurs ? Masculin ou féminin ? | fill=hl
+-- aide
+Le garçon joue. → ___ joue. | hint=le garçon : un seul, masculin. | Il | Elle | Ils
+La poule picore. → ___ picore. | hint=la poule : une seule, féminin. | Elle | Il | Elles
+Les oiseaux volent. → ___ volent. | hint=les oiseaux : plusieurs, masculin. | Ils | Il | Elles
+Les filles dansent. → ___ dansent. | hint=les filles : plusieurs, féminin. | Elles | Elle | Ils
+Le soleil brille. → ___ brille. | hint=le soleil : masculin. Un pronom remplace aussi une chose. | Il | Elle | Ils
+Papa et Maman arrivent. → ___ arrivent. | hint=Plusieurs, et il y a un masculin : ils. | Ils | Elles | Il
+-- seul
+Ma tante jardine. → ___ jardine. | Elle | Il | Elles
+Les camions roulent. → ___ roulent. | Ils | Elles | Il
+Le facteur sonne. → ___ sonne. | Il | Elle | Ils
+Les fleurs poussent. → ___ poussent. | Elles | Ils | Elle
+La lune monte dans le ciel. → ___ monte dans le ciel. | Elle | Il | Elles
+Mes cousins jouent au foot. → ___ jouent au foot. | Ils | Il | Elles
+Le lapin mange une carotte. → ___ mange une carotte. | Il | Elle | Ils
+Les voitures freinent. → ___ freinent. | Elles | Ils | Elle
+Une tortue traverse le chemin. → ___ traverse le chemin. | Elle | Il | Elles
+Ton oncle lit le journal. → ___ lit le journal. | Il | Ils | Elle
+Mes cousines chantent. → ___ chantent. | Elles | Elle | Ils
+Les chiens aboient. → ___ aboient. | Ils | Elles | Il
+La neige tombe. → ___ tombe. | Elle | Il | Elles
+Le bateau avance. → ___ avance. | Il | Elle | Ils
+Les pommes tombent de l’arbre. → ___ tombent de l’arbre. | Elles | Ils | Elle
+Hugo et Adam courent. → ___ courent. | Ils | Il | Elles
+Emma saute à la corde. → ___ saute à la corde. | Elle | Elles | Il
+Les ballons s’envolent. → ___ s’envolent. | Ils | Elles | Il
+Zoé et Lina nagent. → ___ nagent. | Elles | Elle | Ils
+Mon père cuisine. → ___ cuisine. | Il | Ils | Elle
+-- corrige
+Les vaches broutent. → Elles broutent. | ask=Pourquoi « elles » ? | fill= | hint=les vaches : on dit une vache. | féminin, plusieurs | masculin, plusieurs | féminin, une seule
+Le clown tombe. → Il tombe. | ask=Pourquoi « il » ? | fill= | hint=On dit un clown. | masculin, un seul | féminin, une seule | masculin, plusieurs
+Les élèves et le maître rient. → Ils rient. | ask=Pourquoi « ils » ? | fill= | hint=Il y a un masculin dans le groupe. | masculin, plusieurs | féminin, plusieurs | masculin, un seul
+La sorcière ricane. → Elle ricane. | ask=Pourquoi « elle » ? | fill= | hint=On dit une sorcière. | féminin, une seule | masculin, un seul | féminin, plusieurs
+Les trains partent. → Ils partent. | ask=Pourquoi « ils » ? | fill= | hint=On dit un train. | masculin, plusieurs | féminin, plusieurs | masculin, un seul
+Les étoiles brillent. → Elles brillent. | ask=Pourquoi « elles » ? | fill= | hint=On dit une étoile. | féminin, plusieurs | masculin, plusieurs | féminin, une seule
+
+== Le pronom et le verbe | ch | ask=Quel pronom va avec le verbe ? | hint=Je regarde la fin du verbe : -ons, nous ; -ez, vous ; -es, tu ; -ent, ils ou elles. | fill=hl
+-- aide
+___ regardons un film. | hint=regardons finit par -ons. | Nous | Vous | Ils
+___ chantez bien. | hint=chantez finit par -ez. | Vous | Nous | Elles
+___ joues dans la cour. | hint=joues finit par -es. | Tu | Je | Il
+___ dansent en rond. | hint=dansent finit par -ent. | Elles | Elle | Vous
+___ porte un sac lourd. | hint=porte finit par -e : un seul. | Il | Ils | Tu
+___ ferme la porte. | hint=ferme finit par -e : avec je aussi. | Je | Tu | Nous
+-- seul
+___ sautons dans l’eau. | Nous | Vous | Elles
+___ cherche son cartable. | Elle | Elles | Tu
+___ lavent les verres. | Ils | Il | Nous
+___ dessinez un château. | Vous | Nous | Tu
+___ trouves une pièce. | Tu | Il | Vous
+___ donne du pain aux canards. | Je | Nous | Tu
+___ marchent dans la forêt. | Ils | Elle | Vous
+___ fermons les volets. | Nous | Ils | Je
+___ préparez le repas. | Vous | Elles | Nous
+___ coupes la tarte. | Tu | Je | Vous
+___ montent sur le toit. | Elles | Elle | Nous
+___ range ses livres. | Il | Tu | Ils
+___ tombons souvent. | Nous | Vous | Il
+___ rangez la salle. | Vous | Tu | Ils
+___ gagnes la course. | Tu | Elle | Nous
+___ plante des tulipes. | Je | Tu | Vous
+___ collent des images. | Ils | Il | Vous
+___ goûtons le gâteau. | Nous | Elles | Tu
+___ poussez la brouette. | Vous | Nous | Elle
+___ tourne la page. | Elle | Elles | Vous
+-- corrige
+Nous jouons dehors. | ask=Quelle fin de verbe va avec « nous » ? | fill= | hint=Je dis : nous jouons. | -ons | -ez | -ent
+Vous dansez bien. | ask=Quelle fin de verbe va avec « vous » ? | fill= | hint=Je dis : vous dansez. | -ez | -ons | -es
+Tu chantes fort. | ask=Quelle fin de verbe va avec « tu » ? | fill= | hint=Avec tu, il y a un s. | -es | -e | -ent
+Ils marchent vite. | ask=Quelle fin de verbe va avec « ils » ? | fill= | hint=Plusieurs : on ne l’entend pas. | -ent | -e | -ons
+Elle cherche ses clés. | ask=Quelle fin de verbe va avec « elle » ? | fill= | hint=Une seule. | -e | -es | -ent
+Elles lavent la table. | ask=Quelle fin de verbe va avec « elles » ? | fill= | hint=Plusieurs : on ne l’entend pas. | -ent | -e | -ez
+
+== Qui est-ce ? | ch | hint=Je relis la première phrase, puis je cherche un seul ou plusieurs, masculin ou féminin.
+-- aide
+Léa caresse le chien. Elle rit. | ask=« Elle », c’est… | hint=Elle : féminin, une seule. | Léa | le chien
+Le bébé regarde sa mère. Il pleure. | ask=« Il », c’est… | hint=Il : masculin, un seul. | le bébé | sa mère
+Les enfants jouent avec Mamie. Ils courent partout. | ask=« Ils », c’est… | hint=Ils : plusieurs. | les enfants | Mamie
+Le vent secoue les feuilles. Elles tombent. | ask=« Elles », c’est… | hint=Elles : féminin, plusieurs. | les feuilles | le vent
+Papa porte la valise. Elle est lourde. | ask=« Elle », c’est… | hint=Elle peut remplacer une chose. | la valise | Papa
+Nina ouvre le cadeau. Il est gros. | ask=« Il », c’est… | hint=Il peut remplacer une chose. | le cadeau | Nina
+-- seul
+La fermière nourrit les canards. Ils ont faim. | ask=« Ils », c’est… | les canards | la fermière
+Tom cueille une rose. Elle sent bon. | ask=« Elle », c’est… | une rose | Tom
+Le pompier sauve la dame. Il est courageux. | ask=« Il », c’est… | le pompier | la dame
+Les poules suivent le coq. Elles picorent. | ask=« Elles », c’est… | les poules | le coq
+Jade a un cheval. Il galope. | ask=« Il », c’est… | un cheval | Jade
+Le dentiste soigne Lina. Elle a mal. | ask=« Elle », c’est… | Lina | le dentiste
+Mon frère a deux souris. Elles sont grises. | ask=« Elles », c’est… | deux souris | mon frère
+Les joueurs saluent l’équipe. Ils ont gagné. | ask=« Ils », c’est… | les joueurs | l’équipe
+Maman répare le vélo. Il est cassé. | ask=« Il », c’est… | le vélo | Maman
+Le renard voit une poule. Elle s’enfuit. | ask=« Elle », c’est… | une poule | le renard
+Adam range ses billes. Elles roulent. | ask=« Elles », c’est… | ses billes | Adam
+La reine a trois fils. Ils sont grands. | ask=« Ils », c’est… | trois fils | la reine
+Hugo lit une histoire. Elle est drôle. | ask=« Elle », c’est… | une histoire | Hugo
+La neige couvre le jardin. Il est tout blanc. | ask=« Il », c’est… | le jardin | la neige
+Le boulanger prépare les tartes. Elles sont chaudes. | ask=« Elles », c’est… | les tartes | le boulanger
+Ma sœur appelle les voisins. Ils répondent. | ask=« Ils », c’est… | les voisins | ma sœur
+Le lion regarde la gazelle. Elle saute loin. | ask=« Elle », c’est… | la gazelle | le lion
+Emma perd son gant. Il est rouge. | ask=« Il », c’est… | son gant | Emma
+Les loups entourent la cabane. Ils hurlent. | ask=« Ils », c’est… | les loups | la cabane
+Le clown attrape les balles. Elles sont jaunes. | ask=« Elles », c’est… | les balles | le clown
+-- corrige
+La voisine part. Elle ferme sa porte. | ask=Pourquoi écrit-on « Elle » ? | hint=Je relis en disant deux fois « la voisine ». | pour ne pas répéter « la voisine » | parce qu’il y a plusieurs voisines | pour parler de la porte
+Le train entre en gare. Il freine. | ask=Pourquoi écrit-on « Il » ? | hint=Qui freine ? | pour ne pas répéter « le train » | parce qu’il y a plusieurs trains | pour parler de la gare
+Les abeilles volent. Elles cherchent des fleurs. | ask=Pourquoi écrit-on « Elles » ? | hint=Qui cherche des fleurs ? | pour ne pas répéter « les abeilles » | parce qu’il y a une seule abeille | pour parler des fleurs
+Mes amis arrivent. Ils sonnent à la porte. | ask=Pourquoi écrit-on « Ils » ? | hint=Qui sonne ? | pour ne pas répéter « mes amis » | parce qu’il y a un seul ami | pour parler de la porte
+Zoé a froid. Elle met un pull. | ask=Pourquoi écrit-on « Elle » ? | hint=Qui met un pull ? | pour ne pas répéter « Zoé » | parce qu’il y a plusieurs filles | pour parler du pull
+Le chaton miaule. Il a soif. | ask=Pourquoi écrit-on « Il » ? | hint=Qui a soif ? | pour ne pas répéter « le chaton » | parce qu’il y a plusieurs chatons | pour dire que c’est la nuit

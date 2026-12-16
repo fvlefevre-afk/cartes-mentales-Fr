@@ -1,0 +1,147 @@
+== Le thème du mot | ch | hint=De quoi parlent tous ces mots ?
+-- aide
+— | ask=ruche, tanière, terrier : quel est le thème ? | hint=Qui habite là ? Des animaux. | les maisons des animaux | les métiers | les saisons
+— | ask=valise, billet, départ : quel est le thème ? | hint=On en a besoin pour partir. | le voyage | le repas | le corps
+— | ask=colère, joie, honte : quel est le thème ? | hint=C’est ce que je ressens. | les émotions | les métiers | les vêtements
+— | ask=maçon, dentiste, facteur : quel est le thème ? | hint=Ils travaillent. | les métiers | les animaux | les émotions
+— | ask=Quel mot va avec métal, verre, tissu ? | hint=Ce sont des matières. | le bois | le départ | la peur
+— | ask=Quel mot va avec crier, murmurer, répondre ? | hint=Ce sont des façons de parler. | chuchoter | courir | manger
+-- seul
+— | ask=poulain, veau, chaton : quel est le thème ? | les petits des animaux | les maisons des animaux | les métiers
+— | ask=coude, épaule, cheville : quel est le thème ? | le corps | les vêtements | les matières
+— | ask=château, chevalier, reine : quel est le thème ? | l’histoire d’autrefois | l’école | la forêt
+— | ask=orage, brouillard, averse : quel est le thème ? | le temps qu’il fait | les émotions | les véhicules
+— | ask=tramway, fusée, taxi : quel est le thème ? | les véhicules | les métiers | les matières
+— | ask=sapin, champignon, écureuil : quel est le thème ? | la forêt | la ville | le corps
+— | ask=fièvre, médecin, médicament : quel est le thème ? | la santé | les vacances | les saisons
+— | ask=beurre, yaourt, jambon : quel est le thème ? | les aliments | les matières | les animaux
+— | ask=musée, gare, pharmacie : quel est le thème ? | les lieux de la ville | la forêt | les aliments
+— | ask=reculer, avancer, traverser : quel est le thème ? | les déplacements | les façons de parler | les émotions
+— | ask=Quel mot va avec niche, nid, étable ? | écurie | poulain | pharmacie
+— | ask=Quel mot va avec boulanger, pompier, coiffeur ? | vétérinaire | fièvre | tristesse
+— | ask=Quel mot va avec peur, surprise, fierté ? | tristesse | valise | épaule
+— | ask=Quel mot va avec genou, poignet, menton ? | cheville | manteau | échelle
+— | ask=Quel mot va avec avion, camion, bateau ? | train | route | pilote
+— | ask=Quel mot va avec neige, vent, pluie ? | grêle | parapluie | sapin
+— | ask=Quel mot va avec tronc, branche, racine ? | feuille | rivière | jardinier
+— | ask=Quel mot va avec écharpe, bonnet, gant ? | manteau | hiver | armoire
+— | ask=Quel mot va avec automne, hiver, printemps ? | été | juillet | soleil
+— | ask=Quel mot va avec grimper, sauter, ramper ? | courir | chuchoter | écouter
+-- corrige
+— | ask=« pilote » : dans quel thème ? | hint=Il conduit un avion. C’est son travail. | les métiers | les véhicules | les saisons
+— | ask=« ruche » : dans quel thème ? | hint=Les abeilles vivent dedans. | les maisons des animaux | les petits des animaux | les aliments
+— | ask=« agneau » : dans quel thème ? | hint=C’est le bébé de la brebis. | les petits des animaux | les maisons des animaux | les vêtements
+— | ask=« laine » : dans quel thème ? | hint=On fabrique des pulls avec. | les matières | les vêtements | les émotions
+— | ask=« inquiétude » : dans quel thème ? | hint=C’est ce que je ressens. | les émotions | les métiers | le corps
+— | ask=« expliquer » : dans quel thème ? | hint=Je le fais avec des mots. | les façons de parler | les déplacements | les saisons
+
+== Le mot juste | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase avec le mot choisi. | fill=hl
+-- aide
+L’ours se repose dans sa ___. | hint=Les abeilles ont une ruche, le lapin a un terrier. | tanière | ruche | niche
+Le cheval dort à l’___. | hint=L’étable, c’est pour les vaches. | écurie | étable | école
+Nous montrons notre ___ au contrôleur. | hint=Un papier pour avoir le droit de voyager. | billet | départ | valise
+Mon pull est en ___. | hint=Avec quoi fait-on un vêtement ? | laine | verre | métal
+Le ___ soigne mes dents. | hint=Le vétérinaire soigne les animaux. | dentiste | vétérinaire | maçon
+J’ai peur de réveiller le bébé, alors je ___. | hint=Je parle tout bas. | chuchote | crie | appelle
+-- seul
+Les abeilles rentrent à la ___. | ruche | niche | tanière
+Le lapin creuse un ___. | terrier | nid | poulailler
+Les ___ commencent en juillet. | vacances | valises | gares
+Je range mes habits dans ma ___ avant de partir. | valise | gare | route
+La fenêtre est en ___. | verre | tissu | laine
+Le clou est en ___. | métal | verre | papier
+Le ___ construit un mur. | maçon | facteur | coiffeur
+Le ___ apporte les lettres. | facteur | boucher | pompier
+À la ___, on achète des médicaments. | pharmacie | boulangerie | piscine
+Au ___, on voit des tableaux anciens. | musée | marché | stade
+Le ___ suit la vache dans le pré. | veau | poulain | chaton
+Le ___ court à côté de la jument. | poulain | veau | poussin
+Je plie le bras : je plie le ___. | coude | genou | cou
+Il a gagné la course : il ressent de la ___. | fierté | honte | tristesse
+Le ___ est si épais qu’on ne voit plus la route. | brouillard | soleil | vent
+Tu montes à l’___ pour cueillir les pommes. | échelle | écharpe | étoile
+L’écureuil cache ses noisettes dans le ___ de l’arbre. | tronc | nuage | trottoir
+Ma sœur a de la ___ : elle est toute chaude. | fièvre | neige | chance
+Le chevalier vit dans un ___. | château | camping | garage
+En ___, les feuilles tombent des arbres. | automne | été | vacances
+-- corrige
+— | ask=Quelle phrase utilise bien le mot « niche » ? | fill= | hint=La niche est la maison du chien. | Le chien dort dans sa niche. | Le poisson nage dans sa niche. | Je mange une niche.
+— | ask=Quelle phrase utilise bien le mot « reculer » ? | fill= | hint=Reculer : aller en arrière. | La voiture recule pour sortir du garage. | Je recule ma soupe avec une cuillère. | Le gâteau recule dans le four.
+— | ask=Quelle phrase utilise bien le mot « généreux » ? | fill= | hint=Quelqu’un de généreux partage. | Zoé est généreuse : elle partage son goûter. | Zoé est généreuse : elle garde tout. | Zoé est généreuse : elle a froid.
+— | ask=Quelle phrase utilise bien le mot « averse » ? | fill= | hint=Une averse est une pluie courte. | Une averse a mouillé la cour. | Une averse a réparé le toit. | J’ai rangé une averse dans mon sac.
+— | ask=Quelle phrase utilise bien le mot « autrefois » ? | fill= | hint=Autrefois : il y a longtemps. | Autrefois, on s’éclairait à la bougie. | Autrefois, nous irons à la mer. | Je mets mes chaussures autrefois.
+— | ask=Quelle phrase utilise bien le mot « courageux » ? | fill= | hint=Courageux : qui n’a pas peur d’agir. | Le pompier courageux entre dans la fumée. | Le caillou courageux est gris. | Je bois un verre courageux.
+
+== Les expressions | ch | hint=Je pense à ce qui se passe, puis je choisis l’expression.
+-- aide
+Il pleut très fort. | ask=Quelle expression va avec cette phrase ? | hint=La pluie ressemble à des ficelles. | Il pleut des cordes. | Il fait la tête. | Il prend la parole.
+Léa a très faim. | ask=Quelle expression va avec cette phrase ? | hint=Je pense à un animal qui dévore. | Elle a une faim de loup. | Elle est dans la lune. | Elle prend froid.
+Adam ne trouve pas la réponse et il abandonne. | ask=Quelle expression va avec cette phrase ? | hint=On le dit pour une devinette. | Il donne sa langue au chat. | Il fait la queue. | Il met la table.
+Je pose les assiettes et les verres. | ask=Que suis-je en train de faire ? | hint=C’est avant le repas. | Je mets la table. | Je fais la tête. | Je prends froid.
+Tom ne suit pas la leçon, il pense à autre chose. | ask=Quelle expression va avec cette phrase ? | hint=Il est très loin, dans sa tête. | Il est dans la lune. | Il pleut des cordes. | Il a une faim de loup.
+Nina lève le doigt, puis elle parle. | ask=Que fait Nina ? | hint=C’est à son tour de parler. | Elle prend la parole. | Elle prend froid. | Elle met la table.
+-- seul
+Hugo est fâché, il ne parle plus à personne. | ask=Quelle expression va avec cette phrase ? | Il fait la tête. | Il fait la queue. | Il met la table.
+Dimanche, Lina reste au lit jusqu’à dix heures. | ask=Que fait Lina ? | Elle fait la grasse matinée. | Elle prend la parole. | Elle fait la queue.
+Papa est sorti sans manteau, il éternue. | ask=Que s’est-il passé ? | Il a pris froid. | Il a pris la parole. | Il a donné sa langue au chat.
+Le chat avance sans faire de bruit. | ask=Comment avance-t-il ? | à pas de loup | à toutes jambes | à vol d’oiseau
+Le voleur s’enfuit très vite. | ask=Comment s’enfuit-il ? | à toutes jambes | à pas de tortue | à voix basse
+Emma devient toute rouge devant la classe. | ask=Quelle expression va avec cette phrase ? | Elle est rouge comme une tomate. | Elle est bavarde comme une pie. | Elle est lente comme un escargot.
+Ma cousine parle sans s’arrêter. | ask=Quelle expression va avec cette phrase ? | Elle est bavarde comme une pie. | Elle est sage comme une image. | Elle est rouge comme une tomate.
+Le bébé reste bien tranquille. | ask=Quelle expression va avec cette phrase ? | Il est sage comme une image. | Il est têtu comme une mule. | Il est bavard comme une pie.
+Mon frère ne veut jamais changer d’avis. | ask=Quelle expression va avec cette phrase ? | Il est têtu comme une mule. | Il est doux comme un agneau. | Il est léger comme une plume.
+Mamie dort très bien, rien ne la réveille. | ask=Quelle expression va avec cette phrase ? | Elle dort comme un loir. | Elle court comme un lapin. | Elle mange comme un oiseau.
+J’ai la voix bizarre, je dois tousser. | ask=Quelle expression va avec cette phrase ? | J’ai un chat dans la gorge. | J’ai une faim de loup. | J’ai un trou de mémoire.
+Zoé ne se souvient plus de sa poésie. | ask=Quelle expression va avec cette phrase ? | Elle a un trou de mémoire. | Elle a un chat dans la gorge. | Elle a la main verte.
+Papi fait pousser de très belles fleurs. | ask=Quelle expression va avec cette phrase ? | Il a la main verte. | Il a la tête en l’air. | Il a un trou de mémoire.
+Ce vélo est beaucoup trop cher. | ask=Quelle expression va avec cette phrase ? | Il coûte les yeux de la tête. | Il tombe dans les pommes. | Il a la main verte.
+La dame a trop chaud, elle s’évanouit. | ask=Quelle expression va avec cette phrase ? | Elle tombe dans les pommes. | Elle coûte les yeux de la tête. | Elle fait la grasse matinée.
+Jade a froid, ses bras ont de petits boutons. | ask=Quelle expression va avec cette phrase ? | Elle a la chair de poule. | Elle a la main verte. | Elle a un trou de mémoire.
+Le petit garçon se met à pleurer. | ask=Quelle expression va avec cette phrase ? | Il fond en larmes. | Il meurt de rire. | Il tombe dans les pommes.
+Mon ami n’est pas venu au rendez-vous. | ask=Quelle expression va avec cette phrase ? | Il m’a posé un lapin. | Il m’a donné sa langue au chat. | Il a fait la queue.
+Ma petite sœur ferme les yeux mais elle ne dort pas. | ask=Que fait-elle ? | Elle fait semblant de dormir. | Elle a sommeil depuis hier. | Elle fait la grasse matinée.
+Au cinéma, nous attendons les uns derrière les autres. | ask=Que faisons-nous ? | Nous faisons la queue. | Nous faisons la tête. | Nous faisons semblant.
+-- corrige
+Il pleut des cordes. | ask=Que vas-tu prendre pour sortir ? | hint=Il pleut très fort. | un parapluie | une corde | des lunettes de soleil
+Tu as une faim de loup. | ask=Que vas-tu faire ? | hint=Tu as très faim. | manger | te cacher | hurler
+Lina a pris froid. | ask=Comment va-t-elle ? | hint=Elle est sortie sans manteau. | Elle est malade. | Elle est en colère. | Elle est perdue.
+Le maître est dans la lune. | ask=Où est le maître ? | hint=Il est distrait : il pense à autre chose. | dans la classe | dans une fusée | dans le ciel
+Adam marche à pas de loup. | ask=Pourquoi marche-t-il ainsi ? | hint=Il ne fait pas de bruit. | pour ne pas réveiller le bébé | pour arriver le premier | pour faire du bruit
+Papi a la main verte. | ask=De quelle couleur est sa main ? | hint=Il sait bien faire pousser les plantes. | comme d’habitude | toute verte | verte et jaune
+
+== Le mot précis | ch | ask=Quel mot dit exactement la même chose ? | hint=Je cherche un mot que j’ai appris.
+-- aide
+Il parle tout bas. | hint=Je le fais pour ne pas déranger. | Il chuchote. | Il crie. | Il répond.
+Elle va en arrière. | hint=Le contraire d’avancer. | Elle recule. | Elle traverse. | Elle grimpe.
+Il pose une question. | hint=Il veut savoir. | Il demande. | Il répond. | Il raconte.
+C’est le petit du chat. | hint=Son nom ressemble à chat. | C’est un chaton. | C’est un poussin. | C’est un agneau.
+C’est un nuage près du sol. | hint=On voit mal à travers. | C’est du brouillard. | C’est de la grêle. | C’est un orage.
+Elle a eu très peur. | hint=Un mot plus fort que peur. | Elle est terrifiée. | Elle est fière. | Elle est fatiguée.
+-- seul
+Il va de l’autre côté de la rue. | Il traverse. | Il recule. | Il grimpe.
+Elle monte en s’aidant des mains. | Elle grimpe. | Elle descend. | Elle recule.
+Il parle très fort. | Il crie. | Il chuchote. | Il écoute.
+Elle dit une histoire. | Elle raconte. | Elle demande. | Elle répond.
+Il avance sur le ventre. | Il rampe. | Il saute. | Il galope.
+Elle partage tout avec les autres. | Elle est généreuse. | Elle est jalouse. | Elle est timide.
+Il n’ose pas parler aux autres. | Il est timide. | Il est bavard. | Il est généreux.
+Elle veut tout savoir. | Elle est curieuse. | Elle est timide. | Elle est triste.
+Il n’a pas peur du danger. | Il est courageux. | Il est peureux. | Il est jaloux.
+C’est le petit de la poule. | C’est un poussin. | C’est un veau. | C’est un chaton.
+C’est le petit de la brebis. | C’est un agneau. | C’est un poulain. | C’est un poussin.
+C’est la maison de l’oiseau. | C’est un nid. | C’est une ruche. | C’est une étable.
+C’est la maison des vaches. | C’est une étable. | C’est une niche. | C’est un terrier.
+C’est une pluie courte et forte. | C’est une averse. | C’est une inondation. | C’est un arc-en-ciel.
+C’est la personne qui soigne les animaux. | C’est le vétérinaire. | C’est le dentiste. | C’est le fermier.
+C’est la personne qui conduit un avion. | C’est le pilote. | C’est le facteur. | C’est le mécanicien.
+C’est la personne qui éteint le feu. | C’est le pompier. | C’est le policier. | C’est le boulanger.
+C’est l’endroit où l’on prend le train. | C’est la gare. | C’est le port. | C’est le musée.
+C’est l’endroit où arrivent les bateaux. | C’est le port. | C’est la gare. | C’est le garage.
+C’est la saison la plus froide. | C’est l’hiver. | C’est l’été. | C’est le printemps.
+-- corrige
+Il murmure à mon oreille. | ask=Que veut dire « murmurer » ? | hint=On l’entend à peine. | parler tout bas | parler très fort | ne rien dire
+Elle explique la règle du jeu. | ask=Que veut dire « expliquer » ? | hint=Après, tout le monde a compris. | faire comprendre | poser une question | changer la règle
+Le cheval galope. | ask=Que veut dire « galoper » ? | hint=C’est sa façon d’aller vite. | courir très vite | marcher lentement | dormir debout
+Ce vase est fragile. | ask=Que veut dire « fragile » ? | hint=Il faut faire attention. | qui casse facilement | qui coûte cher | qui est très lourd
+Mon oncle est épuisé. | ask=Que veut dire « épuisé » ? | hint=Il a trop travaillé. | très fatigué | un peu fâché | très content
+Le chemin est étroit. | ask=Que veut dire « étroit » ? | hint=Deux personnes ne passent pas côte à côte. | pas large | pas long | pas propre

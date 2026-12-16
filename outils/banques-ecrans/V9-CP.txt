@@ -1,0 +1,147 @@
+== Je range le mot | ch | hint=Où est-ce que je le vois ? À quoi ça sert ?
+-- aide
+— | ask=« la soupe » : dans quelle boîte ? | hint=Je la mange. | le repas | l’école | les animaux
+— | ask=« un crayon » : dans quelle boîte ? | hint=J’écris avec. | l’école | le repas | les habits
+— | ask=« un pull » : dans quelle boîte ? | hint=Je le mets sur moi. | les habits | les animaux | l’école
+— | ask=« un lapin » : dans quelle boîte ? | hint=Il mange et il saute. | les animaux | les habits | le repas
+— | ask=« la pluie » : dans quelle boîte ? | hint=Je regarde le ciel. | le temps qu’il fait | le repas | l’école
+— | ask=« le nez » : dans quelle boîte ? | hint=Je le touche sur moi. | le corps | les habits | les animaux
+-- seul
+— | ask=« une trousse » : dans quelle boîte ? | l’école | le repas | les animaux
+— | ask=« une fourchette » : dans quelle boîte ? | le repas | l’école | le corps
+— | ask=« un manteau » : dans quelle boîte ? | les habits | le repas | les animaux
+— | ask=« une chèvre » : dans quelle boîte ? | les animaux | l’école | les habits
+— | ask=« la neige » : dans quelle boîte ? | le temps qu’il fait | les animaux | le repas
+— | ask=« la main » : dans quelle boîte ? | le corps | l’école | le repas
+— | ask=« une ardoise » : dans quelle boîte ? | l’école | les habits | les animaux
+— | ask=« le fromage » : dans quelle boîte ? | le repas | les habits | l’école
+— | ask=« une jupe » : dans quelle boîte ? | les habits | l’école | les animaux
+— | ask=« un loup » : dans quelle boîte ? | les animaux | le corps | l’école
+— | ask=« le vent » : dans quelle boîte ? | le temps qu’il fait | les habits | l’école
+— | ask=« le genou » : dans quelle boîte ? | le corps | le repas | les animaux
+— | ask=« la colle » : dans quelle boîte ? | l’école | le repas | le corps
+— | ask=« le riz » : dans quelle boîte ? | le repas | les animaux | les habits
+— | ask=« une écharpe » : dans quelle boîte ? | les habits | le repas | l’école
+— | ask=« une souris » : dans quelle boîte ? | les animaux | le repas | les habits
+— | ask=« un orage » : dans quelle boîte ? | le temps qu’il fait | le corps | les habits
+— | ask=« le bras » : dans quelle boîte ? | le corps | les animaux | l’école
+— | ask=« un tableau » : dans quelle boîte ? | l’école | les animaux | le repas
+— | ask=« un ours » : dans quelle boîte ? | les animaux | l’école | le corps
+-- corrige
+— | ask=Quel mot va avec « robe » et « chaussure » ? | hint=Ce sont des habits. | un pantalon | un mouton | le pain
+— | ask=Quel mot va avec « poule » et « vache » ? | hint=Ce sont des animaux. | un mouton | un couteau | un livre
+— | ask=Quel mot va avec « pain » et « beurre » ? | hint=Je les mange. | un gâteau | un stylo | un chat
+— | ask=Quel mot va avec « livre » et « stylo » ? | hint=Je les ai en classe. | une règle | une banane | un bonnet
+— | ask=Quel mot va avec « soleil » et « nuage » ? | hint=Je les vois dans le ciel. | la pluie | la chaise | le lait
+— | ask=Quel mot va avec « pied » et « tête » ? | hint=Je les ai sur moi. | le ventre | le lit | le chien
+
+== Je choisis le mot | ch | ask=Quel mot va dans la phrase ? | hint=Je dis toute la phrase avec le mot. | fill=hl
+-- aide
+La maîtresse écrit au ___. | hint=Il est grand, au mur de la classe. | tableau | crayon | cartable
+Le boulanger vend du ___. | hint=Je le mange avec du beurre. | pain | savon | sable
+En hiver, il tombe de la ___. | hint=Elle est blanche et froide. | neige | soupe | colle
+Je mets mon livre dans mon ___. | hint=Je le porte sur le dos. | cartable | verre | lit
+Le ___ fait voler mon bonnet. | hint=Il souffle. | vent | lait | pain
+Je mange ma soupe avec une ___. | hint=Elle est ronde au bout. | cuillère | trousse | chaise
+-- seul
+Mon feutre est dans ma ___. | trousse | soupe | jambe
+Je taille mon ___. | crayon | verre | pull
+Je pose ma viande dans mon ___. | assiette | cartable | soulier
+La ___, on voit les étoiles. | nuit | colle | jupe
+Le ___ brille et il fait chaud. | soleil | lit | chat
+Le chien dort dans sa ___. | niche | trousse | poche
+Je lave mes mains avec du ___. | savon | pain | vent
+La poule pond un ___. | œuf | lit | nez
+J’ouvre la ___ pour entrer. | porte | banane | pluie
+Le poisson nage dans la ___. | mer | table | rue
+Le train roule sur les ___. | rails | toits | arbres
+Je dors dans mon ___. | lit | verre | sac
+Papa coupe le pain avec un ___. | couteau | ballon | stylo
+Il pleut : je prends mon ___. | parapluie | gâteau | livre
+Je mets mes ___ à mes pieds. | chaussures | gants | lunettes
+L’oiseau fait son ___ dans l’arbre. | nid | pull | pain
+La vache donne du ___. | lait | miel | sable
+Je souffle les ___ de mon gâteau. | bougies | crayons | feuilles
+Le singe mange une ___. | banane | chaise | porte
+Je colle la feuille avec de la ___. | colle | neige | soupe
+-- corrige
+— | ask=Le boulanger vend… | fill= | hint=Je vais le voir le matin. | du pain | des chaussures | des livres
+— | ask=Avec un balai, je peux… | fill= | hint=Il y a des miettes par terre. | balayer | manger | dormir
+— | ask=Dans un livre, je peux… | fill= | hint=Je tourne les pages. | lire | nager | boire
+— | ask=Quand il fait froid, je mets… | fill= | hint=Pour avoir chaud. | un manteau | un maillot de bain | un verre
+— | ask=Avec mes yeux, je peux… | fill= | hint=Si je les ferme, il fait noir. | voir | sentir | marcher
+— | ask=Avec des ciseaux, je peux… | fill= | hint=Je fais deux morceaux. | couper | coller | boire
+
+== Je devine | ch | ask=Qui suis-je ? | hint=J’écoute toute la devinette.
+-- aide
+Je vole dans le ciel. J’ai un pilote. | hint=J’ai des ailes en métal. | l’avion | le bateau | l’oiseau
+Je ponds des œufs. | hint=Je vis à la ferme. | la poule | la vache | le chien
+Tu bois dedans. | hint=Je suis souvent en verre. | le verre | le couteau | la chaise
+Tu t’assois dessus. | hint=J’ai quatre pieds. | la chaise | la porte | la colle
+J’aboie. | hint=Je suis un animal de la maison. | le chien | le cheval | la poule
+Je suis un fruit jaune et long. | hint=Le singe m’adore. | la banane | la tomate | la cerise
+-- seul
+J’avance sur l’eau. | le bateau | l’avion | le train
+Je donne du lait. | la vache | la poule | le loup
+Tu me mets sur ta tête quand il fait froid. | le bonnet | le gant | la jupe
+Tu lis des histoires dedans. | le livre | le lit | la trousse
+Tu me mets sur ta main quand il fait froid. | le gant | le bonnet | la chaussure
+Je roule sur des rails. | le train | le vélo | le bateau
+Je suis roux avec une grosse queue. | le renard | le canard | le mouton
+Je fais coin-coin. | le canard | le lapin | le cheval
+Je galope et j’ai une crinière. | le cheval | la poule | le hibou
+Tu dors dedans. | le lit | le verre | la table
+Tu écris avec moi. | le crayon | le couteau | le bonnet
+Je suis rouge et rond. Je vais dans la salade. | la tomate | la banane | le citron
+Je dors le jour et je vole la nuit. | le hibou | le mouton | la vache
+Je porte ma maison sur mon dos. | l’escargot | la souris | le chien
+J’ai deux roues et des pédales. | le vélo | le bateau | l’avion
+Je donne de la laine. | le mouton | le renard | le canard
+Tu m’ouvres pour entrer dans la maison. | la porte | la chaise | le lit
+J’éteins le feu. | le pompier | le boulanger | la maîtresse
+Je fais le pain. | le boulanger | le pompier | le docteur
+Je te soigne quand tu es malade. | le docteur | le boulanger | le facteur
+-- corrige
+— | ask=Quelle devinette va avec « la pomme » ? | hint=On me mange. | Je suis un fruit. | Je suis un animal. | Je suis un habit.
+— | ask=Quelle devinette va avec « le loup » ? | hint=Il vit dans la forêt. | Je hurle dans la forêt. | Je ponds des œufs. | Je donne du lait.
+— | ask=Quelle devinette va avec « la nuit » ? | hint=On voit les étoiles. | Il fait noir et tu dors. | Il fait jour et tu joues. | Tu me manges.
+— | ask=Quelle devinette va avec « le savon » ? | hint=Il fait des bulles. | Je lave tes mains. | Je coupe ta viande. | Je roule vite.
+— | ask=Quelle devinette va avec « l’abeille » ? | hint=Elle va de fleur en fleur. | Je fais du miel. | Je fais du pain. | Je nage dans la mer.
+— | ask=Quelle devinette va avec « la chaussure » ? | hint=J’en ai deux. | Je vais à ton pied. | Je vais sur ta tête. | Je vais dans ta bouche.
+
+== La phrase qui va bien | ch | ask=Quelle phrase va bien avec ce mot ? | hint=Je dis la phrase. Est-ce possible pour de vrai ?
+-- aide
+cartable | hint=Un cartable, c’est pour porter ses affaires. | Je porte mon cartable. | Je mange mon cartable.
+gâteau | hint=Un gâteau, ça se mange. | Maman coupe le gâteau. | Le gâteau court vite.
+oiseau | hint=Un oiseau a des ailes. | L’oiseau vole. | L’oiseau lit un livre.
+pluie | hint=La pluie mouille. | La pluie mouille la cour. | La pluie fait ses devoirs.
+table | hint=On pose des choses dessus. | Je pose le verre sur la table. | La table boit du lait.
+école | hint=J’y vais le matin. | Je vais à l’école. | L’école dort dans mon lit.
+-- seul
+crayon | Je dessine avec un crayon. | Je bois avec un crayon.
+chat | Le chat boit du lait. | Le chat conduit le bus.
+lit | Je dors dans mon lit. | Je mange mon lit.
+ballon | Tom lance le ballon. | Le ballon lit une histoire.
+soleil | Le soleil brille. | Le soleil met un pull.
+pomme | Je croque une pomme. | J’écris avec une pomme.
+porte | Papa ferme la porte. | Papa mange la porte.
+livre | Léa ouvre son livre. | Léa boit son livre.
+vélo | Je roule à vélo. | Le vélo mange du riz.
+manteau | Je mets mon manteau. | Mon manteau aboie.
+arbre | Le singe grimpe à l’arbre. | L’arbre va à la piscine.
+poisson | Le poisson nage. | Le poisson vole dans le ciel.
+fleur | Lina arrose la fleur. | La fleur fait du vélo.
+maison | Ma maison a un toit. | Ma maison saute à la corde.
+lune | La lune brille la nuit. | La lune mange une glace.
+bébé | Le bébé pleure. | Le bébé conduit un camion.
+couteau | Le couteau coupe le pain. | Le couteau chante.
+neige | La neige tombe. | La neige est chaude.
+docteur | Le docteur soigne Tom. | Le docteur fait du miel.
+bateau | Le bateau va sur l’eau. | Le bateau dort dans son lit.
+-- corrige
+assiette et soupe | ask=Quelle phrase a les deux mots ? | hint=Je cherche les deux mots dans la phrase. | Je mets la soupe dans mon assiette. | Je mange la soupe. | Je lave mon assiette.
+chien et niche | ask=Quelle phrase a les deux mots ? | hint=Je cherche les deux mots dans la phrase. | Le chien dort dans sa niche. | Le chien court. | La niche est petite.
+stylo et trousse | ask=Quelle phrase a les deux mots ? | hint=Je cherche les deux mots dans la phrase. | Je range mon stylo dans ma trousse. | J’ai perdu ma trousse. | Mon stylo est bleu.
+vent et feuilles | ask=Quelle phrase a les deux mots ? | hint=Je cherche les deux mots dans la phrase. | Le vent fait tomber les feuilles. | Les feuilles sont rouges. | Le vent est fort.
+poule et œuf | ask=Quelle phrase a les deux mots ? | hint=Je cherche les deux mots dans la phrase. | La poule a pondu un œuf. | La poule est blanche. | Je mange un œuf.
+gants et mains | ask=Quelle phrase a les deux mots ? | hint=Je cherche les deux mots dans la phrase. | Je mets mes gants à mes mains. | Mes gants sont rouges. | Je lave mes mains.

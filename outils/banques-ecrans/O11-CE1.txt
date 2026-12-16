@@ -1,0 +1,147 @@
+== J’ajoute -eur | ch | ask=Complète avec le nom de la personne. | hint=Je prends le verbe et j’ajoute -eur. | fill=hl
+-- aide
+Celui qui coiffe est un ___. | hint=coiff + eur. | coiffeur | coiffer | coiffe
+Celui qui pêche est un ___. | hint=pêch + eur. | pêcheur | pêcher | pêche
+Celui qui joue est un ___. | hint=jou + eur. | joueur | jouer | joue
+Celui qui danse est un ___. | hint=dans + eur. | danseur | danser | danse
+Celui qui vole est un ___. | hint=vol + eur. | voleur | voler | vole
+Celui qui chasse est un ___. | hint=chass + eur. | chasseur | chasser | chasse
+-- seul
+Celui qui nage est un ___. | nageur | nager | nage
+Celui qui saute est un ___. | sauteur | sauter | saute
+Celui qui patine est un ___. | patineur | patiner | patine
+Celui qui plonge est un ___. | plongeur | plonger | plonge
+Celui qui campe est un ___. | campeur | camper | campe
+Celui qui livre des paquets est un ___. | livreur | livrer | livre
+Celui qui voyage est un ___. | voyageur | voyager | voyage
+Celui qui rêve est un ___. | rêveur | rêver | rêve
+Celui qui jongle est un ___. | jongleur | jongler | jongle
+Celui qui grimpe est un ___. | grimpeur | grimper | grimpe
+Celui qui rame est un ___. | rameur | ramer | rame
+Celui qui boxe est un ___. | boxeur | boxer | boxe
+Celui qui skie est un ___. | skieur | skier | skie
+Celui qui triche est un ___. | tricheur | tricher | triche
+Celui qui court est un ___. | coureur | courir | course
+Celui qui vend est un ___. | vendeur | vendre | vente
+Celui qui sert au restaurant est un ___. | serveur | servir | service
+Celui qui ment est un ___. | menteur | mentir | mensonge
+Celui qui dort est un ___. | dormeur | dormir | dort
+Celui qui bricole est un ___. | bricoleur | bricoler | bricole
+-- corrige
+un marcheur | ask=Que veut dire ce mot ? | fill= | hint=Je cherche le verbe dans le mot. | celui qui marche | l’endroit où l’on marche | marcher encore une fois
+un balayeur | ask=Que veut dire ce mot ? | fill= | hint=Je cherche le verbe dans le mot. | celui qui balaie | un petit balai | balayer encore une fois
+un siffleur | ask=Que veut dire ce mot ? | fill= | hint=Je cherche le verbe dans le mot. | celui qui siffle | un petit sifflet | siffler encore une fois
+un lanceur | ask=Que veut dire ce mot ? | fill= | hint=Je cherche le verbe dans le mot. | celui qui lance | l’endroit où l’on lance | lancer encore une fois
+un dépanneur | ask=Que veut dire ce mot ? | fill= | hint=Je cherche le verbe dans le mot. | celui qui dépanne | une petite panne | dépanner encore une fois
+un ramasseur | ask=Que veut dire ce mot ? | fill= | hint=Je cherche le verbe dans le mot. | celui qui ramasse | une chose ramassée | ramasser encore une fois
+
+== Je cherche le verbe | ch | ask=De quel verbe vient ce mot ? | hint=Je cache -eur et je cherche le verbe.
+-- aide
+un joueur | hint=Que fait un joueur ? Il joue. | jouer | jeter | sauter
+un coiffeur | hint=Que fait un coiffeur ? Il coiffe. | coiffer | coller | couper
+un voleur | hint=Que fait un voleur ? Il vole. | voler | vouloir | vendre
+un danseur | hint=Que fait un danseur ? Il danse. | danser | dessiner | dîner
+un pêcheur | hint=Que fait un pêcheur ? Il pêche. | pêcher | pousser | peser
+un coureur | hint=Que fait un coureur ? Il court. | courir | couvrir | couper
+-- seul
+un chasseur | chasser | chanter | chercher
+un vendeur | vendre | venir | voler
+un serveur | servir | serrer | sortir
+un marcheur | marcher | manger | monter
+un lutteur | lutter | lire | laver
+un sauteur | sauter | saler | sauver
+un livreur | livrer | lire | lever
+un dormeur | dormir | donner | dorer
+un plongeur | plonger | planter | plier
+un menteur | mentir | monter | mettre
+un rêveur | rêver | réveiller | rester
+un parleur | parler | partir | porter
+un campeur | camper | couper | casser
+un grimpeur | grimper | gronder | glisser
+un tricheur | tricher | trouver | trier
+un jongleur | jongler | jouer | jeter
+un skieur | skier | scier | suivre
+un balayeur | balayer | balancer | baisser
+un ronfleur | ronfler | ronger | gonfler
+un voyageur | voyager | voir | voter
+-- corrige
+un patineur | ask=Quel morceau a-t-on ajouté à la fin ? | hint=patin + eur. | -eur | patin- | re-
+un boxeur | ask=Quel morceau a-t-on ajouté à la fin ? | hint=box + eur. | -eur | box- | re-
+un rameur | ask=Quel morceau a-t-on ajouté à la fin ? | hint=ram + eur. | -eur | ram- | dé-
+un docteur | ask=Dans « docteur », y a-t-il un verbe caché ? | hint=« Docter » ne veut rien dire. | Non : on ne trouve pas de verbe. | Oui : le verbe « dormir ». | Oui : le verbe « donner ».
+une fleur | ask=Dans « fleur », -eur dit-il « celui qui… » ? | hint=Une fleur n’est pas une personne. | Non : une fleur est une plante. | Oui : c’est celui qui fleurit. | Oui : c’est un métier.
+un lanceur de balles | ask=Quel verbe aide à écrire « lanceur » ? | hint=lanc + eur. | lancer | laisser | lasser
+
+== J’ajoute re- | ch | ask=Quel mot veut dire « de nouveau » ? | hint=re- veut dire « de nouveau ». | fill=hl
+-- aide
+Je colle l’image de nouveau : je la ___. | hint=re + colle. | recolle | décolle | colle
+Tu fais ton dessin de nouveau : tu le ___. | hint=re + fais. | refais | défais | fais
+Il plie la carte de nouveau : il la ___. | hint=re + plie. | replie | déplie | plie
+Elle monte la tente de nouveau : elle la ___. | hint=re + monte. | remonte | démonte | monte
+Je branche la lampe de nouveau : je la ___. | hint=re + branche. | rebranche | débranche | branche
+Il prend du gâteau de nouveau : il en ___. | hint=re + prend. | reprend | apprend | prend
+-- seul
+Elle coiffe sa poupée de nouveau : elle la ___. | recoiffe | décoiffe | coiffe
+Je visse le bouchon de nouveau : je le ___. | revisse | dévisse | visse
+Tu charges la voiture de nouveau : tu la ___. | recharges | décharges | charges
+Il bouche le trou de nouveau : il le ___. | rebouche | débouche | bouche
+Elle boutonne sa veste de nouveau : elle la ___. | reboutonne | déboutonne | boutonne
+Je noue mon lacet de nouveau : je le ___. | renoue | dénoue | noue
+Tu gonfles le ballon de nouveau : tu le ___. | regonfles | dégonfles | gonfles
+Il plante le rosier de nouveau : il le ___. | replante | déplante | plante
+Elle couvre le bébé de nouveau : elle le ___. | recouvre | découvre | couvre
+Je pose le vase de nouveau : je le ___. | repose | dépose | pose
+Tu places le pion de nouveau : tu le ___. | replaces | déplaces | places
+Il tourne la crêpe de nouveau : il la ___. | retourne | détourne | tourne
+Elle coud le bouton de nouveau : elle le ___. | recoud | découd | coud
+Elle vient demain de nouveau : elle ___. | revient | devient | vient
+Nous formons le rond de nouveau : nous le ___. | reformons | déformons | formons
+Je bloque la roue de nouveau : je la ___. | rebloque | débloque | bloque
+Il garnit le panier de nouveau : il le ___. | regarnit | dégarnit | garnit
+Tu chausses tes skis de nouveau : tu les ___. | rechausses | déchausses | chausses
+Je connecte la tablette de nouveau : je la ___. | reconnecte | déconnecte | connecte
+Le lac gèle de nouveau : il ___. | regèle | dégèle | gèle
+-- corrige
+revoir un ami | ask=Que veut dire « revoir » ? | fill= | hint=re- veut dire « de nouveau ». | voir de nouveau | ne plus voir | voir très loin
+recommencer un jeu | ask=Que veut dire « recommencer » ? | fill= | hint=re- veut dire « de nouveau ». | commencer de nouveau | ne pas commencer | commencer trop tôt
+refermer la boîte | ask=Que veut dire « refermer » ? | fill= | hint=re- veut dire « de nouveau ». | fermer de nouveau | ouvrir en grand | mal fermer
+repeindre le mur | ask=Que veut dire « repeindre » ? | fill= | hint=re- veut dire « de nouveau ». | peindre de nouveau | enlever la peinture | peindre très vite
+redemander du pain | ask=Que veut dire « redemander » ? | fill= | hint=re- veut dire « de nouveau ». | demander de nouveau | ne rien demander | demander tout bas
+un renard roux | ask=Dans « renard », re- veut-il dire « de nouveau » ? | fill= | hint=« Nard » n’est pas un mot que je connais. | Non : un renard est un animal. | Oui : c’est un animal de nouveau. | Oui : il revient toujours.
+
+== J’écris comme dans le verbe | ch | ask=Complète : je pense au verbe. | hint=Je garde les lettres du verbe. | fill=hl
+-- aide
+coiffer → un coi___eur | hint=coiffer : deux f. | ff | f
+chasser → un cha___eur | hint=chasser : deux s. | ss | s
+pêcher → un p___cheur | hint=pêcher : ê. | ê | è | é
+patiner → un pati___eur | hint=patiner : un seul n. | n | nn
+danser → un d___seur | hint=danser : an. | an | en
+camper → un ca___peur | hint=camper : m devant p. | m | n
+-- seul
+un r___veur | ê | è | é
+un plon___eur | g | ge | j
+un voya___eur | g | ge | j
+un si___leur | ff | f
+un sou___leur | ff | f
+un lu___eur | tt | t
+un sau___eur | t | tt
+un vo___eur | l | ll
+un dépa___eur | nn | n
+un rama___eur | ss | s
+un ma___eur | ss | s
+un dre___eur de chiens | ss | s
+un ra___eur | m | mm
+un gri___peur | m | n
+un v___deur | en | an
+un m___teur | en | an
+un tri___eur | ch | c
+un contr___leur | ô | au
+un tai___eur de pierres | ll | l
+un entr___neur | aî | ê
+-- corrige
+un brosseur de chevaux | ask=Pourquoi deux s dans « brosseur » ? | fill= | hint=Je pense au verbe. | Parce qu’il y en a deux dans « brosser ». | Parce qu’il y a plusieurs chevaux. | Parce que le mot est long.
+un ronfleur | ask=Pourquoi un seul f dans « ronfleur » ? | fill= | hint=Je pense au verbe. | Parce qu’il y en a un seul dans « ronfler ». | Parce qu’il est tout seul. | Parce qu’on ne double jamais le f.
+un marcheur | ask=Pourquoi ch dans « marcheur » ? | fill= | hint=Je pense au verbe. | Parce qu’il y a ch dans « marcher ». | Parce que c’est un animal. | Parce que le mot finit par r.
+un porteur | ask=Pourquoi un seul t dans « porteur » ? | fill= | hint=Je pense au verbe. | Parce qu’il y en a un seul dans « porter ». | Parce qu’il porte un seul sac. | Parce qu’on ne double jamais le t.
+un grogneur | ask=Pourquoi gn dans « grogneur » ? | fill= | hint=Je pense au verbe. | Parce qu’il y a gn dans « grogner ». | Parce qu’on ajoute toujours gn. | Parce que le mot commence par g.
+un programmeur | ask=Pourquoi deux m dans « programmeur » ? | fill= | hint=Je pense au verbe. | Parce qu’il y en a deux dans « programmer ». | Parce qu’il y a deux personnes. | Parce qu’on met toujours deux m.
