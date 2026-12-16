@@ -55,6 +55,7 @@ CHIP_NIVEAUX = {}
 
 def build(lid, titre, chip, legend, boxes, sub='', title_size=40, legend_pos='right:18px;top:12px', cloud_dy=0, extra_html=''):   # cloud_dy : descend le nuage central (et ses rayons, son titre) de cloud_dy px
     import re
+    import codes_affiches; chip = codes_affiches.chip(lid, chip)   # CP et CE1 : code de compétence de Boussole
     if lid in CHIP_NIVEAUX: chip = re.sub(r'—\s*CM1\s*$', '— ' + CHIP_NIVEAUX[lid], chip)
     nb=lambda t: re.sub(r'« ', '«&nbsp;', re.sub(r' ([?!:;»])', r'&nbsp;\1', t))
     parts = []

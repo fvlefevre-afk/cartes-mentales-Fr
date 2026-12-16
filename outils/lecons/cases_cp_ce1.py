@@ -3,7 +3,7 @@ G11-CE1 (pronom personnel sujet, compétence G6), O11-CE1 (suffixe -eur et préf
 Le code est l'IDENTITÉ de la case dans Boussole (`idLeconCartes`, 17zy), pas le code de compétence. Même démarche que `v_cp_ce1.py` et `o_cp_ce1.py` (trois cadres, texte gros, la fille et le garçon).
 Sept autres le même jour (demande de l'enseignante) : G204-CP et G304-CE1 (groupe nominal, cases G4 du CP et G10 du CE1), V204-CP (préfixes et suffixes, case V4), O204-CP et O304-CE1 (mots réguliers et
 fréquents, cases O4 et O9), O206-CP (refaire, défaire, fermette, case O5), O205-CE1 (mots invariables, case O10). L'identité de ces cases (G4-CP, O9-CE1…) est DÉJÀ le nom d'une autre carte (« Les boîtes à mots »,
-« Le g ») : elles prennent le code interne de la banque de fiches de la case (RCC_PROPRE, `edl/outils/c`), relié par LECONS_BANQUE (17zy). Ce code n'est pas écrit sur l'image de la carte (il ne dirait rien à personne).
+« Le g ») : elles prennent le code interne de la banque de fiches de la case (RCC_PROPRE, `edl/outils/c`), relié par LECONS_BANQUE (17zy). Le code AFFICHÉ (page et image) est celui de la compétence : outils/codes_affiches.py.
 Les exercices sont écrits à la main dans `outils/banques-ecrans/<id>.txt` (source unique) ; les premiers « Avec aide » de chaque écran servent aussi d'exercices de départ de la leçon.
 Usage : python3 outils/lecons/cases_cp_ce1.py [ids]  puis  python3 outils/inserer.py <ids>, copier outils/sortie/<id>map.html dans cartes-html/<id>.html, python3 outils/integrer_images.py,
 python3 outils/classes_cp_ce1.py, python3 outils/banques_ecrans.py."""
@@ -124,7 +124,7 @@ def faire(lid):
         if k == 'b': b['avatar'] = ('girl', 1255, 285); b['html'] = P_(texte, 24, 'padding-right:70px') + EX(ex, 25, 'margin-right:118px')
         if k == 'c': b['avatar'] = ('boy', 392, 610); b['html'] = '<div style="padding-left:120px">' + P_(texte, 24) + EX(ex, 28) + '</div>'
         boxes.append(b)
-    out, zones = build(lid, c['nuage'], f'{FAM[code[0]]} — {niv}' if len(code) > 3 else f'{FAM[code[0]]} — {code} — {niv}', '', boxes, title_size=c['tn'])
+    out, zones = build(lid, c['nuage'], f'{FAM[code[0]]} — {code} — {niv}', '', boxes, title_size=c['tn'])
     ecrans = []
     for k, picto, titre, guide, bulle, etapes in c['ecrans']:
         b = B[titre]; vus = mots(' '.join(e if isinstance(e, str) else e[0] for e in etapes)) - CONSIGNE - LIBRE.get(lid, set())
