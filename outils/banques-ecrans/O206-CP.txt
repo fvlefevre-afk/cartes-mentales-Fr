@@ -1,0 +1,147 @@
+== J’ajoute re- | ch | ask=Quel mot va dans la phrase ? | hint=re- : encore une fois. | fill=hl
+-- aide
+Je lis encore une fois : je ___. | hint=re + lis. | relis | lis | délie
+Tu dis ton nom encore une fois : tu le ___. | hint=re + dis. | redis | dis | dors
+Il colle encore une fois : il ___. | hint=re + colle. | recolle | colle | décolle
+Elle monte encore une fois : elle ___. | hint=re + monte. | remonte | monte | démonte
+Je plie encore une fois : je ___. | hint=re + plie. | replie | plie | déplie
+Tu joues encore une fois : tu ___. | hint=re + joues. | rejoues | joues | roues
+-- seul
+Il ferme encore une fois : il ___. | referme | ferme | enferme
+Elle copie encore une fois : elle ___. | recopie | copie | copine
+Je lave encore une fois : je ___. | relave | lave | enlève
+Tu coupes encore une fois : tu ___. | recoupes | coupes | découpes
+Il compte encore une fois : il ___. | recompte | compte | raconte
+Elle lance encore une fois : elle ___. | relance | lance | balance
+Je passe encore une fois : je ___. | repasse | passe | dépasse
+Tu pars encore une fois : tu ___. | repars | pars | parles
+Il tombe encore une fois : il ___. | retombe | tombe | trompe
+Elle prend encore une fois : elle ___. | reprend | prend | apprend
+Je mets mon pull encore une fois : je le ___. | remets | mets | permets
+Tu viens encore une fois : tu ___. | reviens | viens | deviens
+Il voit le film encore une fois : il le ___. | revoit | voit | boit
+Elle chante encore une fois : elle ___. | rechante | chante | enchante
+Je donne encore une fois : je ___. | redonne | donne | ordonne
+Tu poses encore une fois : tu ___. | reposes | poses | déposes
+Il commence encore une fois : il ___. | recommence | commence | comme
+Elle dessine encore une fois : elle ___. | redessine | dessine | dessin
+Je pars, puis je viens encore : je ___. | reviens | viens | tiens
+Tu demandes encore une fois : tu ___. | redemandes | demandes | amandes
+-- corrige
+relire | ask=Quel morceau a-t-on ajouté au début ? | fill= | hint=re + lire. | re- | li- | dé-
+revoir | ask=Que veut dire ce mot ? | fill= | hint=re- : encore une fois. | voir encore une fois | ne plus voir
+remettre | ask=Que veut dire ce mot ? | fill= | hint=re- : encore une fois. | mettre encore une fois | enlever
+revenir | ask=Quel mot est caché dedans ? | fill= | hint=J’enlève re-. | venir | tenir | nid
+redire | ask=Quelles sont les deux premières lettres ? | fill= | hint=J’entends le début : encore une fois. | r, e | d, i | d, é
+un requin | ask=Est-ce que re- veut dire « encore une fois » ici ? | fill= | hint=Un requin, c’est quoi ? | Non : c’est un animal. | Oui : encore une fois.
+
+== J’ajoute dé- | ch | ask=Quel mot dit le contraire ? | hint=dé- : le contraire. | fill=hl
+-- aide
+Je colle, puis je ___. | hint=dé + colle. | décolle | recolle | colle
+Je plie, puis je ___. | hint=dé + plie. | déplie | replie | plie
+Je monte la tente, puis je la ___. | hint=dé + monte. | démonte | remonte | monte
+Je bouche, puis je ___. | hint=dé + bouche. | débouche | rebouche | bouche
+Je visse, puis je ___. | hint=dé + visse. | dévisse | revisse | visse
+Je charge, puis je ___. | hint=dé + charge. | décharge | recharge | charge
+-- seul
+Tu gonfles, puis tu ___. | dégonfles | regonfles | gonfles
+Il coiffe, puis il ___. | décoiffe | recoiffe | coiffe
+Elle boutonne, puis elle ___. | déboutonne | reboutonne | boutonne
+Je branche, puis je ___. | débranche | rebranche | branche
+Tu bloques, puis tu ___. | débloques | rebloques | bloques
+Il coud, puis il ___. | découd | recoud | coud
+Elle place, puis elle ___. | déplace | replace | place
+Je couvre, puis je ___. | découvre | recouvre | couvre
+Tu connectes, puis tu ___. | déconnectes | reconnectes | connectes
+Il plante, puis il ___. | déplante | replante | plante
+Elle noue son lacet, puis elle le ___. | dénoue | renoue | noue
+Je code, puis je ___. | décode | recode | code
+Tu roules le tapis, puis tu le ___. | déroules | roules | coules
+Il accroche la photo, puis il la ___. | décroche | raccroche | accroche
+Elle verrouille la porte, puis elle la ___. | déverrouille | verrouille | brouille
+Je chausse mes skis, puis je les ___. | déchausse | rechausse | chausse
+Tu habilles la poupée, puis tu la ___. | déshabilles | rhabilles | habilles
+Il tend la corde, puis il la ___. | détend | retend | tend
+Elle emballe le cadeau, puis elle le ___. | déballe | remballe | emballe
+Je congèle, puis je ___. | décongèle | congèle | gèle
+-- corrige
+décoller | ask=Quel morceau a-t-on ajouté au début ? | fill= | hint=dé + coller. | dé- | re- | col-
+déplier | ask=Que veut dire ce mot ? | fill= | hint=dé- : le contraire. | le contraire de plier | plier encore une fois
+dévisser | ask=Quel mot est caché dedans ? | fill= | hint=J’enlève dé-. | visser | lisser | glisser
+démonter | ask=Quel signe y a-t-il sur le e de « dé » ? | fill= | hint=J’entends [é]. | un accent | une cédille
+débrancher | ask=Que veut dire ce mot ? | fill= | hint=dé- : le contraire. | le contraire de brancher | brancher encore une fois
+un désert | ask=Est-ce que dé- veut dire « le contraire » ici ? | fill= | hint=Un désert, c’est quoi ? | Non : c’est un endroit plein de sable. | Oui : le contraire.
+
+== J’ajoute -ette | ch | ask=Quel mot veut dire « petit » ? | hint=-ette à la fin : petit.
+-- aide
+une petite fille | hint=fille + ette. | une fillette | une famille | une fille
+une petite cloche | hint=cloche + ette. | une clochette | une cloche | une poche
+une petite maison | hint=maison + ette. | une maisonnette | une maison | une saison
+une petite jupe | hint=jupe + ette. | une jupette | une jupe | une lunette
+une petite poche | hint=poche + ette. | une pochette | une poche | une poule
+une petite boule | hint=boule + ette. | une boulette | une boule | une roue
+-- seul
+une petite tarte | une tartelette | une tarte | une tartine
+une petite planche | une planchette | une planche | une plante
+une petite poule | une poulette | une poule | une poupée
+une petite fleur | une fleurette | une fleur | un fleuve
+une petite hache | une hachette | une hache | une vache
+une petite vache | une vachette | une vache | une valise
+une petite caisse | une caissette | une caisse | une cassette
+une petite bûche | une bûchette | une bûche | une buvette
+une petite chaîne | une chaînette | une chaîne | une chaise
+une petite affiche | une affichette | une affiche | une fiche
+une petite voiture | une voiturette | une voiture | une toiture
+une petite statue | une statuette | une statue | une tablette
+une petite chambre | une chambrette | une chambre | une jambe
+une petite branche | une branchette | une branche | une brochette
+une petite corde | une cordelette | une corde | une carte
+une petite goutte | une gouttelette | une goutte | une gourde
+une petite boucle | une bouclette | une boucle | une bouche
+une petite barque | une barquette | une barque | une banque
+une petite chanson | une chansonnette | une chanson | une chaussette
+une petite histoire | une historiette | une histoire | une poire
+-- corrige
+une fillette | ask=Quel mot est caché dedans ? | hint=J’enlève -ette. | fille | fil | file
+une clochette | ask=Quelles lettres a-t-on ajoutées ? | hint=-ette à la fin. | e, t, t, e | c, l, o | o, c, h
+une jupette | ask=Combien y a-t-il de t dans ce mot ? | hint=j, u, p, e, t, t, e. | 2 | 1 | 3
+une boulette | ask=Quel mot est caché dedans ? | hint=J’enlève -ette. | boule | bol | bouée
+une poulette | ask=Que veut dire ce mot ? | hint=-ette : petit. | une petite poule | une grande poule
+une pochette | ask=Quelles sont les quatre dernières lettres ? | hint=Je regarde la fin. | e, t, t, e | o, c, h, e | p, o, c, h
+
+== Le petit mot caché | ch | ask=Quel mot est caché dedans ? | hint=J’enlève re- ou dé- au début, -ette à la fin.
+-- aide
+redire | hint=J’enlève re-. | dire | rire | lire
+démonter | hint=J’enlève dé-. | monter | montrer | mentir
+revoir | hint=J’enlève re-. | voir | avoir | noir
+déplacer | hint=J’enlève dé-. | placer | plonger | glacer
+maisonnette | hint=J’enlève la fin. | maison | saison | raison
+tartelette | hint=J’enlève la fin. | tarte | tard | carte
+-- seul
+relire | lire | dire | rire
+décoller | coller | couler | caler
+revenir | venir | tenir | finir
+déplier | plier | prier | lier
+clochette | cloche | poche | broche
+remettre | mettre | mètre | maître
+déboucher | boucher | toucher | coucher
+fleurette | fleur | peur | beurre
+reprendre | prendre | pendre | tendre
+dévisser | visser | glisser | pousser
+planchette | planche | branche | hanche
+repartir | partir | sortir | parler
+décharger | charger | changer | chanter
+jupette | jupe | jus | dupe
+rejouer | jouer | louer | nouer
+décoiffer | coiffer | coffre | chauffer
+pochette | poche | roche | proche
+recoudre | coudre | poudre | foudre
+démêler | mêler | melon | mener
+statuette | statue | tortue | laitue
+-- corrige
+refaire, défaire | ask=Quel mot est caché dans les deux ? | hint=J’enlève re- et dé-. | faire | fer | foire
+recoller, décoller | ask=Quel mot est caché dans les deux ? | hint=J’enlève re- et dé-. | coller | collier | école
+replier, déplier | ask=Quel mot est caché dans les deux ? | hint=J’enlève re- et dé-. | plier | pilier | pli
+je relis | ask=Je sais écrire « lis ». Qu’est-ce que j’ajoute ? | hint=Le début du mot. | re- au début | dé- au début | -ette à la fin
+une clochette | ask=Je sais écrire « cloche ». Qu’est-ce que j’ajoute ? | hint=La fin du mot. | -ette à la fin | re- au début | dé- au début
+je décolle | ask=Je sais écrire « colle ». Qu’est-ce que j’ajoute ? | hint=Le début du mot. | dé- au début | re- au début | -ette à la fin

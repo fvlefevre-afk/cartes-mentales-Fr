@@ -1,0 +1,147 @@
+== Le petit mot et le nom | ch | ask=Quel petit mot va avec ce nom ? | hint=Je dis les deux mots ensemble. | fill=hl
+-- aide
+___ ballon | hint=Il y a un seul ballon. Je dis les deux mots. | un | une | des
+___ fleur | hint=Il y a une seule fleur. Je dis les deux mots. | une | un | des
+___ billes | hint=Je vois un s à la fin : plusieurs billes. | des | un | une
+___ vélo | hint=Il y a un seul vélo. Je dis les deux mots. | un | une | des
+___ bonbons | hint=Je vois un s à la fin : plusieurs bonbons. | des | un | une
+___ robe | hint=Il y a une seule robe. Je dis les deux mots. | une | un | des
+-- seul
+___ pomme | une | un | des
+___ sac | un | une | des
+___ crayons | des | un | une
+___ table | une | un | des
+___ lapin | un | une | des
+___ fraises | des | un | une
+___ poule | une | un | des
+___ camion | un | une | des
+___ amis | des | un | une
+___ balle | une | un | des
+___ bol | un | une | des
+___ chaises | des | un | une
+___ lampe | une | un | des
+___ pull | un | une | des
+___ canards | des | un | une
+___ banane | une | un | des
+___ tapis rouge | un | une | des
+___ feuilles | des | un | une
+___ tortue | une | un | des
+___ gâteau | un | une | des
+-- corrige
+des clés | ask=Que dit le petit mot « des » ? | fill= | hint=« des » : plusieurs. | Il y a plusieurs clés. | Il y a une seule clé.
+une poire | ask=Que dit le petit mot « une » ? | fill= | hint=« une » : une seule. | Il y a une seule poire. | Il y a plusieurs poires.
+un bonnet | ask=Que dit le petit mot « un » ? | fill= | hint=« un » : un seul. | Il y a un seul bonnet. | Il y a plusieurs bonnets.
+la maison | ask=Quel mot est le nom ? | fill= | hint=Le nom dit ce que c’est. | maison | la
+le jardin | ask=Quel mot est le petit mot ? | fill= | hint=Il est devant le nom. | le | jardin
+mes jouets | ask=Quel mot est le petit mot ? | fill= | hint=Il est devant le nom. | mes | jouets
+
+== Un seul ou plusieurs | ch | ask=Combien y en a-t-il ? | hint=J’écoute le petit mot.
+-- aide
+la porte | hint=« la » : une seule. | une seule | plusieurs
+les robes | hint=« les » : plusieurs. | plusieurs | une seule
+mon ami | hint=« mon » : un seul. | un seul | plusieurs
+mes cahiers | hint=« mes » : plusieurs. | plusieurs | un seul
+un mouton | hint=« un » : un seul. | un seul | plusieurs
+des ballons | hint=« des » : plusieurs. | plusieurs | un seul
+-- seul
+le lapin | un seul | plusieurs
+les fraises | plusieurs | une seule
+ma sœur | une seule | plusieurs
+tes feutres | plusieurs | un seul
+ton sac | un seul | plusieurs
+ses jouets | plusieurs | un seul
+une vache | une seule | plusieurs
+des images | plusieurs | une seule
+son frère | un seul | plusieurs
+ces arbres | plusieurs | un seul
+cette fleur | une seule | plusieurs
+les bateaux | plusieurs | un seul
+ta gomme | une seule | plusieurs
+mes billes | plusieurs | une seule
+ce vélo | un seul | plusieurs
+des poussins | plusieurs | un seul
+la lune | une seule | plusieurs
+tes chaussettes | plusieurs | une seule
+un camion | un seul | plusieurs
+les poissons | plusieurs | un seul
+-- corrige
+mes gants | ask=Quel mot dit qu’il y en a plusieurs ? | hint=J’écoute le petit mot. | mes | gants
+une tasse | ask=Quel mot dit qu’il y en a une seule ? | hint=J’écoute le petit mot. | une | tasse
+— | ask=Où y a-t-il plusieurs oiseaux ? | hint=« des » : plusieurs. | des oiseaux | un oiseau
+— | ask=Où y a-t-il un seul lit ? | hint=« le » : un seul. | le lit | les lits
+— | ask=Où y a-t-il plusieurs vaches ? | hint=« les » : plusieurs. | les vaches | la vache
+— | ask=Où y a-t-il une seule cerise ? | hint=« ma » : une seule. | ma cerise | mes cerises
+
+== Masculin ou féminin | ch | ask=Masculin ou féminin ? | hint=un, le, mon : masculin. une, la, ma : féminin.
+-- aide
+un garçon | hint=« un » : masculin. | masculin | féminin
+une fille | hint=« une » : féminin. | féminin | masculin
+le soleil | hint=« le » : masculin. | masculin | féminin
+la lune | hint=« la » : féminin. | féminin | masculin
+un sapin | hint=« un » : masculin. | masculin | féminin
+une tomate | hint=« une » : féminin. | féminin | masculin
+-- seul
+le tableau | masculin | féminin
+la classe | féminin | masculin
+un lion | masculin | féminin
+une chèvre | féminin | masculin
+le pain | masculin | féminin
+la soupe | féminin | masculin
+un bateau | masculin | féminin
+une voiture | féminin | masculin
+mon papa | masculin | féminin
+ma mamie | féminin | masculin
+le cheval | masculin | féminin
+la porte | féminin | masculin
+un stylo | masculin | féminin
+une trousse | féminin | masculin
+le nez | masculin | féminin
+la bouche | féminin | masculin
+un manteau | masculin | féminin
+une jupe | féminin | masculin
+le vent | masculin | féminin
+la pluie | féminin | masculin
+-- corrige
+la jupe verte | ask=Quel mot dit que c’est féminin ? | hint=Je regarde le petit mot. | la | jupe
+un pont | ask=Quel mot dit que c’est masculin ? | hint=Je regarde le petit mot. | un | pont
+— | ask=Quel groupe est au féminin ? | hint=une : féminin. | une boîte | un panier
+— | ask=Quel groupe est au masculin ? | hint=le : masculin. | le genou | la jambe
+— | ask=Quel groupe est au féminin ? | hint=ma : féminin. | ma règle | mon cahier
+— | ask=Quel groupe est au masculin ? | hint=un : masculin. | un singe | une girafe
+
+== Le mot qui dit comment | ch | ask=Quel mot va dans le groupe ? | hint=Je dis tout le groupe à voix haute. | fill=hl
+-- aide
+un ___ sac | hint=« un » : masculin. | petit | petite
+une ___ maison | hint=« une » : féminin. | grande | grand
+un ballon ___ | hint=« un » : masculin. | rond | ronde
+une feuille ___ | hint=« une » : féminin. | verte | vert
+un bol ___ | hint=« un » : masculin. | chaud | chaude
+une nuit ___ | hint=« une » : féminin. | froide | froid
+-- seul
+un ___ camion | grand | grande
+une ___ tour | grande | grand
+un chat ___ | gris | grise
+une souris ___ | grise | gris
+un manteau ___ | vert | verte
+une table ___ | ronde | rond
+un ___ chien | gros | grosse
+une ___ valise | grosse | gros
+un bain ___ | froid | froide
+une soupe ___ | chaude | chaud
+un pull ___ | blanc | blanche
+une robe ___ | blanche | blanc
+un carton ___ | lourd | lourde
+une caisse ___ | lourde | lourd
+un ___ lit | petit | petite
+une ___ poule | petite | petit
+un garçon ___ | content | contente
+une fille ___ | contente | content
+un couteau ___ | pointu | pointue
+une porte ___ | ouverte | ouvert
+-- corrige
+le gros mouton | ask=Quel mot dit comment est le mouton ? | fill= | hint=Comment est-il ? | gros | mouton | le
+une tasse bleue | ask=Quel mot dit comment est la tasse ? | fill= | hint=Comment est-elle ? | bleue | tasse | une
+la grande sœur | ask=Quel mot dit comment est la sœur ? | fill= | hint=Comment est-elle ? | grande | sœur | la
+un lapin blanc | ask=Quel mot est le nom ? | fill= | hint=C’est un animal. | lapin | blanc | un
+une jolie fleur | ask=Quel mot est le petit mot ? | fill= | hint=Il est devant, au début. | une | jolie | fleur
+le petit train | ask=Quel mot peut-on enlever ? | fill= | hint=« le train » : ça va bien. | petit | train | le

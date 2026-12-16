@@ -1,0 +1,147 @@
+== Je lis et j’épelle | ch | hint=Je dis les lettres une par une, dans l’ordre.
+-- aide
+m, a, m, i, e | ask=Quel mot est épelé ? | hint=C’est une personne de ma famille. | mamie | mardi | midi
+l, i, v, r, e | ask=Quel mot est épelé ? | hint=Je le lis. | livre | libre | lire
+s, u, r | ask=Quel mot est épelé ? | hint=Trois lettres : s, u, r. | sur | sous | sud
+r, o, u, g, e | ask=Quel mot est épelé ? | hint=C’est une couleur. | rouge | route | bouge
+a, m, i | ask=Quel mot est épelé ? | hint=Je joue avec lui. | ami | mai | mal
+b, é, b, é | ask=Quel mot est épelé ? | hint=Il est tout petit. | bébé | bête | bobo
+-- seul
+t, u | ask=Quel mot est épelé ? | tu | ta | du
+m, a, l | ask=Quel mot est épelé ? | mal | sale | ami
+i, c, i | ask=Quel mot est épelé ? | ici | il | midi
+s, o, u, s | ask=Quel mot est épelé ? | sous | sur | nous
+j, o, u, r | ask=Quel mot est épelé ? | jour | four | joue
+n, o, i, r | ask=Quel mot est épelé ? | noir | soir | roi
+é, c, o, l, e | ask=Quel mot est épelé ? | école | colle | étoile
+p, a, r | ask=Quel mot est épelé ? | par | pour | car
+l, u, n, e | ask=Quel mot est épelé ? | lune | une | dune
+v, é, l, o | ask=Quel mot est épelé ? | vélo | vol | moto
+t, a, b, l, e | ask=Quel mot est épelé ? | table | sable | tarte
+r, o, b, e | ask=Quel mot est épelé ? | robe | rose | globe
+m, o, t, o | ask=Quel mot est épelé ? | moto | mot | loto
+s, a, c | ask=Quel mot est épelé ? | sac | lac | car
+p, o, r, t, e | ask=Quel mot est épelé ? | porte | poste | forte
+t, o, m, a, t, e | ask=Quel mot est épelé ? | tomate | tome | pirate
+f, o, u, r | ask=Quel mot est épelé ? | four | jour | pour
+c, a, b, a, n, e | ask=Quel mot est épelé ? | cabane | banane | cane
+j, u, p, e | ask=Quel mot est épelé ? | jupe | juge | pape
+m, u, r | ask=Quel mot est épelé ? | mur | dur | mule
+-- corrige
+école | ask=Par quelle lettre commence ce mot ? | hint=Je regarde bien l’accent. | é | e | è
+livre | ask=Combien de lettres dans ce mot ? | hint=l, i, v, r, e. | 5 | 4 | 6
+jour | ask=Combien de lettres dans ce mot ? | hint=j, o, u, r. | 4 | 3 | 5
+moto | ask=Quelle lettre est là deux fois ? | hint=m, o, t, o. | o | m | t
+rouge | ask=Quelle est la dernière lettre ? | hint=Je ne l’entends pas. | e | g | r
+sac | ask=Quelle est la dernière lettre ? | hint=J’entends [k] à la fin. | c | s | a
+
+== J’écris chaque son | ch | ask=Quelle lettre manque ? | hint=Je dis le mot tout doucement. | fill=hl
+-- aide
+un li___re | hint=J’entends [v]. Je le lis. | v | f | b
+une ro___e | hint=J’entends [b]. Elle est dans l’armoire. | b | d | p
+l’é___ole | hint=J’entends [k]. J’y vais le matin. | c | t | l
+un vé___o | hint=J’entends [l]. Il a deux roues. | l | r | n
+une to___ate | hint=J’entends [m]. Elle est rouge. | m | n | p
+la ta___le | hint=J’entends [b]. Je mange dessus. | b | d | t
+-- seul
+une mo___o | t | d | p
+un a___imal | n | l | r
+le ma___di | r | l | n
+une por___e | t | d | p
+le bé___é | b | d | p
+un pi___ate | r | l | n
+une ba___ane | n | m | l
+la sa___ade | l | r | n
+un la___abo | v | f | b
+une fa___ine | r | l | n
+une ca___ane | b | d | p
+du su___re | c | t | p
+un do___ino | m | n | l
+un ro___ot | b | d | p
+la ___oto | m | n | l
+une ca___te | r | l | n
+un ___apin | l | r | n
+une ju___e | p | b | d
+une ti___elire | r | l | n
+un ar___re | b | d | p
+-- corrige
+noir | ask=Quelles lettres font le son [oi] ? | fill= | hint=Comme dans « roi ». | o et i | o et u | a et i
+rouge | ask=Quelles lettres font le son [ou] ? | fill= | hint=Comme dans « loup ». | o et u | o et i | o et n
+mamie | ask=Quelle lettre est muette ? | fill= | hint=Je ne l’entends pas, à la fin. | e | i | a
+sous | ask=Quelle lettre est muette ? | fill= | hint=Je ne l’entends pas, à la fin. | le s de la fin | le s du début | le u
+ici | ask=Quelle lettre fait le son [s] ? | fill= | hint=Elle est devant un i. | c | i
+école | ask=Quel signe y a-t-il sur la première lettre ? | fill= | hint=é : je le dis avec la bouche étirée. | un accent | une cédille | un point
+
+== Un mot qui ressemble | ch | ask=Quel mot finit avec les mêmes lettres ? | hint=Je regarde la fin des deux mots.
+-- aide
+rouge | hint=Je regarde : -ouge. | bouge | route | ronde
+table | hint=Je regarde : -able. | sable | balle | tarte
+lune | hint=Je regarde : -une. | dune | lame | lutte
+livre | hint=Je regarde : -ivre. | vivre | lire | vite
+porte | hint=Je regarde : -orte. | forte | corde | pote
+robe | hint=Je regarde : -obe. | globe | rose | bosse
+-- seul
+moto | photo | mode | motte
+mur | dur | mule | rue
+sac | lac | sale | sec
+tomate | pirate | tomber | patte
+cabane | banane | cabine | balade
+midi | samedi | mini | demain
+mal | bal | malin | mare
+poche | cloche | pomme | pêche
+folle | colle | fable | flèche
+rose | pose | robe | roche
+sol | vol | sale | os
+farine | marine | farce | rire
+carte | tarte | carré | code
+canal | animal | cane | canard
+salade | malade | salle | dame
+mardi | lundi | madame | marin
+bonjour | autour | bonbon | route
+rire | dire | roi | riz
+cube | tube | cuve | bulle
+fil | avril | file | lit
+-- corrige
+rouge et bouge | ask=Quelles lettres sont pareilles ? | hint=Je regarde la fin des mots. | o, u, g, e | r, o, u | b, o, u
+table et sable | ask=Quelles lettres sont pareilles ? | hint=Je regarde la fin des mots. | a, b, l, e | t, a, b | s, a, b
+lac et sac | ask=Quelle lettre change ? | hint=Je regarde le début des mots. | la première | la dernière
+dur et mur | ask=Quelle lettre change ? | hint=Je regarde le début des mots. | la première | la dernière
+sol et sac | ask=Quelle lettre est pareille ? | hint=Je regarde le début des mots. | la première | la dernière
+carte et tarte | ask=Je sais écrire « carte ». Que faut-il changer pour écrire « tarte » ? | hint=c… t… | la première lettre | la dernière lettre
+
+== Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je lis toute la phrase. | fill=hl
+-- aide
+Le chat dort ___ la chaise. | hint=Il est caché en bas. | sous | tu | noir
+Je lis un ___. | hint=Il a des pages. | livre | four | vélo
+La tomate est ___. | hint=C’est sa couleur. | rouge | jour | école
+Mon ___ a pris son biberon. | hint=Il est tout petit. | bébé | mur | sac
+Le matin, je vais à l’___. | hint=Il y a la classe et la cour. | école | ami | lune
+Tom joue avec son ___. | hint=C’est un copain. | ami | jour | midi
+-- seul
+J’ai ___ au ventre. | mal | par | sur
+Il fait ___ : je me lève. | jour | sous | robe
+Le corbeau est ___. | noir | midi | tu
+Viens ___, près de moi. | ici | il | la
+Ma ___ fait un gâteau. | mamie | table | porte
+Je roule à ___. | vélo | table | lune
+La nuit, je vois la ___. | lune | jupe | tomate
+Papa ferme la ___. | porte | lune | moto
+Je pose mon verre ___ la table. | sur | tu | mal
+Mets ton cahier dans ton ___. | sac | mur | four
+Le gâteau cuit dans le ___. | four | mur | vélo
+Nous mangeons à ___. | midi | mal | noir
+Léa met sa ___ bleue. | robe | lune | table
+La ___ roule vite. | moto | salade | porte
+Le chien passe ___ la porte. | par | ma | tu
+Je mange de la ___ verte. | salade | moto | jupe
+___ as une belle moto. | Tu | Il | La
+Lili a perdu ___ gomme. | sa | il | tu
+Il grimpe sur le ___ du jardin. | mur | midi | jour
+Le singe mange une ___. | banane | cabane | moto
+-- corrige
+Le vélo est sous la table. | ask=Où est le vélo ? | fill= | hint=sous : en bas. | en bas | en haut
+Le sac est sur le lit. | ask=Quel mot dit où est le sac ? | fill= | hint=Il est en haut du lit. | sur | sac | lit
+Papa est ici. | ask=Combien de mots dans cette phrase ? | fill= | hint=Papa, est, ici. | 3 | 2 | 4
+Mon ami a une moto rouge. | ask=Quel mot dit la couleur ? | fill= | hint=C’est comme une tomate. | rouge | moto | ami
+Il a mal à midi. | ask=Quel mot dit quand ? | fill= | hint=C’est l’heure de manger. | midi | mal | il
+Tu lis un livre. | ask=Quel mot a 5 lettres ? | fill= | hint=Je compte les lettres. | livre | lis | un

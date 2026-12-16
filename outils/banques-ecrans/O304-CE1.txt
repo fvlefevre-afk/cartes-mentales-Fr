@@ -1,0 +1,147 @@
+== J’écris chaque son | ch | ask=Quelle lettre manque ? | hint=Je dis le mot lentement, son par son. | fill=hl
+-- aide
+un ar___re | hint=J’entends [b]. Il a des feuilles. | b | d | p
+la ri___ière | hint=J’entends [v]. L’eau coule. | v | f | b
+une pa___e | hint=J’entends [j] : devant e, j’écris g. C’est dans un livre. | g | v | r
+un doc___eur | hint=J’entends [t]. Il soigne. | t | d | p
+le jar___in | hint=J’entends [d]. Il y pousse des fleurs. | d | t | b
+la ca___te | hint=J’entends [r]. Elle montre la route. | r | l | n
+-- seul
+la vi___le | l | r | n
+un vil___age | l | r | n
+un mou___on | t | d | p
+la ___ontagne | m | n | p
+un ma___in | t | d | b
+une ta___le | b | d | p
+le che___in | m | n | v
+une tar___ine | t | d | p
+un ani___al | m | n | l
+la ca___ane | b | d | p
+une por___e | t | d | p
+un fac___eur | t | d | p
+la far___ne | i | a | o
+le fro___age | m | n | b
+une é___ole | c | t | p
+une sa___ade | l | r | n
+une ta___te | r | l | n
+un pan___alon | t | d | b
+la cui___ine | s | t | f
+une ba___ane | n | m | l
+-- corrige
+une page | ask=Quel son fait le g dans ce mot ? | fill= | hint=Après le g, il y a un e. | [j], comme dans « jour » | [g], comme dans « gare »
+la ville | ask=Combien y a-t-il de l dans ce mot ? | fill= | hint=v, i, l, l, e. | 2 | 1 | 3
+un arbre | ask=Combien de lettres dans ce mot ? | fill= | hint=a, r, b, r, e. | 5 | 4 | 6
+la lune | ask=Quelle lettre est muette ? | fill= | hint=Je ne l’entends pas, à la fin. | e | u | n
+un docteur | ask=Quelle lettre fait le son [k] ? | fill= | hint=Elle est avant le t. | c | t | d
+une rivière | ask=Quel signe y a-t-il sur le premier e ? | fill= | hint=J’entends [è]. | un accent grave | un accent aigu | une cédille
+
+== Les sons à deux ou trois lettres | ch | ask=Que faut-il écrire ? | hint=Je dis le mot et j’écoute le son qui manque. | fill=hl
+-- aide
+le s___r | hint=J’entends [oi], comme dans « roi ». La nuit arrive. | oi | ou | on
+une fl___r | hint=J’entends [eu], comme dans « peur ». Elle sent bon. | eu | ou | oi
+un j___r | hint=J’entends [ou], comme dans « loup ». Il y en a sept dans la semaine. | ou | eu | oi
+un lap___ | hint=J’entends [in], comme dans « main ». C’est un animal. | in | on | an
+une mais___ | hint=J’entends [on], comme dans « pont ». J’y habite. | on | in | an
+un vol___r | hint=J’entends [eu], comme dans « peur ». La police le cherche. | eu | ou | oi
+-- seul
+le r___ du château | oi | ou | eu
+la coul___r | eu | ou | oi
+un nuage n___r | oi | eu | ou
+b___re de l’eau | oi | eu | an
+un j___eur de ballon | ou | on | oi
+v___r la mer | oi | ou | on
+un fact___r | eu | oi | ou
+le mat___ | in | an | ou
+un bouch___ | on | in | oi
+un p___sson | oi | ou | an
+une r___te | ou | oi | in
+av___r faim | oi | eu | ou
+un dans___r | eu | ou | oi
+un sap___ | in | an | ou
+la v___ture | oi | ou | an
+un chant___r | eu | oi | ou
+un m___ton | ou | oi | in
+le jard___ | in | an | ou
+une ét___le | oi | ou | eu
+une p___le | ou | on | in
+-- corrige
+la couleur | ask=Quels sons à deux lettres y a-t-il ? | fill= | hint=cou-leur. | ou et eu | ou et oi | on et eu
+un miroir | ask=Quelles lettres font le son [oi] ? | fill= | hint=mi-roir. | o et i | o et u | e et u
+le docteur | ask=Quelles lettres font le son de la fin ? | fill= | hint=doc-teur. | e, u, r | o, i, r | o, u, r
+le trottoir | ask=Quelles lettres font le son de la fin ? | fill= | hint=trot-toir. | o, i, r | e, u, r | o, u, r
+le bonjour | ask=Quelles lettres font le son de la fin ? | fill= | hint=bon-jour. | o, u, r | o, i, r | e, u, r
+le mouchoir | ask=Quels sons à deux lettres y a-t-il ? | fill= | hint=mou-choir. | ou et oi | ou et eu | on et oi
+
+== Les mots qui se ressemblent | ch | ask=Quel mot finit avec les mêmes lettres ? | hint=Je regarde la fin des deux mots.
+-- aide
+noir | hint=Je regarde : -oir. | miroir | joueur | autour
+fleur | hint=Je regarde : -eur. | couleur | voir | four
+page | hint=Je regarde : -age. | village | neige | tigre
+lune | hint=Je regarde : -une. | prune | laine | plume
+rivière | hint=Je regarde : -ière. | lumière | poire | livre
+arbre | hint=Je regarde : -bre. | chambre | arme | barque
+-- seul
+facteur | docteur | facture | sauter
+avoir | pouvoir | avion | leur
+boire | histoire | boîte | barre
+carte | tarte | carré | corde
+ville | mille | vite | vide
+jardin | lapin | jardinier | janvier
+matin | cousin | matelas | maman
+maison | saison | malin | mars
+table | sable | balle | tablier
+jour | tour | joue | journal
+école | parole | écrire | étoile
+montagne | campagne | montage | monter
+tomate | pirate | tomber | moteur
+farine | cuisine | farce | marin
+cheval | animal | cheveu | chenille
+salade | promenade | saleté | sale
+route | toute | rouge | roue
+porte | sorte | portail | pont
+mouton | bouton | moutarde | mouche
+image | nuage | imaginer | ami
+-- corrige
+voleur et joueur | ask=Quelles lettres sont pareilles à la fin ? | hint=Je regarde les trois dernières lettres. | e, u, r | o, l, e | o, i, r
+soir et noir | ask=Quelle lettre change ? | hint=Je regarde bien le début. | la première | la dernière
+couleur | ask=Quel mot m’aide à écrire la fin de ce mot ? | hint=Je cherche un mot qui finit pareil. | chaleur | couloir | culotte
+village et nuage | ask=Quelles lettres sont pareilles à la fin ? | hint=Je regarde les trois dernières lettres. | a, g, e | l, a, g | u, a, g
+boire et poire | ask=Je sais écrire « boire ». Que faut-il changer pour écrire « poire » ? | hint=b… p… | la première lettre | la dernière lettre
+ville et mille | ask=Combien y a-t-il de l dans chaque mot ? | hint=Je regarde au milieu. | 2 | 1 | 3
+
+== Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase. | fill=hl
+-- aide
+La nuit, la ___ brille. | hint=Elle est ronde et blanche, dans le ciel. | lune | ville | page
+Le ___ apporte les lettres. | hint=Il passe devant les maisons. | facteur | voleur | miroir
+L’oiseau fait son nid dans un ___. | hint=Il a des branches. | arbre | jour | roi
+Tourne la ___ de ton livre. | hint=Elle est en papier. | page | fleur | rivière
+Le ___ porte une couronne. | hint=Il habite un château. | roi | docteur | soir
+J’ai soif : je vais ___ de l’eau. | hint=J’ouvre la bouche, je prends un verre. | boire | voir | avoir
+-- seul
+Le poisson nage dans la ___. | rivière | couleur | page
+Je suis malade : je vais chez le ___. | docteur | joueur | village
+La rose est une ___. | fleur | lune | ville
+Dans la ___, il y a de grands immeubles. | ville | fleur | page
+De quelle ___ est ton vélo ? | couleur | rivière | carte
+La police arrête le ___. | voleur | soir | jardin
+Je cherche la route sur la ___. | carte | lune | fleur
+Le ___ lance la balle. | joueur | jour | miroir
+Sans lumière, il fait ___. | noir | soir | voir
+Le ___, je me couche tôt. | soir | roi | noir
+Je veux ___ ce film au cinéma. | voir | boire | noir
+Demain, tu vas ___ huit ans. | avoir | boire | voir
+Il y a sept ___ dans la semaine. | jours | fleurs | cartes
+Mon ___ a une petite église. | village | facteur | voleur
+Je ferme la ___ à clé. | porte | montagne | salade
+Maman plante des tomates dans le ___. | jardin | matin | cheval
+On fait du ski à la ___. | montagne | tartine | cabane
+Le ___, je prends mon petit déjeuner. | matin | lapin | mouton
+Je monte sur mon ___ au galop. | cheval | nuage | fromage
+Tu écris au tableau de l’___. | école | arbre | étoile
+-- corrige
+Le soir, la lune se lève. | ask=Quel mot dit quand ? | fill= | hint=C’est la fin du jour. | soir | lune | lève
+La couleur de la fleur est jolie. | ask=Quels mots finissent pareil ? | fill= | hint=-eur. | couleur et fleur | fleur et jolie
+Le roi veut voir le village. | ask=Combien de mots ont « oi » ? | fill= | hint=roi, voir… | 2 | 1 | 3
+Le facteur marche dans la ville. | ask=Quel mot est une personne ? | fill= | hint=Il apporte les lettres. | facteur | ville | marche
+Je vais boire à la rivière. | ask=Quel mot a un accent ? | fill= | hint=J’entends [è]. | rivière | boire | vais
+Le docteur regarde la carte. | ask=Quel mot finit comme « joueur » ? | fill= | hint=-eur. | docteur | carte | regarde

@@ -1,6 +1,9 @@
 """Cartes des cases du CP et du CE1 qui avaient des fiches mais pas de carte interactive (16/12/2026, accord de l'enseignante, idée 430 i et o de Boussole, dépôt `tableau-de-bord-competences`) :
 G11-CE1 (pronom personnel sujet, compétence G6), O11-CE1 (suffixe -eur et préfixe re-, compétence O6), V18-CE1 et V9-CP (réemployer le vocabulaire, compétence V9).
 Le code est l'IDENTITÉ de la case dans Boussole (`idLeconCartes`, 17zy), pas le code de compétence. Même démarche que `v_cp_ce1.py` et `o_cp_ce1.py` (trois cadres, texte gros, la fille et le garçon).
+Sept autres le même jour (demande de l'enseignante) : G204-CP et G304-CE1 (groupe nominal, cases G4 du CP et G10 du CE1), V204-CP (préfixes et suffixes, case V4), O204-CP et O304-CE1 (mots réguliers et
+fréquents, cases O4 et O9), O206-CP (refaire, défaire, fermette, case O5), O205-CE1 (mots invariables, case O10). L'identité de ces cases (G4-CP, O9-CE1…) est DÉJÀ le nom d'une autre carte (« Les boîtes à mots »,
+« Le g ») : elles prennent le code interne de la banque de fiches de la case (RCC_PROPRE, `edl/outils/c`), relié par LECONS_BANQUE (17zy). Ce code n'est pas écrit sur l'image de la carte (il ne dirait rien à personne).
 Les exercices sont écrits à la main dans `outils/banques-ecrans/<id>.txt` (source unique) ; les premiers « Avec aide » de chaque écran servent aussi d'exercices de départ de la leçon.
 Usage : python3 outils/lecons/cases_cp_ce1.py [ids]  puis  python3 outils/inserer.py <ids>, copier outils/sortie/<id>map.html dans cartes-html/<id>.html, python3 outils/integrer_images.py,
 python3 outils/classes_cp_ce1.py, python3 outils/banques_ecrans.py."""
@@ -17,6 +20,9 @@ COUL = {'vert': '#23845a', 'rouge': '#c62828', 'bleu': '#1f5fc4', 'orange': '#e6
 FAM = {'G': 'Grammaire', 'O': 'Orthographe', 'V': 'Vocabulaire'}
 PRON = lambda t: f'<b style="color:#8e44c9">{t}</b>'
 
+LIBRE = {'G204-CP': {'plusieurs', 'seul', 'seule', 'féminin', 'masculin'}, 'G304-CE1': {'déterminant', 'adjectif', 'nominal', 'groupe'}, 'V204-CP': {'encore', 'fois', 'contraire', 'petite', 'ette'}, 'O206-CP': {'encore', 'fois', 'contraire', 'petite', 'puis'},
+         'O204-CP': set(), 'O304-CE1': set(), 'O205-CE1': {'quand', 'combien', 'invariable'}}   # consigne ou réponse propre à ces cartes
+_e = lambda t: f'<span class="e">{t}</span>'   # morceau surligné
 # cadres : (id, titre, couleur, texte, exemple) ; écrans : (cadre, picto, titre, guide, bulle, étapes de « Je regarde »)
 CARTES = {
  'G11-CE1': dict(belt='Rose', titre='Le pronom personnel sujet', sous='je, tu, il, elle, nous, vous, ils, elles', nuage='Le pronom<br>sujet', tn=34,
@@ -51,6 +57,62 @@ CARTES = {
           ('b', 'loupe', 'Je choisis le mot', 'boy', 'Je dis toute la phrase.', ['Je bois de l’…', ('Je bois de l’*eau*.', 'Je dis la phrase : ça va.')]),
           ('c', 'bulle', 'Je devine', 'girl', 'J’écoute toute la devinette.', ['Je miaule. Qui suis-je ?', ('*le chat*', 'Le chat miaule.')]),
           ('b', 'coche', 'La phrase qui va bien', 'boy', 'Est-ce possible pour de vrai ?', ['sucre', ('Je mets du *sucre* dans mon yaourt.', 'C’est possible : la phrase va bien.')])]),
+ 'G204-CP': dict(belt='Orange', titre='Le groupe du nom', sous='le petit mot, le nom, le mot qui dit comment', nuage='Les mots<br>vont<br>ensemble', tn=36,
+  cadres=[('a', 'Le petit mot et le nom', 'orange', 'je dis les deux mots', f'{_e("un")} chien · {_e("des")} chiens'),
+          ('b', 'Je trie', 'bleu', 'un seul ou plusieurs ?<br>masculin ou féminin ?', 'un roi · une reine<br>des rois'),
+          ('c', 'Le mot qui dit comment', 'vert', 'Comment est-il ?', f'le loup <b style="color:#23845a">noir</b> · la vache <b style="color:#23845a">noire</b>')],
+  ecrans=[('a', 'etiquette', 'Le petit mot et le nom', 'girl', 'Je dis le petit mot et le nom ensemble.', ['un chien', ('*un* chien', 'Le petit mot « un » va avec « chien ».'), ('*des* chiens', 'Il y en a plusieurs : je dis « des ».')]),
+          ('b', 'loupe', 'Un seul ou plusieurs', 'boy', 'J’écoute le petit mot.', ['une étoile', ('*une* étoile', '« une » : une seule étoile.'), ('*des* étoiles', '« des » : plusieurs étoiles.')]),
+          ('b', 'etiquette', 'Masculin ou féminin', 'girl', 'un, le : masculin. une, la : féminin.', ['un roi · une reine', ('*un* roi', '« un » : c’est masculin.'), ('*une* reine', '« une » : c’est féminin.')]),
+          ('c', 'bulle', 'Le mot qui dit comment', 'boy', 'Comment est-il ? Comment est-elle ?', ['le loup', ('le loup *noir*', '« noir » dit comment est le loup.'), ('la vache *noire*', '« la vache » : féminin, je dis « noire ».')])]),
+ 'G304-CE1': dict(belt='Orange', titre='Le groupe nominal', sous='déterminant, nom, adjectif', nuage='Le groupe<br>nominal', tn=36,
+  cadres=[('a', 'Déterminant + nom', 'bleu', 'les deux mots obligatoires', '<b style="color:#d9730d">le</b> <b style="color:#1f5fc4">chat</b>'),
+          ('b', 'Avec un adjectif', 'vert', 'il dit comment c’est', 'le <b style="color:#23845a">petit</b> chat<br>le chat <b style="color:#23845a">noir</b>'),
+          ('c', 'Je le trouve', 'orange', 'je cherche le déterminant, puis le nom', '<u>Le petit chat</u> dort.')],
+  ecrans=[('a', 'loupe', 'Groupe nominal ou pas ?', 'girl', 'Il faut un déterminant et un nom.', ['le chat', ('*le chat*', 'le : déterminant. chat : nom. C’est un groupe nominal.'), ('il dort', 'Pas de nom, mais un verbe : ce n’est pas un groupe nominal.')]),
+          ('a', 'etiquette', 'Le rôle de chaque mot', 'boy', 'Je regarde chaque mot du groupe.', ['le chat noir', ('*le* chat noir', 'le : le déterminant, devant le nom.'), ('le *chat* noir', 'chat : le nom.'), ('le chat *noir*', 'noir : l’adjectif, il dit comment est le chat.')]),
+          ('b', 'remplacer', 'J’ajoute un adjectif', 'girl', 'L’adjectif dit comment c’est.', ['un cheval', ('un cheval *rapide*', 'rapide : il dit comment est le cheval.')]),
+          ('c', 'liste', 'Dans la phrase', 'boy', 'Je cherche le déterminant, puis le nom.', ['Le petit chat dort.', ('*Le petit chat* dort.', 'Le : déterminant. petit : adjectif. chat : nom.')])]),
+ 'V204-CP': dict(belt='Verte', titre='Ce qu’on ajoute au mot', sous='re-, dé-, -ier, -eur, -ette', nuage='J’ajoute un<br>morceau,<br>le sens<br>change', tn=30,
+  cadres=[('a', 'Au début : re-, dé-', 'violet', 'encore une fois, le contraire', f'{_e("re")}faire : encore une fois<br>{_e("dé")}faire : le contraire'),
+          ('b', 'À la fin : -ier, -eur', 'vert', 'un arbre, une personne', f'un ros{_e("ier")}<br>un ferm{_e("ier")}<br>un march{_e("eur")}'),
+          ('c', 'À la fin : -ette', 'orange', 'c’est petit', f'une fille → une fill{_e("ette")}')],
+  ecrans=[('a', 'etiquette', 'Encore une fois', 'girl', 're- au début : encore une fois.', ['refaire', ('*re*faire', 'Je fais encore une fois.')]),
+          ('a', 'remplacer', 'Encore ou le contraire ?', 'boy', 're- : encore une fois. dé- : le contraire.', ['refaire · défaire', ('*re*faire', 'Faire encore une fois.'), ('*dé*faire', 'Le contraire de faire.')]),
+          ('b', 'loupe', 'Une personne ou un arbre ?', 'girl', 'Je cherche le petit mot caché.', ['un fermier', ('un ferm*ier*', 'Il travaille à la ferme : c’est une personne.'), ('un palm*ier*', 'Il a des palmes : c’est un arbre.')]),
+          ('c', 'bulle', 'Plus petit', 'boy', '-ette à la fin : petit.', ['une fillette', ('une fill*ette*', 'C’est une petite fille.')])]),
+ 'O204-CP': dict(belt='Verte', titre='Les mots que je sais écrire', sous='j’épelle, je cache, j’écris', nuage='Je sais<br>écrire ces<br>mots', tn=36,
+  cadres=[('a', 'J’épelle le mot', 'vert', 'je lis, j’épelle, je cache, j’écris', '<b>papa</b> : p · a · p · a'),
+          ('b', 'J’écris chaque son', 'bleu', 'je dis le mot tout doucement', 'la p · i · l · e'),
+          ('c', 'Un mot qui ressemble', 'orange', 'je regarde la fin', f'j{_e("our")} → f{_e("our")}')],
+  ecrans=[('a', 'loupe', 'Je lis et j’épelle', 'girl', 'Je dis les lettres une par une.', ['papa', ('*p, a, p, a*', 'Quatre lettres : je les dis dans l’ordre.')]),
+          ('b', 'etiquette', 'J’écris chaque son', 'boy', 'Je dis le mot tout doucement.', ['une pile', ('une p*i*le', 'J’entends [p], [i], [l] : j’écris chaque son. Le e est muet.')]),
+          ('c', 'remplacer', 'Un mot qui ressemble', 'girl', 'Je regarde la fin des mots.', ['jour', ('j*our*', 'Je sais écrire « jour ».'), ('f*our*', 'Je sais aussi écrire « four » : c’est la même fin.')]),
+          ('a', 'coche', 'Le mot dans la phrase', 'boy', 'Je lis toute la phrase.', ['Le bateau est sur l’…', ('Le bateau est sur l’*eau*.', 'Je relis : la phrase va bien.')])]),
+ 'O206-CP': dict(belt='Bleue', titre='refaire, défaire, fermette', sous='bien écrire re-, dé- et -ette', nuage='Des mots<br>avec re-, dé-<br>et -ette', tn=32,
+  cadres=[('a', 'J’ajoute re- ou dé-', 'violet', 'au début du mot', f'faire → {_e("re")}faire<br>faire → {_e("dé")}faire'),
+          ('b', 'J’ajoute -ette', 'orange', 'à la fin du mot : petit', f'ferme → ferm{_e("ette")}'),
+          ('c', 'Le petit mot caché', 'vert', 'il m’aide à écrire', 're<b>copier</b> → copier')],
+  ecrans=[('a', 'etiquette', 'J’ajoute re-', 'girl', 're- : encore une fois.', ['Je fais encore une fois.', ('Je *re*fais.', 'J’écris re- devant « fais ».')]),
+          ('a', 'remplacer', 'J’ajoute dé-', 'boy', 'dé- : le contraire.', ['Je fais un nœud, puis je le…', ('Je *dé*fais le nœud.', 'J’écris dé- devant « fais ».')]),
+          ('b', 'etiquette', 'J’ajoute -ette', 'girl', '-ette à la fin : petit.', ['une petite ferme', ('une ferm*ette*', 'J’écris -ette à la fin : e, t, t, e.')]),
+          ('c', 'loupe', 'Le petit mot caché', 'boy', 'Je cache le début ou la fin.', ['recopier', ('re*copier*', 'Je cache re- : je vois « copier ».')])]),
+ 'O304-CE1': dict(belt='Blanche', titre='Les mots les plus employés', sous='j’écoute chaque son', nuage='Je sais<br>écrire ces<br>mots', tn=36,
+  cadres=[('a', 'J’écris chaque son', 'vert', 'je dis le mot lentement', 'une v · a · l · i · s · e'),
+          ('b', 'Ils se ressemblent', 'orange', 'je range les mots', f's{_e("oir")} · n{_e("oir")}<br>p{_e("eur")} · coul{_e("eur")}'),
+          ('c', 'Dans la phrase', 'bleu', 'je relis ma phrase', 'La <b>neige</b> tombe en hiver.')],
+  ecrans=[('a', 'loupe', 'J’écris chaque son', 'girl', 'Je dis le mot lentement, son par son.', ['une valise', ('une *v*alise', 'J’entends [v] : j’écris v.'), ('une va*l*ise', 'J’entends [l] : j’écris l.')]),
+          ('b', 'etiquette', 'Les sons à deux ou trois lettres', 'boy', 'J’écoute le son et je choisis les lettres.', ['un tiroir', ('un tir*oi*r', 'J’entends [oi] : j’écris o, i.'), ('la p*eu*r', 'J’entends [eu] : j’écris e, u.')]),
+          ('b', 'liste', 'Les mots qui se ressemblent', 'girl', 'Je regarde la fin des mots.', ['un balai', ('un bal*ai*', 'Je sais écrire « balai ».'), ('un ess*ai*', '« essai » a la même fin.')]),
+          ('c', 'coche', 'Le mot dans la phrase', 'boy', 'Je relis toute la phrase.', ['En hiver, il tombe de la…', ('En hiver, il tombe de la *neige*.', 'Je relis : la phrase a du sens.')])]),
+ 'O205-CE1': dict(belt='Jaune', titre='Les mots invariables', sous='ils ne changent jamais', nuage='Les mots<br>invariables', tn=34,
+  cadres=[('a', 'Il ne change jamais', 'rouge', 'toujours écrit pareil', 'un chat <b>dessus</b><br>des chats <b>dessus</b>'),
+          ('b', 'Où, quand, combien', 'bleu', 'je pose la question', 'où ? <b>ailleurs</b><br>quand ? <b>demain</b><br>combien ? <b>tellement</b>'),
+          ('c', 'La fin du mot', 'vert', 'je le range avec ceux qui lui ressemblent', f't{_e("ôt")} · plut{_e("ôt")} · sou{_e("s")} · dessou{_e("s")}')],
+  ecrans=[('b', 'bulle', 'Où, quand ou combien ?', 'girl', 'Où ? Quand ? Combien ?', ['ailleurs, demain, tellement', ('*ailleurs*', 'Où est-il ? Ailleurs.'), ('*demain*', 'Quand vient-il ? Demain.'), ('*tellement*', 'Combien en a-t-il ? Tellement !')]),
+          ('a', 'loupe', 'Invariable ou pas ?', 'boy', 'Est-ce que ce mot peut changer ?', ['Le livre est dessus.', ('Les livres sont *dessus*.', '« dessus » ne change pas : il est invariable.'), ('Les livre*s* sont dessus.', '« livre » a pris un s : il peut changer.')]),
+          ('b', 'coche', 'Le mot dans la phrase', 'girl', 'Je relis toute la phrase.', ['Je viendrai…', ('Je viendrai *demain*.', 'Quand ? Demain : la phrase a du sens.')]),
+          ('c', 'etiquette', 'La fin du mot', 'boy', 'Je pense aux mots qui lui ressemblent.', ['tôt', ('t*ôt*', 'Je sais écrire « tôt ».'), ('plut*ôt*', '« plutôt » a la même fin.')])]),
 }
 
 def faire(lid):
@@ -62,10 +124,10 @@ def faire(lid):
         if k == 'b': b['avatar'] = ('girl', 1255, 285); b['html'] = P_(texte, 24, 'padding-right:70px') + EX(ex, 25, 'margin-right:118px')
         if k == 'c': b['avatar'] = ('boy', 392, 610); b['html'] = '<div style="padding-left:120px">' + P_(texte, 24) + EX(ex, 28) + '</div>'
         boxes.append(b)
-    out, zones = build(lid, c['nuage'], f'{FAM[code[0]]} — {code} — {niv}', '', boxes, title_size=c['tn'])
+    out, zones = build(lid, c['nuage'], f'{FAM[code[0]]} — {niv}' if len(code) > 3 else f'{FAM[code[0]]} — {code} — {niv}', '', boxes, title_size=c['tn'])
     ecrans = []
     for k, picto, titre, guide, bulle, etapes in c['ecrans']:
-        b = B[titre]; vus = mots(' '.join(e if isinstance(e, str) else e[0] for e in etapes)) - CONSIGNE
+        b = B[titre]; vus = mots(' '.join(e if isinstance(e, str) else e[0] for e in etapes)) - CONSIGNE - LIBRE.get(lid, set())
         for part, L in b.items():      # aucun mot de « Je regarde » dans les exercices (banques_ecrans.py ne le vérifie que pour les leçons du CM1)
             for x in L:
                 r = vus & mots(x['p'] + ' ' + ' '.join(' '.join(t.get('choose', [])) + ' ' + t.get('ask', '') for t in x['tasks']))

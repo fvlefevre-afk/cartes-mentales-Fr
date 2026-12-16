@@ -1,0 +1,147 @@
+== Groupe nominal ou pas ? | ch | ask=Lequel est un groupe nominal ? | hint=Je cherche un déterminant et un nom.
+-- aide
+— | hint=« mon » est un déterminant, « cahier » est un nom. | mon cahier | il écrit | très bien
+— | hint=« les » est un déterminant, « oiseaux » est un nom. | les oiseaux | ils volent | dehors
+— | hint=« une » est un déterminant, « pomme » est un nom. | une pomme | je mange | souvent
+— | hint=« ta » est un déterminant, « sœur » est un nom. | ta sœur | elle danse | avec
+— | hint=« des » est un déterminant, « nuages » est un nom. | des nuages | il pleut | demain
+— | hint=« la » est un déterminant, « plage » est un nom. | la plage | nous nageons | loin
+-- seul
+— | un camion | il roule | vite
+— | ma trousse | tu ranges | dedans
+— | les enfants | ils jouent | toujours
+— | le petit lapin | il saute | partout
+— | une histoire drôle | je raconte | encore
+— | son grand frère | elle appelle | ici
+— | des bottes jaunes | vous sautez | beaucoup
+— | la vieille maison | on visite | après
+— | un gâteau | elle mélange | puis
+— | ses lunettes | il cherche | dessous
+— | une longue route | nous marchons | longtemps
+— | le vent froid | il souffle | fort
+— | nos voisins | ils arrivent | bientôt
+— | cette fleur | tu arroses | souvent
+— | mon écharpe | je noue | autour
+— | les feuilles mortes | elles tombent | déjà
+— | un bon livre | tu lis | lentement
+— | votre classe | vous entrez | ensemble
+— | ce gros nuage | il avance | doucement
+— | des amis gentils | on partage | gentiment
+-- corrige
+le facteur | ask=Pourquoi est-ce un groupe nominal ? | hint=le : déterminant. facteur : nom. | Il y a un déterminant et un nom. | Il y a un verbe.
+elle dessine | ask=Pourquoi n’est-ce pas un groupe nominal ? | hint=dessine : c’est ce qu’elle fait. | « dessine » est un verbe. | « dessine » est un nom.
+une jupe rouge | ask=Que contient ce groupe nominal ? | hint=une, jupe, rouge : trois mots. | déterminant, nom, adjectif | déterminant, adjectif, nom | déterminant, nom
+le gros ours | ask=Que contient ce groupe nominal ? | hint=le, gros, ours : trois mots. | déterminant, adjectif, nom | déterminant, nom, adjectif | déterminant, nom
+mes billes | ask=Que contient ce groupe nominal ? | hint=mes, billes : deux mots. | déterminant, nom | déterminant, nom, adjectif | nom, adjectif
+nous chantons | ask=Pourquoi n’est-ce pas un groupe nominal ? | hint=chantons : c’est ce que nous faisons. | « chantons » est un verbe. | « chantons » est un adjectif.
+
+== Le rôle de chaque mot | ch | ask=« {x} », c’est… | hint=Le déterminant est devant ; le nom dit ce que c’est ; l’adjectif dit comment c’est.
+-- aide
+la voiture rouge | x=rouge | hint=Comment est la voiture ? | un adjectif | un nom | un déterminant
+un petit jardin | x=jardin | hint=Qu’est-ce que c’est ? | un nom | un adjectif | un déterminant
+mes bottes neuves | x=mes | hint=C’est le petit mot, devant le nom. | un déterminant | un nom | un adjectif
+le gros chien | x=gros | hint=Comment est le chien ? | un adjectif | un nom | un déterminant
+une soupe chaude | x=soupe | hint=Qu’est-ce que c’est ? | un nom | un adjectif | un déterminant
+des fleurs bleues | x=des | hint=C’est le petit mot, devant le nom. | un déterminant | un nom | un adjectif
+-- seul
+la grande école | x=grande | un adjectif | un nom | un déterminant
+un crayon vert | x=crayon | un nom | un adjectif | un déterminant
+ton joli dessin | x=ton | un déterminant | un nom | un adjectif
+les feuilles jaunes | x=jaunes | un adjectif | un nom | un déterminant
+une vieille dame | x=dame | un nom | un adjectif | un déterminant
+cette longue corde | x=cette | un déterminant | un nom | un adjectif
+le lac profond | x=profond | un adjectif | un nom | un déterminant
+une lourde valise | x=valise | un nom | un adjectif | un déterminant
+nos amis fidèles | x=nos | un déterminant | un nom | un adjectif
+un lion féroce | x=féroce | un adjectif | un nom | un déterminant
+la petite souris | x=souris | un nom | un adjectif | un déterminant
+ces gants chauds | x=ces | un déterminant | un nom | un adjectif
+une nuit calme | x=calme | un adjectif | un nom | un déterminant
+le beau château | x=château | un nom | un adjectif | un déterminant
+leur nouvelle maison | x=leur | un déterminant | un nom | un adjectif
+des oiseaux rares | x=rares | un adjectif | un nom | un déterminant
+un mauvais rêve | x=rêve | un nom | un adjectif | un déterminant
+sa robe blanche | x=sa | un déterminant | un nom | un adjectif
+une fille heureuse | x=heureuse | un adjectif | un nom | un déterminant
+le premier train | x=train | un nom | un adjectif | un déterminant
+-- corrige
+le vieux pont | ask=Quel mot peut-on enlever ? | hint=« le pont » : ça va bien. | vieux | pont | le
+une poire mûre | ask=Quel mot peut-on enlever ? | hint=« une poire » : ça va bien. | mûre | poire | une
+mon cartable bleu | ask=Quel est le nom ? | hint=Qu’est-ce que c’est ? | cartable | bleu | mon
+les jeunes arbres | ask=Quel est l’adjectif ? | hint=Comment sont les arbres ? | jeunes | arbres | les
+ta petite cousine | ask=Quel est le déterminant ? | hint=Il est devant, au début. | ta | petite | cousine
+un pantalon sale | ask=Quel est l’adjectif ? | hint=Comment est le pantalon ? | sale | pantalon | un
+
+== J’ajoute un adjectif | ch | ask=Quel adjectif peut compléter le groupe nominal ? | hint=L’adjectif dit comment c’est. | fill=hl
+-- aide
+un ___ camion | hint=Comment est le camion ? | gros | route | roule
+une pomme ___ | hint=Comment est la pomme ? | rouge | arbre | mange
+le ___ bébé | hint=Comment est le bébé ? | petit | lit | dort
+des cheveux ___ | hint=Comment sont les cheveux ? | longs | têtes | coupent
+une ___ chanson | hint=Comment est la chanson ? | jolie | musique | chante
+un chemin ___ | hint=Comment est le chemin ? | étroit | forêt | marche
+-- seul
+une ___ montagne | haute | neige | grimpe
+un pull ___ | chaud | laine | porte
+la mer ___ | bleue | bateau | nage
+un ___ magicien | grand | chapeau | montre
+une sorcière ___ | méchante | balai | vole
+des chaussures ___ | neuves | pieds | courent
+un citron ___ | jaune | jus | presse
+une ___ surprise | belle | cadeau | offre
+le ciel ___ | gris | nuage | pleut
+un ___ roi | vieux | couronne | règne
+une rue ___ | calme | ville | traverse
+des gâteaux ___ | sucrés | farine | cuisent
+un ___ élève | bon | école | apprend
+une ___ maison | petite | toit | habite
+un tigre ___ | dangereux | dent | rugit
+la ___ porte | lourde | clé | ferme
+un exercice ___ | facile | crayon | travaille
+une ___ journée | mauvaise | matin | commence
+des ballons ___ | ronds | jeu | lancent
+un escargot ___ | lent | coquille | avance
+-- corrige
+un verre vide | ask=Que dit l’adjectif « vide » ? | fill= | hint=Comment est le verre ? | comment est le verre | où est le verre | qui a le verre
+une plume légère | ask=Quel mot dit comment est la plume ? | fill= | hint=Elle ne pèse pas lourd. | légère | plume | une
+le gentil voisin | ask=Où est l’adjectif ? | fill= | hint=Je cherche le nom : voisin. | avant le nom | après le nom
+un café noir | ask=Où est l’adjectif ? | fill= | hint=Je cherche le nom : café. | après le nom | avant le nom
+une lampe | ask=Y a-t-il un adjectif dans ce groupe nominal ? | fill= | hint=Est-ce qu’un mot dit comment est la lampe ? | Non : un déterminant et un nom. | Oui : « lampe » est un adjectif.
+ma veste verte | ask=Que devient ce groupe sans l’adjectif ? | fill= | hint=J’enlève le mot qui dit comment. | ma veste | verte | veste verte
+
+== Dans la phrase | ch | ask=Quel est le groupe nominal ? | hint=Je cherche le déterminant, puis le nom qui le suit.
+-- aide
+Le train arrive vite. | hint=« Le » est un déterminant. | Le train | arrive | vite
+Une abeille vole ici. | hint=« Une » est un déterminant. | Une abeille | vole | ici
+Je range ma chambre. | hint=« ma » est un déterminant. | ma chambre | Je | range
+Tu regardes les étoiles. | hint=« les » est un déterminant. | les étoiles | Tu | regardes
+Mon grand frère travaille. | hint=« Mon » est un déterminant ; il y a aussi un adjectif. | Mon grand frère | travaille
+Elle porte une robe verte. | hint=« une » est un déterminant ; il y a aussi un adjectif. | une robe verte | Elle | porte
+-- seul
+Les canards nagent bien. | Les canards | nagent | bien
+Il répare son vélo. | son vélo | Il | répare
+La petite fille sourit. | La petite fille | sourit
+Nous arrosons les fleurs. | les fleurs | Nous | arrosons
+Un gros nuage passe. | Un gros nuage | passe
+Vous ouvrez la fenêtre. | la fenêtre | Vous | ouvrez
+Le soleil brille encore. | Le soleil | brille | encore
+Elle mange un yaourt. | un yaourt | Elle | mange
+Ton voisin parle beaucoup. | Ton voisin | parle | beaucoup
+Ils traversent la rue. | la rue | Ils | traversent
+Des feuilles jaunes tombent. | Des feuilles jaunes | tombent
+Tu caches mes billes. | mes billes | Tu | caches
+Cette histoire finit bien. | Cette histoire | finit | bien
+Je dessine un château. | un château | Je | dessine
+Nos cousins arrivent demain. | Nos cousins | arrivent | demain
+Il caresse le cheval blanc. | le cheval blanc | Il | caresse
+La cloche sonne fort. | La cloche | sonne | fort
+Nous préparons une tarte. | une tarte | Nous | préparons
+Le vieux bateau coule. | Le vieux bateau | coule
+Elles choisissent des livres. | des livres | Elles | choisissent
+-- corrige
+Le lion rugit. | ask=Pourquoi « rugit » n’est-il pas dans le groupe nominal ? | hint=C’est ce que fait le lion. | C’est le verbe. | C’est un adjectif. | C’est un nom.
+Papa achète du pain frais. | ask=Quel mot est l’adjectif du groupe « du pain frais » ? | hint=Comment est le pain ? | frais | pain | du
+La maîtresse lit un livre. | ask=Combien y a-t-il de groupes nominaux ? | hint=La maîtresse ; un livre. | deux | un | trois
+Les poules picorent des graines. | ask=Combien y a-t-il de groupes nominaux ? | hint=Les poules ; des graines. | deux | un | trois
+Mon oncle rit souvent. | ask=Combien y a-t-il de groupes nominaux ? | hint=Il y a un seul déterminant. | un | deux | trois
+Je vois une grande tour. | ask=Par quoi commence le groupe nominal ? | hint=C’est le mot « une ». | par un déterminant | par un verbe | par un adjectif

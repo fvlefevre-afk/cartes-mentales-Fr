@@ -1,0 +1,147 @@
+== Où, quand ou combien ? | ch | ask=Ce mot dit-il où, quand ou combien ? | hint=Je pose la question : où ? quand ? combien ?
+-- aide
+ici | hint=Où es-tu ? Je suis ici. | où | quand | combien
+hier | hint=Quand es-tu venu ? Hier. | quand | où | combien
+trop | hint=Il y en a combien ? Il y en a trop. | combien | où | quand
+loin | hint=Où est la mer ? Elle est loin. | où | quand | combien
+bientôt | hint=Quand pars-tu ? Je pars bientôt. | quand | où | combien
+assez | hint=Tu en as combien ? J’en ai assez. | combien | où | quand
+-- seul
+près | où | quand | combien
+toujours | quand | où | combien
+beaucoup | combien | où | quand
+devant | où | quand | combien
+jamais | quand | où | combien
+peu | combien | où | quand
+derrière | où | quand | combien
+souvent | quand | où | combien
+moins | combien | où | quand
+dehors | où | quand | combien
+parfois | quand | où | combien
+autant | combien | où | quand
+dedans | où | quand | combien
+tôt | quand | où | combien
+autour | où | quand | combien
+aussitôt | quand | où | combien
+partout | où | quand | combien
+maintenant | quand | où | combien
+dessous | où | quand | combien
+longtemps | quand | où | combien
+-- corrige
+Mamie arrive bientôt. | ask=Quel mot dit quand ? | hint=Quand arrive-t-elle ? | bientôt | arrive | Mamie
+Le chat joue dehors. | ask=Quel mot dit où ? | hint=Où joue-t-il ? | dehors | joue | chat
+J’ai mangé trop de bonbons. | ask=Quel mot dit combien ? | hint=Il y en avait combien ? | trop | mangé | bonbons
+La balle est derrière toi. | ask=Quel mot dit où ? | hint=Où est la balle ? | derrière | balle | toi
+Tu chantes souvent. | ask=Quel mot dit quand ? | hint=Est-ce que cela arrive ? | souvent | chantes | Tu
+Il reste peu de pain. | ask=Quel mot dit combien ? | hint=Il en reste combien ? | peu | reste | pain
+
+== Invariable ou pas ? | ch | ask=Ce mot peut-il changer ? | hint=J’essaie avec « un » et « des », ou avec « je » et « nous ».
+-- aide
+jamais | hint=Je ne peux pas dire « un » ou « des » devant. | Non : il est invariable. | Oui : il peut changer.
+ballon | hint=un ballon, des ballons : j’ajoute un s. | Oui : il peut changer. | Non : il est invariable.
+dehors | hint=Il s’écrit toujours pareil. | Non : il est invariable. | Oui : il peut changer.
+petit | hint=petit, petite, petits : il change. | Oui : il peut changer. | Non : il est invariable.
+souvent | hint=Il s’écrit toujours pareil. | Non : il est invariable. | Oui : il peut changer.
+je joue | hint=je joue, nous jouons : le verbe change. | Oui : il peut changer. | Non : il est invariable.
+-- seul
+près | Non : il est invariable. | Oui : il peut changer.
+fleur | Oui : il peut changer. | Non : il est invariable.
+hier | Non : il est invariable. | Oui : il peut changer.
+grand | Oui : il peut changer. | Non : il est invariable.
+beaucoup | Non : il est invariable. | Oui : il peut changer.
+voiture | Oui : il peut changer. | Non : il est invariable.
+derrière | Non : il est invariable. | Oui : il peut changer.
+je mange | Oui : il peut changer. | Non : il est invariable.
+bientôt | Non : il est invariable. | Oui : il peut changer.
+rouge | Oui : il peut changer. | Non : il est invariable.
+assez | Non : il est invariable. | Oui : il peut changer.
+crayon | Oui : il peut changer. | Non : il est invariable.
+avec | Non : il est invariable. | Oui : il peut changer.
+content | Oui : il peut changer. | Non : il est invariable.
+trop | Non : il est invariable. | Oui : il peut changer.
+je saute | Oui : il peut changer. | Non : il est invariable.
+dedans | Non : il est invariable. | Oui : il peut changer.
+jardin | Oui : il peut changer. | Non : il est invariable.
+parfois | Non : il est invariable. | Oui : il peut changer.
+lourd | Oui : il peut changer. | Non : il est invariable.
+-- corrige
+les oiseaux derrière les arbres | ask=Quel mot est invariable ? | hint=Les autres sont au pluriel. | derrière | oiseaux | arbres
+Nous partons bientôt. | ask=Quel mot est invariable ? | hint=Je dis la phrase avec « je ». | bientôt | partons | Nous
+des robes trop longues | ask=Quel mot est invariable ? | hint=Je dis le groupe avec « une ». | trop | robes | longues
+Les filles jouent dehors. | ask=Quel mot est invariable ? | hint=Je dis la phrase avec « la fille ». | dehors | filles | jouent
+un chat près de deux chiens | ask=Pourquoi « près » s’écrit-il toujours pareil ? | hint=Il dit où. | C’est un mot invariable. | Il y a un seul chat. | Il y a deux chiens.
+souvent, jamais, hier | ask=Que peut-on dire de ces trois mots ? | hint=Ils disent quand. | Ils sont invariables. | Ils sont au pluriel. | Ce sont des noms.
+
+== Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase. | fill=hl
+-- aide
+Il pleut : le chien reste ___. | hint=Il n’est pas dehors. | dedans | hier | beaucoup
+___, nous étions à la piscine. | hint=C’était le jour d’avant. | Hier | Loin | Assez
+Tu as mis ___ de sel : c’est mauvais ! | hint=Il y en a plus qu’il ne faut. | trop | peu | jamais
+L’école est ___ : j’y vais à pied. | hint=Elle n’est pas loin. | près | tôt | trop
+Je me cache ___ le rideau. | hint=On ne me voit pas. | derrière | bientôt | souvent
+Une tortue ne court ___. | hint=Cela n’arrive pas. | jamais | dehors | assez
+-- seul
+La mer est très ___ : il faut six heures de train. | loin | près | hier
+Le coq chante ___ le matin. | tôt | loin | trop
+Il y a ___ d’étoiles dans le ciel. | beaucoup | dehors | hier
+Le midi, je mange ___ à la cantine, presque chaque jour. | souvent | loin | dedans
+Viens ___, à côté de moi. | ici | hier | trop
+Les enfants jouent ___, dans la cour. | dehors | dedans | jamais
+Nous dansons ___ du feu. | autour | bientôt | beaucoup
+Je n’ai plus faim : j’ai ___ mangé. | assez | loin | ici
+Il a ___ d’argent pour payer : le compte est bon. | assez | jamais | tôt
+Dans la file, Léo est le premier : il est ___ moi. | devant | derrière | jamais
+Le soleil se lève ___ le matin. | toujours | jamais | hier
+C’est ___ mon anniversaire : plus que deux jours ! | bientôt | hier | loin
+Ma grand-mère vient ___ : chaque semaine. | souvent | jamais | dedans
+J’aime lire, mais ___ je préfère dessiner. | parfois | dehors | près
+Je tombe et je me relève ___. | aussitôt | hier | assez
+Il reste ___ de gâteau : une seule part. | peu | beaucoup | loin
+Ouvre la boîte et regarde ___. | dedans | jamais | tôt
+Je voyage ___ mes parents. | avec | trop | tôt
+Parle ___ fort : le bébé dort ! | moins | loin | hier
+J’ai cherché mes clés ___ : dans chaque pièce. | partout | jamais | tôt
+-- corrige
+— | ask=Quel est le contraire de « loin » ? | fill= | hint=C’est juste à côté. | près | dehors | autour
+— | ask=Quel est le contraire de « dedans » ? | fill= | hint=Je sors. | dehors | derrière | ici
+— | ask=Quel est le contraire de « toujours » ? | fill= | hint=Cela n’arrive pas. | jamais | souvent | parfois
+— | ask=Quel est le contraire de « devant » ? | fill= | hint=Je suis après toi dans la file. | derrière | dedans | près
+— | ask=Quel est le contraire de « beaucoup » ? | fill= | hint=Il n’y en a presque pas. | peu | trop | assez
+— | ask=Quel est le contraire de « tard » ? | fill= | hint=Comme le coq le matin. | tôt | hier | loin
+
+== La fin du mot | ch | ask=Que faut-il écrire à la fin ? | hint=Je pense aux mots qui lui ressemblent. | fill=hl
+-- aide
+toujour___ | hint=Comme « jamais » : un s muet. | s | t | x
+devan___ | hint=Comme « avant » : un t muet. | t | s | d
+bient___ | hint=Je pense à « tôt ». | ôt | eau | aut
+dehor___ | hint=Comme « alors » : un s muet. | s | t | d
+souven___ | hint=Comme « comment » : un t muet. | t | s | d
+beaucou___ | hint=Comme « trop » : un p muet. | p | t | s
+-- seul
+jamai___ | s | t | x
+dedan___ | s | t | d
+aprè___ | s | t | x
+aussit___ | ôt | eau | aut
+avan___ | t | s | d
+moin___ | s | t | x
+longtemp___ | s | t | x
+pendan___ | t | s | d
+tro___ | p | t | s
+parfoi___ | s | t | x
+maintenan___ | t | s | d
+prè___ | s | t | x
+commen___ | t | s | d
+alor___ | s | t | d
+asse___ | z | s | t
+autan___ | t | s | d
+san___ rien dire | s | t | d
+che___ moi | z | s | t
+depui___ | s | t | x
+partou___ | t | s | x
+-- corrige
+bientôt | ask=Quel petit mot m’aide à l’écrire ? | fill= | hint=Je regarde la fin. | tôt | haut | eau
+toujours | ask=Quel petit mot est caché dedans ? | fill= | hint=tou-jours. | jours | cours | tour
+devant, avant | ask=Quelle lettre ces mots ont-ils à la fin ? | fill= | hint=Je ne l’entends pas. | t | s | d
+jamais, parfois | ask=Quelle lettre ces mots ont-ils à la fin ? | fill= | hint=Je ne l’entends pas. | s | t | x
+longtemps | ask=Combien de mots sont cachés dedans ? | fill= | hint=long, temps. | 2 | 1 | 3
+trop, beaucoup | ask=Quelle lettre muette ont-ils tous les deux ? | fill= | hint=Elle est à la fin. | p | t | s

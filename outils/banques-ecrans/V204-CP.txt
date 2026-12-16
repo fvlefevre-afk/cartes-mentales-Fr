@@ -1,0 +1,147 @@
+== Encore une fois | ch | ask=Que veut dire ce mot ? | hint=re- au début : encore une fois.
+-- aide
+relire | hint=J’entends « lire » : je lis encore une fois. | lire encore une fois | ne plus lire
+revoir | hint=J’entends « voir » : je vois encore une fois. | voir encore une fois | ne rien voir
+rejouer | hint=J’entends « jouer » : je joue encore une fois. | jouer encore une fois | finir de jouer
+recompter | hint=J’entends « compter » : je compte encore une fois. | compter encore une fois | ne pas compter
+replier | hint=J’entends « plier » : je plie encore une fois. | plier encore une fois | ouvrir en grand
+redire | hint=J’entends « dire » : je dis encore une fois. | dire encore une fois | ne rien dire
+-- seul
+recoller | coller encore une fois | enlever la colle
+refermer | fermer encore une fois | ouvrir
+remonter | monter encore une fois | descendre
+recopier | copier encore une fois | effacer
+repeindre | peindre encore une fois | enlever la peinture
+replanter | planter encore une fois | arracher
+relancer | lancer encore une fois | attraper
+relaver | laver encore une fois | salir
+recoudre | coudre encore une fois | couper le fil
+regonfler | gonfler encore une fois | crever
+recouper | couper encore une fois | coller
+redemander | demander encore une fois | répondre
+revenir | venir encore une fois | partir
+remettre | mettre encore une fois | enlever
+redessiner | dessiner encore une fois | gommer
+reprendre | prendre encore une fois | laisser
+rechanter | chanter encore une fois | se taire
+recommencer | commencer encore une fois | arrêter
+redonner | donner encore une fois | garder
+réécouter | écouter encore une fois | ne pas écouter
+-- corrige
+Tom relit son livre. | ask=Combien de fois a-t-il lu ce livre ? | hint=re- : encore une fois. | plus d’une fois | une seule fois
+Je recolle l’image. | ask=Quel petit mot est caché dans « recolle » ? | hint=J’enlève re-. | colle | école | corde
+Léa rejoue à la balle. | ask=Que dit re- dans « rejoue » ? | hint=Elle a déjà joué. | encore une fois | le contraire
+— | ask=Quel mot veut dire « dire encore une fois » ? | hint=J’ajoute re- devant dire. | redire | dire | rire
+— | ask=Quel mot veut dire « monter encore une fois » ? | hint=J’ajoute re- devant monter. | remonter | démonter | monter
+un renard | ask=Est-ce que re- veut dire « encore une fois » ici ? | hint=Un renard, c’est quoi ? | Non : c’est un animal. | Oui : encore une fois.
+
+== Encore ou le contraire ? | ch | ask=Que dit le début du mot ? | hint=re- : encore une fois. dé- et in- : le contraire.
+-- aide
+décoller | hint=Le contraire de « coller ». | le contraire | encore une fois
+replier | hint=Plier encore une fois. | encore une fois | le contraire
+démonter | hint=Le contraire de « monter ». | le contraire | encore une fois
+relire | hint=Lire encore une fois. | encore une fois | le contraire
+débrancher | hint=Le contraire de « brancher ». | le contraire | encore une fois
+invisible | hint=Le contraire de « visible » : on ne le voit pas. | le contraire | encore une fois
+-- seul
+déplier | le contraire | encore une fois
+recoller | encore une fois | le contraire
+dégonfler | le contraire | encore une fois
+rejouer | encore une fois | le contraire
+déboucher | le contraire | encore une fois
+redire | encore une fois | le contraire
+déshabiller | le contraire | encore une fois
+revoir | encore une fois | le contraire
+déboutonner | le contraire | encore une fois
+relancer | encore une fois | le contraire
+décharger | le contraire | encore une fois
+recopier | encore une fois | le contraire
+dévisser | le contraire | encore une fois
+recoudre | encore une fois | le contraire
+décoiffer | le contraire | encore une fois
+recompter | encore une fois | le contraire
+injuste | le contraire | encore une fois
+redessiner | encore une fois | le contraire
+débloquer | le contraire | encore une fois
+remonter | encore une fois | le contraire
+-- corrige
+Je décolle l’image. | ask=L’image est-elle encore collée ? | hint=dé- : le contraire. | non | oui
+Papa démonte la tente. | ask=La tente est-elle encore debout ? | hint=dé- : le contraire. | non | oui
+Léa regonfle le ballon. | ask=Le ballon a-t-il de l’air ? | hint=re- : elle gonfle encore une fois. | oui | non
+— | ask=Quel est le contraire de « plier » ? | hint=J’ajoute dé- devant plier. | déplier | replier | plier
+— | ask=Quel est le contraire de « coiffer » ? | hint=J’ajoute dé- devant coiffer. | décoiffer | recoiffer | coiffer
+— | ask=Quel est le contraire de « visser » ? | hint=J’ajoute dé- devant visser. | dévisser | revisser | visser
+
+== Une personne ou un arbre ? | ch | ask=Qu’est-ce que c’est ? | hint=-ier : un métier ou un arbre. -eur : celui qui fait.
+-- aide
+un pommier | hint=J’entends « pomme ». | un arbre | une personne
+un pompier | hint=Il éteint le feu. | une personne | un arbre
+un cerisier | hint=J’entends « cerise ». | un arbre | une personne
+un chanteur | hint=Il chante. | une personne | un arbre
+un bananier | hint=J’entends « banane ». | un arbre | une personne
+un policier | hint=J’entends « police ». | une personne | un arbre
+-- seul
+un poirier | un arbre | une personne
+un danseur | une personne | un arbre
+un prunier | un arbre | une personne
+un jardinier | une personne | un arbre
+un abricotier | un arbre | une personne
+un coiffeur | une personne | un arbre
+un citronnier | un arbre | une personne
+un cuisinier | une personne | un arbre
+un figuier | un arbre | une personne
+un joueur | une personne | un arbre
+un olivier | un arbre | une personne
+un épicier | une personne | un arbre
+un marronnier | un arbre | une personne
+un nageur | une personne | un arbre
+un noisetier | un arbre | une personne
+un cavalier | une personne | un arbre
+un amandier | un arbre | une personne
+un pâtissier | une personne | un arbre
+un châtaignier | un arbre | une personne
+un vendeur | une personne | un arbre
+-- corrige
+— | ask=Qui danse ? | hint=-eur : celui qui fait. | le danseur | le cuisinier | le pommier
+— | ask=Qui travaille au jardin ? | hint=J’entends « jardin » dans le mot. | le jardinier | le policier | le nageur
+— | ask=Quel arbre donne des poires ? | hint=J’entends « poire » dans le mot. | le poirier | le prunier | le pommier
+— | ask=Quel arbre donne des citrons ? | hint=J’entends « citron » dans le mot. | le citronnier | le cerisier | le bananier
+— | ask=Qui travaille à la police ? | hint=J’entends « police » dans le mot. | le policier | le pompier | l’épicier
+— | ask=Qui vend des gâteaux ? | hint=Il fait de la pâtisserie. | le pâtissier | le coiffeur | le jardinier
+
+== Plus petit | ch | ask=Quel mot va bien ? | hint=-ette à la fin : petit. | fill=hl
+-- aide
+Une petite maison, c’est une ___. | hint=maison + ette. | maisonnette | maison | chemise
+Une petite cloche, c’est une ___. | hint=cloche + ette. | clochette | cloche | poche
+Une petite jupe, c’est une ___. | hint=jupe + ette. | jupette | jupe | soupe
+Une petite poche, c’est une ___. | hint=poche + ette. | pochette | poche | cloche
+Une petite boule, c’est une ___. | hint=boule + ette. | boulette | boule | poule
+Une petite chanson, c’est une ___. | hint=chanson + ette. | chansonnette | chanson | maison
+-- seul
+Une petite pièce de monnaie, c’est une ___. | piécette | pièce | niche
+Une petite statue, c’est une ___. | statuette | statue | tortue
+Une petite tarte, c’est une ___. | tartelette | tarte | carte
+Une petite fleur, c’est une ___. | fleurette | fleur | peur
+Une petite planche, c’est une ___. | planchette | planche | branche
+Une petite poule, c’est une ___. | poulette | poule | boule
+Une petite affiche, c’est une ___. | affichette | affiche | fiche
+Une petite caisse, c’est une ___. | caissette | caisse | classe
+Une petite hache, c’est une ___. | hachette | hache | vache
+Une petite bûche, c’est une ___. | bûchette | bûche | ruche
+Une petite voiture, c’est une ___. | voiturette | voiture | peinture
+Une petite chaîne, c’est une ___. | chaînette | chaîne | laine
+Une petite corde, c’est une ___. | cordelette | corde | porte
+Une petite boucle, c’est une ___. | bouclette | boucle | bouche
+Une petite goutte, c’est une ___. | gouttelette | goutte | route
+Une petite branche, c’est une ___. | branchette | branche | planche
+Une petite vache, c’est une ___. | vachette | vache | hache
+Une petite chambre, c’est une ___. | chambrette | chambre | jambe
+Une petite histoire, c’est une ___. | historiette | histoire | poire
+Une petite barque, c’est une ___. | barquette | barque | marque
+-- corrige
+une clochette | ask=Que veut dire ce mot ? | fill= | hint=-ette : petit. | une petite cloche | une grande cloche | une cloche rouge
+une maisonnette | ask=Que veut dire ce mot ? | fill= | hint=-ette : petit. | une petite maison | une grande maison | une maison vide
+une tartelette | ask=Que veut dire ce mot ? | fill= | hint=-ette : petit. | une petite tarte | une grosse tarte | une tarte salée
+une assiette | ask=Est-ce que -ette veut dire « petit » ici ? | fill= | hint=À quoi ça sert ? | Non : c’est pour manger. | Oui : elle est toute petite.
+une baguette | ask=Est-ce que -ette veut dire « petit » ici ? | fill= | hint=Où est-ce que je l’achète ? | Non : c’est du pain. | Oui : elle est toute petite.
+une planchette | ask=Quel mot est caché dedans ? | fill= | hint=C’est en bois. | planche | plage | plante
