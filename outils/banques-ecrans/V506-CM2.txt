@@ -1,0 +1,144 @@
+== Quel sens ici ? | ch | ask=Dans cette phrase, que veut dire le mot en gras ? | hint=Le mot ne désigne pas un objet : je cherche le sens abstrait que la phrase lui donne.
+-- aide
+Il a perdu le *fil* de son histoire. | hint=On parle d’un récit. | la suite de ses idées | un brin à coudre | un câble
+Elle a *saisi* l’occasion. | hint=On ne tient pas une occasion dans la main. | a profité de | a attrapé avec la main | a cuit vite
+Ce livre m’a *touché*. | hint=On parle d’un sentiment. | m’a ému | m’a frôlé | m’a cogné
+Il a un *poids* sur le cœur. | hint=On parle d’un souci. | un chagrin, un souci | une masse en kilos | un objet lourd
+Ton idée est *brillante*. | hint=On parle d’une idée. | excellente | qui reflète la lumière | mouillée
+Elle *nourrit* un grand projet. | hint=On ne donne pas à manger à un projet. | prépare, entretient | donne à manger à | avale
+-- seul
+Il est *sorti* de son silence. | s’est mis à parler | a quitté la pièce | a ouvert la porte
+Le *prix* de la liberté est élevé. | ce qu’elle coûte en efforts | le montant en euros | la récompense
+Elle a une *mémoire* vive. | facilité à se souvenir | ordinateur | carnet
+Les *racines* du problème sont anciennes. | les causes | les parties d’une plante | les légumes
+Il a *ouvert* le débat. | a commencé | a déverrouillé | a déballé
+Cette nouvelle m’a *frappé*. | m’a beaucoup étonné | m’a donné un coup | m’a poussé
+Il *mûrit* une décision. | réfléchit longuement à | rend un fruit mûr | cuisine
+Le *cœur* du problème. | l’essentiel | l’organe | le milieu de la pomme
+Elle a *gagné* notre confiance. | a obtenu | a remporté un match | a reçu de l’argent
+Il a *bâti* sa réputation. | a construit peu à peu | a maçonné | a sculpté
+Un *flot* de paroles. | une grande quantité | une vague | une rivière
+Il *dévore* les romans. | lit avec passion | mange | déchire
+Elle a la *clé* de l’énigme. | la solution | l’objet en métal | le cadenas
+Il a *franchi* une étape. | a réussi | a sauté par-dessus | a traversé un pont
+Une *vague* de froid. | une arrivée soudaine | une ondulation de la mer | une plage
+Le *sommet* de sa carrière. | le moment le plus haut | le haut d’une montagne | le toit
+Il *pèse* ses mots. | choisit avec soin | met sur la balance | soulève
+Une *pluie* de compliments. | une grande quantité | des gouttes d’eau | un orage
+Elle a *semé* le doute. | a fait naître | a planté des graines | a perdu
+Il a *éclairé* ma lanterne. | m’a expliqué | a allumé ma lampe | a réparé
+-- corrige
+Il a perdu le fil de son histoire. → la suite de ses idées | ask=Pourquoi ? | Une histoire n’a pas de fil à coudre : c’est sa suite. | Il coud une histoire. | Le fil est électrique.
+Ce livre m’a touché. → m’a ému | ask=Pourquoi ? | Un livre ne peut pas toucher avec des mains : il émeut. | Le livre m’a frôlé. | Le livre est tombé.
+Le cœur du problème. → l’essentiel | ask=Pourquoi ? | Un problème n’a pas d’organe : c’est son centre, l’essentiel. | Le problème est vivant. | C’est une pomme.
+Il dévore les romans. → lit avec passion | ask=Pourquoi ? | On ne mange pas les livres : on les lit avec avidité. | Il mange du papier. | Il a faim.
+Les racines du problème. → les causes | ask=Pourquoi ? | Comme les racines nourrissent la plante, les causes font naître le problème. | Le problème est une plante. | On mange les racines.
+Il pèse ses mots. → choisit avec soin | ask=Pourquoi ? | Il réfléchit à chaque mot comme on pèse avec précision. | Il met ses mots sur une balance. | Ses mots sont lourds.
+== Concret ou abstrait ? | ch | ask=Le mot en gras désigne-t-il ici une chose concrète ou une idée ? | hint=Concret : on peut le voir, le toucher. Abstrait : une idée, un sentiment.
+-- aide
+Il tire sur le *fil* du cerf-volant. | hint=On peut le toucher. | une chose concrète | une idée
+Il a perdu le *fil* de la discussion. | hint=On ne peut pas le toucher. | une idée | une chose concrète
+La *clé* est dans la serrure. | hint=On peut la toucher. | une chose concrète | une idée
+La patience est la *clé* du succès. | hint=On ne peut pas la toucher. | une idée | une chose concrète
+Le *poids* de la valise. | hint=On peut le mesurer en kilos. | une chose concrète | une idée
+Le *poids* de la tristesse. | hint=Un sentiment. | une idée | une chose concrète
+-- seul
+Le *pont* enjambe la rivière. | une chose concrète | une idée
+Ce livre est un *pont* entre deux cultures. | une idée | une chose concrète
+La *lumière* de la lampe. | une chose concrète | une idée
+Ses explications apportent la *lumière*. | une idée | une chose concrète
+Le *chemin* monte vers le village. | une chose concrète | une idée
+Il a trouvé le *chemin* de la réussite. | une idée | une chose concrète
+Une *tempête* secoue le bateau. | une chose concrète | une idée
+Une *tempête* d’applaudissements. | une idée | une chose concrète
+Le *mur* du jardin. | une chose concrète | une idée
+Un *mur* d’incompréhension. | une idée | une chose concrète
+La *flamme* de la bougie. | une chose concrète | une idée
+La *flamme* de sa passion. | une idée | une chose concrète
+Les *racines* du chêne. | une chose concrète | une idée
+Les *racines* de sa famille. | une idée | une chose concrète
+La *porte* de la maison. | une chose concrète | une idée
+La *porte* du succès. | une idée | une chose concrète
+Le *sommet* de la montagne. | une chose concrète | une idée
+Le *sommet* de la gloire. | une idée | une chose concrète
+Le *fruit* de l’arbre. | une chose concrète | une idée
+Le *fruit* de son travail. | une idée | une chose concrète
+-- corrige
+Le fil du cerf-volant. → concret | ask=Pourquoi ? | On peut le voir et le toucher. | C’est une idée. | C’est un sentiment.
+Le fil de la discussion. → abstrait | ask=Pourquoi ? | C’est la suite des idées : on ne peut pas la toucher. | On peut le couper. | C’est un fil de laine.
+La clé du succès. → abstrait | ask=Pourquoi ? | C’est le moyen de réussir, pas un objet. | Elle ouvre une porte. | Elle est en métal.
+Le pont entre deux cultures. → abstrait | ask=Pourquoi ? | C’est un lien entre des idées, pas une construction. | On peut le traverser à pied. | Il enjambe une rivière.
+Le fruit de son travail. → abstrait | ask=Pourquoi ? | C’est le résultat de son travail : on ne le mange pas. | On le cueille. | Il pousse sur un arbre.
+La flamme de sa passion. → abstrait | ask=Pourquoi ? | C’est un sentiment fort, pas un feu. | Elle brûle. | On peut l’éteindre en soufflant.
+== Le même mot, un autre sens | ch | ask=Quelle phrase emploie le mot avec ce sens ? | hint=Je lis le sens demandé, puis je cherche la phrase où le mot a ce sens.
+-- aide
+saisir = comprendre | hint=Une explication, une idée. | Je n’ai pas saisi ton explication. | Il saisit la balle au vol. | Le cuisinier saisit la viande.
+ouvrir = commencer | hint=Un événement qui démarre. | Le maire ouvre la cérémonie. | J’ouvre la fenêtre. | Il ouvre la boîte.
+toucher = émouvoir | hint=Un sentiment. | Sa lettre m’a touché. | Ne touche pas le plat chaud. | La balle a touché le mur.
+porter = avoir pour sujet | hint=Ce dont parle un texte. | L’exposé porte sur les volcans. | Il porte un sac lourd. | Elle porte une robe.
+suivre = comprendre | hint=Une explication. | Tu suis mon raisonnement ? | Le chien suit son maître. | Je suis la route.
+mener = être en tête | hint=Dans une compétition. | Notre équipe mène deux à zéro. | Il mène son cheval à l’écurie. | Ce chemin mène au lac.
+-- seul
+éclairer = expliquer | Son exemple éclaire la règle. | La lampe éclaire la pièce. | Le phare éclaire la mer.
+digérer = accepter | Il n’a pas digéré sa défaite. | Il digère son repas. | Le serpent digère sa proie.
+couler = faire échouer | Cette erreur a coulé le projet. | La rivière coule. | Le bateau a coulé.
+briller = réussir | Elle a brillé à l’examen. | Le soleil brille. | Ses chaussures brillent.
+nourrir = entretenir | Il nourrit l’espoir de gagner. | Il nourrit son chat. | La mère nourrit son bébé.
+semer = répandre | Il sème la panique. | Le fermier sème le blé. | Elle sème des graines.
+creuser = approfondir | Creuse cette idée ! | Il creuse un trou. | Le chien creuse le sable.
+peser = réfléchir | Il pèse le pour et le contre. | Il pèse la farine. | La valise pèse lourd.
+monter = organiser | Ils montent un spectacle. | Il monte l’escalier. | L’avion monte.
+bâtir = construire peu à peu | Elle bâtit sa confiance. | Il bâtit une maison. | Les maçons bâtissent un mur.
+frapper = étonner | Sa ressemblance m’a frappé. | Il frappe à la porte. | Le marteau frappe le clou.
+flotter = hésiter | Il flotte entre deux choix. | Le bouchon flotte. | Le drapeau flotte au vent.
+glisser = dire discrètement | Il m’a glissé un mot à l’oreille. | Il glisse sur la glace. | Le traîneau glisse.
+plonger = se concentrer | Elle plonge dans sa lecture. | Il plonge dans la piscine. | Le canard plonge.
+voler = aller très vite | Le temps vole. | L’oiseau vole. | Le voleur vole un sac.
+ouvrir = rendre possible | Ce diplôme lui ouvre des portes. | Il ouvre le tiroir. | Elle ouvre son parapluie.
+tisser = créer peu à peu | Ils tissent des liens d’amitié. | L’araignée tisse sa toile. | La machine tisse le coton.
+tourner = changer | La chance a tourné. | La roue tourne. | Il tourne la page.
+souffler = donner une idée | Qui t’a soufflé cette idée ? | Le vent souffle. | Il souffle les bougies.
+gagner = s’étendre | L’incendie gagne la forêt. | Il gagne la course. | Elle gagne un prix.
+-- corrige
+Je n’ai pas saisi ton explication. → comprendre | ask=Pourquoi ? | On ne prend pas une explication dans la main : on la comprend. | On attrape l’explication. | On cuit l’explication.
+Le maire ouvre la cérémonie. → commencer | ask=Pourquoi ? | Une cérémonie n’a pas de couvercle : elle commence. | Le maire déverrouille une porte. | Le maire déballe un cadeau.
+Il n’a pas digéré sa défaite. → accepter | ask=Pourquoi ? | On ne mange pas une défaite : on l’accepte mal. | Il a mal au ventre. | Il a trop mangé.
+Il sème la panique. → répandre | ask=Pourquoi ? | La panique n’est pas une graine : il la répand autour de lui. | Il plante des graines. | Il jardine.
+Le temps vole. → aller très vite | ask=Pourquoi ? | Le temps n’a pas d’ailes : il passe très vite. | Le temps est un oiseau. | On vole le temps.
+Ils tissent des liens d’amitié. → créer peu à peu | ask=Pourquoi ? | L’amitié se construit petit à petit, comme une toile. | Ils fabriquent un tissu. | Ils cousent.
+== Le mot qui convient | ch | ask=Quel mot convient dans la phrase ? | fill=hl | hint=Le mot a un sens abstrait ici : je relis toute la phrase.
+-- aide
+Il a ___ l’occasion de parler. | hint=Il en a profité. | saisi | cuit | coupé
+Cette histoire m’a beaucoup ___. | hint=Elle m’a ému. | touché | frôlé | cogné
+Elle a perdu le ___ de ses idées. | hint=La suite. | fil | nœud | bout
+La patience est la ___ de la réussite. | hint=Ce qui permet de réussir. | clé | porte | serrure
+Il ___ une grande ambition. | hint=Il l’entretient. | nourrit | mange | boit
+Le ___ de son travail est remarquable. | hint=Le résultat. | fruit | légume | pépin
+-- seul
+Elle ___ dans sa lecture. | plonge | nage | coule
+Ce succès lui ___ des portes. | ouvre | ferme | peint
+Il n’a pas ___ cette injustice. | digéré | mangé | bu
+Le temps ___ quand on s’amuse. | vole | rampe | marche
+Un ___ de questions arrive. | flot | lac | caillou
+Il a ___ la panique dans la classe. | semé | planté | arrosé
+Ils ___ des liens d’amitié. | tissent | cousent | brodent
+Elle a ___ à l’examen. | brillé | éclairé | allumé
+Cette idée m’a ___ l’esprit. | traversé | creusé | coupé
+Il ___ le pour et le contre. | pèse | mesure | compte
+Ses explications ont ___ ma lanterne. | éclairé | allumé | éteint
+La chance a ___. | tourné | roulé | glissé
+Il m’a ___ un mot à l’oreille. | glissé | jeté | lancé
+Un ___ de colère monte en lui. | flot | ruisseau | nuage
+Le ___ du problème est difficile. | cœur | pied | bras
+Elle a ___ notre confiance. | gagné | perdu | volé
+Ils ___ un spectacle pour la fête. | montent | grimpent | escaladent
+Il a atteint le ___ de sa carrière. | sommet | pied | fond
+Il ___ l’espoir de devenir pilote. | nourrit | mange | avale
+Une ___ de compliments. | pluie | averse | goutte
+-- corrige
+Il a saisi l’occasion. | ask=Que veut dire « saisir » ici ? | fill= | hint=Une occasion ne se tient pas. | profiter de | attraper avec la main | cuire vite
+La patience est la clé de la réussite. | ask=Que veut dire « clé » ici ? | fill= | hint=Ce qui permet. | le moyen | l’objet en métal | la serrure
+Le fruit de son travail. | ask=Que veut dire « fruit » ici ? | fill= | hint=Ce qu’il obtient. | le résultat | la pomme | le légume
+Il nourrit une ambition. | ask=Que veut dire « nourrir » ici ? | fill= | hint=Il la garde en lui. | entretenir | donner à manger | cuisiner
+Elle plonge dans sa lecture. | ask=Que veut dire « plonger » ici ? | fill= | hint=Elle oublie tout. | se concentrer entièrement | sauter dans l’eau | nager
+Ils tissent des liens. | ask=Que veut dire « tisser » ici ? | fill= | hint=Peu à peu. | créer petit à petit | fabriquer un tissu | coudre

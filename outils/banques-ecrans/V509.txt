@@ -1,0 +1,144 @@
+== Le verbe précis | ch | ask=Quel verbe convient le mieux ? | fill=hl | hint=Je choisis le verbe qui dit exactement comment l’action se passe.
+-- aide
+Le vieil homme ___ difficilement vers le banc. | hint=Il marche lentement, avec peine. | se traîne | galope | bondit
+Pour ne pas réveiller le bébé, je ___. | hint=Parler tout bas. | chuchote | hurle | bavarde
+Le chat ___ la souris, caché derrière le buisson. | hint=Il la surveille sans être vu. | guette | ignore | contemple
+Furieux, il ___ la porte. | hint=Fermer avec violence. | claque | entrouvre | caresse
+L’enfant ___ de joie en ouvrant son cadeau. | hint=Il saute sur place. | trépigne | somnole | grelotte
+Le coureur ___ la ligne d’arrivée. | hint=Il passe la ligne en premier. | franchit | recule | évite
+-- seul
+Sous la pluie glacée, les enfants ___. | grelottent | transpirent | bronzent
+Le loup ___ à la lune. | hurle | murmure | chuchote
+L’écureuil ___ en haut de l’arbre. | grimpe | rampe | nage
+Le serpent ___ dans l’herbe. | rampe | galope | vole
+Elle ___ son chocolat chaud à petites gorgées. | savoure | avale d’un coup | renverse
+Le voleur ___ par la fenêtre. | s’enfuit | s’installe | se promène
+Le touriste ___ le paysage magnifique. | contemple | ignore | piétine
+Le bébé ___ dans son berceau. | somnole | galope | discute
+Le bateau ___ sur la mer calme. | glisse | rampe | trébuche
+Il ___ sur une pierre et tombe. | trébuche | plane | nage
+Les spectateurs ___ les acrobates. | applaudissent | grondent | ignorent
+Le cuisinier ___ la sauce. | goûte | dévore | engloutit
+L’orateur ___ son discours devant la foule. | prononce | chuchote | griffonne
+Le chien affamé ___ sa pâtée. | engloutit | grignote | goûte
+La souris ___ un morceau de fromage. | grignote | engloutit | dévore
+Le vent ___ les feuilles mortes. | emporte | colle | plante
+L’élève ___ vite quelques notes. | griffonne | sculpte | peint
+Le directeur ___ les élèves bavards. | réprimande | félicite | récompense
+Le pompier ___ la victime des flammes. | sauve | abandonne | pousse
+Le soleil ___ à l’horizon. | se lève | s’endort | s’assoit
+-- corrige
+Le loup hurle. | ask=Pourquoi « hurle » ? | fill= | hint=C’est le cri du loup. | Il crie fort, longuement. | Il parle tout bas. | Il chante doucement.
+Le serpent rampe. | ask=Pourquoi « rampe » ? | fill= | hint=Il n’a pas de pattes. | Il avance en glissant sur le ventre. | Il saute très haut. | Il court vite.
+Le chien engloutit sa pâtée. | ask=Que veut dire « engloutir » ? | fill= | hint=Il a très faim. | avaler vite et beaucoup | manger un tout petit peu | goûter
+La souris grignote. | ask=Que veut dire « grignoter » ? | fill= | hint=Elle mange par petits morceaux. | manger par petits morceaux | avaler d’un coup | boire
+Il trébuche. | ask=Que veut dire « trébucher » ? | fill= | hint=Il perd l’équilibre. | perdre l’équilibre en butant | sauter | courir vite
+Le touriste contemple le paysage. | ask=Que veut dire « contempler » ? | fill= | hint=Il regarde longtemps. | regarder longuement, avec admiration | regarder vite | cacher
+== Le synonyme qui convient | ch | ask=Quel synonyme peut remplacer le mot en gras dans cette phrase ? | hint=Un synonyme a presque le même sens : je vérifie qu’il va avec la phrase.
+-- aide
+Ce gâteau est *bon*. | hint=On parle du goût. | délicieux | gentil | juste
+Mon voisin est *bon* avec les animaux. | hint=On parle d’une personne. | gentil | délicieux | exact
+Ta réponse est *bonne*. | hint=On parle d’un résultat. | juste | délicieuse | gentille
+La valise est *lourde*. | hint=On parle du poids. | pesante | ennuyeuse | orageuse
+Il fait un temps *lourd*. | hint=On parle de la météo. | orageux | pesant | ennuyeux
+Ce film est *lourd*. | hint=On parle d’un film qui ne plaît pas. | ennuyeux | pesant | orageux
+-- seul
+La mer est *calme*. | paisible | sage | lent
+L’élève est *calme* en classe. | sage | paisible | plat
+Ce chemin est *dur* à monter. | difficile | solide | sévère
+Ce bois est *dur*. | solide | difficile | sévère
+Le juge est *dur*. | sévère | solide | difficile
+Le vent est *fort*. | violent | musclé | doué
+Cet haltérophile est *fort*. | musclé | violent | doué
+Elle est *forte* en maths. | douée | violente | musclée
+Cette eau est *claire*. | limpide | évidente | lumineuse
+Ton explication est *claire*. | évidente | limpide | lumineuse
+La pièce est *claire*. | lumineuse | limpide | évidente
+Il a une *grande* maison. | vaste | célèbre | haut
+C’est un *grand* savant. | célèbre | vaste | haut
+Ce pull est *chaud*. | douillet | brûlant | passionné
+La soupe est *chaude*. | brûlante | douillette | passionnée
+Ce *vieux* livre est abîmé. | ancien | âgé | dépassé
+Mon voisin est *vieux*. | âgé | ancien | usé
+Il a *trouvé* la solution. | découvert | rencontré | ramassé
+J’ai *trouvé* un ami au parc. | rencontré | découvert | ramassé
+Il a *trouvé* un caillou. | ramassé | rencontré | découvert
+-- corrige
+Ce gâteau est délicieux. | ask=Quel mot « délicieux » remplace-t-il ? | bon | gentil | juste
+La mer est paisible. | ask=Pourquoi pas « sage » ? | « sage » se dit d’une personne, pas de la mer. | « sage » est un nom. | « sage » veut dire « agitée ».
+Le vent est violent. | ask=Pourquoi pas « musclé » ? | Le vent n’a pas de muscles. | « musclé » est un verbe. | « musclé » veut dire « doux ».
+Cette eau est limpide. | ask=Que veut dire « limpide » ? | claire, transparente | sale | chaude
+La soupe est brûlante. | ask=Pourquoi pas « douillette » ? | « douillet » se dit d’un vêtement, d’un lit. | « douillette » est un verbe. | « douillette » veut dire « froide ».
+Mon voisin est âgé. | ask=Pourquoi pas « ancien » ? | On dit « âgé » pour une personne. | « ancien » est un verbe. | « ancien » veut dire « jeune ».
+== Les mots d’un même univers | ch | ask=Quel mot n’appartient pas à cet univers ? | hint=Je cherche l’intrus : le mot qui ne parle pas du même sujet.
+-- aide
+La justice : un juge · un avocat · un tribunal · un pinceau | hint=Le pinceau sert à peindre. | un pinceau | un juge | un tribunal
+L’espace : une planète · une fusée · un astronaute · une truelle | hint=La truelle est l’outil du maçon. | une truelle | une fusée | une planète
+Le corps : le poumon · le cœur · le foie · le volant | hint=Le volant est dans la voiture. | le volant | le cœur | le foie
+La musique : un violon · une partition · un orchestre · un marteau | hint=Le marteau est un outil. | un marteau | un violon | une partition
+Le théâtre : une scène · un acteur · un rideau · une fourchette | hint=La fourchette sert à manger. | une fourchette | un acteur | une scène
+La météo : un orage · une averse · une éclaircie · un trottoir | hint=Le trottoir est dans la rue. | un trottoir | un orage | une averse
+-- seul
+La ferme : une étable · un tracteur · une moissonneuse · un périscope | un périscope | une étable | un tracteur
+La mer : une marée · un récif · une écume · une clairière | une clairière | une marée | un récif
+L’école : un cartable · une ardoise · un préau · une enclume | une enclume | un cartable | un préau
+La forêt : une clairière · une souche · un sentier · un phare | un phare | une souche | un sentier
+La santé : un vaccin · une ordonnance · un pansement · un râteau | un râteau | un vaccin | un pansement
+Le sport : un arbitre · un stade · un maillot · une casserole | une casserole | un arbitre | un stade
+La cuisine : une louche · un fouet · une casserole · un ballon | un ballon | une louche | un fouet
+La ville : un carrefour · un immeuble · un trottoir · une étable | une étable | un carrefour | un immeuble
+Le château fort : un donjon · un pont-levis · des remparts · un ascenseur | un ascenseur | un donjon | des remparts
+La montagne : un sommet · un col · un glacier · un port | un port | un sommet | un glacier
+Le jardin : une bêche · un arrosoir · une haie · une ambulance | une ambulance | une bêche | une haie
+L’informatique : un clavier · un écran · une souris · un cerf-volant | un cerf-volant | un clavier | un écran
+La peinture : un pinceau · une palette · un chevalet · un tournevis | un tournevis | un pinceau | une palette
+Le cirque : un clown · un acrobate · une piste · un tribunal | un tribunal | un clown | une piste
+La gare : un quai · un wagon · un guichet · une ruche | une ruche | un quai | un wagon
+L’eau : une source · un ruisseau · un torrent · une dune | une dune | une source | un torrent
+Le désert : une dune · une oasis · un chameau · un iceberg | un iceberg | une dune | une oasis
+La poste : un timbre · une enveloppe · un colis · une raquette | une raquette | un timbre | un colis
+Le cinéma : un écran · un film · un réalisateur · une brouette | une brouette | un film | un réalisateur
+Les émotions : la joie · la colère · la tristesse · la fourchette | la fourchette | la joie | la colère
+-- corrige
+La justice : juge, avocat, tribunal → l’intrus est « pinceau » | ask=Pourquoi ? | Le pinceau sert à peindre, pas à juger. | Le pinceau est un juge. | Le pinceau est un tribunal.
+L’espace : planète, fusée, astronaute → l’intrus est « truelle » | ask=Que fait-on avec une truelle ? | On étale le ciment. | On vole dans l’espace. | On observe les étoiles.
+Le château fort : donjon, pont-levis, remparts → l’intrus est « ascenseur » | ask=Pourquoi ? | Il n’y avait pas d’ascenseur dans les châteaux forts. | Un ascenseur est une tour. | Un ascenseur est un rempart.
+La montagne : sommet, col, glacier → l’intrus est « port » | ask=Où trouve-t-on un port ? | au bord de la mer | en haut d’une montagne | dans une forêt
+Le désert : dune, oasis, chameau → l’intrus est « iceberg » | ask=Où trouve-t-on un iceberg ? | dans les mers froides | dans le désert | en ville
+La gare : quai, wagon, guichet → l’intrus est « ruche » | ask=Qu’est-ce qu’une ruche ? | la maison des abeilles | un wagon | un quai
+== Je réemploie le mot appris | ch | ask=Quel mot complète la phrase ? | fill=hl | hint=Je relis la phrase et je choisis le mot appris dont le sens convient.
+-- aide
+Le pompier est très ___ : il n’a peur de rien. | hint=Qui n’a pas peur. | courageux | peureux | paresseux
+Cette eau est si ___ que l’on voit le fond. | hint=Très claire. | limpide | trouble | boueuse
+Après la course, il est ___ : il ne peut plus bouger. | hint=Très fatigué. | épuisé | reposé | joyeux
+Le château est ___ : personne n’y habite plus. | hint=Laissé à l’abandon. | délabré | neuf | habité
+Elle reste ___ devant le tableau, sans un mot. | hint=Muette d’admiration. | ébahie | indifférente | bavarde
+Le vent ___ fait claquer les volets. | hint=Très fort. | violent | léger | doux
+-- seul
+Ce chiot est ___ : il ne tient pas en place. | turbulent | calme | endormi
+Un ___ silence règne dans la forêt. | profond | bruyant | léger
+Le géant est ___ : il dépasse les arbres. | immense | minuscule | fragile
+La fourmi est ___ à côté de l’éléphant. | minuscule | immense | énorme
+Il est ___ : il partage toujours ses bonbons. | généreux | avare | jaloux
+L’avare est ___ : il garde tout pour lui. | égoïste | généreux | prêteur
+Ce bruit ___ m’empêche de dormir. | assourdissant | discret | léger
+Le renard est ___ : il trompe le corbeau. | rusé | naïf | maladroit
+Le corbeau est ___ : il croit le renard. | naïf | rusé | méfiant
+La rivière ___ déborde après l’orage. | gonflée | asséchée | gelée
+Le désert est ___ : il n’y pleut presque jamais. | aride | humide | glacé
+Elle parle d’une voix ___ : on l’entend à peine. | faible | puissante | forte
+Le chevalier ___ affronte le dragon. | intrépide | craintif | paresseux
+La neige ___ couvre le jardin. | immaculée | sale | boueuse
+Ce problème est ___ : je n’y arrive pas. | complexe | facile | simple
+Le ciel ___ annonce l’orage. | menaçant | dégagé | serein
+Ce vieux pont est ___ : il peut s’écrouler. | fragile | solide | neuf
+Le bébé est ___ : il pleure pour un rien. | grognon | joyeux | calme
+Ces fruits ___ sont délicieux. | savoureux | fades | pourris
+La maison est ___ : il n’y a pas un bruit. | silencieuse | bruyante | animée
+-- corrige
+Le pompier est courageux. | ask=Quel est le contraire de « courageux » ? | fill= | hint=Qui a peur de tout. | peureux | généreux | paresseux
+Cette eau est limpide. | ask=Quel mot veut dire presque la même chose ? | fill= | hint=On voit à travers. | transparente | trouble | sale
+Il est épuisé. | ask=Que veut dire « épuisé » ? | fill= | hint=Il ne peut plus bouger. | très fatigué | très content | très rapide
+Le renard est rusé. | ask=Que veut dire « rusé » ? | fill= | hint=Il trompe le corbeau. | malin, qui sait tromper | naïf | maladroit
+Le désert est aride. | ask=Que veut dire « aride » ? | fill= | hint=Il n’y pleut presque jamais. | très sec | très froid | très humide
+Le chevalier intrépide affronte le dragon. | ask=Que veut dire « intrépide » ? | fill= | hint=Il n’a pas peur. | qui n’a peur de rien | qui a peur | qui dort

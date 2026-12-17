@@ -1,0 +1,144 @@
+== Quel dictionnaire ? | ch | ask=Quel ouvrage faut-il ouvrir ? | hint=Dictionnaire de la langue : le sens et l’orthographe. Synonymes : d’autres mots. Encyclopédie : des connaissances. Bilingue : la traduction.
+-- aide
+Je veux savoir ce que veut dire « intrépide ». | hint=Le sens d’un mot. | un dictionnaire de la langue | un dictionnaire bilingue | un atlas
+Je cherche un autre mot pour « dire ». | hint=Un mot de même sens. | un dictionnaire des synonymes | un dictionnaire bilingue | une encyclopédie
+Je veux savoir comment on dit « chat » en anglais. | hint=Une traduction. | un dictionnaire bilingue | un dictionnaire des synonymes | un dictionnaire de la langue
+Je veux tout savoir sur les volcans. | hint=Des connaissances sur un sujet. | une encyclopédie | un dictionnaire des synonymes | un dictionnaire bilingue
+Je ne sais pas comment s’écrit « hippopotame ». | hint=L’orthographe d’un mot. | un dictionnaire de la langue | un atlas | un dictionnaire bilingue
+Je veux trouver le contraire de « généreux ». | hint=Un mot de sens contraire. | un dictionnaire des synonymes et des contraires | un atlas | une encyclopédie
+-- seul
+Que veut dire « audacieux » ? | un dictionnaire de la langue | un dictionnaire bilingue | un atlas
+Comment dit-on « maison » en espagnol ? | un dictionnaire bilingue | une encyclopédie | un dictionnaire des synonymes
+Je cherche un synonyme de « beau ». | un dictionnaire des synonymes | un dictionnaire bilingue | un atlas
+Je fais un exposé sur les pyramides. | une encyclopédie | un dictionnaire des synonymes | un dictionnaire bilingue
+Comment s’écrit « rhinocéros » ? | un dictionnaire de la langue | un dictionnaire bilingue | une encyclopédie
+Je cherche le contraire de « timide ». | un dictionnaire des synonymes et des contraires | un atlas | un dictionnaire bilingue
+Que veut dire le mot anglais « dog » ? | un dictionnaire bilingue | un dictionnaire des synonymes | une encyclopédie
+Je veux savoir quand a vécu Louis XIV. | une encyclopédie | un dictionnaire des synonymes | un dictionnaire bilingue
+Quelle est la nature du mot « vite » ? | un dictionnaire de la langue | un atlas | un dictionnaire bilingue
+Je veux éviter de répéter « grand ». | un dictionnaire des synonymes | une encyclopédie | un atlas
+Comment dit-on « bonjour » en allemand ? | un dictionnaire bilingue | un dictionnaire de la langue | une encyclopédie
+Combien de pattes a une araignée ? | une encyclopédie | un dictionnaire bilingue | un dictionnaire des synonymes
+« Médecin » est-il masculin ou féminin ? | un dictionnaire de la langue | un dictionnaire bilingue | un atlas
+Je cherche un mot plus précis que « faire ». | un dictionnaire des synonymes | un dictionnaire bilingue | une encyclopédie
+Que veut dire « arc-en-ciel » en italien ? | un dictionnaire bilingue | un dictionnaire de la langue | un atlas
+Je veux connaître la vie des abeilles. | une encyclopédie | un dictionnaire des synonymes | un dictionnaire bilingue
+Je ne comprends pas le mot « fourbu ». | un dictionnaire de la langue | un atlas | un dictionnaire bilingue
+Je cherche un contraire de « léger ». | un dictionnaire des synonymes et des contraires | une encyclopédie | un atlas
+Comment s’écrit « chrysanthème » ? | un dictionnaire de la langue | un dictionnaire bilingue | une encyclopédie
+Je prépare un exposé sur les dinosaures. | une encyclopédie | un dictionnaire bilingue | un dictionnaire des synonymes
+-- corrige
+Comment dit-on « chat » en anglais ? → un dictionnaire bilingue | ask=Pourquoi ? | Il donne la traduction dans une autre langue. | Il donne des synonymes. | Il raconte l’histoire des chats.
+Je veux tout savoir sur les volcans. → une encyclopédie | ask=Pourquoi ? | Elle donne des connaissances sur un sujet. | Elle traduit les mots. | Elle donne seulement l’orthographe.
+Je cherche un autre mot pour « dire ». → un dictionnaire des synonymes | ask=Pourquoi ? | Il donne des mots de même sens. | Il donne la traduction. | Il donne des cartes.
+Que veut dire « intrépide » ? → un dictionnaire de la langue | ask=Pourquoi ? | Il donne le sens des mots. | Il donne des cartes. | Il traduit en anglais.
+Je cherche le contraire de « timide ». → un dictionnaire des contraires | ask=Pourquoi ? | Il donne des mots de sens opposé. | Il donne la traduction. | Il donne l’histoire du mot.
+Je veux savoir quand a vécu Louis XIV. → une encyclopédie | ask=Pourquoi ? | Elle donne des connaissances sur l’histoire. | Elle donne des synonymes. | Elle traduit.
+== Les abréviations | ch | ask=Que veut dire cette abréviation ? | hint=L’article du dictionnaire abrège les mots pour gagner de la place.
+-- aide
+n. m. | hint=La nature et le genre. | nom masculin | nombre moyen | nom muet
+adj. | hint=Un mot qui qualifie le nom. | adjectif | adverbe | adulte
+v. | hint=Il se conjugue. | verbe | voyelle | ville
+syn. | hint=Un mot de même sens. | synonyme | syllabe | symbole
+contr. | hint=Un mot de sens opposé. | contraire | contrôle | contenu
+fam. | hint=Le niveau de langue. | familier | famille | fameux
+-- seul
+n. f. | nom féminin | nombre fort | nom final
+adv. | adverbe | adjectif | aventure
+pl. | pluriel | plusieurs | place
+fig. | sens figuré | figure | figurine
+ex. | exemple | exercice | extérieur
+inv. | invariable | inventé | invité
+n. m. pl. | nom masculin pluriel | nom moyen plein | nombre masculin
+prép. | préposition | préparation | prénom
+syn. | synonyme | syndicat | sympathique
+contr. | contraire | contrat | conte
+fam. | familier | fameux | farine
+v. | verbe | voyelle | virgule
+adj. | adjectif | adverbe | adresse
+n. f. | nom féminin | numéro final | nom fort
+fig. | sens figuré | figurant | figue
+pron. | pronom | prononciation | prénom
+ex. | exemple | expert | exact
+inv. | invariable | invisible | invité
+adv. | adverbe | avant | adulte
+pl. | pluriel | plateau | plaine
+-- corrige
+n. m. → nom masculin | ask=Où trouve-t-on cette abréviation ? | juste après le mot, au début de l’article | à la fin du livre | sur la couverture
+syn. → synonyme | ask=Qu’est-ce qu’un synonyme ? | un mot de même sens | un mot de sens contraire | un mot étranger
+contr. → contraire | ask=Qu’est-ce qu’un contraire ? | un mot de sens opposé | un mot de même sens | un mot familier
+fam. → familier | ask=Où emploie-t-on un mot familier ? | entre copains | dans une lettre officielle | dans un discours
+fig. → sens figuré | ask=Qu’est-ce que le sens figuré ? | un sens qui fait une image | le sens premier | un mot étranger
+inv. → invariable | ask=Que veut dire « invariable » ? | qui ne change jamais | qui change au pluriel | qui se conjugue
+== Je lis l’article | ch | hint=L’article : le mot, sa nature, ses sens numérotés, des exemples, parfois un synonyme (syn.) ou un contraire (contr.).
+-- aide
+vif, vive, adj. 1. Rapide, plein d’énergie. 2. Intense : un vif plaisir. Contr. lent. | ask=Combien de sens a ce mot ? | hint=Je compte les numéros. | 2 | 1 | 3
+vif, vive, adj. 1. Rapide, plein d’énergie. 2. Intense : un vif plaisir. Contr. lent. | ask=Quel est le contraire donné ? | hint=Après « Contr. ». | lent | vif | intense
+vif, vive, adj. 1. Rapide, plein d’énergie. 2. Intense : un vif plaisir. Contr. lent. | ask=Quelle est la nature du mot ? | hint=adj. | un adjectif | un nom | un verbe
+éclat, n. m. 1. Petit morceau d’un objet brisé. 2. Lumière vive : l’éclat du soleil. | ask=Quel est le genre du mot ? | hint=n. m. | masculin | féminin
+éclat, n. m. 1. Petit morceau d’un objet brisé. 2. Lumière vive : l’éclat du soleil. | ask=Quel sens a le mot dans « un éclat de verre » ? | hint=Un morceau. | le sens 1 | le sens 2
+éclat, n. m. 1. Petit morceau d’un objet brisé. 2. Lumière vive : l’éclat du soleil. | ask=Quel est l’exemple du sens 2 ? | hint=Après les deux-points. | l’éclat du soleil | un éclat de verre | une lumière vive
+-- seul
+bondir, v. Sauter avec élan. Syn. sauter. | ask=Quel est le synonyme donné ? | sauter | bondir | élan
+paisible, adj. Calme, tranquille. Contr. agité. | ask=Quel est le contraire donné ? | agité | calme | tranquille
+paisible, adj. Calme, tranquille. Contr. agité. | ask=Quelle est la nature du mot ? | un adjectif | un nom | un verbe
+toile, n. f. 1. Tissu solide. 2. Tableau peint. 3. Toile d’araignée : son piège. | ask=Combien de sens ? | 3 | 2 | 1
+toile, n. f. 1. Tissu solide. 2. Tableau peint. 3. Toile d’araignée : son piège. | ask=Quel sens dans « une toile de Van Gogh » ? | le sens 2 | le sens 1 | le sens 3
+toile, n. f. 1. Tissu solide. 2. Tableau peint. 3. Toile d’araignée : son piège. | ask=Quel est le genre ? | féminin | masculin
+fracas, n. m. Bruit violent. Syn. vacarme. | ask=Quel est le synonyme donné ? | vacarme | bruit | violent
+fracas, n. m. Bruit violent. Syn. vacarme. | ask=Que veut dire ce mot ? | un bruit violent | un objet cassé | un silence
+grimacer, v. Faire des grimaces. | ask=Quelle est la nature du mot ? | un verbe | un nom | un adjectif
+lueur, n. f. Faible lumière. Ex. : la lueur d’une bougie. | ask=Quel est l’exemple ? | la lueur d’une bougie | faible lumière | n. f.
+lueur, n. f. Faible lumière. Ex. : la lueur d’une bougie. | ask=Que veut dire ce mot ? | une faible lumière | une grande flamme | une ombre
+robuste, adj. Fort, solide. Contr. fragile. | ask=Quel est le contraire donné ? | fragile | fort | solide
+robuste, adj. Fort, solide. Contr. fragile. | ask=Que veut dire ce mot ? | fort, solide | fragile | rapide
+ruisseler, v. Couler en filets. Ex. : la pluie ruisselle sur la vitre. | ask=Quel est l’exemple ? | la pluie ruisselle sur la vitre | couler en filets | v.
+pointe, n. f. 1. Bout pointu. 2. Petit clou. | ask=Quel sens dans « la pointe du crayon » ? | le sens 1 | le sens 2
+pointe, n. f. 1. Bout pointu. 2. Petit clou. | ask=Quel sens dans « Le menuisier plante une pointe » ? | le sens 2 | le sens 1
+ravi, ravie, adj. Très content. Syn. enchanté. | ask=Quel est le synonyme donné ? | enchanté | content | ravi
+ravi, ravie, adj. Très content. Syn. enchanté. | ask=Pourquoi deux formes (ravi, ravie) ? | le masculin et le féminin | le singulier et le pluriel | deux sens
+souple, adj. Qui se plie facilement. Contr. raide. | ask=Quel est le contraire donné ? | raide | souple | plie
+habile, adj. Adroit de ses mains. Contr. maladroit. | ask=Quel est le contraire donné ? | maladroit | adroit | habile
+-- corrige
+vif, vive, adj. 1. Rapide. 2. Intense. | ask=Pourquoi « vif, vive » ? | Le dictionnaire donne le masculin et le féminin. | Ce sont deux mots différents. | C’est une faute.
+éclat, n. m. 1. Petit morceau. 2. Lumière vive. | ask=À quoi servent les numéros ? | à séparer les différents sens | à compter les lettres | à donner la page
+bondir, v. Sauter avec élan. Syn. sauter. | ask=Que veut dire « Syn. » ? | synonyme | syllabe | symbole
+paisible, adj. Calme. Contr. agité. | ask=Que veut dire « Contr. » ? | contraire | contrôle | contenu
+lueur, n. f. Faible lumière. Ex. : la lueur d’une bougie. | ask=Que veut dire « Ex. » ? | exemple | exercice | extérieur
+toile, n. f. 1. Tissu. 2. Tableau. | ask=Où est le genre du mot ? | dans « n. f. » | dans le sens 1 | dans le sens 2
+== Le mot à chercher | ch | ask=Quel mot dois-je chercher dans le dictionnaire ? | hint=Le dictionnaire donne les verbes à l’infinitif, les noms au singulier, les adjectifs au masculin singulier.
+-- aide
+Ils chantaient. | hint=Un verbe : l’infinitif. | chanter | chantaient | chant
+des chevaux | hint=Un nom : le singulier. | cheval | chevaux | chevale
+une robe bleue | hint=L’adjectif : au masculin. | bleu | bleue | bleues
+Nous irons. | hint=Le verbe aller, au futur. | aller | irons | ira
+des yeux | hint=Un nom au pluriel irrégulier. | œil | yeux | yeu
+une fille heureuse | hint=L’adjectif : au masculin. | heureux | heureuse | heureuses
+-- seul
+Elle courait. | courir | courait | cours
+des bijoux | bijou | bijoux | bijous
+des fleurs blanches | blanc | blanches | blanche
+Vous faites. | faire | faites | fait
+des travaux | travail | travaux | travau
+une chienne | chien | chienne | chiennes
+Ils prirent. | prendre | prirent | pris
+des journaux | journal | journaux | journaus
+une histoire vraie | vrai | vraie | vraies
+Je voulais. | vouloir | voulais | veux
+des animaux | animal | animaux | animals
+des pommes rouges | rouge | rouges | rougeâtre
+Tu peux. | pouvoir | peux | peut
+des cailloux | caillou | cailloux | caillous
+une mer calme | calme | calmes | calmement
+Ils sont venus. | venir | venus | sont
+des châteaux | château | châteaux | châtau
+une voix douce | doux | douce | douces
+Nous avons vu. | voir | vu | avons
+des genoux | genou | genoux | genous
+-- corrige
+Ils chantaient. → chanter | ask=Pourquoi ? | Le dictionnaire donne les verbes à l’infinitif. | Le dictionnaire donne l’imparfait. | Le dictionnaire donne le pluriel.
+des chevaux → cheval | ask=Pourquoi ? | Le dictionnaire donne les noms au singulier. | Le dictionnaire donne le pluriel. | « cheval » est un verbe.
+une robe bleue → bleu | ask=Pourquoi ? | Le dictionnaire donne l’adjectif au masculin singulier. | Le dictionnaire donne le féminin. | « bleu » est un nom.
+Nous irons. → aller | ask=Pourquoi ? | « irons » est le verbe aller au futur. | « irons » vient de « irriter ». | « irons » est un nom.
+des yeux → œil | ask=Pourquoi ? | « yeux » est le pluriel irrégulier de « œil ». | « yeux » est un verbe. | « yeux » est au singulier.
+une voix douce → doux | ask=Pourquoi ? | « douce » est le féminin de « doux ». | « douce » est un verbe. | « doux » est un nom.

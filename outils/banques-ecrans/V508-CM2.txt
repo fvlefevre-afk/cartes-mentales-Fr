@@ -1,0 +1,144 @@
+== Le mot à chercher | ch | ask=Sous quel mot vais-je chercher ? | hint=Verbe : l’infinitif. Nom : le singulier. Adjectif : le masculin singulier. Expression : le mot principal.
+-- aide
+Ils eurent peur. | hint=« eurent » : passé simple d’un verbe. | avoir | eurent | être
+des vitraux | hint=Un nom au pluriel en -aux. | vitrail | vitraux | vitre
+une réponse brève | hint=L’adjectif au masculin. | bref | brève | brèves
+Nous fûmes surpris. | hint=« fûmes » : passé simple d’un verbe. | être | fûmes | fumer
+prendre la mouche | hint=L’expression est rangée au nom principal. | mouche | prendre | la
+des aïeux | hint=Un nom au pluriel irrégulier. | aïeul | aïeux | aïeule
+-- seul
+Ils naquirent en hiver. | naître | naquirent | nager
+des émaux | émail | émaux | émaille
+une eau fraîche | frais | fraîche | fraîches
+Elle vainquit son adversaire. | vaincre | vainquit | vaincu
+avoir le cafard | cafard | avoir | le
+des bocaux | bocal | bocaux | bocale
+une voix grave et douce | doux | douce | douces
+Nous résolûmes l’énigme. | résoudre | résolûmes | résolu
+tomber dans les pommes | pommes | tomber | dans
+des récitals | récital | récitals | récitaux
+une amie loyale | loyal | loyale | loyales
+Ils acquirent une maison. | acquérir | acquirent | acquis
+mettre la puce à l’oreille | puce | mettre | la
+des coraux | corail | coraux | corale
+une pièce publique | public | publique | publiques
+Il mourut au combat. | mourir | mourut | mort
+avoir un chat dans la gorge | chat | avoir | dans
+des travaux | travail | travaux | travaille
+une étoffe neuve | neuf | neuve | neuves
+Elles s’assirent. | s’asseoir | assirent | assis
+-- corrige
+Ils eurent peur. → avoir | ask=Pourquoi ? | « eurent » est le verbe avoir au passé simple. | « eurent » vient de « eu ». | « eurent » est un nom.
+des vitraux → vitrail | ask=Pourquoi ? | Le dictionnaire donne le nom au singulier. | « vitraux » est un verbe. | « vitrail » est un adjectif.
+une réponse brève → bref | ask=Pourquoi ? | Le dictionnaire donne l’adjectif au masculin singulier. | « brève » est un nom. | « bref » est un verbe.
+prendre la mouche → mouche | ask=Pourquoi ? | L’expression est rangée sous son mot principal. | On cherche toujours le verbe. | On cherche l’article.
+Nous fûmes surpris. → être | ask=Pourquoi ? | « fûmes » est le verbe être au passé simple. | « fûmes » vient de « fumer ». | « fûmes » est un nom.
+une eau fraîche → frais | ask=Pourquoi ? | « fraîche » est le féminin de « frais ». | « fraîche » est un nom. | « frais » est un verbe.
+== Les marques d’usage | ch | ask=Que veut dire cette marque ? | hint=Ces marques disent dans quelle situation on emploie le mot ou le sens.
+-- aide
+fam. | hint=Le niveau de langue. | familier : entre proches | littéraire : dans les livres | vieilli : ancien
+litt. | hint=Un mot recherché. | littéraire : dans les livres | familier | technique
+vx | hint=Le mot ne s’emploie presque plus. | vieux, vieilli | vulgaire | voir aussi
+fig. | hint=Le sens n’est pas le sens premier. | sens figuré | sens propre | familier
+spécialt | hint=Un sens plus précis. | spécialement : sens précis d’un domaine | spécifique : rare | spectacle
+péj. | hint=Le mot est employé pour critiquer. | péjoratif : avec mépris | pluriel | prépositions
+-- seul
+fam. | familier | fameux | famille
+litt. | littéraire | littoral | lit
+vx | vieux, vieilli | voix | vers
+fig. | figuré | figure | figurant
+péj. | péjoratif | pays | pêche
+v. tr. | verbe transitif : avec un complément | verbe très | voyelle tranquille
+v. intr. | verbe intransitif : sans complément | verbe introduit | vaste intérieur
+loc. | locution : groupe de mots | local | logement
+syn. | synonyme | symbole | syllabe
+contr. | contraire | contrat | contour
+n. m. inv. | nom masculin invariable | nom muet invité | nombre moyen inverse
+adj. inv. | adjectif invariable | adverbe inventé | adjectif invité
+pron. | pronom | prononcer | prénom
+prép. | préposition | prépare | prénom
+conj. | conjonction | conjugaison | conjoint
+adv. | adverbe | adjectif | adverse
+interj. | interjection | intérieur | interdit
+p. p. | participe passé | petit pain | pas possible
+abrév. | abréviation | abri | abreuvoir
+etym. | étymologie : origine du mot | étiquette | étendue
+-- corrige
+« bouquin, n. m. fam. Livre. » | ask=Que nous apprend « fam. » ? | Le mot est familier : on l’emploie entre proches. | Le mot est très ancien. | Le mot est savant.
+« courroux, n. m. litt. Colère. » | ask=Que nous apprend « litt. » ? | Le mot est littéraire : on le lit dans les livres. | Le mot est familier. | Le mot est anglais.
+« occire, v. vx Tuer. » | ask=Que nous apprend « vx » ? | Le mot est vieilli : on ne l’emploie presque plus. | Le mot est familier. | Le mot est nouveau.
+« loup, n. m. fig. Homme méchant. » | ask=Que nous apprend « fig. » ? | Ce sens est figuré : c’est une image. | Ce sens est le sens premier. | Le mot est familier.
+« manger, v. tr. » | ask=Que nous apprend « v. tr. » ? | C’est un verbe qui peut avoir un complément. | C’est un nom. | C’est un verbe sans complément.
+« vite, adv. » | ask=Que nous apprend « adv. » ? | C’est un adverbe : il ne change pas. | C’est un adjectif. | C’est un verbe.
+== L’origine du mot | ch | hint=Entre parenthèses, le dictionnaire donne l’étymologie : la langue d’où vient le mot et son sens d’origine.
+-- aide
+hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=De quelle langue vient ce mot ? | hint=« du grec ». | du grec | du latin | de l’anglais
+hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=Que veut dire « hippos » ? | hint=Je lis les guillemets. | cheval | course | grand
+aquarium, n. m. (du latin aqua, « eau »). | ask=Que veut dire « aqua » ? | hint=Je lis les guillemets. | eau | poisson | verre
+football, n. m. (mot anglais, de foot, « pied », et ball, « ballon »). | ask=De quelle langue vient ce mot ? | hint=« mot anglais ». | de l’anglais | du latin | du grec
+géographie, n. f. (du grec gê, « terre », et graphein, « écrire »). | ask=Que veut dire « gê » ? | hint=Je lis les guillemets. | terre | écrire | dessin
+pizza, n. f. (mot italien). | ask=De quelle langue vient ce mot ? | hint=« mot italien ». | de l’italien | de l’anglais | du latin
+-- seul
+téléphone, n. m. (du grec têle, « loin », et phônê, « voix »). | ask=Que veut dire « têle » ? | loin | voix | appareil
+téléphone, n. m. (du grec têle, « loin », et phônê, « voix »). | ask=Que veut dire « phônê » ? | voix | loin | fil
+microscope, n. m. (du grec mikros, « petit », et skopein, « observer »). | ask=Que veut dire « mikros » ? | petit | observer | verre
+microscope, n. m. (du grec mikros, « petit », et skopein, « observer »). | ask=De quelle langue vient ce mot ? | du grec | du latin | de l’arabe
+agriculture, n. f. (du latin ager, « champ », et cultura, « culture »). | ask=Que veut dire « ager » ? | champ | culture | ferme
+agriculture, n. f. (du latin ager, « champ », et cultura, « culture »). | ask=De quelle langue vient ce mot ? | du latin | du grec | de l’anglais
+sandwich, n. m. (mot anglais, du nom du comte de Sandwich). | ask=De quelle langue vient ce mot ? | de l’anglais | de l’italien | du latin
+algèbre, n. f. (de l’arabe al-jabr). | ask=De quelle langue vient ce mot ? | de l’arabe | du grec | de l’anglais
+chocolat, n. m. (de l’espagnol, d’un mot aztèque). | ask=Par quelle langue est-il arrivé en français ? | par l’espagnol | par l’anglais | par le grec
+dinosaure, n. m. (du grec deinos, « terrible », et sauros, « lézard »). | ask=Que veut dire « sauros » ? | lézard | terrible | géant
+dinosaure, n. m. (du grec deinos, « terrible », et sauros, « lézard »). | ask=Que veut dire « deinos » ? | terrible | lézard | ancien
+biologie, n. f. (du grec bios, « vie », et logos, « étude »). | ask=Que veut dire « bios » ? | vie | étude | corps
+biologie, n. f. (du grec bios, « vie », et logos, « étude »). | ask=Que veut dire « logos » ? | étude | vie | mot
+manuscrit, n. m. (du latin manus, « main », et scriptus, « écrit »). | ask=Que veut dire « manus » ? | main | écrit | livre
+kangourou, n. m. (d’une langue d’Australie). | ask=D’où vient ce mot ? | d’une langue d’Australie | du latin | de l’anglais
+judo, n. m. (mot japonais). | ask=De quelle langue vient ce mot ? | du japonais | du chinois | de l’anglais
+pédestre, adj. (du latin pes, pedis, « pied »). | ask=Que veut dire « pes » ? | pied | marche | route
+amphibie, adj. (du grec amphi, « des deux côtés », et bios, « vie »). | ask=Pourquoi la grenouille est-elle amphibie ? | Elle vit dans l’eau et sur terre. | Elle est verte. | Elle saute.
+week-end, n. m. (mot anglais : « fin de semaine »). | ask=Que veut dire ce mot ? | la fin de la semaine | le début de la semaine | un jour de fête
+piano, n. m. (mot italien : « doux »). | ask=Que veut dire ce mot en italien ? | doux | fort | musique
+-- corrige
+hippodrome (du grec hippos, « cheval », et dromos, « course ») | ask=Qu’est-ce qu’un hippodrome ? | un lieu pour les courses de chevaux | un zoo | un musée
+aquarium (du latin aqua, « eau ») | ask=Quel autre mot vient de « aqua » ? | aquatique | acacia | acrobate
+téléphone (du grec têle, « loin ») | ask=Quel autre mot vient de « têle » ? | télescope | tellement | tête
+microscope (du grec mikros, « petit ») | ask=Que permet de voir un microscope ? | de très petites choses | des étoiles lointaines | des montagnes
+géographie (du grec gê, « terre ») | ask=De quoi parle la géographie ? | de la Terre et des pays | des nombres | de la musique
+biologie (du grec bios, « vie ») | ask=Qu’étudie la biologie ? | les êtres vivants | les roches | les nombres
+== Le sens qui convient | ch | ask=Quel sens de l’article convient dans la phrase ? | hint=Je lis tous les sens numérotés, puis je choisis celui qui va avec la phrase.
+-- aide
+Le *pas* de la porte. (pas : 1. Mouvement du pied pour marcher. 2. Seuil d’une maison. 3. Passage étroit en montagne.) | hint=On parle de l’entrée d’une maison. | le sens 2 | le sens 1 | le sens 3
+Le bébé fait ses premiers *pas*. (pas : 1. Mouvement du pied pour marcher. 2. Seuil d’une maison. 3. Passage étroit en montagne.) | hint=Il apprend à marcher. | le sens 1 | le sens 2 | le sens 3
+Les alpinistes franchissent un *pas* étroit entre deux rochers. (pas : 1. Mouvement du pied. 2. Seuil. 3. Passage étroit en montagne.) | hint=Un passage en montagne. | le sens 3 | le sens 1 | le sens 2
+Il a un *trait* de génie. (trait : 1. Ligne tracée. 2. Idée soudaine. 3. Ce qui caractérise un visage.) | hint=Une idée qui vient d’un coup. | le sens 2 | le sens 1 | le sens 3
+Trace un *trait* rouge. (trait : 1. Ligne tracée. 2. Idée soudaine. 3. Ce qui caractérise un visage.) | hint=Une ligne. | le sens 1 | le sens 2 | le sens 3
+Elle a des *traits* fins. (trait : 1. Ligne tracée. 2. Idée soudaine. 3. Ce qui caractérise un visage.) | hint=Le visage. | le sens 3 | le sens 1 | le sens 2
+-- seul
+Il demande la *note* au restaurant. (note : 1. Son musical. 2. Remarque écrite. 3. Addition à payer.) | le sens 3 | le sens 1 | le sens 2
+Le do est une *note*. (note : 1. Son musical. 2. Remarque écrite. 3. Addition à payer.) | le sens 1 | le sens 2 | le sens 3
+Il prend des *notes* en classe. (note : 1. Son musical. 2. Remarque écrite. 3. Addition à payer.) | le sens 2 | le sens 1 | le sens 3
+Le *chef* d’orchestre salue. (chef : 1. Personne qui dirige. 2. Cuisinier. 3. Tête, vx.) | le sens 1 | le sens 2 | le sens 3
+Le *chef* prépare la sauce. (chef : 1. Personne qui dirige. 2. Cuisinier. 3. Tête, vx.) | le sens 2 | le sens 1 | le sens 3
+Le roi couvrit son *chef* d’une couronne. (chef : 1. Personne qui dirige. 2. Cuisinier. 3. Tête, vx.) | le sens 3 | le sens 1 | le sens 2
+La *pièce* de théâtre commence. (pièce : 1. Salle d’une maison. 2. Monnaie. 3. Œuvre de théâtre.) | le sens 3 | le sens 1 | le sens 2
+Il trouve une *pièce* d’un euro. (pièce : 1. Salle d’une maison. 2. Monnaie. 3. Œuvre de théâtre.) | le sens 2 | le sens 1 | le sens 3
+L’appartement a trois *pièces*. (pièce : 1. Salle d’une maison. 2. Monnaie. 3. Œuvre de théâtre.) | le sens 1 | le sens 2 | le sens 3
+Le *cours* d’histoire commence. (cours : 1. Leçon. 2. Trajet d’un fleuve. 3. Avenue.) | le sens 1 | le sens 2 | le sens 3
+Le *cours* du Rhône est rapide. (cours : 1. Leçon. 2. Trajet d’un fleuve. 3. Avenue.) | le sens 2 | le sens 1 | le sens 3
+Ils se promènent sur le *cours* Mirabeau. (cours : 1. Leçon. 2. Trajet d’un fleuve. 3. Avenue.) | le sens 3 | le sens 1 | le sens 2
+Le *bureau* de vote ouvre. (bureau : 1. Table de travail. 2. Lieu de travail. 3. Lieu d’un service public.) | le sens 3 | le sens 1 | le sens 2
+Mon père range son *bureau*. (bureau : 1. Table de travail. 2. Lieu de travail. 3. Lieu d’un service public.) | le sens 1 | le sens 2 | le sens 3
+La *lame* de fond renverse le bateau. (lame : 1. Partie qui coupe. 2. Grosse vague. 3. Planche fine.) | le sens 2 | le sens 1 | le sens 3
+Il pose une *lame* de parquet. (lame : 1. Partie qui coupe. 2. Grosse vague. 3. Planche fine.) | le sens 3 | le sens 1 | le sens 2
+La *lame* du couteau est aiguisée. (lame : 1. Partie qui coupe. 2. Grosse vague. 3. Planche fine.) | le sens 1 | le sens 2 | le sens 3
+La *voie* ferrée longe la rivière. (voie : 1. Chemin, route. 2. Rails du train. 3. Moyen d’arriver à un but.) | le sens 2 | le sens 1 | le sens 3
+Il a trouvé la *voie* de la réussite. (voie : 1. Chemin, route. 2. Rails du train. 3. Moyen d’arriver à un but.) | le sens 3 | le sens 1 | le sens 2
+Ils prennent la *voie* la plus courte vers le village. (voie : 1. Chemin, route. 2. Rails du train. 3. Moyen d’arriver à un but.) | le sens 1 | le sens 2 | le sens 3
+-- corrige
+Le pas de la porte. → sens 2 | ask=Pourquoi ? | On parle de l’entrée d’une maison. | On parle de la marche. | On parle de la montagne.
+Il a un trait de génie. → sens 2 | ask=Pourquoi ? | Le génie fait penser à une idée soudaine. | On trace une ligne. | On parle du visage.
+Le chef prépare la sauce. → sens 2 | ask=Pourquoi ? | On parle de cuisine. | On parle d’un orchestre. | On parle de la tête.
+Il trouve une pièce d’un euro. → sens 2 | ask=Pourquoi ? | « un euro » parle de monnaie. | On parle d’une salle. | On parle de théâtre.
+Le cours du Rhône est rapide. → sens 2 | ask=Pourquoi ? | Le Rhône est un fleuve. | On parle d’une leçon. | On parle d’une avenue.
+La lame de fond renverse le bateau. → sens 2 | ask=Pourquoi ? | On parle de la mer. | On parle d’un couteau. | On parle d’un parquet.
