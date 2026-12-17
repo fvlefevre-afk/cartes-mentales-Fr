@@ -1,8 +1,8 @@
 """Cartes des cases de Boussole du CE2 au CM2 qui n'avaient pas de carte interactive (17/12/2026, accord de l'enseignante : « 35 cases sans carte interactive : faut-il les créer ? » → « oui » ;
 dépôt `tableau-de-bord-competences`). Même démarche et même apparence que `cases_cp_ce1.py` (trois cadres, la fille et le garçon), texte adapté au CE2, au CM1 ou au CM2.
 Le nom de la carte est celui que Boussole cherche pour la case (`idLeconCartes`, 17zy) : le code de la banque de fiches de la case (G306 pour la case G18 « Pronoms personnels » du CE2), suivi de
-« -CE2 » ou « -CM2 » ; rien au CM1 (G406). Le code AFFICHÉ est celui de la compétence (G6) : outils/codes_affiches.py. Ces classes gardent les anciens codes jusqu'à la rentrée 2027 : les cartes
-n'ouvrent qu'à cette date (OUVERTURE_PREVUE, posée par ce script) et ne gênent pas les classes de cette année.
+« -CE2 » ou « -CM2 » ; rien au CM1 (G406). Cases du CP et du CE1 sans carte : nom de la case suivi du niveau (C1-CP), inscrit dans LECONS_CASES (17zy de Boussole).
+Le code AFFICHÉ est celui de la compétence (G6) : outils/codes_affiches.py. Ouverture aux élèves : tout de suite (décision de l'enseignante du 17/12/2026 ; OUVERTURE_PREVUE, posée par ce script).
 Les exercices sont écrits à la main dans `outils/banques-ecrans/<id>.txt` (source unique) ; les premiers « Avec aide » de chaque écran servent aussi d'exercices de départ de la leçon.
 Usage : python3 outils/lecons/cases_ce2_cm2.py [ids]  puis  python3 outils/inserer.py <ids>, copier outils/sortie/<id>map.html dans cartes-html/<id>.html,
 python3 outils/lecons/cases_ce2_cm2.py --dates, python3 outils/banques_ecrans.py, python3 outils/codes_affiches.py (il intègre aussi les images)."""
@@ -15,7 +15,7 @@ from g_cp_ce1 import BAS, EX, P_
 from banques_ecrans import lire, mots
 BANQUES = pathlib.Path(D).parent / 'banques-ecrans'
 INDEX = pathlib.Path(D).parent.parent / 'index.html'
-OUVERTURE = '2027-09-01'      # rentrée 2027 : passage des classes du CE2 au CM2 à Boussole
+OUVERTURE = '2026-12-17'      # ouvertes dès leur création (décision de l'enseignante, 17/12/2026)
 CONSIGNE = {'celui', 'groupe', 'nominal', 'pronom', 'sujet', 'phrase', 'verbe'}   # mots de la consigne ou de la réponse, pas du contenu montré
 COUL = {'vert': '#23845a', 'rouge': '#c62828', 'bleu': '#1f5fc4', 'orange': '#e67e22', 'violet': '#7b3fa0'}
 FAM = {'G': 'Grammaire', 'C': 'Conjugaison', 'O': 'Orthographe', 'V': 'Vocabulaire'}
@@ -75,7 +75,7 @@ CARTES = {
 }
 
 def niveau(lid):
-    m = re.fullmatch(r'([A-Z]+\d+)(?:-(CE2|CM2))?', lid); return m.group(1), m.group(2) or 'CM1'
+    m = re.fullmatch(r'([A-Z]+\d+)(?:-(CP|CE1|CE2|CM2))?', lid); return m.group(1), m.group(2) or 'CM1'
 
 def faire(lid):
     c = CARTES[lid]; code, niv = niveau(lid); B = lire(BANQUES / f'{lid}.txt')
@@ -99,7 +99,7 @@ def faire(lid):
     save(lid, {'id': lid, 'f': code[0], 'lesson': True, 'niveau': niv, 'code': code, 'ceinture': c['belt'], 'titre': c['titre'], 'sous': c['sous']}, sections, ecrans, zones)
 
 def dates():
-    """OUVERTURE_PREVUE : chaque carte de ce script n'ouvre qu'à la rentrée 2027 (rejouable)."""
+    """OUVERTURE_PREVUE : chaque carte de ce script est ouverte dès maintenant (rejouable)."""
     s = INDEX.read_text(encoding='utf-8'); m = re.search(r'const OUVERTURE_PREVUE=(\{.*?\});', s); O = json.loads(m.group(1))
     for lid in CARTES:
         code, niv = niveau(lid); O.setdefault(niv, {})[code] = OUVERTURE
