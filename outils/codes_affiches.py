@@ -18,6 +18,7 @@ CODES = {
  'G306-CE2': 'G6',
  'G406': 'G6', 'G506-CM2': 'G6', 'G207-CM2': 'G7',
  'C1-CP': 'C1', 'C6-CE1': 'C6', 'C206-CE2': 'C6', 'C306': 'C6', 'C406-CM2': 'C6', 'C6-CM2': 'C5',
+ 'O404-CE2': 'O4', 'O305-CE2': 'O5', 'O406-CE2': 'O6', 'O405': 'O5', 'O505-CM2': 'O5',
 }
 def chip(lid, texte):
     """Étiquette en haut de la carte : « Grammaire — G4 — CP » (appelé aussi par mapgen.build)."""

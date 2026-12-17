@@ -1,0 +1,144 @@
+== La lettre qu’on n’entend pas | ch | ask=Quelle lettre manque ? Je ne l’entends pas. | hint=Ces mots ne suivent pas de règle : je les apprends un par un. | fill=hl
+-- aide
+se___t | hint=sept : un p qu’on n’entend pas. | p | t | s
+un doi___t | hint=doigt : un g qu’on n’entend pas. | g | d | s
+le tem___s | hint=temps : un p qu’on n’entend pas, puis un s. | p | t | n
+un pie___ | hint=pied : un d à la fin. | d | t | s
+la nui___ | hint=nuit : un t à la fin. | t | d | s
+le fil___ | hint=fils : un s à la fin. | s | t | x
+-- seul
+le do___ | s | t | x
+gro___ | s | t | x
+le bra___ | s | t | x
+tar___ | d | t | s
+un doi___t | g | d | c
+le tem___s | p | b | t
+se___t | p | t | s
+un pie___ | d | t | s
+la nui___ | t | d | s
+le fil___ | s | x | t
+toujour___ | s | t | x
+longtem___s | p | b | t
+beaucou___ | p | t | s
+pourtan___ | t | d | s
+vraimen___ | t | d | s
+mon pie___ gauche | d | t | s
+ce soir, il est tar___ | d | t | s
+un bra___ musclé | s | t | x
+il fait nui___ | t | d | s
+le do___ du chat | s | t | x
+-- corrige
+sept | ask=Quelle lettre ne s’entend pas, au milieu ? | fill= | hint=s-e-p-t. | p | s | t
+un doigt | ask=Quelle lettre ne s’entend pas, avant le t ? | fill= | hint=d-o-i-g-t. | g | d | i
+le temps | ask=Quelles lettres ne s’entendent pas, à la fin ? | fill= | hint=t-e-m-p-s. | p et s | m et s | t et p
+un pied | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=p-i-e-d. | d | e | p
+gros | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=g-r-o-s. | s | o | r
+le fils | ask=Quelle lettre s’entend à la fin ? | fill= | hint=On dit [fis]. | s | l | aucune
+== Les mots avec œ | ch | ask=Que faut-il écrire ? | hint=Dans ces mots, o et e sont collés : œ. Je les apprends un par un. | fill=hl
+-- aide
+le c___ur | hint=cœur : œu. | œu | eu | oeu
+ma s___ur | hint=sœur : œu. | œu | eu | ou
+un ___uf | hint=œuf : œ. | œ | e | o
+un ___il | hint=œil : œ. | œ | e | oe
+un b___uf | hint=bœuf : œ. | œ | e | o
+un v___u | hint=vœu : œ. | œ | e | ou
+-- seul
+le c___ur | œ | e | o
+ma s___ur | œ | e | o
+un ___uf | œ | o | e
+un ___il | œ | o | e
+un b___uf | œ | o | e
+un v___u | œ | o | e
+le c___ | œur | eur | oeur
+ma s___ | œur | eur | our
+un ___ | œuf | euf | ouf
+un ___ | œil | euil | oeil
+un b___ | œuf | euf | ouf
+un v___ | œu | eu | ou
+des ___ufs | œ | e | o
+mon c___ur | œ | e | o
+ta s___ur | œ | e | o
+un ___il ouvert | œ | e | o
+le b___uf | œ | e | o
+un v___u | œ | o | e
+le c___ur | œ | o | e
+sa s___ur | œ | o | e
+-- corrige
+le cœur | ask=Quelles lettres sont collées ? | fill= | hint=c-œ-u-r. | o et e | e et u | o et u
+ma sœur | ask=Combien de lettres dans « sœur » ? | fill= | hint=s, œ, u, r. | 4 | 3 | 5
+un œuf | ask=Quelle lettre est au début ? | fill= | hint=Elle est collée. | œ | e | u
+un œil | ask=Quelle lettre est au début ? | fill= | hint=Elle est collée. | œ | e | i
+un bœuf | ask=Quelles lettres font le son du milieu ? | fill= | hint=b-œu-f. | œu | eu | ou
+un vœu | ask=Quelles lettres font le son de la fin ? | fill= | hint=v-œu. | œu | eu | ou
+== Je les écris de mémoire | ch | ask=Quel mot est bien écrit ? | hint=Je regarde le mot dans ma tête : ces mots ne suivent pas de règle.
+-- aide
+une femme | hint=Le son [a] s’écrit e, puis deux m. | femme | fame | famme
+monsieur | hint=mon- se dit [mə]. | monsieur | messieur | mosieur
+toujours | hint=Un s à la fin, même avec un seul jour. | toujours | toujour | toujoure
+beaucoup | hint=eau, puis -coup. | beaucoup | bocoup | beaucou
+longtemps | hint=long + temps. | longtemps | lontemps | longtemp
+presque | hint=pres + que. | presque | preske | presqe
+-- seul
+la femme | femme | fame | famme
+monsieur | monsieur | messieur | mosieur
+sept | sept | sète | set
+le temps | temps | tant | temp
+un doigt | doigt | doit | doi
+le fils | fils | fisse | fis
+un pied | pied | pié | piet
+la nuit | nuit | nui | nuie
+le dos | dos | do | dot
+gros | gros | gro | grot
+le bras | bras | bra | brat
+tard | tard | tar | tart
+toujours | toujours | toujour | toujoure
+beaucoup | beaucoup | bocoup | beaucou
+presque | presque | preske | presqe
+longtemps | longtemps | lontemps | longtemp
+vraiment | vraiment | vrément | vraimant
+pourtant | pourtant | pourtan | pourtent
+le cœur | cœur | queur | cœure
+ma sœur | sœur | seur | sœure
+-- corrige
+une femme | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=On dit [fam]. | Le son [a] s’écrit e : c’est irrégulier. | Le son [a] s’écrit toujours e. | C’est un mot de la même famille que « fumer ».
+toujours | ask=Ce mot change-t-il ? | fill= | hint=toujours, avec un s, toujours pareil. | Non : il est invariable, il garde son s. | Oui : il prend un s au pluriel. | Oui : il change avec la personne.
+sept | ask=Quelle lettre ne s’entend pas ? | fill= | hint=On dit [sèt]. | p | s | t
+monsieur | ask=Comment se lit « mon » dans ce mot ? | fill= | hint=On dit [məsjø]. | comme « me » | comme « mon » | comme « ma »
+beaucoup | ask=Quelles lettres font le son [o] ? | fill= | hint=b-eau-coup. | eau | au | o
+le temps | ask=Quelles lettres ne s’entendent pas ? | fill= | hint=t-em-p-s. | p et s | e et m | t et e
+== Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase et je choisis le mot bien écrit. | fill=hl
+-- aide
+J’ai mal au ___. | hint=Il est au bout de la main. | doigt | doit | doi
+Il fait ___ : le soleil est couché. | hint=Le contraire de « jour ». | nuit | nui | nuie
+Ma ___ a deux ans de plus que moi. | hint=Elle est de ma famille. | sœur | seur | sœure
+Le chat a ___ vies, dit-on. | hint=Après six. | sept | set | sète
+Je mange un ___ à la coque. | hint=La poule le pond. | œuf | euf | œufe
+Il est ___ : je vais me coucher. | hint=Le contraire de « tôt ». | tard | tar | tart
+-- seul
+Je porte mon sac sur le ___. | dos | do | dot
+Un éléphant est très ___. | gros | gro | grot
+Je lève le ___ pour parler. | bras | bra | brat
+Je mets ma chaussure au ___. | pied | pié | piet
+Bonjour, ___ le directeur ! | monsieur | messieur | mosieur
+Cette ___ est ma maîtresse. | femme | fame | famme
+J’ai ___ de livres. | beaucoup | bocoup | beaucou
+Le ___ du boulanger l’aide au travail. | fils | fis | fisse
+Mon ___ bat vite quand je cours. | cœur | queur | cœure
+Le ___ tire la charrue. | bœuf | beuf | bœufe
+Je fais un ___ avant de souffler les bougies. | vœu | veu | vœux
+Il ferme un ___ pour viser. | œil | euil | œille
+Je me lève ___ à sept heures. | toujours | toujour | toujoure
+Il fait beau ___. | temps | tant | temp
+J’ai ___ fini mon dessin. | presque | preske | presqe
+Nous avons joué ___. | longtemps | lontemps | longtemp
+Ce gâteau est ___ bon. | vraiment | vrément | vraimant
+Il pleut, ___ je sors. | pourtant | pourtan | pourtent
+Le soir, je rentre ___. | tard | tar | tart
+Une ___ et un homme marchent. | femme | famme | fame
+-- corrige
+J’ai sept ans. | ask=Pourquoi « sept » a-t-il un p ? | fill= | hint=On ne l’entend pas. | C’est un mot irrégulier : je le mémorise. | Le p s’entend. | Tous les nombres ont un p.
+Il fait nuit. | ask=Pourquoi un t à la fin de « nuit » ? | fill= | hint=On pense à « nuitée ». | Le t ne s’entend pas, mais il est là. | Le t s’entend. | C’est un verbe.
+Ma sœur rit. | ask=Comment s’écrit le son du milieu de « sœur » ? | fill= | hint=s-œu-r. | œu | eu | ou
+J’ai mal au doigt. | ask=Quelles lettres ne s’entendent pas dans « doigt » ? | fill= | hint=doi-g-t. | g et t | d et o | o et i
+Il porte un gros sac. | ask=Quelle lettre ne s’entend pas dans « gros » ? | fill= | hint=On pense à « grosse ». | s | g | r
+Il est tard. | ask=Quelle lettre ne s’entend pas dans « tard » ? | fill= | hint=On pense à « tarder ». | d | t | r

@@ -1,0 +1,144 @@
+== Les mots irréguliers | ch | hint=Ces mots ne suivent aucune règle : une lettre ne s’entend pas, ou des lettres ne se lisent pas comme d’habitude. Je les apprends un par un.
+-- aide
+un oignon | ask=Comment se lit « oi » dans ce mot ? | hint=On dit [ɔɲɔ̃]. | comme « o » | comme « oi » dans « roi » | comme « ou »
+une poêle | ask=Comment se lit « oê » dans ce mot ? | hint=On dit [pwal]. | comme « oi » | comme « o » | comme « è »
+le porc | ask=Quelle lettre ne s’entend pas ? | hint=On dit [pɔʁ]. | c | r | o
+le corps | ask=Quelles lettres ne s’entendent pas ? | hint=On dit [kɔʁ]. | p et s | r et p | c et o
+le poids | ask=Quelles lettres ne s’entendent pas ? | hint=On dit [pwa]. | d et s | i et d | o et s
+le plomb | ask=Quelle lettre ne s’entend pas ? | hint=On dit [plɔ̃]. | b | m | l
+-- seul
+l’estomac | ask=Quelle lettre fait le son [k] ? | c | s | t
+un poignet | ask=Quelle lettre ne s’entend pas, à la fin ? | t | e | n
+un oignon | ask=Quelle lettre ne s’entend pas, au début ? | i | o | g
+le porc | ask=Quel mot de la même famille montre le c ? | porcelet | portail | porte
+le corps | ask=Quel mot de la même famille montre le p ? | corporel | corde | coquille
+le poids | ask=Quelle lettre ne s’entend pas, avant le s ? | d | i | o
+le plomb | ask=Quel mot de la même famille montre le b ? | plombier | plume | plonger
+le temps | ask=Quelles lettres ne s’entendent pas ? | p et s | m et p | t et e
+août | ask=Quel accent y a-t-il ? | un accent circonflexe | un accent grave | un accent aigu
+second | ask=Quelle lettre fait le son [g] ? | c | g | d
+une femme | ask=Quelle lettre fait le son [a] ? | e | m | f
+sept | ask=Quelle lettre ne s’entend pas ? | p | t | e
+un doigt | ask=Quelles lettres ne s’entendent pas ? | g et t | d et o | o et i
+le fils | ask=Quelle lettre s’entend à la fin ? | s | l | aucune
+monsieur | ask=Comment se lit « on » dans ce mot ? | comme « e » | comme « on » | comme « o »
+une poêle | ask=Quel accent y a-t-il ? | un accent circonflexe | un accent grave | un accent aigu
+le corps | ask=Quelle lettre ne s’entend pas, à la fin ? | s | r | p
+le poignet | ask=Quelles lettres font le son [gn] ? | g et n | n et e | i et g
+l’estomac | ask=Combien de syllabes ? | 3 | 2 | 4
+un oignon | ask=Combien de syllabes ? | 2 | 3 | 1
+-- corrige
+le porc | ask=Pourquoi un c ? | fill= | hint=Je pense à « porcelet ». | Le mot de la même famille « porcelet » le fait entendre. | Le c s’entend toujours. | C’est une faute.
+le plomb | ask=Pourquoi un b ? | fill= | hint=Je pense à « plombier ». | Le mot de la même famille « plombier » le fait entendre. | Le b s’entend toujours. | Tous les mots en -on ont un b.
+un oignon | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=On dit [ɔɲɔ̃]. | « oi » se lit [o] : c’est irrégulier. | « oi » se lit toujours [o]. | Le g s’entend seul.
+le corps | ask=Quel mot de la même famille montre le p ? | fill= | hint=corp-. | corporel | correct | cornet
+le poids | ask=Combien de lettres ne s’entendent pas ? | fill= | hint=On dit [pwa]. | 2 | 1 | 3
+une poêle | ask=Quel accent porte le e ? | fill= | hint=poê-le. | un accent circonflexe | un accent aigu | un accent grave
+== Les mots avec œ | ch | ask=Que faut-il écrire ? | fill=hl | hint=o et e sont collés : œ. Je les apprends un par un.
+-- aide
+le ch___ur de l’église | hint=chœur : le ch se lit [k], puis œu. | œu | eu | ou
+une man___uvre | hint=manœuvre : œu. | œu | eu | ou
+une odeur é___urante | hint=écœurant : c + œu. | cœ | qu | ceu
+la ranc___ur | hint=rancœur : c + œu. | œ | e | o
+un n___ud | hint=nœud : œu, puis un d muet. | œu | eu | ou
+une ___uvre | hint=œuvre : œu. | œu | eu | ou
+-- seul
+le ch___ur | œ | e | o
+la man___uvre | œ | e | o
+é___urant | cœ | ce | qu
+la ranc___ur | œ | e | o
+un n___ud | œ | e | o
+une ___uvre | œ | e | o
+le c___ur | œ | e | o
+la s___ur | œ | e | o
+un b___uf | œ | e | o
+un v___u | œ | e | o
+un ___il | œ | e | o
+un ___uf | œ | e | o
+le ___ur de l’église | chœ | chœu | chè
+la man___ | œuvre | euvre | ouvre
+la ranc___ | œur | eur | our
+un n___ | œud | eud | oeu
+le ch___ | œur | eur | our
+des ___ | œufs | eufs | oufs
+un c___ | œur | eur | our
+une é___ | cœurante | cheurante | queurante
+-- corrige
+le chœur | ask=Comment se lit « ch » dans ce mot ? | fill= | hint=On dit [kœʁ], comme « cœur ». | [k] | [ch] | [s]
+une manœuvre | ask=Quelles lettres sont collées ? | fill= | hint=man-œu-vre. | o et e | e et u | u et v
+écœurant | ask=De quel mot vient-il ? | fill= | hint=é + cœur + ant. | cœur | écurie | écho
+la rancœur | ask=Combien de syllabes ? | fill= | hint=ran-cœur. | 2 | 3 | 1
+un nœud | ask=Quelle lettre ne s’entend pas ? | fill= | hint=nœu-d. | d | n | u
+le chœur | ask=Que veut dire ce mot ? | fill= | hint=On y chante. | un groupe de chanteurs | l’organe qui bat | un gâteau
+== Les mots invariables | ch | ask=Quel mot est bien écrit ? | hint=Ces mots ne changent jamais : ni s au pluriel, ni e au féminin. Je les apprends un par un.
+-- aide
+lorsque | hint=lors + que. | lorsque | lorske | lorsqe
+cependant | hint=ce + pendant. | cependant | sependant | cependent
+volontiers | hint=Un s à la fin, toujours. | volontiers | volontier | vollontiers
+davantage | hint=d + avantage, collés. | davantage | davantâge | davantages
+néanmoins | hint=néan + moins. | néanmoins | néamoins | néanmoin
+quelquefois | hint=quelque + fois, collés. | quelquefois | quelquefoi | quelqefois
+-- seul
+parmi | parmi | parmis | parmit
+auparavant | auparavant | auparavent | au paravant
+désormais | désormais | désormai | dèsormais
+quelqu’un | quelqu’un | quelquun | quelqu’uns
+parfois | parfois | parfoi | par fois
+bientôt | bientôt | bientot | bientôs
+cependant | cependant | sependant | cependent
+lorsque | lorsque | lorske | lorsqe
+volontiers | volontiers | volontier | vollontiers
+davantage | davantage | davantâge | davanntage
+néanmoins | néanmoins | néamoins | néanmoin
+quelquefois | quelquefois | quelquefoit | quelquesfois
+depuis | depuis | depuit | depui
+pourtant | pourtant | pourtan | pourtent
+ensuite | ensuite | ansuite | ensuitte
+autour | autour | otour | autoure
+dedans | dedans | dedan | dedent
+dehors | dehors | dehor | déhors
+toujours | toujours | toujour | toujoure
+aujourd’hui | aujourd’hui | aujourdhui | aujour d’hui
+-- corrige
+volontiers | ask=Pourquoi un s à la fin ? | fill= | hint=Il est invariable. | Ce mot s’écrit toujours avec un s : je le mémorise. | C’est un pluriel. | C’est un verbe conjugué avec tu.
+parmi | ask=Ce mot prend-il un s ? | fill= | hint=parmi les élèves, parmi eux. | Non : il s’écrit toujours parmi. | Oui : devant un pluriel. | Oui : toujours.
+quelquefois | ask=Comment est-il formé ? | fill= | hint=quelque + fois. | Deux mots collés : quelque et fois. | Trois mots séparés. | Un verbe et un nom.
+lorsque | ask=Quel mot veut dire la même chose ? | fill= | hint=Lorsqu’il pleut, je reste. | quand | parce que | puisque
+davantage | ask=Quel mot veut dire la même chose ? | fill= | hint=J’en veux davantage. | plus | moins | autant
+désormais | ask=Quel mot veut dire la même chose ? | fill= | hint=Désormais, je travaille. | à partir de maintenant | autrefois | jamais
+== Invariable ou pas ? | ch | ask=Ce mot peut-il changer ? | hint=J’essaie de le mettre au pluriel ou au féminin, ou de le conjuguer.
+-- aide
+cependant | hint=Je ne peux pas dire « des cependants ». | Non : il est invariable. | Oui : il peut changer.
+une poêle | hint=une poêle, des poêles. | Oui : il peut changer. | Non : il est invariable.
+lorsque | hint=Il relie deux phrases et ne change pas. | Non : il est invariable. | Oui : il peut changer.
+le poignet | hint=le poignet, les poignets. | Oui : il peut changer. | Non : il est invariable.
+volontiers | hint=Le s est toujours là, même pour une seule fois. | Non : il est invariable. | Oui : il peut changer.
+écœurant | hint=écœurant, écœurante. | Oui : il peut changer. | Non : il est invariable.
+-- seul
+parmi | Non : il est invariable. | Oui : il peut changer.
+un oignon | Oui : il peut changer. | Non : il est invariable.
+désormais | Non : il est invariable. | Oui : il peut changer.
+le chœur | Oui : il peut changer. | Non : il est invariable.
+davantage | Non : il est invariable. | Oui : il peut changer.
+une manœuvre | Oui : il peut changer. | Non : il est invariable.
+néanmoins | Non : il est invariable. | Oui : il peut changer.
+l’estomac | Oui : il peut changer. | Non : il est invariable.
+auparavant | Non : il est invariable. | Oui : il peut changer.
+une femme | Oui : il peut changer. | Non : il est invariable.
+bientôt | Non : il est invariable. | Oui : il peut changer.
+le porc | Oui : il peut changer. | Non : il est invariable.
+quelquefois | Non : il est invariable. | Oui : il peut changer.
+gros | Oui : il peut changer. | Non : il est invariable.
+parfois | Non : il est invariable. | Oui : il peut changer.
+le doigt | Oui : il peut changer. | Non : il est invariable.
+depuis | Non : il est invariable. | Oui : il peut changer.
+une œuvre | Oui : il peut changer. | Non : il est invariable.
+toujours | Non : il est invariable. | Oui : il peut changer.
+le poids | Oui : il peut changer. | Non : il est invariable.
+-- corrige
+volontiers | ask=Pourquoi ne change-t-il jamais ? | fill= | hint=C’est un adverbe. | Les adverbes sont invariables. | Il est déjà au pluriel. | C’est un nom.
+le poids | ask=Pourquoi un s même au singulier ? | fill= | hint=un poids, des poids. | Ce s fait partie du mot : il ne change pas. | C’est un pluriel. | Le s marque le féminin.
+cependant | ask=Que fait ce mot ? | fill= | hint=Il pleut, cependant je sors. | Il relie deux idées qui s’opposent. | Il remplace un nom. | Il dit combien.
+gros | ask=Pourquoi peut-il changer ? | fill= | hint=gros, grosse, grosses. | C’est un adjectif : il s’accorde. | C’est un adverbe. | C’est un mot invariable.
+une poêle | ask=Comment s’écrit-il au pluriel ? | fill= | hint=une poêle, des… | des poêles | des poêle | des poêlent
+parmi | ask=Avec quel mot va-t-il ? | fill= | hint=parmi les élèves. | un groupe de plusieurs | un verbe | un seul nom

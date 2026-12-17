@@ -1,0 +1,144 @@
+== Je trouve le mot de base | ch | ask=De quel mot vient ce mot ? | hint=J’enlève le début ou la fin ajoutés : il reste le mot de base, qui garde son écriture.
+-- aide
+la beauté | hint=beau + té. | beau | bateau | botte
+un chanteur | hint=chant + eur. | chant | champ | chat
+une fillette | hint=fille + ette. | fille | fil | file
+refaire | hint=re + faire. | faire | fer | fée
+un jardinier | hint=jardin + ier. | jardin | jardiner | jarre
+la gentillesse | hint=gentil + esse. | gentil | genou | gens
+-- seul
+la grandeur | grand | grain | grange
+un nageur | nager | neige | nez
+une maisonnette | maison | mais | maïs
+redire | dire | dix | dieu
+une boulangère | boulanger | boule | boulon
+la propreté | propre | prix | prune
+un dessinateur | dessiner | dessert | dessous
+une tartelette | tarte | tard | tasse
+replier | plier | pluie | plat
+la saleté | sale | salle | salade
+la longueur | long | loin | lent
+un fermier | ferme | fermé | fer
+la blancheur | blanc | blé | banc
+un rangement | ranger | rang | rame
+une chansonnette | chanson | champ | chant
+désordre | ordre | or | orage
+la tristesse | triste | tri | trois
+un pâtissier | pâte | pas | patte
+relancer | lancer | lent | lampe
+une sucette | sucer | sucre | sec
+-- corrige
+la beauté | ask=Pourquoi « beauté » s’écrit-il avec eau ? | fill= | hint=beau + té. | Il vient de « beau » et garde son écriture. | Le son [o] s’écrit toujours eau. | Il vient de « bateau ».
+un chanteur | ask=Quel est le mot de base ? | fill= | hint=chant + eur. | chant | chanteur | eur
+une fillette | ask=Quel est le mot de base ? | fill= | hint=fille + ette. | fille | fillette | ette
+un jardinier | ask=Pourquoi « jardinier » commence-t-il comme « jardin » ? | fill= | hint=jardin + ier. | Il vient de « jardin ». | Il vient de « jarre ». | C’est un hasard.
+refaire | ask=Quel est le mot de base ? | fill= | hint=re + faire. | faire | refaire | re
+la saleté | ask=Quel est le mot de base ? | fill= | hint=sale + té. | sale | salle | saleté
+== La lettre muette de la fin | ch | ask=Quelle lettre muette faut-il écrire ? | hint=Je cherche un mot de la même famille : la lettre muette s’y entend. | fill=hl
+-- aide
+un chan___ | hint=chanter : j’entends [t]. | t | d | s
+gran___ | hint=grande : j’entends [d]. | d | t | s
+un ran___ | hint=ranger : j’entends [g]. | g | c | d
+le lai___ | hint=laitier : j’entends [t]. | t | d | s
+un brui___ | hint=bruiter : j’entends [t]. | t | d | s
+blan___ | hint=blanche : j’entends [ch], je mets un c. | c | d | t
+-- seul
+un cham___ | p | t | s
+lon___ | g | t | d
+un tapi___ | s | t | x
+le galo___ | p | t | s
+le tro___ | t | p | s
+un cam___ | p | t | s
+peti___ | t | d | s
+un dra___ | p | t | d
+le san___ | g | t | d
+un toi___ | t | d | s
+gri___ | s | t | x
+un bon___ | d | t | s
+le ri___ | z | s | t
+épai___ | s | t | x
+le ver___ | t | d | s
+le bor___ | d | t | s
+le pla___ | t | s | d
+le cha___ | t | s | d
+le sau___ | t | d | s
+le froi___ | d | t | s
+-- corrige
+un chant | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le t dans ce mot. | chanter | chanson | chance
+grand | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le d dans ce mot. | grande | gratin | grain
+un rang | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le g dans ce mot. | ranger | ramer | raconter
+le lait | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le t dans ce mot. | laitier | laine | laisser
+long | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le g dans ce mot. | longue | loin | lune
+un tapis | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le s dans ce mot. | tapisser | taper | tableau
+== Le début ajouté | ch | ask=Quel mot est bien écrit ? | hint=Je reconnais le début ajouté (re-, dé-, dés-) et je garde l’écriture du mot de base.
+-- aide
+re + faire | hint=Je garde « faire ». | refaire | refère | reffaire
+dé + coller | hint=Je garde « coller » avec deux l. | décoller | décoler | déscoller
+re + tourner | hint=Je garde « tourner ». | retourner | retournner | retouner
+dés + ordre | hint=Devant une voyelle : dés-. | désordre | déordre | désorde
+re + plier | hint=Je garde « plier ». | replier | repplier | replié
+dé + monter | hint=Je garde « monter ». | démonter | démontter | désmonter
+-- seul
+re + dire | redire | reddire | redir
+dé + faire | défaire | déffaire | désfaire
+re + venir | revenir | revenire | revvenir
+dés + obéir | désobéir | déobéir | désobéire
+re + coller | recoller | recoler | reccoller
+dé + couper | découper | découpper | déscouper
+re + mettre | remettre | remètre | rematre
+dé + plier | déplier | dépplier | désplier
+re + lire | relire | rellire | relir
+dés + habiller | déshabiller | déhabiller | déshabiler
+re + partir | repartir | reppartir | repartire
+dé + boucher | déboucher | déssboucher | débouché
+re + dessiner | redessiner | redesiner | reddessiner
+dés + agréable | désagréable | déagréable | désagréabl
+re + monter | remonter | remontter | remonnter
+dé + ranger | déranger | désranger | déranjer
+re + jouer | rejouer | rejjouer | rejoouer
+dé + gonfler | dégonfler | dégonfller | désgonfler
+re + passer | repasser | repaser | reppasser
+dé + visser | dévisser | déviser | désvisser
+-- corrige
+refaire | ask=Quel est le début ajouté ? | fill= | hint=re + faire. | re- | ref- | fai-
+décoller | ask=Pourquoi deux l ? | fill= | hint=dé + coller. | On garde l’écriture de « coller ». | On double toujours après dé-. | Il y a deux syllabes.
+désordre | ask=Pourquoi dés- et pas dé- ? | fill= | hint=dés + ordre. | Devant une voyelle, on écrit dés-. | dés- veut dire « deux ». | On écrit toujours dés-.
+retourner | ask=Quel est le mot de base ? | fill= | hint=re + tourner. | tourner | retour | tour
+désobéir | ask=Quel est le début ajouté ? | fill= | hint=dés + obéir. | dés- | dé- | désob-
+redire | ask=Que veut dire re- ici ? | fill= | hint=redire : dire encore. | de nouveau | le contraire | avant
+== La fin ajoutée | ch | ask=Quel mot est bien écrit ? | hint=Je garde l’écriture du mot de base, puis j’ajoute la fin : -eur, -ette, -ier, -té, -ment.
+-- aide
+chant + eur | hint=Je garde « chant ». | chanteur | chenteur | chantteur
+fille + ette | hint=fill + ette : deux t. | fillette | fillete | fiette
+jardin + ier | hint=Je garde « jardin ». | jardinier | jardignier | jardainier
+beau + té | hint=Je garde « beau ». | beauté | boté | bauté
+lent + ement | hint=lente + ment. | lentement | lantement | lentemant
+danse + eur | hint=dans(er) + eur. | danseur | danceur | dansseur
+-- seul
+nage + eur | nageur | najeur | nagueur
+maison + ette | maisonnette | maisonette | mézonnette
+ferme + ier | fermier | fairmier | fermmier
+propre + té | propreté | proprté | propretée
+douce + ment | doucement | doussement | doucemant
+jou + eur | joueur | jouer | joueure
+camion + ette | camionnette | camionette | camionnete
+lait + ier | laitier | létier | laitié
+sale + té | saleté | salté | salleté
+grande + ment | grandement | grandemant | grantement
+coiff + eur | coiffeur | coifeur | quoiffeur
+tarte + ette | tartelette | tartlette | tartellette
+poire + ier | poirier | poirrier | poiriér
+fier + té | fierté | fiertée | fièreté
+lourde + ment | lourdement | lourdemant | lourdment
+pêch + eur | pêcheur | pécheur | pêcheure
+chanson + ette | chansonnette | chansonette | chensonnette
+pomme + ier | pommier | pomier | pommié
+bon + té | bonté | bontée | bonnté
+vrai + ment | vraiment | vrément | vraimant
+-- corrige
+un chanteur | ask=Quelle est la fin ajoutée ? | fill= | hint=chant + eur. | -eur | -teur | -ant
+une fillette | ask=Pourquoi deux t ? | fill= | hint=fille + ette. | La fin -ette s’écrit avec deux t. | On double toujours après fille. | Il y a deux filles.
+la beauté | ask=Pourquoi « eau » ? | fill= | hint=beau + té. | On garde l’écriture de « beau ». | Le son [o] s’écrit toujours eau. | C’est un mot irrégulier.
+un jardinier | ask=Quelle est la fin ajoutée ? | fill= | hint=jardin + ier. | -ier | -nier | -er
+lentement | ask=Quel est l’adjectif de base ? | fill= | hint=lente + ment. | lente | lent | lentement
+un nageur | ask=Quel est le verbe de base ? | fill= | hint=nag(er) + eur. | nager | nage | nageur
