@@ -1,0 +1,144 @@
+== La marque de temps | ch | ask=Quelle est la marque de temps ? | hint=Imparfait : -ai- (ou -i- avec nous et vous). Futur : -r-. Présent : pas de marque de temps.
+-- aide
+nous chantions | hint=nous, à l’imparfait : -i-. | -i- | -r- | -ai-
+tu jouais | hint=tu, à l’imparfait : -ai-. | -ai- | -i- | -r-
+ils danseront | hint=Au futur : -r-. | -r- | -ai- | -i-
+je parlerai | hint=Au futur : -r- (puis la marque de personne -ai). | -r- | -ai- | aucune
+vous marchez | hint=Au présent, il n’y a pas de marque de temps. | aucune | -r- | -i-
+elle regardait | hint=elle, à l’imparfait : -ai-. | -ai- | -r- | -i-
+-- seul
+vous cherchiez | -i- | -ai- | -r-
+nous rangerons | -r- | -i- | -ai-
+il pleurait | -ai- | -r- | -i-
+tu laveras | -r- | -ai- | aucune
+nous écoutons | aucune | -i- | -r-
+je comptais | -ai- | -r- | -i-
+elles tomberont | -r- | -ai- | aucune
+vous finissiez | -i- | -ai- | -r-
+il choisira | -r- | -ai- | -i-
+nous grandissons | aucune | -i- | -r-
+tu rougissais | -ai- | -i- | -r-
+ils rempliront | -r- | -ai- | aucune
+je fermerai | -r- | -ai- | aucune
+nous portions | -i- | -r- | -ai-
+vous aimez | aucune | -i- | -r-
+elles nageaient | -ai- | -r- | -i-
+tu obéiras | -r- | -ai- | -i-
+il bâtissait | -ai- | -i- | -r-
+vous gagnerez | -r- | -i- | aucune
+nous travaillions | -i- | -ai- | -r-
+-- corrige
+nous dansions → -i- | ask=Pourquoi ? | À l’imparfait, avec nous, la marque de temps est -i-. | -i- est la marque du futur. | -i- est la marque de personne.
+tu chanteras → -r- | ask=Pourquoi ? | Au futur, la marque de temps est -r-. | -r- est la marque de l’imparfait. | -r- est la marque de personne.
+ils jouaient → -ai- | ask=Pourquoi ? | À l’imparfait, la marque de temps est -ai-. | -ai- est la marque du futur. | -ai- est le radical.
+vous finissez → aucune | ask=Pourquoi ? | Au présent, il n’y a pas de marque de temps. | -ez est la marque du futur. | -iss- est la marque de l’imparfait.
+je regarderai → -r- | ask=Pourquoi ? | Au futur, la marque de temps est -r- ; -ai est la marque de personne. | -ai- est la marque de l’imparfait. | -r- est le radical.
+vous parliez → -i- | ask=Pourquoi ? | À l’imparfait, avec vous, la marque de temps est -i-. | -i- est la marque du futur. | -i- est le radical.
+== La marque de personne | ch | ask=Quelle est la marque de personne ? | hint=La marque de personne est tout à la fin : -s, -x, -t, -ons, -ez, -nt…
+-- aide
+tu chantais | hint=Avec tu : -s. | -s | -ai- | -ais
+nous jouerons | hint=Avec nous : -ons. | -ons | -r- | -rons
+ils dansaient | hint=Avec ils : -ent. | -ent | -aient | -ai-
+vous parlerez | hint=Avec vous : -ez. | -ez | -r- | -rez
+il finissait | hint=Avec il : -t. | -t | -ait | -iss-
+je marcherai | hint=Avec je, au futur : -ai. | -ai | -r- | -rai
+-- seul
+tu regarderas | -as | -r- | -ras
+nous cherchions | -ons | -i- | -ions
+elles rangeront | -ont | -r- | -ront
+vous laviez | -ez | -i- | -iez
+il pleurera | -a | -r- | -ra
+je comptais | -s | -ai- | -ais
+tu tomberas | -as | -r- | -ras
+nous finissons | -ons | -iss- | -sons
+ils choisissaient | -ent | -ai- | -aient
+vous grandirez | -ez | -r- | -rez
+elle obéissait | -t | -ai- | -ait
+je remplis | -s | -is | -lis
+nous porterons | -ons | -r- | -rons
+tu aimais | -s | -ai- | -ais
+vous nagez | -ez | -gez | -z
+ils gagneront | -ont | -r- | -ront
+je bâtirai | -ai | -r- | -rai
+elles travaillaient | -ent | -ai- | -aient
+tu rougis | -s | -is | -gis
+nous fermions | -ons | -i- | -ions
+-- corrige
+nous dansions → -ons | ask=Pourquoi ? | Avec nous, la marque de personne est -ons ; -i- est la marque de temps. | -ons est la marque de temps. | -ons est le radical.
+tu joueras → -as | ask=Pourquoi ? | Avec tu, au futur, la marque de personne est -as ; -r- marque le temps. | -as est la marque de temps. | -as est le radical.
+ils chantaient → -ent | ask=Pourquoi ? | Avec ils, la marque de personne est -ent ; -ai- marque le temps. | -ent est la marque de temps. | -ent marque le futur.
+vous finirez → -ez | ask=Pourquoi ? | Avec vous, la marque de personne est -ez ; -r- marque le temps. | -ez est la marque de temps. | -ez marque l’imparfait.
+il parlait → -t | ask=Pourquoi ? | Avec il, la marque de personne est -t ; -ai- marque le temps. | -t est la marque de temps. | -t marque le futur.
+je regardais → -s | ask=Pourquoi ? | Avec je, la marque de personne est -s ; -ai- marque le temps. | -s est la marque de temps. | -s marque le futur.
+== Les verbes du 2e groupe | ch | ask=Quelle forme va dans la phrase ? | fill=v | hint=Les verbes du 2e groupe prennent -iss- avec nous, vous, ils au présent, et à toutes les personnes de l’imparfait.
+-- aide
+Nous ___ nos devoirs. (finir, présent) | hint=nous finissons. | finissons | finons | finisons
+Ils ___ en hiver. (grandir, présent) | hint=ils grandissent. | grandissent | grandent | grandisent
+Je ___ un livre. (choisir, présent) | hint=je choisis. | choisis | choisissent | choisit
+Tu ___ souvent. (rougir, imparfait) | hint=tu rougissais. | rougissais | rougais | rougirais
+Vous ___ le seau. (remplir, présent) | hint=vous remplissez. | remplissez | remplez | remplisez
+Elle ___ à sa mère. (obéir, imparfait) | hint=elle obéissait. | obéissait | obéait | obéirait
+-- seul
+Nous ___ une cabane. (bâtir, présent) | bâtissons | bâtons | bâtisons
+Ils ___ leurs mains. (salir, présent) | salissent | salent | salisent
+Tu ___ le premier. (finir, présent) | finis | finit | finissent
+Je ___ un dessert. (choisir, imparfait) | choisissais | choisais | choisirais
+Vous ___ vite. (grandir, présent) | grandissez | grandez | grandisez
+Il ___ la bouteille. (remplir, présent) | remplit | remplis | remplissent
+Elles ___ aux règles. (obéir, présent) | obéissent | obéent | obéisent
+Nous ___ de honte. (rougir, imparfait) | rougissions | rougions | rougirions
+Je ___ mon travail. (finir, présent) | finis | finit | finissons
+Ils ___ une maison. (bâtir, imparfait) | bâtissaient | bâtaient | bâtiraient
+Tu ___ ta chemise. (salir, présent) | salis | salit | salissez
+Vous ___ un cadeau. (choisir, imparfait) | choisissiez | choisiez | choisiriez
+Elle ___ sa tasse. (remplir, imparfait) | remplissait | remplait | remplirait
+Nous ___ ensemble. (grandir, présent) | grandissons | grandons | grandisons
+Il ___ à l’heure. (finir, imparfait) | finissait | finait | finirait
+Je ___ toujours. (obéir, présent) | obéis | obéit | obéissent
+Ils ___ le seau. (remplir, présent) | remplissent | remplent | remplisent
+Vous ___ facilement. (rougir, présent) | rougissez | rougez | rougisez
+Tu ___ un ami. (choisir, présent) | choisis | choisit | choisissez
+Elles ___ tard. (finir, imparfait) | finissaient | finaient | finiraient
+-- corrige
+Nous finissons. → finissons | ask=Pourquoi ? | fill= | finir est du 2e groupe : -iss- avec nous. | On ajoute -iss- à tous les verbes en -ir. | finir est du 3e groupe.
+Ils choisissent. → choisissent | ask=Pourquoi ? | fill= | choisir est du 2e groupe : -iss- avec ils. | -iss- marque le futur. | choisir est du 1er groupe.
+Je finis. → finis | ask=Pourquoi ? | fill= | Avec je, au présent, pas de -iss- : je finis. | -iss- est la marque de personne. | finir est du 3e groupe.
+Tu grandissais. → grandissais | ask=Pourquoi ? | fill= | À l’imparfait, -iss- est là à toutes les personnes. | -iss- marque le futur. | grandir est du 1er groupe.
+Vous obéissez. → obéissez | ask=Pourquoi ? | fill= | obéir est du 2e groupe : -iss- avec vous. | -iss- est la marque de temps du présent. | obéir est du 3e groupe.
+Il remplit. → remplit | ask=Pourquoi ? | fill= | Avec il, au présent, pas de -iss- : il remplit. | -t est la marque de temps. | remplir est du 1er groupe.
+== Je trouve le temps | ch | ask=À quel temps est le verbe ? | hint=Je cherche la marque de temps : -ai- ou -i- : imparfait ; -r- : futur ; aucune : présent.
+-- aide
+nous finirons | hint=-r- : futur. | futur | imparfait | présent
+vous choisissiez | hint=-i- : imparfait. | imparfait | présent | futur
+ils grandissent | hint=aucune marque de temps : présent. | présent | futur | imparfait
+tu obéissais | hint=-ai- : imparfait. | imparfait | futur | présent
+je remplirai | hint=-r- : futur. | futur | présent | imparfait
+elle rougit | hint=aucune marque de temps : présent. | présent | imparfait | futur
+-- seul
+nous bâtissions | imparfait | présent | futur
+ils saliront | futur | imparfait | présent
+tu choisis | présent | futur | imparfait
+vous finissiez | imparfait | futur | présent
+je grandirai | futur | présent | imparfait
+il obéissait | imparfait | présent | futur
+elles remplissent | présent | imparfait | futur
+nous rougirons | futur | imparfait | présent
+tu bâtissais | imparfait | futur | présent
+vous salissez | présent | futur | imparfait
+je choisirai | futur | imparfait | présent
+il finit | présent | imparfait | futur
+nous obéirons | futur | présent | imparfait
+elles grandissaient | imparfait | futur | présent
+tu rempliras | futur | présent | imparfait
+vous bâtissez | présent | imparfait | futur
+je rougissais | imparfait | présent | futur
+ils choisiront | futur | imparfait | présent
+nous finissons | présent | futur | imparfait
+il salissait | imparfait | futur | présent
+-- corrige
+nous choisissions → imparfait | ask=Pourquoi ? | Je vois la marque -i- de l’imparfait. | Je vois la marque -r- du futur. | -iss- marque l’imparfait.
+tu finiras → futur | ask=Pourquoi ? | Je vois la marque -r- du futur. | Je vois la marque -ai- de l’imparfait. | -as marque le futur.
+ils grandissent → présent | ask=Pourquoi ? | Il n’y a pas de marque de temps : c’est le présent. | -iss- marque l’imparfait. | -ent marque le futur.
+vous obéissiez → imparfait | ask=Pourquoi ? | Je vois la marque -i- de l’imparfait. | -iss- marque l’imparfait. | Je vois la marque -r- du futur.
+je remplirai → futur | ask=Pourquoi ? | Je vois la marque -r- du futur. | -ai marque l’imparfait. | -ir marque le futur.
+elle bâtissait → imparfait | ask=Pourquoi ? | Je vois la marque -ai- de l’imparfait. | Je vois la marque -r- du futur. | -iss- marque l’imparfait.

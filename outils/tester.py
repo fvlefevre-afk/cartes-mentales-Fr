@@ -3,7 +3,7 @@ Usage :  python3 tester.py O1 G4-CE2 ...   (quelques leçons)
          python3 tester.py tout            (toutes les leçons des trois classes, CE2, CM1, CM2)
          python3 tester.py tout CE2        (toutes les leçons d'une classe)
 Il faut Playwright (pour Python) et Chromium. Classes CP et CE1 (cachées d'origine) : CLASSES_TEST=CP,CE1 python3 tester.py G1-CP
-La date du navigateur est mise à la fin de l'année scolaire suivante : toutes les leçons sont ouvertes, même celles
+La date du navigateur est mise en fin d'année scolaire : toutes les leçons sont ouvertes, même celles
 dont la date d'ouverture n'est pas encore arrivée.
 Vérifie aussi : la carte et les personnages s'affichent (dossier images/), la carte a des zones, la leçon a des écrans.
 Chaque écran : l'animation (Je regarde), puis les séries « Avec aide », « Seul » et « Je corrige » (présentation du 14/11/2026, 4 étapes).
@@ -14,7 +14,7 @@ from playwright.sync_api import sync_playwright
 f = 'file://' + os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'index.html'))
 args = sys.argv[1:] or sys.exit(__doc__)
 auj = datetime.date.today()
-fin_annee = datetime.datetime(auj.year + (2 if auj.month >= 7 else 1), 6, 30, 12)   # 30 juin de l'année scolaire SUIVANTE (17/12/2026 : les cartes écrites pour Boussole, CE2 au CM2, n'ouvrent qu'à la rentrée 2027)
+fin_annee = datetime.datetime(auj.year + (1 if auj.month >= 7 else 0), 6, 30, 12)   # 30 juin de l'année scolaire en cours
 
 IMAGES_OK = "[...document.querySelectorAll('.sheet img')].every(i=>i.complete&&i.naturalWidth>0)"
 

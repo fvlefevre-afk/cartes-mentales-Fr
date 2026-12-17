@@ -17,6 +17,7 @@ CODES = {
  # CE2 au CM2 : seulement les cartes écrites pour Boussole (outils/lecons/cases_ce2_cm2.py, 17/12/2026) ; les autres gardent l'ancien code jusqu'à la rentrée 2027
  'G306-CE2': 'G6',
  'G406': 'G6', 'G506-CM2': 'G6', 'G207-CM2': 'G7',
+ 'C1-CP': 'C1', 'C6-CE1': 'C6', 'C206-CE2': 'C6', 'C306': 'C6', 'C406-CM2': 'C6', 'C6-CM2': 'C5',
 }
 def chip(lid, texte):
     """Étiquette en haut de la carte : « Grammaire — G4 — CP » (appelé aussi par mapgen.build)."""

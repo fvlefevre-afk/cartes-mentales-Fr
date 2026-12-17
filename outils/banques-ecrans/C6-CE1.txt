@@ -1,0 +1,144 @@
+== Je trouve l’infinitif | ch | ask=Quel est l’infinitif du verbe ? | hint=L’infinitif est le nom du verbe : je dis « il faut… ». Les verbes du 1er groupe finissent par -er.
+-- aide
+Nous dansons. | hint=Il faut danser. | danser | dansons | danse
+Tu joues. | hint=Il faut jouer. | jouer | joues | joue
+Ils marchent. | hint=Il faut marcher. | marcher | marchent | marche
+Je dessine. | hint=Il faut dessiner. | dessiner | dessine | dessines
+Vous chantez. | hint=Il faut chanter. | chanter | chantez | chante
+Elle saute. | hint=Il faut sauter. | sauter | saute | sautent
+-- seul
+Nous mangeons. | manger | mangeons | mange
+Tu ranges ta chambre. | ranger | ranges | range
+Il parle fort. | parler | parle | parlent
+Elles écoutent. | écouter | écoutent | écoute
+Je regarde un film. | regarder | regarde | regardes
+Vous lavez la voiture. | laver | lavez | lave
+Le bébé pleure. | pleurer | pleure | pleurent
+Les enfants crient. | crier | crient | crie
+Tu cherches tes clés. | chercher | cherches | cherche
+Nous gagnons. | gagner | gagnons | gagne
+Il tombe. | tomber | tombe | tombent
+Je ferme la porte. | fermer | ferme | fermes
+Vous aimez les fraises. | aimer | aimez | aime
+Ils nagent. | nager | nagent | nage
+Elle colle une image. | coller | colle | collent
+Tu portes un sac. | porter | portes | porte
+Nous travaillons. | travailler | travaillons | travaille
+Les oiseaux volent. | voler | volent | vole
+Je compte jusqu’à dix. | compter | compte | comptes
+Vous rentrez tard. | rentrer | rentrez | rentre
+-- corrige
+Nous jouons. → jouer | ask=Pourquoi ? | On dit « il faut jouer ». | C’est la forme conjuguée. | « jouer » finit par -ons.
+Tu dessines. → dessiner | ask=Pourquoi ? | On dit « il faut dessiner ». | C’est la forme conjuguée. | « dessiner » finit par -es.
+Ils chantent. → chanter | ask=Pourquoi ? | On dit « il faut chanter ». | C’est la forme conjuguée. | « chanter » finit par -ent.
+Je saute. → sauter | ask=Pourquoi ? | On dit « il faut sauter ». | C’est la forme conjuguée. | « sauter » finit par -e.
+Vous parlez. → parler | ask=Pourquoi ? | On dit « il faut parler ». | C’est la forme conjuguée. | « parler » finit par -ez.
+Elle danse. → danser | ask=Pourquoi ? | On dit « il faut danser ». | C’est la forme conjuguée. | « danser » finit par -e.
+== Je trouve le radical | ch | ask=Quel est le radical du verbe ? | hint=J’enlève -er à l’infinitif : il reste le radical. Il ne change pas.
+-- aide
+Nous chantons. | hint=chanter – er = chant. | chant | chantons | chan
+Tu joues. | hint=jouer – er = jou. | jou | joue | joues
+Ils marchent. | hint=marcher – er = march. | march | marche | marchent
+Je danse. | hint=danser – er = dans. | dans | danse | dan
+Vous parlez. | hint=parler – er = parl. | parl | parle | parlez
+Elle saute. | hint=sauter – er = saut. | saut | saute | sau
+-- seul
+Nous regardons. | regard | regardons | regarde
+Tu cherches. | cherch | cherche | cherches
+Il tombe. | tomb | tombe | tom
+Elles écoutent. | écout | écoute | écoutent
+Je ferme. | ferm | ferme | fer
+Vous lavez. | lav | lave | lavez
+Le chat miaule. | miaul | miaule | miau
+Les filles crient. | cri | crie | crient
+Tu portes. | port | porte | portes
+Nous gagnons. | gagn | gagne | gagnons
+Il pleure. | pleur | pleure | pleu
+Je compte. | compt | compte | comp
+Vous aimez. | aim | aime | aimez
+Ils volent. | vol | vole | volent
+Elle colle. | coll | colle | col
+Tu ranges. | rang | range | ranges
+Nous dessinons. | dessin | dessine | dessinons
+Je trouve. | trouv | trouve | trou
+Vous rentrez. | rentr | rentre | rentrez
+Ils nagent. | nag | nage | nagent
+-- corrige
+Nous chantons. → chant | ask=Pourquoi ? | chanter sans -er, c’est chant. | chant est la terminaison. | chant change avec la personne.
+Tu marches. → march | ask=Pourquoi ? | marcher sans -er, c’est march. | march est la terminaison. | march est l’infinitif.
+Ils jouent. → jou | ask=Pourquoi ? | jouer sans -er, c’est jou. | jou est la terminaison. | jou change avec la personne.
+Je regarde. → regard | ask=Pourquoi ? | regarder sans -er, c’est regard. | regard est la terminaison. | regard est l’infinitif.
+Vous dansez. → dans | ask=Pourquoi ? | danser sans -er, c’est dans. | dans est la terminaison. | dans change avec la personne.
+Elle parle. → parl | ask=Pourquoi ? | parler sans -er, c’est parl. | parl est la terminaison. | parl est l’infinitif.
+== Je trouve la terminaison | ch | ask=Quelle est la terminaison du verbe ? | hint=La terminaison est à la fin du verbe : elle change avec la personne. je -e, tu -es, il -e, nous -ons, vous -ez, ils -ent.
+-- aide
+Tu joues. | hint=Avec tu : -es. | -es | -s | -oues
+Nous chantons. | hint=Avec nous : -ons. | -ons | -s | -tons
+Ils marchent. | hint=Avec ils : -ent. | -ent | -nt | -chent
+Vous dansez. | hint=Avec vous : -ez. | -ez | -z | -sez
+Je saute. | hint=Avec je : -e. | -e | -te | -es
+Elle parle. | hint=Avec elle : -e. | -e | -le | -ent
+-- seul
+Tu regardes. | -es | -s | -des
+Nous cherchons. | -ons | -s | -chons
+Ils tombent. | -ent | -nt | -bent
+Vous fermez. | -ez | -z | -mez
+Je lave. | -e | -ve | -es
+Il pleure. | -e | -re | -ent
+Elles écoutent. | -ent | -tent | -nt
+Tu portes. | -es | -tes | -s
+Nous gagnons. | -ons | -nons | -s
+Vous aimez. | -ez | -mez | -z
+Je compte. | -e | -te | -es
+Ils volent. | -ent | -lent | -nt
+Tu ranges. | -es | -ges | -s
+Nous dessinons. | -ons | -nons | -s
+Elle colle. | -e | -le | -es
+Vous rentrez. | -ez | -rez | -z
+Je trouve. | -e | -ve | -es
+Ils nagent. | -ent | -gent | -nt
+Tu cries. | -es | -ies | -s
+Nous travaillons. | -ons | -lons | -s
+-- corrige
+Nous jouons. → -ons | ask=Pourquoi ? | Avec nous, la terminaison est -ons. | Avec nous, la terminaison est -ent. | Avec nous, la terminaison est -ez.
+Tu chantes. → -es | ask=Pourquoi ? | Avec tu, la terminaison est -es. | Avec tu, la terminaison est -ons. | Avec tu, la terminaison est -ent.
+Ils dansent. → -ent | ask=Pourquoi ? | Avec ils, la terminaison est -ent. | Avec ils, la terminaison est -es. | Avec ils, la terminaison est -ez.
+Vous marchez. → -ez | ask=Pourquoi ? | Avec vous, la terminaison est -ez. | Avec vous, la terminaison est -ons. | Avec vous, la terminaison est -es.
+Je parle. → -e | ask=Pourquoi ? | Avec je, la terminaison est -e. | Avec je, la terminaison est -es. | Avec je, la terminaison est -ons.
+Elle saute. → -e | ask=Pourquoi ? | Avec elle, la terminaison est -e. | Avec elle, la terminaison est -ent. | Avec elle, la terminaison est -ez.
+== Conjugué ou à l’infinitif ? | ch | hint=Le verbe conjugué change avec la personne. L’infinitif ne change pas : il finit par -er.
+-- aide
+Il faut ranger. | ask=« ranger » est… | hint=ranger finit par -er : c’est l’infinitif. | à l’infinitif | conjugué
+Nous rangeons. | ask=« rangeons » est… | hint=rangeons va avec nous : il est conjugué. | conjugué | à l’infinitif
+Tu aimes chanter. | ask=« chanter » est… | hint=chanter finit par -er : c’est l’infinitif. | à l’infinitif | conjugué
+Tu aimes chanter. | ask=« aimes » est… | hint=aimes va avec tu : il est conjugué. | conjugué | à l’infinitif
+Je vais jouer. | ask=« jouer » est… | hint=jouer finit par -er : c’est l’infinitif. | à l’infinitif | conjugué
+Ils jouent. | ask=« jouent » est… | hint=jouent va avec ils : il est conjugué. | conjugué | à l’infinitif
+-- seul
+Il faut manger. | ask=« manger » est… | à l’infinitif | conjugué
+Vous mangez. | ask=« mangez » est… | conjugué | à l’infinitif
+Elle aime nager. | ask=« nager » est… | à l’infinitif | conjugué
+Elle nage. | ask=« nage » est… | conjugué | à l’infinitif
+Nous allons dessiner. | ask=« dessiner » est… | à l’infinitif | conjugué
+Nous dessinons. | ask=« dessinons » est… | conjugué | à l’infinitif
+Je veux regarder. | ask=« regarder » est… | à l’infinitif | conjugué
+Tu regardes. | ask=« regardes » est… | conjugué | à l’infinitif
+Il faut fermer la porte. | ask=« fermer » est… | à l’infinitif | conjugué
+Ils ferment la porte. | ask=« ferment » est… | conjugué | à l’infinitif
+Tu vas tomber. | ask=« tomber » est… | à l’infinitif | conjugué
+Je tombe. | ask=« tombe » est… | conjugué | à l’infinitif
+Nous aimons sauter. | ask=« sauter » est… | à l’infinitif | conjugué
+Nous aimons sauter. | ask=« aimons » est… | conjugué | à l’infinitif
+Il faut laver. | ask=« laver » est… | à l’infinitif | conjugué
+Vous lavez. | ask=« lavez » est… | conjugué | à l’infinitif
+Elles vont chercher. | ask=« chercher » est… | à l’infinitif | conjugué
+Elles cherchent. | ask=« cherchent » est… | conjugué | à l’infinitif
+Je dois compter. | ask=« compter » est… | à l’infinitif | conjugué
+Tu comptes. | ask=« comptes » est… | conjugué | à l’infinitif
+-- corrige
+Il faut parler. → « parler » est à l’infinitif. | ask=Pourquoi ? | « parler » finit par -er et ne change pas. | « parler » va avec il. | « parler » est au début.
+Nous parlons. → « parlons » est conjugué. | ask=Pourquoi ? | « parlons » va avec nous : il change. | « parlons » finit par -er. | « parlons » est à la fin.
+Tu vas danser. → « danser » est à l’infinitif. | ask=Pourquoi ? | « danser » finit par -er et ne change pas. | « danser » va avec tu. | « danser » est à la fin.
+Ils dansent. → « dansent » est conjugué. | ask=Pourquoi ? | « dansent » va avec ils : il change. | « dansent » finit par -er. | « dansent » est court.
+J’aime jouer. → « aime » est conjugué. | ask=Pourquoi ? | « aime » va avec je : il change. | « aime » finit par -er. | « aime » est au début.
+Elle veut marcher. → « marcher » est à l’infinitif. | ask=Pourquoi ? | « marcher » finit par -er et ne change pas. | « marcher » va avec elle. | « marcher » est à la fin.

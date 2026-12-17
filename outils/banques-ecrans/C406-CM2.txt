@@ -1,0 +1,144 @@
+== Le radical change | ch | ask=Quel est l’infinitif du verbe ? | hint=Le radical de certains verbes change selon la personne ou le temps : je cherche le verbe qui se cache derrière.
+-- aide
+ils boivent | hint=Il faut boire : je bois, nous buvons, ils boivent. | boire | boiver | buvoir
+nous pouvions | hint=Il faut pouvoir : je peux, nous pouvions. | pouvoir | pouvier | peuvoir
+tu iras | hint=Il faut aller : j’irai, tu iras. | aller | irer | ir
+elles tiennent | hint=Il faut tenir : je tiens, ils tiennent. | tenir | tiennir | tiendre
+je saurai | hint=Il faut savoir : je sais, je saurai. | savoir | saurer | saurir
+vous preniez | hint=Il faut prendre : je prends, vous preniez. | prendre | prenir | prener
+-- seul
+ils veulent | vouloir | veuler | veulir
+nous recevons | recevoir | recever | recevir
+je verrai | voir | verrer | verrir
+elles doivent | devoir | doiver | doivir
+tu viendras | venir | viendre | viendrer
+il fera | faire | ferer | fer
+nous buvions | boire | buver | buvoir
+ils peuvent | pouvoir | peuver | peuvir
+je tiendrai | tenir | tiendre | tiendrer
+vous disiez | dire | diser | disir
+elles écrivent | écrire | écriver | écrivir
+tu sauras | savoir | saurer | saurir
+il meurt | mourir | meurir | meurer
+nous connaissons | connaître | connaisser | connaissir
+ils prennent | prendre | prenner | prennir
+je courrai | courir | courrer | courre
+vous mettiez | mettre | metter | mettir
+elles vont | aller | voner | vondre
+tu reçois | recevoir | reçoiver | reçoir
+il devra | devoir | devrer | devrir
+-- corrige
+ils doivent → devoir | ask=Pourquoi ? | Le radical change : je dois, nous devons, ils doivent. | L’infinitif vient de « ils ». | Le radical ne change jamais.
+nous buvons → boire | ask=Pourquoi ? | Le radical change : je bois, nous buvons. | Le radical ne change jamais. | On garde toujours le radical de nous.
+tu iras → aller | ask=Pourquoi ? | Au futur, le radical de aller devient ir-. | Le radical ne change jamais. | iras vient de irriter.
+je saurai → savoir | ask=Pourquoi ? | Au futur, le radical de savoir devient saur-. | Le radical ne change jamais. | saurai vient de sauter.
+elles tiennent → tenir | ask=Pourquoi ? | Le radical change : nous tenons, ils tiennent. | Le radical ne change jamais. | tiennent vient de tendre.
+il fera → faire | ask=Pourquoi ? | Au futur, le radical de faire devient fer-. | Le radical ne change jamais. | fera vient de fermer.
+== Les verbes en -cer et en -ger | ch | ask=Quelle forme est bien écrite ? | fill=v | hint=Devant a et o : c devient ç (nous lançons) ; g devient ge (nous mangeons).
+-- aide
+Nous ___ des cailloux. (lancer, présent) | hint=Devant o, c devient ç. | lançons | lancons | lanceons
+Je ___ ma glace. (manger, imparfait) | hint=Devant a, g devient ge. | mangeais | mangais | mançais
+Tu ___ le chemin. (changer, imparfait) | hint=Devant a : ge. | changeais | changais | changes
+Nous ___ ensemble. (commencer, présent) | hint=Devant o : ç. | commençons | commencons | commenceons
+Ils ___ les verres. (placer, imparfait) | hint=Devant a : ç. | plaçaient | placaient | placeaient
+Nous ___ dans le lac. (nager, présent) | hint=Devant o : ge. | nageons | nagons | naçons
+-- seul
+Nous ___ la table. (déplacer, présent) | déplaçons | déplacons | déplaceons
+Elle ___ un dessin. (effacer, imparfait) | effaçait | effacait | effaceait
+Nous ___ nos affaires. (ranger, présent) | rangeons | rangons | rançons
+Ils ___ une chanson. (partager, imparfait) | partageaient | partagaient | partagent
+Nous ___ la phrase. (prononcer, présent) | prononçons | prononcons | prononceons
+Tu ___ le camion. (charger, imparfait) | chargeais | chargais | charges
+Nous ___ un nouveau jeu. (commencer, imparfait) | commencions | commençions | commenceions
+Je ___ en voiture. (voyager, imparfait) | voyageais | voyagais | voyages
+Nous ___ la balle. (lancer, présent) | lançons | lancons | lanceons
+Vous ___ beaucoup. (bouger, présent) | bougez | bougeez | bouçez
+Il ___ la serrure. (forcer, imparfait) | forçait | forcait | forceait
+Nous ___ le chien. (protéger, présent) | protégeons | protégons | protéçons
+Elles ___ les cartes. (mélanger, imparfait) | mélangeaient | mélangaient | mélangent
+Nous ___ l’exercice. (corriger, présent) | corrigeons | corrigons | corriçons
+Tu ___ vite. (avancer, imparfait) | avançais | avancais | avanceais
+Nous ___ un mot. (remplacer, présent) | remplaçons | remplacons | remplaceons
+Je ___ souvent. (plonger, imparfait) | plongeais | plongais | plonçais
+Nous ___ l’orchestre. (diriger, présent) | dirigeons | dirigons | diriçons
+Il ___ la corde. (pincer, imparfait) | pinçait | pincait | pinceait
+Vous ___ vos devoirs. (corriger, imparfait) | corrigiez | corrigeiez | corriçiez
+-- corrige
+Nous lançons. → lançons | ask=Pourquoi la cédille ? | fill= | Devant o, le c prend une cédille pour garder le son [s]. | On met toujours une cédille à nous. | La cédille marque le présent.
+Je mangeais. → mangeais | ask=Pourquoi le e après le g ? | fill= | Devant a, on ajoute e pour garder le son [ʒ]. | On ajoute toujours e à l’imparfait. | Le e marque la personne.
+Nous commencions. → commencions | ask=Pourquoi pas de cédille ? | fill= | Devant i, le c fait déjà le son [s]. | On ne met jamais de cédille avec nous. | La cédille est seulement au futur.
+Vous rangez. → rangez | ask=Pourquoi pas de e après le g ? | fill= | Devant e, le g fait déjà le son [ʒ]. | On n’ajoute jamais de e avec vous. | Le e est seulement au futur.
+Il plaçait. → plaçait | ask=Pourquoi la cédille ? | fill= | Devant a, le c prend une cédille pour garder le son [s]. | On met toujours une cédille à l’imparfait. | La cédille marque la personne.
+Nous nageons. → nageons | ask=Pourquoi le e après le g ? | fill= | Devant o, on ajoute e pour garder le son [ʒ]. | On ajoute toujours e avec nous. | Le e marque le présent.
+== Les verbes en -eler et en -eter | ch | ask=Quelle forme est bien écrite ? | fill=v | hint=Devant un e muet : appeler, jeter → ll, tt (j’appelle, je jette) ; acheter, geler, peler → è (j’achète).
+-- aide
+J’___ mon chien. (appeler, présent) | hint=appeler double le l : j’appelle. | appelle | appèle | apele
+Tu ___ un papier. (jeter, présent) | hint=jeter double le t : tu jettes. | jettes | jètes | jetes
+Elle ___ du pain. (acheter, présent) | hint=acheter prend un accent : elle achète. | achète | achette | achete
+Nous ___ le médecin. (appeler, présent) | hint=Devant -ons (pas de e muet) : un seul l. | appelons | appellons | appèlons
+Il ___ cette nuit. (geler, futur) | hint=geler prend un accent : il gèlera. | gèlera | gellera | gelera
+Vous ___ la balle. (jeter, présent) | hint=Devant -ez : un seul t. | jetez | jettez | jètez
+-- seul
+Ils ___ leurs amis. (appeler, présent) | appellent | appèlent | apelent
+Je ___ les déchets. (jeter, futur) | jetterai | jèterai | jeterai
+Nous ___ des pommes. (acheter, présent) | achetons | achettons | achètons
+Tu ___ une orange. (peler, présent) | pèles | pelles | peles
+Elle ___ son frère. (appeler, futur) | appellera | appèlera | apelera
+Vous ___ du lait. (acheter, présent) | achetez | achettez | achètez
+Ils ___ un coup d’œil. (jeter, présent) | jettent | jètent | jetent
+Je ___ une pomme. (peler, futur) | pèlerai | pellerai | pelerai
+L’eau ___ en hiver. (geler, présent) | gèle | gelle | gele
+Nous ___ nos parents. (appeler, présent) | appelons | appellons | appèlons
+Tu ___ un cadeau. (acheter, futur) | achèteras | achetteras | acheteras
+Il ___ la balle. (jeter, présent) | jette | jète | jete
+Elles ___ des carottes. (peler, présent) | pèlent | pellent | pelent
+Vous ___ demain. (appeler, futur) | appellerez | appèlerez | apelerez
+Nous ___ nos jouets. (jeter, présent) | jetons | jettons | jètons
+J’___ un livre. (acheter, présent) | achète | achette | achete
+Le lac ___ bientôt. (geler, futur) | gèlera | gellera | gelera
+Tu ___ ton chat. (appeler, présent) | appelles | appèles | apelles
+Ils ___ des fruits. (acheter, présent) | achètent | achettent | achetent
+Vous ___ les épluchures. (jeter, futur) | jetterez | jèterez | jeterez
+-- corrige
+J’appelle. → appelle | ask=Pourquoi deux l ? | fill= | Devant un e muet, appeler double le l. | appeler prend toujours deux l. | On double le l avec je seulement.
+Nous appelons. → appelons | ask=Pourquoi un seul l ? | fill= | Devant -ons, il n’y a pas de e muet : un seul l. | On ne double jamais le l avec nous. | appeler prend toujours un seul l.
+J’achète. → achète | ask=Pourquoi un accent ? | fill= | Devant un e muet, acheter prend un è. | acheter prend toujours un accent. | L’accent marque le présent.
+Tu jettes. → jettes | ask=Pourquoi deux t ? | fill= | Devant un e muet, jeter double le t. | jeter prend toujours deux t. | On double le t avec tu seulement.
+Il gèlera. → gèlera | ask=Pourquoi un accent ? | fill= | Devant un e muet, geler prend un è. | geler prend toujours un accent. | L’accent marque le futur.
+Vous jetez. → jetez | ask=Pourquoi un seul t ? | fill= | Devant -ez, il n’y a pas de e muet : un seul t. | On ne double jamais le t avec vous. | jeter prend toujours un seul t.
+== Les verbes en -yer | ch | ask=Quelle forme est bien écrite ? | fill=v | hint=Devant un e muet, le y devient i : je nettoie. Devant -ons, -ez : le y reste (nous nettoyons).
+-- aide
+Je ___ la table. (nettoyer, présent) | hint=Devant e muet : i. | nettoie | nettoye | nétoie
+Nous ___ une lettre. (envoyer, présent) | hint=Devant -ons : y. | envoyons | envoions | envoyions
+Tu ___ tes larmes. (essuyer, présent) | hint=Devant e muet : i. | essuies | essuyes | essuie
+Vous ___ le sol. (balayer, présent) | hint=Devant -ez : y. | balayez | balaiez | balayer
+Ils ___ de comprendre. (essayer, présent) | hint=Devant e muet : i (essayer accepte aussi y). | essaient | essaiyent | essayient
+Le chiot ___ à la plage. (aboyer, présent) | hint=Devant e muet : i. | aboie | aboye | aboit
+-- seul
+Elle ___ la vaisselle. (nettoyer, présent) | nettoie | nettoye | nettoit
+Ils ___ un message. (envoyer, présent) | envoient | envoyent | envoie
+Nous ___ la poussière. (essuyer, présent) | essuyons | essuions | essuyions
+Je ___ la cour. (balayer, futur) | balaierai | balayrai | balairai
+Tu ___ ton linge. (nettoyer, futur) | nettoieras | nettoyeras | nettoyras
+Le chien ___ fort. (aboyer, présent) | aboie | aboye | aboit
+Vous ___ un colis. (envoyer, présent) | envoyez | envoiez | envoyiez
+Ils ___ leurs mains. (essuyer, présent) | essuient | essuyent | essuie
+Nous ___ la salle. (nettoyer, imparfait) | nettoyions | nettoions | nettoyons
+Elle ___ son cousin. (tutoyer, présent) | tutoie | tutoye | tutoit
+Tu ___ des cartes. (envoyer, présent) | envoies | envoyes | envoie
+Je ___ mes lunettes. (essuyer, présent) | essuie | essuye | essuis
+Vous ___ la terrasse. (nettoyer, présent) | nettoyez | nettoiez | nettoyer
+Les chiens ___ la nuit. (aboyer, présent) | aboient | aboyent | aboie
+Nous ___ les feuilles. (balayer, présent) | balayons | balaions | balayions
+Il ___ ses outils. (employer, présent) | emploie | employe | emploit
+Je ___ demain. (envoyer, futur) | enverrai | envoierai | envoyerai
+Tu ___ la vitre. (essuyer, futur) | essuieras | essuyeras | essuyras
+Ils ___ le garage. (nettoyer, présent) | nettoient | nettoyent | nettoie
+Vous ___ ce mot. (employer, imparfait) | employiez | emploiez | employez
+-- corrige
+Je nettoie. → nettoie | ask=Pourquoi un i ? | fill= | Devant un e muet, le y devient i. | Avec je, on écrit toujours i. | Le i marque le présent.
+Nous envoyons. → envoyons | ask=Pourquoi un y ? | fill= | Devant -ons, il n’y a pas de e muet : le y reste. | Avec nous, on écrit toujours i. | Le y marque l’imparfait.
+Tu essuies. → essuies | ask=Pourquoi un i ? | fill= | Devant un e muet, le y devient i. | Avec tu, on écrit toujours y. | Le i marque le futur.
+Vous balayez. → balayez | ask=Pourquoi un y ? | fill= | Devant -ez, il n’y a pas de e muet : le y reste. | Avec vous, on écrit toujours i. | Le y marque le futur.
+Ils aboient. → aboient | ask=Pourquoi un i ? | fill= | Devant un e muet, le y devient i. | Avec ils, on écrit toujours y. | Le i marque l’imparfait.
+Nous nettoyions. → nettoyions | ask=Pourquoi « yi » ? | fill= | y du radical, puis -i- de l’imparfait et -ons. | C’est une faute de frappe. | On double toujours le i avec nous.

@@ -1,0 +1,144 @@
+== Je trouve l’infinitif | ch | ask=Quel est l’infinitif du verbe ? | hint=L’infinitif est le nom du verbe : je dis « il faut… ».
+-- aide
+Nous finissons. | hint=Il faut finir. | finir | finissons | finissez
+Ils font du vélo. | hint=Il faut faire. | faire | font | fond
+Tu prendras le bus. | hint=Il faut prendre. | prendre | prendras | prends
+Je jouais dehors. | hint=Il faut jouer. | jouer | jouais | joue
+Elle a mangé. | hint=Il faut manger. | manger | mangé | mange
+Vous venez. | hint=Il faut venir. | venir | venez | vient
+-- seul
+Nous allons au marché. | aller | allons | va
+Il dit bonjour. | dire | dit | dis
+Tu pourras venir. | pouvoir | pourras | peux
+Elles voient la mer. | voir | voient | voit
+Je voulais partir. | vouloir | voulais | veux
+Ils choisissent un livre. | choisir | choisissent | choisi
+Vous grandissez. | grandir | grandissez | grand
+Nous chanterons. | chanter | chanterons | chante
+Il a pris son sac. | prendre | pris | prend
+Tu fais tes devoirs. | faire | fais | fait
+Elle allait à l’école. | aller | allait | allée
+Je viendrai demain. | venir | viendrai | vient
+Vous avez dit merci. | dire | dit | dites
+Ils remplissaient le seau. | remplir | remplissaient | rempli
+Nous verrons bien. | voir | verrons | vue
+Tu as voulu jouer. | vouloir | voulu | veux
+Je rougis. | rougir | rougis | rouge
+Il cherchera ses clés. | chercher | cherchera | cherche
+Nous prenions le train. | prendre | prenions | prend
+Elles peuvent entrer. | pouvoir | peuvent | peut
+-- corrige
+Ils vont au parc. → aller | ask=Pourquoi ? | On dit « il faut aller ». | C’est la forme conjuguée. | « vont » est l’infinitif.
+Nous finirons. → finir | ask=Pourquoi ? | On dit « il faut finir ». | C’est la forme conjuguée. | « finirons » est l’infinitif.
+Tu faisais un gâteau. → faire | ask=Pourquoi ? | On dit « il faut faire ». | C’est la forme conjuguée. | « faisais » est l’infinitif.
+Elle a vu un renard. → voir | ask=Pourquoi ? | On dit « il faut voir ». | C’est la forme conjuguée. | « vu » est l’infinitif.
+Je peux sortir. → pouvoir | ask=Quel est l’infinitif de « peux » ? Pourquoi ? | On dit « il faut pouvoir ». | C’est la forme conjuguée. | « peux » est l’infinitif.
+Vous direz la vérité. → dire | ask=Pourquoi ? | On dit « il faut dire ». | C’est la forme conjuguée. | « direz » est l’infinitif.
+== Radical et terminaison | ch | ask=Comment le verbe est-il coupé ? | hint=Le radical vient de l’infinitif ; la terminaison change avec la personne et le temps.
+-- aide
+nous chantons | hint=chanter : radical chant, terminaison -ons. | chant + ons | chan + tons | chanto + ns
+vous jouiez | hint=jouer : radical jou, terminaison -iez. | jou + iez | joui + ez | jo + uiez
+ils dansent | hint=danser : radical dans, terminaison -ent. | dans + ent | danse + nt | dan + sent
+tu marchais | hint=marcher : radical march, terminaison -ais. | march + ais | marcha + is | mar + chais
+je parle | hint=parler : radical parl, terminaison -e. | parl + e | par + le | pa + rle
+elle regardait | hint=regarder : radical regard, terminaison -ait. | regard + ait | regarda + it | regar + dait
+-- seul
+nous cherchons | cherch + ons | cher + chons | cherc + hons
+vous lavez | lav + ez | la + vez | lave + z
+ils tombaient | tomb + aient | tomba + ient | tom + baient
+tu ranges | rang + es | ran + ges | range + s
+je dessinais | dessin + ais | dessina + is | des + sinais
+elle colle | coll + e | col + le | co + lle
+nous écoutions | écout + ions | écouti + ons | écou + tions
+vous portiez | port + iez | porti + ez | por + tiez
+ils volent | vol + ent | vo + lent | vole + nt
+tu cries | cri + es | cr + ies | crie + s
+je comptais | compt + ais | compta + is | comp + tais
+il pleure | pleur + e | pleu + re | ple + ure
+nous gagnions | gagn + ions | gagni + ons | gag + nions
+vous rentrez | rentr + ez | ren + trez | rentre + z
+ils nageaient | nag + eaient | nage + aient | na + geaient
+tu aimais | aim + ais | aima + is | ai + mais
+je ferme | ferm + e | fer + me | fe + rme
+elle sautait | saut + ait | sauta + it | sau + tait
+nous montrons | montr + ons | mont + rons | montro + ns
+vous travaillez | travaill + ez | travail + lez | travaille + z
+-- corrige
+nous dansons → dans + ons | ask=Pourquoi ? | dans vient de danser ; -ons va avec nous. | dans est la terminaison. | -ons vient de l’infinitif.
+vous jouiez → jou + iez | ask=Pourquoi ? | jou vient de jouer ; -iez va avec vous à l’imparfait. | jou est la terminaison. | -iez vient de l’infinitif.
+ils marchent → march + ent | ask=Pourquoi ? | march vient de marcher ; -ent va avec ils. | march est la terminaison. | -ent vient de l’infinitif.
+tu chantais → chant + ais | ask=Pourquoi ? | chant vient de chanter ; -ais va avec tu à l’imparfait. | chant est la terminaison. | -ais vient de l’infinitif.
+je regarde → regard + e | ask=Pourquoi ? | regard vient de regarder ; -e va avec je. | regard est la terminaison. | -e vient de l’infinitif.
+elle parlait → parl + ait | ask=Pourquoi ? | parl vient de parler ; -ait va avec elle à l’imparfait. | parl est la terminaison. | -ait vient de l’infinitif.
+== Quel temps ? | ch | ask=À quel temps est le verbe ? | hint=-ais, -ait, -ions, -iez, -aient : imparfait. -rai, -ras, -ra, -rons, -rez, -ront : futur. Aujourd’hui : présent.
+-- aide
+Nous jouions. | hint=-ions : imparfait. | imparfait | présent | futur
+Tu chanteras. | hint=-ras : futur. | futur | présent | imparfait
+Ils dansent. | hint=-ent, maintenant : présent. | présent | imparfait | futur
+Je marchais. | hint=-ais : imparfait. | imparfait | futur | présent
+Vous parlerez. | hint=-rez : futur. | futur | imparfait | présent
+Elle regarde. | hint=maintenant : présent. | présent | futur | imparfait
+-- seul
+Il cherchait. | imparfait | présent | futur
+Nous rangerons. | futur | imparfait | présent
+Tu manges. | présent | futur | imparfait
+Elles écoutaient. | imparfait | futur | présent
+Je laverai. | futur | présent | imparfait
+Vous comptez. | présent | imparfait | futur
+Ils tomberont. | futur | présent | imparfait
+Tu dessinais. | imparfait | futur | présent
+Nous gagnons. | présent | imparfait | futur
+Elle portera. | futur | imparfait | présent
+Je ferme. | présent | futur | imparfait
+Vous aimiez. | imparfait | présent | futur
+Il volera. | futur | imparfait | présent
+Tu cries. | présent | imparfait | futur
+Nous travaillions. | imparfait | futur | présent
+Ils nagent. | présent | futur | imparfait
+Je rentrerai. | futur | présent | imparfait
+Elle pleurait. | imparfait | présent | futur
+Vous montrerez. | futur | imparfait | présent
+Tu sautes. | présent | imparfait | futur
+-- corrige
+Nous chantions. → imparfait | ask=Pourquoi ? | La terminaison -ions est celle de l’imparfait. | La terminaison -ons est celle du présent. | La terminaison -rons est celle du futur.
+Tu joueras. → futur | ask=Pourquoi ? | La terminaison -ras est celle du futur. | La terminaison -ais est celle de l’imparfait. | La terminaison -es est celle du présent.
+Ils parlaient. → imparfait | ask=Pourquoi ? | La terminaison -aient est celle de l’imparfait. | La terminaison -ent est celle du présent. | La terminaison -ront est celle du futur.
+Je danse. → présent | ask=Pourquoi ? | La terminaison -e avec je est celle du présent. | La terminaison -ais est celle du présent. | La terminaison -rai est celle du présent.
+Vous marcherez. → futur | ask=Pourquoi ? | La terminaison -rez est celle du futur. | La terminaison -iez est celle du futur. | La terminaison -ez est celle du futur.
+Elle regardait. → imparfait | ask=Pourquoi ? | La terminaison -ait est celle de l’imparfait. | La terminaison -ra est celle de l’imparfait. | La terminaison -e est celle de l’imparfait.
+== Le groupe du verbe | ch | ask=À quel groupe appartient ce verbe ? | hint=1er groupe : -er (sauf aller). 2e groupe : -ir avec « nous …issons ». 3e groupe : tous les autres.
+-- aide
+chanter | hint=Infinitif en -er : 1er groupe. | 1er groupe | 2e groupe | 3e groupe
+finir | hint=-ir et nous finissons : 2e groupe. | 2e groupe | 1er groupe | 3e groupe
+prendre | hint=Ni -er ni « -issons » : 3e groupe. | 3e groupe | 1er groupe | 2e groupe
+aller | hint=aller finit par -er mais il est irrégulier : 3e groupe. | 3e groupe | 1er groupe | 2e groupe
+venir | hint=-ir mais nous venons, pas « venissons » : 3e groupe. | 3e groupe | 2e groupe | 1er groupe
+grandir | hint=-ir et nous grandissons : 2e groupe. | 2e groupe | 3e groupe | 1er groupe
+-- seul
+danser | 1er groupe | 2e groupe | 3e groupe
+choisir | 2e groupe | 1er groupe | 3e groupe
+faire | 3e groupe | 1er groupe | 2e groupe
+jouer | 1er groupe | 3e groupe | 2e groupe
+remplir | 2e groupe | 3e groupe | 1er groupe
+voir | 3e groupe | 2e groupe | 1er groupe
+marcher | 1er groupe | 2e groupe | 3e groupe
+rougir | 2e groupe | 1er groupe | 3e groupe
+dire | 3e groupe | 1er groupe | 2e groupe
+partir | 3e groupe | 2e groupe | 1er groupe
+regarder | 1er groupe | 3e groupe | 2e groupe
+obéir | 2e groupe | 3e groupe | 1er groupe
+pouvoir | 3e groupe | 1er groupe | 2e groupe
+manger | 1er groupe | 2e groupe | 3e groupe
+salir | 2e groupe | 1er groupe | 3e groupe
+vouloir | 3e groupe | 2e groupe | 1er groupe
+chercher | 1er groupe | 3e groupe | 2e groupe
+bâtir | 2e groupe | 3e groupe | 1er groupe
+courir | 3e groupe | 2e groupe | 1er groupe
+laver | 1er groupe | 2e groupe | 3e groupe
+-- corrige
+jouer → 1er groupe | ask=Pourquoi ? | Son infinitif finit par -er. | Son infinitif finit par -ir. | Il est irrégulier.
+finir → 2e groupe | ask=Pourquoi ? | Il finit par -ir et on dit « nous finissons ». | Il finit par -er. | Il finit par -re.
+faire → 3e groupe | ask=Pourquoi ? | Il ne finit ni par -er ni par -ir avec « -issons ». | Il finit par -er. | Il se conjugue comme finir.
+aller → 3e groupe | ask=Pourquoi ? | aller est irrégulier : je vais, nous allons. | aller finit par -ir. | Il se conjugue comme finir.
+partir → 3e groupe | ask=Pourquoi ? | On dit « nous partons », pas « -issons ». | partir finit par -er. | partir finit par -re.
+choisir → 2e groupe | ask=Pourquoi ? | Il finit par -ir et on dit « nous choisissons ». | Il finit par -er. | Il est irrégulier.
