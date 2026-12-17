@@ -1,0 +1,144 @@
+== Familier, courant ou soutenu ? | ch | ask=Ce mot est… | hint=Familier : entre copains. Courant : à l’école, avec tout le monde. Soutenu : dans les livres, dans les discours.
+-- aide
+une bagnole | hint=On le dit entre copains. | familier | courant | soutenu
+une voiture | hint=On le dit avec tout le monde. | courant | familier | soutenu
+un véhicule | hint=On le lit dans un texte officiel. | soutenu | familier | courant
+un bouquin | hint=On le dit entre copains. | familier | courant | soutenu
+un livre | hint=On le dit avec tout le monde. | courant | familier | soutenu
+un ouvrage | hint=On le lit dans un texte soigné. | soutenu | courant | familier
+-- seul
+un copain | familier | courant | soutenu
+un ami | courant | familier | soutenu
+bouffer | familier | courant | soutenu
+manger | courant | familier | soutenu
+se restaurer | soutenu | courant | familier
+les godasses | familier | courant | soutenu
+les chaussures | courant | familier | soutenu
+une demeure | soutenu | courant | familier
+une maison | courant | familier | soutenu
+le boulot | familier | courant | soutenu
+le travail | courant | familier | soutenu
+un gamin | familier | courant | soutenu
+un enfant | courant | familier | soutenu
+la frousse | familier | courant | soutenu
+la peur | courant | familier | soutenu
+l’effroi | soutenu | courant | familier
+rigoler | familier | courant | soutenu
+rire | courant | familier | soutenu
+le fric | familier | courant | soutenu
+l’argent | courant | familier | soutenu
+-- corrige
+une bagnole → familier | ask=Pourquoi ? | On le dit entre copains, pas dans une lettre. | On le lit dans les discours. | C’est le mot de tous les jours, partout.
+une voiture → courant | ask=Pourquoi ? | On peut le dire partout, avec tout le monde. | On ne le dit qu’entre copains. | On ne le lit que dans les livres anciens.
+une demeure → soutenu | ask=Pourquoi ? | C’est un mot recherché, des livres et des discours. | On le dit entre copains. | C’est un mot inventé.
+le boulot → familier | ask=Quel mot courant veut dire la même chose ? | le travail | la boule | le bureau
+la frousse → familier | ask=Quel mot courant veut dire la même chose ? | la peur | la mousse | la fraise
+rigoler → familier | ask=Quel mot courant veut dire la même chose ? | rire | rouler | régler
+== Je le dis en langage courant | ch | ask=Quel mot courant veut dire la même chose ? | hint=Je cherche le mot qu’on peut dire à tout le monde, à l’école.
+-- aide
+J’ai fait un super dessin avec mon pote. | hint=pote : un mot familier. | ami | pot | poteau
+Mon frangin est malade. | hint=frangin : un mot familier. | frère | fromage | franc
+Range tes fringues ! | hint=fringues : un mot familier. | vêtements | fraises | franges
+Il a piqué mon crayon. | hint=piquer : un mot familier ici. | volé | cousu | planté
+Ce film est trop marrant. | hint=marrant : un mot familier. | drôle | marron | méchant
+J’ai la flemme de courir. | hint=la flemme : un mot familier. | la paresse | la flamme | la fleur
+-- seul
+Le flic arrête le voleur. | policier | facteur | flûte
+J’ai faim, je vais bouffer. | manger | bouger | boucher
+Mon pote vient ce soir. | ami | pot | poteau
+Ma frangine joue dehors. | sœur | franche | frite
+Il a cassé sa bagnole. | voiture | bague | baignoire
+Ce gamin crie fort. | enfant | gamelle | gant
+Je lis un bouquin. | livre | bouquet | bocal
+Tu as vu ce mec ? | homme | mèche | mer
+Il a perdu son fric. | argent | frisson | frigo
+J’ai la trouille. | peur | truite | trousse
+Mes godasses sont sales. | chaussures | gâteaux | godets
+Il pionce dans son lit. | dort | pioche | pince
+Elle se marre. | rit | mare | marche
+Ce prof explique bien. | professeur | profiteur | profil
+Mon boulot est fatigant. | travail | boule | bouleau
+J’ai paumé mes clés. | perdu | paume | pommé
+Le toubib me soigne. | médecin | tambour | tube
+C’est vachement bien. | très | vache | vachette
+Je range ma piaule. | chambre | piano | pie
+Il est crevé après le match. | fatigué | crevette | creux
+-- corrige
+Mon pote vient. → Mon ami vient. | ask=Pourquoi changer « pote » ? | « pote » est familier : à l’école, je dis « ami ». | « pote » est un mot soutenu. | « pote » est mal écrit.
+Je lis un bouquin. → Je lis un livre. | ask=Pourquoi changer « bouquin » ? | « bouquin » est familier : je dis « livre ». | « bouquin » est soutenu. | « bouquin » veut dire « bouquet ».
+J’ai la trouille. → J’ai peur. | ask=Pourquoi changer « trouille » ? | « trouille » est familier : je dis « peur ». | « trouille » est un poisson. | « trouille » est soutenu.
+Il a cassé sa bagnole. → Il a cassé sa voiture. | ask=Quel niveau est « voiture » ? | courant | familier | soutenu
+Le flic arrête le voleur. → Le policier arrête le voleur. | ask=Quel niveau est « flic » ? | familier | courant | soutenu
+Il pionce. → Il dort. | ask=Quel niveau est « dort » ? | courant | familier | soutenu
+== Le bon niveau pour la situation | ch | ask=Quelle phrase convient ? | hint=À qui je parle ? Où ? Un copain : familier possible. La maîtresse, un adulte, un écrit : courant ou soutenu.
+-- aide
+Je demande un crayon à la maîtresse. | hint=On parle à un adulte, à l’école. | Pourriez-vous me prêter un crayon, s’il vous plaît ? | File-moi un crayon ! | Passe ton crayon, toi !
+J’écris au maire de la ville. | hint=C’est une lettre officielle. | Monsieur le Maire, je vous écris pour… | Salut le maire ! | Coucou, c’est moi !
+Je joue dans la cour avec mon copain. | hint=Entre copains, le langage familier est possible. | T’as vu, c’est trop cool ! | Veuillez agréer mes salutations. | Monsieur, je vous prie.
+Je remercie la directrice. | hint=C’est une adulte de l’école. | Merci beaucoup, Madame. | Merci, ma vieille ! | Ouais, merci.
+Je raconte mon week-end en classe. | hint=On parle devant la classe : langage courant. | Samedi, je suis allé au parc avec mes parents. | Samedi, j’ai fait trop de trucs de ouf. | Samedi, ouais, bof.
+Je présente mon exposé. | hint=Un exposé : langage courant, soigné. | Je vais vous présenter les abeilles. | Bon, les abeilles, quoi. | Ouais, les abeilles, c’est cool.
+-- seul
+Je demande mon chemin à un passant. | Excusez-moi, où est la gare, s’il vous plaît ? | Hé, toi, c’est où la gare ? | La gare, vite !
+J’écris une invitation à Mamie. | Chère Mamie, je t’invite à mon anniversaire. | Yo Mamie, viens ! | Mamie, ramène-toi.
+Je parle au docteur. | Bonjour, j’ai mal à la gorge. | Salut, toubib ! | J’ai mal, quoi.
+Je réponds à une question de la maîtresse. | C’est un mammifère. | Ben, c’est un mammifère, quoi. | Ouais, mammifère.
+Je joue au foot avec mes copains. | Passe-moi le ballon ! | Veuillez me transmettre le ballon. | Monsieur, le ballon, je vous prie.
+J’écris au journal de l’école. | Notre classe a visité un musée. | On a fait un truc trop bien. | Le musée, c’était ouf.
+Je m’excuse auprès d’un adulte. | Excusez-moi, Monsieur. | Pardon, mec. | Oups, désolé, vieux.
+Je demande la parole en classe. | Est-ce que je peux poser une question ? | Hé, j’ai un truc ! | Ouais, moi !
+Je dis merci à la boulangère. | Merci, Madame, au revoir. | Merci, ciao ! | Ouais, merci.
+Je parle à mon petit frère. | Viens jouer avec moi ! | Veuillez venir jouer. | Je vous prie de venir.
+J’écris une lettre au directeur. | Monsieur le Directeur, je vous remercie… | Salut le dirlo ! | Coucou, c’est nous !
+Je souhaite bonne nuit à ma sœur. | Bonne nuit, dors bien ! | Je vous souhaite une excellente nuit, Madame. | Veuillez dormir.
+Je présente un livre à la classe. | Ce livre raconte l’histoire d’un loup. | C’est un bouquin sur un loup, quoi. | Le loup, c’est trop ouf.
+Je téléphone à une dame que je ne connais pas. | Bonjour, Madame, puis-je parler à Lina ? | Allô, c’est qui ? | Passe-moi Lina.
+J’écris le compte rendu de la sortie. | Nous avons observé des oiseaux. | On a maté des oiseaux. | Les piafs, c’était cool.
+Je félicite mon copain. | Bravo, t’es trop fort ! | Veuillez recevoir mes félicitations. | Monsieur, je vous félicite.
+Je demande l’heure à un adulte. | Excusez-moi, quelle heure est-il ? | Il est quelle heure, toi ? | L’heure, vite !
+J’accueille un invité à l’école. | Bonjour, Monsieur, bienvenue dans notre classe. | Salut, entre ! | Yo, ça va ?
+J’écris une affiche pour la kermesse. | Venez nombreux à la kermesse ! | Ramenez-vous à la kermesse ! | Kermesse, trop cool !
+Je réponds au téléphone chez moi. | Allô, bonjour ! | Ouais ? | Quoi ?
+-- corrige
+J’écris au maire. → Monsieur le Maire, je vous écris… | ask=Pourquoi ce niveau ? | C’est une lettre officielle à un adulte : langage soigné. | On écrit toujours en familier. | Le maire est un copain.
+Je joue avec mon copain. → Passe-moi le ballon ! | ask=Pourquoi ce niveau ? | Entre copains, le langage courant ou familier va bien. | On parle toujours en soutenu. | Le copain est un adulte.
+Je parle au docteur. → Bonjour, j’ai mal à la gorge. | ask=Pourquoi ce niveau ? | C’est un adulte que je respecte : langage courant. | Le docteur est mon copain. | On parle en familier aux docteurs.
+Je présente un livre. → Ce livre raconte l’histoire d’un loup. | ask=Pourquoi ce niveau ? | Devant la classe, je parle en langage courant. | Devant la classe, je parle en familier. | Un livre est familier.
+Je demande la parole. → Est-ce que je peux poser une question ? | ask=Pourquoi ce niveau ? | En classe, je parle poliment, en langage courant. | En classe, on crie. | En classe, on parle en familier.
+Je dis merci à la boulangère. → Merci, Madame, au revoir. | ask=Pourquoi ce niveau ? | C’est une adulte : je suis poli. | C’est une copine. | On dit toujours « ciao ».
+== Je trouve le mot soutenu | ch | ask=Quel mot soutenu veut dire la même chose ? | hint=Le mot soutenu est plus recherché : on le trouve dans les livres et les discours.
+-- aide
+une maison | hint=On la lit dans les contes : une belle… | une demeure | une baraque | une cabane
+avoir peur | hint=Un mot plus recherché pour « avoir peur ». | craindre | flipper | trembler de rire
+un cheval | hint=Dans les contes de chevaliers. | un destrier | un canasson | un poney
+le visage | hint=Un mot plus recherché pour « visage ». | la face | la tronche | la bouille
+s’en aller | hint=Un mot plus recherché pour « partir ». | se retirer | se casser | filer
+beau | hint=Un mot plus recherché pour « très beau ». | splendide | chouette | sympa
+-- seul
+manger | se restaurer | bouffer | grignoter
+dormir | sommeiller | pioncer | roupiller
+un livre | un ouvrage | un bouquin | un cahier
+la peur | l’effroi | la trouille | la frousse
+un enfant | un bambin | un gamin | un môme
+regarder | contempler | mater | zieuter
+parler | discourir | causer | papoter
+une voiture | un véhicule | une bagnole | une caisse
+l’argent | la fortune | le fric | les sous
+se fâcher | s’irriter | râler | rouspéter
+fatigué | épuisé | crevé | naze
+un ami | un compagnon | un pote | un copain
+vite | promptement | en vitesse | à fond
+aider | secourir | filer un coup de main | dépanner
+travailler | œuvrer | bosser | trimer
+rire | s’esclaffer | rigoler | se marrer
+tomber | chuter | se casser la figure | se gameller
+partir | s’éloigner | se tirer | filer
+un repas | un festin | une bouffe | un casse-croûte
+une erreur | une méprise | une boulette | une gaffe
+-- corrige
+une maison → une demeure | ask=Pourquoi « demeure » ? | C’est un mot soutenu, recherché. | C’est un mot familier. | C’est un mot inventé.
+avoir peur → craindre | ask=Où lit-on plutôt « craindre » ? | dans les livres et les discours | entre copains | sur les affiches de foot
+un cheval → un destrier | ask=Où trouve-t-on « destrier » ? | dans les récits de chevaliers | dans les SMS | dans la cour de récréation
+manger → se restaurer | ask=Quel est le niveau de « bouffer » ? | familier | courant | soutenu
+un livre → un ouvrage | ask=Quel est le niveau de « livre » ? | courant | familier | soutenu
+la peur → l’effroi | ask=Quel est le niveau de « la frousse » ? | familier | courant | soutenu

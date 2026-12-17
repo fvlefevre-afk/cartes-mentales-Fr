@@ -1,0 +1,144 @@
+== L’ordre alphabétique | ch | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Je compare la première lettre ; si elle est pareille, la deuxième, puis la troisième.
+-- aide
+lapin · loup · lion | hint=la, li, lo : a vient avant i et o. | lapin | lion | loup
+chèvre · chat · cheval | hint=cha, chè, che : a vient avant e. | chat | cheval | chèvre
+bateau · balle · banane | hint=bal, ban, bat : l, n, t. | balle | banane | bateau
+pomme · poire · porte | hint=poi, pom, por : i, m, r. | poire | pomme | porte
+mardi · marche · marbre | hint=marb, marc, mard : b, c, d. | marbre | marche | mardi
+tigre · table · tortue | hint=ta, ti, to. | table | tigre | tortue
+-- seul
+sable · salade · sac | sable | sac | salade
+fleur · flûte · flamme | flamme | fleur | flûte
+ours · orange · oiseau | oiseau | orange | ours
+crayon · craie · crabe | crabe | craie | crayon
+neige · nid · nez | neige | nez | nid
+garçon · gâteau · gare | garçon | gare | gâteau
+rivière · robe · rire | rire | rivière | robe
+souris · soupe · soleil | soleil | soupe | souris
+jardin · jaune · jambe | jambe | jardin | jaune
+pied · pie · piano | piano | pie | pied
+vélo · vache · vent | vache | vélo | vent
+école · éclair · écharpe | écharpe | éclair | école
+dent · danse · dinde | danse | dent | dinde
+train · trésor · trousse | train | trésor | trousse
+bleu · blanc · blé | blanc | blé | bleu
+maison · main · mais | main | mais | maison
+carte · cartable · carton | cartable | carte | carton
+poule · poulet · poulain | poulain | poule | poulet
+image · île · igloo | igloo | île | image
+fourmi · four · fourchette | four | fourchette | fourmi
+-- corrige
+lapin · lion · loup → lapin | ask=Pourquoi « lapin » d’abord ? | Après le l, le a vient avant le i et le o. | « lapin » est le plus court. | Le lapin est le plus petit animal.
+chat · cheval · chèvre → chat | ask=Pourquoi « chat » d’abord ? | Après ch, le a vient avant le e. | « chat » a quatre lettres. | Le chat est le plus connu.
+balle · banane · bateau → balle | ask=Quelle lettre décide ? | la troisième | la première | la deuxième
+four · fourchette · fourmi → four | ask=Pourquoi « four » d’abord ? | « four » s’arrête : le mot le plus court passe avant. | Le four est chaud. | « four » a un u.
+poule · poulet → poule | ask=Pourquoi « poule » d’abord ? | Les cinq premières lettres sont pareilles et « poule » s’arrête avant. | La poule pond l’œuf. | « poule » est féminin.
+piano · pie · pied → piano | ask=Quelle lettre décide ? | la troisième | la première | la deuxième
+== Les mots repères | ch | ask=Ce mot est-il sur cette page ? | hint=Les mots repères en haut de la page sont le premier et le dernier mot de la page : mon mot doit être entre les deux.
+-- aide
+lapin (repères : lampe – lavabo) | hint=lam, lap, lav : p est entre m et v. | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+cerise (repères : chaise – chien) | hint=ce vient avant ch. | Non, il est avant. | Oui, il est sur la page. | Non, il est après.
+tomate (repères : tigre – toile) | hint=tom vient après toi. | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
+banane (repères : balai – barque) | hint=bal, ban, bar : n est entre l et r. | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+girafe (repères : gâteau – gilet) | hint=gir vient après gil. | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
+mouton (repères : moto – mouvement) | hint=mot, mout, mouv : t est entre o et v. | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+-- seul
+renard (repères : règle – repas) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+fusée (repères : fromage – fruit) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
+abeille (repères : abricot – accent) | Non, il est avant. | Oui, il est sur la page. | Non, il est après.
+nuage (repères : noix – numéro) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+dragon (repères : douche – drapeau) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+étoile (repères : été – étui) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+hibou (repères : herbe – heure) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
+pirate (repères : pinceau – pis) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+cadeau (repères : cactus – café) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+lune (repères : lumière – lunettes) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+vache (repères : valise – vapeur) | Non, il est avant. | Oui, il est sur la page. | Non, il est après.
+zoo (repères : zone – zut) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+soupe (repères : sorcière – sourire) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+jardin (repères : jambon – japper) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
+crêpe (repères : crème – cri) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+ours (repères : orteil – oublier) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
+bureau (repères : brosse – bulle) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
+tasse (repères : tarte – taxi) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+gomme (repères : gorge – goûter) | Non, il est avant. | Oui, il est sur la page. | Non, il est après.
+poisson (repères : poire – poivre) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+-- corrige
+lapin (lampe – lavabo) → sur la page | ask=Pourquoi ? | lap est entre lam et lav. | lapin commence par l. | lapin est un animal.
+cerise (chaise – chien) → avant | ask=Pourquoi ? | ce vient avant ch : e est avant h. | cerise est un fruit. | cerise a six lettres.
+tomate (tigre – toile) → après | ask=Pourquoi ? | tom vient après toi : m est après i. | tomate est rouge. | tomate commence par t.
+banane (balai – barque) → sur la page | ask=Pourquoi ? | ban est entre bal et bar. | banane est jaune. | banane a trois a.
+girafe (gâteau – gilet) → après | ask=Pourquoi ? | gir vient après gil : r est après l. | girafe est grande. | girafe commence par g.
+vache (valise – vapeur) → avant | ask=Pourquoi ? | vac vient avant val : c est avant l. | vache est un animal. | vache a cinq lettres.
+== Je lis l’article | ch | hint=L’article donne le mot, sa nature (n. = nom, v. = verbe, adj. = adjectif), son genre (m. ou f.), puis son sens et un exemple.
+-- aide
+hérisson, n. m. Petit animal couvert de piquants. | ask=Quelle est la nature du mot ? | hint=n. m. | un nom masculin | un verbe | un adjectif
+grimper, v. Monter en s’aidant des mains et des pieds. | ask=Quelle est la nature du mot ? | hint=v. | un verbe | un nom | un adjectif
+gourmand, adj. Qui aime manger de bonnes choses. | ask=Quelle est la nature du mot ? | hint=adj. | un adjectif | un nom | un verbe
+falaise, n. f. Grand rocher à pic au bord de la mer. | ask=Que veut dire ce mot ? | hint=Je lis la définition. | un grand rocher au bord de la mer | une plage de sable | un bateau
+luge, n. f. Petit traîneau pour glisser sur la neige. | ask=Quel est le genre du mot ? | hint=n. f. | féminin | masculin
+chuchoter, v. Parler tout bas. | ask=Que veut dire ce mot ? | hint=Je lis la définition. | parler tout bas | crier fort | chanter
+-- seul
+écureuil, n. m. Petit animal roux qui vit dans les arbres. | ask=Quelle est la nature du mot ? | un nom masculin | un verbe | un adjectif
+bondir, v. Faire un saut. | ask=Quelle est la nature du mot ? | un verbe | un nom | un adjectif
+paisible, adj. Calme, tranquille. | ask=Que veut dire ce mot ? | calme | bruyant | pressé
+caverne, n. f. Grand trou dans un rocher. | ask=Quel est le genre du mot ? | féminin | masculin
+ronfler, v. Faire du bruit en respirant pendant le sommeil. | ask=Que veut dire ce mot ? | faire du bruit en dormant | parler fort | chanter
+minuscule, adj. Très petit. | ask=Quelle est la nature du mot ? | un adjectif | un nom | un verbe
+ruche, n. f. Maison des abeilles. | ask=Que veut dire ce mot ? | la maison des abeilles | une fleur | un gâteau
+tracteur, n. m. Machine qui tire les outils de la ferme. | ask=Quel est le genre du mot ? | masculin | féminin
+frissonner, v. Trembler de froid ou de peur. | ask=Que veut dire ce mot ? | trembler | rire | courir
+généreux, adj. Qui aime donner. | ask=Quelle est la nature du mot ? | un adjectif | un verbe | un nom
+gouffre, n. m. Trou très profond. | ask=Que veut dire ce mot ? | un trou très profond | une montagne | une rivière
+ramper, v. Avancer à plat ventre. | ask=Quelle est la nature du mot ? | un verbe | un nom | un adjectif
+lumineux, adj. Qui donne de la lumière. | ask=Que veut dire ce mot ? | qui donne de la lumière | qui fait du bruit | qui est sombre
+mare, n. f. Petite étendue d’eau. | ask=Quel est le genre du mot ? | féminin | masculin
+sentier, n. m. Petit chemin. | ask=Que veut dire ce mot ? | un petit chemin | une grande route | un pont
+dévorer, v. Manger avec beaucoup d’appétit. | ask=Que veut dire ce mot ? | manger avec appétit | boire | dormir
+rusé, adj. Qui sait tromper les autres. | ask=Quelle est la nature du mot ? | un adjectif | un verbe | un nom
+plongeoir, n. m. Planche d’où l’on saute dans l’eau. | ask=Quel est le genre du mot ? | masculin | féminin
+grelotter, v. Trembler de froid. | ask=Quelle est la nature du mot ? | un verbe | un adjectif | un nom
+timide, adj. Qui n’ose pas parler aux autres. | ask=Que veut dire ce mot ? | qui n’ose pas | qui parle fort | qui court vite
+-- corrige
+hérisson, n. m. Petit animal couvert de piquants. | ask=Que veut dire « n. m. » ? | nom masculin | nom moyen | nombre mot
+grimper, v. Monter en s’aidant des mains et des pieds. | ask=Que veut dire « v. » ? | verbe | vers | ville
+gourmand, adj. Qui aime manger de bonnes choses. | ask=Que veut dire « adj. » ? | adjectif | adresse | adulte
+luge, n. f. Petit traîneau pour glisser sur la neige. | ask=Que veut dire « n. f. » ? | nom féminin | nom fini | nombre fort
+chuchoter, v. Parler tout bas. | ask=Où est le sens du mot ? | après la nature, dans la définition | dans le mot lui-même | en haut de la page
+falaise, n. f. Grand rocher à pic au bord de la mer. | ask=Qu’est-ce qui vient en premier dans l’article ? | le mot | la définition | l’exemple
+== Le bon sens | ch | ask=Quel sens de l’article convient dans la phrase ? | hint=Je lis tous les sens, puis je choisis celui qui va avec la phrase.
+-- aide
+Le porte-mine a une *mine* fine. (mine : 1. Air du visage. 2. Bâton de couleur du crayon.) | hint=On parle d’un objet pour écrire. | le sens 2 | le sens 1
+Tu as bonne *mine* ce matin. (mine : 1. Air du visage. 2. Trou creusé pour sortir du charbon.) | hint=On parle de ton visage. | le sens 1 | le sens 2
+La *mine* de mon crayon est cassée. (mine : 1. Air du visage. 2. Bâton de couleur du crayon.) | hint=On parle du crayon. | le sens 2 | le sens 1
+Les mineurs descendent dans la *mine*. (mine : 1. Air du visage. 2. Trou creusé pour sortir du charbon.) | hint=On descend dans un trou. | le sens 2 | le sens 1
+Le *bouton* de ma veste est tombé. (bouton : 1. Petit objet rond qui ferme un vêtement. 2. Petite boule sur la peau.) | hint=On parle d’une veste. | le sens 1 | le sens 2
+J’ai un *bouton* sur le nez. (bouton : 1. Petit objet rond qui ferme un vêtement. 2. Petite boule sur la peau.) | hint=On parle du nez. | le sens 2 | le sens 1
+-- seul
+Je range la *lettre* dans l’enveloppe. (lettre : 1. Signe de l’alphabet. 2. Message écrit qu’on envoie.) | le sens 2 | le sens 1
+Le mot « chat » a quatre *lettres*. (lettre : 1. Signe de l’alphabet. 2. Message écrit qu’on envoie.) | le sens 1 | le sens 2
+Le *plateau* du serveur est lourd. (plateau : 1. Support plat pour porter des objets. 2. Terrain plat en hauteur.) | le sens 1 | le sens 2
+Les vaches broutent sur le *plateau*. (plateau : 1. Support plat pour porter des objets. 2. Terrain plat en hauteur.) | le sens 2 | le sens 1
+Le *bureau* de mon père est rangé. (bureau : 1. Table pour écrire. 2. Lieu où l’on travaille.) | le sens 1 | le sens 2
+Maman part au *bureau* le matin. (bureau : 1. Table pour écrire. 2. Lieu où l’on travaille.) | le sens 2 | le sens 1
+La *grue* soulève les poutres. (grue : 1. Grand oiseau à long cou. 2. Machine pour soulever.) | le sens 2 | le sens 1
+La *grue* vole vers le sud. (grue : 1. Grand oiseau à long cou. 2. Machine pour soulever.) | le sens 1 | le sens 2
+Le *cours* de danse est le mercredi. (cours : 1. Leçon. 2. Trajet d’une rivière.) | le sens 1 | le sens 2
+Le *cours* du fleuve est long. (cours : 1. Leçon. 2. Trajet d’une rivière.) | le sens 2 | le sens 1
+Je bois un *verre* d’eau. (verre : 1. Matière dure et transparente. 2. Récipient pour boire.) | le sens 2 | le sens 1
+La vitre est en *verre*. (verre : 1. Matière dure et transparente. 2. Récipient pour boire.) | le sens 1 | le sens 2
+La *pêche* est un fruit juteux. (pêche : 1. Fruit à noyau. 2. Action d’attraper des poissons.) | le sens 1 | le sens 2
+Papi aime la *pêche* à la ligne. (pêche : 1. Fruit à noyau. 2. Action d’attraper des poissons.) | le sens 2 | le sens 1
+Le *train* entre en gare. (train : 1. Véhicule sur des rails. 2. Vitesse de la marche.) | le sens 1 | le sens 2
+Nous marchons d’un bon *train*. (train : 1. Véhicule sur des rails. 2. Vitesse de la marche.) | le sens 2 | le sens 1
+La *souris* trotte dans le grenier. (souris : 1. Petit animal. 2. Objet pour l’ordinateur.) | le sens 1 | le sens 2
+L’*avocat* défend son client. (avocat : 1. Fruit vert. 2. Personne qui défend quelqu’un.) | le sens 2 | le sens 1
+Je mange un *avocat* en salade. (avocat : 1. Fruit vert. 2. Personne qui défend quelqu’un.) | le sens 1 | le sens 2
+La *lettre* A est une voyelle. (lettre : 1. Signe de l’alphabet. 2. Message écrit qu’on envoie.) | le sens 1 | le sens 2
+-- corrige
+Tu as bonne mine. → sens 1 | ask=Pourquoi ? | La phrase parle du visage. | La phrase parle d’un crayon. | La phrase parle d’un trou.
+La grue soulève les poutres. → sens 2 | ask=Pourquoi ? | Seule une machine soulève des poutres. | Un oiseau soulève des poutres. | La grue vole.
+Le cours du fleuve est long. → sens 2 | ask=Pourquoi ? | On parle d’une rivière. | On parle d’une leçon. | On parle d’une cour.
+Je bois un verre d’eau. → sens 2 | ask=Pourquoi ? | On boit dans un récipient. | On boit de la matière. | On boit une vitre.
+La pêche est un fruit. → sens 1 | ask=Pourquoi ? | La phrase dit « fruit ». | La phrase parle de poissons. | La pêche est un sport.
+L’avocat défend son client. → sens 2 | ask=Pourquoi ? | Un fruit ne défend personne. | L’avocat est vert. | L’avocat se mange.

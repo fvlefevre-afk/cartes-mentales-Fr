@@ -1,0 +1,144 @@
+== Quel sens ici ? | ch | ask=Dans cette phrase, que veut dire le mot en gras ? | hint=Un mot polysémique a plusieurs sens : le contexte de la phrase me dit lequel.
+-- aide
+Le lait a *tourné* : il est aigre. | hint=On parle du lait. | est devenu mauvais | a fait un tour | a changé de direction
+La voiture *tourne* à droite. | hint=On parle de la route. | change de direction | devient aigre | fait un film
+Le réalisateur *tourne* un film. | hint=On parle de cinéma. | filme | change de direction | devient mauvais
+Ce problème est *dur*. | hint=On parle d’un exercice. | difficile | solide | sévère
+Ce pain est *dur*. | hint=On parle d’un aliment. | pas tendre | difficile | méchant
+Le maître est *dur* avec les tricheurs. | hint=On parle d’une personne. | sévère | solide | pas tendre
+-- seul
+Le vent *souffle* fort. | se déplace | respire | dit tout bas
+Il *souffle* la réponse à son voisin. | dit tout bas | respire fort | se déplace
+Elle *souffle* les bougies. | envoie de l’air | dit tout bas | se déplace
+Le *temps* passe vite. | la durée | la météo | le rythme
+Quel *temps* fait-il ? | la météo | la durée | le rythme
+Ce verbe est au *temps* présent. | le moment de l’action | la météo | la durée
+Le moteur *tourne* bien. | fonctionne | devient aigre | filme
+La mayonnaise a *tourné*. | est devenue mauvaise | a fonctionné | a filmé
+Elle a une voix *douce*. | agréable à entendre | sucrée | lisse
+Ce bonbon est très *doux*. | sucré | agréable à entendre | lisse
+La peau du bébé est *douce*. | lisse | sucrée | agréable à entendre
+Le chat *suit* la souris. | marche derrière | comprend | va à
+Tu *suis* bien la leçon ? | comprends | marches derrière | obéis
+Je *suis* un cours de piano. | vais à | marche derrière | comprends
+Il *prend* le train. | voyage en | attrape | vole
+Le feu *prend* dans la forêt. | commence | voyage | attrape
+Elle *prend* froid. | attrape | commence | voyage en
+Ce *chemin* mène au village. | petite route | trajet pour réussir | voie ferrée
+Le *chemin* de fer passe ici. | voie ferrée | petite route | sentier
+La *lame* du couteau coupe bien. | partie qui coupe | grosse vague | fine planche
+-- corrige
+Le lait a tourné. → est devenu mauvais | ask=Pourquoi ce sens ? | Un lait qui tourne devient aigre. | Le lait fait un tour. | Le lait filme.
+Ce problème est dur. → difficile | ask=Pourquoi ce sens ? | Un exercice ne peut pas être solide comme une pierre. | Un problème se mange. | Un problème est méchant.
+Il souffle la réponse. → dit tout bas | ask=Pourquoi ce sens ? | On parle d’une réponse qu’on transmet. | Il éteint une bougie. | C’est le vent.
+Quel temps fait-il ? → la météo | ask=Pourquoi ce sens ? | « Quel temps fait-il ? » demande s’il pleut ou s’il fait beau. | On demande l’heure. | On parle de conjugaison.
+Tu suis bien la leçon ? → comprends | ask=Pourquoi ce sens ? | On ne marche pas derrière une leçon. | On va à la leçon. | La leçon court.
+Elle prend froid. → attrape | ask=Pourquoi ce sens ? | Elle attrape un rhume. | Elle prend un train. | Elle prend un objet.
+== Un mot pour deux phrases | ch | ask=Quel mot va dans les deux phrases ? | fill=hl | hint=Le même mot, avec deux sens différents.
+-- aide
+Le ___ de la montagne. · Le … de ma chemise. | hint=Le passage étroit ; le haut du vêtement autour du cou. | col | sommet | bord
+La ___ de la porte. · La … du problème. | hint=Elle ouvre la serrure ; elle donne la solution. | clé | poignée | réponse
+Le ___ de la table. · J’ai mal au …. | hint=Le bas qui soutient ; la partie du corps. | pied | bord | ventre
+La ___ du stylo. · Il a bonne …. | hint=Le bâton d’encre ou de couleur ; l’air du visage. | mine | pointe | tête
+Une ___ de papier. · La … de l’arbre. | hint=Fine et plate. | feuille | page | branche
+Le ___ de la rivière. · Je dors dans mon …. | hint=Là où coule l’eau ; là où je dors. | lit | bord | fond
+-- seul
+La ___ de mon pull. · La première … du match. | manche | poche | partie
+Le ___ de la classe. · Le … de Picasso. | tableau | mur | bureau
+Le ___ du livre. · J’ai mal au …. | dos | titre | ventre
+La ___ du pantalon. · Elle a une … blessée. | jambe | poche | ceinture
+La ___ de l’ordinateur. · La … mange le fromage. | souris | touche | chatte
+Le ___ de la rivière. · Le … de danse. | cours | lit | pas
+Le ___ du bateau. · Le … sur la rivière. | pont | mât | quai
+L’___ du sapin. · L’… de la montre. | aiguille | épine | heure
+Un ___ d’eau. · Le … de la fenêtre. | verre | seau | volet
+Une ___ de monnaie. · Une … de la maison. | pièce | salle | porte
+La ___ du marteau. · J’ai mal à la …. | tête | poignée | gorge
+Le ___ de la ville. · Le … de la pomme. | cœur | centre | trognon
+La ___ du peigne. · J’ai mal à une …. | dent | lame | joue
+La ___ du chat. · La … de la casserole. | queue | patte | poignée
+Le ___ de la bouteille. · Le … sur l’autoroute. | bouchon | goulot | péage
+La ___ fond au soleil. · Je me regarde dans la …. | glace | neige | vitre
+Le ___ de l’avion. · Le … du chien. | nez | museau | aile
+La ___ de l’école. · La … du roi. | cour | porte | salle
+Le ___ de lune. · Le … où j’habite, dans la ville. | quartier | croissant | centre
+L’___ de l’oiseau. · L’… de l’avion. | aile | hélice | œil
+-- corrige
+le col (de la montagne, de la chemise) | ask=Pourquoi « col » va dans les deux ? | fill= | C’est un mot polysémique : deux sens différents. | C’est le même objet. | Les deux phrases parlent de vêtements.
+la clé (de la porte, du problème) | ask=Quel sens a « clé » dans « la clé du problème » ? | fill= | la solution | l’objet en métal | une porte fermée
+le pied (de la table, du corps) | ask=Quel est le point commun des deux sens ? | fill= | En bas, ils soutiennent. | Ils ont des orteils. | Ils marchent.
+la mine (du stylo, du visage) | ask=Quel sens a « mine » dans « il a bonne mine » ? | fill= | l’air du visage | la pointe du crayon | un trou dans la terre
+la feuille (de papier, de l’arbre) | ask=Quel est le point commun des deux sens ? | fill= | Elles sont fines et plates. | Elles sont vertes. | Elles poussent.
+la souris (de l’ordinateur, l’animal) | ask=Pourquoi l’objet s’appelle-t-il une souris ? | fill= | Il est petit, avec un fil comme une queue. | Il mange du fromage. | Il court vite.
+== Même sens ou pas ? | ch | ask=Le mot en gras a-t-il le même sens dans les deux phrases ? | hint=Je cherche le sens dans chaque phrase, puis je compare.
+-- aide
+Je bois un *verre* d’eau. · Il remplit un *verre* de jus. | hint=Le récipient pour boire, dans les deux. | Oui, le même sens. | Non, deux sens différents.
+J’ouvre la *porte*. · Il *porte* un sac. | hint=Une ouverture ; un verbe. | Non, deux sens différents. | Oui, le même sens.
+Le *bouton* de ma veste. · Le *bouton* de rose. | hint=Ce qui ferme ; une fleur pas ouverte. | Non, deux sens différents. | Oui, le même sens.
+J’ai un *bouton* sur le nez. · Le *bouton* de rose. | hint=Une petite boule sur la peau ; une fleur pas encore ouverte. | Non, deux sens différents. | Oui, le même sens.
+La *glace* fond. · La *glace* du lac est épaisse. | hint=L’eau gelée, dans les deux. | Oui, le même sens. | Non, deux sens différents.
+Le *cours* de piano. · Le *cours* de la Loire. | hint=Une leçon ; le trajet d’un fleuve. | Non, deux sens différents. | Oui, le même sens.
+-- seul
+Le *pied* de la lampe. · Le *pied* du lit. | Oui, le même sens. | Non, deux sens différents.
+La *feuille* de l’arbre. · La *feuille* de papier. | Non, deux sens différents. | Oui, le même sens.
+Le *temps* passe. · Le *temps* qu’il fait. | Non, deux sens différents. | Oui, le même sens.
+La *souris* grignote. · La *souris* trotte. | Oui, le même sens. | Non, deux sens différents.
+La *clé* de la porte. · La *clé* de la voiture. | Oui, le même sens. | Non, deux sens différents.
+La *clé* du mystère. · La *clé* de la porte. | Non, deux sens différents. | Oui, le même sens.
+Le lait a *tourné*. · La voiture a *tourné*. | Non, deux sens différents. | Oui, le même sens.
+Il *souffle* les bougies. · Il *souffle* sur sa soupe. | Oui, le même sens. | Non, deux sens différents.
+Il *souffle* la réponse. · Il *souffle* les bougies. | Non, deux sens différents. | Oui, le même sens.
+La *pêche* est mûre. · La *pêche* est juteuse. | Oui, le même sens. | Non, deux sens différents.
+La *pêche* est mûre. · La *pêche* au saumon. | Non, deux sens différents. | Oui, le même sens.
+Ce pain est *dur*. · Ce caillou est *dur*. | Oui, le même sens. | Non, deux sens différents.
+Ce pain est *dur*. · Ce problème est *dur*. | Non, deux sens différents. | Oui, le même sens.
+La *grue* soulève. · La *grue* s’envole. | Non, deux sens différents. | Oui, le même sens.
+Le *verre* de la vitre. · Le *verre* de la fenêtre. | Oui, le même sens. | Non, deux sens différents.
+L’*avocat* plaide. · L’*avocat* est mûr. | Non, deux sens différents. | Oui, le même sens.
+La *lettre* B. · La *lettre* A. | Oui, le même sens. | Non, deux sens différents.
+La *lettre* B. · La *lettre* à Mamie. | Non, deux sens différents. | Oui, le même sens.
+Le *train* part. · Le *train* arrive. | Oui, le même sens. | Non, deux sens différents.
+Le *train* part. · Nous marchons d’un bon *train*. | Non, deux sens différents. | Oui, le même sens.
+-- corrige
+La clé du mystère. · La clé de la porte. → deux sens | ask=Pourquoi ? | La solution, puis l’objet en métal. | C’est le même objet. | Les deux ouvrent une porte.
+Le temps passe. · Le temps qu’il fait. → deux sens | ask=Pourquoi ? | La durée, puis la météo. | C’est la même chose. | Les deux parlent de la pluie.
+Ce pain est dur. · Ce caillou est dur. → même sens | ask=Pourquoi ? | Les deux veulent dire « pas tendre, solide ». | L’un est difficile. | L’un est méchant.
+Le lait a tourné. · La voiture a tourné. → deux sens | ask=Pourquoi ? | Devenir aigre, puis changer de direction. | Les deux font un tour. | Les deux se boivent.
+La pêche est mûre. · La pêche au saumon. → deux sens | ask=Pourquoi ? | Un fruit, puis l’action d’attraper des poissons. | Deux fruits. | Deux poissons.
+L’avocat plaide. · L’avocat est mûr. → deux sens | ask=Pourquoi ? | Une personne, puis un fruit. | Deux fruits. | Deux personnes.
+== J’emploie le bon sens | ch | ask=Quelle phrase emploie le mot avec ce sens ? | hint=Je lis le sens demandé, puis je cherche la phrase où le mot a ce sens.
+-- aide
+tourner = devenir aigre | hint=Un aliment qui se gâte. | La crème a tourné. | La roue tourne. | Il tourne la page.
+dur = difficile | hint=Un exercice, une tâche. | Cette énigme est dure. | Ce bois est dur. | La viande est dure.
+souffler = dire tout bas | hint=À l’oreille de quelqu’un. | Elle souffle la réponse à Léo. | Le vent souffle. | Il souffle les bougies.
+prendre = attraper (une maladie) | hint=Une maladie. | Il a pris un rhume. | Il a pris le bus. | Il a pris un livre.
+suivre = comprendre | hint=Une explication. | Je suis bien l’explication. | Je suis le guide. | Je suis le chemin.
+doux = sucré | hint=Le goût. | Ce raisin est doux. | Cette musique est douce. | Ce pull est doux.
+-- seul
+tourner = filmer | On tourne une scène dans la rue. | La toupie tourne. | Le lait tourne.
+tourner = changer de direction | Le car tourne au carrefour. | Le lait tourne. | Ils tournent un film.
+dur = sévère | Ce juge est dur avec les voleurs. | Ce caillou est dur. | Ce calcul est dur.
+dur = solide | Le diamant est très dur. | Cette leçon est dure. | Ce maître est dur.
+souffler = envoyer de l’air | Je souffle dans le ballon. | Il me souffle un secret. | Elle souffle un mot.
+prendre = voyager en | Nous prenons l’avion. | Le feu prend. | Je prends froid.
+prendre = commencer | Le feu prend dans la cheminée. | Je prends le métro. | Il prend un stylo.
+suivre = marcher derrière | Le chiot suit sa mère. | Je suis le cours de judo. | Je suis l’explication.
+suivre = aller à | Elle suit des cours de dessin. | Le chien suit son maître. | Je te suis.
+doux = agréable à entendre | Cette berceuse est douce. | Ce miel est doux. | Cette laine est douce.
+doux = lisse | La soie est douce. | Ce jus est doux. | Cette voix est douce.
+temps = météo | Le temps est orageux. | Le temps passe vite. | Le temps du verbe.
+temps = durée | Je n’ai pas le temps. | Il fait un temps gris. | Le temps du passé.
+chemin = voie ferrée | Le chemin de fer traverse la plaine. | Ce chemin monte. | Le chemin de l’école.
+lame = grosse vague | Une lame immense frappe le bateau. | La lame du couteau. | La lame de parquet.
+lame = partie qui coupe | La lame des ciseaux est aiguisée. | Une lame déferle. | Une lame de bois.
+glace = miroir | Elle se coiffe devant la glace. | La glace fond. | Je mange une glace.
+glace = eau gelée | Les patineurs glissent sur la glace. | Il se regarde dans la glace. | Une glace à la vanille.
+bouchon = embouteillage | Un long bouchon bloque l’autoroute. | Le bouchon de la bouteille. | Le bouchon de liège.
+bouchon = ce qui ferme | Je visse le bouchon de la gourde. | Un bouchon de cinq kilomètres. | Le bouchon sur la route.
+-- corrige
+La crème a tourné. → devenir aigre | ask=Pourquoi ? | La crème s’est gâtée. | La crème a fait un tour. | La crème a été filmée.
+Cette énigme est dure. → difficile | ask=Pourquoi ? | Une énigme est difficile à résoudre. | Une énigme est solide. | Une énigme est sévère.
+Il a pris un rhume. → attraper | ask=Pourquoi ? | On attrape une maladie. | On voyage en rhume. | Le rhume commence.
+Ce raisin est doux. → sucré | ask=Pourquoi ? | On parle du goût. | On parle du toucher. | On parle du son.
+Je suis bien l’explication. → comprendre | ask=Pourquoi ? | On ne marche pas derrière une explication. | On va à l’explication. | L’explication court.
+Le temps est orageux. → météo | ask=Pourquoi ? | « Orageux » parle du ciel. | On parle de la durée. | On parle de conjugaison.

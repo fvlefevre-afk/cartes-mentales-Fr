@@ -1,0 +1,144 @@
+== Le mot précis | ch | ask=Quel verbe plus précis remplace le verbe en gras ? | hint=Je remplace un verbe passe-partout (dire, faire, mettre, avoir, voir) par un verbe qui dit exactement ce qui se passe.
+-- aide
+Le bébé *dit* tout bas un secret. | hint=Parler tout bas. | chuchote | hurle | chante
+Le maçon *fait* un mur. | hint=On construit un mur. | construit | mange | lit
+Je *mets* mon manteau. | hint=Pour un vêtement. | enfile | range | jette
+Il *a* une médaille au concours. | hint=Il a gagné. | remporte | perd | cache
+Nous *voyons* les étoiles au télescope. | hint=Regarder longtemps, avec attention. | observons | oublions | cassons
+Le loup *dit* très fort à la lune. | hint=Le cri du loup. | hurle | chuchote | murmure
+-- seul
+Le peintre *fait* un tableau. | peint | mange | range
+Elle *met* des fleurs dans le vase. | dispose | arrache | coupe
+Il *dit* son poème devant la classe. | récite | oublie | déchire
+Le pâtissier *fait* un gâteau. | prépare | casse | vend
+Je *mets* la lettre dans la boîte. | glisse | lis | déchire
+Le chat *a* une souris. | attrape | dessine | prête
+Le guide *dit* comment aller au musée. | explique | cache | oublie
+Le couturier *fait* une robe. | coud | lave | perd
+Le pompier *met* l’échelle contre le mur. | appuie | range | casse
+Le témoin *voit* la scène. | assiste à | dort pendant | oublie
+Le chanteur *dit* une chanson. | interprète | écrit | jette
+Mon frère *fait* une cabane. | construit | détruit | lave
+Elle *a* une bonne note. | obtient | dessine | perd
+Je *mets* mes livres sur l’étagère. | range | lis | jette
+Le juge *dit* sa décision. | annonce | cache | oublie
+Le menuisier *fait* une table. | fabrique | mange | peint
+Il *voit* un oiseau rare dans la forêt. | aperçoit | mange | attrape
+Le médecin *dit* un sirop pour la toux. | prescrit | boit | cache
+Le boulanger *fait* le pain. | pétrit | mange | range
+Elle *met* du sel dans la soupe. | ajoute | enlève | renverse
+-- corrige
+Le maçon construit un mur. | ask=Pourquoi « construit » plutôt que « fait » ? | « construit » dit exactement ce que fait le maçon. | « fait » est mal écrit. | « construit » est plus court.
+J’enfile mon manteau. | ask=Quel est le verbe précis ? | enfile | manteau | mon
+Le bébé chuchote un secret. | ask=Que veut dire « chuchote » ? | dit tout bas | crie fort | chante
+Il remporte une médaille. | ask=Que veut dire « remporte » ? | gagne | perd | vend
+Le peintre peint un tableau. | ask=Quel verbe passe-partout « peint » remplace-t-il ? | fait | mange | dort
+Elle récite son poème. | ask=Que veut dire « récite » ? | dit par cœur | écrit | oublie
+== Les mots d’un même univers | ch | ask=Quel mot appartient à cet univers ? | hint=Je pense aux mots de la leçon : ceux qu’on emploie quand on parle de ce sujet.
+-- aide
+À la mer | hint=On le voit sur la plage. | un coquillage | un sapin | un tracteur
+À la ferme | hint=On y élève des animaux. | une étable | une vague | un métro
+Dans la forêt | hint=Il pousse sous les arbres. | un champignon | un trottoir | un phare
+En ville | hint=On y marche à côté de la route. | un trottoir | une ruche | une grotte
+À l’école | hint=On y écrit. | un cahier | une écurie | un filet de pêche
+Le temps qu’il fait | hint=Il tombe du ciel. | une averse | une étoile de mer | un clocher
+-- seul
+À la mer | une marée | une ruche | une écurie
+À la mer | un phare | un tracteur | un écureuil
+À la ferme | un tracteur | une méduse | une ambulance
+À la ferme | une basse-cour | un sous-marin | une autoroute
+Dans la forêt | une clairière | un port | un ascenseur
+Dans la forêt | un écureuil | un crabe | un taxi
+En ville | un immeuble | une grange | un terrier
+En ville | un carrefour | un sapin | une marée
+À l’école | une récréation | une étable | une vague
+À l’école | une trousse | un chalutier | une meule de foin
+Le temps qu’il fait | un orage | un trottoir | un cartable
+Le temps qu’il fait | le brouillard | la basse-cour | le préau
+Le corps | le coude | le guidon | le phare
+Le corps | la cheville | la marée | la poutre
+La cuisine | une casserole | une pelle de plage | un bureau
+La cuisine | une recette | une clairière | une averse
+Le sport | un arbitre | une louche | une étable
+Le sport | un maillot | un saladier | un nuage
+Les émotions | la joie | la cheville | la casserole
+Les émotions | la colère | la clairière | la marée
+-- corrige
+À la mer → un coquillage | ask=Pourquoi ? | On le trouve sur la plage. | Il pousse dans les champs. | On le met dans un cartable.
+À la ferme → une étable | ask=Pourquoi ? | C’est la maison des vaches. | C’est une vague. | C’est un train.
+Dans la forêt → une clairière | ask=Que veut dire « clairière » ? | un endroit sans arbres dans la forêt | une rivière | une maison
+En ville → un carrefour | ask=Que veut dire « carrefour » ? | l’endroit où des rues se croisent | un magasin | une forêt
+Le temps qu’il fait → une averse | ask=Que veut dire « averse » ? | une pluie forte et courte | un vent léger | un soleil chaud
+Le sport → un arbitre | ask=Que fait un arbitre ? | Il fait respecter les règles du jeu. | Il marque des buts. | Il vend des billets.
+== Le mot juste dans la phrase | ch | ask=Quel mot convient dans la phrase ? | fill=hl | hint=Je relis la phrase : seul un mot va avec le contexte.
+-- aide
+Le cheval ___ dans le pré. | hint=Le cri du cheval. | hennit | aboie | miaule
+Le marin jette l’___ pour arrêter le bateau. | hint=L’objet lourd qui tient le bateau. | ancre | encre | anse
+Le boulanger sort les baguettes du ___. | hint=Ce qui cuit le pain. | four | frigo | placard
+Le jardinier ___ les fleurs. | hint=Il leur donne de l’eau. | arrose | repasse | colle
+Le chirurgien opère à l’___. | hint=Le lieu où l’on soigne. | hôpital | école | usine
+Le cycliste gonfle son ___. | hint=La partie de la roue. | pneu | volant | guidon
+-- seul
+L’abeille fabrique du ___. | miel | lait | pain
+La vache donne du ___. | lait | miel | jus
+Le berger garde son ___. | troupeau | orchestre | équipage
+Le chef dirige l’___. | orchestre | troupeau | essaim
+Le capitaine commande l’___. | équipage | essaim | troupeau
+Le chien ___ quand le facteur arrive. | aboie | hennit | roucoule
+Le pigeon ___ sur le toit. | roucoule | aboie | barrit
+Le facteur distribue le ___. | courrier | fromage | pain
+Le pilote atterrit sur la ___. | piste | plage | prairie
+Le pêcheur lance son ___. | hameçon | marteau | crayon
+Le menuisier scie une ___. | planche | soupe | vague
+Le maçon pose des ___. | briques | fleurs | nuages
+Le mécanicien répare le ___. | moteur | gâteau | nuage
+Le peintre trempe son ___ dans la peinture. | pinceau | stylo | balai
+Le joueur marque un ___. | but | bouton | bureau
+La fermière ramasse les ___ au poulailler. | œufs | pommes | chaussettes
+Le bibliothécaire range les ___. | livres | casseroles | vélos
+Le dentiste soigne mes ___. | dents | cheveux | ongles
+Le coiffeur coupe les ___. | cheveux | dents | ongles
+Le vétérinaire soigne les ___. | animaux | voitures | plantes
+-- corrige
+Le cheval hennit. | ask=Pourquoi « hennit » ? | fill= | hint=Chaque animal a son cri. | C’est le cri du cheval. | C’est le cri du chien. | C’est le cri du chat.
+Le marin jette l’ancre. | ask=Pourquoi « ancre » avec a ? | fill= | hint=Pas l’encre du stylo. | L’ancre du bateau s’écrit avec a. | L’ancre sert à écrire. | C’est un verbe.
+Le berger garde son troupeau. | ask=Que veut dire « troupeau » ? | fill= | hint=Il y a beaucoup de moutons. | un groupe d’animaux | un groupe de musiciens | un groupe de marins
+Le chef dirige l’orchestre. | ask=Que veut dire « orchestre » ? | fill= | hint=Ils jouent ensemble. | un groupe de musiciens | un groupe d’animaux | un groupe de marins
+Le capitaine commande l’équipage. | ask=Que veut dire « équipage » ? | fill= | hint=Ils travaillent sur le bateau. | les marins d’un bateau | les musiciens | les animaux
+Le pigeon roucoule. | ask=Pourquoi « roucoule » ? | fill= | hint=Chaque oiseau a son cri. | C’est le cri du pigeon. | C’est le cri du cheval. | C’est le cri du chien.
+== Les mots des émotions | ch | ask=Que ressent-il ? | hint=Je me mets à sa place et je choisis le mot précis.
+-- aide
+Léo a gagné la course. | hint=Il est content, très content. | Il est fier. | Il est jaloux. | Il est triste.
+Lina a perdu son doudou. | hint=Elle a de la peine. | Elle est triste. | Elle est fière. | Elle est en colère.
+Un camarade a cassé mon jouet exprès. | hint=Ce n’est pas juste ! | Je suis en colère. | Je suis heureux. | Je suis calme.
+Tom entend un bruit bizarre dans le noir. | hint=Il tremble. | Il a peur. | Il est joyeux. | Il est fier.
+Mamie m’offre un cadeau surprise. | hint=Je ne m’y attendais pas. | Je suis surpris. | Je suis jaloux. | Je suis triste.
+Mon frère a un vélo neuf, pas moi. | hint=Je voudrais avoir ce qu’il a. | Je suis jaloux. | Je suis fier. | Je suis calme.
+-- seul
+Zoé réussit enfin son exercice difficile. | Elle est fière. | Elle est triste. | Elle a peur.
+Mon chat est malade. | Je suis inquiet. | Je suis joyeux. | Je suis fier.
+On me pousse dans la file. | Je suis en colère. | Je suis heureux. | Je suis surpris.
+C’est le dernier jour des vacances. | Je suis triste. | Je suis fier. | Je suis jaloux.
+Je vais à la fête d’anniversaire de Léa. | Je suis joyeux. | Je suis triste. | J’ai peur.
+Il voit une araignée énorme. | Il a peur. | Il est fier. | Il est calme.
+Ma sœur reçoit plus de bonbons que moi. | Je suis jaloux. | Je suis calme. | Je suis inquiet.
+Je retrouve mon ami après un an. | Je suis heureux. | Je suis jaloux. | Je suis en colère.
+Le maître annonce une sortie au zoo. | Nous sommes enthousiastes. | Nous sommes tristes. | Nous sommes inquiets.
+Il attend les résultats du concours. | Il est impatient. | Il est fier. | Il est jaloux.
+Je me suis moqué de mon ami et il pleure. | J’ai honte. | Je suis fier. | Je suis joyeux.
+Personne ne veut jouer avec Tom. | Il se sent seul. | Il est fier. | Il est surpris.
+Elle doit chanter devant toute l’école. | Elle est intimidée. | Elle est jalouse. | Elle est en colère.
+Le gâteau est enfin prêt ! | Je suis impatient de goûter. | Je suis triste. | J’ai peur.
+Il a cassé le vase de sa mère. | Il est embarrassé. | Il est fier. | Il est jaloux.
+Elle regarde les vagues sans bouger, tranquille. | Elle est calme. | Elle est furieuse. | Elle a peur.
+On lui a volé son vélo. | Il est furieux. | Il est calme. | Il est fier.
+Il gagne le premier prix de dessin. | Il est fier. | Il est jaloux. | Il est triste.
+Elle ne sait pas si son chien va guérir. | Elle est inquiète. | Elle est fière. | Elle est joyeuse.
+Je découvre que mes amis ont préparé une fête pour moi. | Je suis surpris. | Je suis jaloux. | Je suis en colère.
+-- corrige
+Léo a gagné la course. → Il est fier. | ask=Pourquoi « fier » ? | Il est content de ce qu’il a réussi. | Il veut ce que les autres ont. | Il a de la peine.
+Mon frère a un vélo neuf, pas moi. → Je suis jaloux. | ask=Pourquoi « jaloux » ? | Je voudrais avoir ce qu’il a. | J’ai réussi quelque chose. | J’ai peur.
+Il attend les résultats. → Il est impatient. | ask=Que veut dire « impatient » ? | Il a hâte de savoir. | Il est en colère. | Il est triste.
+Je me suis moqué de lui. → J’ai honte. | ask=Que veut dire « avoir honte » ? | Je regrette ce que j’ai fait. | Je suis fier de moi. | J’ai faim.
+Mon chat est malade. → Je suis inquiet. | ask=Que veut dire « inquiet » ? | J’ai peur qu’il arrive quelque chose. | Je suis content. | Je suis en colère.
+On lui a volé son vélo. → Il est furieux. | ask=Que veut dire « furieux » ? | très en colère | un peu triste | très calme

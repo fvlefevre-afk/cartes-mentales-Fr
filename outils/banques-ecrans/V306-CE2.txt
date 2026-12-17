@@ -1,0 +1,144 @@
+== Propre ou figuré ? | ch | ask=Le mot en gras est-il employé au sens propre ou au sens figuré ? | hint=Sens propre : le sens premier, concret. Sens figuré : une image.
+-- aide
+Léo a un *cœur* d’or. | hint=Son cœur n’est pas en or : il est très gentil. | sens figuré | sens propre
+Le médecin écoute mon *cœur*. | hint=C’est l’organe qui bat. | sens propre | sens figuré
+Ce film est une *perle*. | hint=Ce n’est pas un bijou : il est très beau. | sens figuré | sens propre
+Le collier a une *perle* blanche. | hint=C’est le petit bijou rond. | sens propre | sens figuré
+Il a la *tête* dans les nuages. | hint=Sa tête n’est pas dans le ciel : il rêve. | sens figuré | sens propre
+Je me lave la *tête*. | hint=C’est la partie du corps. | sens propre | sens figuré
+-- seul
+Le chat boit du *lait*. | sens propre | sens figuré
+Cette nouvelle est un *coup* de tonnerre. | sens figuré | sens propre
+J’entends un *coup* de tonnerre. | sens propre | sens figuré
+Cet enfant est un *ange*. | sens figuré | sens propre
+Elle a une *mémoire* d’éléphant. | sens figuré | sens propre
+L’*éléphant* barrit. | sens propre | sens figuré
+Il marche à *pas* de loup. | sens figuré | sens propre
+Le *loup* hurle dans la forêt. | sens propre | sens figuré
+Tu as une *faim* de loup. | sens figuré | sens propre
+Je *dévore* ce livre. | sens figuré | sens propre
+Le lion *dévore* la gazelle. | sens propre | sens figuré
+Il est *rouge* de colère. | sens figuré | sens propre
+Ma robe est *rouge*. | sens propre | sens figuré
+Ce problème est un *casse-tête*. | sens figuré | sens propre
+Elle a des *mains* d’artiste. | sens figuré | sens propre
+Je me lave les *mains*. | sens propre | sens figuré
+Mon père est *vert* de peur. | sens figuré | sens propre
+La pomme est *verte*. | sens propre | sens figuré
+Il nage comme un *poisson*. | sens figuré | sens propre
+Le *poisson* nage dans l’eau. | sens propre | sens figuré
+-- corrige
+Léo a un cœur d’or. → sens figuré | ask=Pourquoi ? | Son cœur n’est pas en or : cela veut dire qu’il est gentil. | Le cœur est un organe. | L’or est un métal.
+Il a la tête dans les nuages. → sens figuré | ask=Pourquoi ? | Sa tête n’est pas dans le ciel : il rêve. | La tête est en haut du corps. | Les nuages sont dans le ciel.
+Le lion dévore la gazelle. → sens propre | ask=Pourquoi ? | Le lion mange vraiment la gazelle. | Le lion lit un livre. | C’est une image.
+Je dévore ce livre. → sens figuré | ask=Pourquoi ? | Je ne mange pas le livre : je le lis vite, avec plaisir. | Je mange le livre. | Le livre est petit.
+Il est rouge de colère. → sens figuré | ask=Pourquoi ? | Il n’est pas peint en rouge : il est très en colère. | Il est habillé en rouge. | Le rouge est une couleur.
+Le poisson nage dans l’eau. → sens propre | ask=Pourquoi ? | C’est un vrai poisson qui nage. | C’est une image. | Le poisson est un enfant.
+== Ce que veut dire l’expression | ch | ask=Que veut dire cette expression ? | hint=Je ne prends pas les mots au pied de la lettre : je cherche l’image.
+-- aide
+Il pleut des cordes. | hint=Les gouttes tombent serrées, comme des cordes. | Il pleut très fort. | Des cordes tombent du ciel. | Il pleut un peu.
+Elle a un chat dans la gorge. | hint=Il n’y a pas d’animal ! | Elle a du mal à parler. | Elle a avalé un chat. | Elle a faim.
+Je donne ma langue au chat. | hint=Je ne donne rien au chat. | Je ne trouve pas la réponse. | Je nourris mon chat. | Je tire la langue.
+Il a les yeux plus gros que le ventre. | hint=Il voit trop grand. | Il prend plus qu’il ne peut manger. | Il a de gros yeux. | Il a mal au ventre.
+Tu es dans la lune. | hint=Tu es sur Terre. | Tu rêves, tu n’écoutes pas. | Tu voyages dans l’espace. | Tu dors.
+Ça coûte les yeux de la tête. | hint=On ne paie pas avec ses yeux. | C’est très cher. | C’est gratuit. | On perd ses yeux.
+-- seul
+Il a un poil dans la main. | Il est paresseux. | Il a une main poilue. | Il a mal à la main.
+Elle a une peur bleue. | Elle a très peur. | Elle devient bleue. | Elle aime le bleu.
+Je suis tombé dans les pommes. | Je me suis évanoui. | Je suis tombé dans un pommier. | J’ai mangé des pommes.
+Il mène une vie de chien. | Il a une vie très dure. | Il vit comme un chien. | Il a un chien.
+Elle a la main verte. | Elle sait faire pousser les plantes. | Sa main est peinte en vert. | Elle a mal à la main.
+Il est têtu comme une mule. | Il ne change jamais d’avis. | Il ressemble à une mule. | Il porte des sacs.
+Je n’ai pas froid aux yeux. | Je suis courageux. | J’ai chaud aux yeux. | Je porte des lunettes.
+Il a la grosse tête. | Il se croit très important. | Il a une grosse tête. | Il a mal à la tête.
+Elle prend ses jambes à son cou. | Elle s’enfuit en courant. | Elle met ses jambes autour du cou. | Elle fait de la gymnastique.
+On s’entend comme chien et chat. | On se dispute souvent. | On a un chien et un chat. | On s’entend très bien.
+Il raconte des salades. | Il dit des mensonges. | Il prépare une salade. | Il parle de légumes.
+J’ai une faim de loup. | J’ai très faim. | Je mange un loup. | Je n’ai pas faim.
+Il fait un froid de canard. | Il fait très froid. | Un canard a froid. | Il fait doux.
+Elle a la tête sur les épaules. | Elle est raisonnable. | Sa tête est bien droite. | Elle porte un sac.
+Il a mis les pieds dans le plat. | Il a dit une chose gênante. | Il a marché dans son assiette. | Il a renversé le plat.
+Je suis aux anges. | Je suis très heureux. | Je vole dans le ciel. | Je suis triste.
+Tu cherches la petite bête. | Tu cherches le moindre petit défaut. | Tu cherches un insecte. | Tu as perdu ton chat.
+Il est haut comme trois pommes. | Il est tout petit. | Il est très grand. | Il porte trois pommes.
+Elle a un cœur de pierre. | Elle n’a pas de pitié. | Son cœur est en pierre. | Elle aime les cailloux.
+Ça me casse les oreilles. | C’est trop bruyant. | Mes oreilles sont cassées. | J’entends mal.
+-- corrige
+Il pleut des cordes. → Il pleut très fort. | ask=Pourquoi ? | C’est une image : les gouttes sont serrées comme des cordes. | Des cordes tombent vraiment. | Il ne pleut pas.
+Je donne ma langue au chat. → Je ne trouve pas la réponse. | ask=Pourquoi ? | C’est une expression : je n’ai pas d’idée. | Je donne à manger au chat. | Je parle au chat.
+Tu es dans la lune. → Tu rêves. | ask=Pourquoi ? | C’est une image : ton esprit est loin. | Tu es vraiment sur la Lune. | Tu dors la nuit.
+Il a un poil dans la main. → Il est paresseux. | ask=Pourquoi ? | C’est une image : il ne veut rien faire de ses mains. | Il a vraiment un poil. | Il a une main de singe.
+Elle a une peur bleue. → Elle a très peur. | ask=Pourquoi ? | « Bleue » renforce la peur : c’est une image. | Elle devient vraiment bleue. | Elle a peur du bleu.
+J’ai une faim de loup. → J’ai très faim. | ask=Pourquoi ? | On compare à un loup qui a toujours faim. | Je mange un loup. | Le loup a faim de moi.
+== Le lien entre les deux sens | ch | ask=Pourquoi emploie-t-on ce mot ? | hint=Le sens figuré garde une ressemblance avec le sens propre.
+-- aide
+le pied de la table | hint=Mon pied est en bas de mon corps. | C’est le bas qui la soutient, comme mes pieds. | La table a des orteils. | La table marche.
+la tête du cortège | hint=Ma tête est en haut, devant. | C’est le devant, comme la tête est en haut du corps. | Le cortège a des yeux. | On y met un chapeau.
+les dents de la scie | hint=Les dents coupent. | Elles sont pointues et coupent, comme des dents. | La scie mange. | La scie se brosse les dents.
+le bras du fauteuil | hint=Mes bras sont sur les côtés. | Il est sur le côté, comme un bras. | Le fauteuil fait des câlins. | Le fauteuil a une main.
+une feuille de papier | hint=Une feuille d’arbre est fine et plate. | Elle est fine et plate, comme une feuille d’arbre. | Elle pousse sur un arbre. | Elle est verte.
+le cœur de la ville | hint=Le cœur est au centre du corps. | C’est le centre, comme le cœur dans le corps. | La ville a un cœur qui bat. | La ville est amoureuse.
+-- seul
+le bec de la bouilloire | C’est la partie pointue par où sort l’eau, comme un bec. | La bouilloire picore. | La bouilloire est un oiseau.
+le dos de la cuillère | C’est le côté arrondi, comme le dos. | La cuillère a une colonne. | La cuillère dort sur le dos.
+les ailes du moulin | Elles tournent dans le vent, comme des ailes. | Le moulin vole. | Le moulin a des plumes.
+le nez de l’avion | C’est la pointe devant, comme le nez. | L’avion sent les odeurs. | L’avion éternue.
+la bouche de métro | C’est l’ouverture où l’on entre, comme une bouche. | Le métro mange les gens. | Le métro parle.
+le pied de la montagne | C’est le bas, comme le pied du corps. | La montagne marche. | La montagne a des chaussures.
+l’œil du cyclone | C’est le centre rond, comme un œil. | Le cyclone voit. | Le cyclone pleure.
+le col de la bouteille | C’est la partie étroite en haut, comme le cou. | La bouteille porte une chemise. | La bouteille a froid.
+les bras de la rivière | Ce sont les parties qui s’écartent, comme des bras. | La rivière nage. | La rivière porte un sac.
+la queue de la casserole | C’est la partie longue pour la tenir, comme une queue. | La casserole est un chat. | La casserole remue.
+la tête du clou | C’est le haut plat, comme la tête. | Le clou réfléchit. | Le clou a des cheveux.
+les dents du peigne | Elles sont pointues et serrées, comme des dents. | Le peigne mord. | Le peigne mange.
+le ventre du bateau | C’est le milieu arrondi, comme un ventre. | Le bateau a faim. | Le bateau mange.
+la gueule du four | C’est l’ouverture qui avale, comme une gueule. | Le four aboie. | Le four mord.
+les doigts de pied | Ils sont au bout, comme les doigts de la main. | Les pieds écrivent. | Les pieds applaudissent.
+le cou de la girafe | C’est le vrai cou de l’animal : sens propre. | C’est une image. | La girafe porte une écharpe.
+la langue de terre | Elle est longue et étroite, comme une langue. | La terre parle. | La terre goûte.
+les jambes du compas | Ce sont les deux branches, comme des jambes. | Le compas court. | Le compas porte des chaussettes.
+le dos du livre | C’est le côté qu’on voit sur l’étagère, comme le dos. | Le livre a mal au dos. | Le livre dort.
+le cœur de la pomme | C’est le centre, comme le cœur. | La pomme est amoureuse. | La pomme bat.
+-- corrige
+le pied de la table | ask=Quel est le point commun avec mon pied ? | fill= | hint=Pense à leur place. | Ils sont en bas et soutiennent. | Ils ont des orteils. | Ils marchent.
+les dents de la scie | ask=Quel est le point commun avec mes dents ? | fill= | hint=Pense à ce qu’elles font. | Elles sont pointues et coupent. | Elles sont blanches. | Elles se brossent.
+le bras du fauteuil | ask=Quel est le point commun avec mon bras ? | fill= | hint=Pense à leur place. | Ils sont sur le côté. | Ils portent des sacs. | Ils ont une main.
+une feuille de papier | ask=Quel est le point commun avec une feuille d’arbre ? | fill= | hint=Pense à leur forme. | Elles sont fines et plates. | Elles sont vertes. | Elles tombent en automne.
+le cœur de la ville | ask=Quel est le point commun avec mon cœur ? | fill= | hint=Pense à leur place. | Ils sont au centre. | Ils battent. | Ils sont rouges.
+le nez de l’avion | ask=Quel est le point commun avec mon nez ? | fill= | hint=Pense à leur place. | Ils sont devant, en pointe. | Ils sentent les odeurs. | Ils éternuent.
+== Je choisis le bon sens | ch | ask=Dans cette phrase, que veut dire le mot en gras ? | hint=Je relis la phrase : elle m’aide à choisir le bon sens.
+-- aide
+Je mets la *clé* dans la serrure. | hint=On ouvre la porte. | l’objet qui ouvre la porte | la solution d’un problème | un signe de musique
+Voici la *clé* du mystère ! | hint=On comprend enfin. | la solution | un objet en métal | un outil
+Le *pied* de la lampe est cassé. | hint=Elle ne tient plus debout. | le bas qui la soutient | une partie du corps | une mesure
+J’ai mal au *pied*. | hint=Je boite. | une partie du corps | le bas d’un objet | une plante
+La *souris* mange du fromage. | hint=Elle a des moustaches. | un petit animal | l’objet de l’ordinateur | une couleur grise
+Je clique avec la *souris*. | hint=Elle est près de l’ordinateur. | l’objet de l’ordinateur | un petit animal | un jouet
+-- seul
+Le *bouchon* de la bouteille est tombé. | ce qui ferme la bouteille | un embouteillage | un jouet
+Il y a un *bouchon* sur la route. | un embouteillage | ce qui ferme une bouteille | un trou
+La *glace* fond au soleil. | l’eau gelée | un miroir | un dessert
+Je me regarde dans la *glace*. | un miroir | l’eau gelée | une fenêtre
+Je mange une *glace* à la fraise. | un dessert froid | un miroir | de l’eau gelée
+La *feuille* tombe de l’arbre. | la partie verte de la plante | une page | un papier
+J’écris sur une *feuille*. | un papier | la partie d’une plante | un livre
+Il a une *pièce* dans sa poche. | une petite monnaie | une salle | un morceau de puzzle
+La maison a quatre *pièces*. | des salles | des monnaies | des morceaux
+Je pose la dernière *pièce* du puzzle. | un morceau du puzzle | une salle | une monnaie
+Le *fil* de la couture est rouge. | un brin à coudre | une conversation | un câble électrique
+Le *bouton* de ma veste est tombé. | ce qui ferme un vêtement | un point sur la peau | ce qu’on appuie
+J’appuie sur le *bouton* de la télévision. | ce qu’on appuie | ce qui ferme un vêtement | une fleur
+Le *bouton* de rose va s’ouvrir. | la fleur pas encore ouverte | ce qu’on appuie | un point sur la peau
+La *carte* de France est au mur. | le plan d’un pays | un jeu | une lettre
+Je joue aux *cartes*. | un jeu | des plans | des lettres
+J’envoie une *carte* à Mamie. | un message | un plan | un jeu
+Le *verre* est plein d’eau. | un récipient pour boire | une matière | des lunettes
+La fenêtre est en *verre*. | une matière | un récipient | une boisson
+Le *cours* de musique commence. | une leçon | une rue | le trajet d’une rivière
+-- corrige
+Je mets la clé dans la serrure. → l’objet qui ouvre | ask=Pourquoi ? | La phrase parle d’une serrure. | La phrase parle de musique. | La phrase parle d’un mystère.
+Le pied de la lampe est cassé. → le bas qui la soutient | ask=Pourquoi ? | Une lampe n’a pas de corps. | La lampe marche. | La lampe a mal.
+Je clique avec la souris. → l’objet de l’ordinateur | ask=Pourquoi ? | On clique avec un objet, pas un animal. | La souris mange. | La souris court.
+Je me regarde dans la glace. → un miroir | ask=Pourquoi ? | On se regarde dans un miroir. | La glace fond. | La glace se mange.
+Il y a un bouchon sur la route. → un embouteillage | ask=Pourquoi ? | Sur une route, c’est un embouteillage. | La route est une bouteille. | La route se ferme.
+J’écris sur une feuille. → un papier | ask=Pourquoi ? | On écrit sur du papier. | On écrit sur un arbre. | La feuille tombe.
