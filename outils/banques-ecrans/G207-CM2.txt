@@ -1,0 +1,144 @@
+== Je trouve les verbes conjugués | x | ask=Clique sur tous les verbes conjugués. | hint=Un verbe conjugué change avec le temps (hier, demain) et avec la personne.
+-- aide
+Le chat <miaule> et le chien <aboie>. | hint=Deux verbes conjugués : miaule, aboie.
+Les élèves <écoutent> pendant que la maîtresse <lit>. | hint=écoutent, lit : deux verbes conjugués.
+Le soleil <brille> mais il <fait> froid. | hint=brille, fait : deux verbes conjugués.
+Mon frère <range> sa chambre. | hint=Un seul verbe conjugué : range.
+Je <prends> mon parapluie car il <pleut>. | hint=prends, pleut : deux verbes conjugués.
+Quand la cloche <sonne>, les enfants <rentrent>. | hint=sonne, rentrent : deux verbes conjugués.
+-- seul
+Le boulanger <pétrit> la pâte et il la <fait> cuire.
+Nous <partirons> quand tu <seras> prête.
+Les oiseaux <chantent> dans le jardin.
+Elle <ouvre> la fenêtre parce qu’il <fait> chaud.
+Le train <siffle>, puis il <démarre>.
+Mes parents <achètent> la maison que nous <visitions>.
+Le gardien <ferme> les grilles à six heures.
+Tu <cours> vite mais je te <rattrape>.
+Les vagues <frappent> les rochers.
+Le garçon qui <porte> un chapeau <est> mon cousin.
+Je <lis> un livre pendant que ma sœur <dessine>.
+Le chanteur <salue> et le public <applaudit>.
+Mon oncle <répare> le vélo de mon frère.
+Si tu <veux>, nous <irons> à la piscine.
+L’avion <décolle> et les passagers <regardent> par le hublot.
+La neige <tombe> depuis ce matin.
+Ils <savent> que la route <est> longue.
+Le chien <attend> son maître devant l’école.
+Lorsque le film <commence>, tout le monde <applaudit>.
+Ma grand-mère <prépare> une tarte aux pommes.
+-- corrige
+ch: Le facteur sonne et je descends. | ask=Quels sont les verbes conjugués ? | sonne, descends | facteur, sonne | descends seulement
+ch: Les enfants jouent dans la cour. | ask=Quels sont les verbes conjugués ? | jouent seulement | enfants, jouent | jouent, cour
+ch: Tu manges pendant que je travaille. | ask=Quels sont les verbes conjugués ? | manges, travaille | manges seulement | pendant, travaille
+ch: Elle veut partir tôt. | ask=Quels sont les verbes conjugués ? | veut seulement | veut, partir | partir seulement
+ch: Nous chantons et vous dansez. | ask=Quels sont les verbes conjugués ? | chantons, dansez | chantons seulement | dansez seulement
+ch: La porte grince quand on l’ouvre. | ask=Quels sont les verbes conjugués ? | grince, ouvre | grince seulement | porte, grince
+== Simple ou complexe ? | ch | ask=Cette phrase est… | hint=Je compte les verbes conjugués : un seul, la phrase est simple ; deux ou plus, elle est complexe.
+-- aide
+Le bateau quitte le port. | hint=Un seul verbe conjugué : quitte. | simple | complexe
+Le bateau quitte le port et les mouettes le suivent. | hint=Deux verbes conjugués : quitte, suivent. | complexe | simple
+Mon cousin habite près de la mer. | hint=Un seul verbe conjugué : habite. | simple | complexe
+J’allume la lampe parce qu’il fait sombre. | hint=Deux verbes conjugués : allume, fait. | complexe | simple
+Ce matin, sous la pluie, les écoliers attendent le car. | hint=Une phrase longue peut être simple : un seul verbe conjugué, attendent. | simple | complexe
+Il rit. Elle pleure. | ask=Ces deux phrases sont… | hint=Chaque phrase a un seul verbe conjugué. | deux phrases simples | une phrase complexe
+-- seul
+Les pompiers éteignent l’incendie. | simple | complexe
+Les pompiers arrivent et ils éteignent l’incendie. | complexe | simple
+Ma sœur lit une bande dessinée dans son lit. | simple | complexe
+Je sais que tu as raison. | complexe | simple
+Le maçon construit un mur de briques. | simple | complexe
+Quand il neige, nous faisons de la luge. | complexe | simple
+Pendant les vacances d’été, ma famille visite la Bretagne. | simple | complexe
+Le vent souffle, les volets claquent. | complexe | simple
+Les fourmis transportent des miettes. | simple | complexe
+La voiture qui roule devant nous est rouge. | complexe | simple
+Après le repas, mon grand-père fait la sieste. | simple | complexe
+Tu viendras si tu as le temps. | complexe | simple
+Le vieux pêcheur répare patiemment ses filets troués. | simple | complexe
+Elle court, saute et attrape le ballon. | complexe | simple
+Mon chat dort sur le canapé du salon. | simple | complexe
+Le maître explique la règle mais Léo n’écoute pas. | complexe | simple
+Les feuilles des arbres tombent en automne. | simple | complexe
+Je mange une pomme car j’ai faim. | complexe | simple
+Nous avons visité un château fort. | simple | complexe
+Le bébé dort pendant que sa mère lit. | complexe | simple
+-- corrige
+Les écureuils ramassent des noisettes. → simple | ask=Pourquoi ? | Il y a un seul verbe conjugué : ramassent. | La phrase est courte. | Il n’y a pas de virgule.
+Le téléphone sonne et je réponds. → complexe | ask=Pourquoi ? | Il y a deux verbes conjugués : sonne, réponds. | Il y a le mot « et ». | La phrase est longue.
+Dans la forêt sombre, le loup cherche sa proie. → simple | ask=Pourquoi ? | Il y a un seul verbe conjugué : cherche. | Il y a une virgule. | La phrase est longue.
+Je pense qu’il viendra. → complexe | ask=Pourquoi ? | Il y a deux verbes conjugués : pense, viendra. | Il y a le mot « que ». | Il y a deux pronoms.
+Mon frère aime nager. → simple | ask=Pourquoi ? | « nager » est à l’infinitif : un seul verbe conjugué, aime. | La phrase est courte. | Il y a un seul nom.
+Le soleil se couche, la nuit arrive. → complexe | ask=Pourquoi ? | Il y a deux verbes conjugués : couche, arrive. | Il y a une virgule. | Il y a deux noms.
+== L’infinitif ne compte pas | ch | ask=Cette phrase est… | hint=Un verbe à l’infinitif (en -er, -ir, -re, -oir) n’est pas conjugué : je ne le compte pas.
+-- aide
+Nous allons visiter le musée. | hint=« allons » est conjugué, « visiter » est à l’infinitif : un seul verbe conjugué. | simple | complexe
+Le petit garçon apprend à nager. | hint=« apprend » est conjugué, « nager » ne l’est pas. | simple | complexe
+Elle aime lire et elle dessine souvent. | hint=« aime » et « dessine » sont conjugués : deux. | complexe | simple
+Je dois finir mes devoirs. | hint=« dois » est conjugué, « finir » est à l’infinitif. | simple | complexe
+Tu commences à comprendre. | hint=« commences » est conjugué, « comprendre » ne l’est pas. | simple | complexe
+Il veut sortir mais il pleut. | hint=« veut » et « pleut » sont conjugués : deux. | complexe | simple
+-- seul
+Mes amis vont jouer au football. | simple | complexe
+Le chien adore courir dans les champs. | simple | complexe
+Je voudrais partir en vacances. | simple | complexe
+Nous essayons de comprendre et nous réfléchissons. | complexe | simple
+Ma mère doit travailler samedi. | simple | complexe
+Les élèves aiment chanter quand la maîtresse joue de la guitare. | complexe | simple
+Tu peux m’aider à porter ce carton ? | simple | complexe
+Il faut arroser les plantes. | simple | complexe
+Le bébé commence à marcher. | simple | complexe
+Elle refuse de manger parce qu’elle est malade. | complexe | simple
+Nous venons de terminer notre maquette. | simple | complexe
+Je préfère attendre ici. | simple | complexe
+Ils décident de rentrer car il fait nuit. | complexe | simple
+Mon père va réparer la fuite. | simple | complexe
+Vous pouvez entrer. | simple | complexe
+Le chat aime dormir et il ronronne. | complexe | simple
+Les touristes souhaitent visiter le château. | simple | complexe
+J’entends chanter les oiseaux. | simple | complexe
+Elle sait nager mais elle a peur de l’eau. | complexe | simple
+Nous devons partir tôt demain. | simple | complexe
+-- corrige
+Je vais dormir. → simple | ask=Pourquoi ? | « dormir » est à l’infinitif : un seul verbe conjugué, vais. | La phrase est courte. | Il n’y a pas de nom.
+Il aime peindre et il expose ses tableaux. → complexe | ask=Pourquoi ? | « aime » et « expose » sont conjugués : deux verbes conjugués. | Il y a le mot « et ». | Il y a un infinitif.
+Tu dois ranger ta chambre. → simple | ask=Pourquoi ? | « ranger » est à l’infinitif : un seul verbe conjugué, dois. | Il y a deux verbes. | La phrase est courte.
+Nous espérons gagner le match. → simple | ask=Pourquoi ? | « gagner » est à l’infinitif : un seul verbe conjugué, espérons. | Il y a deux verbes. | Il y a un seul nom.
+Elle veut sortir car le soleil brille. → complexe | ask=Pourquoi ? | « veut » et « brille » sont conjugués : deux verbes conjugués. | Il y a un infinitif. | Il y a le mot « car ».
+On peut commencer. → simple | ask=Pourquoi ? | « commencer » est à l’infinitif : un seul verbe conjugué, peut. | La phrase est courte. | Il n’y a pas de nom.
+== Les propositions | ch | ask=Combien de propositions dans cette phrase ? | hint=Autant de verbes conjugués, autant de propositions.
+-- aide
+Le coq chante. | hint=Un verbe conjugué : une proposition. | 1 | 2 | 3
+Le coq chante et la ferme se réveille. | hint=chante, réveille : deux propositions. | 2 | 1 | 3
+Je me lève, je m’habille et je descends. | hint=lève, habille, descends : trois propositions. | 3 | 2 | 1
+Les enfants veulent jouer dehors. | hint=« jouer » est à l’infinitif : une proposition. | 1 | 2 | 3
+Quand tu arriveras, nous mangerons. | hint=arriveras, mangerons : deux propositions. | 2 | 1 | 3
+Le garçon que tu vois est mon voisin. | hint=vois, est : deux propositions. | 2 | 1 | 3
+-- seul
+Le chat guette la souris. | 1 | 2 | 3
+Le chat guette et la souris s’enfuit. | 2 | 1 | 3
+Il ouvre la porte, entre et s’assoit. | 3 | 2 | 1
+Ma tante aime cuisiner. | 1 | 2 | 3
+Je crois qu’il dort. | 2 | 1 | 3
+Le maître parle, les élèves écoutent, personne ne bouge. | 3 | 2 | 1
+Nous partons demain matin. | 1 | 2 | 3
+Si tu veux, je t’aide. | 2 | 1 | 3
+Les nuages arrivent et il commence à pleuvoir. | 2 | 1 | 3
+Le skieur descend la piste à toute vitesse. | 1 | 2 | 3
+Elle prend son sac, ferme la porte et part. | 3 | 2 | 1
+Mon ami qui habite à Lyon viendra samedi. | 2 | 1 | 3
+Je n’ose pas plonger. | 1 | 2 | 3
+Le vent se lève, les arbres plient. | 2 | 1 | 3
+Le cuisinier goûte la sauce, ajoute du sel et remue. | 3 | 2 | 1
+Les abeilles fabriquent du miel. | 1 | 2 | 3
+Il sourit parce qu’il a gagné. | 2 | 1 | 3
+Nous aimons nous promener en forêt. | 1 | 2 | 3
+Tu cherches, tu trouves, tu gagnes. | 3 | 2 | 1
+Pendant que je lave, tu essuies. | 2 | 1 | 3
+-- corrige
+Le lion rugit et les gazelles s’enfuient. → 2 propositions | ask=Pourquoi ? | Il y a deux verbes conjugués : rugit, s’enfuient. | Il y a deux noms. | Il y a le mot « et ».
+Mon frère veut devenir pilote. → 1 proposition | ask=Pourquoi ? | « devenir » est à l’infinitif : un seul verbe conjugué, veut. | Il y a un seul nom. | La phrase est courte.
+Je chante, tu danses, il applaudit. → 3 propositions | ask=Pourquoi ? | Il y a trois verbes conjugués : chante, danses, applaudit. | Il y a trois pronoms. | Il y a deux virgules.
+Elle pense que tu mens. → 2 propositions | ask=Pourquoi ? | Il y a deux verbes conjugués : pense, mens. | Il y a deux pronoms. | Il y a le mot « que ».
+Le poisson nage dans l’aquarium. → 1 proposition | ask=Pourquoi ? | Il y a un seul verbe conjugué : nage. | Il y a deux noms. | Il n’y a pas de virgule.
+Quand le réveil sonne, je me lève. → 2 propositions | ask=Pourquoi ? | Il y a deux verbes conjugués : sonne, lève. | Il y a une virgule. | Il y a le mot « quand ».

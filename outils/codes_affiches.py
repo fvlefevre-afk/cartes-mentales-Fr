@@ -14,6 +14,9 @@ CODES = {
  'V7-CE1': 'V1', 'V8-CE1': 'V2', 'V10-CE1': 'V3', 'V9-CE1': 'V4', 'V11-CE1': 'V5', 'V13-CE1': 'V6', 'V14-CE1': 'V7', 'V12-CE1': 'V8', 'V18-CE1': 'V9',
  'O6-CE1': 'O1', 'O8-CE1': 'O1', 'O9-CE1': 'O1', 'O7-CE1': 'O2', 'O10-CE1': 'O3', 'O304-CE1': 'O4', 'O205-CE1': 'O5', 'O11-CE1': 'O6',
  'C2-CE1': 'C1', 'C3-CE1': 'C2', 'C4-CE1': 'C3', 'C5-CE1': 'C4',
+ # CE2 au CM2 : seulement les cartes écrites pour Boussole (outils/lecons/cases_ce2_cm2.py, 17/12/2026) ; les autres gardent l'ancien code jusqu'à la rentrée 2027
+ 'G306-CE2': 'G6',
+ 'G406': 'G6', 'G506-CM2': 'G6', 'G207-CM2': 'G7',
 }
 def chip(lid, texte):
     """Étiquette en haut de la carte : « Grammaire — G4 — CP » (appelé aussi par mapgen.build)."""

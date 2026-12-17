@@ -1,0 +1,144 @@
+== Sujet ou complément ? | ch | hint=Je trouve le verbe : qui fait l’action ? C’est le pronom sujet. L’autre pronom est complément.
+-- aide
+Nous vous attendons. | ask=Dans cette phrase, « vous » est… | hint=Qui attend ? Nous. « vous » est attendu. | pronom complément | pronom sujet
+Elle nous a vus. | ask=Dans cette phrase, « elle » est… | hint=Qui a vu ? Elle. | pronom sujet | pronom complément
+Ils te répondront demain. | ask=Dans cette phrase, « te » est… | hint=Qui répondra ? Ils. On répond à toi : « te » est complément. | pronom complément | pronom sujet
+Je les entends chanter. | ask=Dans cette phrase, « les » est… | hint=Qui entend ? Je. | pronom complément | pronom sujet
+Vous me direz la vérité. | ask=Dans cette phrase, « vous » est… | hint=Qui dira ? Vous. | pronom sujet | pronom complément
+On leur a offert des fleurs. | ask=Dans cette phrase, « leur » est… | hint=Qui a offert ? On. On offre à eux : « leur » est complément. | pronom complément | pronom sujet
+-- seul
+Tu nous accompagneras. | ask=Dans cette phrase, « nous » est… | pronom complément | pronom sujet
+Nous lui parlons souvent. | ask=Dans cette phrase, « nous » est… | pronom sujet | pronom complément
+Elles vous ont reconnus. | ask=Dans cette phrase, « vous » est… | pronom complément | pronom sujet
+Il me prête son vélo. | ask=Dans cette phrase, « me » est… | pronom complément | pronom sujet
+Je te téléphonerai ce soir. | ask=Dans cette phrase, « je » est… | pronom sujet | pronom complément
+Vous les avez rangés. | ask=Dans cette phrase, « les » est… | pronom complément | pronom sujet
+Ils nous écrivent chaque semaine. | ask=Dans cette phrase, « ils » est… | pronom sujet | pronom complément
+Elle leur explique la règle. | ask=Dans cette phrase, « leur » est… | pronom complément | pronom sujet
+Nous la retrouverons au parc. | ask=Dans cette phrase, « la » est… | pronom complément | pronom sujet
+Tu lui as menti. | ask=Dans cette phrase, « tu » est… | pronom sujet | pronom complément
+On vous appellera. | ask=Dans cette phrase, « vous » est… | pronom complément | pronom sujet
+Je vous l’ai dit. | ask=Dans cette phrase, « je » est… | pronom sujet | pronom complément
+Ils la soignent depuis hier. | ask=Dans cette phrase, « la » est… | pronom complément | pronom sujet
+Elle me l’a promis. | ask=Dans cette phrase, « me » est… | pronom complément | pronom sujet
+Vous nous manquez. | ask=Dans cette phrase, « vous » est… | pronom sujet | pronom complément
+Nous te croyons. | ask=Dans cette phrase, « te » est… | pronom complément | pronom sujet
+Il les a prévenus. | ask=Dans cette phrase, « il » est… | pronom sujet | pronom complément
+Tu me l’apporteras. | ask=Dans cette phrase, « me » est… | pronom complément | pronom sujet
+Elles nous ressemblent. | ask=Dans cette phrase, « nous » est… | pronom complément | pronom sujet
+Je leur souhaite bonne chance. | ask=Dans cette phrase, « leur » est… | pronom complément | pronom sujet
+-- corrige
+Nous vous suivons. → « vous » est complément. | ask=Pourquoi ? | hint=Qui suit ? | Le sujet est « nous » : « vous » est suivi. | « vous » est au pluriel. | « vous » est après « nous ».
+Elle lui obéit. → « lui » est complément. | ask=Pourquoi ? | hint=Qui obéit ? | Le sujet est « elle » : on obéit à lui. | « lui » est au masculin. | « lui » est avant le verbe.
+Ils te cherchent. → « ils » est sujet. | ask=Pourquoi ? | hint=Qui cherche ? | C’est « ils » qui cherche. | « ils » est au début. | « ils » est au pluriel.
+Je les invite. → « les » est complément. | ask=Pourquoi ? | hint=Qui invite ? | Le sujet est « je » : « les » sont invités. | « les » est au pluriel. | « les » est un déterminant.
+Tu nous écoutes. → « nous » est complément. | ask=Pourquoi ? | hint=Qui écoute ? | Le sujet est « tu » : « nous » sommes écoutés. | « nous » est au pluriel. | « nous » est avant le verbe.
+Vous leur parlez. → « vous » est sujet. | ask=Pourquoi ? | hint=Qui parle ? | C’est « vous » qui parle. | « vous » est au début. | « vous » est au pluriel.
+== COD ou COI ? | ch | hint=Je remplace le pronom par le groupe : s’il faut « à » devant, c’est un COI ; sinon, c’est un COD.
+-- aide
+Je la regarde. (la = ma sœur) | ask=« la » est… | hint=Je regarde ma sœur : pas de « à ». | COD | COI
+Je lui parle. (lui = ma sœur) | ask=« lui » est… | hint=Je parle à ma sœur : il y a « à ». | COI | COD
+Nous leur écrivons. (leur = nos cousins) | ask=« leur » est… | hint=Nous écrivons à nos cousins. | COI | COD
+Tu les invites. (les = tes amis) | ask=« les » est… | hint=Tu invites tes amis : pas de « à ». | COD | COI
+Elle le salue. (le = le voisin) | ask=« le » est… | hint=Elle salue le voisin. | COD | COI
+Il lui sourit. (lui = la boulangère) | ask=« lui » est… | hint=Il sourit à la boulangère. | COI | COD
+-- seul
+Je les aide. (les = mes parents) | ask=« les » est… | COD | COI
+Je leur obéis. (leur = mes parents) | ask=« leur » est… | COI | COD
+Tu le félicites. (le = le gagnant) | ask=« le » est… | COD | COI
+Tu lui réponds. (lui = le gagnant) | ask=« lui » est… | COI | COD
+Nous la consolons. (la = la petite) | ask=« la » est… | COD | COI
+Nous lui racontons une histoire. (lui = la petite) | ask=« lui » est… | COI | COD
+Ils les nourrissent. (les = les lapins) | ask=« les » est… | COD | COI
+Ils leur donnent des carottes. (leur = les lapins) | ask=« leur » est… | COI | COD
+Elle le prévient. (le = le directeur) | ask=« le » est… | COD | COI
+Elle lui téléphone. (lui = le directeur) | ask=« lui » est… | COI | COD
+Vous la remerciez. (la = l’infirmière) | ask=« la » est… | COD | COI
+Vous lui offrez un bouquet. (lui = l’infirmière) | ask=« lui » est… | COI | COD
+On les écoute. (les = les musiciens) | ask=« les » est… | COD | COI
+On leur demande un autographe. (leur = les musiciens) | ask=« leur » est… | COI | COD
+Je le photographie. (le = mon chat) | ask=« le » est… | COD | COI
+Je lui donne à manger. (lui = mon chat) | ask=« lui » est… | COI | COD
+Il nous appelle. (nous = ses amis) | ask=« nous » est… | COD | COI
+Il nous écrit. (nous = ses amis) | ask=« nous » est… | COI | COD
+Elle te connaît. (te = toi) | ask=« te » est… | COD | COI
+Elle te ressemble. (te = toi) | ask=« te » est… | COI | COD
+-- corrige
+Je lui prête mon livre. (lui = Hugo) | ask=Pourquoi « lui » est-il COI ? | Je prête mon livre à Hugo : il y a « à ». | « lui » est au masculin. | « lui » est avant le verbe.
+Tu les rencontres. (les = tes voisins) | ask=Pourquoi « les » est-il COD ? | Tu rencontres tes voisins : il n’y a pas « à ». | « les » est au pluriel. | « les » est avant le verbe.
+Nous leur parlons. (leur = les élèves) | ask=Pourquoi « leur » est-il COI ? | Nous parlons aux élèves : il y a « à ». | « leur » est au pluriel. | « leur » est un déterminant.
+Elle la coiffe. (la = sa fille) | ask=Pourquoi « la » est-il COD ? | Elle coiffe sa fille : il n’y a pas « à ». | « la » est au féminin. | « la » est avant le verbe.
+Il lui ment. (lui = sa mère) | ask=Pourquoi « lui » est-il COI ? | Il ment à sa mère : il y a « à ». | « lui » est au masculin. | « lui » est au singulier.
+On le soigne. (le = le blessé) | ask=Pourquoi « le » est-il COD ? | On soigne le blessé : il n’y a pas « à ». | « le » est au masculin. | « le » est un article.
+== Le pronom change de forme | ch | ask=Quel pronom remplace le groupe ? | fill=pr | hint=Même personne, même nombre : la forme change avec la fonction (sujet, COD, COI).
+-- aide
+Je parle à ma voisine. Je ___ parle. | hint=parler à quelqu’un : COI, singulier : lui. | lui | la | elle
+Je vois ma voisine. Je ___ vois. | hint=voir quelqu’un : COD, féminin singulier : la. | la | lui | elle
+Nous écrivons à nos grands-parents. Nous ___ écrivons. | hint=écrire à : COI, pluriel : leur. | leur | les | eux
+Nous attendons nos grands-parents. Nous ___ attendons. | hint=attendre quelqu’un : COD, pluriel : les. | les | leur | eux
+Tu obéis à ton père. Tu ___ obéis. | hint=obéir à : COI, singulier : lui. | lui | le | il
+Tu aides ton père. Tu ___ aides. | hint=aider quelqu’un : COD, masculin singulier, devant une voyelle : l’. | l’ | lui | il
+-- seul
+Il téléphone à ses amies. Il ___ téléphone. | leur | les | elles
+Il appelle ses amies. Il ___ appelle. | les | leur | elles
+Elle sourit au bébé. Elle ___ sourit. | lui | le | il
+Elle berce le bébé. Elle ___ berce. | le | lui | il
+Vous répondez aux journalistes. Vous ___ répondez. | leur | les | eux
+Vous saluez les journalistes. Vous ___ saluez. | les | leur | eux
+Je donne une carotte au cheval. Je ___ donne une carotte. | lui | le | il
+Je brosse le cheval. Je ___ brosse. | le | lui | il
+Nous offrons un cadeau à la maîtresse. Nous ___ offrons un cadeau. | lui | la | elle
+Nous remercions la maîtresse. Nous ___ remercions. | la | lui | elle
+Ils expliquent le jeu aux petits. Ils ___ expliquent le jeu. | leur | les | eux
+Ils surveillent les petits. Ils ___ surveillent. | les | leur | eux
+Tu prêtes ta gomme à Léa. Tu ___ prêtes ta gomme. | lui | la | elle
+Tu crois Léa. Tu ___ crois. | la | lui | elle
+On envoie une lettre au maire. On ___ envoie une lettre. | lui | le | il
+On rencontre le maire. On ___ rencontre. | le | lui | il
+Elles plaisent à leurs voisins. Elles ___ plaisent. | leur | les | eux
+Elles invitent leurs voisins. Elles ___ invitent. | les | leur | eux
+Je raconte la fin à ma sœur. Je ___ raconte la fin. | lui | la | elle
+Je réveille ma sœur. Je ___ réveille. | la | lui | elle
+-- corrige
+Je parle à mes frères. → Je leur parle. | ask=Pourquoi « leur » ? | fill= | hint=parler à… | COI au pluriel | COD au pluriel | sujet au pluriel
+Je vois mes frères. → Je les vois. | ask=Pourquoi « les » ? | fill= | hint=voir quelqu’un, sans « à ». | COD au pluriel | COI au pluriel | sujet au pluriel
+Tu écris à ta tante. → Tu lui écris. | ask=Pourquoi « lui » ? | fill= | hint=écrire à… | COI au singulier | COD au singulier | sujet au singulier
+Tu embrasses ta tante. → Tu l’embrasses. | ask=Pourquoi « l’ » ? | fill= | hint=embrasser quelqu’un, sans « à ». | COD au singulier, devant une voyelle | COI au singulier | sujet au singulier
+Mes frères chantent. → Ils chantent. | ask=Pourquoi « ils » ? | fill= | hint=Qui chante ? | sujet, masculin pluriel | COD au pluriel | COI au pluriel
+Nous obéissons au gardien. → Nous lui obéissons. | ask=Pourquoi « lui » ? | fill= | hint=obéir à… | COI au singulier | COD au singulier | sujet au singulier
+== Je remplace par le bon pronom | ch | ask=Quelle phrase remplace les groupes en gras par des pronoms ? | hint=Je remplace le sujet, puis le complément (COD ou COI), que je place devant le verbe.
+-- aide
+*Le maître* rend *les cahiers*. | hint=Le maître → il ; les cahiers (COD) → les. | Il les rend. | Il leur rend. | Ils les rend.
+*Ma mère* téléphone *à ma tante*. | hint=Ma mère → elle ; à ma tante (COI) → lui. | Elle lui téléphone. | Elle la téléphone. | Il lui téléphone.
+*Les enfants* écoutent *la conteuse*. | hint=Les enfants → ils ; la conteuse (COD) → la. | Ils l’écoutent. | Ils lui écoutent. | Elles l’écoutent.
+*Mes cousines* écrivent *à leurs amis*. | hint=Mes cousines → elles ; à leurs amis (COI) → leur. | Elles leur écrivent. | Elles les écrivent. | Ils leur écrivent.
+*Le chien* obéit *à son maître*. | hint=Le chien → il ; à son maître (COI) → lui. | Il lui obéit. | Il l’obéit. | Elle lui obéit.
+*La pharmacienne* conseille *les clients*. | hint=La pharmacienne → elle ; les clients (COD) → les. | Elle les conseille. | Elle leur conseille. | Il les conseille.
+-- seul
+*Le guide* montre *le chemin*. | Il le montre. | Il lui montre. | Elle le montre.
+*Les joueurs* serrent la main *à l’arbitre*. | Ils lui serrent la main. | Ils le serrent la main. | Elles lui serrent la main.
+*Ma grand-mère* tricote *une écharpe*. | Elle la tricote. | Elle lui tricote. | Il la tricote.
+*Les élèves* répondent *à la maîtresse*. | Ils lui répondent. | Ils la répondent. | Elles lui répondent.
+*Le facteur* apporte *les colis*. | Il les apporte. | Il leur apporte. | Elle les apporte.
+*Mes parents* parlent *aux voisins*. | Ils leur parlent. | Ils les parlent. | Elles leur parlent.
+*La fermière* nourrit *les poules*. | Elle les nourrit. | Elle leur nourrit. | Il les nourrit.
+*Mon frère* ressemble *à mon père*. | Il lui ressemble. | Il le ressemble. | Elle lui ressemble.
+*Les supporters* encouragent *l’équipe*. | Ils l’encouragent. | Ils lui encouragent. | Elles l’encouragent.
+*Ma sœur* sourit *au photographe*. | Elle lui sourit. | Elle le sourit. | Il lui sourit.
+*Le vétérinaire* examine *le chiot*. | Il l’examine. | Il lui examine. | Elle l’examine.
+*Les spectateurs* applaudissent *les acrobates*. | Ils les applaudissent. | Ils leur applaudissent. | Elles les applaudissent.
+*La directrice* écrit *aux familles*. | Elle leur écrit. | Elle les écrit. | Il leur écrit.
+*Mon voisin* lave *sa voiture*. | Il la lave. | Il lui lave. | Elle la lave.
+*Les touristes* demandent leur chemin *au policier*. | Ils lui demandent leur chemin. | Ils le demandent leur chemin. | Elles lui demandent leur chemin.
+*Ma tante* garde *mes petits frères*. | Elle les garde. | Elle leur garde. | Il les garde.
+*Le capitaine* donne un ordre *aux marins*. | Il leur donne un ordre. | Il les donne un ordre. | Elle leur donne un ordre.
+*Les filles* cueillent *des framboises*. | Elles les cueillent. | Elles leur cueillent. | Ils les cueillent.
+*Le roi* pardonne *au voleur*. | Il lui pardonne. | Il le pardonne. | Elle lui pardonne.
+*Mes amies* attendent *le bus*. | Elles l’attendent. | Elles lui attendent. | Ils l’attendent.
+-- corrige
+Le maître parle aux parents. → Il leur parle. | ask=Pourquoi « leur » ? | fill= | hint=Il parle à qui ? | « aux parents » est un COI au pluriel. | « aux parents » est un COD. | « les parents » est le sujet.
+Ma sœur range ses livres. → Elle les range. | ask=Pourquoi « les » ? | fill= | hint=Elle range quoi ? | « ses livres » est un COD au pluriel. | « ses livres » est un COI. | « ses livres » est le sujet.
+Les enfants obéissent à la monitrice. → Ils lui obéissent. | ask=Pourquoi « lui » ? | fill= | hint=Ils obéissent à qui ? | « à la monitrice » est un COI au singulier. | « la monitrice » est un COD. | « la monitrice » est le sujet.
+Mon père répare la porte. → Il la répare. | ask=Pourquoi « la » ? | fill= | hint=Il répare quoi ? | « la porte » est un COD féminin singulier. | « la porte » est un COI. | « la porte » est le sujet.
+Les filles écrivent à leur oncle. → Elles lui écrivent. | ask=Pourquoi « elles » ? | fill= | hint=Qui écrit ? | « les filles » est le sujet, féminin pluriel. | « les filles » est un COD. | « leur oncle » est le sujet.
+Le chat attrape la balle. → Il l’attrape. | ask=Pourquoi « l’ » ? | fill= | hint=Le verbe commence par une voyelle. | COD singulier devant une voyelle | COI singulier | sujet singulier

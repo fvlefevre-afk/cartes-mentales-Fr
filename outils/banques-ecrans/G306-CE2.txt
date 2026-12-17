@@ -1,0 +1,144 @@
+== Je trouve le pronom sujet | x | ask=Clique sur le pronom sujet. | hint=Qui fait l’action ? Le pronom sujet remplace un groupe nominal sujet.
+-- aide
+Le lion rugit. Ensuite, <il> s’endort. | hint=Qui s’endort ? Il : il remplace « le lion ».
+Les filles plongent. Puis <elles> nagent vite. | hint=Qui nage ? Elles : elles remplacent « les filles ».
+Ma tante jardine. <Elle> plante des tulipes. | hint=Qui plante ? Elle : elle remplace « ma tante ».
+Les pompiers arrivent. <Ils> déroulent le tuyau. | hint=Qui déroule ? Ils : ils remplacent « les pompiers ».
+Le bébé pleure. Soudain, <il> sourit. | hint=Le pronom n’est pas toujours au début. Qui sourit ? Il.
+La voiture freine. <Elle> s’arrête au feu. | hint=Qui s’arrête ? Elle : elle remplace « la voiture ».
+-- seul
+Le cheval galope. <Il> saute la barrière.
+Les oiseaux chantent. <Ils> construisent un nid.
+Ma sœur dessine. <Elle> colorie un château.
+Les feuilles jaunissent. <Elles> tombent en automne.
+Le maçon travaille. <Il> monte un mur.
+La maîtresse entre. <Elle> salue la classe.
+Les vaches broutent. Le soir, <elles> rentrent à l’étable.
+Le train ralentit. <Il> traverse le pont.
+Les élèves écoutent. <Ils> lèvent le doigt.
+Mon grand-père bricole. <Il> répare une chaise.
+La neige tombe. <Elle> recouvre les toits.
+Les étoiles brillent. <Elles> éclairent la nuit.
+Le chat guette. Tout à coup, <il> bondit.
+Ma voisine sort. <Elle> promène son chien.
+Les clowns entrent. <Ils> font rire le public.
+Le vent souffle. <Il> secoue les arbres.
+Les abeilles butinent. <Elles> fabriquent du miel.
+Le pilote s’installe. <Il> allume le moteur.
+La pluie cesse. <Elle> laisse des flaques.
+Les joueurs s’échauffent. Ensuite, <ils> courent.
+-- corrige
+ch: Le loup hurle. Il cherche sa meute. | ask=Quel mot est le pronom sujet de la deuxième phrase ? | Il | cherche | meute
+ch: Les tortues avancent. Elles traversent le chemin. | ask=Quel mot est le pronom sujet de la deuxième phrase ? | Elles | traversent | chemin
+ch: La fusée décolle. Elle monte vers le ciel. | ask=Quel mot est le pronom sujet de la deuxième phrase ? | Elle | monte | ciel
+ch: Les enfants goûtent. Ils mangent des crêpes. | ask=Quel mot est le pronom sujet de la deuxième phrase ? | Ils | mangent | crêpes
+ch: Mon oncle cuisine. Il épluche les carottes. | ask=Quel mot est le pronom sujet de la deuxième phrase ? | Il | épluche | carottes
+ch: Les cloches sonnent. Elles annoncent midi. | ask=Quel mot est le pronom sujet de la deuxième phrase ? | Elles | annoncent | midi
+== Je remplace le groupe sujet | ch | ask=Quel pronom remplace le groupe sujet ? | fill=s
+-- aide
+Le boulanger se lève tôt. ___ prépare le pain. | hint=Le boulanger : masculin, un seul : il. | Il | Elle | Ils
+Les poussins piaillent. ___ ont faim. | hint=Les poussins : masculin, plusieurs : ils. | Ils | Elles | Il
+La rivière coule. ___ descend vers la mer. | hint=La rivière : féminin, une seule : elle. | Elle | Il | Elles
+Les fourmis travaillent. ___ portent des graines. | hint=Les fourmis : féminin, plusieurs : elles. | Elles | Ils | Elle
+Le facteur sonne. ___ apporte un colis. | hint=Le facteur : masculin, un seul : il. | Il | Ils | Elle
+Mes copines rient. ___ racontent une blague. | hint=Mes copines : féminin, plusieurs : elles. | Elles | Elle | Ils
+-- seul
+Le tigre se cache. ___ attend sa proie. | Il | Elle | Ils
+La lune se lève. ___ éclaire le jardin. | Elle | Il | Elles
+Les marins chantent. ___ hissent la voile. | Ils | Elles | Il
+Les pommes mûrissent. ___ deviennent rouges. | Elles | Ils | Elle
+Mon frère court. ___ gagne la course. | Il | Elle | Ils
+Ma mère téléphone. ___ parle à la dentiste. | Elle | Il | Elles
+Les chiens aboient. ___ défendent la maison. | Ils | Elles | Il
+Les roses fleurissent. ___ sentent bon. | Elles | Ils | Elle
+Le camion recule. ___ livre des meubles. | Il | Ils | Elle
+La chouette ouvre les yeux. ___ chasse la nuit. | Elle | Il | Elles
+Les garçons et les filles dansent. ___ tournent en rond. | Ils | Elles | Il
+Le jardinier arrose. ___ remplit son arrosoir. | Il | Elle | Ils
+Les vagues grossissent. ___ frappent les rochers. | Elles | Ils | Elle
+Le médecin arrive. ___ examine le malade. | Il | Elle | Ils
+La cuisinière goûte la soupe. ___ ajoute du sel. | Elle | Il | Elles
+Les lapins sortent du terrier. ___ grignotent l’herbe. | Ils | Elles | Il
+Ma cousine et ma tante marchent. ___ cueillent des mûres. | Elles | Ils | Elle
+Le bateau quitte le port. ___ part pour l’île. | Il | Elle | Ils
+Les élèves entrent. ___ accrochent leur manteau. | Ils | Elles | Il
+La sorcière ricane. ___ prépare une potion. | Elle | Il | Elles
+-- corrige
+Les canards barbotent. → Ils barbotent. | ask=Pourquoi « ils » ? | fill= | hint=On dit un canard. | masculin, plusieurs | féminin, plusieurs | masculin, un seul
+La girafe mange. → Elle mange. | ask=Pourquoi « elle » ? | fill= | hint=On dit une girafe. | féminin, une seule | masculin, un seul | féminin, plusieurs
+Le maître écrit. → Il écrit. | ask=Pourquoi « il » ? | fill= | hint=On dit un maître. | masculin, un seul | féminin, une seule | masculin, plusieurs
+Les poules picorent. → Elles picorent. | ask=Pourquoi « elles » ? | fill= | hint=On dit une poule. | féminin, plusieurs | masculin, plusieurs | féminin, une seule
+Mon père et ma sœur lisent. → Ils lisent. | ask=Pourquoi « ils » ? | fill= | hint=Il y a un masculin dans le groupe. | masculin, plusieurs | féminin, plusieurs | masculin, un seul
+Les bougies fondent. → Elles fondent. | ask=Pourquoi « elles » ? | fill= | hint=On dit une bougie. | féminin, plusieurs | masculin, plusieurs | féminin, une seule
+== Je retrouve qui c’est | ch | hint=Je relis la phrase d’avant : un seul ou plusieurs ? Masculin ou féminin ?
+-- aide
+Le hérisson se roule en boule. Il a peur. | ask=Qui a peur ? | hint=Il : masculin, un seul, dans la phrase d’avant. | le hérisson | la boule | les feuilles
+Les acrobates saluent. Ils ont fini. | ask=Qui a fini ? | hint=Ils : plusieurs, masculin. | les acrobates | le public | la piste
+La biche boit au ruisseau. Elle lève la tête. | ask=Qui lève la tête ? | hint=Elle : féminin, une seule. | la biche | le ruisseau | les arbres
+Les fraises sont mûres. Elles sont sucrées. | ask=Qu’est-ce qui est sucré ? | hint=Elles : féminin, plusieurs. | les fraises | le panier | la tarte
+Mon cousin attrape le ballon. Il tire au but. | ask=Qui tire au but ? | hint=Il : masculin, un seul ; c’est celui qui agit. | mon cousin | le ballon | les buts
+La directrice ouvre le portail. Elle sourit aux parents. | ask=Qui sourit ? | hint=Elle : féminin, une seule. | la directrice | le portail | les parents
+-- seul
+Le singe grimpe à l’arbre. Il mange une banane. | ask=Qui mange une banane ? | le singe | l’arbre | la banane
+Les nuages grossissent. Ils cachent le soleil. | ask=Qu’est-ce qui cache le soleil ? | les nuages | le vent | la pluie
+La princesse court dans le parc. Elle perd sa chaussure. | ask=Qui perd sa chaussure ? | la princesse | le parc | les gardes
+Les écureuils ramassent des noisettes. Ils les cachent. | ask=Qui cache les noisettes ? | les écureuils | les arbres | la forêt
+La tempête approche. Elle arrache des branches. | ask=Qu’est-ce qui arrache des branches ? | la tempête | le jardin | les arbres
+Le chevalier monte sur son cheval. Il part au combat. | ask=Qui part au combat ? | le chevalier | le cheval | les soldats
+Les jumelles se ressemblent. Elles portent la même robe. | ask=Qui porte la même robe ? | les jumelles | la robe | les parents
+Le gâteau sort du four. Il sent bon. | ask=Qu’est-ce qui sent bon ? | le gâteau | le four | la cuisine
+Les musiciens accordent leurs violons. Ils vont jouer. | ask=Qui va jouer ? | les musiciens | les violons | la salle
+La grenouille saute dans la mare. Elle attrape une mouche. | ask=Qui attrape une mouche ? | la grenouille | la mare | les têtards
+Les camions entrent au chantier. Ils déchargent du sable. | ask=Qui décharge du sable ? | les camions | le chantier | la grue
+La maman et le papa attendent. Ils regardent l’horloge. | ask=Qui regarde l’horloge ? | la maman et le papa | l’horloge | les enfants
+Le robot s’allume. Il range la chambre. | ask=Qui range la chambre ? | le robot | la chambre | les jouets
+Les bananes sont tachées. Elles sont trop mûres. | ask=Qu’est-ce qui est trop mûr ? | les bananes | le fruit | la corbeille
+La skieuse descend la piste. Elle va très vite. | ask=Qui va très vite ? | la skieuse | la piste | les sapins
+Le pirate ouvre le coffre. Il trouve de l’or. | ask=Qui trouve de l’or ? | le pirate | le coffre | les marins
+Les hirondelles reviennent. Elles annoncent le printemps. | ask=Qui annonce le printemps ? | les hirondelles | le printemps | les fleurs
+Le volcan gronde. Il crache de la lave. | ask=Qu’est-ce qui crache de la lave ? | le volcan | la montagne | les villageois
+Les danseuses répètent. Elles tournent sur la scène. | ask=Qui tourne sur la scène ? | les danseuses | la scène | le professeur
+Le petit garçon tombe. Il se relève aussitôt. | ask=Qui se relève ? | le petit garçon | le trottoir | les passants
+-- corrige
+Le koala dort dans l’arbre. Il ronfle. | ask=« Il » remplace… | le koala | l’arbre
+La vendeuse range les pulls. Elle les plie. | ask=« Elle » remplace… | la vendeuse | les pulls
+Les castors coupent du bois. Ils bâtissent un barrage. | ask=« Ils » remplace… | les castors | le bois
+Les bougies éclairent la table. Elles brillent. | ask=« Elles » remplace… | les bougies | la table
+Le facteur ferme la boîte. Il repart. | ask=« Il » remplace… | le facteur | la boîte
+La baleine nage près du bateau. Elle souffle de l’eau. | ask=« Elle » remplace… | la baleine | le bateau
+== Je remplace le pronom par un groupe | ch | ask=Quel groupe nominal peut remplacer le pronom ? | hint=Le groupe doit avoir le même genre et le même nombre que le pronom.
+-- aide
+Elle broute dans le pré. | hint=Elle : féminin, une seule. | La chèvre | Les moutons | Le taureau
+Ils jouent aux billes. | hint=Ils : masculin, plusieurs. | Les garçons | La fillette | Le joueur
+Il éteint la lumière. | hint=Il : masculin, un seul. | Le gardien | Les gardiens | La gardienne
+Elles décorent le sapin. | hint=Elles : féminin, plusieurs. | Mes tantes | Mon oncle | Ma tante
+Il miaule devant la porte. | hint=Il : masculin, un seul. | Le chaton | Les chatons | La chatte
+Ils traversent la rue. | hint=Ils : masculin, plusieurs. | Les piétons | Le piéton | La piétonne
+-- seul
+Elle vole de fleur en fleur. | Une abeille | Un bourdon | Des papillons
+Il nage dans l’aquarium. | Le poisson | La carpe | Les poissons
+Elles pondent des œufs. | Les poules | La poule | Les coqs
+Ils construisent une cabane. | Les scouts | La scoute | Le scout
+Il coupe les cheveux. | Le coiffeur | La coiffeuse | Les coiffeurs
+Elle conduit le bus. | La conductrice | Le conducteur | Les conductrices
+Ils tombent du ciel. | Les flocons | La neige | Le flocon
+Elles roulent sur la route. | Les motos | Le scooter | La moto
+Il garde les moutons. | Le berger | La bergère | Les bergers
+Elle soigne les animaux. | La vétérinaire | Les vétérinaires | Le chien
+Ils sifflent dans les arbres. | Les merles | Le merle | La mésange
+Elles fondent au soleil. | Les glaces | La glace | Le glaçon
+Il ouvre son parapluie. | Le passant | La passante | Les passants
+Elle sonne à huit heures. | La cloche | Le réveil | Les cloches
+Ils dorment dans l’écurie. | Les chevaux | Le cheval | La jument
+Elles poussent dans le potager. | Les salades | Le radis | La salade
+Il réveille la ferme. | Le coq | La poule | Les coqs
+Elle traverse le désert. | La caravane | Le chameau | Les chameaux
+Ils marchent au pas. | Les soldats | La soldate | Le soldat
+Elles écrivent au tableau. | Les élèves | L’élève | Le maître
+-- corrige
+Elle grimpe aux rideaux. | ask=Quel groupe peut remplacer « elle » ? | La souris | Le rat
+Ils mangent des glands. | ask=Quel groupe peut remplacer « ils » ? | Les sangliers | La laie
+Elles volent au-dessus de la mer. | ask=Quel groupe peut remplacer « elles » ? | Les mouettes | Le goéland
+Il répare la roue. | ask=Quel groupe peut remplacer « il » ? | Le mécanicien | Les mécaniciennes
+Elle cueille des cerises. | ask=Quel groupe peut remplacer « elle » ? | Ma grand-mère | Mes grands-parents
+Ils rangent la classe. | ask=Quel groupe peut remplacer « ils » ? | Les élèves | L’élève
