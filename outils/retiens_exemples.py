@@ -226,7 +226,7 @@ R = {
 "CE2|C2|2": (None, ["j’<b>irai</b>", "je <b>ferai</b>", "il <b>dira</b>"]),
 "CE2|C3|1": ("L’imparfait d’<b>être</b>, d’<b>avoir</b> et du <b>1er groupe</b>.", ["je chant<b>ais</b>", "nous chant<b>ions</b>", "il <b>était</b> content"]),
 "CE2|C3|2": (None, ["je <b>faisais</b>", "tu <b>disais</b>", "nous <b>allions</b>"]),
-"CE2|C4|1": ("Le passé composé avec <b>avoir</b> : avoir au présent + participe passé.", ["j’<b>ai chanté</b>", "tu <b>as joué</b>", "nous <b>avons fini</b>"]),
+"CE2|C4|1": ("Le passé composé avec <b>avoir</b> : avoir au présent + participe passé.", ["j’<b>ai chanté</b>", "tu <b>as joué</b>", "nous <b>avons dansé</b>"]),
 "CE2|C5|1": ("Le passé composé avec <b>être</b> pour les verbes de déplacement.", ["je <b>suis parti</b>", "il <b>est arrivé</b>", "elles <b>sont tombées</b>"]),
 "CE2|V1|1": (None, ["fruits : pomme, poire, cerise", "animaux : chien, chat, cheval", "outils : marteau, scie, pince"]),
 "CE2|V2|1": (None, ["<b>incassable</b> : je vois « casser »", "<b>affamé</b> : il a très faim", "<b>sentier</b> : un petit chemin"]),

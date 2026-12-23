@@ -66,7 +66,7 @@ lecon('G4', ['Les classes de mots : <b>nom</b> (commun ou propre), <b>détermina
    [C('Nous visitons <Lyon> en été.', 'Clique sur le nom propre.', 'Une majuscule : un lieu précis.'),
     Q('', ['un nom propre', 'un nom commun'], 'Une majuscule, une personne précise.', '« Léa » est…')]))
 
-lecon('G5', ['Le sujet commande le verbe : <i>il chante, ils chantent</i>.', 'Je remplace le sujet par un pronom pour trouver la terminaison.'], [3, 4, 5, 6, 7, 8])
+lecon('G5', ['Le sujet commande le verbe : <i>il chante, ils chantent</i>.', 'Je remplace le sujet par un pronom pour trouver la terminaison.'], [3, 4, 5, 6, 7, 8], sous='le verbe change avec le sujet', demasquer=['groupe2'])   # carte propre au CE2 (ce2_sans_groupe2.py) : « Les verbes en -er »
 
 lecon('G6', ['La phrase : le <b>groupe sujet</b> et le <b>groupe verbal</b> (le verbe et ce qui le complète).',
              'Je peux <b>déplacer</b>, <b>supprimer</b>, <b>ajouter</b> ou <b>remplacer</b> des mots.'], [1, 2, 3, 4, 'Des précisions en plus', 7, 9],
@@ -113,12 +113,12 @@ lecon('C1', ['Le présent d’<b>être</b>, d’<b>avoir</b> et des verbes du <b
    [('il chant§e§ → chanter', 'Je retrouve l’infinitif.'), ('nous jou§ons§ → jouer', ''), ('vous parl§ez§ → parler', '')],
    Q('', ['danser', 'dansent', 'dansez'], 'L’infinitif se termine par -er.', 'Quel est l’infinitif de « ils dansent » ?'),
    [Q('', ['marcher', 'marchons', 'marche'], 'L’infinitif se termine par -er.', 'Quel est l’infinitif de « nous marchons » ?'),
-    Q('', ['être', 'est', 'étais'], 'C’est le verbe être.', 'Quel est l’infinitif de « il est » ?')]), sous='être, avoir et le 1er groupe',
+    Q('', ['être', 'est', 'étais'], 'C’est le verbe être.', 'Quel est l’infinitif de « il est » ?')]), sous='être, avoir et le 1er groupe', demasquer=['g2'],   # carte propre au CE2 (ce2_sans_groupe2.py) : « Avec jouer » à la place du 2e groupe
  mots=[('chanter · finir · prendre', 'chanter · faire · prendre')])   # 2e groupe : CM1 (idée 329)
 
 lecon('C2', ['Le futur d’<b>être</b>, d’<b>avoir</b> et du <b>1er groupe</b> : je chanterai, nous chanterons.', 'Les verbes irréguliers au futur : ceinture C7.'], [3, 5, 6, 7, 8], sous='être, avoir et le 1er groupe')
 lecon('C3', ['L’imparfait d’<b>être</b>, d’<b>avoir</b> et du <b>1er groupe</b> : je chantais, nous chantions.', 'Les verbes irréguliers à l’imparfait : ceinture C7.'], [3, 5, 6], sous='être, avoir et le 1er groupe')
-lecon('C4', ['Le passé composé avec <b>avoir</b> : avoir au présent + participe passé (j’ai chanté).'], [4],
+lecon('C4', ['Le passé composé avec <b>avoir</b> : avoir au présent + participe passé (j’ai chanté).'], [4], sous='avoir au présent et participe passé',
       mots=[('1er groupe : -é. 2e groupe : -i.', '1er groupe : -é. Les verbes irréguliers : je les apprends.'), ('finir → [j’](ai) fin§i§', 'faire → [j’](ai) fai§t§'),
             ('2e groupe : il finit par -i.', 'faire : fait ; prendre : pris ; dire : dit.'), ('[Tu] (as) grand§i§ → grandir', '[Tu] (as) pr§is§ → prendre')])   # 2e groupe : CM1 (idée 329)
 lecon('C5', ['Le passé composé avec <b>être</b> pour les verbes de déplacement : je suis parti, il est arrivé.'], [2, 4])

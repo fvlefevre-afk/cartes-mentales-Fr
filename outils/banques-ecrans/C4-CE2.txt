@@ -33,7 +33,7 @@ Ce matin, mon frère ___ son petit déjeuner. | a préparé | as préparé | ont
 Lundi dernier, vous ___ le train. | avez manqué | avons manqué | ont manqué
 Samedi, tu ___ ton cousin. | as aidé | a aidé | avez aidé
 Hier soir, les voisins ___ très tard. | ont dansé | a dansé | avons dansé
-La semaine dernière, la directrice ___ les parents. | a réuni | as réuni | ont réuni
+La semaine dernière, la directrice ___ les parents. | a invité | as invité | ont invité
 == Quel temps ? | ch | ask=Quel est le temps de cette phrase ? | hint=Je regarde les mots qui disent quand et la forme du verbe.
 -- aide
 Hier, mon frère a rangé sa chambre. | hint=« a rangé » : avoir au présent + participe passé. | le passé composé | le présent | le futur

@@ -1,6 +1,6 @@
 == Je trouve l’infinitif | ch | ask=Quel est l’infinitif du verbe ? | hint=L’infinitif est le nom du verbe : je dis « il faut… ».
 -- aide
-Nous finissons. | hint=Il faut finir. | finir | finissons | finissez
+Nous dansons. | hint=Il faut danser. | danser | dansons | dansez
 Ils font du vélo. | hint=Il faut faire. | faire | font | fond
 Tu prendras le bus. | hint=Il faut prendre. | prendre | prendras | prends
 Je jouais dehors. | hint=Il faut jouer. | jouer | jouais | joue
@@ -12,24 +12,24 @@ Il dit bonjour. | dire | dit | dis
 Tu pourras venir. | pouvoir | pourras | peux
 Elles voient la mer. | voir | voient | voit
 Je voulais partir. | vouloir | voulais | veux
-Ils choisissent un livre. | choisir | choisissent | choisi
-Vous grandissez. | grandir | grandissez | grand
+Ils ouvrent un livre. | ouvrir | ouvrent | ouvert
+Vous sautez. | sauter | sautez | saut
 Nous chanterons. | chanter | chanterons | chante
 Il a pris son sac. | prendre | pris | prend
 Tu fais tes devoirs. | faire | fais | fait
 Elle allait à l’école. | aller | allait | allée
 Je viendrai demain. | venir | viendrai | vient
 Vous avez dit merci. | dire | dit | dites
-Ils remplissaient le seau. | remplir | remplissaient | rempli
+Ils portaient le seau. | porter | portaient | porte
 Nous verrons bien. | voir | verrons | vue
 Tu as voulu jouer. | vouloir | voulu | veux
-Je rougis. | rougir | rougis | rouge
+Je dessine. | dessiner | dessine | dessin
 Il cherchera ses clés. | chercher | cherchera | cherche
 Nous prenions le train. | prendre | prenions | prend
 Elles peuvent entrer. | pouvoir | peuvent | peut
 -- corrige
 Ils vont au parc. → aller | ask=Pourquoi ? | On dit « il faut aller ». | C’est la forme conjuguée. | « vont » est l’infinitif.
-Nous finirons. → finir | ask=Pourquoi ? | On dit « il faut finir ». | C’est la forme conjuguée. | « finirons » est l’infinitif.
+Nous jouerons. → jouer | ask=Pourquoi ? | On dit « il faut jouer ». | C’est la forme conjuguée. | « jouerons » est l’infinitif.
 Tu faisais un gâteau. → faire | ask=Pourquoi ? | On dit « il faut faire ». | C’est la forme conjuguée. | « faisais » est l’infinitif.
 Elle a vu un renard. → voir | ask=Pourquoi ? | On dit « il faut voir ». | C’est la forme conjuguée. | « vu » est l’infinitif.
 Je peux sortir. → pouvoir | ask=Quel est l’infinitif de « peux » ? Pourquoi ? | On dit « il faut pouvoir ». | C’est la forme conjuguée. | « peux » est l’infinitif.
@@ -106,39 +106,39 @@ Ils parlaient. → imparfait | ask=Pourquoi ? | La terminaison -aient est celle 
 Je danse. → présent | ask=Pourquoi ? | La terminaison -e avec je est celle du présent. | La terminaison -ais est celle du présent. | La terminaison -rai est celle du présent.
 Vous marcherez. → futur | ask=Pourquoi ? | La terminaison -rez est celle du futur. | La terminaison -iez est celle du futur. | La terminaison -ez est celle du futur.
 Elle regardait. → imparfait | ask=Pourquoi ? | La terminaison -ait est celle de l’imparfait. | La terminaison -ra est celle de l’imparfait. | La terminaison -e est celle de l’imparfait.
-== Le groupe du verbe | ch | ask=À quel groupe appartient ce verbe ? | hint=1er groupe : -er (sauf aller). 2e groupe : -ir avec « nous …issons ». 3e groupe : tous les autres.
+== Le groupe du verbe | ch | ask=À quel groupe appartient ce verbe ? | hint=1er groupe : infinitif en -er (sauf aller). 3e groupe : verbes irréguliers.
 -- aide
-chanter | hint=Infinitif en -er : 1er groupe. | 1er groupe | 2e groupe | 3e groupe
-finir | hint=-ir et nous finissons : 2e groupe. | 2e groupe | 1er groupe | 3e groupe
-prendre | hint=Ni -er ni « -issons » : 3e groupe. | 3e groupe | 1er groupe | 2e groupe
-aller | hint=aller finit par -er mais il est irrégulier : 3e groupe. | 3e groupe | 1er groupe | 2e groupe
-venir | hint=-ir mais nous venons, pas « venissons » : 3e groupe. | 3e groupe | 2e groupe | 1er groupe
-grandir | hint=-ir et nous grandissons : 2e groupe. | 2e groupe | 3e groupe | 1er groupe
+chanter | hint=Infinitif en -er : 1er groupe. | 1er groupe | 3e groupe
+prendre | hint=L’infinitif ne finit pas par -er : 3e groupe. | 3e groupe | 1er groupe
+aller | hint=aller finit par -er, mais il est irrégulier : je vais, nous allons. | 3e groupe | 1er groupe
+jouer | hint=Infinitif en -er : 1er groupe. | 1er groupe | 3e groupe
+venir | hint=L’infinitif ne finit pas par -er : 3e groupe. | 3e groupe | 1er groupe
+parler | hint=Infinitif en -er : 1er groupe. | 1er groupe | 3e groupe
 -- seul
-danser | 1er groupe | 2e groupe | 3e groupe
-choisir | 2e groupe | 1er groupe | 3e groupe
-faire | 3e groupe | 1er groupe | 2e groupe
-jouer | 1er groupe | 3e groupe | 2e groupe
-remplir | 2e groupe | 3e groupe | 1er groupe
-voir | 3e groupe | 2e groupe | 1er groupe
-marcher | 1er groupe | 2e groupe | 3e groupe
-rougir | 2e groupe | 1er groupe | 3e groupe
-dire | 3e groupe | 1er groupe | 2e groupe
-partir | 3e groupe | 2e groupe | 1er groupe
-regarder | 1er groupe | 3e groupe | 2e groupe
-obéir | 2e groupe | 3e groupe | 1er groupe
-pouvoir | 3e groupe | 1er groupe | 2e groupe
-manger | 1er groupe | 2e groupe | 3e groupe
-salir | 2e groupe | 1er groupe | 3e groupe
-vouloir | 3e groupe | 2e groupe | 1er groupe
-chercher | 1er groupe | 3e groupe | 2e groupe
-bâtir | 2e groupe | 3e groupe | 1er groupe
-courir | 3e groupe | 2e groupe | 1er groupe
-laver | 1er groupe | 2e groupe | 3e groupe
+danser | 1er groupe | 3e groupe
+nous faisons → faire | 3e groupe | 1er groupe
+marcher | 1er groupe | 3e groupe
+voir | 3e groupe | 1er groupe
+vous regardez → regarder | 1er groupe | 3e groupe
+dire | 3e groupe | 1er groupe
+partir | 3e groupe | 1er groupe
+manger | 1er groupe | 3e groupe
+ils peuvent → pouvoir | 3e groupe | 1er groupe
+laver | 1er groupe | 3e groupe
+vouloir | 3e groupe | 1er groupe
+chercher | 1er groupe | 3e groupe
+je vais → aller | 3e groupe | 1er groupe
+trouver | 1er groupe | 3e groupe
+lire | 3e groupe | 1er groupe
+tu écoutes → écouter | 1er groupe | 3e groupe
+courir | 3e groupe | 1er groupe
+ranger | 1er groupe | 3e groupe
+elles viennent → venir | 3e groupe | 1er groupe
+fermer | 1er groupe | 3e groupe
 -- corrige
-jouer → 1er groupe | ask=Pourquoi ? | Son infinitif finit par -er. | Son infinitif finit par -ir. | Il est irrégulier.
-finir → 2e groupe | ask=Pourquoi ? | Il finit par -ir et on dit « nous finissons ». | Il finit par -er. | Il finit par -re.
-faire → 3e groupe | ask=Pourquoi ? | Il ne finit ni par -er ni par -ir avec « -issons ». | Il finit par -er. | Il se conjugue comme finir.
-aller → 3e groupe | ask=Pourquoi ? | aller est irrégulier : je vais, nous allons. | aller finit par -ir. | Il se conjugue comme finir.
-partir → 3e groupe | ask=Pourquoi ? | On dit « nous partons », pas « -issons ». | partir finit par -er. | partir finit par -re.
-choisir → 2e groupe | ask=Pourquoi ? | Il finit par -ir et on dit « nous choisissons ». | Il finit par -er. | Il est irrégulier.
+jouer → 1er groupe | ask=Pourquoi ? | Son infinitif finit par -er. | Son infinitif finit par -re. | Il est irrégulier.
+faire → 3e groupe | ask=Pourquoi ? | Son infinitif ne finit pas par -er. | Son infinitif finit par -er. | Il se conjugue comme chanter.
+aller → 3e groupe | ask=Pourquoi ? | aller est irrégulier : je vais, nous allons. | aller finit par -ir. | Il se conjugue comme chanter.
+partir → 3e groupe | ask=Pourquoi ? | Son infinitif ne finit pas par -er. | Son infinitif finit par -er. | Il se conjugue comme parler.
+regarder → 1er groupe | ask=Pourquoi ? | Son infinitif finit par -er. | Il est irrégulier. | Il se conjugue comme aller.
+prendre → 3e groupe | ask=Pourquoi ? | Il est irrégulier : je prends, nous prenons. | Son infinitif finit par -er. | Il se conjugue comme jouer.

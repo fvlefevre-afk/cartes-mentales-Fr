@@ -15,7 +15,7 @@ def garder_html(sortie, image=None):
     shutil.copy(os.path.join(D, '..', 'sortie', f'{sortie}map.html'), os.path.join(dst, f'{image or sortie}.html'))
 
 
-SCRIPTS = {'G1': 'g1_carte.py', 'V1': 'v1_carte.py', 'V2': 'v2_carte.py', 'H1': 'h1_carte.py', **{f'O{k}': 'o1_a_o6.py' for k in range(1, 7)}, 'O7-CE2': 'o7_o12.py', **{f'O{k}': 'o7_o12.py' for k in range(8, 13)}, 'G4': 'g4.py', 'G5': 'g5.py', 'G6': 'g6.py', 'G6-CE2': 'g6_ce2.py', 'G7': 'g7.py', 'G7-CE2': 'g7_ce2.py', **{f'H{k}': f'h{k}.py' for k in range(2, 8)}, **{f'V{k}': f'v{k}.py' for k in range(3, 7)}, **{f'C{k}': f'c{k}.py' for k in range(1, 6)}, 'C6': 'ce2_seulement.py', 'C6-CE2': 'ce2_seulement.py', 'C7': 'ce2_seulement.py', 'C7-CE2': 'ce2_seulement.py', 'C8-CM2': 'c8_c9_cm2.py', 'C9-CM2': 'c8_c9_cm2.py'}
+SCRIPTS = {'G1': 'g1_carte.py', 'V1': 'v1_carte.py', 'V2': 'v2_carte.py', 'H1': 'h1_carte.py', **{f'O{k}': 'o1_a_o6.py' for k in range(1, 7)}, 'O7-CE2': 'o7_o12.py', **{f'O{k}': 'o7_o12.py' for k in range(8, 13)}, 'G4': 'g4.py', 'G5': 'g5.py', 'G6': 'g6.py', 'G6-CE2': 'g6_ce2.py', 'G7': 'g7.py', 'G7-CE2': 'g7_ce2.py', **{f'{k}-CE2': 'ce2_sans_groupe2.py' for k in ('C1', 'C2', 'C3', 'C4', 'G5')}, **{f'H{k}': f'h{k}.py' for k in range(2, 8)}, **{f'V{k}': f'v{k}.py' for k in range(3, 7)}, **{f'C{k}': f'c{k}.py' for k in range(1, 6)}, 'C6': 'ce2_seulement.py', 'C6-CE2': 'ce2_seulement.py', 'C7': 'ce2_seulement.py', 'C7-CE2': 'ce2_seulement.py', 'C8-CM2': 'c8_c9_cm2.py', 'C9-CM2': 'c8_c9_cm2.py'}
 PAL_DE = {'indigo': ('#5e35b1', '#ece6fa', '#cdbff0', '#5e35b1'), 'marron': ('#8d5524', '#f6e9dc', '#e5c9a8', '#8d5524'),
           'ciel': ('#0b8fd6', '#dff2fc', '#a8daf5', '#0b8fd6'), 'or': ('#9a8400', '#f9f0b8', '#efdd6a', '#9a8400'), 'gris': ('#5f6b7a', '#eef0f3', '#cfd5dd', '#4b5563')}
 # Couleurs des personnages des classes de mots (26/11/2026, choix de l'enseignante, en teintes foncées lisibles) : déterminant or foncé, nom vert, adjectif prune,
@@ -23,7 +23,7 @@ PAL_DE = {'indigo': ('#5e35b1', '#ece6fa', '#cdbff0', '#5e35b1'), 'marron': ('#8
 CODE_PERSOS = '<style>.d{color:#7d6b00}.a{color:#9c128f}.n{color:#0a7d1c;border-color:#0a7d1c}.p{color:#00708a;border-color:#00708a}</style>'
 CSS_CARTE = {'G4': CODE_PERSOS, 'G7': CODE_PERSOS, 'G7-CE2': CODE_PERSOS}
 MARGE = 24
-ZMAX = {'C2': 1.0, 'C8-CM2': 1.1, 'C3': 1.1}   # cartes dont un tableau déborderait du cadre si le texte était plus grand
+ZMAX = {'C2': 1.0, 'C2-CE2': 1.0, 'C3-CE2': 1.1, 'C8-CM2': 1.1, 'C3': 1.1}   # cartes dont un tableau déborderait du cadre si le texte était plus grand
 ZOOM = [1]   # agrandissement du texte des cadres (cartes aux petits caractères : H) ; choisi par auto()
 ECART_MIN = 205   # espace minimum, entre les cadres du haut et ceux du bas, pour le nuage
 # retouches propres à une carte : (carte, cadre) -> (titre en plus, [(texte à remplacer, remplaçant)])

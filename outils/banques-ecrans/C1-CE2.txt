@@ -8,7 +8,7 @@ je travaille | -e | travaill- | je
 elles sifflent | -ent | siffl- | elles
 -- seul
 nous dessinons | -ons | dessin- | nous
-tu remplis | -is | rempl- | tu
+tu gardes | -es | gard- | tu
 mes amis arrivent | -ent | arriv- | mes amis
 vous comptez | -ez | compt- | vous
 il nage | -e | nag- | il
@@ -16,7 +16,7 @@ tu cherches | -es | cherch- | tu
 nous écoutons | ask=Quel est le radical ? | écout- | -ons | nous
 vous toussez | ask=Quel est le radical ? | touss- | -ez | vous
 elles sautent | ask=Quel est le radical ? | saut- | -ent | elles
-je bâtis | ask=Quel est le radical ? | bât- | -is | je
+je calcule | ask=Quel est le radical ? | calcul- | -e | je
 nous plantons | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | planter | plantons | plant
 ils bougent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | bouger | bougent | boug
 tu cuisines | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | cuisiner | cuisines | cuisin

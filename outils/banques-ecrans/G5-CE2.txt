@@ -60,7 +60,7 @@ Elles ___ un film. | hint=Avec « elles » : -ent. | regardent | regarde | regar
 Nous ___ la neige. | hint=Avec « nous » : -ons. | admirons | admirez | admirent
 Je ___ la porte. | hint=Avec « je » : -e. | ferme | fermes | ferment
 Vous ___ le pique-nique. | hint=Avec « vous » : -ez. | organisez | organisons | organisent
-Ils ___ les poules. | hint=Avec « ils » : -ent. | nourrissent | nourrit | nourrissez
+Ils ___ les poules. | hint=Avec « ils » : -ent. | soignent | soigne | soignez
 Tu ___ le dessert. | hint=Avec « tu » : -s. | goûtes | goûte | goûtent
 Nous ___ nos affaires. | hint=Avec « nous » : -ons (on garde le e : rangeons). | rangeons | rangez | rangent
 -- corrige
@@ -116,7 +116,7 @@ La directrice de l’école ___ les parents. | hint=Le sujet : je remplace « la
 Nina et Samir ___ le bus. | hint=Je remplace « Nina et Samir » par « ils ». | attendent | attend
 -- seul
 Les fleurs de ma grand-mère ___ bon. | hint=Le sujet : je remplace « les fleurs » par « elles ». | sentent | sent
-Le gardien du zoo ___ les lions. | hint=Le sujet : je remplace « le gardien » par « il ». | nourrit | nourrissent
+Le gardien du zoo ___ les lions. | hint=Le sujet : je remplace « le gardien » par « il ». | soigne | soignent
 Ton frère et toi ___ très vite. | hint=Je remplace « Ton frère et toi » par « vous ». | courez | courent | courons
 Mon père les ___ au marché. | hint=Le sujet est « mon père », pas « les ». | achète | achètent
 Les amies de ma sœur ___ ici ce soir. | hint=Le sujet : je remplace « les amies » par « elles ». | dînent | dîne
@@ -147,7 +147,7 @@ Le loup des contes ___ peur. | hint=Le sujet : je remplace « le loup » par « 
 Les amis de mon frère ___ au cinéma. | hint=Je remplace le sujet par un pronom : ils vont. | vont | va | allez
 Ma cousine et moi ___ un gâteau. | hint=Je remplace « Ma cousine et moi » par « nous ». | préparons | préparent | prépare
 Le chien de nos amis ___ dans le jardin. | hint=Le sujet est « le chien » : il court. | court | courent | cours
-Tu ___ tes devoirs. | hint=Avec « tu » : -s. | finis | finit | finissent
+Tu ___ tes devoirs. | hint=Avec « tu » : -s. | fais | fait | font
 Mes sœurs les ___ . | hint=Le sujet est « mes sœurs », pas « les » : elles appellent. | appellent | appelle | appelles
 Vous ___ une chanson. | hint=Avec « vous » : -ez. | chantez | chantons | chantent
 -- seul
@@ -159,7 +159,7 @@ Tu ___ ton vélo. | hint=Avec « tu » : -es. | répares | répare | réparent
 Le directeur nous ___ bonjour. | hint=Le sujet est « le directeur », pas « nous » : il dit. | dit | disent | dis
 Toi et ton ami ___ trop fort. | hint=Je remplace « Toi et ton ami » par « vous ». | parlez | parlent | parlons
 Les branches de l’arbre ___ avec le vent. | hint=Le sujet est « les branches » : elles bougent. | bougent | bouge | bouges
-Nous ___ la bonne réponse. | hint=Avec « nous » : -issons. | choisissons | choisissent | choisissez
+Nous ___ la bonne réponse. | hint=Avec « nous » : -ons. | trouvons | trouvent | trouvez
 Le sac de mes amies ___ lourd. | hint=Le sujet est « le sac » : il est. | est | sont | es
 Je leur ___ un message. | hint=Le sujet est « je », pas « leur » : j’écris. | écris | écrivent | écrit
 Les vagues de la mer ___ sur la plage. | hint=Le sujet est « les vagues » : elles roulent. | roulent | roule | roules
@@ -169,7 +169,7 @@ Vous ___ vos chaussures. | hint=Avec « vous » : -ez. | enlevez | enlevons | en
 Les chats de ma tante ___ toute la journée. | hint=Le sujet est « les chats » : ils dorment. | dorment | dort | dors
 Elle les ___ dans le placard. | hint=Le sujet est « elle », pas « les » : elle range. | range | rangent | ranges
 La lampe de ma chambre ___ mal. | hint=Le sujet est « la lampe » : elle éclaire. | éclaire | éclairent | éclaires
-Les arbres du parc ___ au printemps. | hint=Le sujet est « les arbres » : ils fleurissent. | fleurissent | fleurit | fleuris
+Les arbres du parc ___ au printemps. | hint=Le sujet est « les arbres » : ils poussent. | poussent | pousse | pousses
 Tu ___ ton goûter. | hint=Avec « tu » : -es. | manges | mange | mangent
 -- corrige
 Les camarades de ma sœur ___ ce soir. | fill=v | hint=Le sujet est « les camarades » : ils arrivent. | arrivent | arrive | arrives
