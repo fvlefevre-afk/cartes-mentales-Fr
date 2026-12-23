@@ -1,0 +1,184 @@
+== Début, problème ou fin ? | ch | ask=Où est cette phrase dans l’histoire ? | hint=Le début : qui ? où ? Le problème : quelque chose ne va pas. La fin : tout est réglé.
+-- aide
+Un matin, Lina était au marché avec son père. | hint=Qui ? Où ? On présente Lina. | le début | le problème | la fin
+Soudain, elle a perdu son porte-monnaie. | hint=Quelque chose ne va pas. | le problème | le début | la fin
+Enfin, elle a retrouvé son porte-monnaie sous une caisse. | hint=Tout est réglé. | la fin | le début | le problème
+Il était une fois une sorcière qui vivait dans une forêt. | hint=On présente le personnage et le lieu. | le début | la fin | le problème
+Mais un soir, son balai ne volait plus. | hint=La sorcière est bien embêtée. | le problème | la fin | le début
+Depuis cette aventure, la sorcière range toujours son balai. | hint=L’aventure est terminée. | la fin | le problème | le début
+-- seul
+Samedi, Tom était chez sa grand-mère. | le début | le problème | la fin
+Soudain, il a cassé un joli vase. | le problème | le début | la fin
+Enfin, sa grand-mère lui a pardonné. | la fin | le début | le problème
+Il était une fois un petit phoque qui habitait sur la glace. | le début | la fin | le problème
+Mais un matin, la glace a fondu sous ses pieds. | le problème | la fin | le début
+Enfin, le phoque a trouvé une nouvelle maison. | la fin | le problème | le début
+Un jour, Jade était assise dans le train. | le début | le problème | la fin
+Tout à coup, le train est tombé en panne. | le problème | le début | la fin
+Enfin, le train est reparti et Jade a souri. | la fin | le début | le problème
+C’était la fête du village. Omar jouait du tambour. | le début | la fin | le problème
+Mais tout à coup, son tambour s’est percé. | le problème | la fin | le début
+À la fin, un voisin lui a prêté un autre tambour. | la fin | le problème | le début
+Autrefois, une géante vivait sur une montagne. | le début | le problème | la fin
+Mais un jour, la géante avait très mal aux dents. | le problème | le début | la fin
+Depuis cette aventure, la géante se brosse les dents. | la fin | le début | le problème
+Ce jour-là, Noé nageait dans le lac. | le début | la fin | le problème
+Soudain, une algue a attrapé son pied. | le problème | la fin | le début
+Enfin, Noé est sorti de l’eau. Il était sauvé ! | la fin | le problème | le début
+Dimanche, Inès visitait un musée avec sa classe. | le début | le problème | la fin
+Tout à coup, Inès ne voyait plus sa classe. | le problème | le début | la fin
+-- corrige
+Il était une fois un roi qui aimait les crêpes. | le début | le problème | la fin
+Mais un jour, il n’y avait plus de farine. | le problème | le début | la fin
+Enfin, le roi a mangé une bonne crêpe. | la fin | le début | le problème
+Un soir, Adam regardait les étoiles dans son jardin. | le début | la fin | le problème
+Soudain, un gros nuage a caché les étoiles. | le problème | la fin | le début
+À la fin, le nuage est parti et Adam a vu les étoiles. | la fin | le problème | le début
+
+== Je décris | ch | ask=Quel verbe va bien pour décrire dans le passé ? | fill=v | hint=Pour dire comment c’était, j’écris le verbe à l’imparfait : -ais, -ait, -ions, -iez, -aient.
+-- aide
+Ce jour-là, il ___ très froid. | hint=faire à l’imparfait, avec « il ». | faisait | fait | fera
+Ce matin-là, les rues ___ vides. | hint=être à l’imparfait, avec « les rues ». | étaient | sont | seront
+Autrefois, nous ___ à la campagne. | hint=habiter à l’imparfait, avec « nous ». | habitions | habitons | habiterons
+Il y a longtemps, un roi ___ une très longue barbe. | hint=avoir à l’imparfait, avec « un roi ». | avait | a | aura
+Quand j’étais petit, j’___ un vélo rouge. | hint=avoir à l’imparfait, avec « j’ ». | avais | ai | aurai
+Ce soir-là, les étoiles ___. | hint=briller à l’imparfait, avec « les étoiles ». | brillaient | brillent | brilleront
+-- seul
+Cette nuit-là, la lune ___ ronde. | était | est | sera
+Il ___ une fois un lutin très bavard. | était | est | sera
+Ce matin-là, les élèves ___ dans la cour. | jouaient | jouent | joueront
+Le loup de cette histoire ___ les yeux jaunes. | avait | a | aura
+Autrefois, les gens ___ à cheval. | voyageaient | voyagent | voyageront
+En ce temps-là, la ville ___ toute petite. | était | est | sera
+Ce jour-là, tu ___ un chapeau de paille. | portais | portes | porteras
+Ce matin-là, les oiseaux ___ dans les arbres. | chantaient | chantent | chanteront
+Hier soir, il ___ nuit très tôt. | faisait | fait | fera
+Hier, mes mains ___ toutes froides. | étaient | sont | seront
+Dans mon rêve de cette nuit, je ___ au milieu des nuages. | volais | vole | volerai
+Ce jour-là, le vieux pont ___ dans le vent. | tremblait | tremble | tremblera
+Hier, à midi, nous ___ très faim. | avions | avons | aurons
+Cet été-là, l’eau de la rivière ___ claire. | était | est | sera
+Autrefois, une sorcière ___ dans cette tour. | habitait | habite | habitera
+Les pirates d’autrefois ___ un drapeau noir. | avaient | ont | auront
+Ce soir-là, vous ___ autour du feu. | dansiez | dansez | danserez
+Ce matin-là, la cuisine ___ bon le chocolat. | sentait | sent | sentira
+Ce jour-là, une cloche ___ au loin. | sonnait | sonne | sonnera
+Hier, le bébé ___ dans son berceau. | pleurait | pleure | pleurera
+-- corrige
+Il faisait gris et le vent soufflait. | fill= | ask=Que décrit cette phrase ? | le temps qu’il faisait | un personnage | une maison
+Lina avait de longs cheveux noirs. | fill= | ask=Que décrit cette phrase ? | un personnage | le temps qu’il faisait | une maison
+La maison était haute et étroite. | fill= | ask=Que décrit cette phrase ? | une maison | un personnage | le temps qu’il faisait
+Tom portait un manteau trop grand. | fill= | ask=Quand cela se passe-t-il ? | dans le passé | maintenant | plus tard
+Les vagues étaient hautes. | fill= | ask=Quand cela se passe-t-il ? | dans le passé | plus tard | maintenant
+Le vieux chat dormait sur la chaise. | fill= | ask=Quel est le verbe à l’imparfait ? | dormait | chat | chaise
+
+== Je raconte | ch | ask=Quel verbe raconte l’action dans le passé ? | fill=v | hint=Pour raconter les actions, j’écris avoir ou être, puis le participe passé.
+-- aide
+Soudain, la porte ___. | hint=claquer au passé composé : avoir + claqué. | a claqué | claque | claquera
+Le renard ___ dans le trou. | hint=tomber au passé composé : être + tombé. | est tombé | tombe | tombera
+Nous ___ une carte au trésor. | hint=trouver au passé composé : avoir + trouvé. | avons trouvé | trouvons | trouverons
+Tom ___ son ami. | hint=appeler au passé composé : avoir + appelé. | a appelé | appelle | appellera
+Léa ___ dans le bus. | hint=monter au passé composé : être + montée. | est montée | monte | montera
+J’___ un drôle de bruit. | hint=entendre au passé composé : avoir + entendu. | ai entendu | entends | entendrai
+-- seul
+Le magicien ___ sa baguette. | a levé | lève | lèvera
+Les enfants ___ très vite. | ont couru | courent | courront
+Tu ___ la lampe. | as allumé | allumes | allumeras
+La balle ___ dans le jardin du voisin. | est arrivée | arrive | arrivera
+Elle ___ un message secret. | a lu | lit | lira
+Le coq ___ à cinq heures. | a chanté | chante | chantera
+Le dragon ___ une grosse flamme. | a craché | crache | crachera
+Nous ___ sous la table. | avons rampé | rampons | ramperons
+Vous ___ la bonne clé au gardien. | avez donné | donnez | donnerez
+Un écureuil ___ ma noisette. | a mangé | mange | mangera
+Lina ___ la boîte. | a ouvert | ouvre | ouvrira
+Le géant ___ la main d’Omar. | a serré | serre | serrera
+Mes cousins ___ avec une valise. | sont arrivés | arrivent | arriveront
+Sami ___ : « Au secours ! » | a crié | crie | criera
+La fée ___ dans le lac. | a plongé | plonge | plongera
+J’___ la corde. | ai attrapé | attrape | attraperai
+Le train ___ dans le tunnel. | est entré | entre | entrera
+Les pompiers ___ le chat. | ont sauvé | sauvent | sauveront
+Le vent ___ mon chapeau. | a emporté | emporte | emportera
+Ma sœur ___ à la maison. | est restée | reste | restera
+-- corrige
+La neige tombait. Soudain, Léo a glissé. | fill= | ask=Qu’est-ce qui arrive tout à coup ? | Léo a glissé. | La neige tombait. | Léo a dormi.
+Zoé dormait. Tout à coup, le téléphone a sonné. | fill= | ask=Qu’est-ce qui arrive tout à coup ? | Le téléphone a sonné. | Zoé dormait. | Zoé a dansé.
+Le chien a sauté la barrière. | fill= | ask=Quel est le verbe au passé composé ? | a sauté | chien | barrière
+Nous avons marché longtemps. | fill= | ask=Quel est le verbe au passé composé ? | avons marché | longtemps | nous
+Emma est sortie sans bruit. | fill= | ask=Quand cela se passe-t-il ? | dans le passé | maintenant | plus tard
+Ils ont mangé toutes les cerises. | fill= | ask=Quand cela se passe-t-il ? | dans le passé | plus tard | maintenant
+
+== Les petits mots | ch | ask=Quel petit mot convient ? | fill=v | hint=La première action : d’abord. L’action d’après : puis, ensuite. Une surprise : soudain. La dernière action : enfin.
+-- aide
+___, j’ai mis mes chaussettes. Ensuite, j’ai mis mes bottes. | hint=C’est la première action. | D’abord | Enfin | Demain
+Tout était calme. ___, un chien a aboyé. | hint=C’est une surprise. | Soudain | D’abord | Demain
+Léa a lavé la pomme, ___ elle a croqué dedans. | hint=C’est l’action d’après. | puis | autrefois | demain
+Nous avons marché toute la journée. ___, nous sommes arrivés ! | hint=C’est la dernière action. | Enfin | D’abord | Demain
+D’abord, Adam a plié le papier. ___, il a pris les ciseaux. | hint=C’est l’action d’après. | Ensuite | D’abord | Demain
+Le bébé dormait bien. ___, un ballon a éclaté ! | hint=C’est une surprise. | Soudain | Autrefois | D’abord
+-- seul
+___, le clown a salué. Ensuite, il a jonglé. | D’abord | Enfin | Demain
+Nous avons fait une soupe. ___, nous avons lavé les légumes. Puis nous avons allumé le feu. | D’abord | Enfin | Demain
+Sam a préparé son sac : ___, il a mis son livre, puis sa gourde. | d’abord | enfin | demain
+___, Zoé a mis son casque. Ensuite, elle est montée sur son vélo. | D’abord | Enfin | Autrefois
+___, le vent a soufflé. Puis la pluie est tombée. Enfin, le soleil est revenu. | D’abord | Autrefois | Demain
+___, la chenille a mangé des feuilles. Ensuite, elle a fait son cocon. | D’abord | Enfin | Demain
+Omar a ouvert le robinet, ___ il a lavé ses mains. | puis | demain | autrefois
+D’abord, Mila a tapé à la porte. ___, elle est entrée. | Ensuite | D’abord | Demain
+D’abord, le maçon a posé les pierres. ___, il a peint le mur. | Ensuite | Demain | Autrefois
+Le lion a bâillé, ___ il a fermé les yeux. | puis | autrefois | demain
+D’abord, j’ai écrit ma lettre. ___, j’ai collé le timbre. | Ensuite | D’abord | Autrefois
+Les souris dansaient. ___, le chat est arrivé ! | Soudain | D’abord | Demain
+La mer était calme. ___, une énorme baleine a sauté. | Soudain | Autrefois | D’abord
+Inès lisait sans bruit. ___, la fenêtre a claqué. | Soudain | Demain | D’abord
+Je marchais dans le noir. ___, une main a touché mon épaule ! | Soudain | D’abord | Demain
+Le public était silencieux. ___, une dame a éternué. | Soudain | Autrefois | D’abord
+Papi a cherché ses lunettes partout. ___, il a trouvé ses lunettes ! | Enfin | D’abord | Demain
+D’abord, il a plu. Ensuite, il a neigé. ___, le soleil a brillé. | Enfin | D’abord | Autrefois
+Le bateau a navigué dix jours. ___, il est arrivé au port. | Enfin | D’abord | Demain
+D’abord, Lou a scié le bois. Puis elle a vissé les planches. ___, elle a peint l’étagère. | Enfin | D’abord | Demain
+-- corrige
+Soudain, la terre a tremblé. | fill= | ask=À quoi sert « Soudain » ? | à annoncer une surprise | à dire la première action | à dire la dernière action
+D’abord, la reine a mis sa couronne. | fill= | ask=À quoi sert « D’abord » ? | à dire la première action | à annoncer une surprise | à dire la dernière action
+Enfin, tous les enfants ont dormi. | fill= | ask=À quoi sert « Enfin » ? | à dire la dernière action | à dire la première action | à annoncer une surprise
+Elle a fermé le livre, puis elle a posé la lampe. | fill= | ask=À quoi sert « puis » ? | à dire l’action d’après | à annoncer une surprise | à dire la première action
+Tout à coup, un lapin a sauté du chapeau ! | fill= | ask=À quoi sert « Tout à coup » ? | à annoncer une surprise | à dire la dernière action | à dire la première action
+Ensuite, nous avons rangé la salle. | fill= | ask=À quoi sert « Ensuite » ? | à dire l’action d’après | à dire la première action | à annoncer une surprise
+
+== Je relis mon récit | ch | ask=Que faut-il ajouter ou changer ? | hint=Qui est dans l’histoire ? Y a-t-il un problème ? une fin ? Les verbes sont-ils au passé ?
+-- aide
+Elle était dans la forêt. Soudain, elle a vu un ours. Enfin, l’ours est parti. | hint=Qui est « elle » ? | dire qui est « elle » | ajouter un problème | ajouter une fin
+Hugo était au parc. Soudain, un chien a volé son goûter. | hint=Que se passe-t-il à la fin ? | ajouter une fin | ajouter un problème | dire qui est le personnage
+Samedi, Lina était à la plage. Elle a nagé. Enfin, elle est rentrée. | hint=Est-ce que quelque chose ne va pas ? | ajouter un problème | ajouter une fin | dire qui est le personnage
+Un lapin était dans son terrier. Soudain, la pluie entre. Enfin, il a bouché le trou. | hint=Un verbe n’est pas au passé. | mettre « entre » au passé | ajouter un problème | ajouter une fin
+Léo a couru. Il est tombé. Il a pleuré. | ask=Combien de phrases ? | hint=Je compte les points et les majuscules. | 3 | 2 | 4
+Ce matin-là, un petit singe était au marché. | ask=Combien de phrases ? | hint=Je compte les points. | 1 | 2 | 3
+-- seul
+Il était au zoo. Soudain, un singe a volé son chapeau. Enfin, le singe a rendu le chapeau. | dire qui est « il » | ajouter un problème | ajouter une fin
+Elle dormait dans sa tente. Soudain, la tente est tombée. Enfin, ses amis ont remonté la tente. | dire qui est « elle » | ajouter une fin | ajouter un problème
+Il était à la piscine. Mais il avait peur de l’eau. À la fin, il a plongé ! | dire qui est « il » | ajouter un problème | ajouter une fin
+Elle était au stade. Mais elle avait mal au pied. À la fin, elle a gagné ! | dire qui est « elle » | ajouter une fin | ajouter un problème
+Adam était au marché. Il a acheté des fraises. Enfin, il est rentré chez lui. | ajouter un problème | dire qui est le personnage | ajouter une fin
+Zoé était dans sa chambre. Elle a joué aux cartes. Enfin, elle a dormi. | ajouter un problème | ajouter une fin | dire qui est le personnage
+Un roi était dans son château. Il a mangé et il a dansé. À la fin, il a dormi. | ajouter un problème | dire qui est le personnage | ajouter une fin
+Noé était au musée. Il a vu des tableaux. À la fin, il est reparti content. | ajouter un problème | ajouter une fin | dire qui est le personnage
+La fée était dans son jardin. Elle a arrosé ses fleurs. Enfin, elle est rentrée. | ajouter un problème | dire qui est le personnage | ajouter une fin
+Omar était sur un bateau. Soudain, l’eau est entrée dans le bateau. | ajouter une fin | ajouter un problème | dire qui est le personnage
+Inès était à l’école. Mais son cartable n’était plus là. | ajouter une fin | dire qui est le personnage | ajouter un problème
+Un ours cherchait du miel. Soudain, les abeilles ont piqué son nez. | ajouter une fin | ajouter un problème | dire qui est le personnage
+Jade était dans l’ascenseur. Tout à coup, l’ascenseur est tombé en panne. | ajouter une fin | dire qui est le personnage | ajouter un problème
+Le pirate creusait un trou. Mais sa pelle s’est cassée. | ajouter une fin | ajouter un problème | dire qui est le personnage
+Sami était en ville. Soudain, il perd son ticket. Enfin, il a retrouvé son ticket. | mettre « perd » au passé | ajouter un problème | ajouter une fin
+Le robot était en panne. Emma appuie sur un bouton. Enfin, le robot a bougé. | mettre « appuie » au passé | ajouter une fin | ajouter un problème
+Papi était au lit. Soudain, une souris saute sur lui. Enfin, la souris est partie. | mettre « saute » au passé | dire qui est le personnage | ajouter une fin
+Le coq a chanté. Le fermier a ouvert les yeux. | ask=Combien de phrases ? | 2 | 1 | 3
+Soudain, une étoile est tombée dans le pré. | ask=Combien de phrases ? | 1 | 2 | 3
+Nina a frappé. Elle est entrée. Il faisait noir. Elle a eu peur. | ask=Combien de phrases ? | 4 | 3 | 5
+-- corrige
+Léo était dans la cuisine. Soudain, le lait a débordé. Enfin, il a tout nettoyé. | ask=Quel est le problème ? | Le lait a débordé. | Léo était dans la cuisine. | Il a tout nettoyé.
+Malo était au stade. Mais son ballon était crevé. À la fin, un ami a prêté un ballon. | ask=Comment l’histoire finit-elle ? | Un ami a prêté un ballon. | Malo était au stade. | Le ballon était crevé.
+Un soir, Rose était dans le grenier. | ask=Que sait-on déjà ? | qui est là et où | quel est le problème | comment cela finit
+La vache était dans le pré. Elle a sauté la barrière. Le fermier a couru. | ask=Combien de phrases ? | 3 | 2 | 4
+Mamie était assise. Soudain, la chaise s’est cassée. | ask=Que faut-il ajouter ? | une fin | un problème | un personnage
+Elle a crié. Puis elle a ri. | ask=Que faut-il dire au lecteur ? | qui est « elle » | que quelqu’un a crié | que quelqu’un a ri

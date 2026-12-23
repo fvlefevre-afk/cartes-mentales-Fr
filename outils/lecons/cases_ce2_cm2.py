@@ -9,7 +9,7 @@ python3 outils/lecons/cases_ce2_cm2.py --dates, python3 outils/banques_ecrans.py
 import json, os, re, sys, pathlib
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..')); sys.path.insert(0, D)
-from mapgen import build, TL, TC, TR, BL, BR
+from mapgen import build, TL, TR
 from lhelp import *
 from g_cp_ce1 import BAS, EX, P_
 from banques_ecrans import lire, mots
@@ -20,13 +20,9 @@ CONSIGNE = {'celui', 'groupe', 'nominal', 'pronom', 'sujet', 'phrase', 'verbe'} 
 COUL = {'vert': '#23845a', 'rouge': '#c62828', 'bleu': '#1f5fc4', 'orange': '#e67e22', 'violet': '#7b3fa0'}
 FAM = {'R': 'Écriture', 'G': 'Grammaire', 'C': 'Conjugaison', 'O': 'Orthographe', 'V': 'Vocabulaire'}
 PRON = lambda t: f'<b style="color:#8e44c9">{t}</b>'
-LIBRE = {'R401': {'soudain', 'd', 'abord', 'puis', 'enfin', 'problème', 'début', 'fin', 'personnage', 'récit', 'personne', 'histoire', 'ajouter', 'peur'}, 'V408': {'dictionnaire', 'langue', 'nom', 'féminin'}, 'V508-CM2': {'sens'}, 'V609-CM2': {'géographie'}, 'V307-CE2': {'bonjour', 'madame', 'monsieur', 'excusez', 'moi', 'plaît', 'vous'}, 'V308-CE2': {'sens', 'page', 'nom', 'masculin'}, 'V406': {'sens', 'différents', 'deux', 'même'}, 'C6-CE1': {'faut'}, 'C206-CE2': {'faut', 'ions', 'issons'}, 'C306': {'présent', 'ions', 'iss', 'issons', 'ons', 'ont', 'ez', 'iez', 'ras'}, 'C6-CM2': {'futur', 'imparfait', 'parfait', 'plus', 'que', 'avait', 'tenir'}, 'C406-CM2': {'ons', 'ais'}, 'C1-CP': {'suis', 'est', 'sommes', 'êtes', 'sont', 'avons', 'avez', 'ont', 'nous', 'vous', 'ils', 'elles'}}   # consigne ou réponse propre à une carte
+LIBRE = {'V408': {'dictionnaire', 'langue', 'nom', 'féminin'}, 'V508-CM2': {'sens'}, 'V609-CM2': {'géographie'}, 'V307-CE2': {'bonjour', 'madame', 'monsieur', 'excusez', 'moi', 'plaît', 'vous'}, 'V308-CE2': {'sens', 'page', 'nom', 'masculin'}, 'V406': {'sens', 'différents', 'deux', 'même'}, 'C6-CE1': {'faut'}, 'C206-CE2': {'faut', 'ions', 'issons'}, 'C306': {'présent', 'ions', 'iss', 'issons', 'ons', 'ont', 'ez', 'iez', 'ras'}, 'C6-CM2': {'futur', 'imparfait', 'parfait', 'plus', 'que', 'avait', 'tenir'}, 'C406-CM2': {'ons', 'ais'}, 'C1-CP': {'suis', 'est', 'sommes', 'êtes', 'sont', 'avons', 'avez', 'ont', 'nous', 'vous', 'ils', 'elles'}}   # consigne ou réponse propre à une carte
 _e = lambda t: f'<span class="e">{t}</span>'   # morceau surligné
 # cadres : (id, titre, couleur, texte, exemple) ; écrans : (cadre, picto, titre, guide, bulle, étapes de « Je regarde »)
-def LIGNES(L):   # les étapes d'un plan : numéro, nom, question
-    return ''.join(f'<div style="display:flex;gap:10px;align-items:center;margin-bottom:11px"><b style="flex:none;width:38px;height:38px;border-radius:50%;background:#1f5fc4;color:#fff;display:grid;place-items:center;font-size:21px">{n}</b><span style="font-size:22px;line-height:1.25"><b style="color:#1f5fc4;font-size:24px">{a}</b><br>{b}</span></div>' for n, a, b in L)
-def TEMPS(L):   # à quoi sert le mot → mots
-    return ''.join(f'<div style="display:grid;grid-template-columns:124px 1fr;gap:6px;align-items:center;margin-bottom:8px"><b style="color:#b85c00;font-size:20px">{a}</b><span style="background:#fff;border:2px dashed #e67e22;border-radius:12px;padding:9px 8px;font-size:22px">{b}</span></div>' for a, b in L)
 CARTES = {
  'G306-CE2': dict(belt='Bleue', titre='Les pronoms personnels sujets', sous='il, elle, ils, elles remplacent le groupe sujet', nuage='Le pronom<br>remplace<br>le sujet', tn=34,
   cadres=[('a', 'Le pronom sujet', 'bleu', 'Il remplace le groupe nominal sujet.', 'Le facteur passe.<br>' + PRON('Il') + ' passe.'),
@@ -328,27 +324,6 @@ CARTES = {
            ['La sentinelle … l’horizon.', ('La sentinelle *scrute* l’horizon.', 'Regarder très attentivement, au loin.')]),
           ('a', 'question', 'Je définis le mot', 'boy', 'Je vérifie chaque mot de la définition.',
            ['un isthme', ('un *isthme*', 'Une bande de terre étroite entre deux mers.')])]),
- # ÉCRITURE, ESSAI du 23/12/2026 (accord de l'enseignante : « fais l'essai avec un entraînement et une carte » ; idée 439 g de Boussole) : une carte par genre de texte, R401 = compétence R4, le récit.
- # Cinq cadres (le nombre de cadres suit le contenu : demande de l'enseignante). `essai` : absente du sommaire tant que l'enseignante ne l'a pas ouverte ; pas de date d'ouverture.
- 'R401': dict(belt='Verte', titre='J’écris un récit', sous='le plan, le décor, les mots, la relecture', nuage='J’écris<br>un récit', tn=38, essai=True,
-  cadres=[('a', 'Le plan', 'bleu', None, None), ('b', 'Le décor', 'violet', None, None), ('c', 'Les mots du temps', 'orange', None, None), ('d', 'Les mots qui font voir', 'vert', None, None), ('e', 'Je relis', 'rouge', None, None)],
-  boites=[dict(id='a', col='bleu', geom=TL, title='Le plan', style='padding-top:44px', html=LIGNES([('1', 'Le début', 'Qui ? Où ? Quand ?'), ('2', 'Le problème', 'Quelle surprise arrive ?'), ('3', 'Les actions', 'Que fait le personnage ?'), ('4', 'La fin', 'Comment tout est-il réglé ?')])),
-          dict(id='b', col='violet', geom=TC, title='Le décor', style='padding-top:44px', html=P_('Pour décrire dans le passé :<br><b>l’imparfait</b>', 25) + EX('Il fais' + _e('ait') + ' nuit.<br>Les volets grinç' + _e('aient') + '.', 30)),
-          dict(id='c', col='orange', geom=TR, title='Les mots du temps', hstyle='font-size:27px;padding:2px 18px', style='padding-top:46px', html=TEMPS([('commencer', 'un matin, d’abord'), ('continuer', 'puis, ensuite'), ('surprendre', 'soudain, tout à coup'), ('finir', 'enfin, finalement')])),
-          dict(id='d', col='vert', geom=BL, title='Les mots qui font voir', style='padding-top:46px', avatar=('girl', 782, 772), html=P_('Je remplace « il y a », « une chose », « il va », « il a peur »…', 28)
-               + EX('Il y a une chose. → Une ombre ' + _e('glisse') + ' sur le mur.<br>Il va vers la porte. → Il ' + _e('se faufile') + ' vers la porte.<br>Il a peur. → Son cœur ' + _e('bat à toute vitesse') + '.', 28, 'margin-right:112px;text-align:left')),
-          dict(id='e', col='rouge', geom=BR, title='Je relis', style='padding-top:46px', html='<div style="font-size:24px;line-height:1.32">' + ''.join(f'<div style="display:flex;gap:9px;margin-bottom:5px"><span style="color:#c62828">☐</span><span>{x}</span></div>' for x in
-               ('On sait qui, où et quand.', 'Il y a un problème.', 'Les actions se suivent.', 'Mon histoire a une fin.', 'Je reste au passé.', 'Mes phrases ont une majuscule et un point.')) + '</div>')],
-  ecrans=[('a', 'liste', 'Où est-ce dans l’histoire ?', 'girl', 'Le début présente, le problème surprend, les actions se suivent, la fin règle tout.',
-           ['Une ombre glissa sur le mur du dortoir.', ('*Une ombre glissa* sur le mur du dortoir.', 'C’est inattendu : voilà le problème.')]),
-          ('b', 'loupe', 'Je plante le décor', 'boy', 'Pour décrire dans le passé, j’écris mes verbes à l’imparfait.',
-           ['Le gardien … des clés.', ('Le gardien *agitait* des clés.', 'On décrit dans le passé : agiter à l’imparfait.')]),
-          ('c', 'question', 'Les mots du temps', 'girl', 'Que fait la phrase : elle commence, elle continue, elle surprend, elle finit ?',
-           ['Le gardien bâillait. …, l’ombre s’arrêta.', ('Le gardien bâillait. *Soudain*, l’ombre s’arrêta.', 'C’est une surprise.')]),
-          ('d', 'remplacer', 'Le mot précis', 'boy', 'Le lecteur doit pouvoir voir la scène dans sa tête.',
-           ['Le gardien a peur.', ('Le *cœur* du gardien *bat* à toute vitesse.', 'On montre la peur au lieu de la nommer.')]),
-          ('e', 'coche', 'Je relis mon récit', 'girl', 'Qui, où, quand ? Un problème ? Dans l’ordre ? Une fin ? Toujours au passé ?',
-           ['Le gardien alluma sa torche. L’ombre grandit.', ('Le gardien alluma sa torche. L’ombre grandit. *Un petit hérisson apparut !*', 'Il manquait la fin.')])]),
 }
 
 def niveau(lid):
@@ -379,7 +354,7 @@ def faire(lid):
 def dates():
     """OUVERTURE_PREVUE : chaque carte de ce script est ouverte dès maintenant (rejouable)."""
     s = INDEX.read_text(encoding='utf-8'); m = re.search(r'const OUVERTURE_PREVUE=(\{.*?\});', s); O = json.loads(m.group(1))
-    for lid in [i for i in CARTES if not CARTES[i].get('essai')]:
+    for lid in CARTES:
         code, niv = niveau(lid); O.setdefault(niv, {})[code] = OUVERTURE
     s2 = s[:m.start()] + 'const OUVERTURE_PREVUE=' + json.dumps(O, ensure_ascii=False, separators=(',', ':')) + ';' + s[m.end():]
     if s2 != s: INDEX.write_text(s2, encoding='utf-8')

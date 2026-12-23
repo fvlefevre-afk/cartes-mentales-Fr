@@ -1,0 +1,216 @@
+== Où en est le récit ? | ch | ask=Quelle est la place de cette phrase dans le récit ? | hint=La situation présente. L’événement change tout. Les péripéties sont des obstacles. Le dénouement règle tout.
+-- aide
+Depuis dix ans, Anselme réparait les horloges d’une petite ville sans histoires. | hint=On présente le personnage et sa vie de tous les jours. | la situation | l’événement | le dénouement
+Or, un lundi, toutes les horloges s’arrêtèrent à la même heure. | hint=Un fait inattendu vient tout changer. | l’événement | la situation | le dénouement
+Il grimpa jusqu’au clocher, mais la porte était murée. | hint=Le personnage agit et rencontre un obstacle. | une péripétie | la situation | le dénouement
+Quand il ôta le nid coincé dans le mécanisme, toutes les aiguilles repartirent. | hint=Le problème est réglé. | le dénouement | la situation | l’événement
+— | hint=La situation dit comment était la vie avant l’aventure. | ask=Quelle phrase peut ouvrir un récit ? | Kenza vivait sur une péniche avec son grand-père. | Kenza essaya une deuxième fois, sans succès. | Kenza rendit enfin la bague à la voisine.
+— | hint=Une péripétie, c’est un obstacle ou une aventure de plus. | ask=Quelle phrase raconte une péripétie ? | La corde cassa et il fallut continuer à la nage. | L’île était petite et bordée de pins. | Depuis, personne ne craint plus la tempête.
+-- seul
+Au pied du volcan, les habitants d’Orana menaient une vie paisible. | la situation | l’événement | une péripétie
+Un soir, la montagne se mit à fumer. | l’événement | la situation | le dénouement
+Les villageois chargèrent les charrettes, mais le pont s’effondra devant eux. | une péripétie | la situation | le dénouement
+De l’autre côté du fleuve, tous étaient saufs : on reconstruisit le village. | le dénouement | la situation | l’événement
+Élias, treize ans, livrait du pain avant d’aller au collège. | la situation | une péripétie | le dénouement
+Ce matin-là, il découvrit un message caché dans une miche. | l’événement | la situation | le dénouement
+Il courut à la première adresse : la maison était vide. Il essaya la seconde. | une péripétie | la situation | le dénouement
+L’auteur du message était son vieux maître, qui le serra dans ses bras. | le dénouement | la situation | une péripétie
+La capitaine Solveig connaissait chaque récif de la côte. | la situation | l’événement | le dénouement
+Mais cette nuit-là, la lumière du phare ne s’alluma pas. | l’événement | la situation | le dénouement
+Elle voulut jeter l’ancre : la chaîne se bloqua. Elle tenta de virer à gauche. | une péripétie | la situation | le dénouement
+Au lever du jour, le navire entra au port sans une égratignure. | le dénouement | la situation | l’événement
+Personne, dans l’immeuble, n’adressait la parole à M. Ferrand. | la situation | une péripétie | le dénouement
+Jusqu’au jour où l’ascenseur tomba en panne avec lui et trois enfants à l’intérieur. | l’événement | la situation | le dénouement
+Depuis cette panne, M. Ferrand raconte chaque mercredi une histoire aux enfants. | le dénouement | la situation | l’événement
+— | ask=Quelle phrase contient l’événement qui lance le récit ? | Soudain, le tableau cligna des yeux. | Le musée fermait à dix-huit heures. | Le gardien aimait son travail tranquille.
+— | ask=Quelle phrase conviendrait au dénouement ? | Le gardien et le tableau devinrent amis pour toujours. | Le musée se trouvait au bout d’une impasse. | Le gardien courut vers l’alarme, mais elle était débranchée.
+— | ask=Quelle phrase ajoute un obstacle ? | Le bateau était prêt, mais la marée était déjà basse. | Le bateau était blanc et bleu. | Le bateau regagna le port sous les bravos.
+Elles touchaient presque au but quand un rocher leur barra la route. | une péripétie | la situation | le dénouement
+— | ask=Dans quel ordre raconte-t-on le plus souvent ? | situation, événement, péripéties, dénouement | événement, dénouement, situation, péripéties | péripéties, situation, dénouement, événement
+-- corrige
+Mais un matin, la rivière coula à l’envers. → l’événement | ask=Pourquoi ? | Un fait inattendu rompt la vie de tous les jours. | On décrit la vie de tous les jours. | Le problème est réglé.
+Le trésor n’était pas là : il fallait tout recommencer. → une péripétie | ask=Pourquoi ? | Un obstacle relance l’aventure. | Le personnage est présenté. | L’aventure est finie.
+Elle n’avait jamais quitté son île. → la situation | ask=Pourquoi ? | On apprend comment elle vivait avant l’aventure. | On apprend comment elle franchit un obstacle. | L’aventure est finie.
+Son vieil ennemi lui tendit enfin la main. → le dénouement | ask=Pourquoi ? | La dispute est réglée. | La dispute commence. | Le décor est posé.
+— | ask=À quoi servent les péripéties ? | À faire durer le suspense. | À présenter le personnage. | À régler le problème.
+— | ask=Pourquoi montrer une vie ordinaire au début ? | Pour que l’événement surprenne davantage. | Pour donner la fin tout de suite. | Pour éviter de parler du personnage.
+== Imparfait ou passé simple ? | ch | ask=Quel verbe convient dans ce récit au passé ? | fill=v | hint=Le décor, ce qui dure ou se répète : imparfait. L’action qui fait avancer le récit : passé simple.
+-- aide
+Soudain, la vitre ___ en éclats. | hint=Une action brusque : voler au passé simple. | vola | volait | vole
+Chaque soir, le vieil homme ___ la grande horloge. | hint=Cela se répète : remonter à l’imparfait. | remontait | remonta | remonte
+Le brouillard ___ déjà la vallée quand les soldats arrivèrent. | hint=Le décor dure : couvrir à l’imparfait. | couvrait | couvrit | couvre
+À minuit précis, les douze statues ___ les yeux. | hint=Une action soudaine : ouvrir au passé simple, avec « les statues ». | ouvrirent | ouvraient | ouvrent
+Elle attrapa la lanterne et ___ dans le tunnel. | hint=Une deuxième action suit la première : descendre au passé simple. | descendit | descendait | descend
+Les murs ___ humides et sentaient la terre. | hint=On décrit : être à l’imparfait. | étaient | furent | sont
+-- seul
+Il pleuvait depuis des heures. Tout à coup, la digue ___. | céda | cédait | cède
+Chaque hiver, des loups ___ autour du village. | rôdaient | rôdèrent | rôdent
+Le messager descendit de cheval, ___ son casque et parla. | ôta | ôtait | ôte
+La salle ___ vide ; seule une chaise traînait près du mur. | était | fut | est
+D’un seul coup, toutes les bougies ___. | s’éteignirent | s’éteignaient | s’éteignent
+Comme tous les soirs, la gardienne ___ ses clés en fredonnant. | comptait | compta | compte
+Au troisième appel, l’écho lui ___. | répondit | répondait | répond
+Des toiles d’araignée ___ du plafond et brillaient sous la lune. | pendaient | pendirent | pendent
+Puis Ismaël ___ une décision et claqua la porte. | prit | prenait | prend
+Pendant que les autres ___, Jeanne montait la garde. | dormaient | dormirent | dorment
+Le signal retentit ; aussitôt, les rameurs ___ vers le large. | repartirent | repartaient | repartent
+Le marchand ___ une cape usée et des souliers percés. | portait | porta | porte
+Au dixième essai, la clé ___ enfin dans la serrure. | tourna | tournait | tourne
+Tous les matins, la brume ___ du lac. | montait | monta | monte
+Dès que l’aigle ___, les lapins se cachèrent. | apparut | apparaissait | apparaît
+x: Les rues <étaient> désertes ; une silhouette traversa la place. | ask=Clique sur le verbe qui plante le décor. | hint=Il est à l’imparfait. | n=1
+x: La mer <grondait>, mais le capitaine garda le cap. | ask=Clique sur le verbe qui plante le décor. | hint=Il est à l’imparfait. | n=1
+x: Le feu crépitait doucement quand on <frappa> à la porte. | ask=Clique sur le verbe qui fait avancer l’action. | hint=Il est au passé simple. | n=1
+x: Le roi dormait ; un page <entra> sur la pointe des pieds. | ask=Clique sur le verbe qui fait avancer l’action. | hint=Il est au passé simple. | n=1
+— | fill= | ask=Quelle phrase fait avancer le récit ? | La trappe s’ouvrit sous ses pieds. | La pièce sentait le moisi. | De vieux livres couvraient les murs.
+-- corrige
+La nuit tombait. Un cri déchira le silence. | fill= | ask=Pourquoi « déchira » est-il au passé simple ? | C’est une action soudaine. | C’est le décor. | C’est une habitude.
+Il lisait quand le téléphone sonna. | fill= | ask=Quelle action était déjà commencée ? | lire | sonner | aucune des deux
+Ils coururent, sautèrent le fossé et disparurent. | fill= | ask=Que montrent les trois passés simples ? | Des actions qui s’enchaînent. | Des actions qui se répètent chaque jour. | Un décor immobile.
+Le château dominait la plaine. | fill= | ask=Pourquoi « dominait » est-il à l’imparfait ? | Il décrit le paysage. | Il raconte une action brusque. | Il annonce l’avenir.
+Chaque été, elle plongeait du grand rocher. | fill= | ask=Qu’est-ce qui change avec « Ce jour-là, elle plongea » ? | L’action n’a lieu qu’une fois. | L’action se répète plus souvent. | L’action se passe dans l’avenir.
+— | fill= | ask=Dans un récit au passé, à quoi sert le passé simple ? | À faire avancer les actions. | À décrire un paysage. | À parler d’une habitude.
+== Je fais parler mes personnages | ch | ask=Quel verbe de parole convient ? | fill=v | hint=Le verbe de parole fait entendre le ton : crier, murmurer, demander, répondre…
+-- aide
+« Où est passé mon chapeau ? » ___ Victor. | hint=Il pose une question. | demanda | répondit | ordonna
+« Quelle heure est-il ? — Presque midi », ___ la vendeuse. | hint=Quelqu’un vient de lui poser une question. | répondit | demanda | supplia
+« Approchez sans bruit », ___ la guide à voix basse. | hint=Elle parle tout bas. | murmura | hurla | tonna
+« Ne me laissez pas ici, je vous en prie ! » ___ le prisonnier. | hint=Il implore les autres. | supplia | ordonna | plaisanta
+« Tu viens ? demanda Salomé. — J’arrive ! » | fill= | hint=Combien de personnages parlent ? | ask=À quoi sert le tiret ? | À montrer qu’un autre personnage prend la parole. | À montrer que le dialogue est fini. | À séparer les mots d’une liste.
+« Il neige ! » s’écria Théo. | fill= | hint=Cherche ce qui est entre les guillemets. | ask=Quelles sont les paroles du personnage ? | Il neige ! | s’écria | Théo
+-- seul
+« Au voleur ! » ___ le bijoutier. | hurla | chuchota | demanda
+« Rangez vos armes immédiatement », ___ la générale. | ordonna | supplia | plaisanta
+« Combien coûte ce globe ? » ___ la cliente. | demanda | répondit | ordonna
+« C’est vrai, c’est moi qui ai cassé le vase », ___ Gabin. | avoua | demanda | ordonna
+« J’ai gagné ! J’ai gagné ! » ___ Fatou. | s’exclama | se lamenta | se plaignit
+« Quel dommage, tout est perdu », ___ le jardinier. | soupira | ordonna | se réjouit
+« As-tu vu ma boussole ? — Non, jamais », ___ Octave. | répondit | demanda | ordonna
+« Je reviendrai avant l’hiver, c’est juré », ___ le marin. | promit | demanda | refusa
+« C’est toujours moi qui fais la vaisselle ! » ___ Ulysse. | protesta | remercia | questionna
+« Chut, il dort », ___ l’infirmière. | chuchota | hurla | tonna
+« Et si nous prenions le sentier de gauche ? » ___ Clarisse. | proposa | refusa | avoua
+x: « Le pont est coupé », <annonça> le garde. | ask=Clique sur le verbe de parole. | hint=Il est hors des guillemets, juste avant celui qui parle. | n=1
+x: « J’ai trop froid, <gémit> Léonie, rentrons. » | ask=Clique sur le verbe de parole. | hint=Il est juste avant le prénom de celle qui parle. | n=1
+x: « Qui frappe ? <grogna> l’aubergiste. — Un voyageur perdu ! » | ask=Clique sur le verbe de parole. | hint=Il est juste avant celui qui parle. | n=1
+« Suivez-moi », dit Boris. Il poussa la grille. | fill= | ask=Où s’arrêtent les paroles de Boris ? | après « Suivez-moi » | après « Boris » | après « la grille »
+« Tu as la carte ? demanda Iris. — Oui, répondit Adam. — Alors, partons ! » | fill= | ask=Qui dit « Alors, partons ! » ? | Iris | Adam | le narrateur
+— | fill= | ask=Quels signes ouvrent et ferment un dialogue ? | les guillemets | les parenthèses | les points d’exclamation
+— | fill= | ask=Quelle phrase fait entendre les paroles exactes de Paul ? | « Je t’attends », dit Paul. | Paul dit qu’il attendait. | Paul attendait depuis une heure.
+« Je suis perdu », dit l’enfant. | fill= | ask=Quel verbe montre qu’il pleure en parlant ? | sanglota | ricana | annonça
+« Quel drôle de chapeau », dit le duc. | fill= | ask=Quel verbe montre qu’il se moque ? | ricana | gémit | supplia
+-- corrige
+« Halte ! » tonna la sentinelle. | fill= | ask=Que montre le verbe « tonner » ? | La sentinelle parle très fort. | La sentinelle parle tout bas. | La sentinelle pose une question.
+« Je n’ai rien fait », dit-elle en baissant les yeux. | fill= | ask=À quoi sert « en baissant les yeux » ? | À montrer son attitude pendant qu’elle parle. | À dire à qui elle parle. | À montrer qu’un autre personnage parle.
+Elle ouvrit et dit : « Entrez donc ! » | fill= | ask=À quoi servent les deux-points ? | À annoncer les paroles. | À terminer la phrase. | À montrer la surprise.
+« Qui est là ? demanda Zacharie. — Ton cousin. » | fill= | ask=Qui répond à la question ? | le cousin | Zacharie | le narrateur
+— | fill= | ask=À quoi sert un court dialogue dans un récit ? | À rendre la scène plus vivante. | À remplacer le dénouement. | À supprimer le problème.
+— | fill= | ask=Pourquoi ne pas écrire « dit » à chaque réplique ? | Un verbe plus précis fait entendre le ton. | « dit » ne s’emploie jamais dans un récit. | « dit » n’est pas un verbe de parole.
+== J’évite les répétitions | ch | ask=Que faut-il écrire pour reprendre sans répéter ? | fill=v | hint=J’emploie un pronom (il, elle, la, lui…) ou un autre groupe nominal, et on sait toujours de qui je parle.
+-- aide
+La comtesse reçut une lettre. ___ pâlit en la lisant. | hint=La comtesse : féminin, une seule. | Elle | Il | Elles
+Un tigre barrait le sentier. ___ montra les crocs. | hint=Quel autre nom peut désigner un tigre ? | Le fauve | Le rongeur | L’insecte
+Basile ramassa les pièces et ___ glissa dans sa poche. | hint=Il glissa quoi ? les pièces : un COD au pluriel. | les | la | leur
+L’explorateur croisa deux bergers. Il ___ demanda son chemin. | hint=Il demanda à qui ? à eux : un COI au pluriel. | leur | les | lui
+Marguerite possédait un violon ancien. ___ valait une fortune. | hint=Quel mot plus général peut désigner un violon ? | L’instrument | Le meuble | Le bijou
+Le médecin et sa fille habitaient au port. ___ partageaient un petit logement. | hint=Un homme et une fille ensemble : masculin pluriel. | Ils | Elles | Il
+-- seul
+L’avion perdait de l’altitude. ___ se posa dans un champ. | L’appareil | Le navire | Le wagon
+Les sirènes chantaient. ___ attiraient les marins. | Elles | Ils | Elle
+Le dragon ouvrit un œil. ___ cracha une flamme bleue. | Le monstre | Le chevalier | Le fleuve
+Armelle trouva un vieux coffre. Elle ___ traîna jusqu’au salon. | le | la | lui
+Le roi appela son ministre et ___ confia un secret. | lui | le | leur
+La tempête se leva. ___ arracha les toits. | L’ouragan | L’arc-en-ciel | Le brouillard
+Sarah franchit la ligne la première. ___ leva les bras. | La championne | L’arbitre | La spectatrice
+Les deux frères se ressemblaient. ___ portaient la même veste. | Ils | Elles | Il
+Le chirurgien enfila ses gants. ___ s’approcha du blessé. | Le médecin | Le malade | Le pharmacien
+Elle cueillit des mûres et ___ offrit à son voisin. | les | la | leur
+La jument refusait d’avancer. ___ tapait du sabot. | L’animal | Le cavalier | La selle
+Le Nil débordait. ___ recouvrait les champs. | Le fleuve | L’étang | Le volcan
+Quand leur oncle arriva, les enfants ___ sautèrent au cou. | lui | le | leur
+Un chêne dominait la clairière. ___ avait deux cents ans. | L’arbre | Le buisson | La fleur
+x: Noémie aperçut un faon. <Il> tremblait sous un buisson. | ask=Clique sur le pronom qui remplace « un faon ». | hint=Qui tremblait ? | n=1
+x: Le cuisinier goûta la sauce, puis il <la> sala. | ask=Clique sur le pronom qui remplace « la sauce ». | hint=Il sala quoi ? | n=1
+x: Un aigle se posa sur le mât. Cet <oiseau> portait une bague. | ask=Clique sur le nom qui reprend « un aigle ». | hint=Un aigle, c’est une sorte de… | n=1
+Hugo et Martin entrèrent. Il alluma la lampe. | fill= | ask=Pourquoi ce passage n’est-il pas clair ? | « Il » peut désigner Hugo ou Martin. | On ne sait pas qui entre. | On ne sait pas ce qui est allumé.
+La voleuse sauta la grille. | fill= | ask=Quelle suite évite la répétition ? | La fugitive disparut dans la nuit. | La voleuse disparut dans la nuit. | Cette voleuse disparut dans la nuit.
+Le lac était gelé. | fill= | ask=Quelle suite évite la répétition ? | Il brillait comme un miroir. | Le lac brillait comme un miroir. | Ce lac brillait comme un miroir.
+-- corrige
+Arthur aida sa voisine. Il lui porta ses sacs. | fill= | ask=Qui est « lui » ? | la voisine | Arthur | les sacs
+La louve grogna : elle protégeait ses petits. | fill= | ask=Que remplace « elle » ? | la louve | ses petits | le mot « grogna »
+Le peintre posa son pinceau. L’artiste sourit. | fill= | ask=Pourquoi écrire « L’artiste » ? | Pour reprendre « le peintre » sans le répéter. | Pour présenter un nouveau lieu. | Pour parler du pinceau.
+Léa parla à Inès. Inès rougit. | fill= | ask=Pourquoi ne pas écrire « Elle rougit » ? | On ne saurait pas laquelle des deux rougit. | « Elle » ne peut pas remplacer un prénom. | « Elle » est un pronom au pluriel.
+Le château apparut. La forteresse semblait abandonnée. | fill= | ask=Qu’apporte le mot « forteresse » ? | Il évite la répétition et fait voir de hauts murs. | Il annonce un deuxième château. | Il dit à quel moment on arrive.
+— | fill= | ask=Que faut-il vérifier quand on emploie un pronom ? | Le lecteur sait tout de suite qui il remplace. | Il est toujours au début de la phrase. | Il est plus long que le nom.
+== Je montre ce qu’il ressent | ch | ask=Que ressent le personnage ? | hint=J’observe le corps, les gestes, la voix ou les pensées.
+-- aide
+Il serra les poings et ses joues devinrent écarlates. | hint=Des poings serrés, un visage rouge… | la colère | la tristesse | l’ennui
+Elle sauta sur place en battant des mains. | hint=Quand bat-on des mains ? | la joie | la peur | la fatigue
+Ses dents claquaient ; il n’osait plus respirer. | hint=Il voudrait qu’on ne l’entende pas. | la peur | la fierté | la joie
+Il bâilla, regarda la pendule, puis la regarda encore. | hint=Il trouve le temps long. | l’ennui | la colère | la surprise
+Samira est fière. | hint=Comment se tient-elle ? | ask=Quelle phrase montre ce sentiment sans le nommer ? | Samira relève le menton, la médaille contre son cœur. | Samira est vraiment très fière. | Samira ressent une grande fierté.
+Le garçon était triste. | hint=Que voit-on sur son visage ? | ask=Quelle phrase montre ce sentiment sans le nommer ? | Ses yeux s’embuèrent et il baissa la tête. | Le garçon était bien triste. | La tristesse du garçon était immense.
+-- seul
+Elle resta bouche bée, les yeux écarquillés. | la surprise | l’ennui | la honte
+Il repoussa son assiette en faisant la grimace. | le dégoût | la joie | la fierté
+Rouge jusqu’aux oreilles, il fixa le bout de ses chaussures. | la honte | la fierté | la joie
+Elle tournait en rond et regardait son téléphone toutes les minutes. | l’inquiétude | le dégoût | la honte
+Un poids énorme quitta ses épaules ; il respira enfin. | le soulagement | la colère | la honte
+Il claqua la porte et jeta son cartable contre le mur. | la colère | la timidité | la joie
+Une larme tomba sur la vieille photo qu’elle tenait. | la tristesse | la colère | le dégoût
+Il bomba le torse et montra son dessin à toute la classe. | la fierté | la honte | la peur
+Recroquevillée sous la couverture, elle écoutait les pas se rapprocher. | la peur | la fierté | le dégoût
+Le vieux roi est en colère. | ask=Quelle phrase montre ce sentiment sans le nommer ? | Le vieux roi frappe le sol de son sceptre. | Le vieux roi est très en colère. | Le vieux roi éprouve de la colère.
+Nadir avait peur. | ask=Quelle phrase montre ce sentiment sans le nommer ? | Le sang de Nadir se glaça. | Nadir avait terriblement peur. | La peur de Nadir était grande.
+Clémence était heureuse. | ask=Quelle phrase montre ce sentiment sans le nommer ? | Clémence dévala l’escalier en chantant. | Clémence était très heureuse. | Le bonheur de Clémence était grand.
+Le perdant est déçu. | ask=Quelle phrase montre ce sentiment sans le nommer ? | Le perdant laisse retomber ses épaules. | Le perdant est extrêmement déçu. | Le perdant ressent de la déception.
+Timothée est timide. | ask=Quelle phrase montre ce trait de caractère sans le nommer ? | Timothée répond sans lever les yeux. | Timothée est vraiment timide. | La timidité de Timothée est grande.
+La reine était impatiente. | ask=Quelle phrase montre ce sentiment sans le nommer ? | La reine tapotait l’accoudoir du bout des doigts. | La reine était bien impatiente. | L’impatience de la reine était grande.
+— | ask=Quelle phrase fait entendre une pensée du personnage ? | « Et si personne ne venait ? » songea Lise. | Lise portait un gilet rayé. | Lise ferma la fenêtre.
+— | ask=Quelle phrase fait ressentir le froid ? | Ses doigts engourdis n’arrivaient plus à tenir la corde. | La corde mesurait dix mètres. | Il attacha la corde au rocher.
+— | ask=Quelle comparaison exprime la peur ? | Il tremblait comme une feuille. | Il mangeait comme un ogre. | Il était têtu comme une mule.
+— | ask=Quelle comparaison exprime la joie ? | Elle était gaie comme un pinson. | Elle était muette comme une carpe. | Elle était rouge comme une tomate.
+La lettre tant attendue était là ! Il l’ouvrit en riant. | la joie | la honte | l’ennui
+-- corrige
+Sa main tremblait sur la poignée de la cave. | ask=Pourquoi cette phrase est-elle réussie ? | Elle montre la peur sans la nommer. | Elle explique d’où vient la cave. | Elle nomme le sentiment du personnage.
+Lucien souriait, mais ses yeux restaient tristes. | ask=Que comprend le lecteur ? | Lucien cache sa peine. | Lucien est très heureux. | Lucien a sommeil.
+« Pourvu qu’il revienne », pensait Hanna. | ask=À quoi sert cette pensée ? | À faire partager l’inquiétude d’Hanna. | À décrire le lieu. | À raconter le retour du personnage.
+Sans un mot, elle referma le livre d’un coup sec. | ask=Que laisse deviner ce geste ? | Elle est agacée. | Elle est amusée. | Elle est rassurée.
+— | ask=Pourquoi montrer un sentiment par un geste ? | Le lecteur le devine et imagine la scène. | Le lecteur sait à quelle heure cela se passe. | Le lecteur oublie le personnage.
+Il jeta la médaille au fond d’un tiroir sans la regarder. | ask=Que laisse deviner ce geste ? | Il n’est pas fier de cette médaille. | Il adore cette médaille. | Il veut la montrer à tous.
+== J’améliore mon récit | ch | ask=Quel conseil faut-il donner à l’auteur ? | hint=Je vérifie : les étapes, les temps, les répétitions, le dialogue, les sentiments.
+-- aide
+Le gardien ferma le zoo. Il entend un cri. Il courut vers les cages. | hint=Un verbe n’est pas au même temps que les autres. | écrire « entendit » au lieu de « entend » | écrire « ferme » au lieu de « ferma » | supprimer les cages
+Vadim plongea. L’eau fut glacée. Il remonta aussitôt. | hint=Quel verbe décrit ? | écrire « était » au lieu de « fut » | écrire « plongeait » au lieu de « plongea » | écrire « remontait » au lieu de « remonta »
+La duchesse entra. La duchesse salua. La duchesse s’assit. | hint=Un groupe revient trois fois. | varier : elle, la vieille dame… | dire qui entra | mettre le dernier verbe au présent
+Marius était prisonnier au fond d’un puits. Le soir, il dînait chez lui. | hint=Que s’est-il passé entre les deux phrases ? | raconter comment il s’échappe | dire où il est prisonnier | dire qui est le personnage
+« Où vas-tu ? — Au moulin. — Tu reviens quand ? — Ce soir. » | hint=Entend-on qui parle ? | dire qui parle et sur quel ton | enlever les tirets | enlever les guillemets
+Alice vit le fantôme. Elle eut peur. Elle partit. | hint=La peur est nommée, mais on ne la voit pas. | montrer la peur d’Alice par son corps | dire qui voit le fantôme | mettre les verbes au futur
+-- seul
+Les pirates accostèrent. Ils creusent le sable. Ils trouvèrent un coffre. | écrire « creusèrent » au lieu de « creusent » | écrire « accostent » au lieu de « accostèrent » | supprimer le coffre
+La lune brilla. Les chats dormaient. Un bruit réveilla la rue. | écrire « brillait » au lieu de « brilla » | écrire « réveillait » au lieu de « réveilla » | écrire « dorment » au lieu de « dormaient »
+Le détective entra. Le détective regarda le tapis. Le détective sourit. | varier : il, l’enquêteur… | dire qui regarda le tapis | mettre le dernier verbe au futur
+Ondine ouvrit la porte interdite. Fin. | raconter ce qu’elle découvre | dire qui ouvrit la porte | supprimer la porte
+« Rends-moi ma clé ! — Jamais ! — Je t’en prie ! » | dire qui parle et sur quel ton | supprimer les points d’exclamation | remplacer les tirets par des parenthèses
+Nils reçut la coupe du vainqueur. Il était content. | montrer la joie de Nils par un geste | dire ce que Nils reçut | dire qui était content
+Il y avait une tour. Il y avait un pont. Il y avait un fossé. | remplacer « il y avait » par des verbes précis | mettre les verbes au futur | supprimer la tour
+Firmin arriva au sommet. Il enfila ses chaussures. Il quitta le refuge. | remettre les actions dans l’ordre | dire qui arriva au sommet | mettre les verbes au présent
+Elle les suivit. Ils la virent. Elle s’enfuit. | dire qui sont les personnages | ajouter d’autres pronoms | mettre les verbes au présent
+Le bal commença. Céline perd sa bague. Elle la chercha partout. | écrire « perdit » au lieu de « perd » | écrire « cherche » au lieu de « chercha » | supprimer la bague
+Le village fut au bord d’une falaise. Un jour, la falaise s’effondra. | écrire « était » au lieu de « fut » | écrire « s’effondrait » au lieu de « s’effondra » | supprimer « Un jour »
+Gaspard monta dans le train. Gaspard prit sa place. Gaspard s’endormit. | varier : il, le jeune voyageur… | dire qui monta dans le train | mettre le dernier verbe au présent
+Perdue en mer, Yuna n’avait plus de rames. Le lendemain, elle était à l’école. | raconter comment elle est sauvée | dire où elle était perdue | dire qui était perdue
+Le lion s’échappa du cirque. Le dompteur le suivit jusqu’à la gare. | écrire le dénouement | dire qui s’échappa | ajouter un événement au début
+Colin habitait un phare. Il se levait tôt. Il pêchait. Il se couchait. | ajouter un événement qui change tout | dire où habitait Colin | mettre les verbes au futur
+Élise dit : « Viens. » Marc dit : « Non. » Élise dit : « Pourquoi ? » | remplacer « dit » par des verbes de parole précis | enlever les guillemets | dire qui parle
+Un inconnu entra. Toute la salle s’arrêta de parler. Rosa ressentit de la peur. | montrer la peur de Rosa par son corps | dire qui ressentit de la peur | dire ce que fit la salle
+La neige tombait. Un loup hurla. Armand allume un feu. | écrire « alluma » au lieu de « allume » | écrire « hurle » au lieu de « hurla » | supprimer le loup
+Éléonore paya la marchande. Elle choisit un tissu. Elle entra dans la boutique. | remettre les actions dans l’ordre | dire qui paya | mettre les verbes au présent
+Il y avait un monstre dans la cave. | décrire le monstre : sa taille, sa peau, sa voix | dire où était le monstre | mettre le verbe au futur
+-- corrige
+Le conseiller sourit au roi. Le traître cachait une lettre. | ask=Qu’apprend-on grâce à « Le traître » ? | Le conseiller trompe le roi. | Le conseiller est malade. | Le roi va voyager.
+Cyprien comptait ses pas. « Douze… treize… » murmura-t-il. | ask=Qu’est-ce qui rend ce passage vivant ? | On entend le personnage compter. | On connaît déjà la fin. | On ne sait pas qui parle.
+Le chien hurlait, la foudre frappa le toit, Anouk ferma les yeux. | ask=Pourquoi « hurlait » est-il à l’imparfait ? | L’action dure pendant que les autres arrivent. | L’action est la plus brusque. | L’action se passe après les autres.
+La porte était murée. La fenêtre aussi. L’eau montait. | ask=Quel est l’effet de ces phrases courtes ? | On sent le danger grandir. | On se sent rassuré. | On apprend que tout est réglé.
+Paul entra. « Te voilà ! » dit Mathis. Il sourit. | ask=Que faut-il rendre plus clair ? | qui sourit | qui entre | qui parle
+— | ask=Pourquoi relire son récit à voix haute ? | On entend les répétitions et les mots oubliés. | On n’a plus besoin de ponctuation. | On connaît l’avis des lecteurs.

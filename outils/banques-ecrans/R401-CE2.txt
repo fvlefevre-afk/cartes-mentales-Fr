@@ -1,0 +1,216 @@
+== À quel moment de l’histoire ? | ch | ask=À quel moment de l’histoire place-t-on cette phrase ? | hint=Le début présente. Le problème surprend. Les actions se suivent. La fin règle tout.
+-- aide
+Tous les matins, Nino donnait à manger aux poules de sa grand-mère. | hint=Qui ? Où ? Quand ? | le début | le problème | la fin
+Mais ce jour-là, le poulailler était vide ! | hint=Quelque chose ne va pas. | le problème | le début | la fin
+Nino a suivi les traces, puis il a regardé derrière la grange. | hint=Que fait le personnage ? | les actions | le début | la fin
+Enfin, toutes les poules sont rentrées et Nino a fermé la porte. | hint=Tout est réglé. | la fin | le début | le problème
+Aïcha habitait une petite maison au bord d’un canal. | hint=On présente le personnage et le lieu. | le début | les actions | la fin
+Soudain, l’eau a commencé à monter dans la rue. | hint=C’est inattendu et dangereux. | le problème | le début | la fin
+-- seul
+Un soir d’hiver, Malo décorait le grand sapin avec son petit frère. | le début | le problème | la fin
+Tout à coup, une branche a cassé. | le problème | le début | la fin
+Malo a pris une échelle, ensuite il a attaché la branche. | les actions | le début | la fin
+Depuis cette aventure, les deux frères prennent soin du vieux sapin. | la fin | le début | le problème
+Il y avait autrefois une sorcière qui vivait dans un chou. | le début | le problème | la fin
+Mais un matin, son chaudron est tombé en panne. | le problème | le début | la fin
+Elle a démonté le chaudron, puis elle a soufflé dedans. | les actions | le début | la fin
+Finalement, la soupe a chauffé et la sorcière a invité ses voisins. | la fin | le début | le problème
+C’était la rentrée ; Inès attendait le car devant sa maison. | le début | le problème | la fin
+Mais le car n’est pas venu. | le problème | le début | la fin
+Inès a frappé chez la voisine, puis elles ont téléphoné à l’école. | les actions | le début | la fin
+Un autre car est enfin arrivé : tout le monde a crié de joie. | la fin | le début | le problème
+— | ask=Quelle phrase commence l’histoire ? | Dans une forêt profonde vivait un ours musicien. | Alors l’ours a cherché son violon partout. | Depuis ce jour, l’ours joue pour toute la forêt.
+Mais un jour, quelqu’un a volé le violon de l’ours. | le problème | le début | la fin
+L’ours a d’abord traversé la rivière, ensuite il a escaladé la colline. | les actions | le début | la fin
+L’ours a retrouvé son violon et il a joué pour tous ses amis. | la fin | le problème | le début
+— | ask=Quelle phrase raconte le problème ? | Mais le vent a emporté la tente. | Yanis campait avec sa cousine. | Enfin, les cousins se sont endormis.
+Au milieu de la nuit, quelque chose a gratté contre la tente. | le problème | le début | la fin
+Yanis a allumé sa lampe, puis il a ouvert la tente sans bruit. | les actions | le début | la fin
+Ce n’était qu’un hérisson ! Rassurés, les cousins se sont endormis. | la fin | le début | le problème
+-- corrige
+Mais la clé était coincée dans la serrure. → le problème | ask=Pourquoi ? | Quelque chose empêche le personnage d’avancer. | On apprend où habite le personnage. | L’histoire est terminée.
+Rosalie était boulangère dans un village de montagne. → le début | ask=Pourquoi ? | On apprend qui est le personnage et où il vit. | Une surprise arrive. | Le problème est réglé.
+Elle a chaussé ses skis, puis elle a descendu la pente. → les actions | ask=Pourquoi ? | On raconte ce qu’elle fait, dans l’ordre. | On décrit le lieu. | L’histoire est terminée.
+Tout le village a enfin mangé du pain chaud. → la fin | ask=Pourquoi ? | Le problème est réglé. | Le problème commence. | On présente le personnage.
+— | ask=À quoi sert le début d’une histoire ? | À dire qui, où et quand. | À régler le problème. | À raconter la dernière action.
+— | ask=À quoi sert le problème dans une histoire ? | À donner envie de lire la suite. | À dire au revoir au lecteur. | À montrer que tout est réglé.
+== Je décris le décor | ch | ask=Quel verbe convient pour décrire dans une histoire au passé ? | fill=v | hint=Pour dire comment c’était, j’écris mes verbes à l’imparfait.
+-- aide
+Dehors, le vent ___ très fort. | hint=souffler à l’imparfait. | soufflait | souffle | soufflera
+Les grilles du parc ___ fermées. | hint=être à l’imparfait, avec « les grilles ». | étaient | sont | seront
+Ce matin-là, Nina ___ froid aux mains. | hint=avoir à l’imparfait. | avait | a | aura
+Des feuilles rouges ___ dans l’air. | hint=danser à l’imparfait, avec « des feuilles ». | dansaient | dansent | danseront
+Nous ___ dans une caravane bleue. | hint=voyager à l’imparfait, avec « nous ». | voyagions | voyageons | voyagerons
+La cuisine ___ le chocolat chaud. | hint=sentir à l’imparfait. | sentait | sent | sentira
+-- seul
+Cette nuit-là, la lune ___ toute ronde. | était | est | sera
+Des bateaux ___ dans le port. | flottaient | flottent | flotteront
+Le vieux facteur ___ un vélo jaune. | avait | a | aura
+Mon grand-père ___ toujours la même chanson. | chantait | chante | chantera
+Les marches ___ sous nos pas. | craquaient | craquent | craqueront
+Il ___ très chaud dans la grange. | faisait | fait | fera
+Tu ___ tout près de la gare. | habitais | habites | habiteras
+Les rideaux ___ dans le courant d’air. | bougeaient | bougent | bougeront
+Vous ___ peur du noir. | aviez | avez | aurez
+Au fond du jardin, une fontaine ___ doucement. | coulait | coule | coulera
+Je ___ dans une chambre minuscule. | dormais | dors | dormirai
+Les voisins ___ leur linge au soleil. | étendaient | étendent | étendront
+Un gros nuage noir ___ au-dessus du stade. | restait | reste | restera
+À cette époque, nous ___ très jeunes. | étions | sommes | serons
+La maîtresse ___ un chapeau à plumes. | portait | porte | portera
+x: Le chien <ronflait> quand le voisin a sonné. | ask=Clique sur le verbe à l’imparfait. | hint=Quel verbe décrit ce qui dure ? | n=1
+x: Nous avons plié la tente, car il <pleuvait>. | ask=Clique sur le verbe à l’imparfait. | hint=Quel verbe dit le temps qu’il faisait ? | n=1
+x: Léo a ouvert la fenêtre : la mer <scintillait>. | ask=Clique sur le verbe à l’imparfait. | hint=Quel verbe dit comment était la mer ? | n=1
+— | fill= | ask=Quelle phrase décrit le décor ? | Une odeur de soupe flottait dans la cuisine. | Tout à coup, Lou a crié. | Ensuite, Lou a mangé sa soupe.
+— | fill= | ask=Quelle phrase décrit le personnage ? | Il avait une longue barbe grise. | Il a ouvert la boîte. | Puis il est parti.
+-- corrige
+La maison sentait la cire. | fill= | ask=Pourquoi ce verbe est-il à l’imparfait ? | On décrit comment c’était. | On raconte ce qui arrivera demain. | On raconte une action rapide.
+Les enfants avaient des bonnets de laine. | fill= | ask=À quoi sert cette phrase ? | À décrire les personnages. | À annoncer le problème. | À régler le problème.
+La forêt était sombre et silencieuse. | fill= | ask=À quoi sert cette phrase ? | À faire voir le lieu. | À faire parler un personnage. | À dire que tout est réglé.
+Hugo marchait en sifflant. | fill= | ask=Que montre l’imparfait ici ? | L’action dure un moment. | L’action se passera demain. | L’action se passe maintenant.
+Chaque dimanche, ma tante jouait du tambour. | fill= | ask=Que montre l’imparfait ici ? | Cela se passait souvent. | Cela s’est passé une seule fois. | Cela se passera bientôt.
+Les vagues étaient hautes. | fill= | ask=Quand cela se passe-t-il ? | Dans le passé. | Maintenant. | Plus tard.
+== Je raconte les actions | ch | ask=Quel verbe convient pour raconter une action passée ? | fill=v | hint=Au passé composé : avoir ou être, puis le participe passé.
+-- aide
+Tout à coup, la cloche ___. | hint=sonner : avoir + sonné. | a sonné | sonnait | sonnera
+Alors Nino ___ la lettre. | hint=ouvrir : avoir + ouvert. | a ouvert | ouvre | ouvrira
+Puis elle ___ par la fenêtre. | hint=sortir : être + sortie, avec « elle ». | est sortie | sort | sortira
+Hier, nous ___ très vite. | hint=courir : avoir + couru. | avons couru | courons | courrons
+Les pirates ___ sur l’île. | hint=arriver : être + arrivés, avec « les pirates ». | sont arrivés | arrivent | arriveront
+Ensuite, j’___ la corde. | hint=attraper : avoir + attrapé. | ai attrapé | attrape | attraperai
+-- seul
+Soudain, le chien ___ devant la grille. | a aboyé | aboyait | aboiera
+Le chevalier ___ sur son cheval. | est monté | monte | montera
+Puis il ___ le pont. | a traversé | traverse | traversera
+Les deux amies ___ un tunnel dans le sable. | ont creusé | creusent | creuseront
+Ce soir-là, tu ___ la vérité. | as dit | dis | diras
+La petite chèvre ___ dans le fossé. | est tombée | tombe | tombera
+Alors Samir ___ à l’aide. | a crié | crie | criera
+Vous ___ la porte à double tour. | avez fermé | fermez | fermerez
+Ensuite, les singes ___ tous les chapeaux. | ont pris | prennent | prendront
+Brusquement, la glace ___. | a craqué | craquait | craquera
+Mes parents ___ au milieu de la nuit. | sont partis | partent | partiront
+D’abord, Jade ___ le mur. | a escaladé | escalade | escaladera
+Puis le géant ___ au fond de la vallée. | est descendu | descend | descendra
+Enfin, nous ___ la sortie. | avons trouvé | trouvons | trouverons
+Un matin, je ___ dans la cabane sans frapper. | suis entré | entre | entrerai
+x: La nuit tombait quand Paul <a> <vu> une lueur. | ask=Clique sur les deux mots du verbe au passé composé. | hint=avoir + le participe passé. | n=2
+x: Il pleuvait ; les oiseaux <sont> <restés> au nid. | ask=Clique sur les deux mots du verbe au passé composé. | hint=être + le participe passé. | n=2
+x: Le feu brûlait et la bûche <a> <roulé> sur le tapis. | ask=Clique sur les deux mots du verbe au passé composé. | hint=avoir + le participe passé. | n=2
+— | fill= | ask=Quelle phrase raconte une action ? | Lou a lancé la balle par-dessus le mur. | Lou avait les cheveux courts. | Le mur était très haut.
+— | fill= | ask=Quelle phrase est au passé composé ? | Le clown est parti en courant. | Le clown partait en courant. | Le clown partira en courant.
+-- corrige
+Elle est montée dans le grenier. | fill= | ask=Pourquoi y a-t-il un e à la fin de « montée » ? | Avec être, le participe s’accorde avec « elle ». | Le verbe est au futur. | Le mot « grenier » est au masculin.
+Soudain, un hibou a crié. | fill= | ask=Pourquoi ce verbe est-il au passé composé ? | On raconte une action passée. | On décrit le décor. | On parle de demain.
+Nous avons préparé un piège. | fill= | ask=Comment est fait ce verbe au passé composé ? | avoir + le participe passé | être + le participe passé | avoir + l’infinitif
+Il dormait. On a frappé à la porte. | fill= | ask=Quel verbe raconte l’action soudaine ? | a frappé | dormait | les deux verbes
+Les pompiers sont arrivés. | fill= | ask=À quoi sert cette phrase dans l’histoire ? | À raconter une action. | À décrire le paysage. | À présenter le lieu.
+Lina a ri, puis elle a chanté. | fill= | ask=Dans quel ordre se passent les actions ? | Elle rit, puis elle chante. | Elle chante, puis elle rit. | Elle rit et elle chante en même temps.
+== Je relie mes phrases | ch | ask=Quel mot convient ? | fill=v | hint=D’abord commence. Puis, ensuite continuent. Soudain surprend. Mais oppose. Enfin termine.
+-- aide
+___, Zoé a lavé les fraises. Ensuite, elle a ajouté le sucre. | hint=C’est la première action. | D’abord | Enfin | Tout à coup
+Karim a mis son casque, ___ il est monté sur son vélo. | hint=La deuxième action vient juste après. | puis | autrefois | demain
+Tout était silencieux. ___, quelqu’un a crié. | hint=C’est une surprise. | Soudain | D’abord | Demain
+Le train a roulé toute la nuit. ___, au matin, il est arrivé. | hint=C’est la fin du voyage. | Enfin | D’abord | Autrefois
+Elle voulait sortir, ___ la porte était bloquée. | hint=Quelque chose l’en empêche. | mais | d’abord | ensuite
+Noé s’est couché tôt. ___, il s’est levé avec le soleil. | hint=Une nuit a passé. | Le lendemain | D’abord | Autrefois
+-- seul
+La classe était calme. ___, une guêpe est entrée. | Tout à coup | D’abord | Autrefois
+___, on plante la graine ; ensuite, on l’arrose. | D’abord | Enfin | Soudain
+Nous avons plié la tente, ___ nous avons repris la route. | puis | autrefois | demain
+Le lion avait faim, ___ il n’a pas mangé la souris. | mais | d’abord | ensuite
+Après trois jours de tempête, le soleil est ___ revenu. | enfin | d’abord | autrefois
+___, les dinosaures vivaient sur la Terre. | Il y a très longtemps | Demain | Tout à coup
+Léna a perdu une dent samedi. ___, dimanche, elle a trouvé une pièce. | Le lendemain | La veille | Autrefois
+Papa préparait le repas. ___, nous mettions la table. | Pendant ce temps | Le lendemain | Autrefois
+L’ogre a mangé dix tartes, ___ il est allé se coucher. | puis | d’abord | demain
+Le spectacle a duré deux heures. ___, tout le monde est rentré. | À la fin | Au début | Autrefois
+___, le magicien montre son chapeau vide ; puis il en sort un lapin. | D’abord | Enfin | À la fin
+Je voulais dormir, ___ mon frère jouait de la trompette. | mais | d’abord | ensuite
+La voiture roulait bien. ___, un pneu a éclaté. | Soudain | D’abord | Demain
+Elle a écrit la lettre, ___ elle l’a postée. | ensuite | autrefois | demain
+Nous avons marché deux jours. ___, nous avons vu la mer ! | Enfin | D’abord | Demain
+Idris a semé des radis. ___, il les a mangés. | Un mois plus tard | Une seconde plus tard | Autrefois
+— | fill= | ask=Quel mot annonce une surprise ? | tout à coup | ensuite | enfin
+— | fill= | ask=Quel mot annonce la dernière action ? | enfin | d’abord | soudain
+mo: Enfin, nous avons mangé le gâteau. | hint=La phrase commence par le mot du temps.
+mo: Puis nous avons fermé la porte. | hint=La phrase commence par le mot du temps.
+-- corrige
+Soudain, le pont a bougé. | fill= | ask=À quoi sert « Soudain » ? | À annoncer une surprise. | À annoncer la première action. | À dire que cela arrivait souvent.
+D’abord, Lila a mis son gilet. | fill= | ask=À quoi sert « D’abord » ? | À annoncer la première action. | À annoncer la dernière action. | À annoncer une surprise.
+Enfin, la barque a touché la rive. | fill= | ask=Que montre « Enfin » ? | L’attente est finie. | L’histoire commence. | Cela se passera demain.
+Tom a plongé, puis Ali a plongé. | fill= | ask=Qui a plongé en premier ? | Tom | Ali | les deux ensemble
+Il avait peur, mais il a avancé. | fill= | ask=À quoi sert « mais » ? | À opposer deux idées. | À dire quand cela se passe. | À annoncer la fin.
+Pendant que le roi mangeait, le chat volait le poisson. | fill= | ask=Que montre « Pendant que » ? | Les deux actions se passent en même temps. | Le roi mange après le vol. | Le chat vole le poisson avant le repas.
+== Je choisis un mot précis | ch | ask=Quel mot précis peut remplacer « {x} » ? | hint=Je choisis le mot qui va avec la phrase et qui fait mieux voir la scène.
+-- aide
+L’escargot va sur la salade. | x=va | hint=Comment avance un escargot ? | rampe | galope | vole
+« Au feu ! » dit le garde. | x=dit | hint=Il faut que tout le monde l’entende. | crie | murmure | chuchote
+Le château est grand : il a cent chambres. | x=grand | hint=Plus fort que « grand ». | immense | minuscule | étroit
+Mamie fait une tarte aux cerises. | x=fait | hint=Que fait-on dans une cuisine ? | prépare | tricote | coud
+La chose qui ouvre la porte est rouillée. | x=La chose qui ouvre la porte | hint=Avec quoi ouvre-t-on une porte ? | La clé | La marche | La chaise
+Le petit chien est content : il remue la queue. | x=content | hint=Presque le même sens. | joyeux | furieux | inquiet
+-- seul
+Le cheval va dans le pré. | x=va | galope | rampe | vole
+Le canard va sur l’étang. | x=va | nage | galope | rampe
+« Ne réveille pas le bébé », dit Nora tout bas. | x=dit tout bas | murmure | hurle | crie
+Le maçon fait un mur. | x=fait | construit | cuit | tricote
+Ma tante fait un pull en laine. | x=fait | tricote | construit | creuse
+La fourmi est petite : on la voit à peine. | x=petite | minuscule | énorme | haute
+Le café est très chaud : je ne peux pas encore le boire. | x=très chaud | brûlant | tiède | glacé
+La neige est très froide. | x=très froide | glacée | tiède | brûlante
+Une bête vit dans le mur : elle grignote le fromage. | x=Une bête | Une souris | Une vache | Une baleine
+Le tonnerre fait du bruit. | x=fait du bruit | gronde | miaule | chuchote
+La vieille porte fait du bruit. | x=fait du bruit | grince | aboie | miaule
+Le serpent fait du bruit. | x=fait du bruit | siffle | aboie | miaule
+Léo est fâché : il tape du pied. | x=fâché | furieux | ravi | calme
+Les élèves sont contents : c’est la fête de l’école. | x=contents | ravis | furieux | tristes
+Le loup a mangé toute la viande en une minute. | x=a mangé | a dévoré | a goûté | a reniflé
+La sorcière regarde la carte avec une loupe. | x=regarde | examine | écoute | déchire
+Il allume une chose pour lire la nuit. | x=une chose | une lampe | une pelle | une corde
+Dans le vase, il y a des fleurs avec des épines. | x=des fleurs | des roses | des tulipes | des pâquerettes
+— | ask=Quelle phrase fait mieux voir le chat ? | Le chat roux a une oreille déchirée. | Le chat est bien. | Il y a un chat.
+— | ask=Quelle phrase fait mieux voir la maison ? | La maison a des volets verts et un toit pointu. | C’est une maison. | La maison est jolie.
+-- corrige
+Le vieux bateau tangue. | ask=Pourquoi « tangue » est-il mieux que « bouge » ? | On voit le bateau se balancer sur l’eau. | On sait quand le bateau est parti. | On sait qui conduit le bateau.
+Malik a bu un sirop de menthe. | ask=Pourquoi « un sirop de menthe » est-il mieux que « une chose » ? | On sait ce qu’il boit. | On sait où il est. | On sait quel âge il a.
+La porte a claqué. | ask=Que comprend-on avec le verbe « claquer » ? | La porte s’est fermée avec bruit. | La porte s’est ouverte doucement. | La porte est neuve.
+Le poulain trotte derrière sa mère. | ask=Que montre le verbe « trotter » ? | Il avance à petits pas rapides. | Il reste couché. | Il recule lentement.
+« Viens ! » ordonne Mila. | ask=Que montre le verbe « ordonner » ? | Mila donne un ordre. | Mila pose une question. | Mila raconte une histoire.
+Un énorme camion bloque la rue. | ask=À quoi sert le mot « énorme » ? | À faire voir la taille du camion. | À dire où va le camion. | À dire quand il arrive.
+== Je relis mon histoire | ch | ask=Que faut-il faire pour améliorer ce texte ? | hint=Je vérifie : qui, où, quand ; un problème ; l’ordre des actions ; une fin ; toujours le passé.
+-- aide
+Elle a pris le bus. Elle a perdu son sac. Le chauffeur l’a retrouvé. | hint=Qui est « elle » ? | dire qui est le personnage | ajouter un problème | ajouter une fin
+Sacha pêchait au bord du lac. Soudain, sa canne a cassé. | hint=Et après, que s’est-il passé ? | raconter la suite et la fin | dire où il est | ajouter un problème
+Mercredi, Lou est allée au marché. Elle a acheté des poires. Elle est rentrée. | hint=Il n’y a aucune surprise. | ajouter un problème | dire qui est le personnage | dire quand cela se passe
+Le clown a mis son nez rouge. Il entre en piste. Les enfants ont ri. | hint=Un verbe est au présent. | mettre tous les verbes au passé | dire qui est le personnage | remettre les actions dans l’ordre
+Le renard a vu la poule. Le renard a couru. Le renard a glissé. | hint=Quel nom revient trois fois ? | remplacer « le renard » par « il » | dire qui est le personnage | mettre les verbes au présent
+Ali a mangé la crêpe. Il a versé la pâte. Il a cassé les œufs. | hint=Que fait-on en premier ? | remettre les actions dans l’ordre | dire qui mange la crêpe | mettre les verbes au futur
+-- seul
+Il a ouvert la cage. Le perroquet s’est sauvé. Il l’a rattrapé dans la cuisine. | dire qui a ouvert la cage | ajouter un problème | ajouter une fin
+Nour faisait du patin. Tout à coup, la glace a craqué. | raconter la suite et la fin | dire qui est le personnage | ajouter un problème
+Jeudi, Eliott a visité une ferme. Il a vu des vaches. Il a repris le car. | ajouter un problème | dire qui est le personnage | dire où il est allé
+La princesse a sellé son cheval. Elle part au galop. Elle a traversé la plaine. | mettre tous les verbes au passé | dire qui est le personnage | remettre les actions dans l’ordre
+Le robot a levé un bras. Le robot a tourné. Le robot a dansé. | remplacer « le robot » par « il » | dire qui est le personnage | mettre les verbes au futur
+Emma s’est séchée. Elle a nagé. Elle a mis son maillot. | remettre les actions dans l’ordre | dire qui est le personnage | mettre les verbes au présent
+Ils ont ramé toute la nuit. Une vague a renversé la barque. Un pêcheur les a sauvés. | dire qui sont les personnages | ajouter un problème | ajouter une fin
+Adam gardait les moutons. Un matin, il en manquait un. | raconter la suite et la fin | dire qui est le personnage | ajouter un problème
+Dimanche, Zélie est allée à la piscine. Elle a nagé. Elle a mangé un goûter. | ajouter un problème | dire où elle est allée | dire quand cela se passe
+Le vent soufflait. La tente s’envole. Nous avons couru derrière. | mettre tous les verbes au passé | ajouter un problème | remettre les actions dans l’ordre
+Ma sœur a pris une pelle. Ma sœur a planté un rosier. Ma sœur a rangé la pelle. | remplacer « ma sœur » par « elle » | dire qui a planté le rosier | mettre les verbes au présent
+Le cadeau m’a plu. J’ai défait le ruban. Mamie m’a donné un paquet. | remettre les actions dans l’ordre | dire qui a donné le paquet | mettre les verbes au futur
+Elle a frappé trois fois. Le géant n’a pas répondu. Enfin, il a ouvert et il l’a invitée à dîner. | dire qui a frappé à la porte | ajouter une fin | ajouter un géant
+Rayan jouait du piano. Soudain, toutes les lumières se sont éteintes. | raconter la suite et la fin | dire qui joue du piano | ajouter un problème
+Lundi, Maya a pris le train. Elle a lu. Elle est descendue à la gare. | ajouter un problème | dire qui est le personnage | dire quand cela se passe
+Le dragon dormait. Un papillon se pose sur son nez. Le dragon a éternué très fort. | mettre tous les verbes au passé | dire qui a éternué | remettre les actions dans l’ordre
+Les lutins ont ri. Les lutins ont chanté. Les lutins ont dansé. | remplacer « les lutins » par « ils » | dire qui a chanté | mettre les verbes au présent
+Le boulanger a sorti le pain du four. Il l’a mis à cuire. Il a préparé la pâte. | remettre les actions dans l’ordre | dire qui a préparé la pâte | mettre les verbes au futur
+On a volé la couronne. Il l’a cherchée partout. Il l’a retrouvée sous son lit. | dire qui a cherché la couronne | ajouter une fin | ajouter un problème
+Enzo construisait une cabane. Crac ! Une planche a cassé. | raconter la suite et la fin | dire qui construit la cabane | ajouter un problème
+-- corrige
+Un soir, Basile a entendu un bruit dans la cave. C’était le chat ! Il l’a pris dans ses bras. | ask=Cette histoire est-elle complète ? | Oui : on a le début, le problème et la fin. | Non : on ne sait pas qui est le personnage. | Non : il n’y a pas de fin.
+Rose a perdu son gant. Elle l’a retrouvé. | ask=Que remplace « l’ » ? | son gant | Rose | le mot « perdu »
+Nous avons joué. Ensuite, nous avons mangé. | ask=Pourquoi y a-t-il une majuscule à « Ensuite » ? | C’est le début d’une phrase. | C’est le nom d’un enfant. | C’est le mot le plus important.
+Il pleuvait. Lila a ouvert son parapluie. | ask=Pourquoi les deux verbes ne sont-ils pas au même temps ? | « pleuvait » décrit, « a ouvert » raconte une action. | « pleuvait » se passera demain. | « a ouvert » est au présent.
+Samuel a vu une araignée. Il a sursauté. | ask=Pourquoi écrire « Il » ? | Pour ne pas répéter « Samuel ». | Pour parler d’un autre enfant. | Pour parler de l’araignée.
+— | ask=Pourquoi relire son histoire ? | Pour vérifier que le lecteur comprendra tout. | Pour la rendre plus courte. | Pour changer de personnage.

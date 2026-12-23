@@ -1,0 +1,184 @@
+== Qui ? Où ? | ch | hint=Qui ? Une personne ou un animal. Où ? Un lieu.
+-- aide
+Un jour, Tom est au parc. | ask=Qui est dans l’histoire ? | hint=C’est un garçon. | Tom | Léa | un chien
+Un jour, Lina est à l’école. | ask=Où est-elle ? | hint=Je cherche le lieu. | à l’école | au lit | au zoo
+Un lapin est dans son trou. | ask=Qui est dans l’histoire ? | hint=C’est un animal. | un lapin | un loup | Lina
+Papi dort dans le jardin. | ask=Où est-il ? | hint=Il est dehors. | dans le jardin | dans la cave | dans le bus
+Un jour, Zoé est ___. | fill=v | ask=Quel mot dit où ? | hint=Je cherche un lieu. | au cirque | contente | petite
+Un jour, ___ va au lac. | fill=v | ask=Quel mot dit qui ? | hint=Je cherche une personne. | Hugo | dehors | demain
+-- seul
+Un jour, Sami est au marché. | ask=Qui est dans l’histoire ? | Sami | Emma | un chat
+Un jour, un ours est dans la forêt. | ask=Qui est dans l’histoire ? | un ours | un cheval | une fée
+La reine est dans le château. | ask=Qui est dans l’histoire ? | la reine | le roi | le dragon
+Un jour, mamie est au stade. | ask=Qui est dans l’histoire ? | mamie | papa | un bébé
+Une souris est sous le lit. | ask=Qui est dans l’histoire ? | une souris | un canard | Adam
+Le pirate est sur une île. | ask=Qui est dans l’histoire ? | le pirate | le pompier | la maîtresse
+Un robot est dans la rue. | ask=Qui est dans l’histoire ? | un robot | une vache | Jade
+Un jour, Inès est à la piscine. | ask=Où est-elle ? | à la piscine | à la ferme | au cinéma
+Un jour, un loup est dans la cuisine. | ask=Où est-il ? | dans la cuisine | dans la forêt | dans un arbre
+Noé est dans le train. | ask=Où est-il ? | dans le train | dans son lit | dans la cour
+Une fée est sur la lune. | ask=Où est-elle ? | sur la lune | sur le lac | sous la table
+La vache est dans le pré. | ask=Où est-elle ? | dans le pré | dans le bus | dans la classe
+Un jour, Malo est à la gare. | ask=Où est-il ? | à la gare | à la maison | au parc
+Un petit chat est sur le mur. | ask=Où est-il ? | sur le mur | sous le lit | dans un sac
+Un jour, Anna est ___. | fill=v | ask=Quel mot dit où ? | au musée | gentille | jolie
+Un jour, un singe est ___. | fill=v | ask=Quel mot dit où ? | dans la classe | très drôle | tout petit
+Un jour, Omar est ___. | fill=v | ask=Quel mot dit où ? | sous la tente | malade | grand
+Un jour, ___ va à la ferme. | fill=v | ask=Quel mot dit qui ? | Nora | vite | demain
+Un jour, ___ dort dans la neige. | fill=v | ask=Quel mot dit qui ? | un renard | dehors | bien
+Un jour, ___ joue dans la cour. | fill=v | ask=Quel mot dit qui ? | Théo | souvent | dehors
+-- corrige
+Un jour, Lou est dans le métro. | ask=Où est-elle ? | dans le métro | dans le jardin | dans l’eau
+Un jour, un roi est au cirque. | ask=Qui est dans l’histoire ? | un roi | un clown | un lion
+La poule est sur le toit. | ask=Où est-elle ? | sur le toit | sous le toit | dans le nid
+Le facteur est dans la rue. | ask=Qui est dans l’histoire ? | le facteur | le voisin | le chien
+Un jour, Nino est chez papi. | ask=Où est-il ? | chez papi | à l’école | au stade
+Une tortue est dans le jardin. | ask=Qui est dans l’histoire ? | une tortue | une poule | un lapin
+
+== Le problème | ch | ask=Quelle phrase dit le problème ? | hint=Qu’est-ce qui ne va pas ?
+-- aide
+Tom joue au ballon. | hint=Il ne peut plus jouer. | Le ballon est crevé. | Le ballon est rouge. | Il est au parc.
+Zoé fait du vélo. | hint=Elle ne peut plus rouler. | La roue est cassée. | Le vélo est vert. | Zoé a un casque.
+Papi veut lire un livre. | hint=Il ne peut pas lire. | Il ne trouve pas ses lunettes. | Il a un beau livre. | Il a ses lunettes.
+Un ours va dormir. | hint=Il ne peut pas dormir. | Il y a trop de bruit. | Son lit est doux. | La nuit est belle.
+Léa va à l’école. | hint=Il lui manque quelque chose. | Elle n’a pas son sac. | Elle a un sac bleu. | Elle marche avec papa.
+Mila fait un gâteau. | hint=Il lui manque quelque chose. | Il n’y a plus de lait. | Le gâteau est pour papi. | Mila aime le lait.
+-- seul
+Sami va à la piscine. | Il n’a pas son maillot. | Il aime nager. | Il a son maillot.
+Inès dessine une fleur. | Son crayon est cassé. | La fleur est jaune. | Son crayon est vert.
+Le lapin va au jardin. | Le loup est là ! | Le jardin est beau. | Le lapin est gris.
+Papa fait la soupe. | La soupe brûle ! | La soupe est verte. | Papa met la table.
+Hugo est dans un arbre. | Il ne peut plus descendre. | Il mange une pomme. | Il voit un nid.
+Lou est dans le bus. | Le bus est en panne. | Le bus est bleu. | Lou est assise.
+Noé lave une tasse. | La tasse tombe ! | La tasse est propre. | La tasse est blanche.
+La fée veut voler. | Son aile est cassée. | Son aile est rose. | La fée est petite.
+Le pirate est sur son bateau. | Il y a un trou dans le bateau. | Le bateau est noir. | Il a un chapeau.
+Adam joue dehors. | Un gros orage arrive. | Il y a du soleil. | Adam a des billes.
+Jade est devant la porte. | Elle n’a pas la clé. | La porte est bleue. | Elle a la clé.
+Théo va au parc avec son chien. | Théo ne voit plus son chien. | Son chien est noir. | Théo aime son chien.
+Mamie va au marché. | Elle n’a plus de sous. | Elle voit des fruits. | Elle a un panier.
+Nino fait une tour. | La tour tombe ! | La tour est jolie. | Nino a des cubes.
+Le roi veut manger. | Son assiette est vide. | Son assiette est belle. | Il est à table.
+Anna va au lit. | Son doudou n’est pas là. | Son lit est doux. | Elle a son doudou.
+La tortue est sur la route. | Une voiture arrive vite ! | La route est grise. | La tortue est verte.
+Malo met ses bottes. | Il y a une souris dedans ! | Ses bottes sont bleues. | Il va dehors.
+Le robot danse. | Il ne bouge plus. | Il est gris. | Il dit bonjour.
+Lina est à la gare. | Elle n’a pas son billet. | Elle a son billet. | Elle voit le train.
+-- corrige
+Emma mange une glace. | La glace tombe ! | La glace est rose. | Emma est au parc.
+Le petit train roule. | Un arbre est sur les rails. | Le train est rouge. | Il y a du soleil.
+Omar joue au foot. | Il a mal au pied. | Il a un short bleu. | Il joue avec Léo.
+Le canard veut nager. | La mare est vide. | La mare est belle. | Le canard est blanc.
+Rémi fait un puzzle. | Il manque une pièce. | Le puzzle est beau. | Rémi est assis.
+Le magicien fait un tour. | Sa baguette ne marche plus. | Sa baguette est noire. | Il a une cape.
+
+== La fin | ch | ask=Quelle phrase va à la fin ? | hint=À la fin, le problème est réglé.
+-- aide
+Tom est au parc. Mais il n’a plus son ballon. | hint=Tout va bien : il a son ballon. | Il trouve son ballon. | Il cherche son ballon. | Il ne voit pas son ballon.
+Zoé est à vélo. Mais la roue est cassée. | hint=Tout va bien : le vélo roule. | Papa répare la roue. | La roue ne tourne pas. | Zoé ne peut pas rouler.
+Un ours va dormir. Mais il y a du bruit. | hint=Tout va bien : il peut dormir. | Il dort enfin. | Il ne dort pas. | Il y a encore du bruit.
+Mila fait un gâteau. Mais il n’y a plus de lait. | hint=Tout va bien : le gâteau est prêt. | Mila mange son bon gâteau. | Mila n’a pas de lait. | Mila cherche du lait.
+Hugo est dans un arbre. Mais il a peur. | hint=Tout va bien : il n’a plus peur. | Il est en bas. Ouf ! | Il crie très fort. | Il ne bouge plus.
+Léa va à l’école. Mais il pleut. | hint=Tout va bien : elle n’est plus sous la pluie. | Elle est au sec dans la classe. | Elle est sous la pluie. | Ses pieds sont dans l’eau.
+-- seul
+Sami est à la piscine. Mais il n’a pas son maillot. | Le maître lui donne un maillot. | Il ne peut pas nager. | Il cherche dans son sac.
+Inès dessine. Mais son crayon est cassé. | Elle a un autre crayon et elle dessine. | Elle ne peut plus dessiner. | Elle est triste.
+Un lapin est au jardin. Mais le loup est là. | Le loup part. Ouf ! | Le loup court vers lui. | Le lapin a très peur.
+Lou est dans le bus. Mais le bus est en panne. | Le bus roule enfin. | Le bus ne roule pas. | Lou attend.
+Nino fait une tour. Mais la tour tombe. | Il fait une autre tour. Bravo ! | Les cubes sont par terre. | Nino pleure.
+Le roi a faim. Mais son assiette est vide. | Le roi mange une bonne soupe. | Le roi a très faim. | Il n’y a rien à manger.
+Anna va au lit. Mais son doudou n’est pas là. | Anna dort avec son doudou. | Anna cherche son doudou. | Anna ne peut pas dormir.
+Jade est devant la porte. Mais elle n’a pas la clé. | Sa sœur ouvre la porte. | La porte est fermée. | Jade cherche la clé.
+La tortue est sur la route. Mais une voiture arrive. | La voiture s’arrête. Ouf ! | La voiture roule vite. | La tortue est trop lente.
+Un petit oiseau est dans le nid. Mais il a froid. | Il est au chaud avec sa maman. | Il a encore froid. | Le vent souffle fort.
+Adam est avec son chien. Mais le chien se sauve. | Adam et son chien rentrent. | Adam ne voit plus son chien. | Adam appelle son chien.
+Mamie lit. Mais la lampe ne marche plus. | Mamie change la lampe et elle lit. | Mamie ne voit rien. | Il fait tout noir.
+Le bateau part. Mais il y a un trou. | Le marin bouche le trou. Bravo ! | L’eau entre dans le bateau. | Le marin a peur.
+Malo a une pomme. Mais il y a un ver dedans. | Malo mange une autre pomme. | Le ver bouge. | Malo crie.
+Théo joue. Mais il est seul. | Un ami joue avec lui. | Il est toujours seul. | Théo est triste.
+Un prince est dans la tour. Mais la porte est fermée. | Le prince sort de la tour. | Le prince ne peut pas sortir. | Le prince tape à la porte.
+Lina joue. Mais elle casse un verre. | Elle dit pardon et papa sourit. | Le verre est par terre. | Lina a peur.
+Le robot danse. Mais il tombe. | Le robot danse encore. Bravo ! | Le robot est par terre. | Le robot ne bouge plus.
+Noé est chez le dentiste. Mais il a peur. | Le dentiste est gentil et Noé rit. | Noé ferme la bouche. | Noé pleure.
+Nora est au marché. Mais elle est perdue. | Sa maman est là. Ouf ! | Elle ne voit pas sa maman. | Elle pleure.
+-- corrige
+Emma a une glace. Mais la glace tombe. | Papi lui donne une autre glace. | La glace est par terre. | Emma pleure.
+Le train roule. Mais un arbre est sur les rails. | On enlève l’arbre et le train part. | Le train ne roule plus. | L’arbre est très gros.
+Omar joue au foot. Mais il a mal au pied. | Omar n’a plus mal et il joue. | Omar a très mal. | Omar est par terre.
+Le canard veut nager. Mais la mare est vide. | Il pleut et le canard nage. | Il n’y a pas d’eau. | Le canard est triste.
+Rémi fait un puzzle. Mais il manque une pièce. | Rémi trouve la pièce. | Rémi cherche la pièce. | Il y a un trou.
+Le magicien fait un tour. Mais sa baguette ne marche plus. | Sa baguette marche. Bravo ! | Le tour est raté. | Le magicien a peur.
+
+== J’écris ma phrase | mo | hint=Le mot avec la majuscule d’abord, le mot avec le point à la fin.
+-- aide
+Tom est au parc. | hint=La majuscule d’abord : Tom. Le point à la fin : parc.
+Mais son ballon est crevé. | hint=La majuscule d’abord : Mais. Le point à la fin : crevé.
+Adam cherche son chien. | hint=La majuscule d’abord : Adam. Le point à la fin : chien.
+Le lapin saute dans le trou. | hint=La majuscule d’abord : Le. Le point à la fin : trou.
+À la fin, il dort bien. | hint=La majuscule d’abord : À. Le point à la fin : bien.
+ch: Lou a une idée. | ask=Combien de mots dans la phrase ? | hint=Je touche chaque mot et je compte. | 4 | 3 | 5
+-- seul
+Un jour, Léo va au zoo.
+Mais il perd son sac.
+Zoé a un petit vélo.
+Le lion a mal au pied.
+Mais la porte est fermée.
+Mamie ne trouve plus sa clé.
+Le robot tombe dans la boue.
+Mais le bus ne part pas.
+Sami dort dans la tente.
+Ma sœur a peur du noir.
+Le pirate cherche une île.
+Mais un gros orage arrive.
+À la fin, tout va bien.
+À la fin, Léo rit.
+ch: Le loup a faim. | ask=Combien de mots dans la phrase ? | 4 | 3 | 5
+ch: Papa rit. | ask=Combien de mots dans la phrase ? | 2 | 1 | 3
+ch: Un ours dort sous un arbre. | ask=Combien de mots dans la phrase ? | 6 | 5 | 7
+ch: Nina a froid. | ask=Combien de mots dans la phrase ? | 3 | 2 | 4
+ch: Mon ami joue avec moi. | ask=Combien de mots dans la phrase ? | 5 | 4 | 6
+ch: Le petit train va dans la gare. | ask=Combien de mots dans la phrase ? | 7 | 6 | 8
+-- corrige
+ch: La neige tombe. | ask=Combien de mots dans la phrase ? | 3 | 2 | 4
+ch: Le roi a une belle cape. | ask=Combien de mots dans la phrase ? | 6 | 5 | 7
+ch: Emma court. | ask=Combien de mots dans la phrase ? | 2 | 3 | 4
+ch: Un gros chat est sur le lit. | ask=Combien de mots dans la phrase ? | 7 | 6 | 8
+ch: Omar lave son vélo. | ask=Combien de mots dans la phrase ? | 4 | 3 | 5
+ch: La tasse est très belle. | ask=Combien de mots dans la phrase ? | 5 | 4 | 6
+
+== Je relis mon histoire | ch | ask=Que manque-t-il à cette histoire ? | hint=Le début : qui est là ? Le problème : qu’est-ce qui ne va pas ? La fin : tout est réglé.
+-- aide
+Un jour, Zoé va au parc. Mais elle se perd. | hint=Zoé est perdue. Et après ? | la fin | le début | le problème
+Un jour, Sami est à la piscine. À la fin, il rentre. | hint=Est-ce que quelque chose ne va pas ? | le problème | le début | la fin
+Mais le vélo est cassé. À la fin, papi répare le vélo. | hint=L’histoire commence-t-elle bien ? | le début | le problème | la fin
+Tom a froid. Il met un pull. | ask=Combien de phrases ? | hint=Je compte les points. | 2 | 1 | 3
+Le loup court. Il saute. Il tombe. | ask=Combien de phrases ? | hint=Je compte les points. | 3 | 2 | 1
+Un chat dort. Il ronfle. | ask=Quels mots ont une majuscule ? | hint=La majuscule est au début de la phrase. | Un et Il | chat et dort | dort et ronfle
+-- seul
+Un jour, Inès est au zoo. Mais elle perd son sac. | la fin | le début | le problème
+Un jour, un lion dort. Mais une mouche le pique. | la fin | le problème | le début
+Un jour, Adam fait du pain. Mais le four ne marche pas. | la fin | le début | le problème
+Un jour, Jade est dans le bus. Mais le bus est en panne. | la fin | le problème | le début
+Un jour, Hugo va au marché. À la fin, il mange une pomme. | le problème | la fin | le début
+Un jour, Anna joue dans la cour. À la fin, elle va en classe. | le problème | le début | la fin
+Un jour, un robot va sur la lune. À la fin, il dort. | le problème | la fin | le début
+Un jour, Lou va chez mamie. À la fin, elle dit au revoir. | le problème | le début | la fin
+Mais la clé n’est pas là. À la fin, Nora ouvre la porte. | le début | la fin | le problème
+Mais le ballon est crevé. À la fin, Théo a un autre ballon. | le début | le problème | la fin
+Mais il y a du bruit. À la fin, un ours dort. | le début | la fin | le problème
+Mais la tour tombe. À la fin, Nino fait une autre tour. | le début | le problème | la fin
+Papa lit. Maman dort. | ask=Combien de phrases ? | 2 | 1 | 3
+La fée vole dans le ciel. | ask=Combien de phrases ? | 1 | 2 | 3
+Il pleut. Léo est dehors. Il rit. | ask=Combien de phrases ? | 3 | 2 | 1
+Mais le petit canard a peur de l’eau. | ask=Combien de phrases ? | 1 | 2 | 3
+Lina a soif. Elle boit. | ask=Combien de phrases ? | 2 | 3 | 1
+Mon ami rit. Je ris aussi. | ask=Quels mots ont une majuscule ? | Mon et Je | ami et rit | ris et aussi
+Le vélo est là. Papi roule. | ask=Quels mots ont une majuscule ? | Le et Papi | vélo et est | là et roule
+La nuit arrive. Tout est noir. | ask=Quels mots ont une majuscule ? | La et Tout | nuit et arrive | est et noir
+-- corrige
+Un jour, Omar est au stade. Mais il a mal au pied. | la fin | le début | le problème
+Un jour, Emma va à la ferme. À la fin, elle rentre. | le problème | le début | la fin
+Mais la mare est vide. À la fin, il pleut et le canard nage. | le début | le problème | la fin
+Malo a un secret. Il le dit à Zoé. | ask=Combien de phrases ? | 2 | 1 | 3
+Le magicien a un lapin dans son chapeau. | ask=Combien de phrases ? | 1 | 2 | 3
+La poule court. Elle a peur. | ask=Quels mots ont une majuscule ? | La et Elle | poule et court | a et peur
