@@ -1,0 +1,184 @@
+== Le plan de mon texte | ch | ask=Où range-t-on cette phrase ? | hint=D’abord je présente le sujet, puis je donne des informations, enfin un détail étonnant.
+-- aide
+Le volcan est une montagne qui peut cracher de la lave. | hint=On dit de quoi on va parler. | la présentation | une information | le détail étonnant
+D’abord, la lave sort par le cratère. | hint=« D’abord » : on commence à expliquer. | une information | la présentation | le détail étonnant
+De plus, elle peut couler jusqu’à la mer. | hint=« De plus » : on ajoute quelque chose. | une information | la présentation | le détail étonnant
+Le saviez-vous ? Il y a des volcans sous la mer. | hint=On veut surprendre le lecteur. | le détail étonnant | la présentation | une information
+— | ask=Quelle phrase commence un texte sur le vélo ? | hint=On présente d’abord le sujet. | Le vélo est un véhicule à deux roues. | De plus, il a deux freins. | Il y a aussi un guidon.
+Le casque protège la tête. ___, il est obligatoire pour les enfants. | fill=v | ask=Quels mots ajoutent une information ? | hint=On ajoute une deuxième chose. | De plus | Il était une fois | Au revoir
+-- seul
+La Lune est l’astre qui tourne autour de la Terre. | la présentation | une information | le détail étonnant
+D’abord, elle est couverte de cratères. | une information | la présentation | le détail étonnant
+De plus, il n’y a pas d’air à sa surface. | une information | le détail étonnant | la présentation
+Le saviez-vous ? Des astronautes ont marché sur la Lune. | le détail étonnant | la présentation | une information
+Le violon est un instrument à cordes. | la présentation | le détail étonnant | une information
+D’abord, le musicien frotte les cordes avec un archet. | une information | la présentation | le détail étonnant
+De plus, il pose l’instrument sous son menton. | une information | le détail étonnant | la présentation
+Le saviez-vous ? Un violon est fait d’environ soixante-dix pièces. | le détail étonnant | une information | la présentation
+La tour Eiffel est un monument de Paris. | la présentation | une information | le détail étonnant
+D’abord, elle a été construite en fer. | une information | le détail étonnant | la présentation
+Le saviez-vous ? On la repeint tous les sept ans environ. | le détail étonnant | la présentation | une information
+Le pompier est une personne qui éteint les incendies et porte secours. | la présentation | le détail étonnant | une information
+De plus, il aide les blessés de la route. | une information | la présentation | le détail étonnant
+Le saviez-vous ? En France, la plupart des pompiers sont volontaires. | le détail étonnant | une information | la présentation
+— | ask=Quelle phrase commence un texte sur le chocolat ? | Le chocolat est un aliment fait avec du cacao. | Il peut aussi être blanc ou au lait. | De plus, il fond dans la bouche.
+— | ask=Quelle phrase commence un texte sur l’arc-en-ciel ? | L’arc-en-ciel est un arc de couleurs dans le ciel. | Ensuite, il s’efface peu à peu. | De plus, on y voit du rouge et du bleu.
+— | ask=Quelle phrase commence un texte sur les pirates ? | Les pirates sont des voleurs qui attaquent les bateaux. | Ils ont aussi des cartes de la mer. | Ensuite, ils partagent leur butin.
+— | ask=Quelle phrase annonce un détail étonnant sur les fourmis ? | Le saviez-vous ? Une reine peut vivre plus de dix ans. | Les fourmis sont des insectes. | D’abord, les fourmis vivent en groupe.
+— | ask=Quelle phrase annonce un détail étonnant sur le papier ? | Le saviez-vous ? Les guêpes fabriquent aussi du papier. | Le papier est une feuille mince faite avec du bois. | D’abord, on écrit et on dessine sur le papier.
+— | ask=Que met-on tout en haut du texte ? | le titre | la dernière information | le détail étonnant
+-- corrige
+La montgolfière est un ballon qui vole grâce à l’air chaud. → la présentation | ask=Pourquoi ? | On dit ce que c’est. | On surprend le lecteur. | On finit le texte.
+De plus, elle emporte des passagers dans un panier. → une information | ask=Pourquoi ? | « De plus » ajoute une idée. | « De plus » pose une question. | « De plus » annonce le sujet.
+Le saviez-vous ? Personne ne peut la diriger : c’est le vent qui décide. → le détail étonnant | ask=Pourquoi ? | On veut surprendre le lecteur. | On présente le sujet. | On donne le titre.
+— | ask=Pourquoi présenter le sujet au début ? | Pour que le lecteur sache de quoi on parle. | Pour garder un secret. | Pour donner son avis.
+— | ask=À quoi sert le titre ? | À annoncer le sujet. | À raconter la fin. | À remercier le lecteur.
+— | ask=Pourquoi garder le détail étonnant pour la fin ? | Pour finir par une surprise. | Pour cacher une erreur. | Pour présenter le sujet.
+
+== Une partie, une idée | ch | ask=Quel sous-titre convient ? | hint=De quoi parlent toutes les phrases de la partie ?
+-- aide
+Le loup mange des cerfs et des lapins. Il mange parfois des fruits. | hint=De quoi parlent les deux phrases ? | Sa nourriture | Son corps | Ses petits
+La louve a souvent quatre ou cinq louveteaux. Elle les cache dans une tanière. | hint=On parle des louveteaux. | Ses petits | Sa nourriture | Son pelage
+Son pelage est gris ou brun. Ses oreilles sont pointues. | hint=On dit comment il est. | Son corps | Ses petits | Son repas
+Il faut de la farine, de l’eau, du sel et de la levure. | hint=On parle du pain. Que dit-on ? | Les ingrédients | La cuisson | La vente
+On met le pain au four. Il y reste environ une demi-heure. | hint=On parle du four. | La cuisson | Les ingrédients | La vente
+« Sa nourriture » : Le lapin mange de l’herbe. Il ronge des racines. Il a deux longues oreilles. | ask=Quelle phrase n’est pas à sa place ? | hint=Une phrase ne parle pas de ses repas. | Il a deux longues oreilles. | Il ronge des racines. | Le lapin mange de l’herbe.
+-- seul
+Le dromadaire a de la graisse dans sa bosse. Ses longs cils arrêtent le sable. | Son corps | Ses petits | Son histoire
+On trouve le dromadaire en Afrique du Nord et en Arabie. Il supporte la chaleur du désert. | Où il vit | Ce qu’il mange | Ses petits
+La pieuvre attrape des crabes. Elle mange aussi des coquillages. | Sa nourriture | Ses ennemis | Son corps
+La pieuvre a peur des requins. Pour se sauver, elle crache de l’encre. | Ses ennemis | Ses petits | Sa nourriture
+La pieuvre a huit bras. Elle a trois cœurs. | Son corps | Ses ennemis | Sa maison
+Les premiers vélos n’avaient pas de pédales. Les pédales sont arrivées plus tard. | L’histoire du vélo | Les règles de la route | Les courses
+À vélo, on porte un casque. La nuit, on allume ses lumières. | La sécurité | L’histoire du vélo | Les courses
+Le Tour de France a lieu chaque été. Le premier au classement porte un maillot jaune. | Les courses | La sécurité | Les pièces du vélo
+Saturne est entourée d’anneaux. Elle est beaucoup plus grosse que la Terre. | À quoi elle ressemble | Qui l’a visitée | Comment on y va
+Mars est plus loin du Soleil que la Terre. C’est la quatrième planète. | Sa place | Sa couleur | Sa météo
+Le boulanger commence la nuit. Il ouvre sa boutique vers sept heures. | Ses horaires | Ses outils | Ses clients
+Le boulanger se sert d’un pétrin et d’une pelle à pain. Il a aussi une balance. | Ses outils | Ses horaires | Ses vacances
+Le château fort a des murs très épais. Il est entouré de fossés. | Comment il est construit | Ce qu’on y mange | Qui y danse
+On mange avec les doigts. Les plats arrivent sur de grandes tables. | Les repas au château | Les tournois au château | Les vêtements au château
+« Ses petits » : La chatte a quatre chatons. Elle les lèche. Le chat voit bien la nuit. | ask=Quelle phrase n’est pas à sa place ? | Le chat voit bien la nuit. | Elle les lèche. | La chatte a quatre chatons.
+« Où il vit » : Le gorille habite en Afrique. On le trouve dans la forêt. Il mange des feuilles. | ask=Quelle phrase n’est pas à sa place ? | Il mange des feuilles. | On le trouve dans la forêt. | Le gorille habite en Afrique.
+« Les instruments à vent » : On souffle dans la flûte. On frappe sur le tambour. On souffle dans la trompette. | ask=Quelle phrase n’est pas à sa place ? | On frappe sur le tambour. | On souffle dans la flûte. | On souffle dans la trompette.
+« La neige » : La neige tombe quand il fait froid. Le sable brûle les pieds en été. Un flocon a souvent six branches. | ask=Quelle phrase n’est pas à sa place ? | Le sable brûle les pieds en été. | Un flocon a souvent six branches. | La neige tombe quand il fait froid.
+« Les planètes » : Jupiter est la plus grosse planète. Les avions volent dans le ciel. Vénus est très chaude. | ask=Quelle phrase n’est pas à sa place ? | Les avions volent dans le ciel. | Vénus est très chaude. | Jupiter est la plus grosse planète.
+« Le squelette » : Nous avons environ deux cents os. Nous respirons avec les poumons. Le plus long est l’os de la cuisse. | ask=Quelle phrase n’est pas à sa place ? | Nous respirons avec les poumons. | Nous avons environ deux cents os. | Le plus long est l’os de la cuisse.
+-- corrige
+« Sa nourriture » : Le merle mange des vers et des cerises. | ask=Pourquoi ce sous-titre convient-il ? | La phrase dit ce qu’il mange. | La phrase dit où il niche. | La phrase dit comment il chante.
+— | ask=À quoi servent les sous-titres ? | À trouver vite une information. | À raconter une histoire. | À donner son avis.
+— | ask=Combien d’idées met-on dans une partie ? | une seule | trois ou quatre | toutes les idées
+« Ses ennemis » : La souris craint le chat. Elle a une longue queue. | ask=Pourquoi déplacer la phrase 2 ? | Elle parle de son corps. | Elle est inventée. | Elle donne un avis.
+Le hérisson se met en boule. Ses piquants éloignent le renard. | ask=De quoi parlent les deux phrases ? | de sa défense | de ses repas | de ses petits
+— | ask=Que fait-on quand on change d’idée ? | On va à la ligne. | On écrit plus gros. | On efface le début.
+
+== J’écris au présent | ch | ask=Quel verbe dit ce qui est toujours vrai ? | fill=v | hint=C’est toujours vrai : j’écris le verbe au présent et je l’accorde avec son sujet.
+-- aide
+Les abeilles ___ du miel. | hint=faire au présent, avec « les abeilles ». | font | faisaient | feront
+La Terre ___ le tour du Soleil en un an. | hint=faire au présent, avec « la Terre ». | fait | faisait | fera
+En hiver, les hirondelles ___ en Afrique. | hint=aller au présent, avec « les hirondelles ». | vont | allaient | iront
+Le guépard ___ courir plus vite qu’une voiture en ville. | hint=pouvoir au présent, avec « le guépard ». | peut | pouvait | pourra
+Les astronautes ___ la Terre par le hublot. | hint=voir au présent, avec « les astronautes ». | voient | voyaient | verront
+Le chocolat ___ de la graine de cacao. | hint=venir au présent, avec « le chocolat ». | vient | venait | viendra
+-- seul
+Les chauves-souris ___ la nuit. | chassent | chassaient | chasseront
+Certains trains ___ rouler à trois cents kilomètres à l’heure. | peuvent | pouvaient | pourront
+Les marmottes ___ des réserves de graisse avant l’hiver. | font | faisaient | feront
+Nous ___ la Lune grâce à la lumière du Soleil. | voyons | voyions | verrons
+Les plantes ___ besoin d’eau. | ont | avaient | auront
+L’eau ___ à zéro degré. | gèle | gelait | gèlera
+Un chêne ___ vivre plus de cinq cents ans. | peut | pouvait | pourra
+Les saumons ___ pondre dans les rivières. | vont | allaient | iront
+Le mot « kangourou » ___ d’Australie. | vient | venait | viendra
+Vous ___ environ deux cents os. | avez | aviez | aurez
+Les koalas ___ aux arbres. | grimpent | grimpaient | grimperont
+Aujourd’hui, la tour Eiffel ___ trois cent trente mètres. | mesure | mesurait | mesurera
+Les savants ___ les planètes avec des télescopes. | observent | observaient | observeront
+On ___ « une meute » pour un groupe de loups. | dit | disait | dira
+Le crocodile ___ ses petits dans sa gueule pour les porter. | prend | prenait | prendra
+sv: [Les pandas] (mangent) du bambou.
+sv: [Le Soleil] (éclaire) la Terre.
+sv: Au printemps, [les arbres] (ont) des bourgeons.
+sv: [La trompe de l’éléphant] (porte) de lourdes branches.
+sv: La nuit, [le hibou et la chouette] (chassent).
+-- corrige
+Les pommiers donnent des pommes en automne. | fill= | ask=Pourquoi ce verbe est-il au présent ? | C’est vrai chaque année. | C’est arrivé une seule fois. | C’est pour plus tard.
+Les phoques plongent. | fill= | ask=Pourquoi écrit-on -ent à la fin du verbe ? | Le sujet est au pluriel. | Le verbe est au futur. | Le phoque est un animal.
+La meute de loups chasse. | fill= | ask=Quel est le sujet du verbe ? | la meute de loups | les loups | la chasse
+Autrefois, les facteurs allaient à cheval. | fill= | ask=Pourquoi ce verbe n’est-il pas au présent ? | Cela ne se fait plus. | C’est toujours vrai. | C’est pour demain.
+Le requin-baleine est un poisson. Il mange du plancton. | fill= | ask=Pourquoi écrire « Il » ? | Pour ne pas répéter le nom. | Pour parler d’un autre poisson. | Pour poser une question.
+La glace fond au soleil. | fill= | ask=Quand est-ce vrai ? | chaque fois qu’il fait chaud | une seule fois dans l’année | seulement pendant les vacances
+
+== Les mots de spécialiste | ch | ask=Quel mot de spécialiste convient ? | fill=v | hint=Un mot de spécialiste est exact : il apprend quelque chose au lecteur.
+-- aide
+Un animal qui mange des plantes est un ___. | hint=Dans ce mot, on entend « herbe ». | herbivore | carnivore | insectivore
+La roche brûlante qui sort du volcan s’appelle la ___. | hint=Elle coule, toute rouge. | lave | pluie | vase
+Une personne qui étudie les étoiles est un ___. | hint=Dans ce mot, on entend « astre ». | astronome | jardinier | dentiste
+L’ensemble de nos os s’appelle le ___. | hint=Il nous tient debout. | squelette | muscle | cerveau
+Le hérisson a des trucs qui piquent. | fill= | ask=Quels mots précis remplacent « des trucs qui piquent » ? | hint=« Des choses » et « des machins » ne disent rien. | des piquants | des choses pointues | des machins
+L’oiseau ___ son œuf pour le tenir au chaud. | hint=Il reste assis dessus. | couve | cuit | casse
+-- seul
+Un animal qui mange de la viande est un ___. | carnivore | herbivore | frugivore
+Un animal qui allaite ses petits est un ___. | mammifère | insecte | reptile
+Un petit animal qui a six pattes est un ___. | insecte | mammifère | poisson
+La grosse tige de l’arbre s’appelle le ___. | tronc | pétale | noyau
+La pluie tombe des ___. | nuages | cratères | racines
+La plante boit l’eau de la terre par ses ___. | racines | fleurs | fruits
+La personne qui soigne les dents est le ___. | dentiste | boulanger | facteur
+L’endroit où naît une rivière est sa ___. | source | plage | vague
+Le trou en haut du volcan est le ___. | cratère | glacier | torrent
+Pendant tout l’hiver, la marmotte ___. | hiberne | migre | aboie
+En automne, les hirondelles ___ vers le sud. | migrent | hibernent | fanent
+Le petit du lion s’appelle le ___. | lionceau | louveteau | faon
+Un abri construit en blocs de neige est un ___. | igloo | tipi | chalet
+Le chevalier porte un habit en métal. | fill= | ask=Quels mots précis remplacent « un habit en métal » ? | une armure | une robe | un vêtement
+Le médecin écoute le cœur avec un appareil. | fill= | ask=Quels mots précis remplacent « un appareil » ? | un stéthoscope | un objet | un téléphone
+Le pilote s’assoit à l’avant de l’avion. | fill= | ask=Quels mots précis remplacent « à l’avant de l’avion » ? | dans le cockpit | dans un endroit | dans le coffre
+Le jardinier coupe les branches avec un outil. | fill= | ask=Quels mots précis remplacent « un outil » ? | un sécateur | un marteau | un truc
+L’aigle attrape un lapin avec ses griffes puissantes. | fill= | ask=Quels mots précis remplacent « ses griffes puissantes » ? | ses serres | ses sabots | ses mains
+La chenille se change en papillon. | fill= | ask=Quel mot désigne ce changement ? | la métamorphose | la migration | la digestion
+On regarde les étoiles avec un instrument. | fill= | ask=Quels mots précis remplacent « un instrument » ? | un télescope | un microscope | une chose
+-- corrige
+Le lion est un félin, comme le chat. | fill= | ask=Que veut dire le mot « félin » ? | un animal de la famille du chat | le petit du lion | un animal très lent
+Les branchies permettent au poisson de respirer. | fill= | ask=À quoi servent les branchies ? | à respirer sous l’eau | à nager plus vite | à manger des algues
+La vache est un ruminant : elle mâche son herbe deux fois. | fill= | ask=Que fait un ruminant ? | Il mâche deux fois. | Il dort debout. | Il court très vite.
+— | fill= | ask=Pourquoi éviter « une chose » ou « un truc » ? | On n’apprend rien au lecteur. | Ces mots sont trop longs. | Ces mots sont réservés aux contes.
+— | fill= | ask=Que faire quand un mot est difficile ? | L’expliquer au lecteur. | L’écrire en rouge. | L’écrire deux fois.
+Le paléontologue étudie les fossiles. | fill= | ask=Quel mot est le nom du métier ? | paléontologue | étudie | fossiles
+
+== Je relis mon texte | ch | ask=Que faut-il faire pour améliorer ce texte ? | hint=Je vérifie : le sujet, le présent, les mots précis, les idées bien rangées, pas d’avis.
+-- aide
+Le renard roux est magnifique. Il vit dans les bois. | hint=Est-ce que tout le monde pense cela ? | enlever l’avis | mettre les verbes au présent | dire de quoi on parle
+La poule a un bec. Elle pondait des œufs. | hint=Un verbe n’est pas au présent. | mettre les verbes au présent | enlever l’avis | dire de quoi on parle
+Il a des bois sur la tête. Il brame en automne. | hint=Qui est « il » ? | dire de quoi on parle | enlever l’avis | mettre les verbes au présent
+Le robot attrape les objets avec des trucs. | hint=Un mot ne dit rien au lecteur. | remplacer « des trucs » | enlever l’avis | dire de quoi on parle
+Le dauphin joue. Le dauphin saute. Le dauphin respire à la surface. | hint=Quel nom revient trois fois ? | remplacer « le dauphin » par « il » | enlever l’avis | mettre les verbes au présent
+Le lama mange de l’herbe. Il vit au Pérou. Il mange aussi des feuilles. | hint=Deux phrases parlent de la même idée. | réunir les phrases sur la nourriture | enlever l’avis | dire de quoi on parle
+-- seul
+La fraise est un fruit rouge. C’est le meilleur des fruits. | enlever l’avis | mettre les verbes au présent | dire de quoi on parle
+Le football se joue à onze. C’est un sport ennuyeux. | enlever l’avis | dire de quoi on parle | mettre les verbes au présent
+La Loire est un fleuve français. Je la trouve très belle. | enlever l’avis | mettre les verbes au présent | dire de quoi on parle
+Le tambour est un instrument. Son bruit est insupportable. | enlever l’avis | dire de quoi on parle | mettre les verbes au présent
+Le zèbre a des rayures. Il mangeait de l’herbe. | mettre les verbes au présent | enlever l’avis | dire de quoi on parle
+Les volcans ont un cratère. Ils cracheront de la lave. | mettre les verbes au présent | dire de quoi on parle | enlever l’avis
+La Lune tourne autour de la Terre. Elle avait des cratères. | mettre les verbes au présent | enlever l’avis | dire de quoi on parle
+Le facteur a une sacoche. Il distribuera les lettres. | mettre les verbes au présent | dire de quoi on parle | enlever l’avis
+Elle est ronde et bleue. Elle tourne autour du Soleil. | dire de quoi on parle | enlever l’avis | mettre les verbes au présent
+Il a des touches noires et blanches. On en joue avec les deux mains. | dire de quoi on parle | mettre les verbes au présent | enlever l’avis
+Elle a huit pattes. Elle n’est pas un insecte. | dire de quoi on parle | enlever l’avis | mettre les verbes au présent
+Le peintre étale ses couleurs avec une chose. | remplacer « une chose » | enlever l’avis | dire de quoi on parle
+L’escargot a des machins sur la tête. | remplacer « des machins » | mettre les verbes au présent | enlever l’avis
+Le plongeur porte un truc pour voir sous l’eau. | remplacer « un truc » | dire de quoi on parle | mettre les verbes au présent
+Le boulanger fait la pâte. Le boulanger la laisse reposer. Le boulanger la met au four. | remplacer « le boulanger » par « il » | enlever l’avis | mettre les verbes au présent
+La chouette vole sans bruit. La chouette chasse la nuit. La chouette mange des souris. | remplacer « la chouette » par « elle » | dire de quoi on parle | enlever l’avis
+Les pompiers arrivent vite. Les pompiers sortent les tuyaux. Les pompiers éteignent le feu. | remplacer « les pompiers » par « ils » | mettre les verbes au présent | dire de quoi on parle
+Le tigre a des rayures. Il vit en Asie. Il a de longues dents. | réunir les phrases sur son corps | enlever l’avis | dire de quoi on parle
+Le castor a une queue plate. Il vit au bord de l’eau. Il a de grandes dents orange. | réunir les phrases sur son corps | mettre les verbes au présent | enlever l’avis
+La baleine bleue mange du krill. Elle allaite son petit. Elle avale des tonnes de nourriture. | réunir les phrases sur la nourriture | dire de quoi on parle | mettre les verbes au présent
+-- corrige
+Le panda est un ours. Il mange du bambou. | ask=Est-ce un texte documentaire ? | Oui, il donne des informations. | Non, il raconte un conte. | Non, il donne un avis.
+Titre : « Le miel ». Les abeilles le fabriquent avec le nectar des fleurs. | ask=Pourquoi ce titre convient-il ? | Il annonce le sujet. | Il donne un avis. | Il pose une question.
+Le lynx est un félin. Il chasse la nuit. | ask=Quelle information peut-on ajouter ? | où il vit | si je l’aime | le nom de mon chat
+La coccinelle mange des pucerons. Elle aide le jardinier. | ask=Pourquoi aide-t-elle le jardinier ? | Les pucerons abîment les plantes. | La coccinelle est rouge. | Le jardinier a un chapeau.
+— | ask=Pourquoi vérifier ses informations ? | Pour ne pas tromper le lecteur. | Pour écrire plus vite. | Pour faire rire le lecteur.
+— | ask=Qu’écrit-on sous un dessin pour l’expliquer ? | une légende | une devinette | une rime

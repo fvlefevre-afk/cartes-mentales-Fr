@@ -1,0 +1,216 @@
+== Dans quelle partie du portrait ? | ch | ask=Dans quelle partie du portrait place-t-on cette phrase ? | hint=Je le présente, je dis à quoi il ressemble, comment il est, puis ce qu’il a d’unique.
+-- aide
+Voici Monsieur Topaze, l’horloger de la rue des Lilas. | hint=On apprend qui il est. | je le présente | à quoi il ressemble | son caractère
+Son visage est ovale et ses sourcils sont très épais. | hint=On peut le dessiner. | à quoi il ressemble | je le présente | son caractère
+Il est si patient qu’il peut attendre une heure sans bouger. | hint=On apprend comment il se conduit. | son caractère | je le présente | à quoi il ressemble
+Mais on le reconnaît surtout à sa montre, qui chante comme un coq. | hint=Personne d’autre n’a cela. | ce qu’il a d’unique | je le présente | son caractère
+Au dernier étage de mon immeuble habite Cléa, une jeune inventrice. | hint=On apprend qui elle est et où on la rencontre. | je la présente | à quoi elle ressemble | son caractère
+Elle porte une salopette tachée de peinture. | hint=Cette phrase décrit ses vêtements. | à quoi elle ressemble | je la présente | son caractère
+-- seul
+Dans le vieux moulin vit un géant qui s’appelle Gontran. | je le présente | à quoi il ressemble | ce qu’il a d’unique
+Ses mains sont larges comme des pelles. | à quoi il ressemble | je le présente | son caractère
+Il n’ose jamais parler le premier. | son caractère | à quoi il ressemble | je le présente
+Ce qu’on remarque surtout, c’est son parapluie qui ne se ferme plus. | ce qu’il a d’unique | je le présente | son caractère
+Je vous présente Yasmine, la capitaine de notre équipe. | je la présente | à quoi elle ressemble | son caractère
+Ses cheveux noirs sont attachés en queue de cheval. | à quoi elle ressemble | son caractère | je la présente
+Elle encourage tout le monde, même quand on perd. | son caractère | je la présente | à quoi elle ressemble
+Elle est la seule à porter une chaussette de chaque couleur. | ce qu’elle a d’unique | je la présente | son caractère
+Voici Ernest, le perroquet de la librairie. | je le présente | à quoi il ressemble | son caractère
+Ses plumes vertes brillent au soleil. | à quoi il ressemble | je le présente | son caractère
+Il se vexe dès qu’on ne lui répond pas. | son caractère | à quoi il ressemble | je le présente
+Il est le seul perroquet du quartier qui sait compter jusqu’à dix. | ce qu’il a d’unique | à quoi il ressemble | je le présente
+Tous les matins, je croise Madame Colette, la fleuriste. | je la présente | à quoi elle ressemble | ce qu’elle a d’unique
+Son tablier bleu descend jusqu’à ses chevilles. | à quoi elle ressemble | son caractère | je la présente
+Elle offre une fleur aux enfants qui passent. | son caractère | à quoi elle ressemble | je la présente
+Aucune autre fleuriste ne parle à ses plantes en chantant. | ce qu’elle a d’unique | à quoi elle ressemble | je la présente
+— | ask=Quelle phrase présente le personnage ? | Voici Titouan, le gardien du square. | Titouan sourit sans arrêt. | Titouan a le menton pointu.
+— | ask=Quelle phrase dit à quoi il ressemble ? | De petites taches de rousseur couvrent son nez. | Il ment très mal, surtout à sa mère. | C’est notre nouveau voisin de palier.
+— | ask=Quelle phrase montre son caractère ? | Il se fâche quand il perd aux cartes. | Il a un long cou et de petites oreilles. | Il habite au numéro douze.
+— | ask=Quelle phrase donne un détail unique ? | Une cicatrice en forme de lune orne sa main. | Il a deux mains et dix doigts. | Il a des yeux et une bouche.
+-- corrige
+Voici Lubin, le meunier. → je le présente | ask=Pourquoi ? | On apprend son nom et son métier. | On apprend la forme de son visage. | On apprend ce qui le met en colère.
+Son dos est un peu courbé. → à quoi il ressemble | ask=Pourquoi ? | On décrit son corps. | On décrit son caractère. | On dit où il habite.
+Elle ne dit jamais de mal des autres. → son caractère | ask=Pourquoi ? | On apprend comment elle se conduit. | On apprend comment elle s’habille. | On apprend où elle travaille.
+Son rire ressemble au cri du canard. → ce qu’il a d’unique | ask=Pourquoi ? | On le reconnaît tout de suite à ce détail. | Tous les gens du quartier rient ainsi. | On apprend quel est son métier.
+— | ask=Pourquoi présenter d’abord le personnage ? | Le lecteur sait de qui on parle. | Le lecteur connaît déjà la fin. | Le lecteur sait s’il est grand.
+— | ask=Pourquoi donner un détail unique ? | Le lecteur ne confond pas le personnage avec un autre. | Le lecteur lit le texte beaucoup plus vite. | Le lecteur sait quel jour se passe l’histoire.
+== Dans quel ordre ? | ch | ask=Dans quel ordre décrit-on ce personnage ? | hint=De haut en bas, de bas en haut, ou de loin puis de près.
+-- aide
+Son front est large. Son pull est rayé. Ses chaussures sont trouées. | hint=On va de la tête aux pieds. | de haut en bas | de bas en haut | de loin puis de près
+Ses bottes sont boueuses. Sa veste est neuve. Son bonnet est pointu. | hint=On va des pieds à la tête. | de bas en haut | de haut en bas | de loin puis de près
+De loin, on voit une cape. De près, on découvre deux yeux rieurs. | hint=On s’approche du personnage. | de loin puis de près | de haut en bas | de bas en haut
+On a décrit ses cheveux, puis ses yeux. | ask=Que décrit-on ensuite, de haut en bas ? | hint=Je descends un peu. | sa bouche | ses pieds | son chapeau
+On a décrit son cou, puis ses bras. | ask=Que décrit-on ensuite, de haut en bas ? | hint=Je descends encore. | ses jambes | ses cheveux | son front
+— | ask=Quelle phrase va en premier, de haut en bas ? | hint=Je cherche ce qui est le plus haut. | Un ruban retient ses cheveux. | Une ceinture serre sa taille. | Des sandales protègent ses pieds.
+-- seul
+Ses cheveux sont blancs. Ses épaules sont étroites. Ses genoux sont ronds. | de haut en bas | de bas en haut | de loin puis de près
+Une casquette cache ses yeux. Un foulard entoure son cou. Des baskets complètent sa tenue. | de haut en bas | de loin puis de près | de bas en haut
+Son nez est fin. Ses mains sont longues. Ses pieds sont immenses. | de haut en bas | de bas en haut | de loin puis de près
+Ses patins sont dorés. Sa jupe est courte. Sa couronne scintille. | de bas en haut | de haut en bas | de loin puis de près
+Ses pattes sont palmées. Son ventre est blanc. Son bec est orange. | de bas en haut | de haut en bas | de loin puis de près
+Ses chaussettes tombent. Son short est large. Son sourire est immense. | de bas en haut | de loin puis de près | de haut en bas
+Au bout du chemin, on voit une ombre. Puis on devine une barbe. Enfin, on aperçoit ses yeux. | de loin puis de près | de haut en bas | de bas en haut
+De loin, on croit voir un ours. De près, c’est un homme en manteau de laine. | de loin puis de près | de bas en haut | de haut en bas
+On a décrit son chapeau, puis son visage. | ask=Que décrit-on ensuite, de haut en bas ? | son manteau | ses bottes | son front
+On a décrit son manteau, puis son pantalon. | ask=Que décrit-on ensuite, de haut en bas ? | ses souliers | ses lunettes | ses oreilles
+On a décrit ses sabots, puis ses pattes. | ask=Que décrit-on ensuite, de bas en haut ? | son ventre | ses cornes | ses sabots
+On a décrit sa silhouette, vue de loin. | ask=Que décrit-on ensuite, en s’approchant ? | les détails de son visage | la montagne derrière lui | la route qui mène chez lui
+— | ask=Quelle phrase va en premier, de haut en bas ? | Une plume est piquée dans son chapeau. | Un anneau brille à son doigt. | Un lacet traîne derrière lui.
+— | ask=Quelle phrase va en dernier, de haut en bas ? | Ses pieds sont nus. | Son front est ridé. | Ses bras sont musclés.
+— | ask=Quelle phrase va en premier, de bas en haut ? | Ses talons claquent sur le sol. | Son foulard flotte au vent. | Ses sourcils se froncent.
+— | ask=Quelle phrase va en premier, de loin puis de près ? | On aperçoit une haute silhouette. | On distingue la couleur de ses yeux. | On compte les boutons de sa chemise.
+Son front est lisse. Ses pieds sont grands. Ses yeux sont clairs. | ask=Quelle phrase faut-il déplacer pour aller de haut en bas ? | celle des pieds | celle du front | celle des yeux
+Ses bottes sont noires. Son gilet est vert. Son béret est rouge. | ask=Quel ordre a-t-on suivi ? | des pieds à la tête | de la tête aux pieds | au hasard
+— | ask=Quelle suite va de haut en bas ? | le front, le menton, le ventre | le ventre, le front, le menton | le menton, le ventre, le front
+— | ask=Quelle suite va de bas en haut ? | les pieds, les genoux, les épaules | les genoux, les épaules, les pieds | les épaules, les genoux, les pieds
+-- corrige
+Ses cheveux sont roux. Son écharpe est grise. Ses chaussures sont vernies. | ask=Pourquoi cet ordre est-il clair ? | On descend de la tête aux pieds. | On va des pieds à la tête. | On parle seulement des couleurs.
+De loin, on dirait un arbre. De près, c’est un géant. | ask=Que fait le lecteur dans sa tête ? | Il s’approche du personnage. | Il s’éloigne du personnage. | Il tourne autour d’un arbre.
+Nez, pieds, cheveux, genoux, oreilles. | ask=Pourquoi cet ordre est-il gênant ? | On saute d’un endroit à l’autre. | On descend trop lentement. | On oublie toutes les parties du corps.
+— | ask=Pourquoi choisir un ordre pour décrire ? | Le lecteur dessine le personnage petit à petit. | Le lecteur apprend le nom du personnage. | Le lecteur devine la fin de l’histoire.
+Sa cape traîne par terre et son col monte jusqu’aux oreilles. | ask=Quel ordre suit cette phrase ? | On va de bas en haut. | On va de haut en bas. | On va de loin à près.
+Une silhouette avance. C’est ma tante ! Ses yeux rient. | ask=Que voit-on en dernier ? | un détail du visage | la forme du corps | le paysage autour
+== Je choisis un adjectif précis | ch | ask=Quel adjectif précis peut remplacer « {x} » ? | hint=Je cherche le mot qui aide à dessiner ou à comprendre le personnage.
+-- aide
+Le basketteur est grand : il touche le panier sans sauter. | x=grand | hint=Encore plus fort que « grand ». | gigantesque | minuscule | étroit
+Mon grand-père est très vieux : il a cent ans. | x=très vieux | hint=On dit cela d’une personne. | âgé | jeune | moderne
+Le bébé hérisson est petit. | x=petit | hint=Encore plus fort que « petit ». | minuscule | gigantesque | piquant
+Elle a de beaux yeux ___. | fill=v | ask=Quel adjectif dit la couleur de ses yeux ? | hint=Une noisette est brune. | noisette | ronds | rieurs
+Il a un visage ___. | fill=v | ask=Quel adjectif dit la forme du visage ? | hint=Je cherche une forme. | ovale | pâle | joyeux
+— | ask=Quel groupe est le plus précis ? | hint=Lequel peut-on dessiner ? | une longue barbe argentée | une barbe assez belle | une barbe vraiment bien
+-- seul
+Le sorcier est maigre. | x=maigre | mince | costaud | large
+La princesse est contente. | x=contente | ravie | furieuse | inquiète
+Le bûcheron est fort : il porte un tronc sur l’épaule. | x=fort | robuste | fragile | timide
+Son manteau est vieux et plein de trous. | x=vieux et plein de trous | usé | neuf | élégant
+Sa voix est très forte. | x=très forte | puissante | faible | muette
+Ce chaton est gentil. | x=gentil | affectueux | féroce | sauvage
+Le marin a la peau brune à cause du soleil. | x=brune à cause du soleil | bronzée | pâle | rose
+Ses cheveux ne sont pas coiffés. | x=ne sont pas coiffés | sont ébouriffés | sont lisses | sont tressés
+Elle a un nez ___. | fill=v | ask=Quel adjectif dit la forme du nez ? | retroussé | glacé | rouge
+Il porte une chemise ___. | fill=v | ask=Quel adjectif dit le dessin du tissu ? | rayée | propre | chaude
+Elle a des doigts ___. | fill=v | ask=Quel adjectif dit la forme des doigts ? | longs et fins | froids et mouillés | roses et propres
+La danseuse a une démarche ___. | fill=v | ask=Quel adjectif dit qu’elle marche sans bruit ni poids ? | légère | lourde | bruyante
+— | ask=Quel groupe est le plus précis ? | des bottes vertes en caoutchouc | des chaussures bien | de belles chaussures
+— | ask=Quel groupe est le plus précis ? | un regard vif et moqueur | un regard spécial | un beau regard
+— | ask=Quel groupe est le plus précis ? | un menton pointu | un menton normal | un joli menton
+— | ask=Quel groupe est le plus précis ? | une petite moustache grise | une moustache | une drôle de moustache
+x: Une <longue> tresse tombe dans son dos. | ask=Clique sur l’adjectif. | hint=Quel mot dit comment est la tresse ? | n=1
+x: Le clown agite ses <énormes> chaussures. | ask=Clique sur l’adjectif. | hint=Quel mot dit comment sont les chaussures ? | n=1
+x: Ses joues <creuses> lui donnent un air sérieux. | ask=Clique sur l’adjectif qui décrit les joues. | hint=Quel mot dit comment sont les joues ? | n=1
+x: Un gilet <brodé> couvre ses épaules. | ask=Clique sur l’adjectif. | hint=Quel mot dit comment est le gilet ? | n=1
+-- corrige
+Elle a un sourire malicieux. | ask=Que comprend-on grâce à « malicieux » ? | Elle prépare sûrement une farce. | Elle a mal aux dents. | Elle est très fatiguée.
+Ses cheveux sont emmêlés. | ask=Que voit-on grâce à « emmêlés » ? | des cheveux pleins de nœuds | des cheveux coupés court | des cheveux bien peignés
+Il porte un pantalon trop court. | ask=Que voit-on grâce à « trop court » ? | ses chevilles | ses épaules | son front
+Le vieil homme a les mains calleuses : il a beaucoup jardiné. | ask=Comment sont ses mains ? | dures et rugueuses | douces et lisses | petites et roses
+Il est beau. Son costume est bleu nuit. | ask=Quelle phrase fait le mieux voir le personnage ? | la deuxième | la première | aucune des deux
+Elle a un petit nez rond et des joues dorées. | ask=Combien d’adjectifs aident à la dessiner ? | trois | un | deux
+== Je compare | ch | ask=Quelle comparaison convient ? | fill=v | hint=Je cherche ce qui se ressemble : la couleur, la forme, la vitesse, le bruit…
+-- aide
+Ses cheveux roux brillent comme ___. | hint=Qu’est-ce qui brille et qui est roux ? | un feu de bois | un tas de neige | un sac de charbon
+Son rire éclate comme ___. | hint=Qu’est-ce qui éclate avec bruit ? | un pétard | un coussin | un nuage
+Il est têtu comme ___. | hint=On le dit d’un animal qui refuse d’avancer. | une mule | une fourmi | un papillon
+Ses doigts courent sur le piano comme ___. | hint=Qu’est-ce qui court avec beaucoup de pattes ? | des araignées | des briques | des racines
+Elle se glisse entre les gens comme une anguille. | fill= | ask=Que comprend-on ? | hint=L’anguille passe partout. | Elle passe facilement. | Elle est mouillée. | Elle ne peut pas passer.
+L’épouvantail est maigre comme un clou. | fill= | ask=À quoi compare-t-on l’épouvantail ? | hint=Je lis après « comme ». | à un clou | à un marteau | à un os
+-- seul
+Sa barbe est blanche comme ___. | du coton | de la suie | du cuivre
+Il est fort comme ___. | un bœuf | un poussin | une brindille
+Elle est légère comme ___. | une bulle de savon | un sac de pierres | un éléphant
+Ses joues sont rouges comme ___. | des coquelicots | des citrons | des olives
+Il est rusé comme ___. | un renard | un caillou | une limace
+Les oreilles de l’éléphanteau sont larges comme ___. | des voiles de bateau | des grains de riz | des aiguilles
+Sa voix est douce comme ___. | du velours | du sable | un klaxon
+Elle est bavarde comme ___. | une pie | une carpe | une huître
+Ses yeux sont bleus comme ___. | la mer | la terre | le bois
+Son sac est lourd comme ___. | du plomb | une plume | du duvet
+Il est muet comme ___. | une carpe | un perroquet | une trompette
+Ses jambes sont longues et minces comme ___. | des échasses | des tonneaux | des boules
+La capitaine est solide comme un roc. | fill= | ask=Que comprend-on ? | Elle est très résistante. | Elle vit à la montagne. | Elle est toute grise.
+Le lutin est vif comme l’éclair. | fill= | ask=Que comprend-on ? | Il va très vite. | Il a peur de l’orage. | Il est très brillant.
+— | fill= | ask=Quelle phrase contient une comparaison ? | Il souffle comme une locomotive. | Il souffle sur ses bougies. | Il souffle un peu, puis il repart.
+— | fill= | ask=Quelle phrase contient une comparaison ? | Son nez ressemble à une fraise. | Son nez est rouge et froid. | Son nez est caché par une écharpe.
+— | fill= | ask=Quelle comparaison fait voir une personne très grande ? | Elle est haute comme un peuplier. | Elle est jolie comme un cœur. | Elle est douce comme un agneau.
+— | fill= | ask=Quelle comparaison fait entendre une voix grave ? | Sa voix gronde comme un ours. | Sa voix tinte comme une clochette. | Sa voix pépie comme un moineau.
+— | fill= | ask=Quelle comparaison montre qu’il est calme ? | Il est paisible comme un lac. | Il est agité comme une puce. | Il est piquant comme une ortie.
+— | fill= | ask=Quelle comparaison montre qu’elle est gaie ? | Elle est joyeuse comme un pinson. | Elle est sérieuse comme un juge. | Elle est lente comme une tortue.
+-- corrige
+Ses cheveux se dressent comme les piquants d’un hérisson. | fill= | ask=Qu’est-ce qui se ressemble ? | la forme des cheveux et des piquants | la couleur des yeux et du hérisson | la taille du personnage et de l’animal
+Mon oncle est doux comme un agneau. | fill= | ask=De quoi parle-t-on ? | de son caractère | de ses cheveux | de ses vêtements
+Sa robe est verte comme une feuille de menthe. | fill= | ask=Pourquoi ajouter « comme une feuille de menthe » ? | pour faire voir quel vert | pour dire que la robe se mange | pour dire que la robe est petite
+Il avance comme un escargot. | fill= | ask=Que comprend-on ? | Il est très lent. | Il porte une maison. | Il aime la salade.
+Il est rouge comme une tomate : tout le monde le regarde. | fill= | ask=Pourquoi est-il rouge ? | parce qu’il est gêné | parce qu’il a mangé une tomate | parce qu’il a froid
+Il est grand comme… un homme. | fill= | ask=Pourquoi cette comparaison aide-t-elle peu ? | Les hommes ont tous des tailles différentes. | Un homme n’est jamais grand. | Il manque un verbe.
+== Je montre son caractère | ch | ask=Quel est son caractère ? | hint=Je regarde ce qu’il fait, ce qu’il dit.
+-- aide
+Elle regarde sa montre et tape du pied dans la file. | hint=Elle ne supporte pas d’attendre. | impatiente | généreuse | timide
+Il laisse toujours la plus grosse part aux autres. | hint=Il pense aux autres avant lui. | généreux | égoïste | distrait
+Il grogne dès qu’on lui dit bonjour. | hint=Il a l’air fâché, sans vraie raison. | bougon | poli | rêveur
+Elle relit trois fois sa dictée. | hint=Elle veut que tout soit réussi. | appliquée | étourdie | paresseuse
+Bastien est distrait. | ask=Quelle phrase le montre ? | hint=Que fait quelqu’un qui pense à autre chose ? | Il met le sel dans son chocolat. | Il est vraiment distrait. | Il porte un pull à losanges.
+Ma tante est courageuse. | ask=Quelle phrase le montre ? | hint=Que fait-elle devant une difficulté ? | Elle grimpe sur le toit pour sauver le chat. | Elle a toujours été très courageuse. | Elle a un chat sur son toit.
+-- seul
+Il ne dit jamais ce qu’il a dans son sac. | secret | bavard | sportif
+Elle pleure devant un film, puis elle rit cinq minutes après. | sensible | indifférente | paresseuse
+Il veut toujours choisir le jeu et la règle. | autoritaire | timide | patient
+Elle salue tous les voisins et leur demande des nouvelles. | aimable | bougonne | peureuse
+Il dit qu’il a vu un requin dans la baignoire. | menteur | sincère | peureux
+Elle démonte les réveils pour voir comment ils marchent. | curieuse | paresseuse | jalouse
+Il regarde les nuages pendant des heures. | rêveur | pressé | autoritaire
+Elle ne prête jamais rien, pas même une gomme. | égoïste | généreuse | étourdie
+Il recommence dix fois son tour de magie sans se plaindre. | persévérant | impatient | moqueur
+Elle avoue tout de suite que c’est elle qui a cassé le vase. | honnête | menteuse | rusée
+Monsieur Plume est ordonné. | ask=Quelle phrase le montre ? | Il range ses cravates par couleur. | Il a une cravate à fleurs. | Il est très ordonné, cet homme.
+La géante est timide. | ask=Quelle phrase le montre ? | Elle se cache derrière une colline. | Elle mesure plus de six mètres. | Elle est timide depuis toujours.
+Le roi est gourmand. | ask=Quelle phrase le montre ? | Il garde des biscuits sous sa couronne. | Il est le plus gourmand des rois. | Il porte un manteau rouge.
+Mon frère est taquin. | ask=Quelle phrase le montre ? | Il me chatouille quand je téléphone. | Il a un an de plus que moi. | Il est toujours taquin avec moi.
+Lison est têtue. | ask=Quelle phrase le montre ? | Elle garde son bonnet, même en plein été. | Elle a acheté un bonnet de laine. | Elle est têtue, on le sait.
+Le dompteur est peureux. | ask=Quelle phrase le montre ? | Il fait entrer le lion et sort par la fenêtre. | Il travaille avec un vieux lion. | Il a une veste à boutons dorés.
+La maîtresse est drôle. | ask=Quelle phrase le montre ? | Elle fait l’appel en imitant des animaux. | Elle fait l’appel tous les matins. | Elle a un cahier d’appel jaune.
+Samy est serviable. | ask=Quelle phrase le montre ? | Il porte les courses du voisin jusqu’au cinquième. | Il habite au cinquième étage. | Il regarde le voisin porter ses courses.
+— | ask=Quel mot parle du caractère ? | prudent | mince | blond
+— | ask=Quel mot parle du caractère ? | moqueur | moustachu | ridé
+-- corrige
+Il vérifie deux fois que la porte est fermée. | ask=Que montre cette action ? | Il est prudent. | Il est moqueur. | Il est gourmand.
+Elle offre son parapluie et rentre sous la pluie. | ask=Que montre cette action ? | Elle pense aux autres. | Elle n’aime pas son parapluie. | Elle est étourdie.
+Il est si bavard que le téléphone en a chaud. | ask=À quoi sert « si… que » ? | à montrer à quel point il est bavard | à poser une question | à dire à qui il téléphone
+« Encore un petit bout, s’il te plaît », dit Alma devant la tarte. | ask=Comment devine-t-on qu’elle est gourmande ? | par ses paroles | par ses vêtements | par son prénom
+Il est gentil. Il soigne les pigeons blessés. | ask=Quelle phrase montre le mieux son caractère ? | la deuxième | la première | aucune des deux
+Elle rougit, puis elle répond tout bas. | ask=Pourquoi ne pas écrire « elle est timide » ? | Le lecteur le comprend tout seul. | Le mot « timide » n’existe pas. | Elle parle au contraire très fort.
+== J’améliore mon portrait | ch | ask=Que faut-il faire pour améliorer ce portrait ? | hint=L’ordre, les adjectifs, une comparaison, le caractère montré, un détail unique.
+-- aide
+Il a un chapeau. Il a une barbe. Il a une canne. | hint=Un verbe revient trois fois. | remplacer « il a » par d’autres verbes | dire combien il a de cannes | mettre les verbes au futur
+Voici Prune. Elle a des yeux et des cheveux. | hint=Comment sont-ils ? | ajouter des adjectifs précis | dire comment elle s’appelle | enlever les yeux
+Ses bottes sont vertes. Ses cheveux sont gris. Son gilet est bleu. | hint=On saute des pieds à la tête, puis au milieu. | mettre les phrases dans l’ordre | ajouter des couleurs | dire la couleur des bottes
+Elle a le nez fin et les yeux noirs. Elle est coiffée d’un béret. | hint=De qui parle-t-on ? | présenter le personnage | dire la couleur des yeux | dire ce qu’elle a sur la tête
+Voici Igor. Il est gentil. | hint=Que fait-il pour les autres ? | montrer sa gentillesse par une action | dire comment il s’appelle | écrire « gentil » deux fois
+Le basketteur est grand. | hint=À quoi peut-on le comparer ? | ask=Quelle phrase est la mieux améliorée ? | Il est haut comme une cabine de téléphone. | Il est grand et il est très grand. | Il est grand, c’est sûr.
+-- seul
+Elle a une robe. Elle a un collier. Elle a des gants. | remplacer « elle a » par d’autres verbes | dire combien elle a de colliers | mettre les verbes au passé
+Il est grand. Il est brun. Il est drôle. | remplacer « il est » par d’autres verbes | ajouter encore « il est » | dire la couleur de ses cheveux
+Voici Edgar. Il a un nez et une bouche. | ajouter des adjectifs précis | présenter le personnage | enlever la bouche
+Voici Mia. Elle porte un manteau et des chaussures. | ajouter des adjectifs précis | dire comment elle s’appelle | dire ce qu’elle porte
+Ses pieds sont nus. Son front est haut. Son ventre est rond. | mettre les phrases dans l’ordre | dire comment est son front | ajouter « il a »
+Sa ceinture est dorée. Ses cheveux sont longs. Ses souliers sont plats. | mettre les phrases dans l’ordre | parler de ses cheveux | remplacer « dorée » par « bien »
+Ses cheveux sont blancs et ses épaules sont larges. Il tient une rame. | présenter le personnage | dire ce qu’il tient | dire la couleur de ses cheveux
+Son visage est doux. Elle porte un sac plein de graines. | présenter le personnage | dire ce qu’il y a dans le sac | dire comment est son visage
+Voici Jo, un petit garçon aux yeux clairs. Il est peureux. | montrer sa peur par une action | présenter le personnage | écrire « peureux » deux fois
+Voici Clara, une grande fille brune. Elle est gourmande. | montrer sa gourmandise par une action | dire la couleur de ses cheveux | dire comment elle s’appelle
+Il a un chapeau. | ask=Quelle phrase est la mieux améliorée ? | Un vieux chapeau de paille cache son front. | Il a un beau chapeau. | Il a un chapeau sur la tête.
+Elle a les cheveux longs. | ask=Quelle phrase est la mieux améliorée ? | Ses cheveux ondulés tombent jusqu’à sa taille. | Elle a de beaux cheveux longs. | Elle a les cheveux longs, très longs.
+Il est vieux. | ask=Quelle phrase est la mieux améliorée ? | De fines rides entourent ses yeux. | Il est très vieux. | Il est vieux, cet homme.
+Elle a des yeux verts. | ask=Quelle phrase est la mieux améliorée ? | Ses yeux verts pétillent. | Elle a deux yeux verts. | Elle a des yeux et ils sont verts.
+Il a une grosse voix. | ask=Quelle phrase est la mieux améliorée ? | Sa voix fait trembler les vitres. | Il a une très grosse voix. | Il a une voix qui est grosse.
+Elle est rapide. | ask=Quelle phrase est la mieux améliorée ? | Elle file comme une flèche. | Elle est vraiment rapide. | Elle est rapide quand elle va vite.
+Il a un manteau noir. | ask=Quel verbe peut remplacer « a » ? | porte | mange | regarde
+Un foulard est autour de son cou. | ask=Quel verbe peut remplacer « est » ? | s’enroule | s’envole | s’endort
+Une moustache est sous son nez. | ask=Quel verbe peut remplacer « est » ? | se dresse | se promène | se cache dans sa poche
+Voici un homme. Il a deux bras, deux jambes et une tête. | trouver un détail qui n’est qu’à lui | compter ses doigts | dire qu’il a aussi un nez
+-- corrige
+Voici Rosalie, la reine des confitures. Son tablier rose est taché de mûres. Elle remplit nos poches de bonbons. | ask=Pourquoi ce portrait est-il réussi ? | On la voit et on devine sa gentillesse. | On connaît son âge et sa taille. | On sait comment faire la confiture.
+Ses lunettes glissent sans cesse sur son nez. | ask=Pourquoi est-ce mieux que « il a des lunettes » ? | On voit la scène. | C’est plus court. | On sait combien elles coûtent.
+Voici Monsieur Brun. Ce drôle de voisin élève des escargots. | ask=Qui est « ce drôle de voisin » ? | Monsieur Brun | un escargot | une autre personne
+Il porte toujours un œillet à la boutonnière. | ask=À quoi sert ce détail ? | à reconnaître le personnage | à connaître son âge | à savoir où il va
+Voici Nora. Elle boite un peu et elle gagne toutes nos parties d’échecs. | ask=Pourquoi ce portrait est-il bienveillant ? | Il montre aussi ce qu’elle réussit. | Il se moque de sa jambe. | Il dit seulement ce qui ne va pas.
+Il est haut comme trois pommes. | ask=Que comprend-on ? | Il est tout petit. | Il aime les fruits. | Il est très rond.

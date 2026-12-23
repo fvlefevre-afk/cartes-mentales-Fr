@@ -1,0 +1,184 @@
+== Les formes de poèmes | ch | ask=De quelle forme s’agit-il ? | hint=Je compte les vers et les strophes, je regarde la disposition, je cherche un récit ou une morale.
+-- aide
+Une strophe de deux vers. | hint=« Di- » veut dire deux. | un distique | un quatrain | un tercet
+Une strophe de trois vers. | hint=On pense à « tiers » ou à « trois ». | un tercet | un distique | un quatrain
+Un poème dont les vers dessinent une image sur la page. | hint=Les mots sont disposés comme un dessin. | un calligramme | un acrostiche | une fable
+Un petit poème de trois vers, venu du Japon, qui saisit un instant. | hint=Son nom est japonais. | un haïku | un sonnet | une fable
+Un poème dont les premières lettres des vers forment un mot. | hint=On lit ce mot de haut en bas. | un acrostiche | un calligramme | un haïku
+Un court récit, souvent en vers, avec des animaux qui donnent une leçon. | hint=Il finit souvent par une morale. | une fable | un haïku | un calligramme
+-- seul
+Flaque du matin / un moineau boit le soleil / puis secoue ses plumes | un haïku | un quatrain | un distique
+Le hérisson m’a dit, piquant : / « On ne m’embrasse pas souvent. » | un distique | un tercet | un quatrain
+Mille vagues, / Étoiles salées, / Rivage. | un acrostiche | un calligramme | un distique
+Le marché plie ses parasols, / un melon roule vers la rive, / la place ramasse au sol / le dernier rire qui arrive. | un quatrain | un haïku | un tercet
+Les mots « goutte » tombent en longues lignes obliques sur la page. | un calligramme | un sonnet | une fable
+Quatorze vers : deux quatrains, puis deux tercets. | un sonnet | une fable | un haïku
+Une fourmi vantarde se moque d’une limace, puis perd la course. À la fin, une morale. | une fable | un acrostiche | un calligramme
+Je marche. / La ville, ses vitrines, ses tramways, / tout marche avec moi / ou presque. | des vers libres | un sonnet | un distique
+Premier flocon blanc / le facteur lève la tête / et perd son courrier | un haïku | un quatrain | un sonnet
+J’ai mis mon oreille à la terre, / j’ai entendu pousser le blé / et ronfler toutes les pierres. | un tercet | un quatrain | un distique
+Chut ! / Hérissé, il guette, / Attend, / Tombe sur ma pelote. | un acrostiche | un tercet | un calligramme
+Au feu rouge, un vieux cheval / a salué les automobiles ; / il allait, disait-il, au bal, / d’un pas tout à fait tranquille. | un quatrain | un distique | un haïku
+Les vers s’enroulent et forment la coquille d’un escargot. | un calligramme | un acrostiche | un quatrain
+Un vers répété après chaque strophe, comme dans une chanson. | un refrain | un tercet | un sonnet
+Un paon se vante, un moineau l’aide, et le récit se termine par une leçon. | une fable | un calligramme | un haïku
+Aucune rime régulière, des vers de toutes les longueurs. | des vers libres | un sonnet | un distique
+La lune s’invite / dans la tasse de mon père / il boit la moitié | un haïku | un distique | un sonnet
+Un nuage pressé, qui parlait en marchant, / se cogna au clocher et s’excusa longtemps. | un distique | un tercet | un haïku
+Boit le vent, / Loin du mur, / Épi doré. | un acrostiche | une fable | un sonnet
+Une strophe de quatre vers. | un quatrain | un tercet | un distique
+-- corrige
+Silence au jardin / une coccinelle compte / les points de son dos | un haïku | un quatrain | un distique
+Les mots dessinent les branches et le tronc d’un chêne. | un calligramme | un sonnet | un distique
+Une autruche se croit invisible ; la morale se moque des étourdis. | une fable | un haïku | un acrostiche
+Navire / Oublié, / Rêve du large, / Devient île. | un acrostiche | un distique | une fable
+Le phare dit à la voile : / « Moi, je discute avec l’étoile. » | un distique | un quatrain | un tercet
+Deux strophes de quatre vers, puis deux strophes de trois vers. | un sonnet | un haïku | un refrain
+
+== La disposition des rimes | ch | ask=Comment les rimes sont-elles disposées ? | hint=Suivies : A A B B. Croisées : A B A B. Embrassées : A B B A.
+-- aide
+Un banc de bois sur la jetée / attend le retour de la lune, / il garde, à l’abri de la dune, / une chanson presque oubliée. | hint=lune et dune sont au milieu, entourées par l’autre rime. | embrassées | croisées | suivies
+Le tableau noir a des étoiles / que la maîtresse a dessinées ; / la classe y voit passer des voiles / et des baleines étonnées. | hint=étoiles rime avec voiles : un vers sur deux. | croisées | embrassées | suivies
+Le dictionnaire est un voyage, / j’y vais sans carte et sans bagage ; / au mot « dune », je sens le vent, / au mot « vague », je vais devant. | hint=Les rimes vont deux par deux. | suivies | croisées | embrassées
+Mots de la fin : neige, loup, hibou, manège. | hint=A B B A : la première rime entoure la seconde. | embrassées | suivies | croisées
+Mots de la fin : laine, tapis, fontaine, radis. | hint=A B A B : les rimes alternent. | croisées | suivies | embrassées
+Mots de la fin : cerise, surprise, jardin, coussin. | hint=A A B B : les rimes vont par deux. | suivies | embrassées | croisées
+-- seul
+Un lézard dort contre la pierre, / le soleil lui parle tout bas ; / si tu passes, retiens ton pas : / il rêve à l’ombre du lierre. | embrassées | croisées | suivies
+Mots de la fin : forêt, secret, colline, mandarine. | suivies | croisées | embrassées
+Mots de la fin : rivière, soleil, sommeil, ___. | x=embrassées | ask=Quel mot donne des rimes {x} ? | fill=v | lumière | réveil | jardin
+La gare a perdu ses voyages, / les rails ont des fleurs au milieu ; / un chat y garde les bagages / d’un voyageur aux yeux très bleus. | croisées | embrassées | suivies
+Mots de la fin : voile, brume, écume, étoile. | embrassées | suivies | croisées
+Mots de la fin : tempête, corail, trompette, ___. | x=croisées | ask=Quel mot donne des rimes {x} ? | fill=v | éventail | fête | vague
+Un accordéon sur le port / déplia sa musique d’or ; / les péniches, une par une, / suivirent un chemin de lune. | suivies | embrassées | croisées
+Mots de la fin : balcon, violette, chanson, clarinette. | croisées | suivies | embrassées
+Mots de la fin : citron, mouton, valise, ___. | x=suivies | ask=Quel mot donne des rimes {x} ? | fill=v | banquise | savon | orage
+Dans le ventre de l’horloge, / un grillon cherche son chemin ; / l’heure lui tend ses deux mains / et, pour la nuit, elle le loge. | embrassées | suivies | croisées
+Mots de la fin : guitare, tonnerre, fanfare, poussière. | croisées | embrassées | suivies
+Mots de la fin : château, grenouille, citrouille, ___. | x=embrassées | ask=Quel mot donne des rimes {x} ? | fill=v | roseau | ratatouille | lanterne
+J’ai laissé mon nom sur le sable, / la marée l’a pris dans ses bras ; / elle revint, fort aimable, / me demander : « Qui est-ce là ? » | croisées | suivies | embrassées
+Mots de la fin : matinée, cheminée, tambour, velours. | suivies | embrassées | croisées
+Mots de la fin : automne, renard, couronne, ___. | x=croisées | ask=Quel mot donne des rimes {x} ? | fill=v | brouillard | personne | sapin
+Le chat du phare, un vieux marin, / raconte au vent, chaque matin, / la nuit où, seul dans la tourmente, / il ronronna, comme l’on chante. | suivies | croisées | embrassées
+Mots de la fin : silence, papier, escalier, enfance. | embrassées | croisées | suivies
+Mots de la fin : musique, tropique, feuillage, ___. | x=suivies | ask=Quel mot donne des rimes {x} ? | fill=v | mirage | boutique | soleil
+Au bout du pont, un inconnu / vendait des parapluies d’été ; / le ciel, piqué de curiosité, / en acheta un, puis il plut. | embrassées | croisées | suivies
+Mots de la fin : orage, moulin, lutin, voyage. | embrassées | suivies | croisées
+-- corrige
+Un jour, j’inventerai un nom / pour les minutes trop pressées, / celles qui, vite, sont passées / en courant par-dessus le pont. | embrassées | croisées | suivies
+Mots de la fin : perle, nuit, merle, fruit. | croisées | embrassées | suivies
+Le peintre oublia sur la toile / un tout petit coin de ciel gris ; / depuis, chaque soir, une étoile / y vient réparer son oubli. | croisées | suivies | embrassées
+Mots de la fin : aurore, ruban, océan, sonore. | embrassées | croisées | suivies
+La soupe a chanté dans le noir, / la louche a pris son arrosoir, / le bol a tendu ses deux mains, / le pain s’est trouvé un copain. | suivies | croisées | embrassées
+Mots de la fin : plage, coquillage, sirène, baleine. | suivies | embrassées | croisées
+
+== Le rythme | ch | ask=Combien de syllabes compte ce vers ? | hint=Je frappe les syllabes. Un e muet compte devant une consonne ; il ne compte ni devant une voyelle ni à la fin du vers.
+-- aide
+La mer s’endort. | hint=La-mer-s’en-dort. | 4 syllabes | 3 syllabes | 5 syllabes
+Le chat dort en rond. | hint=Le-chat-dort-en-rond. | 5 syllabes | 4 syllabes | 6 syllabes
+Une plume danse. | hint=Devant une consonne, le e compte : u-ne-plu-me-danse. | 5 syllabes | 3 syllabes | 6 syllabes
+La nuit dépose un grand manteau. | hint=Devant « un », le e de « dépose » ne compte pas : dé-po-s’un. | 8 syllabes | 7 syllabes | 9 syllabes
+Un renard sort du bois. | ask=Quel vers a le même nombre de syllabes ? | hint=Un-re-nard-sort-du-bois : 6 syllabes. | Le vent secoue un pin. | Le vent court. | Le vent du nord secoue le grand pin du jardin.
+Tout dort. | ask=Quel vers a le même nombre de syllabes ? | hint=Tout-dort : 2 syllabes. | Minuit. | La maison s’endort. | Les volets sont fermés.
+-- seul
+Un flocon descend. | 5 syllabes | 4 syllabes | 6 syllabes
+Un lapin blanc saute. | ask=Quel vers a le même nombre de syllabes ? | Un corbeau s’envole. | Le corbeau noir s’envole vers le bois. | Il part.
+Mon crayon court partout. | 6 syllabes | 5 syllabes | 7 syllabes
+Un hibou lit dans le grenier. | 8 syllabes | 7 syllabes | 9 syllabes
+Le jardin sent la menthe. | ask=Quel vers a le même nombre de syllabes ? | Un merle attend la pluie. | Il pleut. | Dans le jardin, les merles attendent la pluie du soir.
+Il pleut sur Paris. | 5 syllabes | 4 syllabes | 6 syllabes
+Un escargot traverse un pont. | 8 syllabes | 7 syllabes | 9 syllabes
+La lampe éclaire un livre ouvert. | ask=Quel vers a le même nombre de syllabes ? | Mon chien ronfle au pied du fauteuil. | Mon chien dort. | Mon vieux chien ronfle toute la nuit au pied du fauteuil.
+Le marchand dort debout. | 6 syllabes | 5 syllabes | 7 syllabes
+Un dauphin sourit au loin. | 7 syllabes | 6 syllabes | 8 syllabes
+Bonsoir, forêt. | ask=Quel vers a le même nombre de syllabes ? | Bonsoir, sapins. | Bonsoir à tous les grands sapins. | Dors.
+Le vent se tait. | 4 syllabes | 3 syllabes | 5 syllabes
+Le vieux moulin raconte un long voyage. | 10 syllabes | 8 syllabes | 12 syllabes
+Un tramway glisse au loin. | ask=Quel vers a le même nombre de syllabes ? | Un tambour lui répond. | Un tambour joue. | Un tambour lui répond toujours dans le lointain.
+J’entends chanter la mer. | 6 syllabes | 5 syllabes | 7 syllabes
+La rue dort. | ask=Quel vers a le même nombre de syllabes ? | Le vent joue. | Le vent souffle sur un journal. | Rien.
+Un poisson rouge a mis son chapeau du dimanche. | 12 syllabes | 10 syllabes | 14 syllabes
+Le matin sourit. | 5 syllabes | 4 syllabes | 6 syllabes
+Sur le balcon, un pigeon danse. | ask=Quel vers a le même nombre de syllabes ? | Dans la cuisine, un robot chante. | Un robot chante. | Dans la grande cuisine jaune, un robot chante une chanson.
+J’ai perdu mon parapluie. | 7 syllabes | 6 syllabes | 8 syllabes
+-- corrige
+Un cheval boit la lune. | 6 syllabes | 5 syllabes | 7 syllabes
+Le givre brode un col. | ask=Quel vers a le même nombre de syllabes ? | Un corbeau le déchire. | Un corbeau passe. | Un grand corbeau noir le déchire d’un seul coup.
+Un train siffle au loin. | 5 syllabes | 4 syllabes | 6 syllabes
+J’écoute. | ask=Quel vers a le même nombre de syllabes ? | La pluie. | La pluie tombe sur le balcon. | Encore une pluie fine.
+Le boulanger pétrit la nuit. | 8 syllabes | 7 syllabes | 9 syllabes
+Un phare veille sur la baie. | ask=Quel vers a le même nombre de syllabes ? | Un goéland dort sur le toit. | Un oiseau dort. | Un goéland blanc dort debout sur le toit de la maison.
+
+== Les images | ch | ask=Quelle image reconnaît-on ? | hint=Comparaison : deux choses et un mot-outil (comme, tel, pareil à). Métaphore : sans mot-outil. Personnification : une chose agit ou ressent comme une personne.
+-- aide
+Le désert est une mer de sable. | hint=Aucun mot-outil : le désert « est » une mer. | une métaphore | une comparaison | une personnification
+Le désert brille tel un tapis d’or. | hint=Je vois un mot-outil : tel. | une comparaison | une métaphore | une personnification
+Le désert murmure des histoires anciennes. | hint=Un désert parle-t-il ? | une personnification | une métaphore | une comparaison
+Ses yeux sont comme des étoiles. | ask=Quelle phrase en fait une métaphore ? | hint=J’enlève le mot-outil, je garde l’image. | Ses yeux sont des étoiles. | Ses yeux ressemblent à des étoiles. | Ses yeux regardent les étoiles.
+La route est pareille à un ruban gris. | ask=Quelle phrase en fait une métaphore ? | hint=J’enlève le mot-outil, je garde l’image. | La route est un ruban gris. | La route est tel un ruban gris. | La route est grise et droite.
+L’œil blanc de la nuit veille sur les toits. | ask=De quoi parle-t-on en vérité ? | hint=Qu’est-ce qui est rond et blanc dans le ciel, la nuit ? | de la lune | d’un chat | d’un voisin
+-- seul
+Ton rire est une cascade. | une métaphore | une comparaison | une personnification
+Le métro surgit comme un boa. | une comparaison | une métaphore | une personnification
+La tempête claqua la porte et s’en alla, vexée. | une personnification | une comparaison | une métaphore
+Les flocons sont comme des plumes. | ask=Quelle phrase en fait une métaphore ? | Les flocons sont des plumes. | Les flocons ressemblent à des plumes. | Les flocons tombent sur des plumes.
+Cette bibliothèque est un océan de papier. | une métaphore | une comparaison | une personnification
+Les nuages se bousculaient pour mieux voir. | une personnification | une métaphore | une comparaison
+Semblable à une plume, le planeur descend. | une comparaison | une métaphore | une personnification
+Des milliers de lucioles s’allument aux fenêtres de la ville. | ask=De quoi parle-t-on en vérité ? | de lampes | d’insectes | de voisins
+La grue du chantier est une girafe d’acier. | une métaphore | une personnification | une comparaison
+Ce silence est aussi épais qu’un mur. | une comparaison | une personnification | une métaphore
+L’hiver, timide, frappa à la fenêtre. | une personnification | une comparaison | une métaphore
+Ma chambre est comme un champ de bataille. | ask=Quelle phrase en fait une métaphore ? | Ma chambre est un champ de bataille. | Ma chambre ressemble à un champ de bataille. | Ma chambre donne sur un champ.
+Mon grand frère est une marmotte. | une métaphore | une comparaison | une personnification
+Les parapluies s’ouvrent comme des fleurs noires. | une comparaison | une métaphore | une personnification
+Le vieux piano regrette les valses d’autrefois. | une personnification | une métaphore | une comparaison
+Le roi de la savane bâilla sous l’acacia. | ask=De qui parle-t-on en vérité ? | du lion | d’un prince | d’un chasseur
+Les vitrines sont des aquariums de lumière. | une métaphore | une personnification | une comparaison
+La piste de ski ressemble à une page blanche. | une comparaison | une métaphore | une personnification
+La mer, furieuse, gronda les rochers. | une personnification | une comparaison | une métaphore
+L’autobus est pareil à une baleine. | ask=Quelle phrase en fait une métaphore ? | L’autobus est une baleine. | L’autobus est gros comme une baleine. | L’autobus transporte une baleine.
+-- corrige
+La cour est une ruche à dix heures. | une métaphore | une comparaison | une personnification
+Le lézard fila comme une flèche. | une comparaison | une métaphore | une personnification
+Le phare salue poliment les bateaux. | une personnification | une métaphore | une comparaison
+La neige est comme un drap. | ask=Quelle phrase en fait une métaphore ? | La neige est un drap. | La neige est blanche comme un drap. | La neige tombe sur un drap.
+Un collier de perles tremble, au matin, sur la toile d’araignée. | ask=De quoi parle-t-on en vérité ? | de la rosée | d’un bijou | d’une araignée
+Mon cahier est un jardin de ratures. | une métaphore | une comparaison | une personnification
+
+== J’améliore et je dis | ch | ask=Quelle réécriture crée une image ? | hint=Une image, un sujet que l’on ne quitte pas, un titre juste. Puis j’essaie plusieurs voix, plusieurs vitesses.
+-- aide
+Le vent est fort ce soir. | hint=Que peut faire le vent, comme un personnage ? | Le vent bouscule les étoiles. | Le vent est vraiment très fort. | Ce soir, il y a du vent.
+La ville est bruyante. | hint=Je cherche une ville qui agit comme une personne. | La ville chante faux dans ses klaxons. | La ville fait beaucoup trop de bruit. | La ville est vraiment bruyante.
+Le phare compte les vagues, / il n’arrive jamais au bout, / la photocopie coûte dix centimes, / alors il recommence. | ask=Quel vers n’a pas sa place ici ? | hint=De quoi parlent les trois autres vers ? | la photocopie coûte dix centimes | il n’arrive jamais au bout | alors il recommence
+La nuit… / La nuit vient… / Taisez-vous, les pendules. | ask=Comment dire ces vers ? | hint=Que veulent dire les points de suspension ? | à voix basse, avec des silences | très vite, d’un seul souffle | en criant chaque mot
+Debout ! Le jour galope ! | ask=Comment dire ce vers ? | hint=On réveille quelqu’un, on est pressé de vivre. | avec énergie | avec lassitude | avec hésitation
+Il n’a pas d’yeux, / et pourtant il me rend / tous mes regards. | ask=Quel titre convient le mieux ? | hint=Où peut-on se voir ? | Le miroir | Le robot | Le téléphone
+-- seul
+Les arbres perdent leurs feuilles. | Les arbres postent leurs lettres rousses. | Les arbres n’ont plus une seule feuille. | Les feuilles des arbres sont tombées.
+L’atelier dormait sous la sciure, / un rabot rêvait de forêt, / le collège ouvrit un gymnase, / les copeaux bouclaient en silence. | ask=Quel vers n’a pas sa place ici ? | le collège ouvrit un gymnase | un rabot rêvait de forêt | les copeaux bouclaient en silence
+Je ne sais plus… / était-ce un rêve ? / était-ce hier ? | ask=Comment dire ces vers ? | avec hésitation | avec autorité | avec colère
+Il traverse la ville sous la ville, / il avale des foules / et les rend au jour. | ask=Quel titre convient le mieux ? | Le métro | L’ascenseur | Le torrent
+Il faisait chaud dans le train. | Le wagon cuisait comme un pain. | Le train était vraiment très chaud. | On avait chaud dans ce train.
+Un train traversa mon sommeil, / mille fenêtres allumées, / mille voyageurs sans visage, / la piscine ferme le lundi. | ask=Quel vers n’a pas sa place ici ? | la piscine ferme le lundi | mille fenêtres allumées | mille voyageurs sans visage
+« Halte ! Qui ose réveiller la montagne ? » | ask=Comment dire ce vers ? | avec autorité | avec timidité | avec lassitude
+Fermé, il dort. / Ouvert, il m’emmène / plus loin qu’un avion. | ask=Quel titre convient le mieux ? | Le livre | Le coffre | Le garage
+J’ai sommeil. | Mes paupières baissent leur rideau. | J’ai vraiment très, très sommeil. | Je voudrais bien aller dormir.
+L’automne ouvre son grand livre, / chaque feuille est une page, / le vent lit trop vite, / mon abonnement finit en mars. | ask=Quel vers n’a pas sa place ici ? | mon abonnement finit en mars | chaque feuille est une page | le vent lit trop vite
+Tac tac tac tac ! / La machine à écrire a le hoquet. | ask=Comment dire ces vers ? | d’une voix saccadée | d’une voix traînante | d’une voix chantante
+Elle écrit en blanc / et s’use en poussière. | ask=Quel titre convient le mieux ? | La craie | La neige | L’encre
+Le lac est calme. | Le lac berce la montagne dans ses bras. | Le lac est tout à fait calme ce soir. | Il n’y a pas de vagues sur le lac.
+La danseuse devint flamme, / la scène retint son souffle, / le radiateur a une garantie, / la musique se posa. | ask=Quel vers n’a pas sa place ici ? | le radiateur a une garantie | la scène retint son souffle | la musique se posa
+Encore un lundi, / encore la pluie, / encore ce vieux bus… | ask=Comment dire ces vers ? | avec lassitude | avec enthousiasme | avec autorité
+On la sème, on l’oublie, / un jour, elle fait de l’ombre. | ask=Quel titre convient le mieux ? | La graine | La tente | La pancarte
+L’orage s’éloigna. | L’orage rangea ses tambours. | L’orage partit un peu plus loin. | L’orage était enfin terminé.
+Sur l’île, personne, / sinon la trace d’un pied, / sinon le rire d’un perroquet, / le stade compte six tribunes. | ask=Quel vers n’a pas sa place ici ? | le stade compte six tribunes | sinon la trace d’un pied | sinon le rire d’un perroquet
+Et soudain… / derrière la porte… / plus rien. | ask=Comment dire ces vers ? | avec suspense | avec gaieté | avec moquerie
+On ne la voit pas, on l’entend / quand toute la classe éclate de rire. | ask=Quel titre convient le mieux ? | La joie | La fenêtre | La craie cassée
+-- corrige
+Mon ami déménagea. | Mon ami emporta le soleil de la rue. | Mon ami changea de maison. | Mon ami habite dans une autre ville.
+La montagne met son bonnet, / le torrent baisse la voix, / le refuge allume sa lampe, / ma calculatrice est solaire. | ask=Quel vers n’a pas sa place ici ? | ma calculatrice est solaire | le torrent baisse la voix | le refuge allume sa lampe
+Berce, berce, petite vague, / le voilier ferme les yeux. | ask=Comment dire ces vers ? | d’une voix douce | d’une voix rude | d’une voix moqueuse
+Il gonfle les rideaux, / feuillette mon cahier / et repart sans dire son nom. | ask=Quel titre convient le mieux ? | Le courant d’air | Le cambrioleur | Le facteur
+Il y avait des étoiles. | Le ciel avait renversé son sel. | Les étoiles étaient très nombreuses. | On voyait beaucoup d’étoiles.
+Toi, grand chêne ? Vaincu par une fourmi ! Ha ! | ask=Comment dire ce vers ? | d’un ton moqueur | d’un ton craintif | d’un ton endormi

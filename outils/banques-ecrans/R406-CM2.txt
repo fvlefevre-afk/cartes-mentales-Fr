@@ -1,0 +1,221 @@
+== J’organise mon texte | ch | ask=Dans quelle partie range-t-on cette information ? | hint=Du général au détail : je présente, je range mes informations par idée, je finis par ce qui étonne.
+-- aide
+Le Concorde volait deux fois plus vite que le son. | hint=On parle de ce que l’avion pouvait faire. | Ses performances | Sa construction | Ses passagers
+Des ingénieurs français et britanniques l’ont conçu ensemble. | hint=On dit qui a fait l’avion. | Sa construction | Ses performances | Son dernier vol
+— | ask=Quelle phrase peut ouvrir un texte sur les marées ? | hint=On dit d’abord ce que c’est. | La marée est le mouvement de la mer qui monte et descend. | Ce phénomène s’explique surtout par l’attraction de la Lune. | Enfin, certaines usines en tirent de l’électricité.
+— | ask=Quelle phrase va bien après « Le saviez-vous ? » sur les marées ? | hint=On cherche ce qui étonne le plus. | Au Mont-Saint-Michel, la mer peut se retirer à une quinzaine de kilomètres. | La marée est un mouvement régulier de la mer, observé sur les côtes. | La mer monte pendant environ six heures, puis elle descend.
+— | ask=Dans quel ordre explique-t-on la naissance d’une grenouille ? | hint=On suit le temps qui passe. | œuf, têtard, grenouille | grenouille, têtard, œuf | têtard, grenouille, œuf
+— | ask=Dans quel ordre écrit-on un texte documentaire ? | hint=Du général au détail. | présentation, informations, détail étonnant | détail étonnant, informations, présentation | informations, présentation, détail étonnant
+-- seul
+Vers l’an mille, beaucoup de châteaux étaient en bois. | L’histoire du château fort | La vie des chevaliers | Les repas au château
+Le chevalier s’entraînait dès l’enfance à manier l’épée. | La formation du chevalier | L’histoire du château fort | Les costumes des dames
+Des capteurs mesurent les tremblements du sol jour et nuit. | La surveillance des volcans | La naissance d’un volcan | Les paysages volcaniques
+Le magma remonte par une fissure de la croûte terrestre. | La naissance d’un volcan | La surveillance des volcans | Les légendes sur les volcans
+Avec le temps, la cendre rend les terres très fertiles. | Les bienfaits des volcans | Les dangers des volcans | La surveillance des volcans
+La cigogne blanche parcourt des milliers de kilomètres chaque année. | La migration | L’alimentation | La naissance des petits
+Les deux parents couvent les œufs à tour de rôle. | La naissance des petits | La migration | L’alimentation
+Grenouilles, sauterelles et mulots composent son menu. | L’alimentation | La migration | Le plumage
+L’astronaute fait du sport deux heures par jour pour garder ses muscles. | La vie à bord de la station | Le décollage | Le retour sur Terre
+De grands parachutes ralentissent la capsule. | Le retour sur Terre | La vie à bord de la station | L’entraînement
+— | ask=Dans quel ordre explique-t-on la fabrication du pain ? | pétrir, laisser lever, cuire | cuire, pétrir, laisser lever | laisser lever, cuire, pétrir
+— | ask=Dans quel ordre présente-t-on l’histoire de l’écriture ? | tablette d’argile, parchemin, livre imprimé | livre imprimé, parchemin, tablette d’argile | parchemin, livre imprimé, tablette d’argile
+— | ask=En partant de la mer, dans quel ordre décrit-on le voyage de l’eau ? | évaporation, nuage, pluie | pluie, évaporation, nuage | nuage, pluie, évaporation
+— | ask=Dans quel ordre décrit-on la naissance d’un papillon ? | œuf, chenille, chrysalide, papillon | chenille, œuf, papillon, chrysalide | chrysalide, papillon, chenille, œuf
+— | ask=Quelle phrase peut ouvrir un texte sur les abysses ? | Les abysses sont les zones les plus profondes des océans. | Ces créatures produisent leur propre lumière. | Là-bas, la pression est donc très forte.
+— | ask=Quelle phrase peut ouvrir un texte sur l’origami ? | L’origami est l’art japonais de plier le papier. | On retourne ensuite la feuille. | Cette grue demande une vingtaine de plis.
+— | ask=Quelle phrase peut ouvrir un texte sur Léonard de Vinci ? | Léonard de Vinci était un peintre et un inventeur italien. | Il a aussi dessiné des machines volantes. | Cette œuvre est exposée au Louvre.
+— | ask=Quelle phrase peut ouvrir un texte sur les éoliennes ? | Une éolienne transforme la force du vent en électricité. | Elles tournent donc moins par temps calme. | C’est pourquoi on en installe en mer.
+— | ask=Quelle phrase peut fermer un texte sur les abeilles ? | En protégeant les abeilles, nous protégeons aussi nos récoltes. | L’abeille est un insecte à six pattes. | Tout d’abord, la reine pond les œufs.
+La température, le vent et la pluie | ask=Quel sous-titre réunit ces trois informations ? | Le climat | Les paysages | La population
+-- corrige
+Un texte sur le loup commence par : « Il hurle aussi pour appeler les autres. » | ask=Pourquoi faut-il changer ce début ? | Le lecteur ne sait pas encore de qui on parle. | Le lecteur sait déjà tout sur les loups. | Le verbe de la phrase est au présent.
+Sous-titre : « L’habitat ». Le castor mange de l’écorce. | ask=Que faut-il faire ? | Déplacer cette information dans « L’alimentation ». | Supprimer toutes les parties. | Ajouter que le castor est joli.
+— | ask=Pourquoi aller du général au détail ? | Le lecteur comprend d’abord de quoi il s’agit. | Le lecteur oublie vite le sujet. | Le texte n’a plus besoin de titre.
+— | ask=Quelle question se poser avant d’écrire un sous-titre ? | Quelle idée réunit ces informations ? | Quelle information est la plus drôle ? | Combien de lignes me reste-t-il ?
+Un texte a quatre parties, mais deux parlent de la nourriture. | ask=Que faut-il faire ? | Réunir ces deux parties. | Ajouter une partie sur la nourriture. | Enlever tous les sous-titres.
+D’une part, l’ours pêche. D’autre part, il cueille des baies. | ask=Que montrent « d’une part » et « d’autre part » ? | deux informations qui se complètent | deux avis différents | deux dates
+
+== J’explique | ch | ask=Quel mot relie les deux idées ? | fill=v | hint=La cause : car, parce que. La conséquence : donc. L’opposition : pourtant, cependant. L’exemple : par exemple.
+-- aide
+L’alpiniste emporte de l’oxygène, ___ l’air est pauvre en altitude. | hint=La suite donne la raison. | car | donc | pourtant
+La Lune n’a pas d’air ; on n’y entend ___ aucun bruit. | hint=C’est la conséquence. | donc | car | pourtant
+L’ornithorynque pond des œufs ; ___, c’est un mammifère. | hint=C’est étonnant : les deux idées s’opposent. | pourtant | donc | par exemple
+Le cerf est un herbivore, ___ un mangeur de plantes. | hint=On explique le mot. | c’est-à-dire | malgré | sauf
+L’avion plane ___ ses ailes. | hint=Les ailes l’aident. | grâce à | malgré | sans
+Beaucoup de fruits poussent sur des arbres : ___, la pomme et la cerise. | hint=On cite deux fruits. | par exemple | cependant | c’est pourquoi
+-- seul
+Le glacier fond peu à peu ___ les étés sont plus chauds. | parce que | donc | pourtant
+Le bois flotte, ___ il est moins dense que l’eau. | car | donc | mais
+Le fer coule dans l’eau ; ___, un bateau en fer flotte. | pourtant | donc | par exemple
+Le verre se recycle sans fin : ___ on le trie. | c’est pourquoi | par exemple | cependant
+Les plantes fabriquent leur nourriture ___ la lumière. | grâce à | malgré | sans
+Le chêne perd ses feuilles en automne, ___ le sapin garde ses aiguilles. | alors que | parce que | si bien que
+Cet animal est ovipare, ___ qu’il pond des œufs. | c’est-à-dire | bien | sans
+Plusieurs planètes ont des anneaux, ___ Saturne et Uranus. | comme | sans | malgré
+Au Moyen Âge, les livres étaient rares, ___ on les copiait à la main. | car | donc | pourtant
+La peau brûle au soleil ; ___, on met de la crème et un chapeau. | c’est pourquoi | cependant | par exemple
+___ son poids, l’hippopotame court vite. | Malgré | Grâce à | Afin de
+La banquise se réduit ___ du réchauffement de la planète. | à cause | au lieu | à côté
+Les pompiers arrosent les toits voisins ___ éviter que le feu s’étende. | pour | sans | malgré
+Le caoutchouc vient d’un arbre, l’hévéa ; ___, on en fabrique aussi avec du pétrole. | cependant | par exemple | c’est-à-dire
+Il gèle, donc l’eau de la mare se transforme en glace. | fill= | ask=Quelle est la cause ? | il gèle | l’eau devient de la glace | la mare est petite
+La rivière déborde car il a beaucoup plu. | fill= | ask=Quelle est la conséquence ? | la rivière déborde | il a beaucoup plu | la rivière est à sec
+Le saule pousse près de l’eau, car ses racines en ont besoin. | fill= | ask=À quelle question répond la fin de la phrase ? | Pourquoi ? | Quand ? | Combien ?
+La photosynthèse, c’est-à-dire la fabrication de nourriture grâce à la lumière, a lieu dans les feuilles. | fill= | ask=Quel mot est expliqué ? | photosynthèse | lumière | feuilles
+Un isthme est une étroite bande de terre entre deux mers. | fill= | ask=Que fait cette phrase ? | Elle donne une définition. | Elle donne un exemple. | Elle donne un avis.
+Un aimant attire certains métaux, comme le fer. | fill= | ask=Que donne la fin de la phrase ? | un exemple | une cause | un avis
+-- corrige
+La baleine remonte à la surface, car elle respire avec des poumons. | fill= | ask=À quoi sert « car » ? | À donner la raison. | À donner un exemple. | À montrer une opposition.
+Le manchot est un oiseau ; pourtant, il ne vole pas. | fill= | ask=À quoi sert « pourtant » ? | À montrer une opposition. | À donner la raison. | À expliquer un mot.
+Le pont est fermé, donc les voitures font un détour. | fill= | ask=À quoi sert « donc » ? | À annoncer la conséquence. | À annoncer un exemple. | À montrer une opposition.
+Définition : « L’estuaire est l’endroit où le fleuve rejoint la mer. » | fill= | ask=Par quoi commence cette définition ? | par le mot à expliquer | par un exemple | par un avis
+L’effet de serre réchauffe la Terre. | fill= | ask=Que faut-il expliquer au lecteur ? | ce qu’est l’effet de serre | ce qu’est la Terre | ce que veut dire « la »
+Le désert reçoit peu de pluie. Il y pousse peu de plantes. | fill= | ask=Quel lien y a-t-il entre ces deux faits ? | Le premier explique le second. | Le second explique le premier. | Ils se contredisent.
+
+== D’où vient l’information ? | ch | ask=Quelle source est la plus sûre ? | hint=Qui écrit ? Est-ce son métier ? Quand ? D’autres documents disent-ils la même chose ?
+-- aide
+On cherche combien de temps vit une tortue. | hint=Qui vérifie ce qu’il écrit ? | une encyclopédie récente | un dessin animé | une publicité pour un aquarium
+On cherche la date de la prochaine éclipse. | hint=Qui observe le ciel par métier ? | le site d’un observatoire d’astronomie | un message dans un jeu vidéo | un roman de science-fiction
+On cherche le nombre d’habitants d’une ville. | hint=Qui possède les vrais chiffres ? | le site de la mairie | une carte postale | l’avis d’un touriste
+Un inconnu écrit que les pommes rendent invisible. | ask=Pourquoi faut-il douter ? | hint=Peut-il le montrer ? | Il ne donne aucune preuve. | Il aime beaucoup les pommes. | Il écrit au présent.
+Un site écrit que le Soleil tourne autour de la Terre. | ask=Que faut-il faire ? | hint=Une seule source ne suffit pas. | comparer avec d’autres documents | recopier la phrase | faire voter la classe
+D’après les gardiens du parc, le lynx est de retour. | ask=Que montrent les mots « D’après les gardiens du parc » ? | hint=Qui a donné cette information ? | l’origine de l’information | la date de l’information | l’avis du lecteur
+-- seul
+On écrit sur le métier de sage-femme. | l’interview d’une sage-femme | une chanson sur les bébés | la photo d’un berceau
+On écrit sur la vie à Versailles au temps de Louis XIV. | un livre d’histoire | un conte de fées | un catalogue de jouets
+On cherche la température la plus haute d’hier. | le site de Météo-France | un vieux dictionnaire | un album pour enfants
+On veut reconnaître un oiseau du jardin. | un guide des oiseaux | un recueil de poèmes | une affiche de cinéma
+On veut connaître les règles du handball. | le règlement de la fédération | l’avis d’un supporteur | une bande dessinée d’aventures
+On veut savoir comment est fait un volcan. | un manuel de sciences | une légende ancienne | le tableau d’un peintre
+On cherche la population de la France cette année. | les chiffres de l’Insee | un livre de 1950 | un sondage dans la cour
+On écrit sur la vie d’une romancière. | sa biographie, écrite par une historienne | la couverture de son roman | le résumé d’un film
+Un article sur les ordinateurs date de 1985. | ask=Pourquoi ne suffit-il pas pour parler des ordinateurs actuels ? | Il est trop ancien. | Il est trop court. | Il parle d’ordinateurs.
+Une publicité dit : « Nos céréales rendent champion ! » | ask=Pourquoi faut-il s’en méfier ? | Elle veut vendre un produit. | Elle est écrite en couleur. | Elle parle de sport.
+Un message dit : « Partage vite, c’est incroyable ! » | ask=Que manque-t-il ? | l’auteur et la source | un point d’exclamation | un dessin
+Trois livres sérieux donnent la même longueur pour la Loire. | ask=Que peut-on en penser ? | L’information est sans doute juste. | L’information est sûrement fausse. | L’information est un avis.
+Deux sites donnent deux dates différentes. | ask=Que faut-il faire ? | chercher une troisième source | choisir le plus joli site | choisir une date au hasard
+Une photo montre un requin au milieu d’une rue. | ask=Que faut-il vérifier d’abord ? | si la photo est truquée | si le requin a faim | si la rue est propre
+Léandre écrit : « Je crois que les Vikings avaient des casques à cornes. » | ask=Quels mots montrent qu’il n’est pas sûr ? | je crois que | les Vikings | des casques à cornes
+— | ask=Comment indiquer un livre dans ses sources ? | par son titre, son auteur et son année | par la couleur de sa couverture | par son poids et son prix
+— | ask=Comment noter une information trouvée dans un livre ? | avec ses propres mots | en recopiant toute la page | en changeant les nombres
+Selon les vétérinaires, un chat dort plus de douze heures par jour. | ask=Qui donne cette information ? | les vétérinaires | les chats | le lecteur
+La baleine bleue est le plus gros animal du monde. Source : Encyclopédie des mers. | ask=À quoi sert la seconde phrase ? | À dire où l’on a trouvé l’information. | À donner un avis sur la baleine. | À expliquer un mot difficile.
+On prépare un exposé sur les étoiles. | ask=Quel site choisir ? | celui d’un musée des sciences | celui d’un magasin de jouets | celui d’un club de fans de cinéma
+-- corrige
+— | ask=Pourquoi noter ses sources ? | Pour que le lecteur puisse vérifier. | Pour faire un texte plus long. | Pour donner son avis.
+— | ask=Pourquoi comparer deux sources ? | L’une des deux peut se tromper. | L’une des deux est plus jolie. | Elles disent toujours la même chose.
+Une journaliste a interrogé un apiculteur sur ses ruches. | ask=Pourquoi cette source est-elle intéressante ? | L’apiculteur connaît bien son métier. | L’apiculteur aime beaucoup le miel. | La journaliste a de jolies photos.
+— | ask=Pourquoi ne pas recopier une page entière ? | Ces phrases appartiennent à leur auteur. | Ces phrases sont toujours fausses. | Ces phrases sont trop simples.
+En bas d’une page, on lit : « mise à jour en 2009 ». | ask=À quoi sert cette date ? | À savoir si l’information est récente. | À savoir qui a écrit la page. | À savoir si le site est beau.
+« Tout le monde le sait ! » écrit Gaël à la place de sa source. | ask=Pourquoi n’est-ce pas suffisant ? | Cela ne dit pas où vérifier. | Cela ne contient pas de verbe. | Cela est beaucoup trop long.
+
+== Je reste neutre et précis | ch | ask=Quelle phrase est neutre et précise ? | hint=Un nombre, un nom, une date ; pas de jugement ; « environ », « souvent », « la plupart » quand ce n’est pas toujours vrai.
+-- aide
+L’éléphant est énorme. | hint=Un nombre aide à être précis. | L’éléphant d’Afrique peut peser six tonnes. | L’éléphant est vraiment gigantesque. | L’éléphant est un géant merveilleux.
+La Joconde est sublime. | hint=Qui l’a peinte ? | La Joconde a été peinte par Léonard de Vinci. | La Joconde est le plus beau des tableaux. | La Joconde me plaît beaucoup.
+On parle des oiseaux. | ask=Quelle phrase est exacte ? | hint=Pense à l’autruche. | La plupart des oiseaux volent. | Tous les oiseaux volent. | Aucun oiseau ne vole.
+Un chat vit ___ quinze ans. | fill=v | ask=Quel mot rend la phrase exacte et neutre ? | hint=Certains chats vivent moins, d’autres plus. | environ | hélas | toujours
+Ce pauvre loup est surveillé depuis longtemps. | ask=Quel mot donne un avis ? | hint=Je cherche un mot qui montre un sentiment. | pauvre | surveillé | longtemps
+On devrait interdire les voitures en ville. | ask=Que fait cette phrase ? | hint=« On devrait » : tout le monde est-il d’accord ? | Elle donne un avis. | Elle donne un fait. | Elle donne une définition.
+-- seul
+Ce sport est trop dangereux. | Ce sport se pratique avec un casque. | Ce sport fait peur à tout le monde. | Ce sport devrait être interdit.
+Versailles est un palais incroyable. | Le château de Versailles compte plus de deux mille pièces. | Versailles est le palais de tous les rêves. | Il faut absolument voir Versailles.
+Le brocoli est un légume infect. | Le brocoli est de la même famille que le chou. | Le brocoli a un goût horrible. | Personne ne devrait manger de brocoli.
+Cette tour penche de façon amusante. | La tour de Pise penche d’environ quatre degrés. | Cette tour est vraiment comique. | Cette tour est complètement ratée.
+Les moustiques sont des monstres. | Seules les femelles des moustiques piquent. | Les moustiques gâchent nos étés. | Les moustiques sont odieux.
+Jupiter est une planète extraordinaire. | Jupiter est la plus grosse planète du système solaire. | Jupiter fait rêver les enfants et les grands. | Jupiter est plus intéressante que Mars.
+Cette découverte est géniale. | Cette découverte date de 1928. | Cette découverte est fantastique. | Cette découverte mérite des bravos.
+On parle des serpents. | ask=Quelle phrase est exacte ? | Certains serpents sont venimeux. | Tous les serpents sont venimeux. | Aucun serpent n’est venimeux.
+On parle des mammifères. | ask=Quelle phrase est exacte ? | La plupart des mammifères vivent sur la terre ferme. | Tous les mammifères vivent dans l’eau. | Aucun mammifère ne vit dans l’eau.
+On parle des arbres. | ask=Quelle phrase est exacte ? | Certains arbres perdent leurs feuilles en hiver. | Tous les arbres perdent leurs feuilles en hiver. | Aucun arbre ne perd ses feuilles en hiver.
+On parle des planètes. | ask=Quelle phrase est exacte ? | Plusieurs planètes ont des lunes. | Toutes les planètes ont des lunes. | Aucune planète n’a de lune.
+On parle de la pluie à Brest. | ask=Quelle phrase est exacte ? | Il pleut souvent à Brest. | Il pleut tous les jours à Brest. | Il ne pleut jamais à Brest.
+Malheureusement, ce métier a disparu. | ask=Quel mot donne un avis ? | malheureusement | métier | disparu
+Cette affreuse voiture roule à l’électricité. | ask=Quel mot donne un avis ? | affreuse | voiture | électricité
+Le musée présente une passionnante collection de timbres. | ask=Quel mot donne un avis ? | passionnante | collection | timbres
+L’équipe a joué un match lamentable devant mille personnes. | ask=Quel mot donne un avis ? | lamentable | match | mille
+Par chance, la fusée a décollé à midi. | ask=Quels mots donnent un avis ? | par chance | la fusée | à midi
+Au repos, le cœur d’un adulte bat ___ soixante-dix fois par minute. | fill=v | ask=Quel mot rend la phrase exacte et neutre ? | environ | hélas | jamais
+Les chouettes chassent ___ la nuit, parfois au coucher du soleil. | fill=v | ask=Quel mot rend la phrase exacte et neutre ? | surtout | toujours | malheureusement
+Un adulte a ___ trente-deux dents. | fill=v | ask=Quel mot rend la phrase exacte et neutre ? | généralement | heureusement | malheureusement
+-- corrige
+Le chien est fidèle. | ask=Pourquoi n’est-ce pas une information neutre ? | « fidèle » est un jugement. | « chien » est un nom. | Le verbe est au présent.
+La tour Eiffel reçoit environ six millions de visiteurs par an. | ask=Pourquoi écrire « environ » ? | Le nombre exact change chaque année. | Le nombre est inventé. | L’auteur n’aime pas les nombres.
+Les requins attaquent toujours les baigneurs. | ask=Quel mot rend cette phrase fausse ? | toujours | requins | baigneurs
+On raconte que des lutins gardent la grotte. | ask=À quoi sert « On raconte que » ? | À montrer que ce n’est pas prouvé. | À donner un chiffre précis. | À citer un scientifique.
+— | ask=Pourquoi remplacer « très grand » par une mesure ? | Chacun n’imagine pas la même taille. | « grand » est un mot interdit. | Les nombres sont plus beaux.
+— | ask=Quand un documentaire peut-il contenir un avis ? | Quand il dit clairement qui le donne. | Quand l’auteur est sûr d’avoir raison. | Quand il reste de la place.
+
+== L’image et sa légende | ch | ask=Quel document faut-il ajouter ? | hint=Un lieu : une carte. Des dates : une frise. Des parties : un schéma. Des nombres : un tableau ou un graphique.
+-- aide
+On veut montrer dans quels pays vit le tigre. | hint=On cherche des lieux. | une carte | une frise chronologique | un portrait
+On veut montrer les parties d’une fleur. | hint=Des flèches et des mots… | un schéma légendé | une frise chronologique | une carte
+On veut montrer les grandes dates de l’aviation. | hint=On suit le temps. | une frise chronologique | un schéma légendé | une carte
+On veut comparer la taille et le poids de cinq félins. | hint=Beaucoup de nombres à ranger. | un tableau | une frise chronologique | la photo d’un tigre
+Photo : une baleine saute hors de l’eau. | ask=Quelle légende convient ? | hint=Quel animal ? Où ? | Baleine à bosse au large de l’Islande | Baleine endormie au fond de l’eau | Une superbe photo
+Sur un schéma de l’oreille, une flèche montre la fine peau qui vibre. | ask=Quel mot faut-il écrire ? | hint=Dans ce mot, on entend presque « timbre ». | tympan | paupière | narine
+-- seul
+On veut montrer le trajet de la Seine, de sa source à la mer. | une carte | un tableau | une frise chronologique
+On veut montrer comment fonctionne un moulin. | un schéma légendé | une carte | un portrait du meunier
+On veut montrer les étapes de la vie de Louis Braille. | une frise chronologique | une carte | un schéma légendé
+On veut montrer comment la température change au fil des mois. | un graphique | un portrait | une carte
+On veut montrer à quoi ressemble vraiment un ornithorynque. | une photo | un graphique | une frise chronologique
+On veut montrer les couloirs à l’intérieur d’une pyramide. | un plan en coupe | un graphique | une carte de l’Égypte
+On veut comparer le prix et la durée de trois voyages. | un tableau | une photo | un portrait
+On veut montrer où se trouvent les volcans de la Terre. | une carte du monde | un tableau | la photo d’un volcan
+Photo : une fusée s’élève dans un nuage de fumée. | ask=Quelle légende convient ? | Décollage de la fusée Ariane 5 | Une fusée posée sur la Lune | Quel spectacle !
+Photo : des mains donnent sa forme à un vase en argile. | ask=Quelle légende convient ? | Un potier façonne un vase | Un vase cassé en morceaux | Un très beau métier
+Carte : des points rouges le long des côtes. | ask=Quelle légende convient ? | Les principaux phares de Bretagne | La recette des crêpes bretonnes | Vive la Bretagne !
+Schéma : la Lune est placée entre le Soleil et la Terre. | ask=Quelle légende convient ? | L’éclipse : la Lune cache le Soleil | La nuit : le Soleil se couche | Un dessin très réussi
+Graphique : une courbe monte de 1900 à 2000. | ask=Quelle légende convient ? | L’augmentation de la population de la ville | Le plan des rues de la ville | La ville que je préfère
+Photo : une gymnaste, la tête en bas, entre deux barres. | ask=Quelle légende convient ? | Exercice aux barres asymétriques | Échauffement sur un tapis | Une championne que j’adore
+Sur un schéma du squelette, une flèche montre l’os de la cuisse. | ask=Quel mot faut-il écrire ? | fémur | crâne | côte
+Sur un schéma du volcan, une flèche montre le conduit où monte le magma. | ask=Quel mot faut-il écrire ? | cheminée | cratère | coulée
+Sur un schéma de la plante, une flèche montre la partie qui porte les feuilles. | ask=Quel mot faut-il écrire ? | tige | racine | pétale
+Sur un schéma du château, une flèche montre le fossé rempli d’eau. | ask=Quel mot faut-il écrire ? | douves | créneaux | donjon
+Sur un schéma du bateau, une flèche montre la pièce qui sert à le diriger. | ask=Quel mot faut-il écrire ? | gouvernail | mât | ancre
+Sur un schéma de la dent, une flèche montre la couche blanche et très dure. | ask=Quel mot faut-il écrire ? | émail | gencive | nerf
+-- corrige
+Légende : « Image 3 ». | ask=Que manque-t-il à cette légende ? | ce que montre l’image | le prix de l’image | le nom du lecteur
+Un texte parle du tigre, mais la photo montre un léopard. | ask=Pourquoi faut-il changer la photo ? | Elle trompe le lecteur. | Elle est trop grande. | Elle est en couleur.
+— | ask=Quand un schéma est-il plus utile qu’une photo ? | Pour montrer ce qui est caché à l’intérieur. | Pour montrer les vraies couleurs. | Pour montrer un paysage entier.
+Sous une photo, on lit : « Photo : Musée de l’Air ». | ask=Que nous apprend cette ligne ? | à qui appartient la photo | combien coûte la photo | à quelle heure on l’a prise
+— | ask=Que faut-il lire en premier sur un graphique ? | son titre | sa dernière valeur | sa couleur
+Sur une carte, des zones sont bleues ou jaunes, sans explication. | ask=Que faut-il ajouter ? | le sens des couleurs | d’autres couleurs | un dialogue
+
+== J’améliore mon texte | ch | ask=Quel conseil faut-il donner à l’auteur ? | hint=Je vérifie : un mot difficile est expliqué, une source est donnée, une mesure est précise, aucun avis, rien hors du sujet.
+-- aide
+Le bathyscaphe descend au fond de l’océan. | hint=Un mot est inconnu du lecteur. | expliquer « bathyscaphe » | enlever l’avis | préciser la source
+La muraille de Chine est très longue. | hint=Longue comment ? | donner une mesure | expliquer un mot difficile | enlever un paragraphe
+C’est prouvé : les abeilles disparaissent. | hint=Prouvé par qui ? | préciser la source | enlever les abeilles | expliquer « abeilles »
+Le guépard dépasse cent kilomètres à l’heure. Quelle élégance ! | hint=Une phrase est un jugement. | enlever l’avis | donner une mesure | expliquer « guépard »
+Le Sahara est un désert. Le Sahara se trouve en Afrique. Le Sahara reçoit peu de pluie. | hint=Le même nom revient trois fois. | varier : il, ce désert… | enlever l’avis | préciser la source
+Il fait très froid en altitude. La neige y reste toute l’année. | hint=La première phrase explique la seconde. | relier avec « c’est pourquoi » | relier avec « pourtant » | enlever la première phrase
+-- seul
+L’ophtalmologue examine la rétine. | expliquer les mots difficiles | enlever l’avis | donner une mesure
+La symbiose unit le poisson-clown et l’anémone. | expliquer « symbiose » | enlever l’avis | donner une mesure
+Ce dolmen date du néolithique. | expliquer « néolithique » | enlever l’avis | varier les reprises du nom
+Cet oiseau est endémique de la Corse. | expliquer « endémique » | donner une mesure | enlever l’avis
+Le séquoia est un arbre très haut. | donner une mesure | expliquer « arbre » | varier les reprises du nom
+Ce train va extrêmement vite. | donner une mesure | expliquer « train » | enlever une phrase hors sujet
+La Voie lactée contient énormément d’étoiles. | donner un nombre | expliquer « étoiles » | enlever une phrase hors sujet
+Des chercheurs ont montré que les plantes communiquent. | préciser la source | donner une mesure | expliquer « plantes »
+Il paraît que ce château a été construit en un an. | préciser la source | enlever le château | expliquer « château »
+Quelqu’un a dit que l’or vient de l’espace. | préciser la source | donner une mesure | varier les reprises du nom
+L’Airbus A380 peut transporter plus de cinq cents passagers. Je le trouve trop gros. | enlever l’avis | préciser la source | expliquer « passagers »
+Mozart a composé plus de six cents œuvres. Quel génie ! | enlever l’avis | donner un nombre | expliquer « œuvres »
+Le hibou a de grands yeux. Son regard est adorable. | enlever l’avis | expliquer « yeux » | varier les reprises du nom
+La tour Eiffel date de 1889. La tour Eiffel est en fer. La tour Eiffel accueille des visiteurs. | varier : elle, ce monument… | donner une date | enlever l’avis
+Le caméléon change de couleur. Le caméléon bouge ses yeux séparément. Le caméléon attrape des insectes. | varier : il, ce reptile… | enlever l’avis | expliquer « insectes »
+Le sel fait fondre la glace. On en jette sur les routes en hiver. | relier avec « c’est pourquoi » | relier avec « pourtant » | enlever la première phrase
+Les dauphins respirent de l’air. Ils remontent souvent à la surface. | relier avec « c’est pourquoi » | relier avec « cependant » | enlever la seconde phrase
+Le Vésuve est un volcan d’Italie. On le surveille. Ma cousine habite à Naples. | enlever la phrase hors sujet | expliquer « volcan » | relier avec « donc »
+Les anneaux de Saturne sont faits de glace et de roches. Mon télescope est bleu. | enlever la phrase hors sujet | donner une mesure | relier avec « car »
+Titre : « Voilà ». Le texte présente les phares de Bretagne. | choisir un titre qui annonce le sujet | enlever le titre et les sous-titres | ajouter un point d’interrogation au titre
+-- corrige
+L’échidné, un petit mammifère couvert de piquants, pond des œufs. | ask=À quoi sert ce qui est entre les virgules ? | À présenter l’échidné. | À donner un avis. | À raconter une aventure.
+Nous verrons d’abord les bateaux des Vikings, puis leurs voyages. | ask=À quoi sert cette phrase ? | À annoncer le plan. | À conclure le texte. | À citer une source.
+Un colibri bat des ailes environ cinquante fois par seconde : essaie de compter ! | ask=Pourquoi s’adresser au lecteur ? | Pour l’aider à imaginer. | Pour le gronder. | Pour changer de sujet.
+Ce pont mesure deux kilomètres, soit vingt terrains de football bout à bout. | ask=À quoi servent les terrains de football ? | À faire comprendre la longueur. | À parler de sport. | À corriger une erreur.
+Le texte dit que la marmotte dort six mois. Le schéma dit cinq mois. | ask=Que faut-il faire ? | Vérifier, puis écrire la même durée. | Garder les deux durées. | Supprimer la marmotte.
+— | ask=Quand un texte documentaire est-il réussi ? | Quand le lecteur a appris des choses vraies. | Quand le lecteur a eu très peur. | Quand le lecteur connaît l’avis de l’auteur.

@@ -1,0 +1,216 @@
+== La construction du conte | ch | ask=À quelle étape du conte cette phrase appartient-elle ? | hint=La situation de départ, le manque ou le méfait, les épreuves, puis le retour : l’ordre est rétabli.
+-- aide
+Jadis, au cœur d’un désert de sel, régnait une princesse qui savait lire dans le sable. | hint=L’imparfait présente une vie qui dure. | la situation de départ | les épreuves | le retour à l’ordre
+Une nuit, le vent effaça tous les signes du sable, et la princesse ne sut plus rien. | hint=On perd ce qui faisait la vie d’avant. | le manque ou le méfait | la situation de départ | le retour à l’ordre
+Il lui fallut déchiffrer l’énigme du scorpion avant que la dernière étoile pâlisse. | hint=L’héroïne doit prouver sa valeur. | les épreuves | la situation de départ | le retour à l’ordre
+Le vent rendit les signes, et l’on dit que le désert, depuis, raconte des histoires à qui sait se taire. | hint=On dit ce qu’il reste de l’aventure. | le retour à l’ordre | le manque ou le méfait | les épreuves
+— | ask=Quelle phrase fait passer du calme à l’aventure ? | hint=Elle contient un changement brusque. | Or, un soir, le trône se trouva vide. | Le trône était sculpté dans un vieux chêne. | Chaque soir, la cour dansait autour du trône.
+— | ask=À quoi reconnaît-on la situation de départ ? | hint=Pense à « Il était une fois ». | Les verbes à l’imparfait décrivent une vie ordinaire. | Les verbes au passé simple racontent un combat. | Une formule dit ce qui a changé pour toujours.
+-- seul
+En ce temps-là, les fleuves dormaient la nuit et un passeur veillait sur leur sommeil. | la situation de départ | les épreuves | le retour à l’ordre
+Un matin, le plus grand des fleuves refusa de se réveiller. | le manque ou le méfait | la situation de départ | le retour à l’ordre
+Le passeur descendit au fond du lit asséché, lutta contre l’anguille de pierre et perdit sa lanterne. | les épreuves | la situation de départ | le retour à l’ordre
+Le fleuve s’étira, bâilla et reprit sa course ; c’est depuis lors qu’il fait des boucles. | le retour à l’ordre | la situation de départ | les épreuves
+Il était une fois deux rois voisins qui se disputaient l’ombre d’un figuier. | la situation de départ | le retour à l’ordre | les épreuves
+Une main inconnue coupa l’arbre pendant la nuit : la guerre semblait certaine. | le manque ou le méfait | la situation de départ | le retour à l’ordre
+Leur messagère dut franchir la muraille, tromper les sentinelles, puis convaincre un général sourd à toute raison. | les épreuves | le manque ou le méfait | le retour à l’ordre
+Les deux rois plantèrent un verger commun, où leurs enfants jouent encore. | le retour à l’ordre | la situation de départ | les épreuves
+Un scribe orphelin gagnait sa vie en écrivant les lettres d’amour des autres. | la situation de départ | le manque ou le méfait | le retour à l’ordre
+Mais un jour, il s’aperçut que ses propres mots l’avaient quitté. | le manque ou le méfait | la situation de départ | les épreuves
+Trois nuits durant, il dut recopier un livre dont les lettres s’enfuyaient de la page. | les épreuves | la situation de départ | le manque ou le méfait
+— | ask=Quelle phrase annonce la première épreuve ? | Au bout du sentier se dressait un portail sans serrure. | Il y avait jadis un sentier que tout le monde évitait. | Depuis, le sentier porte le nom de la jeune fille.
+— | ask=Quelle phrase commence le mieux un conte ? | Au temps où la lune avait une sœur vivait un allumeur d’étoiles. | L’allumeur d’étoiles rangea son échelle et ne la ressortit jamais. | La lune est le seul satellite naturel de la Terre.
+— | ask=Quelle phrase termine le mieux un conte ? | Et l’on raconte que, certains soirs, son échelle brille encore. | Son échelle se brisa au moment où il touchait la lune. | Son échelle comptait cent barreaux de bois clair.
+— | ask=Quelle formule peut remplacer « Il était une fois » ? | En des temps que nul ne se rappelle… | Quelques instants plus tard… | C’est pourquoi, aujourd’hui encore…
+— | ask=Quelle formule peut remplacer « Depuis ce jour » ? | Et aujourd’hui encore… | En ces temps lointains… | Or, une nuit sans lune…
+— | ask=Quel est l’ordre habituel d’un conte ? | départ, manque, épreuves, retour | manque, départ, retour, épreuves | épreuves, manque, départ, retour
+— | ask=Quel événement est un méfait ? | Un enchanteur vole la voix de la cantatrice. | La cantatrice retrouve sa voix et pardonne. | La cantatrice vit au bord d’un étang.
+— | ask=Quel événement est un manque ? | Plus aucun oiseau ne chante dans la cité. | Les oiseaux de la cité chantent dès l’aube. | Un allié offre un oiseau à l’enfant.
+Le héros a vaincu, mais il doit encore prouver que c’est bien lui. | ask=Où placerait-on ce passage ? | juste avant la fin | avant la formule d’ouverture | entre la situation de départ et le manque
+-- corrige
+Un matin, les couleurs quittèrent le royaume. → le manque ou le méfait | ask=Pourquoi ? | L’équilibre du début est rompu. | L’équilibre est retrouvé. | Le héros est récompensé.
+Personne, là-bas, ne savait ce qu’était la peur. → la situation de départ | ask=Pourquoi ? | On décrit un monde avant que tout change. | On raconte la première victoire. | On tire la leçon de l’histoire.
+Il dut ramper sous la herse sans réveiller les gargouilles. → les épreuves | ask=Pourquoi ? | Le héros affronte une difficulté pour avancer. | Le héros reçoit sa récompense. | Le narrateur présente le royaume.
+Et si l’écho nous répond toujours, c’est qu’il cherche encore son nom. → le retour à l’ordre | ask=Pourquoi ? | Le conte explique un phénomène d’aujourd’hui. | Le conte présente un nouveau danger. | Le conte décrit le héros enfant.
+— | ask=Pourquoi beaucoup de contes finissent-ils là où ils ont commencé ? | pour montrer combien le héros a changé | pour éviter de décrire un autre lieu | pour prouver que rien n’est arrivé
+— | ask=Pourquoi le conte ne donne-t-il ni date ni pays précis ? | pour que chacun puisse l’imaginer | pour cacher une erreur de l’auteur | pour qu’on le confonde avec un article
+== Le rôle de chacun | ch | ask=Quel rôle ce personnage joue-t-il dans le conte ? | hint=Le héros cherche. Quelqu’un confie la mission. L’allié aide. L’adversaire s’oppose.
+-- aide
+La doyenne du village réunit les jeunes gens : « Que le plus courageux nous rapporte le feu ! » | hint=Elle ne part pas : elle demande. | celle qui confie la mission | l’héroïne | l’adversaire
+Un hérisson savant indiqua à Mahaut l’entrée du labyrinthe. | hint=Il rend service à Mahaut. | un allié | le héros | un adversaire
+Le régent fit murer la porte derrière laquelle attendait le remède. | hint=Son geste aide-t-il ou empêche-t-il ? | un adversaire | un allié | le héros
+Malgré la tempête, Côme reprit la route, car il avait donné sa parole. | hint=Qui poursuit la quête ? | le héros | un adversaire | celui qui confie la mission
+La fausse servante versa du sable dans l’huile de la lampe. | hint=Avec du sable, la lampe s’éteint. | une adversaire déguisée | une alliée maladroite | l’héroïne
+L’ogre renonça à le manger et lui prêta ses bottes. | hint=Le rôle de l’ogre change au milieu de la phrase. | un adversaire devenu allié | un allié devenu adversaire | un héros devenu ogre
+-- seul
+L’impératrice remit un sceau à Tristan : « Trouvez mon frère, ou ne revenez pas. » | celle qui confie la mission | l’adversaire | l’héroïne
+Un souriceau rongea les liens qui retenaient Aubin au poteau. | un allié | un adversaire | le héros
+Le connétable jura de faire échouer l’expédition et déchira la carte. | un adversaire | un allié | celui qui confie la mission
+Trois fois repoussée, Hermine revint trois fois devant la forteresse. | l’héroïne | l’adversaire | celle qui confie la mission
+Une cane blanche transporta les deux enfants, l’un après l’autre, sur la rive opposée. | une alliée | une adversaire | l’héroïne
+Le sorcier promit la vie sauve à Éloi, puis fit disparaître le pont sous ses pas. | un adversaire trompeur | un allié fidèle | le héros
+Le vieux chef fit jurer à son fils de retrouver la source. | celui qui confie la mission | un adversaire | un obstacle
+La forêt refermait ses branches derrière chaque voyageur. | ask=Quel rôle la forêt joue-t-elle ? | un obstacle | une récompense | un personnage qui confie la mission
+Le tisserand donna au voyageur un fil qui ne casse que si l’on ment. | celui qui donne l’objet magique | l’adversaire | le héros
+Rien n’arrêtait Capucine : ni la faim, ni le froid, ni les moqueries. | l’héroïne | l’adversaire | celle qui donne l’objet magique
+La couronne lui fut offerte, mais il préféra la clé des champs. | ask=Que représente la couronne ? | une récompense refusée | un obstacle franchi | un objet volé
+Le loup demanda le chemin de la maison, sourit, puis courut par le raccourci. | un adversaire rusé | un allié pressé | un héros en retard
+— | ask=Quel objet a sa place dans la main du héros face à une hydre qui craint la lumière ? | un éclat de soleil enfermé dans une fiole | une cape qui rend plus léger qu’une plume | un sifflet qui appelle les dauphins
+— | ask=Quel allié serait le plus surprenant pour un chevalier ? | le dragon qu’il devait combattre | son écuyer de toujours | son cheval le plus rapide
+— | ask=Quel adversaire convient à une héroïne qui défend une bibliothèque ? | un géant qui se nourrit de papier | un copiste qui recopie les livres | un enfant qui apprend à lire
+« Si tu me dis la vérité, je te laisse passer », dit la gardienne. | ask=Quel est le rôle de la gardienne ? | mettre le héros à l’épreuve | voler l’objet magique | raconter la fin du conte
+Le frère jaloux poussa le cadet dans le puits et prit sa place devant le roi. | un faux héros | un allié | celui qui confie la mission
+L’aïeule ne quitta jamais son fauteuil, mais ses conseils ouvrirent toutes les portes. | une alliée | une adversaire | l’héroïne
+Le nain réclama en échange de son aide « ce que tu trouveras en rentrant chez toi ». | ask=Pourquoi cet allié est-il inquiétant ? | On ne sait pas ce que l’on va perdre. | On sait que le nain ne demande rien. | On sait qu’il rentrera chez lui.
+Le miroir répondait toujours vrai, même quand la vérité blessait. | ask=Quel est le rôle du miroir ? | un objet magique qui renseigne | un objet magique qui soigne | un personnage qui se venge
+-- corrige
+Le héros, fatigué, regarda son allié terrasser le monstre à sa place. | ask=Pourquoi est-ce un défaut ? | L’allié doit aider, pas remplacer le héros. | L’allié ne doit jamais rencontrer le monstre. | Le héros ne doit jamais être fatigué.
+L’adversaire voulait la source, car son propre peuple manquait d’eau. | ask=Qu’est-ce que cela apporte au conte ? | Le méchant devient plus humain. | Le méchant devient invincible. | Le héros devient inutile.
+Le conte compte neuf alliés, dont six ne disent rien et ne font rien. | ask=Que faut-il faire ? | garder ceux qui jouent un rôle | en ajouter un dixième | leur donner le même prénom
+La vieille femme n’aida que celui qui l’avait saluée. | ask=Que récompense-t-elle ? | la politesse du cadet | la richesse du cadet | la force du cadet
+Le pêcheur relâcha le poisson, sans savoir qu’il était enchanté. | ask=Pourquoi est-ce important qu’il ne le sache pas ? | Sa bonté est sincère. | Sa bonté est calculée. | Il a mal regardé son filet.
+— | ask=Pourquoi un héros trop fort est-il moins intéressant ? | On ne tremble jamais pour lui. | On tremble tout le temps pour lui. | On ne comprend pas sa quête.
+== De plus en plus difficile | ch | ask=Quelle suite convient le mieux ? | hint=Trois essais : deux échecs, puis une réussite. Les mots se répètent, la difficulté augmente, la troisième fois surprend.
+-- aide
+À la première marche, il perdit son chapeau ; à la centième, ses bottes ; à la dernière, ___. | fill=v | hint=Il perd des choses de plus en plus importantes. | il faillit perdre son nom | il perdit un bouton | il retrouva ses bottes
+« Que m’offres-tu ? » demanda le fleuve. Elle offrit sa bague : le fleuve se tut. « Que m’offres-tu ? » Elle offrit son manteau : le fleuve se tut. ___ | fill=v | hint=La même question revient avant le dernier essai. | « Que m’offres-tu ? » | « Bonjour, qui es-tu ? » | « Garde ton manteau. »
+Il échoua par orgueil, puis par impatience. | hint=Il a commis deux fautes : il a appris quelque chose. | La troisième fois, il écouta avant d’agir. | La troisième fois, il échoua encore par orgueil. | La première fois, il avait été patient.
+Le premier dormeur s’éveilla au bruit d’un pas, le deuxième au bruit d’un souffle, ___. | fill=v | hint=Les bruits sont de plus en plus légers. | le troisième au bruit d’une pensée | le troisième au bruit d’un tambour | le premier au bruit d’un pas
+L’aînée revint les mains vides. La deuxième revint les mains vides. | hint=On garde le début de la phrase, on change la fin. | La benjamine revint les mains en feu. | La benjamine revint aussi les mains vides. | L’aînée repartit avec la deuxième.
+La force avait échoué. La ruse avait échoué. | hint=Il faut une troisième façon, différente des deux autres. | Il essaya la gentillesse. | Il essaya encore la force. | Il essaya une ruse pareille.
+-- seul
+Il paya le premier passage d’une pièce, le deuxième d’une bourse, ___. | fill=v | le troisième de toute sa fortune | le troisième d’un demi-sou | le premier avec un sourire
+Un corbeau cria : « Trop tôt ! » Une heure passa. Un corbeau cria : « Trop tôt ! » Une nuit passa. Un corbeau cria : ___ | fill=v | « Trop tard… » | « Trop tôt pour dîner ! » | « Quelle heure est-il ? »
+La sentinelle de cuivre dormait debout, la sentinelle d’argent dormait d’un œil, ___. | fill=v | la sentinelle d’or ne dormait jamais | la sentinelle d’or ronflait plus fort | la sentinelle de cuivre dormait aussi
+Le premier coffre contenait de la poussière, le deuxième des promesses. | Dans le troisième, il trouva son propre visage. | Dans le premier, il trouva de la poussière. | Dans le deuxième, il n’y avait pas de coffre.
+Devant la bête à une tête, elle chanta. Devant la bête à deux têtes, elle chanta plus fort. Devant la bête à trois têtes, ___. | fill=v | elle fit chanter la bête | elle chanta un peu moins | elle avait déjà chanté
+« Recommence », dit le maître. Il recommença. « Recommence », dit le maître. Il recommença. | « Recommence », dit l’élève à son maître. | « Au revoir », dit le maître à la porte. | « Je m’appelle Côme », dit-il à son maître.
+Pour la première énigme, il chercha dans les livres ; pour la deuxième, dans le ciel ; ___. | fill=v | pour la troisième, en lui-même | pour la troisième, sous la table | pour la première, dans un livre
+Le lac gela, elle glissa. Le lac fondit, elle nagea. ___ | fill=v | Le lac disparut, elle marcha. | Le lac gela, elle glissa. | Le lac était un grand lac.
+Il refusa l’or sans hésiter, le pouvoir après un silence, ___. | fill=v | et le retour de son frère en pleurant | et une tartine avec un grand sourire | et l’or pour la deuxième fois
+À minuit, une main toucha son épaule. À une heure, deux mains. | À deux heures, il n’osait plus compter. | À minuit, la main était froide. | À deux heures, plus rien n’arriva jamais.
+Le premier fils du potier fit un vase solide, le deuxième un vase léger. | ask=Quel vase du troisième surprend le plus ? | un vase qui garde le parfum des absents | un vase un peu moins solide | un vase aussi léger que l’autre
+Le troll réclama d’abord un chant, ensuite un secret. | ask=Que peut-il réclamer enfin ? | un souvenir que l’on oubliera pour toujours | un chant un peu plus court | un secret que tout le monde connaît
+Deux fois, elle avait suivi le conseil du renard, et deux fois elle s’était perdue. | ask=Que fait-elle la troisième fois ? | Elle part dans la direction opposée. | Elle suit le renard sans réfléchir. | Elle demande au renard son âge.
+Le vent souffla : le chêne plia. Le vent hurla : le chêne craqua. ___ | fill=v | Le vent se tut : le chêne tomba. | Le vent souffla : le chêne plia. | Le vent était un vent du nord.
+« Un », dit la sorcière, et la porte trembla. « Deux », et le toit se fendit. | ask=Quel est l’effet produit ? | Le lecteur redoute le « trois ». | Le lecteur sait que tout va bien. | Le lecteur apprend à compter.
+Les deux princes avaient parlé fort et longtemps ; la muette, elle, ___. | fill=v | posa simplement une fleur devant la pierre | parla plus fort et plus longtemps | avait deux frères très bavards
+Il frappa trois coups. Au premier, silence. Au deuxième, silence. | Au troisième, la montagne ouvrit un œil. | Au troisième, silence, et il rentra. | Au premier, il avait frappé.
+— | ask=Quelle suite d’épreuves va du plus facile au plus difficile ? | un ruisseau, un fleuve, un océan | un océan, un fleuve, un ruisseau | un fleuve, un ruisseau, un océan
+— | ask=Quelle suite d’épreuves demande chaque fois une qualité différente ? | porter un rocher, tromper un ogre, pardonner à son ennemi | porter une pierre, porter un rocher, porter une montagne | tromper un nain, tromper un lutin, tromper un ogre
+— | ask=Quel refrain convient à un héros qui se décourage, puis repart ? | « Encore une fois, dit-il, une seule fois. » | « Il est déjà midi, dit-il, à table. » | « Quel joli paysage, dit-il, vraiment. »
+-- corrige
+Les trois épreuves se ressemblent mot pour mot, jusqu’au résultat. | ask=Pourquoi le lecteur s’ennuie-t-il ? | Rien ne progresse. | Tout va trop vite. | Il y a trop de surprises.
+La troisième fois, le refrain change d’un seul mot. | ask=Quel est l’effet de ce petit changement ? | Le lecteur sent que tout va basculer. | Le lecteur croit à une erreur. | Le lecteur retrouve le début.
+Le héros échoue deux fois avant de réussir. | ask=Qu’apportent ces échecs ? | Ils rendent la victoire plus belle. | Ils rendent le héros ridicule. | Ils rendent la fin inutile.
+Elle vainquit d’abord le géant, puis souleva une plume. | ask=Quel est le défaut de cet ordre ? | La tension retombe. | La tension monte trop. | Le géant revient.
+La clé trouvée à la première épreuve ouvre la porte de la troisième. | ask=Pourquoi est-ce habile ? | Les épreuves sont liées entre elles. | Les épreuves sont sans rapport. | La première épreuve ne sert à rien.
+Il résolut les deux premières énigmes grâce à un livre, et la dernière grâce à son cœur. | ask=Que montre la dernière épreuve ? | Le héros a changé. | Le héros a oublié de lire. | Le livre était faux.
+== Le héros et son allié se parlent | ch | ask=Quelle réplique convient ? | fill=v | hint=Chaque réplique fait avancer l’histoire : l’allié prévient, pose une condition ou révèle un secret.
+-- aide
+« Pourquoi m’aider, moi, un inconnu ? — ___ », répondit la tortue. | hint=La tortue doit donner une raison. | Parce que tu m’as remise sur mes pattes | Parce que les tortues ont une carapace | Parce que tu es un inconnu
+« Prends cette flûte, dit le faune, mais ___ » | hint=« mais » annonce une condition. | n’en joue qu’en cas de danger. | elle est en bois de sureau. | tu peux en jouer toujours.
+« Comment franchir le gouffre ? » demanda Isaure. ___ | hint=On attend un conseil. | « Ferme les yeux et marche », dit l’aveugle. | « Le gouffre est très profond », dit l’aveugle. | « Je m’appelle Barnabé », dit l’aveugle.
+« Ne te retourne sous aucun prétexte », ___ l’allié d’une voix grave. | hint=Il prévient d’un danger. | avertit | plaisanta | questionna
+« J’ai peur, avoua le chevalier. — ___ », dit la lanterne. | hint=L’allié doit rassurer le héros. | Alors nous serons deux | Alors rends ton armure | Alors je m’éteins
+« Trois gouttes suffiront. Pas une de plus ! » insista l’herboriste. | fill= | ask=Que doit retenir le héros ? | hint=Je cherche la limite. | Il ne faut pas dépasser trois gouttes. | Il faut au moins trois gouttes. | Il faut boire toute la fiole.
+-- seul
+« Que veux-tu en échange de ta barque ? — ___ », murmura le passeur. | Une chanson que personne ne connaît | Une barque comme celle-ci | Oui, elle flotte très bien
+« Qui garde la tour ? demanda Lancelin. — ___ », répondit la chouette. | Un homme qui n’a plus d’ombre | Au nord, après les marais | Demain, au lever du jour
+« Où trouverai-je la reine des glaces ? — ___ », souffla le renne. | Là où ton souffle gèle avant de sortir | Parce qu’elle déteste le printemps | Depuis plus de mille ans
+« Quand la porte s’ouvre-t-elle ? — ___ », dit le gardien. | Quand la lune touche la tour | Derrière le grand rideau rouge | Avec une clé en argent
+« Je n’y arriverai jamais ! gémit Perrine. — ___ », répliqua le grillon. | Tu disais déjà cela hier, et te voilà ici | Tu as raison, rentrons tout de suite chez nous | Les grillons chantent surtout l’été
+« Cette cape te cachera, dit la fée, ___ » | tant que tu garderas le silence. | et elle a des boutons dorés. | puisque je suis une fée.
+« Je t’attendrai jusqu’à l’aube, dit le cheval, ___ » | pas une minute de plus. | car l’aube est rose. | et j’ai quatre sabots.
+« Accepte ce caillou, dit le mendiant. — Un caillou ? ___ » s’étonna Quentin. | À quoi me servira-t-il ? | Merci, j’adore les surprises. | Oui, je suis bien Quentin.
+« Tu as menti au roi, gronda le corbeau. — ___ », admit le page. | Oui, et je le regrette | Non, le roi est très grand | Bonjour, corbeau
+« Laisse-moi ici et sauve-toi ! cria la jument blessée. — ___ », répondit Manon. | Jamais sans toi | Quelle belle journée | Tu es une jument
+« Combien de temps ai-je dormi ? — Cent ans », ___ la fileuse. | répondit | demanda | ordonna
+« Jure-moi de rapporter la graine », ___ le vieil arbre d’un ton suppliant. | implora | ricana | plaisanta
+« Une épée ? Contre un nuage ? » ___ le lutin en se tenant les côtes. | s’esclaffa | sanglota | supplia
+« Chaque mot que tu diras là-bas deviendra pierre », prévint l’ermite. | fill= | ask=Que doit faire l’héroïne dans la grotte ? | se taire | crier au secours | réciter un poème
+« Le pont ne porte que ceux qui n’ont rien à cacher », dit la vieille. | fill= | ask=Que laisse entendre cette réplique ? | Le héros devra avouer son secret. | Le héros devra porter la vieille. | Le pont vient d’être réparé.
+« Prends ma place, je prendrai la tienne », proposa le prince au ramoneur. | fill= | ask=À quoi sert cette réplique ? | à lancer un échange de rôles | à décrire le palais | à terminer le conte
+« Tu cherches la fontaine ? Tu es assis dessus ! » dit le lézard. | fill= | ask=Quel est le ton de cette réplique ? | moqueur | furieux | désespéré
+« Je connais ton nom, Ysée. Je le connais depuis toujours. » | fill= | ask=Quel effet cette réplique produit-elle ? | du mystère | de l’ennui | du dégoût
+« Ouvre la main, dit l’oiseau. — Elle est vide. — Regarde mieux. » | fill= | ask=Qui dit « Regarde mieux » ? | l’oiseau | le héros | le narrateur
+« As-tu la plume ? demanda le roi. — La voici, Majesté. » | fill= | ask=Comment sait-on que le second personnage parle à un roi ? | Il dit « Majesté ». | Il dit « La voici ». | Il pose une question.
+-- corrige
+« Bonjour. — Bonjour. — Ça va ? — Ça va. » dirent le héros et la fée. | fill= | ask=Pourquoi supprimer ce dialogue ? | Il ne fait pas avancer l’histoire. | Il révèle trop de secrets. | Il est trop effrayant.
+« N’accepte rien de lui », souffla la servante en passant. | fill= | ask=Que provoque cette réplique ? | Le lecteur se méfie du personnage. | Le lecteur est rassuré. | Le lecteur connaît la fin.
+« Je t’aiderai une fois. Une seule. » | fill= | ask=Pourquoi cette limite est-elle utile ? | Le héros devra bien choisir le moment. | Le héros pourra dormir tranquille. | L’allié fera tout à sa place.
+« Le roi, c’est toi », dit enfin le vieillard. | fill= | ask=À quoi sert ce dialogue ? | à révéler un secret | à donner l’heure | à présenter le décor
+« Tiens », grogna l’ours en lui tendant le miel. | fill= | ask=Que montre le verbe « grogner » ici ? | L’ours cache sa gentillesse. | L’ours refuse d’aider. | L’ours ne sait pas parler.
+« Vous reviendrez ? — Le jour où les pierres chanteront. » | fill= | ask=Pourquoi cette réponse convient-elle à un conte ? | Elle est mystérieuse, comme une énigme. | Elle donne une date très précise. | Elle est écrite sans verbe.
+== La fin et la leçon | ch | ask=Quelle leçon convient à ce conte ? | hint=La leçon, ou morale, vient de ce qui est arrivé au héros. Certaines fins expliquent aussi le monde.
+-- aide
+Un escargot atteignit la ville avant le lièvre, qui s’était endormi trois fois. | hint=Qui a gagné : le plus rapide ou le plus régulier ? | Mieux vaut avancer lentement que s’arrêter souvent. | Mieux vaut dormir que voyager. | Il ne faut jamais aller en ville.
+Le roi vendit son peuple contre une montagne d’or, puis bâilla d’ennui, seul au sommet. | hint=Qu’est-ce qui lui manquait ? | L’or ne remplace pas les autres. | L’or rend toujours heureux. | Les montagnes sont dangereuses.
+La souris délivra l’éléphant pris au filet. | hint=Lequel des deux semblait le plus faible ? | On a parfois besoin d’un plus petit que soi. | On doit toujours craindre les plus petits. | On doit éviter les filets.
+Le Soleil, vexé, se cacha derrière la Lune ; cela lui arrive encore quelquefois. | hint=Que voit-on quand la Lune cache le Soleil ? | ask=Quel phénomène cette fin explique-t-elle ? | les éclipses | les saisons | les arcs-en-ciel
+Voilà pourquoi ___. | fill=v | hint=La fin doit parler de ce qui arrive aujourd’hui dans la nature. | ask=Le hibou a perdu un pari et doit veiller chaque nuit. Quelle fin convient ? | les hiboux ne dorment pas la nuit | les hiboux ont des plumes | les hiboux avaient perdu un pari
+Le héros rentra au village. Il avait tout vu, et il ne se vanta de rien. | hint=Comment se tient-il à la fin ? | ask=Quelle qualité a-t-il gagnée ? | la modestie | la jalousie | la paresse
+-- seul
+Le menteur appela à l’aide pour de vrai ; plus personne ne le crut. | On ne croit plus celui qui ment trop souvent. | Il faut crier plus fort pour être aidé. | Les villageois n’aident jamais personne.
+Deux chèvres refusèrent de reculer sur la planche étroite et tombèrent toutes deux dans le torrent. | L’entêtement fait perdre tout le monde. | La planche est plus sûre que le pont. | Il faut toujours avancer le premier.
+L’enfant offrit son dernier pain ; le lendemain, son grenier débordait de blé. | La générosité est récompensée. | Le blé pousse mieux la nuit. | Il ne faut jamais donner son pain.
+La plus belle des roses resta seule, car elle piquait tous ceux qui l’approchaient. | La beauté ne suffit pas pour avoir des amis. | Les fleurs doivent être admirées de loin. | Il faut piquer avant d’être piqué.
+Le renard flatta le corbeau, et le corbeau perdit son fromage. | Il faut se méfier des flatteurs. | Il faut toujours remercier un flatteur. | Le fromage convient mal aux oiseaux.
+Les sept frères, qui se disputaient sans cesse, ne purent pousser le rocher qu’ensemble. | L’union fait la force. | Chacun pour soi. | Le rocher appartient au plus fort.
+L’apprenti ouvrit la boîte interdite, et tous les orages s’échappèrent. | La curiosité peut coûter cher. | Il faut ouvrir toutes les boîtes. | Les orages sont bons pour les champs.
+La princesse épousa celui qui l’avait écoutée plutôt que celui qui l’avait couverte de bijoux. | L’attention vaut plus que les cadeaux. | Les bijoux valent plus que les mots. | Il faut parler plus que les autres.
+Le crapaud que tous chassaient connaissait seul le remède. | Il ne faut pas juger sur l’apparence. | Il ne faut jamais boire de remède. | Les plus beaux sont les plus savants.
+Il cherchait un trésor au bout du monde ; il était enterré sous son propre figuier. | Le bonheur est parfois tout près. | Les figuiers rendent toujours riche. | On ne trouve rien sans partir loin.
+Poursuivi, le hérisson se roula dans les épines, et elles lui restèrent sur le dos. | ask=Qu’explique cette fin ? | l’origine des piquants du hérisson | la nourriture du hérisson | l’âge du hérisson
+La géante pleura si longtemps que ses larmes emplirent la vallée. | ask=Qu’explique cette fin ? | l’origine d’un lac | l’origine du vent | l’origine de la neige
+Le lion rugit si fort que les taches du ciel tombèrent sur le léopard. | ask=Qu’explique cette fin ? | le pelage du léopard | la crinière du lion | la vitesse du léopard
+Honteux d’avoir trahi la lune, le loup lui demande encore pardon certaines nuits. | ask=Qu’explique cette fin ? | le hurlement des loups | la couleur des loups | la forme de la lune
+La montagne garda sur la tête le bonnet blanc que la fée lui avait tricoté. | ask=Qu’explique cette fin ? | la neige des sommets | la hauteur des sommets | la forme des nuages
+— | ask=Quelle dernière phrase répond le mieux au début « Un sonneur de cloches n’entendait plus rien » ? | Ce soir-là, il entendit son propre rire. | Ce soir-là, les cloches étaient en bronze. | Ce soir-là, il monta au clocher.
+— | ask=Quelle dernière phrase répond le mieux au début « Une ville avait oublié la nuit » ? | Alors, une à une, les étoiles revinrent. | Alors, un à un, les tramways passèrent. | Alors, la ville était grande et belle.
+— | ask=Quelle dernière phrase répond le mieux au début « Un avare comptait son or » ? | Il ne comptait plus que ses amis. | Il acheta un coffre encore plus solide. | Il habitait une maison étroite.
+— | ask=Quelle fin est heureuse sans être banale ? | Ils ne devinrent pas rois, mais on chante encore leur nom. | Ils se marièrent, vécurent heureux, voilà, fin. | Ils ne revinrent jamais et nul ne pensa à eux.
+Le magicien exauça tous les vœux du paresseux, qui n’eut plus rien à désirer et pleura. | Avoir tout sans effort ne rend pas heureux. | Les magiciens rendent toujours heureux. | Il faut demander encore plus de vœux.
+-- corrige
+Le héros vainquit l’ogre, et le conte dit : « Il ne faut pas manger trop de sucre. » | ask=Pourquoi cette leçon ne convient-elle pas ? | Rien, dans l’histoire, n’y conduit. | Elle est beaucoup trop courte. | Elle répète ce que fait l’ogre.
+Le cadet pardonna à ses frères et partagea le royaume. | ask=Que nous apprend ce geste sur lui ? | Il préfère la paix à la vengeance. | Il a oublié ce qu’ils ont fait. | Il ne voulait pas régner sur la mer.
+La morale n’est pas écrite, mais tout lecteur la devine. | ask=Pourquoi est-ce une réussite ? | Les actions parlent d’elles-mêmes. | L’auteur a manqué de place. | Le lecteur peut arrêter de lire.
+« Et si vous passez par là, saluez-les de ma part. » | ask=Quel est l’effet de cette formule de fin ? | Le narrateur s’adresse à nous avec humour. | Le narrateur annonce une nouvelle épreuve. | Le narrateur devient l’adversaire.
+Le réveil sonna : ce n’était qu’un rêve. | ask=Pourquoi cette fin déçoit-elle souvent ? | Elle annule toute l’aventure. | Elle est trop difficile à lire. | Elle arrive avant l’aventure.
+La bague, perdue à la première page, brille à la dernière. | ask=Quel est l’intérêt de ce retour ? | La fin fait écho au début. | La fin contredit le début. | La fin remplace le début.
+== J’améliore mon conte | ch | ask=Quel conseil donner à l’auteur ? | hint=Je vérifie : la quête, les rôles, la progression, la magie préparée, les temps, la fin.
+-- aide
+Il ___ une fois un géant qui comptait les nuages. | fill=v | ask=Quel verbe convient dans cette formule ? | hint=La formule des contes est toujours à l’imparfait. | était | sera | a été
+Le héros sortit de sa manche un anneau dont personne n’avait encore parlé, et gagna. | hint=D’où vient cet anneau ? | présenter l’anneau bien avant | donner un anneau à l’adversaire | dire que le héros gagna
+Aldric traversa le marais. Il n’eut pas peur. Il ne vit rien. Il ressortit. | hint=Est-ce une véritable épreuve ? | ajouter un danger dans le marais | dire ce qu’Aldric traversa | enlever la peur du lecteur
+La fée donna trois conseils à Flore. Flore suivit le premier, puis le deuxième. Fin. | hint=Combien de conseils avait-elle reçus ? | raconter ce que devient le troisième conseil | dire combien de conseils la fée donna | ajouter un quatrième conseil inutile
+Le troll ___ énorme et sentait la vase. Il attrapa Nestor. | fill=v | ask=Quel verbe convient pour décrire le troll ? | hint=On décrit dans le passé, comme « sentait ». | était | fut | est
+Un marchand partit. Un marchand revint. Entre les deux, on ne sait rien. | hint=Que manque-t-il entre le départ et le retour ? | raconter le voyage | raconter le départ | raconter le retour
+-- seul
+L’héroïne cherchait un remède. Elle trouva un trésor et rentra ; on ne parle plus du remède. | revenir au but du début | décrire mieux le trésor | ajouter un second trésor
+Le dragon gardait le pont par amour des ponts, puis par haine des ponts. | garder une raison cohérente | supprimer le mot « dragon » | ajouter un autre pont
+Il vainquit l’hydre. Il vainquit le sphinx. Il vainquit le minotaure. Il vainquit le griffon. | faire échouer le héros au moins une fois | ajouter un cinquième monstre à vaincre | expliquer que le héros est très fort
+Le nain dit : « Viens. » Elle dit : « Où ? » Le nain dit : « Là-bas. » | remplacer « dit » par des verbes plus précis | ajouter « dit » à chaque phrase | enlever les paroles du nain
+Il y avait une forêt. Il y avait une maison. Il y avait une sorcière. | ask=Quelle phrase regroupe mieux ces informations ? | Au fond de la forêt se cachait la maison d’une sorcière. | Il y avait une forêt, une maison et une sorcière. | Il y avait beaucoup de choses, dont une sorcière.
+L’épouvantail était effrayant. | ask=Quelle phrase le montre ? | Même les corbeaux faisaient un détour. | Il était vraiment très effrayant. | Chacun le trouvait effrayant.
+La reine était généreuse. | ask=Quelle phrase le montre ? | Elle avait vendu sa couronne pour nourrir la ville. | On disait qu’elle était très généreuse. | Sa générosité était grande et connue.
+Le temps passa. | ask=Quelle phrase convient mieux à un conte ? | Trois fois les cerisiers fleurirent. | Trente-six mois s’écoulèrent. | Un certain temps passa.
+Le chemin était long. | ask=Quelle phrase convient mieux à un conte ? | Il usa sept paires de sandales. | Il parcourut 212 kilomètres. | Il fit un chemin assez long.
+La jeune fille était pauvre. | ask=Quelle phrase convient mieux à un conte ? | Elle n’avait pour toute richesse qu’une aiguille. | Elle gagnait 400 euros par mois. | Elle avait peu d’argent.
+Le sorcier claqua des doigts. Aussitôt, le prince ___ un lézard. | fill=v | ask=Quel verbe convient dans ce récit au passé ? | devint | devenait | devient
+La vieille femme ___ la laine depuis cent ans quand on frappa. | fill=v | ask=Quel verbe convient dans ce récit au passé ? | filait | fila | file
+Le roi promit un cheval au vainqueur. Il lui donna une chèvre. Personne ne s’étonna. | expliquer pourquoi le roi change d’avis | dire à qui le roi donna la chèvre | supprimer le vainqueur
+Bérénice libéra le phénix, qui s’envola. Plus tard, elle se perdit, seule dans la nuit. | faire revenir le phénix au bon moment | dire au lecteur qui libéra le phénix | ajouter un second phénix en cage
+L’ogresse et la meunière discutaient. Elle éclata de rire. | ask=Que faut-il préciser ? | laquelle des deux rit | où est le moulin | de quand date le conte
+Il était une fois un prince beau, riche, fort, aimé de tous et sans aucun souci. | lui donner un manque ou un défaut | lui donner encore une qualité | lui donner un second château
+Un vieil homme, une oie, un lutin et une comète l’aidèrent, chacun de la même façon. | donner à chacun une aide différente | ajouter une aide identique | supprimer tous les alliés
+Le loup, vaincu, s’enfuit. Le loup, vainqueur, s’installa au château. | corriger la contradiction | ajouter un second loup vaincu | décrire le château
+Le conte s’intitule « Comment Jacquot délivra sa sœur du cristal ». | ask=Quel est le défaut de ce titre ? | Il révèle la fin. | Il ne nomme personne. | Il ne parle pas du conte.
+« Moralité : soyez gentils, soyez polis, soyez rapides, soyez prudents. » | choisir une seule leçon | ajouter une cinquième leçon | mettre la morale avant le titre
+-- corrige
+Trois fois la porte grinça ; à la quatrième, elle chanta. | ask=Pourquoi ce passage étonne-t-il ? | On attendait la surprise à la troisième fois. | On attendait que la porte grince une fois. | On attendait que la porte soit ouverte.
+La pie voleuse du début rapporte la clé à la fin. | ask=Quelle qualité du conte cela montre-t-il ? | Chaque détail finit par servir. | Chaque animal reste fidèle à son vice. | Chaque clé ouvre une porte.
+« Il marchait, marchait, marchait encore. » | ask=Pourquoi cette répétition est-elle réussie ? | Elle fait sentir la longueur du voyage. | Elle montre que l’auteur manque de mots. | Elle fait accélérer le récit.
+Le narrateur dit : « Vous ne me croirez pas, et pourtant… » | ask=Quel est l’effet produit ? | On a l’impression d’écouter un conteur. | On a l’impression de lire une notice. | On comprend que le conte est fini.
+La nuit tombait. L’ogre rentra, flaira l’air et sourit. | ask=Pourquoi « tombait », puis « rentra, flaira, sourit » ? | Le décor d’abord, les actions ensuite. | Les actions d’abord, le décor ensuite. | Une habitude, puis un projet.
+Le conte ne dit jamais que l’héroïne est triste, mais elle dîne chaque soir devant une chaise vide. | ask=Que fait bien l’auteur ? | Il montre le manque sans le nommer. | Il oublie de parler de l’héroïne. | Il décrit les meubles avec précision.

@@ -1,0 +1,180 @@
+== Où place-t-on cette ligne ? | ch | ask=Dans quelle partie de la lettre place-t-on cette ligne ? | hint=Le lieu et la date, la formule du début, le message, la formule de la fin, la signature.
+-- aide
+Val-Fleuri, le 6 octobre | hint=On apprend où et quand on écrit. | le lieu et la date | la formule du début | la signature
+Chère Madame Moreau, | hint=On salue la personne. | la formule du début | le message | la formule de la fin
+Notre classe prépare une exposition sur les abeilles. | hint=On donne une information. | le message | la formule du début | la signature
+Je vous remercie et je vous souhaite une bonne journée. | hint=On quitte la personne poliment. | la formule de la fin | la formule du début | le lieu et la date
+Ton cousin qui t’attend, Ismaël | hint=On apprend qui a écrit. | la signature | le lieu et la date | la formule du début
+— | ask=Que trouve-t-on tout en haut de la lettre ? | hint=C’est la première chose que l’on écrit. | le lieu et la date | la signature | la formule de la fin
+-- seul
+Roc-sur-Mer, le 21 août | le lieu et la date | la signature | le message
+Mercredi 14 novembre | la date | la signature | la formule du début
+Mon cher Timéo, | la formule du début | la formule de la fin | la signature
+Bonjour Monsieur Lambert, | la formule du début | le message | le lieu et la date
+Chers correspondants, | la formule du début | la signature | la formule de la fin
+Hier, le vent a emporté notre tente jusque dans la rivière. | le message | la formule du début | la formule de la fin
+Pourriez-vous nous prêter une longue-vue ? | le message | la formule de la fin | le lieu et la date
+Je t’écris pour te demander la recette de tes gaufres. | le message | la signature | la formule du début
+Sais-tu que notre lapine a eu cinq petits ? | le message | la formule de la fin | la signature
+Je t’embrasse bien fort, | la formule de la fin | la formule du début | le lieu et la date
+À très bientôt, j’espère ! | la formule de la fin | la formule du début | la signature
+Au revoir, Monsieur, et encore merci. | la formule de la fin | la formule du début | la signature
+Les élèves de la classe de CE2 | la signature | la date | le message
+Ta filleule, Romane | la signature | la formule du début | le message
+— | ask=Dans quel ordre écrit-on une lettre ? | la date, le bonjour, le message, l’au revoir | le bonjour, l’au revoir, la date, le message | le message, la date, l’au revoir, le bonjour
+— | ask=Qu’écrit-on juste avant la signature ? | la formule de la fin | la formule du début | le lieu et la date
+— | ask=Qu’écrit-on juste après la formule du début ? | le message | la signature | le lieu et la date
+— | ask=Que met-on à la ligne, tout seul, après la date ? | « Chère Zélie, » | « Je t’embrasse, » | « Ton ami Gaspard »
+— | ask=Laquelle de ces lignes est une signature ? | Votre voisin du dessus, Omar | Cher voisin, | Au revoir, cher voisin,
+— | ask=Laquelle de ces lignes dit le lieu et la date ? | Port-Clair, le 2 mai | Je suis à Port-Clair. | Rendez-vous à Port-Clair en mai.
+-- corrige
+Beauval, le 30 juin → en haut | ask=Pourquoi écrire le lieu ? | Le lecteur sait d’où vient la lettre. | Le lecteur sait qui va signer. | Le lecteur sait où il doit aller.
+Cher Aurélien, → au début | ask=Pourquoi aller à la ligne ensuite ? | Le message commence. | La lettre est finie. | Le prénom est trop long.
+Marguerite → tout en bas | ask=Pourquoi ce prénom est-il seul en bas ? | C’est la signature. | C’est la personne qui va lire. | C’est le nom de la ville.
+Je t’écris pour te remercier. → le message | ask=Pourquoi écrire cette phrase au début du message ? | On comprend vite la raison de la lettre. | On sait tout de suite qui signe. | On apprend quel jour on est.
+Le 3 mars → en haut | ask=À quoi sert la date ? | À savoir quand la lettre a été écrite. | À savoir quand la lettre arrivera. | À savoir quand il faut répondre.
+— | ask=Pourquoi finir par une formule ? | Pour quitter le lecteur gentiment. | Pour commencer une autre histoire. | Pour dire où l’on habite.
+== Tu ou vous ? | ch | ask=Quelle phrase convient à cette personne ? | hint=Une personne proche : tu, ton, tes. Un adulte que je ne connais pas : vous, votre, vos.
+-- aide
+J’écris à ma marraine. | hint=Je la connais bien. | Peux-tu m’apprendre à tricoter ? | Pouvez-vous m’apprendre, Madame ? | Madame, apprenez-moi à tricoter.
+J’écris à la capitaine des pompiers. | hint=C’est une adulte que je ne connais pas. | Pouvez-vous nous recevoir jeudi ? | Tu peux nous recevoir jeudi ? | Reçois-nous jeudi, d’accord ?
+Je dis « vous » à la bibliothécaire. | ask=Quel groupe va dans ma lettre ? | hint=Avec « vous » : votre, vos. | vos conseils | tes conseils | leurs conseils
+Je dis « tu » à mon correspondant. | ask=Quel groupe va dans ma lettre ? | hint=Avec « tu » : ton, ta, tes. | ta ville | votre ville | leur ville
+« Cher Monsieur, » | ask=Comment finir cette lettre ? | hint=C’est un adulte que je connais peu. | Je vous remercie, Monsieur. | Plein de bisous partout ! | À plus, mon vieux !
+« Ma petite Mamie, » | ask=Comment finir cette lettre ? | hint=C’est quelqu’un de ma famille. | Je t’embrasse tendrement. | Au revoir, Madame. | Recevez mes salutations.
+-- seul
+J’écris à mon grand frère. | Tu me manques beaucoup. | Vous me manquez, Monsieur. | Quand reviendrez-vous, Monsieur ?
+J’écris au directeur du zoo. | Votre girafe est-elle née ici ? | Ta girafe est-elle née ici ? | Dis, elle est née où, ta girafe ?
+J’écris à une auteure que j’admire. | J’ai adoré votre dernier livre. | J’ai adoré ton dernier livre. | Ton livre est trop bien, bisous !
+J’écris à mon ami Ulysse. | Apporte ton pyjama vendredi. | Apportez votre pyjama vendredi. | Monsieur, venez vendredi.
+J’écris à la maire du village. | Pouvez-vous installer un panier de basket ? | Tu peux installer un panier de basket ? | Installe un panier de basket !
+J’écris à toute la famille de mon oncle. | Vous viendrez tous dimanche ? | Tu viendras tous les dimanches ? | Viendra-t-il dimanche ?
+J’écris à ma petite sœur. | Je te rapporterai un galet. | Je vous rapporterai un galet. | Je leur rapporterai un galet.
+J’écris au facteur, que je connais peu. | Merci d’avoir retrouvé notre colis, Monsieur. | Merci mon grand, bien joué pour le colis ! | T’es le meilleur facteur du monde, toi !
+Je dis « tu » à mon parrain. | ask=Quel groupe va dans ma lettre ? | tes photos | vos photos | leurs photos
+Je dis « vous » au moniteur de voile. | ask=Quel groupe va dans ma lettre ? | votre bateau | ton bateau | leur bateau
+Je dis « tu » à Capucine. | ask=Quelle question va dans ma lettre ? | As-tu guéri ton pigeon ? | Avez-vous guéri votre pigeon ? | Ont-ils guéri leur pigeon ?
+Je dis « vous » à la fermière. | ask=Quelle question va dans ma lettre ? | Avez-vous encore des oies ? | As-tu encore des oies ? | A-t-elle encore des oies ?
+« Salut Marin ! » | ask=Comment finir cette lettre ? | À samedi, au skatepark ! | Avec mes salutations, Monsieur. | Au revoir, Monsieur Marin.
+« Madame la Directrice, » | ask=Comment finir cette lettre ? | Avec tous nos remerciements. | Gros câlins et à plus ! | Bises à toi et au chat.
+« Coucou Tatie, » | ask=Comment finir cette lettre ? | Mille baisers de la montagne ! | Je vous salue, Madame. | Avec mes respects, Madame.
+« Monsieur le Gardien, » | ask=Comment finir cette lettre ? | Merci d’avance pour votre réponse. | Merci d’avance, mon chou. | Réponds vite, hein !
+Chère Mamie, as-tu reçu ma carte ? | ask=Quelle phrase peut suivre ? | J’espère qu’elle te plaît. | J’espère qu’elle vous plaît. | J’espère que vous l’aimez.
+Madame, votre musée est passionnant. | ask=Quelle phrase peut suivre ? | Nous reviendrons vous voir. | Nous reviendrons te voir. | Tu es passionnante aussi.
+— | ask=À qui dit-on « tu » ? | à son meilleur ami | à une juge | à un inconnu dans la rue
+— | ask=À qui dit-on « vous » ? | à la médecin de l’hôpital | à son petit cousin | à sa grande sœur
+-- corrige
+Monsieur, tes explications étaient claires. | ask=Pourquoi remplacer « tes » par « vos » ? | « Monsieur » demande de dire « vous ». | Les explications sont nombreuses. | Le monsieur est très âgé.
+Chers papi et mamie, vous me manquez. | ask=Pourquoi écrire « vous » à ses grands-parents ? | On leur écrit à tous les deux. | On ne les connaît pas bien. | On est fâché contre eux.
+Cher Anton, je te prête mon vélo si vous voulez. | ask=Qu’est-ce qui ne va pas dans cette lettre ? | On passe de « tu » à « vous ». | On ne sait pas à qui on écrit. | On ne prête pas un vélo.
+« Yo, Madame la Maire ! » | ask=Pourquoi changer cette formule ? | Elle n’est pas assez polie. | Elle est bien trop longue. | Elle se place à la fin.
+Bonjour Madame, je m’appelle Naël et j’ai huit ans. | ask=Pourquoi Naël se présente-t-il ? | La dame ne le connaît pas. | La dame est sa grand-mère. | La dame a oublié sa lettre.
+« Bien à vous » termine une lettre. | ask=À qui a-t-on sûrement écrit ? | à une personne que l’on vouvoie | à son petit frère | à son meilleur copain
+== Pourquoi j’écris | ch | ask=Pourquoi écrit-on cette lettre ? | hint=Pour raconter, inviter, remercier, demander ou s’excuser.
+-- aide
+Le vélo que tu m’as offert roule très bien. Quel beau cadeau ! | hint=On a reçu quelque chose. | pour remercier | pour inviter | pour s’excuser
+Dimanche, on fête les vingt ans du club. Venez nombreux ! | hint=On propose de venir. | pour inviter | pour remercier | pour s’excuser
+J’ai perdu ton stylo plume. Je suis vraiment désolée. | hint=On regrette quelque chose. | pour s’excuser | pour remercier | pour inviter
+Nous cherchons un endroit pour répéter. Avez-vous une salle libre ? | hint=On a besoin de quelque chose. | pour demander | pour raconter | pour remercier
+Hier, nous avons vu un phoque sur la plage ! | hint=On partage un moment. | pour raconter | pour demander | pour s’excuser
+C’est bientôt ma fête. Je t’écris pour ___. | fill=v | ask=Quel mot convient ? | hint=La lettre propose de venir. | t’inviter | te gronder | te remercier
+-- seul
+Merci de nous avoir ouvert les portes de votre atelier. | pour remercier | pour s’excuser | pour inviter
+Je n’aurais pas dû crier hier. J’espère que tu me pardonnes. | pour s’excuser | pour inviter | pour remercier
+Le samedi 12 mai, nous jouerons notre pièce. Une place t’attend ! | pour inviter | pour s’excuser | pour remercier
+Auriez-vous des graines à nous donner pour le potager ? | pour demander | pour remercier | pour raconter
+Cette semaine, j’ai appris à faire du feu sans allumettes avec mon guide. | pour raconter | pour demander | pour inviter
+Sans ton aide, je n’aurais jamais fini ma cabane. | pour remercier | pour inviter | pour demander
+Mon ballon a cassé votre pot de fleurs. J’en suis navré. | pour s’excuser | pour raconter une fête | pour inviter
+Nous partons camper au lac. Veux-tu venir avec nous ? | pour inviter | pour remercier | pour s’excuser
+Pouvez-vous nous expliquer comment vous fabriquez le miel ? | pour demander | pour s’excuser | pour inviter
+Imagine : un écureuil est entré dans ma classe ! | pour raconter | pour demander | pour remercier
+Tu as gardé mon chat tout l’été. Je t’écris pour ___. | fill=v | ask=Quel mot convient ? | te remercier | me présenter | te gronder
+Quand votre ferme est-elle ouverte ? Je vous écris pour ___. | fill=v | ask=Quel mot convient ? | me renseigner | m’excuser | vous inviter
+Quelle drôle de nuit au refuge ! Je t’écris pour ___. | fill=v | ask=Quel mot convient ? | te la raconter | m’excuser | te remercier
+Je suis arrivé en retard. Je vous écris pour ___. | fill=v | ask=Quel mot convient ? | m’excuser | me présenter | vous inviter
+— | ask=Quelle phrase dit clairement pourquoi on écrit ? | Je t’écris pour t’annoncer une bonne nouvelle. | Il fait beau et je vais bien. | Voilà, c’est moi.
+— | ask=Quelle phrase dit clairement pourquoi on écrit ? | Nous vous écrivons pour vous poser trois questions. | Nous sommes une classe de vingt-trois élèves. | Bonjour, c’est nous, les élèves de l’école.
+— | ask=Que faut-il dire dans une invitation ? | le jour, l’heure et le lieu | la couleur de l’enveloppe | le métier de l’invité
+— | ask=Que faut-il dire dans une lettre d’excuses ? | ce que l’on regrette | ce que l’on veut recevoir | le jour de la fête
+— | ask=Quelle phrase convient pour demander poliment ? | Je voudrais savoir si vous êtes libre. | Je veux que vous soyez libre. | Soyez libre, c’est tout.
+— | ask=Quelle phrase convient pour remercier ? | Ta carte m’a fait très plaisir. | Ta carte est arrivée jeudi. | Ta carte est rectangulaire.
+-- corrige
+Viens samedi à seize heures, au gymnase. | ask=Pourquoi cette invitation est-elle claire ? | On sait quand et où venir. | On sait qui d’autre viendra. | On sait ce qu’on va manger.
+Merci pour l’écharpe : elle me tient chaud tous les matins. | ask=Pourquoi est-ce mieux que « merci » tout seul ? | On montre que le cadeau est utile. | On demande un autre cadeau. | On dit combien il a coûté.
+J’ai cassé ta règle. Je t’en rapporterai une neuve. | ask=À quoi sert la deuxième phrase ? | À réparer sa bêtise. | À raconter sa journée. | À inviter son ami.
+Pourriez-vous nous aider ? | ask=Pourquoi « pourriez-vous » plutôt que « aidez-nous » ? | C’est plus poli. | C’est plus court. | C’est plus drôle.
+Nous faisons un journal. Accepteriez-vous de répondre à nos questions ? | ask=Pourquoi expliquer d’abord le projet ? | Le lecteur comprend la demande. | Le lecteur doit écrire le journal. | Le lecteur sait déjà tout.
+Je t’écris pour te dire bonjour, et aussi que j’ai une petite sœur ! | ask=Quelle est la nouvelle importante ? | Une petite sœur est née. | Il dit bonjour. | Il écrit une lettre.
+== Je donne envie de répondre | ch | ask=Quelle phrase est la plus vivante ? | hint=Des détails, une anecdote, une question : le lecteur a envie de répondre.
+-- aide
+C’est bien. | hint=Qu’est-ce qui est bien ? | Je dors dans une vraie roulotte ! | C’est vraiment très bien ici. | Tout est bien, tout me plaît.
+Je fais des choses. | hint=Quelles choses ? | J’apprends à grimper aux arbres. | Je fais plein de choses. | Je fais des trucs.
+Il y a des animaux. | hint=Quels animaux ? Où ? | Un paon crie sous ma fenêtre. | Il y a beaucoup d’animaux. | On voit des animaux.
+— | ask=Quelle question peut-on poser à un ami en vacances ? | hint=On demande de ses nouvelles. | As-tu déjà vu la mer ? | Quelle est votre profession, Monsieur ? | Combien font six fois sept ?
+Je me suis bien amusée. | hint=Avec qui ? À quoi ? | J’ai gagné la course en sac avec Lou. | Je me suis vraiment bien amusée. | Je me suis amusée, c’était bien.
+— | ask=Quelle phrase attend une réponse ? | hint=Je cherche une question. | Et ton genou, va-t-il mieux ? | Mon genou va mieux. | Prends soin de ton genou.
+-- seul
+Il y a une fête. | Ce soir, tout le village danse sur la place. | Il y a une très belle fête ce soir. | Il y a une fête, et c’est bien.
+Je mange bien. | Chaque matin, je trempe une brioche dans mon bol. | Je mange vraiment très bien ici. | Je mange beaucoup de bonnes choses.
+Le temps est beau. | Le soleil chauffe déjà mes pieds au réveil. | Le temps est vraiment beau. | Il y a du beau temps.
+J’ai un nouvel ami. | Mon nouvel ami Bilal sait marcher sur les mains. | J’ai un nouvel ami, il est très bien. | J’ai un ami que je n’avais pas avant.
+On a joué. | On a joué à cache-cache dans un champ de maïs. | On a joué à des jeux, plein de jeux. | On a joué longtemps, c’était bien.
+Ma chambre est jolie. | De mon lit, je vois les étoiles par la lucarne. | Ma chambre est vraiment très jolie. | J’ai une jolie chambre, elle me plaît.
+J’ai vu un spectacle. | Un jongleur a lancé neuf torches en même temps. | J’ai vu un spectacle très bien. | J’ai vu quelque chose de beau.
+Je suis tombé. | J’ai glissé et j’ai atterri dans une bouse ! | Je suis tombé par terre, tout à coup. | Je suis tombé, voilà, c’est tout.
+La maîtresse est gentille. | Notre maîtresse nous lit une histoire chaque soir. | La maîtresse est vraiment très gentille. | On a une maîtresse, elle est gentille.
+— | ask=Quelle phrase attend une réponse ? | Qui a gagné le tournoi, finalement ? | Le tournoi est fini. | Bravo pour le tournoi !
+— | ask=Quelle phrase attend une réponse ? | Voudrais-tu échanger des timbres avec moi ? | Je collectionne les timbres. | J’ai collé douze timbres.
+— | ask=Quelle phrase attend une réponse ? | Peux-tu m’envoyer un dessin de ton école ? | Mon école a une cloche et un préau. | J’ai dessiné mon école hier matin.
+— | ask=Quelle question montre qu’on s’intéresse à l’autre ? | Est-ce que tu t’habitues à ta nouvelle maison ? | Est-ce que je suis fort au foot ? | Est-ce que mon pull est beau ?
+— | ask=Quelle question montre qu’on s’intéresse à l’autre ? | Comment s’est passé ton concours ? | Tu as vu comme je dessine bien ? | Tu sais que j’ai gagné ?
+— | ask=Quelle fin donne envie de répondre ? | Devine ce que je t’ai rapporté ! | Voilà, je n’ai plus d’idées. | C’est tout pour aujourd’hui.
+— | ask=Quelle fin donne envie de répondre ? | J’attends ta réponse avec impatience. | Tu n’es pas obligé de lire. | Bon, j’arrête là.
+On a fait une balade. | On a suivi des empreintes de sanglier jusqu’à la source. | On a fait une très belle balade en forêt. | On a fait une balade à pied, et c’était long.
+J’ai peur. | La nuit, j’entends des pas sur le toit. | J’ai un petit peu peur, parfois. | J’ai peur, vraiment très peur.
+mo: Raconte-moi vite ta rentrée !
+mo: As-tu retrouvé ton chapeau ?
+-- corrige
+Un crabe a pincé l’orteil de papa ! | ask=Pourquoi raconter cela ? | L’anecdote fait sourire le lecteur. | Le lecteur connaît déjà l’histoire. | Le lecteur doit soigner papa.
+Et toi, que fais-tu le mercredi ? | ask=À quoi sert « Et toi » ? | À s’intéresser au lecteur. | À parler encore de soi. | À terminer la lettre.
+J’ai un secret… Je te le dirai dans ma prochaine lettre. | ask=Quel est l’effet sur le lecteur ? | Il veut connaître la suite. | Il sait déjà tout. | Il s’endort.
+Ici, tout sent le sapin et la soupe chaude. | ask=Quel sens fait-on travailler ? | l’odorat | l’ouïe | la vue
+Mes vacances sont bien, c’est bien, tout est bien. | ask=Que faut-il changer ? | Remplacer « bien » par des détails. | Ajouter encore « bien ». | Enlever le mot « vacances ».
+Te souviens-tu de notre barrage dans le ruisseau ? | ask=Pourquoi cette question plaît-elle à un ami ? | Elle rappelle un moment partagé. | Elle demande un renseignement sérieux. | Elle parle d’un inconnu.
+== J’améliore ma lettre | ch | ask=Que faut-il faire pour améliorer cette lettre ? | hint=Le lieu et la date, les formules, la raison, « tu » ou « vous » jusqu’au bout, la signature.
+-- aide
+Beauval, le 4 mai. Chère Tata, merci pour le puzzle ! Je t’embrasse. | hint=Qui a écrit ? | signer | écrire la date | ajouter une formule au début
+Cher Vadim, viens dormir samedi. À bientôt, Charlie | hint=Quand et où a-t-on écrit ? | écrire le lieu et la date | signer | ajouter une formule à la fin
+Port-Clair, le 7 août. J’ai vu des dauphins. Bisous, Lila | hint=À qui parle-t-on ? | ajouter une formule au début | écrire le lieu et la date | signer
+Bonjour Madame, je vous écris pour te demander un livre. | hint=On change en route. | garder « vous » jusqu’au bout | dire ce qu’on demande | enlever « Bonjour Madame »
+Au revoir ! Cher Papi, je suis bien arrivé. | hint=On quitte Papi avant de lui parler. | mettre « Au revoir » à la fin | mettre « Cher Papi » à la fin | enlever « Cher Papi »
+Cher Simon, je t’écris. Voilà. À bientôt, Eva | hint=Pourquoi Eva écrit-elle ? | dire pourquoi on écrit | signer | ajouter une formule à la fin
+-- seul
+Roc-sur-Mer, le 3 juillet. Mon cher Papa, je sais faire du kayak ! Gros bisous. | signer | écrire le lieu et la date | ajouter une formule au début
+Beauval, le 9 mars. Bonjour Monsieur, pouvez-vous nous prêter vos échelles ? Merci et au revoir. | signer | dire ce qu’on demande | ajouter une formule au début
+Salut Robin, mon chien a mangé mon devoir ! À lundi, Selma | écrire le lieu et la date | signer | ajouter une formule au début
+Bonjour Madame, nous aimerions visiter votre moulin. Merci d’avance, la classe de CE2 | écrire le lieu et la date | signer | dire ce qu’on voudrait
+Val-Fleuri, le 15 juin. Les cerises sont mûres, viens vite ! Bises, Théa | ajouter une formule au début | signer | écrire le lieu et la date
+Beauval, le 2 avril. Nous vous remercions pour la visite. Au revoir, Iris et Paulin | ajouter une formule au début | dire pourquoi on écrit | signer
+Port-Clair, le 8 août. Chère Mamie, l’eau est glacée, mais je me baigne. Gabriel | ajouter une formule à la fin | signer | écrire le lieu et la date
+Beauval, le 5 mai. Cher Monsieur, votre spectacle nous a fait rire aux larmes. Les CE2 | ajouter une formule à la fin | ajouter une formule au début | dire si on a aimé
+Chère Luna, je te prête mes rollers si vous voulez. | garder « tu » jusqu’au bout | dire ce qu’on prête | remplacer « Chère Luna » par « Madame »
+Monsieur le Maire, nous aimons ton parc. | garder « vous » jusqu’au bout | dire à qui on écrit | remplacer « parc » par « jardin »
+Bises, Tom. Coucou Mamie, j’ai une dent qui bouge. | mettre « Bises, Tom » à la fin | mettre « Coucou Mamie » à la fin | enlever « Coucou Mamie »
+Je voudrais des photos de votre ferme. Bonjour Madame ! | mettre « Bonjour Madame » au début | enlever « Bonjour Madame » | dire ce qu’on voudrait
+Tu es invité à ma fête. Ce sera super ! | dire le jour, l’heure et le lieu | dire à quoi on est invité | dire si ce sera bien
+Mes vacances sont bien. Je fais des choses. | raconter des détails précis | ajouter « c’est bien » | enlever le mot « vacances »
+Donnez-nous des livres. | demander plus poliment | dire ce qu’on veut | remplacer « livres » par « choses »
+Je n’ai rien à dire. Au revoir. | raconter une nouvelle ou poser une question | enlever « Au revoir » à la fin | dire deux fois qu’on n’a rien à dire
+Je suis désolé. | dire ce que l’on regrette | s’excuser une deuxième fois | inviter la personne
+Tu as chaud ? Tu manges quoi ? Tu dors où ? Tu fais quoi ? | donner aussi de ses nouvelles | poser d’autres questions | enlever les points d’interrogation
+Merci. | ask=Quelle phrase est la mieux améliorée ? | Merci pour ce livre, je l’ai lu en deux jours. | Merci, merci, merci, mille fois merci. | Merci pour la chose que tu sais.
+Réponds. | ask=Quelle phrase est la mieux améliorée ? | Écris-moi vite, tes lettres me font rire ! | Réponds, sinon tant pis pour toi. | Réponds, réponds, réponds-moi donc.
+-- corrige
+Val-Fleuri, le 6 mai. Chère Adèle, viens-tu dimanche ? Je t’attends ! Bises, Malik | ask=Cette lettre est-elle complète ? | Oui, il ne manque rien. | Non, il manque la date. | Non, on ne sait pas qui écrit.
+Bonjour Madame, nous vous remercions de votre accueil. | ask=À quoi voit-on que l’on garde « vous » ? | « vous » et « votre » vont ensemble. | « nous » est au début. | « Madame » a une majuscule.
+Cher Basile, j’ai un hamster. Il dort dans ma pantoufle. | ask=Qui est « Il » ? | le hamster | Basile | celui qui écrit
+Je t’écris de la cabane du jardin. | ask=Pourquoi ce détail est-il intéressant ? | Le lecteur imagine l’endroit. | Le lecteur sait quand on écrit. | Le lecteur sait qui a écrit.
+Bonjour, pouvez-vous m’aider ? Un élève | ask=Que manque-t-il pour pouvoir répondre ? | son nom et l’aide dont il a besoin | un mot pour saluer | un mot qui montre qu’il est poli
+Papi, la pêche était bonne ! Je t’embrasse. Aujourd’hui, j’ai pris trois truites. | ask=Que faut-il déplacer ? | « Je t’embrasse », à la fin | « Papi », à la fin | « trois truites », au début

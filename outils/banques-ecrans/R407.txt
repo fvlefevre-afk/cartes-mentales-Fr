@@ -1,0 +1,184 @@
+== Vers, strophes, refrain | ch | ask=Quelle remarque est juste ? | hint=Je compte les vers et les strophes, j’écoute la fin des vers, je cherche ce qui revient.
+-- aide
+Un groupe de quatre vers s’appelle un ___. | ask=Quel mot convient ? | fill=v | hint=On entend presque « quatre » dans ce mot. | quatrain | refrain | vers libre
+Les vers qui reviennent entre les strophes forment le ___. | ask=Quel mot convient ? | fill=v | hint=C’est comme dans une chanson. | refrain | quatrain | titre
+Le quai se vide, / un chien attend. // Le train soupire, / le chien remue la queue. | ask=Combien de strophes y a-t-il ? | hint=On saute une ligne entre deux strophes. | 2 strophes | 1 strophe | 4 strophes
+Tourne, moulin, tourne encore, / le blé devient farine. // L’eau chante sous la roue. / Tourne, moulin, tourne encore. | ask=Quel vers revient, comme un refrain ? | hint=Je compare le premier vers et le dernier. | Tourne, moulin, tourne encore | L’eau chante sous la roue | le blé devient farine
+Un chat roux / sur un mur gris / attend juillet. | hint=J’écoute la fin des vers : roux, gris, juillet. | Ce poème n’a pas de rimes. | Ce poème a deux strophes. | Ce poème a un refrain.
+Le matin met son tablier, / la boulangère ouvre le four, / l’odeur descend l’escalier / et fait trois fois le tour de la cour. | hint=Je compte les vers de la strophe. | Cette strophe est un quatrain. | Ce poème a deux strophes. | Ce poème n’a pas de rimes.
+-- seul
+La radio grésille, / quelqu’un chante en espagnol, / ma mère bat la mesure / avec une cuillère. | ask=Combien de vers y a-t-il ? | 4 vers | 3 vers | 5 vers
+Quand deux vers finissent par le même son, ils ___. | ask=Quel mot convient ? | fill=v | riment | comptent | reviennent
+Sur la carte, / la rivière est un fil bleu. // Sur la barque, / la rivière est un pays. | ask=Combien de strophes y a-t-il ? | 2 strophes | 1 strophe | 4 strophes
+Bats, petit cœur du métro, / un rire monte dans le wagon. // Bats, petit cœur du métro, / les gens se regardent enfin. | ask=Quel vers revient, comme un refrain ? | Bats, petit cœur du métro | un rire monte dans le wagon | les gens se regardent enfin
+Deux mouettes, / un seul morceau de pain : / discussion. | Ce poème n’a pas de rimes. | Cette strophe est un quatrain. | Ce poème a deux strophes.
+Cinq heures, / la lumière devient miel, / même les poubelles sont belles. | ask=Combien de vers y a-t-il ? | 3 vers | 2 vers | 4 vers
+Une ligne ___ sépare deux strophes. | ask=Quel mot convient ? | fill=v | vide | rouge | pleine
+Dans ma rue, un violon. / Dans le violon, un voyage. / Dans le voyage, ma rue. | ask=Combien de strophes y a-t-il ? | 1 strophe | 2 strophes | 3 strophes
+Nous irons plus loin que la pluie, / avec nos bottes et nos chants. // Les escargots nous suivront. / Nous irons plus loin que la pluie. | ask=Quel vers revient, comme un refrain ? | Nous irons plus loin que la pluie | avec nos bottes et nos chants | Les escargots nous suivront
+Mon grand-père a dans son atelier / des vis, des clous et des ressorts, / un vieux moteur, un tablier / et des idées qui valent de l’or. | Cette strophe est un quatrain. | Ce poème n’a pas de rimes. | Ce poème a un refrain.
+J’ai lancé une bouteille à la mer. / Elle est revenue avec une réponse. | ask=Combien de vers y a-t-il ? | 2 vers | 1 vers | 3 vers
+Un poème sans rimes régulières est écrit en vers ___. | ask=Quel mot convient ? | fill=v | libres | croisés | suivis
+Hier, / j’étais pirate. // Aujourd’hui, / je suis astronaute. // Demain, / on verra. | ask=Combien de strophes y a-t-il ? | 3 strophes | 2 strophes | 6 strophes
+Allume, allume ta lampe, / la nuit a perdu ses clés. // Cherche sous le grand chêne. / Allume, allume ta lampe. | ask=Quel vers revient, comme un refrain ? | Allume, allume ta lampe | la nuit a perdu ses clés | Cherche sous le grand chêne
+Le désert / compte ses grains. // Chaque soir, / il recommence. | Ce poème a deux strophes. | Ce poème est un quatrain. | Ce poème a un refrain.
+Un banc, / un vieux monsieur, / un sac de miettes, / vingt pigeons, / un ami, peut-être. | ask=Combien de vers y a-t-il ? | 5 vers | 4 vers | 6 vers
+Un groupe de vers entre deux lignes vides est une ___. | ask=Quel mot convient ? | fill=v | strophe | rime | image
+Le lundi porte un cartable, / le mardi porte un survêtement. // Le mercredi porte un pinceau, / le jeudi porte un secret. // Le vendredi / ne porte plus rien : / il court. | ask=Combien de strophes y a-t-il ? | 3 strophes | 2 strophes | 7 strophes
+Dis-moi, vieux rocher, / combien de vagues as-tu comptées ? // Dis-moi, vieux rocher, / combien de mouettes as-tu saluées ? | ask=Quel vers revient, comme un refrain ? | Dis-moi, vieux rocher | combien de vagues as-tu comptées | combien de mouettes as-tu saluées
+Vert, le crapaud. / Vert, le roseau. / Vert, le reflet de l’eau. | Le même mot commence chaque vers. | Ce poème n’a pas de rimes. | Ce poème a deux strophes.
+-- corrige
+Novembre range ses couleurs, / décembre sort ses lumières. | ask=Combien de vers y a-t-il ? | 2 vers | 1 vers | 3 vers
+Ton prénom, / je l’ai écrit sur la buée. // La buée est partie, / pas ton prénom. | ask=Combien de strophes y a-t-il ? | 2 strophes | 1 strophe | 4 strophes
+Rame, rame, capitaine, / l’île a bougé cette nuit. // Les dauphins montrent la route. / Rame, rame, capitaine. | ask=Quel vers revient, comme un refrain ? | Rame, rame, capitaine | l’île a bougé cette nuit | Les dauphins montrent la route
+Une plume / tombe du ciel. / À qui la rendre ? | Ce poème n’a pas de rimes. | Cette strophe est un quatrain. | Ce poème a deux strophes.
+Au fond du vieux jardin, / derrière le lilas, / habite un petit daim / qui ne se montre pas. | Cette strophe est un quatrain. | Ce poème n’a pas de rimes. | Ce poème a un refrain.
+La neige a mis / des guillemets / autour du village : / silence. | ask=Combien de vers y a-t-il ? | 4 vers | 3 vers | 5 vers
+
+== Rimes suivies ou croisées | ch | ask=Comment les rimes sont-elles rangées ? | hint=Suivies : A A B B. Croisées : A B A B. J’écoute le dernier son de chaque vers.
+-- aide
+Un château de sable / rêve sur la table, / un petit soleil / joue au réveil. | hint=sable et table se suivent, soleil et réveil aussi. | rimes suivies | rimes croisées | pas de rimes
+Dans mon jardin / poussent des poèmes, / un peu de thym / et ceux que j’aime. | hint=jardin rime avec thym : un vers sur deux. | rimes croisées | rimes suivies | pas de rimes
+Fin des vers : lac, sac, tour, four. | hint=A A B B : les rimes vont deux par deux. | rimes suivies | rimes croisées | pas de rimes
+Fin des vers : sel, lune, ciel, dune. | hint=A B A B : les rimes se croisent. | rimes croisées | rimes suivies | pas de rimes
+Le vieil ascenseur / transporte une fleur, / il lui dit bonjour / à chaque ___. | x=bonjour | ask=Quel mot rime avec « {x} » ? | fill=v | hint=À la fin de « bonjour », j’entends « our ». | tour | étage | voisin
+Sous le réverbère, / un grillon chantait, / couché sur la pierre, / le chat l’___. | x=chantait | ask=Quel mot rime avec « {x} » ? | fill=v | hint=À la fin de « chantait », j’entends « è ». | écoutait | observe | admire
+-- seul
+Un escargot voyage / sans montre et sans chemin, / il traverse la page / et s’endort dans ma main. | rimes croisées | rimes suivies | pas de rimes
+Un poisson rouge / lit un roman, / plus rien ne bouge / dans l’___. | x=roman | ask=Quel mot rime avec « {x} » ? | fill=v | océan | aquarium | eau
+Fin des vers : pont, citron, lampe, rampe. | rimes suivies | rimes croisées | pas de rimes
+Le facteur siffle un air, / il vient du bord de mer, / il porte dans son sac / le bruit calme d’un lac. | rimes suivies | rimes croisées | pas de rimes
+Une autruche coquette / repasse ses ___. | x=coquette | ask=Quel mot rime avec « {x} » ? | fill=v | chaussettes | chemises | foulards
+Fin des vers : neige, chat, manège, lilas. | rimes croisées | rimes suivies | pas de rimes
+La tour a mis sa cape / de brouillard et de vent, / un nuage s’échappe / et passe droit devant. | rimes croisées | rimes suivies | pas de rimes
+Le boulanger fredonne, / la rue est encore grise, / le four déjà bourdonne / et dore les ___. | x=grise | ask=Quel mot rime avec « {x} » ? | fill=v | friandises | brioches | croissants
+Fin des vers : fenêtre, fourmi, gomme, jardin. | pas de rimes | rimes suivies | rimes croisées
+Trois canards en bottines / visitent la cuisine, / ils goûtent le gâteau / et trinquent avec de l’eau. | rimes suivies | rimes croisées | pas de rimes
+Mon parapluie s’ennuie / quand le ciel est trop bleu, / il rêve de la pluie / et d’un matin ___. | x=bleu | ask=Quel mot rime avec « {x} » ? | fill=v | pluvieux | gris | couvert
+Fin des vers : mouette, navire, trompette, sourire. | rimes croisées | rimes suivies | pas de rimes
+Le port s’éveille. / Un marin plie sa carte, / les filets sèchent, / une radio chante. | pas de rimes | rimes suivies | rimes croisées
+Le vent tourne les pages d’un livre / que l’arbre a commencé, / l’hiver dessine en givre / un grand cygne ___. | x=commencé | ask=Quel mot rime avec « {x} » ? | fill=v | glacé | blanc | rêveur
+Fin des vers : plume, brume, histoire, armoire. | rimes suivies | rimes croisées | pas de rimes
+J’ai rangé dans ma trousse / un rire et deux pinceaux, / une fougère rousse, / la chanson d’un ruisseau. | rimes croisées | rimes suivies | pas de rimes
+Un moustique musicien / joue du violon très ___. | x=musicien | ask=Quel mot rime avec « {x} » ? | fill=v | bien | fort | mal
+Fin des vers : cabane, hibou, banane, genou. | rimes croisées | rimes suivies | pas de rimes
+La nuit hisse ses voiles / toutes piquées d’étoiles, / le phare, sans dormir, / la regarde partir. | rimes suivies | rimes croisées | pas de rimes
+Dans la mare aux têtards, / la grenouille joue de la ___. | x=têtards | ask=Quel mot rime avec « {x} » ? | fill=v | guitare | flûte | harpe
+-- corrige
+Le vieux tramway s’étire / au coin du boulevard, / la cloche éclate de rire : / « Nous sommes en retard ! » | rimes croisées | rimes suivies | pas de rimes
+Fin des vers : orange, mésange, citron, saison. | rimes suivies | rimes croisées | pas de rimes
+Un hibou sur une branche / repasse sa chemise blanche, / ce soir, c’est carnaval, / il ouvre le grand bal. | rimes suivies | rimes croisées | pas de rimes
+Fin des vers : soir, vague, miroir, bague. | rimes croisées | rimes suivies | pas de rimes
+Dans le grenier, / une malle ouverte. / J’essaie le chapeau, / je deviens mon grand-oncle. | pas de rimes | rimes suivies | rimes croisées
+Fin des vers : pomme, nuage, lion, tortue. | pas de rimes | rimes suivies | rimes croisées
+
+== Jouer avec les sons | ch | ask=Quel son revient souvent ? | hint=J’écoute ce qui se répète. Un mot-valise colle deux mots. Une onomatopée imite un bruit.
+-- aide
+Le torrent roule, gronde et traîne des pierres rondes. | hint=J’écoute : torrent, roule, gronde… | le son « r » | le son « v » | le son « ch »
+Sous son chapeau de soie, Simon sourit en silence. | hint=J’écoute : sous, son, soie, Simon… | le son « s » | le son « m » | le son « t »
+crocodile + dinosaure | ask=Quel mot-valise obtient-on ? | hint=Je prends le début du premier mot et la fin du second. | crocosaure | girafusée | chocolapin
+une girafusée | ask=Quels mots forment ce mot-valise ? | hint=J’entends le premier mot au début, le second à la fin. | girafe et fusée | girafe et musée | gare et fusée
+___ ! La pile d’assiettes tombe de l’étagère. | ask=Quelle onomatopée convient ? | fill=v | hint=C’est un grand bruit de chute. | Patatras | Miaou | Tic-tac
+___, font les feuilles mortes sous mes pas. | ask=Quelle onomatopée convient ? | fill=v | hint=Les feuilles sèches se cassent. | Cric, crac | Plouf, plouf | Coin, coin
+-- seul
+Un vent vif vagabonde entre les vieux volets. | le son « v » | le son « p » | le son « m »
+papillon + parapluie | ask=Quel mot-valise obtient-on si l’on commence par « para » ? | parapillon | escargâteau | hérissonge
+___ ! Le bouchon saute de la bouteille de limonade. | ask=Quelle onomatopée convient ? | fill=v | Pop | Meuh | Toc toc
+Claude le clown claque des doigts et cligne de l’œil. | ask=Quels sons reviennent souvent ? | les sons « cl » | les sons « gr » | les sons « br »
+un hérissonge | ask=Quels mots forment ce mot-valise ? | hérisson et songe | hérisson et nuage | singe et songe
+___ ! Le camion de pompiers traverse la ville. | ask=Quelle onomatopée convient ? | fill=v | Pin-pon | Cocorico | Plic ploc
+L’ombre du pont monte sur le balcon rond. | le son « on » | le son « i » | le son « é »
+escargot + gâteau | ask=Quel mot-valise obtient-on ? | escargâteau | parapillon | chocolapin
+___ ! La moto démarre au feu vert. | ask=Quelle onomatopée convient ? | fill=v | Vroum | Glouglou | Cui-cui
+Midi : la cigale grignote l’ennui d’Iris. | le son « i » | le son « ou » | le son « eu »
+un kangourouge | ask=Quels mots forment ce mot-valise ? | kangourou et rouge | kangourou et bouche | canard et rouge
+___ ! L’eau s’échappe de la baignoire. | ask=Quelle onomatopée convient ? | fill=v | Glouglou | Dring | Crac
+Fine et frêle, la feuille frissonne et file. | le son « f » | le son « g » | le son « p »
+chocolat + lapin | ask=Quel mot-valise obtient-on ? | chocolapin | girafusée | crocosaure
+___ ! Le coq réveille toute la ferme. | ask=Quelle onomatopée convient ? | fill=v | Cocorico | Pin-pon | Vlan
+Le jongleur joue, jubile et jette ses balles jaunes. | le son « j » | le son « p » | le son « v »
+un étoiseau | ask=Quels mots forment ce mot-valise ? | étoile et oiseau | étoile et roseau | voile et oiseau
+___ ! Quelqu’un a sauté dans une flaque. | ask=Quelle onomatopée convient ? | fill=v | Splash | Tic-tac | Ronron
+Doudou le loup couvre son cou pour la course. | le son « ou » | le son « i » | le son « é »
+une tigrenouille | ask=Quels mots forment ce mot-valise ? | tigre et grenouille | tigre et citrouille | pingouin et grenouille
+-- corrige
+Boris le blaireau bavarde dans sa bulle bleue. | le son « b » | le son « p » | le son « f »
+fourmi + minuit | ask=Quel mot-valise obtient-on ? | fourminuit | chocolapin | kangourouge
+La vieille porte du château s’ouvre lentement. | ask=Quelle onomatopée convient ? | criiic | splash | cocorico
+Trois truites tristes trottent sur le trottoir. | ask=Quels sons reviennent souvent ? | les sons « tr » | les sons « fl » | les sons « br »
+une caravache | ask=Quels mots forment ce mot-valise ? | caravane et vache | caravane et tache | cabane et vache
+Mon petit frère éternue très fort. | ask=Quelle onomatopée convient ? | atchoum | tic-tac | miam
+
+== Les images | ch | ask=Que contient ce vers ? | hint=« Comme », « ressemble à », « pareil à » : une comparaison. Une chose qui parle, pense ou ressent : elle agit comme une personne.
+-- aide
+La pluie est fine comme un fil de soie. | hint=Je vois le mot « comme ». | une comparaison | une chose qui agit comme une personne | une simple description
+Le grenier retient son souffle. | hint=Un grenier respire-t-il ? | une chose qui agit comme une personne | une comparaison | une simple description
+Le grenier contient douze cartons. | hint=On dit seulement ce qui est là. | une simple description | une comparaison | une chose qui agit comme une personne
+Le lac est comme un miroir. | ask=Qu’est-ce qui se ressemble ? | hint=Que voit-on dans un miroir ? Et dans un lac calme ? | ils reflètent le ciel | ils se cassent | ils sont carrés
+Mes idées sont comme des bulles de savon. | ask=Qu’est-ce qui se ressemble ? | hint=Combien de temps dure une bulle ? | elles s’envolent | elles sentent bon | elles se lavent
+Un vieux bateau raconte ses voyages au port. | hint=Un bateau parle-t-il ? | une chose qui agit comme une personne | une comparaison | une simple description
+-- seul
+Le vélo rouillé couine comme une souris enrhumée. | une comparaison | une chose qui agit comme une personne | une simple description
+La vieille armoire garde nos secrets avec fierté. | une chose qui agit comme une personne | une comparaison | une simple description
+Le chou-fleur est comme un nuage. | ask=Qu’est-ce qui se ressemble ? | la forme | le goût | l’odeur
+Le pont mesure trente mètres. | une simple description | une comparaison | une chose qui agit comme une personne
+Ma colère est passée comme un orage d’été. | une comparaison | une chose qui agit comme une personne | une simple description
+La guêpe est comme un petit tigre. | ask=Qu’est-ce qui se ressemble ? | les rayures | la taille | la fourrure
+Les réverbères se racontent leur journée. | une chose qui agit comme une personne | une comparaison | une simple description
+Mon manteau a quatre boutons noirs. | une simple description | une comparaison | une chose qui agit comme une personne
+La rue déserte ressemble à un décor de théâtre. | une comparaison | une chose qui agit comme une personne | une simple description
+L’écorce du vieil arbre est comme la peau d’un éléphant. | ask=Qu’est-ce qui se ressemble ? | elles sont ridées | elles sont lisses | elles sont vertes
+Le tableau attend la craie avec impatience. | une chose qui agit comme une personne | une comparaison | une simple description
+L’autoroute est comme une rivière de voitures. | ask=Qu’est-ce qui se ressemble ? | le mouvement | la fraîcheur | les poissons
+Les volets de la maison sont verts. | une simple description | une comparaison | une chose qui agit comme une personne
+Tes yeux brillent comme deux lampes au fond d’un puits. | une comparaison | une chose qui agit comme une personne | une simple description
+Le sapin enneigé est comme un gâteau au sucre glace. | ask=Qu’est-ce qui se ressemble ? | la couleur | le goût | la taille
+Mon livre de maths fait la grimace. | une chose qui agit comme une personne | une comparaison | une simple description
+Pareille à une écharpe, la route entoure la colline. | une comparaison | une chose qui agit comme une personne | une simple description
+Le bus de huit heures s’arrête devant la mairie. | une simple description | une comparaison | une chose qui agit comme une personne
+Le héron, sur une patte, est comme un danseur. | ask=Qu’est-ce qui se ressemble ? | l’équilibre | la vitesse | le bruit
+La cheminée boude sous la pluie. | une chose qui agit comme une personne | une comparaison | une simple description
+-- corrige
+L’avion laisse une trace comme un coup de craie. | une comparaison | une chose qui agit comme une personne | une simple description
+Le radiateur ronchonne dès le mois d’octobre. | une chose qui agit comme une personne | une comparaison | une simple description
+La salle de musique est au premier étage. | une simple description | une comparaison | une chose qui agit comme une personne
+Le flocon est comme une étoile. | ask=Qu’est-ce qui se ressemble ? | les branches | la chaleur | le bruit
+Ma grande sœur est comme une marmotte. | ask=Qu’est-ce qui se ressemble ? | le long sommeil | la fourrure rousse | le terrier profond
+Mes chaussures, fatiguées, soupirent dans l’entrée. | une chose qui agit comme une personne | une comparaison | une simple description
+
+== Je relis mon poème | ch | ask=Quel vers faut-il enlever ? | hint=Un seul sujet, un titre qui va bien, des mots qui font voir. Puis je choisis comment dire mon poème.
+-- aide
+Le marché s’installe, / les cageots racontent la terre, / j’ai révisé mes tables, / les pêches rougissent. | hint=De quel lieu parle le poème ? | j’ai révisé mes tables | les pêches rougissent | les cageots racontent la terre
+Il neige sur la place, / la statue porte une cape, / le banc frissonne, / mon ordinateur est neuf. | hint=De quelle saison parle le poème ? | mon ordinateur est neuf | la statue porte une cape | le banc frissonne
+Il y a des gens sur le quai. | ask=Quel vers fait mieux voir la scène ? | hint=Que font ces gens ? Que portent-ils ? | Sur le quai, les valises se bousculent. | Il y a beaucoup de gens sur le quai. | Des gens sont là, sur le quai.
+Le chien court. | ask=Quel vers fait mieux voir la scène ? | hint=Peut-on dessiner le chien ? | Le chien file, les oreilles en arrière. | Le chien court très, très vite. | Le chien est en train de courir.
+Il s’ouvre sous l’averse / et se secoue comme un chien / avant d’entrer. | ask=Quel titre convient le mieux ? | hint=Que tient-on à la main quand il pleut ? | Le parapluie | Le lavabo | Le nuage
+Approche… encore… / Tu entends ? | ask=Comment dire ces vers ? | hint=On partage un secret. | d’une voix mystérieuse | d’une voix de tonnerre | d’un ton pressé
+-- seul
+Grand-père ouvre la boîte à outils, / les clés tintent, / le requin est un poisson, / le marteau prend la parole. | le requin est un poisson | les clés tintent | le marteau prend la parole
+Il fait nuit. | ask=Quel vers fait mieux voir la scène ? | L’encre du soir a coulé sur les toits. | Il fait nuit, il fait vraiment nuit. | C’est la nuit, donc il fait noir.
+On y échange des billes, / des secrets et des cartes, / puis la sonnerie efface tout. | ask=Quel titre convient le mieux ? | La cour de récréation | Le bureau de poste | La salle d’attente
+Vite, mon cartable ! Vite, mes chaussures ! Vite, le bus ! | ask=Comment dire ce vers ? | d’un ton pressé | d’un ton endormi | d’un ton mystérieux
+Le volcan ronfle, / la lave rêve, / la boulangerie ferme à midi, / l’île retient son souffle. | la boulangerie ferme à midi | la lave rêve | l’île retient son souffle
+La cuisine sent bon. | ask=Quel vers fait mieux voir la scène ? | L’ail et le basilic dansent dans la poêle. | La cuisine sent vraiment très bon. | Ça sent bon dans toute la cuisine.
+Elle tremble au bout du fil, / un drap la salue, / une chaussette l’admire. | ask=Quel titre convient le mieux ? | La pince à linge | La canne à pêche | La funambule du cirque
+Le dimanche s’étire… s’étire… / et bâille… | ask=Comment dire ces vers ? | en ralentissant | en accélérant | en criant
+Sur la scène, un rideau rouge, / derrière le rideau, un trac immense, / dans mon frigo, trois yaourts, / devant le rideau, mille yeux. | dans mon frigo, trois yaourts | derrière le rideau, un trac immense | devant le rideau, mille yeux
+Mon ami est content. | ask=Quel vers fait mieux voir la scène ? | Mon ami saute par-dessus les flaques. | Mon ami est vraiment très content. | Mon ami est tout à fait heureux.
+Il a des dents mais ne mord pas, / il danse dans mes cheveux. | ask=Quel titre convient le mieux ? | Le peigne | Le requin | Le râteau
+« À table ! » hurle la cloche du camp. | ask=Comment dire ce vers ? | d’une voix forte | d’une voix timide | en murmurant
+L’océan écrit des lettres, / la plage les lit, / les mouettes les crient, / mon vélo a deux sonnettes. | mon vélo a deux sonnettes | la plage les lit | les mouettes les crient
+Le bateau s’en va. | ask=Quel vers fait mieux voir la scène ? | La voile rapetisse, puis devient un point. | Le bateau est en train de partir. | Le bateau s’en va maintenant.
+Quatre murs de draps, / un toit de couverture, / mot de passe obligatoire. | ask=Quel titre convient le mieux ? | La cabane du salon | L’hôtel du port | La prison du roi
+Pardon, dit l’escargot, / je ne fais que passer… | ask=Comment dire ces vers ? | d’une voix timide | d’une voix furieuse | d’une voix forte
+Le grillon accorde son violon, / la lune allume la salle, / le dentiste est au deuxième étage, / le concert commence. | le dentiste est au deuxième étage | la lune allume la salle | le concert commence
+Il y a du soleil. | ask=Quel vers fait mieux voir la scène ? | Le soleil coule entre les volets. | Il y a un très beau soleil. | Il y a beaucoup de soleil.
+Ils partent à l’automne / sans valise ni billet, / au-dessus du clocher. | ask=Quel titre convient le mieux ? | Les oiseaux migrateurs | Les élèves en retard | Les trains de nuit
+Un pas. / Deux pas. / Trois pas, quatre pas, cinq pas, je cours ! | ask=Comment dire ces vers ? | en accélérant | en ralentissant | en bâillant
+-- corrige
+La forêt parle bas, / les fougères écoutent, / le ticket coûte deux euros, / un geai répète tout. | le ticket coûte deux euros | les fougères écoutent | un geai répète tout
+L’escalier est vieux. | ask=Quel vers fait mieux voir la scène ? | Les marches gémissent, la rampe est usée. | L’escalier est vraiment très vieux. | C’est un escalier plutôt vieux.
+Elle efface mes erreurs / et maigrit chaque jour. | ask=Quel titre convient le mieux ? | La gomme | La règle | L’horloge
+La mer monte et descend, / monte et descend. | ask=Comment dire ces vers ? | d’une voix régulière | d’une voix paniquée | d’un ton fâché
+Mon chat pense, / il pense à la pluie, / il pense aux moineaux, / la photocopieuse est en panne. | la photocopieuse est en panne | il pense à la pluie | il pense aux moineaux
+Qui a mangé ma part de tarte ? / Qui ? | ask=Comment dire ces vers ? | d’un ton fâché | d’un ton rêveur | d’un ton endormi

@@ -1,0 +1,184 @@
+== Des vers | ch | ask=Combien de vers y a-t-il ? | hint=Un vers, c’est une ligne du poème. Une strophe, c’est un groupe de vers.
+-- aide
+Le vent siffle / dans les branches, / il réveille la forêt. | hint=Je compte les lignes du poème. | 3 vers | 2 vers | 4 vers
+Mon bateau de papier / part sur la rivière. | hint=Je compte les lignes du poème. | 2 vers | 1 vers | 3 vers
+La nuit arrive, / le hibou se réveille, / les souris se cachent. | ask=Quel est le premier vers ? | hint=C’est la première ligne. | La nuit arrive | le hibou se réveille | les souris se cachent
+Sur la plage, / un crabe danse / avec un coquillage. | ask=Quel est le dernier vers ? | hint=C’est la dernière ligne. | avec un coquillage | un crabe danse | Sur la plage
+Les canards glissent / sur l’étang. // Mon écharpe vole / dans le vent. | ask=Combien de strophes y a-t-il ? | hint=On saute une ligne entre deux strophes. | 2 strophes | 1 strophe | 4 strophes
+Elle gratte un peu, / elle a deux trous, / mais elle tient chaud à mon cou. | ask=De quoi parle le poème ? | hint=On la porte autour du cou, en hiver. | d’une écharpe | d’une chaussure | d’une montagne
+-- seul
+Une goutte, / deux gouttes, / trois gouttes : / il pleut ! | 4 vers | 3 vers | 5 vers
+Petit caillou, / tu as voyagé / dans ma chaussure. | ask=Quel est le premier vers ? | Petit caillou | tu as voyagé | dans ma chaussure
+Le matin, / la rosée brille. // Le soir, / la rosée dort. | ask=Combien de strophes y a-t-il ? | 2 strophes | 1 strophe | 4 strophes
+Elle monte, elle descend, / elle grince un peu, / je touche presque les nuages. | ask=De quoi parle le poème ? | d’une balançoire | d’une chaussette | d’une baignoire
+Mon ombre marche / derrière moi. | 2 vers | 1 vers | 3 vers
+Le réveil sonne, / je ferme les yeux, / le rêve continue. | ask=Quel est le dernier vers ? | le rêve continue | je ferme les yeux | Le réveil sonne
+Au printemps, / des fleurs. // En été, / des fruits. // En hiver, / des flocons. | ask=Combien de strophes y a-t-il ? | 3 strophes | 2 strophes | 6 strophes
+Elle avale des lettres / par sa bouche jaune, / au coin de la rue. | ask=De quoi parle le poème ? | d’une boîte aux lettres | d’une machine à laver | d’une lampe de poche
+Le train traverse / la plaine endormie / en sifflant. | 3 vers | 2 vers | 4 vers
+Sur le fil, / trois hirondelles / parlent du voyage. | ask=Quel est le premier vers ? | Sur le fil | trois hirondelles | parlent du voyage
+Ma trottinette / file sur le chemin / et le chemin rit. | ask=Combien de strophes y a-t-il ? | 1 strophe | 2 strophes | 3 strophes
+Elles tombent, rousses et dorées, / et craquent sous mes bottes. | ask=De quoi parle le poème ? | des feuilles d’automne | des gouttes de pluie | des étoiles du ciel
+Un, deux, trois, / je saute / dans le tas / de feuilles / rousses. | 5 vers | 4 vers | 6 vers
+La neige efface / les traces du renard / et les miennes. | ask=Quel est le dernier vers ? | et les miennes | les traces du renard | La neige efface
+Rouge, / le tracteur. // Vert, / le pré. // Bleu, / le ciel. // Blanc, / le mouton. | ask=Combien de strophes y a-t-il ? | 4 strophes | 2 strophes | 8 strophes
+Il ronronne sur le radiateur / et rêve de souris. | ask=De qui parle le poème ? | d’un chat | d’un poisson | d’un lapin
+La mare est calme. / Plouf ! / Une grenouille a sauté. | 3 vers | 2 vers | 4 vers
+Le marchand crie, / les pommes brillent, / le pain est chaud, / j’ai faim ! | 4 vers | 3 vers | 5 vers
+Des vagues, des mouettes, / mon seau est plein de coquillages. | ask=De quoi parle le poème ? | de la mer | de la ville | de la forêt
+Dans ma boîte à trésors, / un bouton d’or. | 2 vers | 1 vers | 3 vers
+-- corrige
+Le petit pont / a des reflets / dans la rivière. | 3 vers | 2 vers | 4 vers
+Dimanche, / tout le monde dort, / sauf mon frère. | ask=Quel est le dernier vers ? | sauf mon frère | tout le monde dort | Dimanche
+Sur la table, / une miette. // Sous la table, / une fourmi. | ask=Combien de strophes y a-t-il ? | 2 strophes | 1 strophe | 4 strophes
+Bing, bang, / les casseroles chantent / ce soir. | ask=Quel est le premier vers ? | Bing, bang | les casseroles chantent | ce soir
+Elle a une selle, / un panier et une sonnette, / elle m’attend au garage. | ask=De quoi parle le poème ? | d’une bicyclette | d’une brouette | d’une voiture
+L’avion trace / une ligne blanche / dans le ciel / du soir. | 4 vers | 3 vers | 5 vers
+
+== Les rimes | ch | ask=Quel mot rime avec « {x} » ? | fill=v | hint=Je dis les mots tout haut : la fin doit faire le même son.
+-- aide
+Mon petit loup / dort avec son ___. | x=loup | hint=À la fin de « loup », j’entends « ou ». | doudou | coussin | ballon
+Un arbre vert / tremble en ___. | x=vert | hint=À la fin de « vert », j’entends « ère ». | hiver | automne | juillet
+Un chat tout gris / ronfle sur le ___. | x=gris | hint=À la fin de « gris », j’entends « i ». | tapis | canapé | balcon
+Un drôle de lutin / habite mon ___. | x=lutin | hint=À la fin de « lutin », j’entends « in ». | jardin | placard | grenier
+Sous le grand chêne, / une fourmi se ___. | x=chêne | hint=À la fin de « chêne », j’entends « ène ». | promène | repose | cache
+C’est la fête des grenouilles, / elles mangent des ___. | x=grenouilles | hint=À la fin de « grenouilles », j’entends « ouille ». | nouilles | crêpes | tomates
+-- seul
+Bonjour, madame la baleine, / où est ton pull en ___ ? | x=baleine | laine | coton | velours
+Ce matin, Camille / compte les ___. | x=Camille | chenilles | fleurs | cailloux
+Le vent chante dans les branches, / demain, c’est ___. | x=branches | dimanche | samedi | jeudi
+Au milieu de la rue, / un pigeon parle à une ___. | x=rue | statue | dame | abeille
+Mon camion rouge / roule, saute et ___. | x=rouge | bouge | tourne | freine
+Dans mon trésor / brille une bague en ___. | x=trésor | or | argent | bois
+Mon cartable s’envole, / il arrive seul à l’___. | x=s’envole | école | étage | hôtel
+Avec ma grand-mère, / je regarde la ___. | x=grand-mère | mer | pluie | lune
+Un zèbre tout rayé / a le museau ___. | x=rayé | mouillé | noir | doux
+Dans ma tirelire, / j’ai caché un ___. | x=tirelire | sourire | secret | bouton
+Un bol de chocolat / fume à côté du ___. | x=chocolat | chat | lit | feu
+La petite étoile / a mis son ___. | x=étoile | voile | manteau | chapeau
+Dans la cuisine / chante ma ___. | x=cuisine | cousine | sœur | tante
+Monsieur Lézard / est en ___. | x=Lézard | retard | vacances | colère
+Après la pluie, le dinosaure / se couche et il ___. | x=dinosaure | dort | rêve | ronfle
+Une coccinelle / monte sur une ___. | x=coccinelle | échelle | chaise | feuille
+Dans mon grand chapeau / habite un petit ___. | x=chapeau | oiseau | lapin | lézard
+Le pirate a perdu sa botte / au fond d’une ___. | x=botte | grotte | cabane | valise
+Une vieille sorcière / cherche sa ___. | x=sorcière | cuillère | marmite | baguette
+Un gros nuage / passe sur le ___. | x=nuage | village | jardin | pont
+-- corrige
+J’ai vu passer une girafe. | x=girafe | fill= | carafe | bouteille | tasse
+Ma sœur aime la montagne. | x=montagne | fill= | campagne | plage | forêt
+Le facteur a une moustache. | x=moustache | fill= | vache | barbe | joue
+Le hérisson a froid. | x=froid | fill= | toit | mur | porte
+Voici une grosse citrouille. | x=citrouille | fill= | ratatouille | salade | purée
+Il neige sur la ville. | x=ville | fill= | tranquille | calme | blanche
+
+== Je répète | ch | ask=Quel vers revient ? | hint=Je cherche ce qui revient. Pour continuer, je garde la même façon de commencer.
+-- aide
+Tourne, petite terre, / le soleil te regarde. / Tourne, petite terre, / la lune t’attend. | hint=Je lis le vers 1 et le vers 3. | Tourne, petite terre | le soleil te regarde | la lune t’attend
+Ho hisse, matelots, / la voile monte. / Ho hisse, matelots, / le bateau avance. | hint=Que crie-t-on deux fois ? | Ho hisse, matelots | la voile monte | le bateau avance
+Quand je serai grande, / je piloterai un avion. / Quand je serai grande, / j’habiterai sur une île. | hint=Je lis le vers 1 et le vers 3. | Quand je serai grande | je piloterai un avion | j’habiterai sur une île
+Il y a du bleu dans le ciel, / il y a du bleu dans la mer. | ask=Quel vers continue ce poème ? | hint=Je garde le début : il y a du bleu. | il y a du bleu dans tes yeux | la voiture est au garage | le jaune est une couleur
+Dans ma valise, je range une plume. / Dans ma valise, je range un secret. | ask=Quel vers continue ce poème ? | hint=Je garde le début : Dans ma valise. | Dans ma valise, je range un orage. | La valise est sous mon grand lit. | Demain, nous arriverons à la gare.
+Merci la pluie pour les flaques. / Merci le vent pour les feuilles. | ask=Quel vers continue ce poème ? | hint=Je garde le début : Merci. | Merci la neige pour les glissades. | La neige tombe depuis ce matin. | J’ai acheté des gants en laine.
+-- seul
+Frappe, frappe, la pluie, / mon parapluie est grand. / Frappe, frappe, la pluie, / je suis bien caché. | Frappe, frappe, la pluie | mon parapluie est grand | je suis bien caché
+Le lundi, je mange des mots. / Le mardi, je mange des chiffres. | ask=Quel vers continue ce poème ? | Le mercredi, je mange des couleurs. | La cantine est fermée ce matin. | Mon frère aime beaucoup les pâtes.
+C’est la nuit des lucioles, / le jardin s’allume. / C’est la nuit des lucioles, / personne ne dort. | C’est la nuit des lucioles | le jardin s’allume | personne ne dort
+J’écoute la mer dans un coquillage. / J’écoute la forêt dans une feuille. | ask=Quel vers continue ce poème ? | J’écoute le désert dans un grain de sable. | Le coquillage est posé sur l’étagère. | Ma sœur joue du piano dans le salon.
+Roule, ma bille, roule, / passe sous le banc. / Roule, ma bille, roule, / arrive au trou. | Roule, ma bille, roule | passe sous le banc | arrive au trou
+Qui a volé la lune ? / Qui a caché le soleil ? | ask=Quel vers continue ce poème ? | Qui a mangé les étoiles ? | La fusée arrivera demain. | Le ciel est gris ce matin.
+J’ai un ami secret, / il habite mon armoire. / J’ai un ami secret, / il adore les biscuits. | J’ai un ami secret | il habite mon armoire | il adore les biscuits
+Bonjour, dit la porte. / Bonjour, dit la fenêtre. | ask=Quel vers continue ce poème ? | Bonjour, dit l’escalier. | L’escalier a dix marches. | Je monte dans ma chambre.
+Clap, clap, clap, / les mains sont contentes. / Clap, clap, clap, / les pieds sont jaloux. | Clap, clap, clap | les mains sont contentes | les pieds sont jaloux
+Un bisou pour ton nez. / Un bisou pour ta joue. | ask=Quel vers continue ce poème ? | Un bisou pour ton front. | Ton bonnet est trop petit. | Tu as oublié ton écharpe.
+Encore une page, maman, / l’ogre est caché. / Encore une page, maman, / je suis bien réveillé. | Encore une page, maman | l’ogre est caché | je suis bien réveillé
+Avec un bâton, je dessine un roi. / Avec un bâton, je dessine un château. | ask=Quel vers continue ce poème ? | Avec un bâton, je dessine un cheval. | Le cheval galope dans la prairie. | J’ai ramassé un bâton dans la forêt.
+Danse, la marionnette, / tes fils sont légers. / Danse, la marionnette, / la salle te regarde. | Danse, la marionnette | tes fils sont légers | la salle te regarde
+Chez l’ours, on ronfle. / Chez le loup, on hurle. | ask=Quel vers continue ce poème ? | Chez le pinson, on siffle. | Le pinson est un oiseau. | Nous avons visité un zoo.
+Hier, j’ai trouvé un mot, / un mot tout doux. / Hier, j’ai trouvé un mot, / un mot tout fou. | Hier, j’ai trouvé un mot | un mot tout doux | un mot tout fou
+Trois petits pas pour la souris. / Trois grands pas pour le géant. | ask=Quel vers continue ce poème ? | Trois drôles de pas pour le clown. | Le clown a raté son train. | Le géant porte des bottes vertes.
+Au bout du chemin, / il y a une maison. / Au bout du chemin, / il y a mon ami. | Au bout du chemin | il y a une maison | il y a mon ami
+Je dessine une porte dans le mur. / Je dessine une clé dans ma main. | ask=Quel vers continue ce poème ? | Je dessine un jardin derrière la porte. | Le mur de la cour est en briques. | La clé est tombée sous le banc.
+Monte, monte, le gâteau, / le four est chaud. / Monte, monte, le gâteau, / on a très faim. | Monte, monte, le gâteau | le four est chaud | on a très faim
+Gris, le matin. / Blanc, le brouillard. | ask=Quel vers continue ce poème ? | Rouge, le bonnet de Lila. | Lila a oublié son bonnet. | Le brouillard arrive tôt.
+-- corrige
+Pousse, petite graine, / je t’ai arrosée. / Pousse, petite graine, / le soleil est là. | Pousse, petite graine | je t’ai arrosée | le soleil est là
+Le marchand de sable est passé, / mes yeux piquent. / Le marchand de sable est passé, / bonne nuit. | Le marchand de sable est passé | mes yeux piquent | bonne nuit
+Un tour de manège, / mes cheveux volent. / Un tour de manège, / mon rire aussi. | Un tour de manège | mes cheveux volent | mon rire aussi
+Je donne une couleur au lundi. / Je donne une chanson au mardi. | ask=Quel vers continue ce poème ? | Je donne un parfum au jeudi. | Le jeudi, nous jouons au ballon. | La chorale est à dix heures.
+Où dort la neige en été ? / Où dort le soleil la nuit ? | ask=Quel vers continue ce poème ? | Où dort le vent le matin ? | Le vent a cassé une branche. | En été, nous jouons dehors.
+Petit poisson, montre tes écailles. / Petite huître, montre ta perle. | ask=Quel vers continue ce poème ? | Petit crabe, montre tes pinces. | Le crabe habite sous un rocher. | La mer est calme ce matin.
+
+== Des images | ch | ask=Quel vers fait une image ? | hint=Je compare avec « comme », ou je fais agir une chose comme une personne.
+-- aide
+Les nuages ressemblent à ___. | ask=Quelle image va bien ? | fill=v | hint=Comment sont les nuages ? | des moutons blancs | des clous rouillés | des règles droites
+Le vieux pont grince comme ___. | ask=Quelle image va bien ? | fill=v | hint=Qu’est-ce qui grince aussi ? | une porte rouillée | une plume légère | un gâteau au miel
+Les étoiles brillent comme ___. | ask=Quelle image va bien ? | fill=v | hint=Qu’est-ce qui brille aussi ? | des perles | des cailloux | des chaussettes
+Sujet : la rivière | hint=Une rivière chante-t-elle pour de vrai ? | La rivière chante sous le pont. | La rivière passe sous le pont. | La rivière est près du pont.
+Sujet : le réveil | hint=Je cherche une comparaison avec « comme ». | Le réveil crie comme un coq. | Le réveil est sur la table. | Le réveil sonne à sept heures.
+Sujet : la neige | hint=La neige a-t-elle un vrai manteau ? | La neige pose un manteau sur le toit. | La neige tombe sur le toit. | La neige est encore sur le toit.
+-- seul
+La vague arrive comme ___. | ask=Quelle image va bien ? | fill=v | un cheval au galop | un livre fermé | une chaise vide
+Sujet : le soleil | Le soleil se cache sous son drap gris. | Le soleil est derrière un nuage. | Le soleil brille ce matin.
+Mes cheveux mouillés sont comme ___. | ask=Quelle image va bien ? | fill=v | des algues | des étincelles | des biscuits
+Sujet : la machine à laver | La machine à laver danse dans la cuisine. | La machine à laver est dans la cuisine. | La machine à laver est en panne.
+Le tonnerre roule comme ___. | ask=Quelle image va bien ? | fill=v | un gros tambour | un petit poussin | un papillon
+Sujet : l’arbre | L’arbre tend les bras aux oiseaux. | L’arbre a des branches et des nids. | L’arbre est planté dans la cour.
+Ma petite sœur bavarde comme ___. | ask=Quelle image va bien ? | fill=v | une pie | une carpe | une pierre
+Sujet : ma trousse | Ma trousse bâille au fond du cartable. | Ma trousse est au fond du cartable. | Ma trousse est pleine de crayons.
+La feuille d’automne tourne comme ___. | ask=Quelle image va bien ? | fill=v | une toupie | un rocher | une armoire
+Sujet : l’escalier | L’escalier grogne sous mes pas. | L’escalier a quinze marches. | L’escalier monte au grenier.
+Le ballon jaune monte comme ___. | ask=Quelle image va bien ? | fill=v | un petit soleil | un gros rocher | une lourde valise
+Sujet : le feu | Le feu lance des étoiles dans la nuit. | Le feu chauffe toute la maison. | Le feu est allumé depuis midi.
+Le brouillard est épais comme ___. | ask=Quelle image va bien ? | fill=v | de la purée | de l’eau claire | une vitre propre
+Sujet : la ville | La ville porte un collier de lumières. | La ville allume ses lampes le soir. | La ville est calme cette nuit.
+La luciole éclaire comme ___. | ask=Quelle image va bien ? | fill=v | une lampe de poche | un rideau noir | une cave
+Sujet : mon crayon | Mon crayon galope sur la feuille. | Mon crayon est sur la feuille. | Mon crayon est bien taillé.
+Le hérisson est piquant comme ___. | ask=Quelle image va bien ? | fill=v | un cactus | un coussin | un savon
+Sujet : la mer | La mer raconte ses secrets au sable. | La mer est loin de la maison. | La mer monte deux fois par jour.
+Les branches du saule tombent comme ___. | ask=Quelle image va bien ? | fill=v | de longs cheveux | une boîte carrée | un ballon rond
+Sujet : mon vélo | Mon vélo est un cheval de métal. | Mon vélo est dans le garage. | Mon vélo a deux roues neuves.
+-- corrige
+Sujet : la pluie | La pluie joue du piano sur les vitres. | La pluie mouille les vitres. | La pluie tombe depuis lundi.
+Sujet : le chat | Le chat est une boule de laine. | Le chat est dans son panier. | Le chat a quatre ans.
+Sujet : la fumée | La fumée dessine des serpents gris. | La fumée monte vers le ciel. | La fumée arrive du toit voisin.
+Sujet : la lune | La lune est une lampe dans le ciel. | La lune est ronde ce soir. | La lune est cachée ce soir.
+Sujet : le printemps | Le printemps colorie les arbres en vert. | Le printemps commence en mars. | Le printemps arrive après l’hiver.
+Sujet : le train | Le train est une longue chenille. | Le train est à l’heure. | Le train a douze voitures.
+
+== Je relis mon poème | ch | ask=Quel titre convient ? | hint=Mon titre va bien, mes mots font voir, et je lis avec la bonne voix.
+-- aide
+Il grimpe sur les toits, / il marche sur les gouttières, / il miaule à minuit. | hint=Quel animal miaule ? | Le chat des toits | Le train de midi | La soupe du soir
+Un gant perdu, / un bonnet trop grand, / de la buée sur la vitre. | hint=En quelle saison porte-t-on un bonnet ? | Jour d’hiver | Jour de plage | Fête d’été
+Doucement, doucement, / la neige se pose. | ask=Comment lire ces vers ? | hint=La neige tombe sans bruit. | d’une voix douce | en criant | très vite
+Attention ! / Le géant éternue ! | ask=Comment lire ces vers ? | hint=On veut avertir tout le monde. | d’une voix forte | en chuchotant | en bâillant
+Il y a un oiseau. | ask=Quel vers fait mieux voir ? | hint=Quel oiseau ? Que fait-il ? Où est-il ? | Un moineau picore sur le balcon. | Il y a un oiseau quelque part. | Il y a encore un oiseau.
+Il y a des fleurs. | ask=Quel vers fait mieux voir ? | hint=Quelles fleurs ? Que font-elles ? | Des tulipes rouges penchent la tête. | Il y a aussi des fleurs ici. | Il y a de très belles fleurs.
+-- seul
+Une miette, deux miettes, / toute une armée noire / traverse la nappe. | Les fourmis | Les éléphants | Les nuages
+Chut… / le bébé renard dort. | ask=Comment lire ces vers ? | en chuchotant | en criant | en riant
+Le chien est là. | ask=Quel vers fait mieux voir ? | Le chien gratte à la porte en aboyant. | Le chien est vraiment là. | Le chien est encore là.
+Sept couleurs dans le ciel, / un pont sans voiture. | L’arc-en-ciel | L’autoroute | La boîte de peinture
+Youpi ! / C’est mon anniversaire ! | ask=Comment lire ces vers ? | avec joie | avec colère | en chuchotant
+La rue est bien. | ask=Quel vers fait mieux voir ? | Dans la rue, un accordéon joue. | La rue est vraiment bien. | J’aime bien cette rue.
+Tic, tac, / il compte les heures / et ne dort jamais. | Le réveil | L’oreiller | Le parapluie
+Le géant demande : / « Qui a marché sur mon pied ? » | ask=Comment lire ces vers ? | d’une grosse voix | d’une voix fine | en chuchotant
+J’entends du bruit. | ask=Quel vers fait mieux voir ? | Les volets claquent dans la nuit. | J’entends un peu de bruit. | J’entends encore du bruit.
+Au soleil, il a perdu / son chapeau et sa carotte. | Le bonhomme de neige | Le lapin du voisin | Le magicien du cirque
+La petite souris demande : / « Il reste du fromage ? » | ask=Comment lire ces vers ? | d’une petite voix | d’une grosse voix | en hurlant
+Le gâteau est bon. | ask=Quel vers fait mieux voir ? | Le miel coule sur le gâteau doré. | Le gâteau est très, très bon. | J’aime bien ce bon gâteau.
+Vanille, fraise, citron, / elle coule sur mes doigts. | La glace de l’été | La pluie d’automne | Le thé de mamie
+Le cheval galope, galope, galope ! | ask=Comment lire ce vers ? | de plus en plus vite | de plus en plus lentement | en bâillant
+Le jardin est joli. | ask=Quel vers fait mieux voir ? | Dans le jardin, les abeilles bourdonnent. | Le jardin est vraiment très joli. | Je trouve que le jardin est joli.
+Des cris, des ballons, / des cordes à sauter, / puis la cloche sonne. | La récréation | La bibliothèque | La sieste
+La tortue avance… / un pas… / un autre pas… | ask=Comment lire ces vers ? | lentement | très vite | en criant
+Ma grand-mère est gentille. | ask=Quel vers fait mieux voir ? | Ma grand-mère souffle sur mon genou. | Ma grand-mère est très gentille. | J’aime beaucoup ma grand-mère.
+Une trompe, deux grandes oreilles, / il arrose ses amis. | L’éléphant qui joue | Le lion qui rêve | Le petit escargot
+La mer est belle. | ask=Quel vers fait mieux voir ? | La mer pose son écume sur le sable. | La mer est vraiment très belle. | Je trouve que la mer est belle.
+-- corrige
+Je ferme les yeux, / je vole au-dessus des toits, / puis papa me réveille. | Mon rêve | Mon goûter | Mon vélo
+Bonne nuit, petite étoile, / bonne nuit, petit nuage. | ask=Comment lire ces vers ? | d’une voix calme | d’une voix fâchée | en criant
+Mon sac est lourd. | ask=Quel vers fait mieux voir ? | Mon sac me tire vers le sol. | Mon sac est vraiment très lourd. | J’ai encore un sac lourd.
+Un seau, une pelle, / quatre tours et un drapeau, / la vague arrive. | Le château de sable | Le gâteau de mariage | Le bateau de pêche
+Arrête de prendre ma trottinette ! / Arrête tout de suite ! | ask=Comment lire ces vers ? | avec colère | en chuchotant | en bâillant
+Il fait froid. | ask=Quel vers fait mieux voir ? | Le givre dessine sur les vitres. | Il fait vraiment très froid. | Il fait encore froid ce matin.

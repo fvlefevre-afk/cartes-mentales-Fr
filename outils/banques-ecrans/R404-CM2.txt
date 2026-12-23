@@ -1,0 +1,180 @@
+== L’organisation du portrait | ch | ask=Quel est le rôle de cette phrase dans le portrait ? | hint=Présenter, décrire l’apparence, révéler le caractère, donner un détail unique.
+-- aide
+Personne ne savait d’où venait Séraphin quand il ouvrit sa boutique de cartes marines. | hint=On découvre qui il est et où il se trouve. | présenter le personnage | décrire son apparence | révéler son caractère
+Sous un front dégarni luisaient deux yeux couleur d’ardoise. | hint=On peut le dessiner. | décrire son apparence | présenter le personnage | révéler son caractère
+Il préférait perdre un client plutôt que de lui vendre une carte fausse. | hint=On apprend comment il se conduit. | révéler son caractère | décrire son apparence | présenter le personnage
+De toutes ses manies, la plus étrange était de tutoyer les horloges. | hint=On ne le confondra avec personne. | donner un détail unique | présenter le personnage | décrire son apparence
+On a décrit une silhouette au loin, puis des vêtements. | ask=Que décrit-on ensuite, en s’approchant ? | hint=Qu’est-ce qu’on ne voit que de près ? | les traits et le regard | la colline derrière elle | la couleur du ciel
+— | ask=Quelle phrase fait deviner le personnage sans le nommer ? | hint=Le lecteur doit chercher. | Il pèse deux tonnes et craint les souris. | Voici Jumbo, l’éléphant du cirque. | Cet éléphant s’appelle Jumbo.
+-- seul
+Dans tout le port, on ne parlait que d’Apolline, la première femme grutière. | présenter le personnage | décrire son apparence | donner un détail unique
+Ses avant-bras, tannés par le sel, étaient couverts de taches brunes. | décrire son apparence | révéler son caractère | présenter le personnage
+Elle ne quittait jamais son poste avant le dernier camarade. | révéler son caractère | décrire son apparence | présenter le personnage
+Elle était la seule à siffler l’heure plus juste que le clocher. | donner un détail unique | décrire son apparence | présenter le personnage
+Connaissez-vous Balthus, le souffleur du théâtre municipal ? | présenter le personnage | décrire son apparence | révéler son caractère
+Une fine moustache soulignait sa lèvre comme un trait de crayon. | décrire son apparence | présenter le personnage | révéler son caractère
+Quand un comédien se trompait, il s’accusait à sa place. | révéler son caractère | décrire son apparence | présenter le personnage
+Il ne parlait qu’en chuchotant, même au marché, même au téléphone. | donner un détail unique | décrire son apparence | présenter le personnage
+Au troisième banc du square s’installe chaque jour Monsieur Quentin. | présenter le personnage | décrire son apparence | révéler son caractère
+Son pardessus élimé descend jusqu’à des souliers impeccables. | décrire son apparence | révéler son caractère | présenter le personnage
+Il fait semblant de perdre aux dames contre les enfants. | révéler son caractère | décrire son apparence | présenter le personnage
+— | ask=Quelle phrase fait deviner le personnage sans le nommer ? | Elle porte sa maison et n’est jamais pressée. | Voici une tortue qui n’est jamais pressée. | La tortue avance lentement dans l’herbe.
+— | ask=Quelle phrase fait deviner le métier du personnage ? | La farine blanchit ses sourcils dès quatre heures du matin. | Il se lève chaque jour avant tout le monde. | Ses sourcils épais lui donnent un air sévère.
+— | ask=Quelle phrase fait deviner l’âge du personnage ? | Ses jambes se balancent, trop courtes pour toucher le sol. | Il est assis sur une chaise en paille. | Son pull est de la même couleur que la chaise.
+On a révélé son caractère par une scène. | ask=Que peut-on écrire pour finir ? | un détail qu’on n’oubliera pas | son nom et son métier | la couleur du premier bouton
+Des bottes crottées, un long imperméable, une capuche d’où dépasse un nez rouge. | ask=Quel ordre suit cette description ? | de bas en haut | de haut en bas | de loin puis de près
+D’abord une odeur de cuir mouillé, puis une toux, enfin une ombre à la porte. | ask=Comment le personnage est-il annoncé ? | par les sens, avant qu’on le voie | par son nom et son âge | par le récit de sa vie
+— | ask=Quelle phrase peut conclure un portrait ? | Depuis son départ, la rue semble trop calme. | Il s’appelle Anatole et vit rue des Orfèvres. | Je vais vous parler d’Anatole.
+— | ask=Quelle première phrase intrigue le plus ? | On racontait qu’elle n’avait jamais ri. | C’est une dame qui habite ici. | Je vais décrire une dame.
+On a décrit le chapeau, la barbe et la cravate. | ask=Que décrit-on ensuite, de haut en bas ? | le gilet et les mains | les sourcils et le front | le ruban du chapeau
+-- corrige
+On découvre son nom seulement à la dernière ligne. | ask=Pourquoi l’auteur a-t-il attendu ? | Pour que le lecteur cherche qui c’est. | Pour que le portrait soit plus court. | Parce que le nom n’est pas important.
+Ses chaussures étaient trouées, mais cirées avec soin. | ask=Que révèle ce détail ? | Il est pauvre et garde sa dignité. | Il est riche et négligent. | Il vend des chaussures.
+L’auteur décrit d’abord la main posée sur la rampe, puis le reste. | ask=Quel effet cela produit-il ? | On attend de voir le personnage. | On connaît tout de suite son visage. | On sait qu’il va tomber.
+Il décrit les dix doigts, les deux coudes et les deux genoux. | ask=Quel est le défaut de ce portrait ? | Il énumère ce que tout le monde possède. | Il oublie de décrire le corps. | Il montre trop le caractère.
+— | ask=Pourquoi mêler l’apparence et le caractère ? | Le personnage semble vivant. | Le personnage reste mystérieux. | Le lecteur saute des lignes.
+Vu par son chien, le facteur est un géant à roulettes. | ask=Qu’est-ce qui change dans ce portrait ? | celui qui regarde | le métier du facteur | la taille du facteur
+== Je précise un nom | ch | ask=Quel groupe nominal est le plus précis ? | hint=Un adjectif, un complément du nom (à la…, aux…, de…, en…) : le portrait devient unique.
+-- aide
+— | hint=Lequel donne le plus de détails ? | un vieux luthier aux doigts tachés de vernis | un vieux luthier qui répare des violons | un luthier comme il y en a beaucoup
+— | hint=Lequel aide le mieux à dessiner ? | une robe de velours à col de dentelle | une robe vraiment magnifique | une robe de femme très élégante
+une fillette ___ | fill=v | ask=Quel complément du nom fait voir ses cheveux ? | hint=Je cherche une coiffure. | aux nattes blondes | en pyjama rayé | du quatrième étage
+un regard ___ | fill=v | ask=Quel complément du nom montre un regard joyeux ? | hint=Lequel fait penser au rire ? | plein de malice | plein de larmes | de glace
+un musicien aux longues mains blanches | ask=Combien d’adjectifs y a-t-il ? | hint=Je cherche les mots qui décrivent « mains ». | deux | un | trois
+la moustache du brigadier | ask=À quoi sert « du brigadier » ? | hint=À qui est la moustache ? | à préciser à qui est la moustache | à dire la couleur de la moustache | à remplacer un verbe
+-- seul
+— | une barbe poivre et sel taillée en pointe | une barbe comme on en voit | une barbe assez remarquable
+— | un gilet de laine à boutons de nacre | un gilet qui lui va bien | un gilet de tous les jours
+— | des bottes d’égoutier trop grandes | de grandes et belles bottes | des bottes très étonnantes
+— | un sourire en coin, un peu moqueur | un sourire agréable à voir | un sourire comme il faut
+— | le visage anguleux d’un coureur de fond | le visage d’une personne âgée | un visage vraiment intéressant
+une voyageuse ___ | fill=v | ask=Quel complément du nom fait voir son bagage ? | à la valise cabossée | aux yeux cernés | de vingt ans
+un pêcheur ___ | fill=v | ask=Quel complément du nom fait entendre sa voix ? | à la voix rocailleuse | au grand ciré jaune | de la côte bretonne
+un cavalier ___ | fill=v | ask=Quel complément du nom fait voir ses vêtements ? | en cape écarlate | au galop | de la garde royale
+des mains ___ | fill=v | ask=Quel complément du nom montre un travail minutieux ? | de brodeuse | de boxeur | de géant
+une démarche ___ | fill=v | ask=Quel complément du nom montre une marche silencieuse ? | de chat | de rhinocéros | de fanfare
+un chapeau ___ | fill=v | ask=Quel adjectif montre que le chapeau a beaucoup servi ? | défraîchi | flambant neuf | étincelant
+un visage ___ | fill=v | ask=Quel adjectif montre un visage maigre ? | émacié | joufflu | rebondi
+des cheveux ___ | fill=v | ask=Quel adjectif montre des cheveux en désordre ? | hirsutes | gominés | tressés
+un teint ___ | fill=v | ask=Quel adjectif montre une peau rougie par le grand air ? | rubicond | blafard | livide
+x: Un <étrange> collectionneur de boutons frappa à la porte. | ask=Clique sur l’adjectif qui précise « collectionneur ». | hint=Il est placé avant le nom. | n=1
+x: La cuisinière au tablier <amidonné> goûta la sauce. | ask=Clique sur l’adjectif qui précise « tablier ». | hint=Il est placé après le nom. | n=1
+x: Un garçon au regard <fuyant> tenait la porte. | ask=Clique sur l’adjectif qui précise « regard ». | hint=Que fait ce regard ? | n=1
+son nez d’aigle | ask=Que comprend-on ? | Son nez est courbé comme un bec. | Son nez est couvert de plumes. | Son nez sent très bien les odeurs.
+un homme au cœur d’or | ask=Que comprend-on ? | Il est très bon. | Il est très riche. | Il est bijoutier.
+une femme à la main verte | ask=Que comprend-on ? | Les plantes poussent bien avec elle. | Elle a peint sa main en vert. | Elle porte des gants de laine.
+-- corrige
+le vieux capitaine au long cours | ask=Que précise « au long cours » ? | ses voyages très lointains | la longueur de ses cheveux | ses leçons interminables
+ses yeux gris, ses yeux d’orage | ask=Qu’ajoute « d’orage » à « gris » ? | une impression de colère | une autre couleur précise | l’heure de la journée
+une grande belle jolie dame gentille | ask=Quel est le défaut de ce groupe ? | Il empile des adjectifs vagues. | Il ne contient aucun adjectif. | Il est trop précis.
+un enfant aux poches pleines de cailloux | ask=Que devine-t-on de cet enfant ? | Il ramasse des trésors en chemin. | Il porte des habits de fête. | Il n’a aucune poche.
+la directrice au chignon sévère | ask=À quoi s’applique vraiment « sévère » ? | à la directrice tout entière | à une épingle à cheveux | à la porte de l’école
+un sourire d’enfant sur un visage de vieillard | ask=Pourquoi ce groupe est-il frappant ? | Il rapproche deux âges opposés. | Il répète deux fois la même idée. | Il décrit deux personnes.
+== Des verbes et des images | ch | ask=Quelle phrase fait le mieux voir le personnage ? | hint=Un verbe précis, une image : je n’ai plus besoin de « il a » ni de « il est ».
+-- aide
+Il a une cape. | hint=Que fait la cape ? | Sa cape claque dans le vent. | Il a une cape assez belle. | Il est vêtu avec une cape.
+Elle est énervée. | hint=Que font ses doigts ? | Ses doigts pianotent sur la table. | Elle est vraiment très énervée. | Elle a l’air d’être énervée.
+Un lorgnon ___ sur son nez. | fill=v | ask=Quel verbe convient ? | hint=Il tient à peine en place. | vacille | rampe | bout
+Son rire ___ dans l’escalier. | fill=v | ask=Quel verbe convient ? | hint=Le rire descend de marche en marche. | cascade | se tait | mijote
+Ses bras sont deux branches noueuses. | ask=À quoi compare-t-on ses bras, sans « comme » ? | hint=Je cherche le nom après « deux ». | à des branches | à des nœuds de corde | à des racines
+Elle bondissait telle une gazelle. | ask=Quel mot remplace « comme » ? | hint=Il est juste avant « une gazelle ». | telle | elle | une
+-- seul
+Il est très mince. | Son ombre semble plus épaisse que lui. | Il est mince, vraiment très mince. | Il a une minceur importante.
+Elle a une coiffure haute. | Son chignon défie les plafonds. | Elle a une coiffure en hauteur. | Elle est coiffée assez haut.
+Il est bavard. | Les mots se bousculent sur ses lèvres. | Il est bavard à toute heure. | Il a beaucoup de choses à dire.
+Elle a des bijoux. | Ses bracelets tintent à chaque geste. | Elle a de nombreux bijoux. | Il y a des bijoux sur elle.
+Il est enrhumé. | Son nez goutte dans sa tasse. | Il est bien enrhumé. | Il a un rhume, le pauvre.
+Des lunettes d’écaille ___ son regard. | fill=v | ask=Quel verbe convient ? | agrandissent | engloutissent | réveillent
+Une balafre ___ sa joue. | fill=v | ask=Quel verbe convient ? | traverse | allume | berce
+Son manteau ___ sur le parquet ciré. | fill=v | ask=Quel verbe convient ? | balaie la poussière | ronge un os | hoche la tête
+Une écharpe interminable ___ autour de son cou. | fill=v | ask=Quel verbe convient ? | s’enroule | s’évapore | s’agenouille
+Ses paupières ___ : il n’a pas dormi. | fill=v | ask=Quel verbe convient ? | s’alourdissent | s’envolent | étincellent
+Ses joues sont deux pommes bien mûres. | ask=À quoi compare-t-on ses joues ? | à des pommes | à un pommier | à une compote
+Sa voix, un torrent, emporte les objections. | ask=Que comprend-on de sa voix ? | Elle est puissante et rapide. | Elle est froide et humide. | Elle est faible et hésitante.
+Le concierge est un vrai cerbère. | ask=Que comprend-on ? | Il surveille l’entrée sévèrement. | Il possède trois chiens. | Il laisse entrer tout le monde.
+Elle papillonne d’un invité à l’autre. | ask=Quelle image le verbe cache-t-il ? | celle d’un papillon | celle d’un pavillon | celle d’un paon
+Il serpente entre les tables. | ask=Quelle image le verbe cache-t-il ? | celle d’un serpent | celle d’un serveur | celle d’une serpillière
+x: Tel un héron, il guettait, <immobile>. | ask=Clique sur l’adjectif qui explique l’image du héron. | hint=Comment se tient un héron qui guette ? | n=1
+x: Sa chevelure <flamboie> dans la foule grise. | ask=Clique sur le verbe qui cache une image du feu. | hint=On y entend « flamme ». | n=1
+x: La vieille dame <trottine> vers la fontaine. | ask=Clique sur le verbe qui dit comment elle avance. | hint=De petits pas rapides. | n=1
+— | ask=Quelle phrase contient une image sans « comme » ? | Son bureau est une île de papiers. | Son bureau est couvert de papiers. | Son bureau est net comme un miroir.
+— | ask=Quelle phrase contient une image sans « comme » ? | Ses yeux sont deux braises. | Ses yeux sont noirs et brillants. | Ses yeux brillent comme des braises.
+-- corrige
+La grand-mère picorait son repas. | ask=Que comprend-on grâce à « picorait » ? | Elle mangeait très peu à la fois. | Elle mangeait des graines. | Elle mangeait dehors.
+Il fend la foule. | ask=Pourquoi ce verbe convient-il à un homme pressé ? | On le voit avancer tout droit. | On le voit couper du bois. | On le voit attendre son tour.
+Ses mots sont des caresses. | ask=Que veut dire l’auteur ? | Elle parle avec tendresse. | Elle parle sans arrêt. | Elle parle avec les mains.
+Le notaire a un sourire de crocodile. | ask=Pourquoi faut-il se méfier de lui ? | Son sourire cache une menace. | Il vit au bord d’un fleuve. | Il a perdu ses dents.
+Ce matin, le lion de la classe a oublié de rugir. | ask=Que comprend-on ? | Un élève bruyant est resté calme. | Un vrai lion est venu à l’école. | La classe est partie au zoo.
+Ses doigts volent sur le clavier. | ask=Que fait voir l’image ? | la rapidité et la légèreté | la peur de tomber | la saleté du clavier
+== Une petite scène | ch | ask=Que révèle cette petite scène ? | hint=Un moment précis, un acte, une parole : le lecteur devine le caractère.
+-- aide
+Le bus partait. Au lieu de monter, Célestin aida la vieille dame à ramasser ses oranges. | hint=Il pense à quelqu’un avant lui. | sa bonté | son retard | son avarice
+« C’est moi qui ai laissé la cage ouverte », dit Maud en levant la main. | hint=Personne ne l’accusait. | sa franchise | sa ruse | sa paresse
+On lui tendit la coupe. Il la passa aussitôt à ses équipiers. | hint=Il ne garde pas la gloire pour lui. | sa modestie | son orgueil | sa colère
+Un matin, il mit une cravate à son épouvantail, « pour qu’il se sente respecté ». | hint=C’est drôle et tendre. | sa fantaisie | sa sévérité | son avarice
+Grégoire est orgueilleux. | ask=Quelle scène le montre ? | hint=Que fait-il pour qu’on l’admire ? | Au défilé, il s’arrêta devant chaque vitrine pour se saluer. | Au défilé, il était le plus orgueilleux de tous. | Au défilé, il marchait derrière la fanfare.
+Le général est poltron. | ask=Quelle scène le montre ? | hint=Que fait-il devant un petit danger ? | Au premier coup de tonnerre, il plongea sous son bureau. | Au premier coup de tonnerre, il ferma la fenêtre. | On disait partout que le général était poltron.
+-- seul
+Le chien avait mangé le rôti. Papi haussa les épaules et sortit les œufs. | sa bonne humeur | sa rancune | sa gourmandise
+Elle cocha la liste, relut la liste, puis fit une liste des listes. | son sens de l’organisation | son étourderie habituelle | sa grande générosité
+Il tendit la moitié du pain à l’inconnu, puis, après réflexion, le reste. | sa générosité | sa faim | son avarice
+Elle jura qu’elle n’avait pas touché à la tarte ; du sucre brillait sur son menton. | sa malhonnêteté | sa franchise | sa prudence
+On cherchait un volontaire pour la grotte. Elle avait déjà allumé sa lampe. | son audace | sa timidité | sa paresse
+Il attendit que tous soient sortis pour poser sa question. | sa timidité | son audace | sa vanité
+Il compta les bougies du gâteau et en retira deux « pour l’an prochain ». | son avarice | son courage | sa distraction
+« Encore raté ! » dit-elle en riant, et elle reprit le ballon. | sa ténacité | sa rancune | sa jalousie
+Il refit le lacet du petit, sans un mot, puis s’éloigna. | sa gentillesse discrète | son besoin d’être admiré | son impatience
+Elle écouta les deux plaignants, réfléchit longtemps, puis partagea la somme en deux. | son sens de la justice | sa méchanceté | sa distraction
+Hortense est distraite. | ask=Quelle scène le montre ? | Elle posa le chat sur l’étagère et le livre dans le panier. | Elle caressa le chat, puis ouvrit un livre. | Elle était si distraite que tout le monde le savait.
+Le professeur est passionné. | ask=Quelle scène le montre ? | La cloche avait sonné ; il parlait encore des volcans. | Il rangea ses craies et quitta la salle à l’heure. | Il était passionné par beaucoup de sujets.
+Lazare est méfiant. | ask=Quelle scène le montre ? | Il renifla le chocolat offert, puis le glissa dans sa poche. | Il accepta le chocolat et le croqua aussitôt. | Il était méfiant depuis son enfance.
+La comtesse est généreuse. | ask=Quelle scène le montre ? | Le soir même, son collier paya le toit de l’école. | Son collier comptait cent trois perles. | Son collier dormait dans un coffre fermé.
+Ce gamin est astucieux. | ask=Quelle scène le montre ? | Il fit rouler l’armoire sur des crayons ronds. | Il demanda qui avait acheté l’armoire. | Il poussa l’armoire en vain toute la matinée.
+Ma marraine est impulsive. | ask=Quelle scène le montre ? | Elle acheta un âne avant d’avoir trouvé un pré. | Elle réfléchit un an avant d’acheter un âne. | Elle a un âne gris nommé Papyrus.
+— | ask=Quelle parole montre un personnage autoritaire ? | « Assis. Personne ne bouge avant mon signal. » | « Et vous, qu’en pensez-vous ? » | « Je peux m’asseoir ici ? »
+— | ask=Quelle parole montre un personnage rêveur ? | « Et si les réverbères étaient des girafes endormies ? » | « Le bus de huit heures douze est en retard. » | « Il manque trois euros dans la caisse. »
+— | ask=Par quels mots peut commencer une petite scène ? | Un soir de décembre, | La plupart du temps, | Comme d’habitude,
+— | ask=Quelle phrase raconte une scène précise ? | Hier, elle a rapporté un nid tombé dans son chapeau. | Elle aime tous les oiseaux, même les corbeaux. | Elle a toujours aimé la nature et les bois.
+-- corrige
+Tout le monde fuyait la guêpe ; lui, il ouvrit la fenêtre. | ask=Pourquoi « lui » est-il répété ? | Pour l’opposer à tous les autres. | Pour nommer la guêpe. | Pour poser une question.
+Il souffla sur la soupe de sa sœur avant de goûter la sienne. | ask=Pourquoi cette scène suffit-elle ? | Un petit geste dit toute sa tendresse. | On connaît la recette de la soupe. | On apprend l’âge de sa sœur.
+Elle est radine. Elle recoud des boutons sur des boutons. | ask=Quelle phrase faut-il garder ? | la deuxième, qui montre | la première, qui explique | aucune des deux
+« Je n’ai pas peur », dit-il d’une voix étranglée. | ask=Que comprend le lecteur ? | Il a peur et veut le cacher. | Il est parfaitement calme. | Il s’est étranglé en mangeant.
+Il courait partout. Ce jour-là, il s’assit près du malade et ne bougea plus. | ask=Que nous apprend « Ce jour-là » ? | Il a su changer pour quelqu’un. | Il reste assis tous les jours. | Il était lui-même malade.
+Elle gagna la course, puis fit demi-tour pour encourager la dernière. | ask=Combien de qualités cette scène montre-t-elle ? | au moins deux | aucune | une seule, la vitesse
+== J’améliore mon portrait | ch | ask=Quel conseil faut-il donner à l’auteur ? | hint=L’ordre, les noms précisés, les verbes, une image, une scène, un regard bienveillant.
+-- aide
+Il a un manteau. Il a une canne. Il est voûté. Il est lent. | hint=Quels verbes reviennent ? | remplacer « il a » et « il est » | dire s’il a une canne | ajouter « il a » une fois encore
+Voici un homme avec un chapeau et une femme avec un sac. | hint=Les noms sont tout nus. | préciser les noms | supprimer le chapeau | remplacer « avec » par « et »
+Ses souliers brillent. Ses tempes sont grises. Son gilet est ouvert. Son front est lisse. | hint=Où regarde-t-on ? Et ensuite ? | suivre un ordre clair | ajouter une couleur | décrire encore les souliers
+Voici Prosper. C’est quelqu’un de courageux et de loyal. | hint=Deux qualités sont nommées, mais on ne voit rien. | raconter une scène qui le prouve | ajouter une troisième qualité | dire comment il s’appelle
+Son chapeau ridicule nous fait bien rire. | hint=Que ressentirait cette personne en te lisant ? | décrire sans se moquer | ajouter un autre défaut | dire que tout le monde rit
+Il est fort comme un lion, rusé comme un lion, beau comme un lion. | hint=Quelle image revient ? | varier les comparaisons | ajouter un quatrième lion | supprimer le mot « fort »
+-- seul
+Elle est assise. Elle est vêtue de noir. Elle est pensive. | remplacer « elle est » par des verbes précis | dire comment elle est habillée | mettre toutes les phrases au futur
+Il a une maison avec un jardin avec un arbre avec un nid. | décrire l’homme plutôt que sa maison | ajouter « avec un oiseau » | dire où est le nid
+Voici Astrid. Son visage est normal. Ses habits sont normaux. | trouver ce qui la rend unique | dire que son nom est normal | décrire ses habits deux fois
+Un vieil homme marche dans la rue. | préciser : quel homme ? quelle démarche ? | dire où il marche | remplacer « homme » par « monsieur »
+Elle parle fort. Ses bottines sont rouges. Elle rit souvent. Son chapeau est vert. | regrouper l’apparence, puis le caractère | dire de quelle couleur est le chapeau | supprimer toutes les couleurs
+Voici Ysée, une fille formidable, extraordinaire, incroyable. | donner un exemple de ce qu’elle fait | ajouter « fantastique » | dire si c’est une fille
+Mon personnage a sept ans. À la fin, il a de longs cheveux blancs. | vérifier que les détails vont ensemble | ajouter la couleur de ses yeux | dire son âge deux fois
+Il portait un béret. Il porte des sabots. | garder le même temps dans tout le portrait | dire ce qu’il a sur la tête | remplacer les sabots par des bottes
+Voici Odilon. Odilon rit. Odilon danse. Odilon jongle. | varier : il, le saltimbanque… | dire qui jongle | ajouter le mot « Odilon »
+Elle s’habille n’importe comment, la pauvre. | choisir des mots respectueux | remplacer « et » par « mais » | ajouter « vraiment »
+Il a une cicatrice. | ask=Quelle phrase est la mieux améliorée ? | Une cicatrice pâle fend son sourcil gauche. | Il a une cicatrice quelque part. | Il a une très grande cicatrice.
+Elle aime les animaux. | ask=Quelle phrase est la mieux améliorée ? | Trois chats boiteux partagent son fauteuil. | Elle aime énormément les animaux. | Elle aime les animaux et les bêtes.
+C’est un vieux musicien. | ask=Quelle phrase est la mieux améliorée ? | C’est un violoniste aux doigts usés par les cordes. | C’est un musicien très vieux. | C’est un vieux musicien, je crois.
+Il marche bizarrement. | ask=Quelle phrase est la mieux améliorée ? | Il avance par petits bonds, tel un moineau. | Il a une marche plutôt bizarre. | Il marche d’une façon spéciale.
+Il est radin. | ask=Quelle phrase est la mieux améliorée ? | Il sèche ses sachets de thé pour les réutiliser. | Il est radin et n’aime pas dépenser. | Il est le plus radin que je connaisse.
+Elle a une belle voix. | ask=Quelle phrase est la mieux améliorée ? | Quand elle chante, même les moteurs se taisent. | Elle a une voix qui est très belle. | Elle a une belle voix, je trouve.
+— | ask=Quel détail faut-il garder ? | Il écrit à l’encre violette. | Il a un nez au milieu du visage. | Il respire jour et nuit.
+— | ask=Quel détail faut-il garder ? | Elle offre toujours deux fleurs, jamais trois. | Elle a une tête et deux jambes. | Elle marche quand elle se déplace.
+— | ask=Quel titre donne le plus envie de lire ce portrait ? | La dame aux cent clés | Une dame | Description d’une dame
+Son ventre est rond, son rire aussi. | ask=Pourquoi cette phrase est-elle réussie ? | Elle relie le corps et la gaieté. | Elle se moque du personnage. | Elle répète deux fois la même chose.
+-- corrige
+Le peintre avait du bleu sur les mains, sur le front, et sûrement dans ses rêves. | ask=Quel est l’effet de la fin de la phrase ? | On passe du corps à l’imagination. | On apprend qu’il dort mal. | On comprend qu’il est sale.
+Voici l’ébéniste. Le vieil artisan caresse le bois. | ask=Pourquoi écrire « Le vieil artisan » ? | Pour ne pas répéter « l’ébéniste ». | Pour présenter une autre personne. | Pour remplacer « le bois ».
+Rien ne lui échappe : ni un soupir, ni un sourire. | ask=Quel trait de caractère est montré ? | Elle est attentive aux autres. | Elle est jalouse des autres. | Elle est indifférente aux autres.
+Mon voisin fait peur aux enfants. Pourtant, il répare leurs vélos la nuit. | ask=À quoi sert « Pourtant » ? | À montrer que l’apparence trompe. | À ajouter une raison d’avoir peur. | À dire quand il travaille.
+Ses rides racontent les étés passés au soleil. | ask=Pourquoi cette description est-elle respectueuse ? | Elle donne de la valeur à son âge. | Elle conseille de rester à l’ombre. | Elle cache son âge au lecteur.
+On n’apprend jamais la couleur de ses yeux. | ask=Est-ce forcément un défaut ? | Non, un portrait choisit ses détails. | Oui, il faut toujours tout décrire. | Oui, sans les yeux on ne comprend rien.

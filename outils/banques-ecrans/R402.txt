@@ -1,0 +1,180 @@
+== Les étapes du conte | ch | ask=De quelle étape du conte s’agit-il ? | hint=1. Il était une fois : le héros. 2. Le malheur ou le souhait. 3. Les épreuves. 4. La fin : ce qui a changé.
+-- aide
+Il était une fois, dans une ville aux toits de cuivre, une horlogère nommée Aliénor. | hint=On présente l’héroïne et le lieu. | la présentation du héros | le malheur | la fin
+Mais un jour, le temps s’est arrêté : plus personne ne vieillissait, plus rien ne poussait. | hint=La vie normale est bouleversée. | le malheur | la présentation du héros | la fin
+Pour atteindre l’horloge du monde, Aliénor a dû marcher sur un fil au-dessus du vide. | hint=L’héroïne affronte une difficulté. | une épreuve | le malheur | la fin
+Depuis ce jour, on entend un tic-tac dans le cœur de chacun. | hint=« Depuis ce jour » montre ce qui a changé. | la fin | une épreuve | le malheur
+___, un marchand si avare qu’il comptait les miettes de son pain. | fill=v | ask=Quels mots conviennent ? | hint=On ouvre le conte. | Il était une fois | Mais un jour | Depuis ce jour
+La récolte était perdue. ___, le fils cadet a rencontré un épouvantail qui parlait. | fill=v | ask=Quels mots conviennent ? | hint=Le héros est déjà parti ; il rencontre quelqu’un. | En chemin | Il était une fois | Depuis ce jour
+-- seul
+Au temps où les montagnes marchaient encore vivait un berger qui savait leur parler. | la présentation du héros | une épreuve | la fin
+Mais un matin, la plus haute des montagnes est tombée malade. | le malheur | la présentation du héros | la fin
+Le berger devait rapporter de la neige d’été : il a grimpé pendant neuf jours sans dormir. | une épreuve | la présentation du héros | la fin
+Et c’est depuis ce temps que les montagnes restent tranquilles sous leur neige. | la fin | une épreuve | le malheur
+Il y avait une fois trois sœurs qui partageaient une seule paire de chaussures. | la présentation du héros | le malheur | une épreuve
+La benjamine désirait voir ce qu’il y avait derrière l’arc-en-ciel. | le souhait | une épreuve | la fin
+Pour passer, elle a dû dire à la gardienne une chose qu’elle n’avait jamais dite à personne. | une épreuve | le souhait | la présentation du héros
+Les trois sœurs ont maintenant chacune leurs chaussures, et elles dansent encore. | la fin | le souhait | une épreuve
+Un voleur d’ombres a emporté l’ombre du prince pendant sa sieste. | le malheur | la présentation du héros | la fin
+Le prince a combattu l’ogre des marais avec un simple bâton. | une épreuve | la présentation du héros | le malheur
+Le prince a recousu son ombre, et plus jamais il ne s’est endormi au soleil. | la fin | la présentation du héros | le malheur
+— | ask=Quelle étape vient juste après la présentation du héros ? | le malheur ou le souhait | la formule de fin | la dernière épreuve
+___, la rivière s’est mise à couler vers la montagne. | fill=v | ask=Ce conte a déjà présenté le village. Quels mots conviennent ? | Mais un jour | Il était une fois | Depuis ce jour
+___, personne n’ose plus se moquer du petit tailleur. | fill=v | ask=Quels mots conviennent ? | Depuis ce jour | Il était une fois | En chemin
+La nuit était tombée. ___, la jeune fille a aperçu une cabane posée sur des pattes de poule. | fill=v | ask=Elle est partie depuis trois jours. Quels mots conviennent ? | En chemin | Il était une fois | Pour toujours
+— | ask=Quelle phrase peut ouvrir un conte ? | Dans un pays où l’on vendait le vent en bouteille vivait un souffleur de verre. | Le souffleur de verre a enfin ouvert la dernière bouteille, et tous ont dansé. | Le verre est fabriqué avec du sable chauffé à très haute température.
+— | ask=Quelle phrase peut terminer un conte ? | Et si vous tendez l’oreille, vous l’entendrez encore chanter. | Mais un soir, sa chanson s’est envolée par la fenêtre. | Il y avait jadis une chanteuse au grand cœur.
+— | ask=Que raconte-t-on entre le malheur et la fin ? | les épreuves | la formule d’ouverture | la naissance du héros
+— | ask=Quelle suite respecte l’ordre d’un conte ? | présentation, malheur, épreuves, fin | malheur, présentation, fin, épreuves | épreuves, fin, présentation, malheur
+La sirène voulait un reflet, car elle n’en avait pas. | le souhait | une épreuve | la fin
+-- corrige
+Mais un jour, tous les livres du royaume sont devenus blancs. → le malheur | ask=Pourquoi ? | La vie de tous est bouleversée. | Le héros reçoit une récompense. | On décrit la vie de tous les jours.
+Il a dû choisir entre trois coffres identiques. → une épreuve | ask=Pourquoi ? | Le héros doit prouver sa valeur. | Le héros est présenté au lecteur. | Le héros rentre chez lui.
+Et voilà pourquoi les étoiles clignotent. → la fin | ask=Pourquoi ? | Elle explique ce que l’aventure a laissé dans le monde. | Elle annonce qu’un danger approche. | Elle dit ce que cherche le héros.
+Il était une fois une fourmi qui se croyait géante. → la présentation du héros | ask=Pourquoi ? | On découvre le personnage et son caractère. | On découvre l’objet magique. | On découvre comment tout se termine.
+— | ask=Pourquoi un conte n’indique-t-il pas de date ? | Il se passe dans un temps imaginaire. | L’auteur ne connaît pas les dates. | Il se passe toujours la nuit.
+— | ask=Pourquoi faut-il un malheur ou un souhait ? | Sans lui, le héros n’a aucune raison de partir. | Sans lui, le conte n’a pas de titre. | Sans lui, le héros n’a pas de prénom.
+== Le héros et sa quête | ch | hint=Le héros part parce qu’il lui manque quelque chose, qu’on lui confie une mission ou qu’il poursuit un rêve.
+-- aide
+Depuis que la reine avait perdu le sommeil, le royaume était triste. Un valet est parti. | ask=Que cherche le valet ? | hint=De quoi la reine a-t-elle besoin ? | de quoi faire dormir la reine | de quoi réveiller la reine | un nouveau royaume
+« Apporte-moi une rose qui ne fane jamais », a ordonné le sultan à Zaïna. | ask=Pourquoi Zaïna part-elle ? | hint=Qui a parlé ? Que demande-t-il ? | On lui a confié une mission. | Elle a envie de voyager. | Elle fuit un danger.
+Le forgeron vivait si loin que personne ne lui parlait. | ask=Quel souhait lui convient le mieux ? | hint=De quoi souffre-t-il vraiment ? | trouver un ami | forger une épée plus longue | habiter encore plus loin
+La cadette est partie à la recherche de l’eau de jouvence, ___. | fill=v | ask=Quelle raison convient ? | hint=À qui sert une eau qui rend jeune ? | car son grand-père était très vieux | car son petit frère venait de naître | car elle avait un joli panier
+— | ask=Quelle phrase présente un héros courageux ? | hint=On voit son courage dans ce qu’il fait. | Bastien est entré seul dans la tanière pour sauver sa brebis. | Bastien habitait avec sa brebis en bas de la colline. | Bastien avait une brebis blanche et une brebis noire.
+Le royaume n’avait plus de musique. | ask=Quelle quête convient à la jeune luthière ? | hint=Que manque-t-il au royaume ? | rapporter les notes volées | vendre son dernier violon | se boucher les oreilles
+-- seul
+Le miel des abeilles était devenu amer. La fille de l’apicultrice est partie. | ask=Quel est le but de sa quête ? | rendre sa douceur au miel | chasser toutes les abeilles | vendre le miel au marché
+Une nuit, la dernière bougie du monde s’est éteinte. | ask=Que doit chercher le héros ? | une flamme | une chandelle éteinte | un coin sombre
+« Tu ne seras mon apprentie que si tu me rapportes le rire du vent », a dit le maître verrier. | ask=Qui confie la mission ? | le maître verrier | l’apprentie | le vent
+« Tu n’auras ta liberté que si tu comptes les étoiles », a dit la sorcière à Jeannot. | ask=Que veut Jeannot ? | redevenir libre | devenir sorcier | voyager dans le ciel
+L’ours avait vendu son nom à un marchand, et il le regrettait. | ask=Quel est son but ? | reprendre son nom | vendre son nom plus cher | devenir marchand
+Une petite vague rêvait de voir la forêt. | ask=Quel est l’obstacle le plus évident ? | Une vague ne peut pas quitter la mer. | La forêt est pleine d’oiseaux. | La mer est plus vieille que la forêt.
+Un pauvre pêcheur a trouvé une couronne dans son filet. | ask=Quelle quête peut commencer ? | rendre la couronne à son propriétaire | pêcher avec un filet plus grand | raconter sa journée à son chat
+Sa sœur était changée en statue. Une seule larme de dragon pouvait la sauver, ___. | fill=v | ask=Quelle suite convient ? | alors il est parti chez le dragon | alors il a nettoyé la statue | mais il aimait beaucoup sa sœur
+La princesse adorait les cartes et les navires : elle rêvait de devenir ___. | fill=v | ask=Quel rêve convient ? | exploratrice | jardinière | couturière
+Le vent du nord avait perdu son souffle et pleurait au bord du chemin. | ask=Quelle quête peut commencer ? | retrouver le souffle du vent | quitter le bord du chemin | apprendre au vent à nager
+— | ask=Quelle phrase présente une héroïne rusée ? | Lison a échangé un caillou contre un château, sans mentir une seule fois. | Lison habitait un château entouré de cailloux et de fossés. | Lison aimait beaucoup les cailloux ronds de la rivière.
+— | ask=Quelle phrase présente un héros généreux ? | Il a partagé son unique galette avec un inconnu. | Il a mangé sa galette avant la nuit. | Il préférait la galette aux pommes.
+— | ask=Quelle phrase dit ce que veut le héros ? | Il espérait retrouver le chant de sa mère. | Il marchait depuis une semaine. | Il avait des yeux couleur de miel.
+— | ask=Quelle phrase dit ce que veut l’héroïne ? | Elle brûlait de connaître le secret de la tour. | Elle vivait dans une tour depuis sa naissance. | La tour avait mille marches et aucune fenêtre.
+— | ask=Quelle phrase présente la mission ? | « Va, et ne reviens pas sans l’épée de cristal. » | « Quelle belle épée tu as là, mon garçon ! » | « J’ai rangé l’épée derrière la porte. »
+Le plus jeune des princes passait pour un sot. | ask=Qu’attend le lecteur ? | qu’il réussisse là où les autres échouent | qu’il reste au lit pendant tout le conte | qu’il laisse gagner ses frères
+Tout ce que touchait la reine devenait de pierre. | ask=Que souhaite-t-elle sans doute ? | pouvoir toucher ses enfants | avoir une plus grande maison | toucher encore plus de choses
+Le petit cheval de bois voulait galoper pour de vrai. | ask=Que lui manque-t-il ? | la vie | une selle | une écurie
+Le chevalier cherchait un dragon ; il a trouvé un ami. | ask=Que peut-on dire de sa quête ? | Il a trouvé mieux que ce qu’il cherchait. | Il n’a rien trouvé du tout. | Il a trouvé exactement ce qu’il cherchait.
+La ville entière avait oublié le mot « merci ». Seule Ombline s’en souvenait. | ask=Pourquoi Ombline est-elle l’héroïne ? | Elle seule peut rendre le mot aux autres. | Elle est la plus riche de la ville. | Elle a oublié plus de mots que les autres.
+-- corrige
+Un prince est parti, puis il est revenu avec un trésor. | ask=Que manque-t-il à ce début ? | la raison de son départ | la couleur de son cheval | le nom de son cuisinier
+Il cherchait la fleur bleue, seul remède pour son maître. | ask=Pourquoi le lecteur a-t-il envie de lire la suite ? | Il se demande si le maître sera sauvé. | Il sait déjà comment tout finit. | Il apprend le nom des fleurs.
+Elle voulait devenir reine, mais elle a donné sa couronne. | ask=Qu’a-t-elle découvert en chemin ? | Elle désirait autre chose que le pouvoir. | Elle désirait une couronne plus lourde. | Elle désirait rester seule.
+Le roi a promis la moitié du royaume à celui qui sauverait la source. | ask=À quoi sert cette promesse ? | à donner envie aux héros de partir | à montrer que le roi est avare | à dire que la source est sauvée
+Le héros était pauvre, petit et moqué de tous. | ask=Pourquoi choisir un tel héros ? | Sa réussite sera plus étonnante. | Sa réussite sera impossible. | Il ne lui arrivera rien.
+Le garçon voulait la lune. On lui a donné un miroir rond. | ask=Son souhait est-il vraiment exaucé ? | Non : il n’a qu’un reflet. | Oui : un miroir est une lune. | Oui : il voulait un miroir.
+== Trois épreuves | ch | hint=Les épreuves vont souvent par trois et deviennent plus difficiles. Les mêmes mots reviennent. La troisième fois, tout change.
+-- aide
+Le premier soir, il a gardé un lapin ; le deuxième soir, un loup ; le troisième soir, ___. | fill=v | ask=Quelle épreuve convient pour finir ? | hint=Chaque animal est plus dangereux que le précédent. | un dragon | un agneau | une souris
+« Porte, ouvre-toi ! » a-t-il crié devant le bois. « Porte, ouvre-toi ! » a-t-il crié devant le fer. Devant l’or, il a crié : ___ | fill=v | ask=Quelle phrase revient ? | hint=On garde les mots de la répétition. | « Porte, ouvre-toi ! » | « Fenêtre, ferme-toi ! » | « Il y a quelqu’un ? »
+L’aîné a refusé d’aider la vieille femme. Le deuxième a refusé aussi. Le cadet, lui, ___. | fill=v | ask=Quelle suite convient ? | hint=« lui » annonce une différence. | a partagé son repas | a passé son chemin | a refusé en riant
+La première énigme a pris une minute, la deuxième une heure. | ask=Combien de temps prend sans doute la troisième ? | hint=C’est de plus en plus difficile. | toute une nuit | dix secondes | une minute
+Il devait remplir un tonneau percé, puis trier un sac de graines, puis ___. | fill=v | ask=Quelle troisième épreuve est la plus difficile ? | hint=Laquelle semble impossible ? | vider la mer | laver un bol | allumer une bougie
+Deux fois, l’épée s’est brisée. À la troisième, ___. | fill=v | ask=Quelle suite fait avancer le conte ? | hint=La troisième fois, tout change. | elle a tranché la chaîne | elle s’est brisée deux fois | il avait une épée
+-- seul
+Le premier jour, la princesse a frappé à la porte du Vent. Le deuxième jour, à la porte de la Lune. Le troisième jour, ___. | fill=v | ask=Quelle suite convient ? | à la porte du Soleil | à la porte de sa chambre | à la fin de la semaine
+Il a traversé la forêt de bronze, puis la forêt d’argent, enfin ___. | fill=v | ask=Quelle suite convient ? | la forêt d’or | la forêt de papier | le jardin de sa tante
+« Ce n’est pas assez ! » a grogné l’ogre après dix moutons. « Ce n’est pas assez ! » a-t-il grogné après vingt. | ask=Que dit-il après trente moutons ? | « Ce n’est pas assez ! » | « Merci, je préfère les légumes. » | « Combien font dix et vingt ? »
+Le premier garde mesurait deux mètres, le deuxième quatre mètres. | ask=Comment peut être le troisième ? | haut comme une tour | petit comme un pouce | de la taille du premier
+La fée lui a donné trois noisettes. Il en a ouvert une devant le lac et une devant le feu. | ask=Quand va-t-il ouvrir la dernière ? | au moment le plus dangereux | avant de recevoir les autres | jamais, car il n’en a plus
+La première question était facile, la deuxième l’était moins, ___. | fill=v | ask=Quelle suite convient ? | la troisième semblait sans réponse | la troisième était encore plus facile | la première avait trois mots
+L’aîné a visé la pomme et l’a manquée. Le deuxième l’a manquée aussi. Alors la petite sœur ___. | fill=v | ask=Quelle suite convient dans un conte ? | a tendu l’arc à son tour | a manqué l’aîné et le deuxième | était la plus petite des trois
+« Qui marche sur mon pont ? » a grondé le troll au passage du chevreau. | ask=Que gronde-t-il au passage de la chèvre ? | « Qui marche sur mon pont ? » | « Qui a construit ce joli pont ? » | « Bonne promenade, madame ! »
+Un pas : la terre a tremblé. Deux pas : les murs ont craqué. Trois pas : ___. | fill=v | ask=Quelle suite convient ? | la tour s’est écroulée | une feuille a bougé | le silence est revenu
+Le géant a soulevé un rocher. Le héros devait faire mieux : il a pressé un fromage en disant que c’était une pierre. | ask=Comment réussit-il l’épreuve ? | par la ruse | par la force | par hasard
+Pour réussir, elle devait rester muette pendant trois jours. Le troisième jour, un serpent a glissé sur son pied. | ask=Pourquoi est-ce le plus difficile ? | Elle a envie de crier. | Elle a envie de dormir. | Elle a oublié sa voix.
+Trois portes : une blanche, une rouge, une noire. Les deux premières cachaient un piège. | ask=Que trouve-t-on derrière la troisième ? | ce que l’héroïne cherchait | la porte blanche | exactement le même piège
+Le lutin a dit : « Tu as trois essais pour deviner mon nom. » | ask=Combien de fois peut-elle se tromper avant de gagner au dernier essai ? | deux fois | trois fois | quatre fois
+Le tailleur a cousu sans fil, puis cousu sans aiguille. ___ | fill=v | ask=Quelle troisième épreuve va avec les autres ? | Enfin, il a dû coudre sans tissu. | Enfin, il a mangé une soupe. | Enfin, il avait deux aiguilles.
+« Encore un pas », disait la voix. Il avançait. « Encore un pas », disait la voix. | ask=Quel est l’effet de cette répétition ? | On a de plus en plus envie de savoir. | On comprend que l’histoire est finie. | On oublie où va le personnage.
+Le premier frère est parti à cheval, le deuxième en carrosse, le troisième ___. | fill=v | ask=Quelle suite montre que le troisième n’a rien ? | à pied, un bâton à la main | dans un navire doré | sur un éléphant blanc
+Elle a échoué devant la montagne, puis devant le fleuve. | ask=Quelle phrase relance le mieux le conte ? | Il lui restait une dernière chance. | Elle avait échoué deux fois. | La montagne était avant le fleuve.
+Il a semé une graine : rien. Il a semé une deuxième graine : rien. Il a semé la dernière : ___ | fill=v | ask=Quelle suite convient ? | une tige a percé les nuages ! | rien, car il n’avait pas de graine ! | la première graine était ronde.
+Chaque matin, l’oiseau répétait : « Un jour de plus, un jour de moins. » | ask=Comment appelle-t-on une phrase qui revient ainsi ? | un refrain | un titre | une question
+Le héros a gagné trois fois sans aucune difficulté. | ask=Que faut-il changer ? | rendre chaque épreuve plus difficile | ajouter trois épreuves faciles | supprimer la fin du conte
+-- corrige
+Les deux aînés ont échoué, le cadet a réussi. | ask=À quoi servent les deux échecs ? | à montrer que l’épreuve est difficile | à montrer que le cadet est absent | à raccourcir le conte
+La sorcière a demandé un cheveu, puis une dent, puis le nom du héros. | ask=Pourquoi cet ordre ? | Elle demande chaque fois plus. | Elle demande chaque fois moins. | Elle demande toujours la même chose.
+« Passe ton chemin ! » a dit le premier. « Passe ton chemin ! » a dit le deuxième. « Entre », a dit le troisième. | ask=Pourquoi le mot « Entre » surprend-il ? | Il casse la répétition. | Il répète la même phrase. | Il est trop long.
+Le même refrain revient avant chaque porte. | ask=Pourquoi garder les mêmes mots ? | Le lecteur le reconnaît et l’attend. | Le lecteur n’a plus besoin de lire. | L’auteur n’a pas relu son texte.
+Le héros a affronté un dragon, puis une abeille. | ask=Pourquoi changer l’ordre ? | L’épreuve la plus dure doit venir à la fin. | Une abeille est plus dangereuse qu’un dragon. | Un dragon n’est pas un personnage de conte.
+Elle a utilisé la plume, puis la perle, puis la clé. | ask=Combien d’objets magiques fallait-il présenter avant ? | trois | un seul | aucun
+== Aide, ennemi et magie | ch | hint=L’allié et l’objet magique aident le héros. L’adversaire veut le faire échouer. La magie a une règle.
+-- aide
+Le corbeau a déposé la clé dans la main de la prisonnière. | ask=Quel est le rôle du corbeau ? | hint=À quoi sert la clé ? | un allié | un adversaire | le héros
+Le chambellan a brûlé la lettre qui devait sauver le prince. | ask=Quel est le rôle du chambellan ? | hint=Son geste aide-t-il le prince ? | un adversaire | un allié | le héros
+« Cette bague te rendra invisible, mais seulement jusqu’à minuit. » | ask=Quelle est la règle de la magie ? | hint=Je cherche la limite. | Elle s’arrête à minuit. | Elle commence à minuit. | Elle ne marche jamais.
+Le tapis volait, à condition de ___. | fill=v | ask=Quelle règle magique convient ? | hint=On cherche quelque chose à faire ou à ne pas faire. | ne jamais regarder en bas | être un tapis très volant | avoir quatre coins carrés
+Il fallait franchir une mer de glace. Elle a sorti de son sac ___. | fill=v | ask=Quel objet est le plus utile ? | hint=Que faut-il pour avancer sur la glace ? | des patins enchantés | un filet à papillons | une salière sans fond
+Le renard avait une patte coincée ; Solène l’a libéré. | ask=Que va sans doute devenir le renard ? | hint=On rend souvent un bienfait dans les contes. | son allié | son adversaire | son obstacle
+-- seul
+La vieille mendiante lui a révélé le mot secret de la grotte. | ask=Quel est le rôle de la mendiante ? | une alliée | une adversaire | une prisonnière
+Le duc a scié la corde du pont pendant que le héros dormait. | ask=Quel est le rôle du duc ? | un adversaire | un allié | le héros
+Des fourmis ont porté le grain, une à une, jusqu’à l’aube. | ask=Quel est le rôle des fourmis ? | des alliées | des adversaires | des prisonnières
+La marâtre a mélangé les cendres et les lentilles pour retarder la jeune fille. | ask=Quel est le rôle de la marâtre ? | une adversaire | une alliée | l’héroïne
+La montagne changeait de place chaque nuit. | ask=De quoi s’agit-il ? | un obstacle | un allié | une récompense
+Le roi lui a offert un anneau d’or et la moitié du royaume. | ask=De quoi s’agit-il, après la victoire ? | une récompense | un obstacle | un adversaire
+« Ce sac ne se vide jamais, mais n’y mets pas la main deux fois le même jour. » | ask=Que ne doit-il pas faire ? | se servir deux fois en un jour | se servir une fois par jour | ouvrir le sac le matin
+« Le charme sera rompu quand quelqu’un rira de bon cœur. » | ask=Que doit faire l’héroïne pour rompre le charme ? | faire rire quelqu’un | faire pleurer quelqu’un | rester sérieuse
+« Tu peux tout ouvrir, sauf la petite porte du fond. » | ask=Que va-t-il sans doute se passer ? | Il va ouvrir la petite porte. | Il va oublier qu’il y a des portes. | Il va fermer toutes les fenêtres.
+Le brouillard cachait le sentier. Il a sorti de sa poche ___. | fill=v | ask=Quel objet est le plus utile ? | une pelote qui montre le chemin | une cuillère qui remue seule | une graine qui rend muet
+Le géant avait l’ouïe très fine. Elle a enfilé ___. | fill=v | ask=Quel objet est le plus utile ? | des bottes de silence | un collier de grelots | des gants de velours rouge
+La tour n’avait ni porte ni escalier. Il a prononcé la formule et ___. | fill=v | ask=Quelle magie est utile ici ? | ses bras se sont changés en ailes | son chapeau a changé de couleur | sa soupe s’est réchauffée
+Le sorcier ne craignait ni l’épée ni le feu, seulement son propre reflet. | ask=Quel objet peut le vaincre ? | un miroir | une torche | une lance
+Le dragon pleurait : personne ne l’invitait jamais. Elle l’a invité. | ask=Que devient l’adversaire ? | un ami | un prisonnier | un voleur
+Le chat du moulin parlait, conseillait son maître et trompait l’ogre. | ask=Quelle aide apporte-t-il ? | des idées rusées | de la force | de l’argent
+Le crapaud a dit : « Je t’aiderai si tu me donnes ton plus beau souvenir. » | ask=Que demande l’allié ? | quelque chose en échange | rien du tout | qu’on lui obéisse toujours
+La plume écrivait toute seule, mais uniquement des mensonges. | ask=Quel problème pose cet objet ? | On ne peut pas la croire. | On ne peut pas la lire. | On ne peut pas la porter.
+— | ask=Quelle phrase présente un objet magique avec sa règle ? | La cape protège du froid tant qu’on ne ment pas. | La cape était rouge, longue et bien chaude. | La cape appartenait à la grand-mère du héros.
+— | ask=Quel allié convient pour chercher un anneau au fond du lac ? | une carpe qui parle | un hibou savant | un cheval de feu
+— | ask=Quel adversaire convient pour un héros très bavard ? | un géant qui vole les voix | un nain qui adore écouter | un roi qui aime les histoires
+-- corrige
+Au moment du danger, une épée magique est apparue sans raison. | ask=Pourquoi est-ce maladroit ? | On ne sait pas d’où elle vient. | On sait trop tôt qui l’a donnée. | Une épée ne sert jamais au combat.
+Il a sauvé la fourmi au début ; la fourmi l’a sauvé à la fin. | ask=Pourquoi est-ce bien construit ? | Le début prépare la fin. | La fin répète le même danger. | Le début annonce un autre conte.
+La potion pouvait tout faire, tout de suite et pour toujours. | ask=Pourquoi faut-il une limite ? | Sinon, le héros n’aurait plus aucune difficulté. | Sinon, la potion serait trop amère. | Sinon, le héros refuserait de la boire.
+L’ogre voulait garder la source, car il avait toujours soif. | ask=Qu’apporte cette précision ? | On comprend pourquoi il agit ainsi. | On comprend où habite le héros. | On comprend que l’ogre est gentil.
+La fée a tout réglé pendant que le héros dormait. | ask=Pourquoi est-ce dommage ? | Le héros n’a rien fait lui-même. | La fée n’a rien fait du tout. | Le héros a trop travaillé.
+« N’ouvre pas cette boîte avant l’aube. » | ask=À quoi sert cette interdiction ? | à créer du suspense | à décrire la boîte | à terminer le conte
+== Je relis mon conte | ch | ask=Quel conseil faut-il donner à l’auteur ? | hint=Je vérifie : la formule, la quête, les épreuves, la magie préparée, l’ordre, la fin.
+-- aide
+Une fille habite au bord de la mer. Elle voulait un bateau de nacre. | ask=Quel début convient mieux à ce conte ? | hint=Je cherche une formule et le passé. | Il était une fois une fille qui vivait au bord de la mer. | Voici une fille : elle habite au bord de la mer. | Depuis ce jour, une fille vivait au bord de la mer.
+Il était une fois un prince. Il a combattu un dragon, un géant et une hydre. | hint=Sait-on pourquoi il se bat ? | dire ce que cherche le prince | ajouter encore un monstre | enlever la formule de début
+Il a frappé le sol avec la canne magique et la mer s’est ouverte. | hint=C’est la première fois qu’on parle de cette canne. | raconter plus tôt qui lui a donné la canne | dire ce que fait la canne magique | enlever la mer
+La fée a dit bonjour. Le nain a dit bonjour. L’ogre a dit bonjour. | hint=Cette répétition fait-elle avancer l’histoire ? | faire agir les personnages | ajouter un quatrième bonjour | dire qui salue
+Et le roi a retrouvé son trône. Voilà. | ask=Quelle phrase termine mieux ce conte ? | hint=Je cherche ce qui a changé pour toujours. | Depuis ce jour, le roi écoute ceux qui n’ont rien. | Voilà, le roi a retrouvé son trône, c’est tout. | Ensuite, le roi s’est assis et le conte est fini.
+Elle est partie à l’aube. Elle a embrassé sa mère. Elle a préparé son sac. | hint=Que fait-on avant de partir ? | remettre les actions dans l’ordre | dire à quel moment elle part | ajouter un sac magique
+-- seul
+Il était une fois une reine qui avait perdu son ombre. Elle l’a retrouvée derrière la porte. | ajouter des épreuves | ajouter une formule de début | dire ce que la reine a perdu
+Un jour, j’ai pris le métro et j’ai vu un ogre. | ask=Quel début convient mieux à un conte ? | Il y a bien longtemps, un ogre gardait un tunnel. | Ce matin, à 8 h 12, un ogre a pris le métro. | L’ogre du métro s’appelle peut-être Gérard.
+Le héros a échoué deux fois. Puis il était roi. | raconter la troisième épreuve | ajouter deux échecs | dire combien de fois il échoue
+Le magicien a donné trois graines à Lucas. Il en a planté deux, et le conte s’arrête. | raconter à quoi sert la dernière graine | dire qui a donné les graines | enlever le magicien
+Il était une fois un ours. Le roi des poissons avait faim. Une princesse chantait. | choisir un seul héros | ajouter un autre personnage | ajouter une formule de début
+L’héroïne a demandé son chemin à un sapin. Il lui a montré le nord. | ask=Qui est « Il » ? | le sapin | le chemin | le nord
+Le dragon a pris la princesse. Elle a pris son bouclier. Elle a pris la fuite. | varier les verbes | dire qui a un bouclier | ajouter une princesse
+Le lutin a trouvé une porte. Le lutin a cherché la clé. Le lutin a souri. | remplacer « Le lutin » par « Il » | dire ce que le lutin a trouvé | ajouter un deuxième lutin
+« Donne-moi ta voix », a dit la sorcière. « Jamais », a dit l’enfant. | ask=Par quoi remplacer le deuxième « a dit » ? | a répliqué | a demandé | a questionné
+« Quel est ton nom ? » a dit le sphinx. | ask=Par quoi remplacer « a dit » ? | a demandé | a répondu | a promis
+« Je jure de revenir », a dit le soldat. | ask=Par quoi remplacer « a dit » ? | a promis | a questionné | a refusé
+La forêt était belle. | ask=Quelle phrase fait mieux entrer dans un conte ? | Les arbres murmuraient le nom des voyageurs. | La forêt était vraiment très belle. | C’était une belle forêt avec des arbres.
+La sorcière était méchante. | ask=Quelle phrase montre sa méchanceté ? | Elle gardait les larmes des enfants dans des bocaux. | Elle était plus méchante que toutes les autres. | Tout le monde disait qu’elle était méchante.
+Le héros était courageux. | ask=Quelle phrase montre son courage ? | Il a tendu la main au monstre. | Il avait beaucoup de courage. | Il était plus courageux que son frère.
+Il était une fois un roi très bon. Il volait le pain de ses sujets. | corriger une contradiction | ajouter une formule de début | dire ce que vole le roi
+La fée habitait au sommet. Le héros descend dans la grotte pour la voir. | ask=Quel est le problème ? | Le lieu et le temps du verbe ne vont pas. | On ne sait pas qui le héros veut voir. | La fée n’a pas de maison.
+Il a cueilli la fleur. En chemin, il a rencontré un ermite qui lui a dit où pousse la fleur. | remettre les actions dans l’ordre | dire ce que le héros a cueilli | ajouter une rencontre
+Le nain est venu l’aider. Le nain n’est jamais revenu dans le conte et on ne sait pas ce qu’il a fait. | donner un vrai rôle au nain | ajouter un deuxième nain inutile | dire que quelqu’un est venu
+Depuis ce jour, il pleut des perles. Il était une fois une princesse. | mettre la formule de fin à la fin | enlever la princesse | ajouter une deuxième formule de fin
+Le tailleur voulait un royaume. À la fin, il a reçu un royaume, mais il préférait coudre. | ask=Pourquoi cette fin est-elle intéressante ? | Le héros a changé en chemin. | Le héros n’a rien obtenu. | Le héros a oublié son métier.
+-- corrige
+Il était une fois un sel si précieux que l’on se battait pour lui. | ask=Pourquoi ce début donne-t-il envie de lire ? | On devine déjà un conflit. | On connaît déjà la fin. | On sait qui va gagner.
+La deuxième épreuve ressemble à la première, mais elle est plus dure. | ask=Pourquoi est-ce un bon choix ? | On retrouve un jeu connu, avec plus de danger. | On évite de lire la première épreuve. | On sait que le héros va dormir.
+L’oiseau blessé du début revient pour sauver l’héroïne. | ask=Pourquoi le lecteur est-il content ? | Il avait oublié l’oiseau, et tout s’explique. | Il ne connaît pas cet oiseau. | Il préfère les contes sans animaux.
+Le conte se termine par : « Mieux vaut partager que régner seul. » | ask=Comment appelle-t-on cette phrase ? | une leçon, ou morale | une formule magique | une présentation
+Le géant bâillait. Le berger a joué plus doucement encore. | ask=Pourquoi « bâillait » est-il à l’imparfait ? | L’action dure pendant que le berger joue. | L’action se passera plus tard. | L’action n’arrive qu’une seule fois, d’un coup.
+Son frère, sa maison et son nom : elle avait tout retrouvé. | ask=Où place-t-on cette phrase ? | à la fin du conte | au tout début | avant le malheur

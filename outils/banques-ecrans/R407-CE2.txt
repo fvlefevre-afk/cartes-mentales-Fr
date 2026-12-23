@@ -1,0 +1,184 @@
+== Vers et strophes | ch | ask=Combien de vers y a-t-il ? | hint=Un vers est une ligne du poème. Une strophe est un groupe de vers ; on saute une ligne entre deux strophes.
+-- aide
+La nuit repeint la ville, / les fenêtres s’allument, / un chat traverse / sans bruit. | hint=Je compte les lignes. | 4 vers | 3 vers | 5 vers
+Mon cahier est une fenêtre, / j’y dessine un dauphin. // Mon stylo est une clé, / j’ouvre la porte du jardin. | ask=Combien de strophes y a-t-il ? | hint=Je compte les groupes de vers, pas les vers. | 2 strophes | 1 strophe | 4 strophes
+Une ligne de poème s’appelle un ___. | ask=Quel mot convient ? | fill=v | hint=C’est le même mot au singulier et au pluriel. | vers | titre | mot
+Un groupe de vers s’appelle une ___. | ask=Quel mot convient ? | fill=v | hint=On saute une ligne avant la suivante. | strophe | page | phrase
+Au marché, les voix se croisent, / les paniers débordent. // Au port, les bateaux bâillent, / les mouettes se disputent. | ask=De quoi parle la deuxième strophe ? | hint=Je relis le deuxième groupe de vers. | du port | du marché | de l’école
+Strophe 1 : l’été. Strophe 2 : l’hiver. | x=La neige craque sous mes bottes | ask=Dans quelle strophe range-t-on « {x} » ? | hint=En quelle saison neige-t-il ? | la strophe 2 | la strophe 1 | le titre
+-- seul
+Le phare cligne de l’œil, / le bateau répond : / bonsoir ! | 3 vers | 2 vers | 4 vers
+Le four ronfle, / le pain sent bon. // La rue se lève, / le boulanger sourit. // Un enfant court, / la porte tinte. | ask=Combien de strophes y a-t-il ? | 3 strophes | 2 strophes | 6 strophes
+Avril fait des farces, / il pleut et il fait beau. // Août fait la sieste / à l’ombre d’un chapeau. | ask=De quel mois parle la première strophe ? | d’avril | d’août | de mai
+Strophe 1 : la forêt. Strophe 2 : la ville. | x=Les klaxons se répondent au carrefour | ask=Dans quelle strophe range-t-on « {x} » ? | la strophe 2 | la strophe 1 | le titre
+J’ai planté un noyau, / un jour, il pleuvra des cerises. | 2 vers | 1 vers | 3 vers
+Un hérisson traverse la route / sans regarder. / Bonne chance, petit piquant ! | ask=Combien de strophes y a-t-il ? | 1 strophe | 2 strophes | 3 strophes
+Le matin, l’étang fume / comme une tasse de thé. // Le soir, l’étang avale / le soleil tout entier. | ask=De quel moment parle la deuxième strophe ? | du soir | du matin | de midi
+Strophe 1 : la cuisine. Strophe 2 : le grenier. | x=La casserole chantonne | ask=Dans quelle strophe range-t-on « {x} » ? | la strophe 1 | la strophe 2 | le titre
+Midi. / La place est vide. / Seule la fontaine / parle encore. | 4 vers | 3 vers | 5 vers
+Loin, / une cloche. // Plus loin, / un chien. // Plus loin encore, / la mer. // Et moi, / à la fenêtre. | ask=Combien de strophes y a-t-il ? | 4 strophes | 2 strophes | 8 strophes
+Mon grand-père raconte / les trains à vapeur. // Ma grand-mère raconte / les bals du samedi. | ask=De qui parle la deuxième strophe ? | de la grand-mère | du grand-père | du conducteur
+Strophe 1 : le départ. Strophe 2 : l’arrivée. | x=La gare recule, je fais au revoir | ask=Dans quelle strophe range-t-on « {x} » ? | la strophe 1 | la strophe 2 | le titre
+Dans l’ascenseur, / personne ne parle, / tout le monde regarde / les chiffres / qui montent. | 5 vers | 4 vers | 6 vers
+Ma cabane a trois planches, / un rideau, une lanterne. // On y entre sans frapper, / on y reste pour rêver. | ask=Combien de strophes y a-t-il ? | 2 strophes | 1 strophe | 4 strophes
+La girouette tourne la tête, / elle cherche les nuages. // Le vent se cache / derrière le moulin. | ask=De quoi parle la première strophe ? | de la girouette | du moulin | de la rivière
+Strophe 1 : l’orage. Strophe 2 : l’arc-en-ciel. | x=Un éclair déchire le ciel noir | ask=Dans quelle strophe range-t-on « {x} » ? | la strophe 1 | la strophe 2 | le titre
+Mon ombre est plus grande que moi, / elle me suit jusqu’à l’école, / elle s’assoit à ma place. | 3 vers | 2 vers | 4 vers
+Strophe 1 : le jour. Strophe 2 : la nuit. | x=La chouette ouvre un œil rond | ask=Dans quelle strophe range-t-on « {x} » ? | la strophe 2 | la strophe 1 | le titre
+Une page blanche, / un crayon, / du silence, / et soudain un voilier. | 4 vers | 3 vers | 5 vers
+Strophe 1 : la mer. Strophe 2 : la montagne. | x=Le chamois saute de rocher en rocher | ask=Dans quelle strophe range-t-on « {x} » ? | la strophe 2 | la strophe 1 | le titre
+-- corrige
+Un parapluie s’envole, / un monsieur court, / toute la rue rit. | 3 vers | 2 vers | 4 vers
+La craie danse, / le tableau tousse. // L’éponge passe, / tout recommence. | ask=Combien de strophes y a-t-il ? | 2 strophes | 1 strophe | 4 strophes
+Mon frère compte ses billes, / il en manque une. // La pie compte ses trésors, / elle en a une de plus. | ask=De qui parle la deuxième strophe ? | de la pie | du frère | de la sœur
+Strophe 1 : le printemps. Strophe 2 : l’automne. | x=Les marrons roulent dans la cour | ask=Dans quelle strophe range-t-on « {x} » ? | la strophe 2 | la strophe 1 | le titre
+Strophe 1 : le lion. Strophe 2 : la fourmi. | x=Il secoue sa crinière de soleil | ask=Dans quelle strophe range-t-on « {x} » ? | la strophe 1 | la strophe 2 | le titre
+Deux flocons / sur la manche de mon manteau, / et l’hiver commence. | 3 vers | 2 vers | 4 vers
+
+== Les rimes | ch | ask=Quel mot rime avec « {x} » ? | fill=v | hint=J’écoute la fin des mots : deux mots riment même s’ils s’écrivent autrement.
+-- aide
+Sur le pont, un vieux marin / partage un peu de ___. | x=marin | hint=À la fin de « marin », j’entends « in ». | raisin | fromage | miel
+Ma tortue est très gourmande, / elle rêve d’une ___. | x=gourmande | hint=À la fin de « gourmande », j’entends « ande ». | amande | fraise | cerise
+Assise sur une théière, / voici la plus petite ___. | x=théière | hint=À la fin de « théière », j’entends « ière ». | sorcière | princesse | souris
+Le pélican danse des claquettes / avec de grosses ___. | x=claquettes | hint=À la fin de « claquettes », j’entends « ette ». | lunettes | bottes | chaussures
+mer, aimer, hiver | ask=Quels mots riment ? | fill= | hint=Attention : dans « aimer », on n’entend pas le r. | mer et hiver | mer et aimer | aimer et hiver
+chaud, eau, chou | ask=Quels mots riment ? | fill= | hint=J’écoute, sans regarder les lettres. | chaud et eau | chaud et chou | eau et chou
+-- seul
+Il était une fois un géant / qui rêvait d’un ___. | x=géant | océan | orage | jardin
+voix, vie, toit | ask=Quels mots riment ? | fill= | voix et toit | voix et vie | vie et toit
+Un éléphant tout gris / a peur d’une ___. | x=gris | souris | mouche | plume
+Sur ma vieille bicyclette, / je fredonne une ___. | x=bicyclette | chansonnette | berceuse | mélodie
+pain, frein, panne | ask=Quels mots riment ? | fill= | pain et frein | pain et panne | frein et panne
+Pendant la récréation, / j’ai perdu mon ___. | x=récréation | crayon | cahier | livre
+Au milieu de la tempête, / le capitaine garde la ___. | x=tempête | tête | barre | route
+beau, vélo, boue | ask=Quels mots riment ? | fill= | beau et vélo | beau et boue | vélo et boue
+Une araignée au plafond / tricote un ___. | x=plafond | pantalon | bonnet | foulard
+Dans le palais du roi, / on mange avec les ___. | x=roi | doigts | mains | baguettes
+nez, clé, net | ask=Quels mots riment ? | fill= | nez et clé | nez et net | clé et net
+Ce matin, au zoo, / l’otarie cherche son ___. | x=zoo | maillot | bonnet | ballon
+La lune est descendue, / elle marche dans la ___. | x=descendue | rue | cour | neige
+temps, dent, ton | ask=Quels mots riment ? | fill= | temps et dent | temps et ton | dent et ton
+Le peintre a mis des couleurs / sur les murs et sur les ___. | x=couleurs | fleurs | toits | arbres
+œuf, neuf, nœud | ask=Quels mots riment ? | fill= | œuf et neuf | œuf et nœud | neuf et nœud
+Quand le vent frappe à la porte, / je demande ce qu’il ___. | x=porte | apporte | cherche | raconte
+sel, belle, salle | ask=Quels mots riment ? | fill= | sel et belle | sel et salle | belle et salle
+Une petite voiture / livre des pots de ___. | x=voiture | confiture | miel | crème
+mère, cerf, chef | ask=Quels mots riment ? | fill= | mère et cerf | mère et chef | cerf et chef
+-- corrige
+riz, nid, raie | ask=Quels mots riment ? | fill= | riz et nid | riz et raie | nid et raie
+loup, doux, dos | ask=Quels mots riment ? | fill= | loup et doux | loup et dos | doux et dos
+fil, ville, fille | ask=Quels mots riment ? | fill= | fil et ville | fil et fille | ville et fille
+champ, banc, bon | ask=Quels mots riment ? | fill= | champ et banc | champ et bon | banc et bon
+femme, lame, ferme | ask=Quels mots riment ? | fill= | femme et lame | femme et ferme | lame et ferme
+monsieur, bleu, sœur | ask=Quels mots riment ? | fill= | monsieur et bleu | monsieur et sœur | bleu et sœur
+
+== Jouer avec les sons | ch | ask=Quel mot garde le son répété ? | fill=v | hint=J’écoute le début des mots : quel son revient ?
+-- aide
+Six souris sifflent sous six saules. | ask=Quel son revient souvent ? | fill= | hint=J’écoute : six, souris, sifflent… | le son « s » | le son « r » | le son « t »
+Le vélo de Violette vole vers la ville. | ask=Quel son revient souvent ? | fill= | hint=J’écoute : vélo, Violette, vole… | le son « v » | le son « p » | le son « m »
+Petit Paul pose une pile de ___ sur le pont. | hint=Petit, Paul, pose : j’entends « p ». | pommes | tomates | briques
+Ma mamie mange une ___. | hint=Ma, mamie, mange : j’entends « m ». | mandarine | carotte | brioche
+Le robinet goutte dans le lavabo. | ask=Quel mot imite ce bruit ? | fill= | hint=C’est le bruit d’une goutte d’eau. | ploc | vroum | dring
+La porte se ferme très fort. | ask=Quel mot imite ce bruit ? | fill= | hint=C’est un bruit sec et fort. | vlan | miaou | glouglou
+-- seul
+Le renard rusé ronfle, rit et rêve. | ask=Quel son revient souvent ? | fill= | le son « r » | le son « p » | le son « t »
+Le loup lit une longue ___. | lettre | carte | page
+Le tambour joue dans la rue. | ask=Quel mot imite ce bruit ? | fill= | boum | plouf | miaou
+Tonton Tim tape sur trois tam-tams. | ask=Quel son revient souvent ? | fill= | le son « t » | le son « f » | le son « v »
+Caroline le canard colle un ___. | coquillage | timbre | bouton
+La grenouille saute dans la mare. | ask=Quel mot imite ce bruit ? | fill= | plouf | clic | vroum
+Douze zèbres zigzaguent chez Zélie. | ask=Quel son revient souvent ? | fill= | le son « z » | le son « p » | le son « t »
+Didier le dindon danse avec une ___. | dame | pie | vache
+La vieille horloge compte les secondes. | ask=Quel mot imite ce bruit ? | fill= | tic-tac | cui-cui | glouglou
+Le chat chuchote sous la chaise de Charlotte. | ask=Quel son revient souvent ? | fill= | le son « ch » | le son « f » | le son « p »
+Julie jette un jouet dans le ___. | jardin | bassin | panier
+L’abeille tourne autour du pot de miel. | ask=Quel mot imite ce bruit ? | fill= | bzzz | boum | plouf
+Fanfan la fourmi fait une fête formidable. | ask=Quel son revient souvent ? | fill= | le son « f » | le son « v » | le son « s »
+Vanessa la vache voyage en ___. | voilier | camion | train
+Quelqu’un frappe à la porte. | ask=Quel mot imite ce bruit ? | fill= | toc toc | splash | cui-cui
+Bébé Basile boit un bon bol de bouillon. | ask=Quel son revient souvent ? | fill= | le son « b » | le son « g » | le son « f »
+Gaston le gorille goûte un ___. | gâteau | melon | navet
+La voiture de course démarre. | ask=Quel mot imite ce bruit ? | fill= | vroum | miam | plic
+Le crocodile croque des crêpes croustillantes. | ask=Quels sons reviennent souvent ? | fill= | les sons « cr » | les sons « bl » | les sons « tr »
+Nina la nageuse a neuf ___. | noisettes | cerises | bonbons
+-- corrige
+Le moineau mouillé mime une mouche. | ask=Quel son revient souvent ? | fill= | le son « m » | le son « p » | le son « r »
+On croque dans une biscotte. | ask=Quel mot imite ce bruit ? | fill= | crac | vroum | dring
+La petite pluie picote mes paupières. | ask=Quel son revient souvent ? | fill= | le son « p » | le son « b » | le son « g »
+Le téléphone sonne dans l’entrée. | ask=Quel mot imite ce bruit ? | fill= | dring | plouf | crac
+Dans les dunes, Delphine dort sur le dos du dromadaire. | ask=Quel son revient souvent ? | fill= | le son « d » | le son « b » | le son « v »
+Je prends une photo de la classe. | ask=Quel mot imite ce bruit ? | fill= | clic | boum | glouglou
+
+== Des images | ch | ask=Quel vers contient une image ? | hint=Une image compare deux choses qui se ressemblent, ou fait agir une chose comme une personne.
+-- aide
+Au-dessus du lac, la lune est ronde comme une crêpe. | x=la lune | ask=À quoi compare-t-on {x} ? | hint=Je lis ce qui vient après « comme ». | à une crêpe | à un lac | à un ballon
+Les feuilles courent sur le trottoir comme des souris. | x=les feuilles | ask=À quoi compare-t-on {x} ? | hint=Je lis ce qui vient après « comme ». | à des souris | à un trottoir | à des enfants
+Le vieux volet ___ dans le noir. | x=le volet | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | hint=Que peut faire une personne, mais pas un volet ? | se plaint | bouge | claque
+La rivière ___ entre les rochers. | x=la rivière | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | hint=Que peut faire une personne, mais pas une rivière ? | rit | coule | descend
+Mon sujet : le lampadaire | hint=Un lampadaire est-il une fleur pour de vrai ? | Le lampadaire est une fleur de lumière. | Le lampadaire éclaire le trottoir. | Le lampadaire est au coin de la rue.
+Mon sujet : l’automne | hint=L’automne a-t-il un vrai pot de peinture ? | L’automne a renversé son pot de peinture. | L’automne commence en septembre. | L’automne arrive après l’été.
+-- seul
+Dans la cour, les enfants tournent comme des toupies. | x=les enfants | ask=À quoi compare-t-on {x} ? | à des toupies | à une cour | à des ballons
+La neige ___ le jardin. | x=la neige | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | habille | mouille | recouvre
+Mon sujet : le parapluie | Le parapluie est une petite chauve-souris. | Le parapluie est dans l’entrée. | Le parapluie s’ouvre d’un seul coup.
+Sur la branche, le rouge-gorge est comme une petite flamme. | x=le rouge-gorge | ask=À quoi compare-t-on {x} ? | à une flamme | à une branche | à une feuille
+Mon cartable ___ sur mon dos. | x=mon cartable | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | soupire | penche | glisse
+Mon sujet : l’encre | L’encre est une nuit liquide. | L’encre est bleue ou noire. | L’encre a taché ma manche.
+Le soir, le village s’allume comme un gâteau d’anniversaire. | x=le village | ask=À quoi compare-t-on {x} ? | à un gâteau | à une étoile | à une soirée
+Les roseaux ___ au bord de l’eau. | x=les roseaux | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | bavardent | poussent | penchent
+Mon sujet : le toboggan | Le toboggan me tire la langue. | Le toboggan est près du bac à sable. | Le toboggan est mouillé ce matin.
+Le silence tombe sur la classe comme une couverture. | x=le silence | ask=À quoi compare-t-on {x} ? | à une couverture | à une classe | à la pluie
+Le soleil ___ derrière la colline. | x=le soleil | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | bâille | brille | descend
+Mon sujet : le brouillard | Le brouillard a gommé les maisons. | Le brouillard arrive souvent en novembre. | Le brouillard gêne les voitures.
+L’hirondelle coupe le ciel comme des ciseaux. | x=l’hirondelle | ask=À quoi compare-t-on {x} ? | à des ciseaux | à un ciel | à un avion
+La vieille voiture ___ dans la côte. | x=la voiture | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | tousse | roule | monte
+Mon sujet : mon livre | Mon livre est un tapis volant. | Mon livre a cent vingt pages. | Mon livre vient de la bibliothèque.
+Au loin, les montagnes ressemblent à des géants. | x=les montagnes | ask=À quoi compare-t-on {x} ? | à des géants | à des nuages | à des châteaux
+Les vagues ___ sur la plage. | x=les vagues | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | dansent | arrivent | se cassent
+Mon sujet : la fontaine | La fontaine bavarde toute la journée. | La fontaine coule toute la journée. | La fontaine est au milieu de la place.
+Le poulpe ouvre ses bras comme un parapluie. | x=le poulpe | ask=À quoi compare-t-on {x} ? | à un parapluie | à un bras | à une étoile
+La porte du grenier ___. | x=la porte | ask=Quel verbe fait agir {x} comme une personne ? | fill=v | ronchonne | s’ouvre | grince
+-- corrige
+Dans l’aquarium, la méduse flotte comme un voile. | x=la méduse | ask=À quoi compare-t-on {x} ? | à un voile | à un aquarium | à un poisson
+Mon sujet : la bouilloire | La bouilloire chante un air de fête. | La bouilloire chauffe l’eau du thé. | La bouilloire est sur la table.
+Au petit matin, la ville bâille comme un hippopotame. | x=la ville | ask=À quoi compare-t-on {x} ? | à un hippopotame | à un matin | à un lion
+Mon sujet : le sable | Le sable garde la mémoire de mes pas. | Le sable est chaud en été. | Le sable colle à mes pieds.
+La toile d’araignée brille comme un collier de perles. | x=la toile | ask=À quoi compare-t-on {x} ? | à un collier | à une araignée | à un miroir
+Mon sujet : l’ascenseur | L’ascenseur avale les voisins un par un. | L’ascenseur s’arrête au troisième étage. | L’ascenseur est en panne ce soir.
+
+== Je relis et je dis | ch | ask=Quel vers faut-il enlever ? | hint=Je vérifie : tous les vers parlent du même sujet, les mots font voir, le titre va bien. Puis je dis mon poème.
+-- aide
+La mer respire, / la vague se repose, / mon cartable a deux poches, / le phare veille. | hint=Trois vers parlent de la mer. | mon cartable a deux poches | la vague se repose | le phare veille
+L’ogre a faim, / l’ogre a soif, / le bus numéro trois est bleu, / l’ogre mange la lune. | hint=De qui parle le poème ? | le bus numéro trois est bleu | l’ogre mange la lune | l’ogre a soif
+Dans le pré, il y a une fleur. | x=il y a une fleur | ask=Que peut-on écrire à la place de « {x} » pour mieux voir ? | hint=Quelle fleur ? Que fait-elle ? | un coquelicot tremble | on voit une fleur | il y a une chose
+L’oiseau est sur le fil. | x=est | ask=Que peut-on écrire à la place de « {x} » pour mieux voir ? | hint=Que fait l’oiseau sur son fil ? | se balance | se trouve | se situe
+Elle avance avec sa maison, / elle n’est jamais en retard : / elle est déjà chez elle. | ask=Quel titre convient ? | hint=Quel animal porte sa maison ? | La tortue | La fusée | La girafe
+Boum ! Le volcan se fâche ! | ask=Comment dire ce vers ? | hint=Un volcan qui se fâche fait beaucoup de bruit. | d’une voix puissante | d’une voix endormie | en chuchotant
+-- seul
+Un flocon hésite, / deux flocons dansent, / la piscine ouvre à dix heures, / mille flocons chantent. | la piscine ouvre à dix heures | mille flocons chantent | deux flocons dansent
+Le chat va dans l’escalier. | x=va | ask=Que peut-on écrire à la place de « {x} » pour mieux voir ? | se faufile | se rend | se trouve
+Il a six faces et des points, / il roule et décide du jeu. | ask=Quel titre convient ? | Le dé | La toupie | Le puzzle
+« Où es-tu ? Où es-tu ? » / demande l’écho. | ask=Comment dire ces vers ? | comme une question | comme un ordre | comme une liste
+Ma grand-mère est un jardin, / ses mains sentent le thym, / le train est parti à l’heure, / son rire est un matin. | le train est parti à l’heure | ses mains sentent le thym | son rire est un matin
+Au marché, il y a des odeurs. | x=il y a des odeurs | ask=Que peut-on écrire à la place de « {x} » pour mieux voir ? | la menthe chatouille mon nez | on sent plusieurs choses | il y a beaucoup d’odeurs
+Rayée de jaune et de noir, / elle danse devant sa ruche. | ask=Quel titre convient ? | L’abeille | La coccinelle | La girafe
+La nuit glisse, lente, lente, / sur les épaules du parc. | ask=Comment dire ces vers ? | lentement | très vite | en criant
+Dans la forêt, un cerf, / dans la clairière, un faon, / dans ma cuisine, un grille-pain, / dans le terrier, un renard. | dans ma cuisine, un grille-pain | dans la clairière, un faon | dans le terrier, un renard
+La vague arrive sur la plage. | x=arrive | ask=Que peut-on écrire à la place de « {x} » pour mieux voir ? | galope | vient | va
+Ils brillent, ils grincent un peu, / ils sentent le cuir / et la rentrée. | ask=Quel titre convient ? | Les souliers neufs | Les vieux livres | Les gros ballons
+Au galop, au galop, / les nuages sont en retard ! | ask=Comment dire ces vers ? | rapidement | lentement | en bâillant
+Le clown a mis son nez, / le clown a mis ses chaussures, / deux et deux font quatre, / le clown a mis son sourire. | deux et deux font quatre | le clown a mis son nez | le clown a mis son sourire
+J’entends un bruit dehors. | x=un bruit | ask=Que peut-on écrire à la place de « {x} » pour mieux entendre ? | le cri d’un hibou | une chose | un petit son
+Des livres jusqu’au plafond, / et le silence qui tourne les pages. | ask=Quel titre convient ? | La bibliothèque | La piscine | Le marché
+Le fantôme soupire : / « Personne ne joue avec moi… » | ask=Comment dire ces vers ? | d’une voix triste | d’une voix joyeuse | d’une voix fâchée
+La pluie écrit sur les toits, / la pluie écrit sur la mare, / mon cousin a neuf ans, / la pluie signe d’une goutte. | mon cousin a neuf ans | la pluie écrit sur la mare | la pluie signe d’une goutte
+Dans ma main, j’ai une chose. | x=une chose | ask=Que peut-on écrire à la place de « {x} » pour mieux voir ? | un galet tiède | un objet | un truc
+On souffle, / les petites flammes dansent, / un an de plus ! | ask=Quel titre convient ? | L’anniversaire | Le camping | La tempête
+« Silence ! », dit la reine des étoiles. | ask=Comment dire ce vers ? | d’un ton sévère | d’un ton rieur | d’un ton endormi
+-- corrige
+Le matin bâille, / la fenêtre s’étire, / ma règle mesure vingt centimètres, / le café fume. | ma règle mesure vingt centimètres | la fenêtre s’étire | le café fume
+J’ai mis le vent dans un sac, / j’ai mis la mer dans un bol, / la boulangerie est fermée, / j’ai mis la nuit dans ma poche. | la boulangerie est fermée | j’ai mis la mer dans un bol | j’ai mis la nuit dans ma poche
+Deux aiguilles, une pelote, / et l’hiver sera plus doux. | ask=Quel titre convient ? | Le tricot | Le piano | La pêche
+Elle marche derrière moi, / elle s’allonge le soir, / à midi, elle est toute petite. | ask=Quel titre convient ? | Mon ombre | Ma sœur | Ma valise
+Vive la récré ! Vive les billes ! | ask=Comment dire ce vers ? | avec joie | avec ennui | avec tristesse
+Le soleil est dans les branches. | x=est | ask=Que peut-on écrire à la place de « {x} » pour mieux voir ? | joue | se trouve | se situe

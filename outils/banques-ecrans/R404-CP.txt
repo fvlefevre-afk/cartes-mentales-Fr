@@ -1,0 +1,147 @@
+== Qui est-ce ? | ch | ask=Qui est-ce ? | hint=Je cherche la personne ou l’animal.
+-- aide
+Voici Lila. Lila est une fée. | hint=Je lis la deuxième phrase. | une fée | une reine | une vache
+Voici mon ami Tom. Il a sept ans. | hint=Ce n’est pas un animal. | un garçon | un chat | un lion
+Voici Filou. Filou est un petit chien. | hint=Je lis la deuxième phrase. | un chien | un cheval | un ours
+Voici ma tortue Zaza. | ask=Quel est son nom ? | hint=Le nom a une majuscule. | Zaza | tortue | ma
+— | ask=Quelle phrase dit qui est là ? | hint=Je cherche un nom. | Voici Mila la souris. | Elle a un long nez. | Elle est toute grise.
+— | ask=Quelle phrase dit qui est là ? | hint=Je cherche un nom. | Voici Rok le pirate. | Il a un chapeau noir. | Il est sur un bateau.
+-- seul
+Voici Lulu. Lulu est un canard. | un canard | un renard | un lézard
+Voici ma sœur. Elle va à la crèche. | une petite fille | une maîtresse | une poule
+Voici Roméo. C’est le chat de papi. | un chat | un papi | un rat
+Voici Lola. Lola est une petite vache. | une vache | une dame | une poule
+Voici Gaston. Gaston est un vieux roi. | un roi | un âne | un bébé
+Voici Lina. Elle soigne les animaux. | une dame | une tortue | une poupée
+Voici Kiko. Kiko est un singe. | un singe | un tigre | un garçon
+Voici Omar. Il fait du bon pain. | un boulanger | un pilote | un pompier
+Voici mon lapin Coton. | ask=Quel est son nom ? | Coton | lapin | mon
+Voici Nino, mon petit cousin. | ask=Quel est son nom ? | Nino | cousin | petit
+Voici la sorcière Miranda. | ask=Quel est son nom ? | Miranda | sorcière | la
+Voici Grobot, le monstre du lac. | ask=Quel est son nom ? | Grobot | monstre | lac
+Voici le lutin Pipo. | ask=Quel est son nom ? | Pipo | lutin | le
+Voici Rita, la reine des abeilles. | ask=Quel est son nom ? | Rita | reine | abeilles
+— | ask=Quelle phrase dit qui est là ? | Voici Adam le magicien. | Il a une cape rouge. | Il fait des tours.
+— | ask=Quelle phrase dit qui est là ? | Voici ma mamie Rose. | Elle a les yeux verts. | Elle lit un livre.
+— | ask=Quelle phrase dit qui est là ? | Voici Dodo le dinosaure. | Il a une longue queue. | Il est dans la forêt.
+— | ask=Quelle phrase dit qui est là ? | Voici mon voisin Paul. | Il porte une veste. | Il est très grand.
+mo: Voici Sami le clown.
+mo: Voici Nour, ma copine.
+-- corrige
+Voici Tina. Tina est une girafe. | une girafe | une souris | une fille
+Voici Hugo. Il a un casque et une moto. | un motard | un bébé | un hibou
+Voici le géant Tobi. | ask=Quel est son nom ? | Tobi | géant | le
+Voici Perle, ma jument. | ask=Quel est son nom ? | Perle | jument | ma
+— | ask=Quelle phrase va au début ? | Voici mon oncle Léo. | Il aime la soupe. | Il a une barbe rousse.
+— | ask=Quelle phrase va au début ? | Voici Anna la danseuse. | Elle aime sauter. | Elle a une robe bleue.
+
+== Comment est-il ? | ch | hint=Je cherche une couleur, une taille ou une forme.
+-- aide
+Le monstre a un nez vert. | ask=De quelle couleur est son nez ? | hint=Je lis le mot après « nez ». | vert | rouge | bleu
+La fée a une petite bouche. | ask=Quel mot dit la taille ? | hint=Petite ou grande ? | petite | fée | bouche
+Le clown a un nez rond. | ask=Quel mot dit la forme ? | hint=Comme une balle. | rond | clown | nez
+— | ask=Quelle phrase aide à dessiner ? | hint=On doit voir une couleur ou une taille. | Il a un long cou vert. | Il est là ce matin. | Il va bien.
+— | ask=Quelle phrase aide à dessiner ? | hint=On doit voir une couleur ou une taille. | Elle a une grande cape rouge. | Elle dit bonjour à papa. | Elle est très gentille.
+Le pirate a un chapeau ___. | fill=v | ask=Quel mot dit la couleur ? | hint=Je cherche une couleur. | noir | grand | vieux
+-- seul
+Le loup a les yeux jaunes. | ask=De quelle couleur sont ses yeux ? | jaunes | noirs | verts
+La poupée a une robe rose. | ask=De quelle couleur est sa robe ? | rose | grise | bleue
+Papi a une barbe blanche. | ask=De quelle couleur est sa barbe ? | blanche | noire | rousse
+Le lutin a un bonnet vert. | ask=Que porte-t-il sur la tête ? | un bonnet | un casque | une fleur
+Ma sœur a des lunettes rouges. | ask=Que porte-t-elle sur le nez ? | des lunettes | des bottes | un masque
+Le géant a de grands pieds. | ask=Quel mot dit la taille ? | grands | géant | pieds
+La souris a une longue queue. | ask=Quel mot dit la taille ? | longue | souris | queue
+Le bébé a une petite main. | ask=Quel mot dit la taille ? | petite | bébé | main
+La reine a une bague ronde. | ask=Quel mot dit la forme ? | ronde | reine | bague
+Le chat a des oreilles pointues. | ask=Quel mot dit la forme ? | pointues | chat | oreilles
+Le chien a une tache ___. | fill=v | ask=Quel mot dit la couleur ? | noire | petite | ronde
+La sorcière a un nez ___. | fill=v | ask=Quel mot dit la taille ? | long | rouge | froid
+Le lapin a un nez ___. | fill=v | ask=Quel mot dit la couleur ? | rose | doux | petit
+— | ask=Quelle phrase aide à dessiner ? | Il a trois yeux bleus. | Il aime la musique. | Il dort bien la nuit.
+— | ask=Quelle phrase aide à dessiner ? | Elle a des bottes rouges. | Elle va au marché. | Elle rit avec Tom.
+— | ask=Quelle phrase aide à dessiner ? | Il a une grande bouche verte. | Il est encore chez lui. | Il parle à sa maman.
+— | ask=Quelle phrase aide à dessiner ? | Elle a les cheveux courts. | Elle est la première. | Elle connaît Léo.
+— | ask=Quelle phrase aide à dessiner ? | Il porte un pull bleu. | Il pense à papi. | Il a sept ans.
+mo: Le monstre a trois bras.
+mo: Elle a une robe verte.
+-- corrige
+Le dragon a des ailes vertes. | ask=Que voit-on sur son dos ? | des ailes | des cornes | un sac
+La vache a une tache noire. | ask=De quelle couleur est la tache ? | noire | blanche | rousse
+Tom a les cheveux longs. | ask=Quel mot dit la taille ? | longs | cheveux | Tom
+Le roi a un petit nez rond. | ask=Combien de mots disent comment est son nez ? | 2 | 1 | 3
+Il a un pull bleu et un bonnet blanc. | ask=De quelle couleur est son bonnet ? | blanc | bleu | noir
+La tortue a une tête verte et un œil noir. | ask=De quelle couleur est son œil ? | noir | vert | jaune
+
+== Ce qu’il aime | ch | ask=Quelle phrase dit ce qu’il aime ? | hint=Je cherche le mot « aime » ou « adore ».
+-- aide
+Voici Filou le chien. | hint=Je cherche le mot « aime ». | Il aime courir. | Il a une tache. | Il est petit.
+Voici Rok le pirate. | hint=Je cherche le mot « adore ». | Il adore la mer. | Il a une barbe. | Il est sur l’île.
+Voici Lila la fée. | ask=Quelle phrase dit ce qu’elle aime ? | hint=Je cherche le mot « aime ». | Elle aime le miel. | Elle a une cape. | Elle est rousse.
+Le lapin aime les carottes. | ask=Qu’aime-t-il ? | hint=Je lis la fin de la phrase. | les carottes | la soupe | le chocolat
+La sorcière adore danser. | ask=Qu’aime-t-elle faire ? | hint=Je lis la fin de la phrase. | danser | dormir | nager
+Le lion aime ___. | fill=v | ask=Quel mot dit ce qu’il aime faire ? | hint=Je cherche une action. | sauter | la viande | les arbres
+-- seul
+Voici Dodo le dinosaure. | Il aime les fruits. | Il a un long cou. | Il est vert.
+Voici mon ami Tom. | Il aime le foot. | Il a sept ans. | Il est brun.
+Voici Pat le clown. | Il aime faire rire. | Il a un nez rouge. | Il est au cirque.
+Voici le roi Gaston. | Il adore les gâteaux. | Il a une bague. | Il est vieux.
+Voici ma mamie. | ask=Quelle phrase dit ce qu’elle aime ? | Elle aime lire. | Elle a un chat gris. | Elle est assise.
+Voici Zaza la tortue. | ask=Quelle phrase dit ce qu’elle aime ? | Elle adore la salade. | Elle a un petit nez. | Elle est lente.
+Voici Mila la souris. | ask=Quelle phrase dit ce qu’elle aime ? | Elle aime chanter. | Elle a une queue. | Elle est grise.
+Voici Nour. | ask=Quelle phrase dit ce qu’elle aime ? | Elle aime le vélo. | Elle a un sac bleu. | Elle est blonde.
+Le singe aime les bananes. | ask=Qu’aime-t-il ? | les bananes | les singes | les cerises
+Mon chat aime le lait. | ask=Qu’aime-t-il ? | le lait | le thé | le jus
+Papa adore la pluie. | ask=Qu’aime-t-il ? | la pluie | la neige | le vent
+Ma sœur aime dessiner. | ask=Qu’aime-t-elle faire ? | dessiner | courir | lire
+Le canard adore plonger. | ask=Qu’aime-t-il faire ? | plonger | voler | dormir
+Omar aime faire du pain. | ask=Qu’aime-t-il faire ? | du pain | du vélo | de la soupe
+La vache aime ___. | fill=v | ask=Quel mot dit ce qu’elle aime faire ? | marcher | l’herbe | le pré
+Le lutin aime ___. | fill=v | ask=Quel mot dit ce qu’il aime faire ? | grimper | les noix | le miel
+mo: Il aime la confiture.
+mo: Le géant adore les fleurs.
+mo: Elle aime jouer dehors.
+mo: Mon chien aime les os.
+-- corrige
+Voici Kiko le singe. | Il aime les arbres. | Il est tout brun. | Il a une longue queue.
+Voici Anna. | ask=Quelle phrase dit ce qu’elle aime ? | Elle adore la danse. | Elle a six ans. | Elle est petite.
+Le monstre aime les crêpes. | ask=Qu’aime-t-il ? | les crêpes | les pommes | le riz
+Mon frère n’aime pas la soupe. | ask=Aime-t-il la soupe ? | non | oui | on ne sait pas
+Mamie aime le thé et les biscuits. | ask=Combien de choses aime-t-elle ? | 2 | 1 | 3
+Le loup aime chanter sous la lune. | ask=Qu’aime-t-il faire ? | chanter | courir | dormir
+
+== Je relis mon portrait | ch | ask=Que manque-t-il ? | hint=Qui est-ce ? Comment est-il ? Qu’aime-t-il ?
+-- aide
+Voici Tim le lapin. Il aime les carottes. | hint=Peut-on dessiner Tim ? | dire comment il est | dire qui c’est | dire ce qu’il aime
+Voici Lila la fée. Elle a une robe rose. | hint=Lila aime-t-elle danser ? lire ? | dire ce qu’elle aime | dire qui c’est | dire comment elle est
+Il a un nez rouge. Il aime faire rire. | hint=Quel est son nom ? | dire qui c’est | dire comment il est | dire ce qu’il aime
+Voici Filou. Il est noir. | ask=Combien de phrases ? | hint=Je compte les points. | 2 | 1 | 3
+Voici Rok. Il a une barbe. Il aime la mer. | ask=Combien de phrases ? | hint=Je compte les points. | 3 | 2 | 4
+Le clown rit. Il est drôle. | ask=Quels mots ont une majuscule ? | hint=La majuscule est au début de la phrase. | Le et Il | clown et rit | est et drôle
+-- seul
+Voici Dodo. Il aime les fruits. | dire comment il est | dire qui c’est | dire ce qu’il aime
+Voici Sami le clown. Il aime sauter. | dire comment il est | dire ce qu’il aime | dire qui c’est
+Voici ma vache Lola. Elle aime le foin. | dire comment elle est | dire ce qu’elle aime | dire qui c’est
+Voici le lutin Pipo. Il a un bonnet vert. | dire ce qu’il aime | dire comment il est | dire qui c’est
+Voici Nour. Elle a des lunettes rouges. | dire ce qu’elle aime | dire qui c’est | dire comment elle est
+Voici le géant Tobi. Il a de grands pieds. | dire ce qu’il aime | dire comment il est | dire qui c’est
+Il a trois yeux verts. Il aime le riz. | dire qui c’est | dire ce qu’il aime | dire comment il est
+Elle a une longue queue. Elle aime le lait. | dire qui c’est | dire comment elle est | dire ce qu’elle aime
+Il a un pull bleu. Il aime le vélo. | dire qui c’est | dire comment il est | dire ce qu’il aime
+Voici mon papi. | ask=Combien de phrases ? | 1 | 2 | 3
+Il est petit. Il a un nez rond. | ask=Combien de phrases ? | 2 | 1 | 3
+Voici Zaza. Elle est verte. Elle aime l’eau. | ask=Combien de phrases ? | 3 | 2 | 1
+Elle a une cape et un chapeau noir. | ask=Combien de phrases ? | 1 | 2 | 3
+Voici un ours. Son nez est noir. | ask=Quels mots ont une majuscule ? | Voici et Son | un et ours | nez et noir
+Ma sœur rit. Elle a une robe. | ask=Quels mots ont une majuscule ? | Ma et Elle | sœur et rit | une et robe
+Un roi arrive. Sa cape est bleue. | ask=Quels mots ont une majuscule ? | Un et Sa | roi et cape | est et bleue
+Il est long. | ask=Combien de mots dans la phrase ? | 3 | 2 | 4
+Elle a un sac vert. | ask=Combien de mots dans la phrase ? | 5 | 4 | 6
+mo: Il a un nez rond.
+mo: Voici le lion Max.
+-- corrige
+Voici Tina la girafe. Elle aime les feuilles. | dire comment elle est | dire qui c’est | dire ce qu’elle aime
+Voici Adam. Il a un pull noir. | dire ce qu’il aime | dire qui c’est | dire comment il est
+Elle a une bague ronde. Elle aime les livres. | dire qui c’est | dire comment elle est | dire ce qu’elle aime
+Mon chat est gris. Il est doux. Il dort. | ask=Combien de phrases ? | 3 | 2 | 1
+La poule est rousse. Son œil est rond. | ask=Quels mots ont une majuscule ? | La et Son | poule et œil | est et rond
+Le singe a un bonnet. | ask=Combien de mots dans la phrase ? | 5 | 4 | 6

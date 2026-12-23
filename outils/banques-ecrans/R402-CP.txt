@@ -1,0 +1,147 @@
+== Le début du conte | ch | hint=Un conte commence par « Il était une fois ». Puis on dit qui est là et ce qu’il veut.
+-- aide
+Il était une fois un ogre. | ask=Qui est dans le conte ? | hint=Je lis la fin de la phrase. | un ogre | un âne | une fée
+Il était une fois un petit pois. Il veut être grand. | ask=Que veut-il ? | hint=Je lis la deuxième phrase. | être grand | être vert | être petit
+— | ask=Quelle phrase commence un conte ? | hint=Je cherche « Il était une fois ». | Il était une fois un géant. | Le géant dort dans son lit. | Le géant a deux grands pieds.
+Il était une fois une souris. Elle veut un château. | ask=Que veut-elle ? | hint=Je cherche après « Elle veut ». | un château | un fromage | un ami
+Il était une fois une sorcière. | ask=Quelle phrase dit ce qu’elle veut ? | hint=Je cherche « Elle veut ». | Elle veut un balai neuf. | Elle a un gros nez. | Elle est dans sa tour.
+Il était une fois ___. | fill=v | ask=Qui peut être là ? | hint=Je cherche un personnage. | un roi | demain | très vite
+-- seul
+Il était une fois une chèvre. | ask=Qui est dans le conte ? | une chèvre | une vache | un cochon
+Il était une fois un vieux dragon. | ask=Qui est dans le conte ? | un dragon | un lion | un dauphin
+Il était une fois une princesse. | ask=Qui est dans le conte ? | une princesse | un prince | une reine
+Il était une fois trois frères. | ask=Qui est dans le conte ? | trois frères | trois sœurs | deux frères
+Il était une fois un ours. Il veut du miel. | ask=Que veut-il ? | du miel | du pain | du lait
+Il était une fois une grenouille. Elle veut une robe. | ask=Que veut-elle ? | une robe | une mare | une mouche
+Il était une fois un lutin. Il veut un ami. | ask=Que veut-il ? | un ami | un bonnet | un gâteau
+Il était une fois une tortue. Elle veut voler. | ask=Que veut-elle ? | voler | nager | dormir
+Il était une fois un roi. Il veut rire. | ask=Que veut-il ? | rire | manger | partir
+Il était une fois un âne. Il veut lire. | ask=Que veut-il ? | lire | boire | courir
+— | ask=Quelle phrase commence un conte ? | Il était une fois un petit cheval. | Mon cheval mange une pomme. | Le cheval est dans le pré.
+— | ask=Quelle phrase commence un conte ? | Il était une fois une ogresse. | Où est la soupe de l’ogresse ? | L’ogresse fait une bonne soupe.
+— | ask=Quelle phrase commence un conte ? | Il était une fois un sapin qui parle. | Papa coupe le sapin. | Le sapin est dans le jardin.
+Il était une fois un poussin. | ask=Quelle phrase dit ce qu’il veut ? | Il veut voir la ville. | Il est tout jaune. | Il a deux pattes.
+Il était une fois un pirate. | ask=Quelle phrase dit ce qu’il veut ? | Il veut un trésor. | Il a une barbe. | Il est très grand.
+Il était une fois une reine. | ask=Quelle phrase dit ce qu’elle veut ? | Elle veut un jardin de roses. | Elle est assise dans la salle. | Elle a une cape bleue.
+Il était une fois un escargot. | ask=Quelle phrase dit ce qu’il veut ? | Il veut une maison plus grande. | Il est sous une feuille verte. | Il a une petite maison.
+Il était une fois ___ sur un cheval. | fill=v | ask=Qui peut être là ? | un chevalier | dans la nuit | très loin
+Il était une fois ___ dans une cabane. | fill=v | ask=Qui peut être là ? | une vieille dame | sur la route | demain matin
+Il ___ une fois un loup gentil. | fill=v | ask=Quel mot va ici ? | était | veut | dort
+-- corrige
+Il était une fois un mouton. Il veut un pull. | ask=Que veut-il ? | un pull | un lit | un bain
+Il était une fois une girafe. | ask=Qui est dans le conte ? | une girafe | une gazelle | un zèbre
+— | ask=Quelle phrase commence un conte ? | Il était une fois un vieux chat. | Le vieux chat aime le lait. | Ce chat est à ma voisine.
+Il était une fois un petit nuage. | ask=Quelle phrase dit ce qu’il veut ? | Il veut toucher la mer. | Il est blanc et doux. | Il est dans le ciel.
+Il était une fois une fourmi. Elle veut chanter. | ask=Que veut-elle ? | chanter | sauter | danser
+Il était une fois deux lapins. | ask=Qui est dans le conte ? | deux lapins | deux lutins | trois lapins
+
+== En chemin | ch | ask=Qui rencontre-t-on ? | hint=En chemin, le héros rencontre un nouveau personnage.
+-- aide
+En chemin, le roi voit une vache. | hint=Qui est sur le chemin ? Le roi voit… | une vache | un roi | une poule
+En chemin, Lila rencontre un géant. | hint=Lila n’est plus seule. | un géant | une sorcière | un lapin
+La poule va à la mer. ___, elle voit un chien. | fill=v | ask=Quels mots vont ici ? | hint=Elle marche sur le chemin. | En chemin | Il était une fois | Dans son lit
+Le chat et le coq vont au château. En chemin, ils voient ___. | fill=v | ask=Quel personnage est nouveau ? | hint=Il n’est pas encore là. | un âne | le chat | le coq
+Un lutin va dans la forêt. | ask=Quelle phrase dit la rencontre ? | hint=Un nouveau personnage arrive. | En chemin, il voit une biche. | Il a un petit sac vert. | Il veut un grand arbre.
+En chemin, la fée voit un ours. L’ours pleure. | hint=C’est un animal qui pleure. | un ours | une fée | une dame
+-- seul
+En chemin, Milo rencontre une chèvre. | une chèvre | un cheval | un mouton
+En chemin, la petite souris voit un éléphant. | un éléphant | une souris | un serpent
+En chemin, le prince voit une vieille dame. | une vieille dame | un vieux roi | une petite fille
+En chemin, Zélie rencontre trois canards. | trois canards | trois cochons | deux canards
+En chemin, l’escargot rencontre une fourmi. | une fourmi | un escargot | une abeille
+En chemin, l’ogre voit un petit garçon. | un petit garçon | un petit chien | une ogresse
+En chemin, le pain rond rencontre un lièvre. | un lièvre | un pain | un loup
+La grenouille va au bal. ___, elle voit un crapaud. | fill=v | ask=Quels mots vont ici ? | En chemin | À la maison | Il était une fois
+Un pirate va sur la colline. ___, il voit un singe. | fill=v | ask=Quels mots vont ici ? | En chemin | Dans son bain | Il était une fois
+L’oie et le bouc vont au moulin. En chemin, ils voient ___. | fill=v | ask=Quel personnage est nouveau ? | un cochon | l’oie | le bouc
+Le lion et le rat vont au lac. En chemin, ils voient ___. | fill=v | ask=Quel personnage est nouveau ? | une tortue | le rat | le lion
+La reine et le chat vont au marché. En chemin, ils voient ___. | fill=v | ask=Quel personnage est nouveau ? | un lutin | la reine | le chat
+La vache, l’âne et le coq vont à la ville. En chemin, ils voient ___. | fill=v | ask=Quel personnage est nouveau ? | une brebis | l’âne | le coq
+Le dragon va à la montagne. | ask=Quelle phrase dit la rencontre ? | En chemin, il voit un pinson. | Il a une longue queue. | Il veut du feu.
+La princesse va au puits. | ask=Quelle phrase dit la rencontre ? | En chemin, elle voit un crapaud. | Elle a un seau et une corde. | Elle veut de l’eau bien claire.
+Un petit ours va au village. | ask=Quelle phrase dit la rencontre ? | En chemin, il voit un hibou. | Il a un bonnet rouge. | Il veut un gros gâteau.
+Une fée va chez le roi. | ask=Quelle phrase dit la rencontre ? | En chemin, elle voit un papillon. | Elle a une robe et une cape. | Elle veut parler au roi.
+En chemin, le poussin voit un renard. Le renard dort. | un renard | un poussin | un canard
+En chemin, le chevalier voit une grotte. Dans la grotte, il y a un dragon. | un dragon | un chevalier | un cheval
+En chemin, la sorcière rencontre un petit balai qui parle. | un balai | un sapin | un robot
+-- corrige
+En chemin, Sacha rencontre un pingouin. | un pingouin | un pigeon | un requin
+En chemin, la biche voit deux oiseaux. | deux oiseaux | deux biches | un oiseau
+Le loup et la chèvre vont à la fête. En chemin, ils voient ___. | fill=v | ask=Quel personnage est nouveau ? | un chat | la chèvre | le loup
+Un géant va au pont. | ask=Quelle phrase dit la rencontre ? | En chemin, il voit un nain. | Il a de très grands pieds. | Il veut passer le pont.
+Le mouton va à l’école. ___, il voit un cochon. | fill=v | ask=Quels mots vont ici ? | En chemin | Dans son lit | Il était une fois
+En chemin, l’âne rencontre une abeille. | une abeille | un âne | une mouche
+
+== Ce qui revient | ch | hint=Dans le conte, des phrases reviennent à chaque rencontre.
+-- aide
+Le chat dit : « Viens ! » L’âne dit : « Viens ! » Le coq dit : « Viens ! » | ask=Quel mot revient ? | hint=Je lis ce que dit chaque animal. | Viens | âne | coq
+« Où vas-tu ? » demande le chien. | ask=Que répond la poule ? | hint=Le chien veut savoir où. | « Je vais à la mer. » | « J’ai un panier. » | « Je suis une poule. »
+« Où vas-tu ? » demande l’âne. | ask=Qui parle ? | hint=Je lis après « demande ». | l’âne | le coq | la poule
+« Je viens avec toi ! » dit le mouton. | ask=Que font-ils alors ? | hint=Le mouton veut venir. | Ils partent ensemble. | Ils se disent au revoir. | Le mouton reste au pré.
+Le nain dit : « J’ai faim ! » L’ogre dit : « J’ai faim ! » Le géant dit : ___ | fill=v | ask=Quelle phrase revient ? | hint=Le géant dit la même chose. | « J’ai faim ! » | « J’ai froid ! » | « J’ai peur ! »
+La souris tire, tire. Le chat tire, tire. Le chien ___. | fill=v | ask=Quels mots reviennent ? | hint=Le chien fait la même chose. | tire, tire | dort, dort | rit, rit
+-- seul
+« Où vas-tu ? » demande le canard. | ask=Que répond l’ours ? | « Je vais au lac. » | « J’ai deux frères. » | « Je suis très grand. »
+« Que cherches-tu ? » demande la fée. | ask=Que répond le lutin ? | « Je cherche ma clé. » | « Je vais très bien. » | « J’ai cinq ans. »
+« Qui es-tu ? » demande le roi. | ask=Que répond la fille ? | « Je suis Lili. » | « Je vais au bois. » | « Il fait beau. »
+« Où vas-tu ? » demande la vache. | ask=Qui parle ? | la vache | la poule | le cheval
+« Je vais voir le roi », dit le singe. | ask=Qui parle ? | le singe | le roi | la reine
+« Viens avec moi », dit la chèvre au bouc. | ask=Qui parle ? | la chèvre | le bouc | le loup
+Le coq dit : « Cours ! » Le chat dit : « Cours ! » Le rat dit : « Cours ! » | ask=Quel mot revient ? | Cours | chat | rat
+Le vent souffle : « Ouh ! » La nuit souffle : « Ouh ! » Le loup souffle : « Ouh ! » | ask=Quel mot revient ? | Ouh | vent | nuit
+« Toc, toc ! » fait l’ours. « Toc, toc ! » fait le loup. « Toc, toc ! » fait la biche. | ask=Quels mots reviennent ? | Toc, toc | l’ours | la biche
+La poule dit : « Pas moi ! » Le chien dit : « Pas moi ! » Le chat dit : ___ | fill=v | ask=Quelle phrase revient ? | « Pas moi ! » | « Bravo ! » | « Bonne nuit ! »
+Le rat dit : « Ouvre-moi ! » La biche dit : « Ouvre-moi ! » Le cerf dit : ___ | fill=v | ask=Quelle phrase revient ? | « Ouvre-moi ! » | « Au revoir ! » | « Merci ! »
+L’âne dit : « Trop petit ! » La vache dit : « Trop petit ! » Le cheval dit : ___ | fill=v | ask=Quelle phrase revient ? | « Trop petit ! » | « Trop chaud ! » | « Trop salé ! »
+Le lapin saute, saute. La puce saute, saute. Le crapaud ___. | fill=v | ask=Quels mots reviennent ? | saute, saute | mange, mange | nage, nage
+Papi souffle, souffle. Mamie souffle, souffle. Le petit garçon ___. | fill=v | ask=Quels mots reviennent ? | souffle, souffle | pleure, pleure | ronfle, ronfle
+« Je viens avec toi ! » dit le crabe. | ask=Que font-ils alors ? | Ils vont au port ensemble. | Le crabe reste sous l’eau. | Ils ne se parlent plus.
+« Monte sur mon dos ! » dit le cygne au rat. | ask=Que fait alors le rat ? | Il monte sur le cygne. | Il se cache dans un trou. | Il porte le cygne.
+« Tu as faim ? Prends mon pain ! » dit la dame au nain. | ask=Que fait alors le nain ? | Il mange le pain. | Il donne une pomme. | Il lave le pain.
+En chemin, il voit un cerf. En chemin, il voit un rat. ___, il voit une taupe. | fill=v | ask=Quels mots reviennent ? | En chemin | Dans l’eau | Un matin
+Et ils partent à deux. Et ils partent à trois. Et ils partent à ___. | fill=v | ask=Un ami arrive encore. Quel mot va ici ? | quatre | deux | trois
+« Non, non et non ! » dit la mère. « Non, non et non ! » dit le père. Le bébé dit : ___ | fill=v | ask=Quelle phrase revient ? | « Non, non et non ! » | « Oui, papa ! » | « Encore du lait ! »
+-- corrige
+« Où vas-tu ? » demande le lion. | ask=Que répond le zèbre ? | « Je vais à la rivière. » | « Je suis noir et blanc. » | « J’ai quatre pattes. »
+« J’ai froid », dit la cigale à la fourmi. | ask=Qui parle ? | la cigale | la fourmi | la mouche
+Le roi dit : « Plus haut ! » La reine dit : « Plus haut ! » Le prince dit : ___ | fill=v | ask=Quelle phrase revient ? | « Plus haut ! » | « Plus bas ! » | « Trop tard ! »
+La fille pousse, pousse. Le garçon pousse, pousse. Le géant ___. | fill=v | ask=Quels mots reviennent ? | pousse, pousse | chante, chante | compte, compte
+« Je viens avec toi ! » dit le pigeon. | ask=Que font-ils alors ? | Ils volent à deux. | Le pigeon dort au nid. | Le pigeon dit non.
+Le nain dit : « Chut ! » La fée dit : « Chut ! » L’ogre dit : « Chut ! » | ask=Quel mot revient ? | Chut | fée | ogre
+
+== Je relis mon conte | ch | hint=Je lis tout. Il y a un début, une rencontre et une suite. La majuscule est au début, le point à la fin.
+-- aide
+mo: Il était une fois un loup. | hint=La majuscule d’abord : Il. Le point à la fin : loup.
+mo: En chemin, il voit un âne. | hint=La majuscule d’abord : En. Le point à la fin : âne.
+mo: Alors ils partent ensemble. | hint=La majuscule d’abord : Alors. Le point à la fin : ensemble.
+Il était une fois un coq. Il veut un ami. | ask=Combien de phrases ? | hint=Je compte les points. | 2 | 1 | 3
+En chemin, il voit un chien. Alors ils jouent. | ask=Quels mots ont une majuscule ? | hint=La majuscule est au début de la phrase. | En et Alors | chemin et chien | voit et jouent
+Il était une fois un ogre très gros. | ask=Quelle phrase vient après ? | hint=On parle encore de l’ogre. | Il veut une grande marmite. | Il était une fois un robot. | La fille va à la piscine.
+-- seul
+mo: Il était une fois un robot.
+mo: Il veut une petite sœur.
+mo: En chemin, il voit un crapaud.
+mo: Le lutin demande un gâteau.
+mo: Je viens avec toi !
+mo: Alors le géant ouvre la porte.
+mo: La fée donne une clé.
+mo: Et ils partent à trois.
+Il était une fois un nain. Il veut un cheval. En chemin, il voit une fée. | ask=Combien de phrases ? | 3 | 2 | 4
+En chemin, la biche rencontre un vieux hibou. | ask=Combien de phrases ? | 1 | 2 | 3
+Le lion dit oui. Alors ils partent. | ask=Combien de phrases ? | 2 | 1 | 3
+La poule marche. Un canard arrive. | ask=Quels mots ont une majuscule ? | La et Un | poule et canard | marche et arrive
+Le roi a froid. La dame lui donne une cape. | ask=Quels mots ont une majuscule ? | Le et La | roi et dame | froid et cape
+Il était une fois un vieux chien. | ask=Quelle phrase vient après ? | Il veut une maison. | Il était une fois une moto. | Le bus est en panne.
+Il était une fois une princesse très gaie. | ask=Quelle phrase vient après ? | Elle veut un cheval blanc. | Papi lave la voiture. | Il était une fois un bus.
+En chemin, le chat voit une taupe. | ask=Quelle phrase vient après ? | « Où vas-tu ? » demande la taupe. | Il était une fois un bateau. | Zoé fait du vélo dans la cour.
+« Viens avec moi ! » dit l’ours au lapin. | ask=Quelle phrase vient après ? | Alors ils partent ensemble. | Il était une fois une ourse. | Sami a un ballon neuf.
+Le lutin n’a plus de pain. Une vieille dame passe. | ask=Quelle phrase vient après ? | Elle lui donne du pain. | Le train entre dans la gare. | Il était une fois un avion.
+Le petit âne veut voir la neige. | ask=Quelle phrase vient après ? | En chemin, il voit une oie. | Il était une fois un âne. | Maman lit un livre.
+Le chevalier est devant la grotte. Le dragon dort. | ask=Quelle phrase vient après ? | Alors il entre sans bruit. | Il était une fois une épée. | Lola va à la boulangerie.
+-- corrige
+Il était une fois une tortue. Elle veut courir vite. | ask=Combien de phrases ? | 2 | 3 | 1
+Le nain rit. Il a une idée. | ask=Quels mots ont une majuscule ? | Le et Il | nain et rit | une et idée
+La sorcière cherche son chat. | ask=Quelle phrase vient après ? | En chemin, elle voit un hibou. | Il était une fois une sorcière. | Tom lave ses mains.
+« Je vais au moulin », dit la poule au rat. | ask=Quelle phrase vient après ? | « Je viens avec toi ! » dit le rat. | Il était une fois un moulin. | La maîtresse ferme la classe.
+Un crabe marche. Il voit une étoile. Il est content. | ask=Combien de phrases ? | 3 | 2 | 1
+Il était une fois un petit roi. | ask=Quelle phrase vient après ? | Il veut une grande couronne. | Il était une fois un petit pot. | Le chien de Léa a soif.

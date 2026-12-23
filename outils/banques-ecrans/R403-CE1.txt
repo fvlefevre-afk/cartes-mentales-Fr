@@ -1,0 +1,184 @@
+== Ce que je sais déjà | ch | hint=Je relis le début : qui ? où ? quand ? Que vient-il de se passer ?
+-- aide
+Un soir d’orage, Lison a trouvé un petit dragon mouillé devant sa porte. | ask=Qui sera dans la suite ? | hint=De qui parle le début ? | Lison et le dragon | un pompier et son chat | une reine et un roi
+Tarek jouait au bord de l’étang. Une main verte a attrapé son bateau. | ask=Où commence la suite ? | hint=Où est Tarek ? | au bord de l’étang | dans sa chambre | au supermarché
+Il était minuit. Toute la maison dormait, sauf Rose. | ask=À quel moment commence la suite ? | hint=Je cherche l’heure. | au milieu de la nuit | à midi | pendant la récréation
+Ravi a ouvert la lettre. Elle était écrite à l’encre rouge. | ask=Que ne sait-on pas encore ? | hint=Le début ne le dit pas. | ce que dit la lettre | la couleur de l’encre | qui a ouvert la lettre
+J’étais seul dans le grenier quand la malle a bougé. | ask=Qui raconte l’histoire ? | hint=Je cherche le petit mot : « J’ ». | le personnage lui-même | la malle | une vieille dame
+Zélie avait les deux bras dans le plâtre. Un voleur est entré. | ask=Qu’est-ce que Zélie ne peut pas faire dans la suite ? | hint=Je pense à ses bras. | attraper le voleur avec ses mains | crier très fort | courir chez les voisins
+-- seul
+Dans le train, Paulin a vu un loup avec un chapeau. | ask=Où commence la suite ? | dans le train | dans la forêt | à l’école
+Sur la colline, Maud et Achille regardaient la fusée brûler. | ask=Où commence la suite ? | sur la colline | dans la fusée | sous la mer
+Ce matin-là, le boulanger a trouvé une clé dans la farine. | ask=Qui sera dans la suite ? | le boulanger | le dentiste | la maîtresse
+Mon frère et moi, nous étions cachés sous le lit. Les pas approchaient. | ask=Qui raconte l’histoire ? | un des deux enfants | le lit | celui qui marche
+Je suis une vieille horloge. Hier, un voleur est entré dans le salon. | ask=Qui raconte l’histoire ? | l’horloge | le voleur | le salon
+Clovis marchait dans le désert. Il n’avait plus d’eau. | ask=De quoi a-t-il besoin dans la suite ? | de trouver à boire | de trouver un manteau | de nager un peu
+Une panthère était assise sur le bureau de la directrice. | ask=Que ne sait-on pas encore ? | pourquoi elle est là | où elle est assise | de quel animal on parle
+Une voix a chuchoté : « Ne bouge plus. » | ask=Que ne sait-on pas encore ? | qui parle | si la voix parle fort | ce que dit la voix
+Le capitaine a perdu sa jambe de bois dans la tempête. | ask=Qu’est-ce qui sera difficile pour lui dans la suite ? | marcher | parler | écouter
+La neige bloquait la porte de la cabane. | ask=Que ne peuvent pas faire les enfants tout de suite ? | sortir par la porte | allumer un feu | parler ensemble
+Le vélo d’Anton a dérapé. Son genou saignait un peu. | ask=Que sait-on déjà ? | Anton est tombé. | Anton a gagné la course. | Anton est à la piscine.
+Sidonie avait promis de ne rien dire. | ask=Que sait-on déjà ? | Elle a un secret. | Elle parle à tout le monde. | Elle a perdu sa voix.
+Le chat de Nils savait parler, mais seulement le mardi. C’était lundi. | ask=Que sait-on déjà ? | Le chat ne parle pas ce jour-là. | Le chat parle tous les jours. | Nils n’a pas de chat.
+Dans la tente, Awa et Léon ont entendu un grognement. | ask=À quel endroit se passe ce début ? | dans une tente | dans un zoo | dans une cuisine
+C’était la veille de la fête. Le gâteau avait disparu. | ask=À quel moment commence la suite ? | la veille de la fête | le jour de la fête | une semaine après la fête
+Au petit matin, Rémi a trouvé des traces de pas sur le plafond. | ask=Qu’est-ce qui est étrange ? | Les traces sont au plafond. | Rémi a des pieds. | C’est le matin.
+La lampe s’est éteinte. J’ai serré la main de mon grand-père. | ask=Qui est là avec l’enfant ? | son grand-père | sa maîtresse | personne
+La petite sorcière ne savait voler qu’à l’envers. | ask=Que faut-il se rappeler dans la suite ? | Elle vole à l’envers. | Elle vole très haut. | Elle ne vole jamais.
+Le trésor était au fond du puits, et Oscar avait le vertige. | ask=Pourquoi est-ce difficile pour Oscar ? | Il a peur de descendre. | Il ne sait pas où est le trésor. | Il n’aime pas les trésors.
+La fée avait donné un seul souhait à Romy. | ask=Combien de souhaits a Romy dans la suite ? | un | deux | trois
+-- corrige
+Le ballon volait au-dessus de la mer. La corde a craqué. | ask=Où sont les personnages au début de la suite ? | dans les airs | sur une plage | dans une gare
+Je n’avais jamais vu un chien aussi bleu. | ask=Qui raconte l’histoire ? | une personne qui dit « je » | un chien bleu | le voisin du chien
+Le gardien a fermé le zoo. Dora était encore dedans. | ask=Pourquoi veut-on lire la suite ? | Dora est enfermée. | Le gardien est gentil. | Le zoo a des lions.
+Une ombre géante couvrait le village. | ask=Que ne sait-on pas encore ? | d’où vient l’ombre | la taille de l’ombre | où est l’ombre
+Le petit robot n’avait que cinq minutes pour sauver la ville. | ask=Que faut-il se rappeler ? | Il doit faire vite. | Il a tout son temps. | Il est très grand.
+Ce jour-là, Hector avait un pied dans chaque barque. | ask=Que va-t-il sans doute se passer ? | Il va tomber à l’eau. | Il va monter à cheval. | Il va manger une barque.
+
+== La bonne suite | ch | ask=Quelle phrase continue l’histoire ? | hint=Mêmes personnages, même lieu, et tout de suite après.
+-- aide
+Lison a pris le petit dragon dans ses bras. Il tremblait. | hint=Que faire pour un animal qui a froid ? | Elle a posé une couverture sur lui. | Elle a acheté des timbres. | La baleine a chanté toute la nuit.
+Tarek a tiré sur la ficelle. La main verte a tiré aussi. | hint=Il faut parler de Tarek ou de la main. | Une grenouille géante est sortie de l’eau. | La sorcière a rangé sa cuisine. | Le train est parti à l’heure.
+Rose a posé l’oreille contre la porte. | hint=Pourquoi pose-t-on l’oreille contre une porte ? | Elle a entendu deux voix. | Elle a goûté la soupe. | Le soleil brillait sur la plage.
+Le papier brûlait déjà. Ravi avait un verre d’eau. | hint=À quoi sert l’eau ? | Il a jeté l’eau sur le papier. | Il a bu l’eau en dansant. | Il a planté un sapin.
+La malle a bougé encore une fois. Alors j’ai soulevé le couvercle. | hint=On garde « je » et la malle. | Dedans, j’ai trouvé un petit singe. | Dehors, il a trouvé un petit singe. | Léo a mangé une poire dans le bus.
+Le voleur avançait dans le noir. Zélie a poussé le sac de billes du pied. | hint=Que se passe-t-il quand on marche sur des billes ? | Le voleur a glissé. | Le voleur a neigé. | Le facteur a sonné chez papi.
+-- seul
+Le loup au chapeau a regardé Paulin. | « Est-ce que cette place est libre ? » a-t-il demandé. | La pluie tombait sur le toit de l’usine. | Marie a cueilli des cerises au jardin.
+Le boulanger a tourné la clé dans la petite porte. | Derrière la porte, il y avait un escalier. | Derrière la vache, il y avait un pré. | Demain, il y aura des croissants.
+Les pas se sont arrêtés devant notre lit. | Mon frère a serré ma main. | Leur sœur a serré sa main. | La fusée est arrivée sur la Lune.
+Une fumée violette est montée de la marmite. | La sorcière a toussé. | Le chameau a traversé le désert. | L’équipe a marqué un but.
+La panthère a sauté du bureau. | La directrice est montée sur une chaise. | La mer est montée jusqu’au phare. | Le cirque est arrivé en ville.
+Clovis a vu un palmier au loin. | Il a marché vers le palmier. | Il a nagé dans la neige. | Il a fermé son cahier de maths.
+Dora a appelé, mais le gardien était déjà loin. | Alors une girafe a baissé la tête vers elle. | Alors le gardien a répondu tout de suite. | Alors Paul a gagné un vélo.
+La cabane était dans l’arbre. L’échelle est tombée. | Les enfants étaient coincés en haut. | Les enfants étaient dans la cave. | L’échelle a mangé une pomme.
+L’œuf a craqué au milieu de la table. | Un petit bec est apparu. | Une grande voiture est passée. | La table a pondu un œuf.
+Le magicien a coupé la corde en deux. | Il a soufflé, et la corde était entière. | Il a soufflé, et la mer était salée. | Le voisin a soufflé ses bougies.
+Le petit robot a appuyé sur le bouton rouge. | Toutes les lumières se sont allumées. | Tous les enfants avaient six ans. | Une dame a tricoté des gants.
+Une vague a emporté le château de sable d’Anouk. | Elle a commencé un autre château, plus loin. | Elle a balayé la neige de son balcon. | Le château avait mille fenêtres en verre.
+Le cheval a refusé d’avancer. Il regardait le buisson. | Un petit renard était caché derrière. | Une baleine était cachée derrière. | Le cheval a fermé la fenêtre du salon.
+Hector est tombé dans l’eau. | Un phoque a poussé Hector vers le bord. | Un phoque a poussé Hector vers le tableau. | Un écolier a taillé son crayon.
+Ma dent est tombée dans la soupe. | Mamie a cherché avec une cuillère. | Mamie a cherché avec une pelle. | Mamie a cherché dans le garage.
+Mirza le chien aboyait devant le mur. | Marcel a touché une pierre et le mur a bougé. | Marcel a touché une vague et la mer a bougé. | Le mur aboyait devant Mirza le chien.
+Le taxi volant est passé au-dessus du toit. | « Montez vite ! » a crié le chauffeur. | « Il faut réviser vos tables ! » a crié la poire. | La poule a couvé sous le toit.
+L’épouvantail a levé un bras. | Tous les corbeaux se sont envolés. | Tous les poissons ont chanté. | La maîtresse a effacé le tableau.
+Le bonhomme de neige est entré dans la cuisine. | Il a commencé à fondre. | Il a commencé à neiger dans la mer. | Il a mangé le soleil.
+« Suis-moi », a dit la lumière bleue. | Inès a marché derrière la lumière. | Inès a marché sur sa tartine. | La lumière verte dormait dans la mare.
+-- corrige
+Le géant a posé Lulu sur son épaule. | ask=Quelle suite garde Lulu et le géant ? | De là-haut, Lulu voyait toute la ville. | De là-haut, Marc voyait la mer. | Le lutin est entré dans le terrier.
+Le bateau s’est arrêté devant l’île. | ask=Quelle suite garde le même lieu ? | Les marins ont sauté sur le sable. | Les marins ont pris le métro. | Les marins étaient en classe.
+La porte du château s’est ouverte toute seule. | ask=Quelle suite vient juste après ? | Jo a passé la tête par la porte. | Cent ans plus tard, Jo était vieux. | La veille, Jo dormait encore.
+Le singe a volé les lunettes de Félicie. | ask=Pourquoi « Elle voyait tout flou » est-il une bonne suite ? | Elle n’a plus ses lunettes. | Elle aime les singes. | Le singe est loin.
+Le pont a craqué sous les pieds de Bruno. | ask=Pourquoi « Il a couru vers la rive » est-il une bonne suite ? | Il échappe au danger. | Il aime les rivières. | Il a oublié le pont.
+La nuit tombait sur la forêt. Emma était perdue. | ask=Pourquoi « Il était midi » est-il une mauvaise suite ? | Le début se passe le soir. | Emma est une fille. | La forêt est grande.
+
+== Toujours au passé | ch | ask=Le début est au passé. Quel verbe garde le passé ? | fill=v | hint=Mon histoire a commencé au passé : ma suite reste au passé.
+-- aide
+Lison a donné du lait au dragon. Il ___ tout le bol. | hint=avaler au passé composé : avoir + avalé. | a avalé | avale | avalera
+Le dragon était petit. Ses ailes ___ dorées. | hint=être à l’imparfait, avec « ses ailes ». | étaient | sont | seront
+Tarek a reculé. La grenouille ___ près de lui. | hint=sauter au passé composé : avoir + sauté. | a sauté | saute | sautera
+Nous avons ouvert la grille. Alors nous ___ dans le parc. | hint=entrer au passé composé : être + entrés. | sommes entrés | entrons | entrerons
+Hier, tu as trouvé la carte. Puis tu ___ le trésor. | hint=chercher au passé composé, avec « tu ». | as cherché | cherches | chercheras
+Rose n’osait pas entrer. Son cœur ___ très fort. | hint=cogner à l’imparfait. | cognait | cogne | cognera
+-- seul
+Le loup a enlevé son chapeau. Il ___ de longues oreilles roses. | avait | a | aura
+Le boulanger a descendu l’escalier. En bas, il ___ froid. | faisait | fait | fera
+La panthère a bâillé. Puis elle ___ la main de la directrice. | a léché | lèche | léchera
+Les pirates ont levé l’ancre. Le bateau ___ vers le sud. | a filé | file | filera
+La fumée a disparu. À la place, il y ___ un canard bleu. | avait | a | aura
+Clovis est arrivé au palmier. Il ___ de l’eau fraîche. | a trouvé | trouve | trouvera
+La girafe a baissé la tête. Dora ___ sur son cou. | est montée | monte | montera
+Mon frère tremblait. Moi, je ___ les yeux. | fermais | ferme | fermerai
+Les enfants ont lancé une corde. Un voisin ___ la corde. | a attrapé | attrape | attrapera
+La porte était bloquée. Vous ___ de toutes vos forces. | avez poussé | poussez | pousserez
+Le poussin est sorti de l’œuf. Il ___ trois yeux. | avait | a | aura
+Le roi a goûté le gâteau. Il ___ de joie. | a crié | crie | criera
+Le train était arrêté. Les voyageurs ___ sur le quai. | attendaient | attendent | attendront
+J’ai soufflé sur la bougie. Alors une fée ___ dans la fumée. | est arrivée | arrive | arrivera
+La lune brillait. Des souris ___ sur le toit. | dansaient | dansent | danseront
+Nous étions fatigués, mais nous ___ jusqu’au bout. | avons marché | marchons | marcherons
+Le taxi volant a démarré. Mes cheveux ___ dans le vent. | flottaient | flottent | flotteront
+Marcel a tourné la pierre. Un passage secret ___ derrière le mur. | était | est | sera
+Le clown pleurait. Une petite fille ___ une fleur au clown. | a donné | donne | donnera
+Les corbeaux sont partis. Le champ ___ silencieux. | était | est | sera
+-- corrige
+Le renard a volé la clé. Puis il a creusé un trou. | fill= | ask=Pourquoi écrire « a creusé » ? | Le début est au passé. | Le renard creuse demain. | Il y a deux renards.
+Je marche dans la neige. J’entends un cri. | fill= | ask=Ce début est au présent. Quelle suite reste au présent ? | Je tourne la tête. | J’ai tourné la tête. | Je tournerai la tête.
+Le vent soufflait. La barque a chaviré. | fill= | ask=Quelle suite reste au passé ? | Tout le monde a nagé vers la plage. | Tout le monde nage vers la plage. | Tout le monde nagera vers la plage.
+Victor a frappé. Personne n’a répondu. | fill= | ask=Quelle suite reste au passé ? | Il a poussé la porte. | Il pousse la porte. | Il poussera la porte.
+La sirène chantait. Les marins écoutaient. | fill= | ask=Quand se passe cette histoire ? | dans le passé | maintenant | plus tard
+Autrefois, un ours gardait ce pont. | fill= | ask=Quelle suite reste au passé ? | Il demandait du miel aux voyageurs. | Il demande du miel aux voyageurs. | Il demandera du miel aux voyageurs.
+
+== D’abord, puis, enfin | ch | hint=D’abord : juste après le début. Puis : une surprise ou une action. Enfin : la fin de l’histoire.
+-- aide
+Le dragon avait faim. ___, Lison a préparé une soupe. Puis elle a posé le bol par terre. | fill=v | ask=Quel petit mot convient ? | hint=C’est la première action. | D’abord | Enfin | Demain
+Tarek a parlé à la grenouille, ___ elle a rendu le bateau. | fill=v | ask=Quel petit mot convient ? | hint=C’est l’action d’après. | puis | autrefois | demain
+Rose a regardé partout. ___, elle a trouvé un petit chat sous l’armoire. | fill=v | ask=Quel petit mot convient ? | hint=La recherche est terminée. | Enfin | D’abord | Demain
+Début : un éléphant est entré dans l’école. | ask=Quelle action vient tout de suite après ? | hint=Que font les élèves en le voyant ? | Les élèves ont crié de surprise. | L’éléphant est rentré au zoo le soir. | On a raconté cette journée aux parents.
+Début : la voiture de papi était en panne. Suite : papi a réparé le moteur. | ask=Quelle est la meilleure fin ? | hint=Le moteur est réparé. | La voiture a démarré et papi a chanté. | La voiture était toujours en panne. | Papi avait une vieille voiture.
+Suite : un ours a aidé les enfants perdus. | ask=Quelle phrase peut finir l’histoire ? | hint=Les enfants ne sont plus perdus. | Les enfants ont retrouvé leur maison. | Les enfants ont vu un ours arriver. | Les enfants ne savaient plus où aller.
+-- seul
+Le coffre était lourd. ___, nous avons tiré la corde. Puis nous avons appelé papa. | fill=v | ask=Quel petit mot convient ? | D’abord | Enfin | Demain
+___, la fée a essuyé sa baguette. Ensuite, elle a prononcé la formule. | fill=v | ask=Quel petit mot convient ? | D’abord | Enfin | Autrefois
+Le pirate a compté dix pas, ___ il a planté sa pelle. | fill=v | ask=Quel petit mot convient ? | puis | autrefois | demain
+D’abord, Sasha a caché la lettre. ___, quelqu’un a sonné. | fill=v | ask=Quel petit mot convient ? | Ensuite | D’abord | Demain
+Le brouillard a duré trois jours. ___, le bateau a vu le phare. | fill=v | ask=Quel petit mot convient ? | Enfin | D’abord | Demain
+Awa et Léon étaient cachés sous la couverture. ___, la tente s’est ouverte ! | fill=v | ask=Quel petit mot annonce la surprise ? | Soudain | D’abord | Autrefois
+Le chat de Nils a attendu toute la nuit. ___, mardi est arrivé et il a parlé. | fill=v | ask=Quel petit mot convient ? | Enfin | D’abord | Autrefois
+Début : le chien d’Agathe a disparu. | ask=Quelle action vient tout de suite après ? | Agathe a appelé son chien. | Agathe a félicité son chien. | Le chien était de retour.
+Début : une soucoupe volante est tombée dans le jardin. | ask=Quelle action vient tout de suite après ? | Une petite porte s’est ouverte. | La soucoupe est repartie. | Le jardin était très grand.
+Début : le lion du cirque s’est échappé. | ask=Quelle action vient tout de suite après ? | Le dompteur a couru derrière lui. | Le lion est revenu dans sa cage. | Le cirque a quitté la ville.
+Début : une étoile est tombée dans le verre de Gaston. | ask=Quelle action vient tout de suite après ? | L’eau a commencé à briller. | L’étoile est repartie dans le ciel. | Gaston n’oubliera jamais son étoile.
+Début : les moutons étaient tous bleus. Suite : la pluie a lavé leur laine. | ask=Quelle est la meilleure fin ? | Les moutons étaient de nouveau blancs. | Les moutons étaient encore plus bleus. | Il y avait des moutons bleus.
+Début : Léontine était coincée dans l’ascenseur. Suite : elle a appuyé sur la cloche. | ask=Quelle est la meilleure fin ? | Un voisin a ouvert la porte. | Léontine est entrée dans l’ascenseur. | L’ascenseur s’est arrêté.
+Début : l’ogre pleurait. Suite : Basile a trouvé son doudou. | ask=Quelle est la meilleure fin ? | L’ogre a souri et il a dormi. | L’ogre a perdu son doudou. | L’ogre pleurait très fort.
+Début : la barque coulait. Suite : une baleine est passée. | ask=Quelle est la meilleure fin ? | La baleine a porté la barque jusqu’au port. | La barque avait un petit trou. | La baleine était très grosse.
+Début : la fanfare n’avait plus de tambour. Suite : Mehdi a pris une casserole. | ask=Quelle est la meilleure fin ? | La fête a commencé, et tout le monde a dansé. | La casserole était dans la cuisine. | Il n’y avait pas de tambour.
+Début : le château était endormi. Suite : un coq est monté sur la tour. | ask=Quelle est la meilleure fin ? | Il a chanté et le château s’est réveillé. | Il a dormi et la tour aussi. | La tour était très haute.
+Je veux ajouter une surprise au milieu de ma suite. | ask=Quel petit mot est-ce que j’emploie ? | soudain | enfin | d’abord
+Je veux écrire ma dernière phrase. | ask=Quel petit mot est-ce que j’emploie ? | enfin | d’abord | ensuite
+Il a grimpé, il a sauté, il a couru. ___, il était chez lui ! | fill=v | ask=Quel petit mot convient ? | Enfin | D’abord | Autrefois
+-- corrige
+Début : Mila avait perdu son parapluie. Fin : elle a retrouvé son parapluie. | ask=Pourquoi est-ce une bonne fin ? | Le problème du début est réglé. | On découvre un nouveau problème. | On ne parle plus de Mila.
+Début : un lapin blanc a volé une montre. Fin : la soupe était bonne. | ask=Pourquoi est-ce une mauvaise fin ? | On ne sait pas ce que devient la montre. | La soupe est trop chaude. | Le lapin est trop blanc.
+Soudain, le pont a disparu. | fill= | ask=Où place-t-on cette phrase dans la suite ? | au milieu, pour surprendre | à la toute fin | après la fin
+D’abord, il a respiré. Puis il a sauté. | ask=Pourquoi « d’abord » est-il là ? | C’est la première action. | C’est la dernière action. | C’est une surprise.
+Enfin, le petit robot a sauvé la ville. | ask=Que sait-on grâce à « Enfin » ? | L’histoire se termine. | L’histoire commence. | Le robot est en panne.
+Léo a crié, puis l’écho a répondu. | ask=Qui a crié en premier ? | Léo | l’écho | les deux ensemble
+
+== Je relis ma suite | ch | hint=Les mêmes personnages ? Le même lieu ? Toujours au passé ? Une fin ?
+-- aide
+Début : Lison a trouvé un dragon. Suite : Lison a caressé le chat. | ask=Quel mot faut-il changer dans la suite ? | hint=Quel animal a-t-elle trouvé ? | le chat | Lison | a caressé
+Lison a lavé le dragon. Lison a séché le dragon. | ask=Par quoi remplacer « Lison » la deuxième fois ? | hint=Lison est une fille. | Elle | Il | Ils
+Tarek a pris une rame. Il ___ fort et la barque a avancé. | fill=v | ask=Quel verbe garde le passé ? | hint=ramer au passé composé. | a ramé | rame | ramera
+Le dragon a volé. Il est parti. Lison a pleuré. | ask=Combien de phrases ? | hint=Je compte les points. | 3 | 2 | 4
+Début : je suis entré dans la grotte. | ask=Quelle suite garde le même narrateur ? | hint=On garde « je ». | J’ai allumé ma lampe. | Il a allumé sa lampe. | Tom a allumé sa lampe.
+Suite : Rose a trouvé un petit chat. Elle a donné du lait au chat. | ask=Que peut-on ajouter à la fin ? | hint=Que ressent Rose ? | Elle était heureuse d’avoir un ami. | Elle a trouvé un petit chat. | Rose était une fille.
+-- seul
+Début : Paulin était dans le train. Suite : il a couru sur la plage. | ask=Qu’est-ce qui ne va pas ? | On a changé de lieu trop vite. | On ne sait pas qui est là. | Le verbe est au futur.
+Début : la nuit était noire. Suite : le soleil brillait très fort. | ask=Qu’est-ce qui ne va pas ? | Le moment a changé d’un coup. | Le lieu est trop petit. | Il y a trop de personnages.
+Début : une panthère était assise. Suite : le tigre a sauté du bureau. | ask=Quel mot faut-il changer dans la suite ? | tigre | bureau | sauté
+Début : le chapeau du loup était rouge. Suite : il a posé son chapeau vert. | ask=Quel mot faut-il changer dans la suite ? | vert | chapeau | posé
+Début : Dora était seule. Suite : ses parents ont ouvert la cage devant elle. | ask=Qu’est-ce qui ne va pas ? | Au début, elle était seule. | Au début, elle était au zoo. | Le verbe est au présent.
+Début : je dormais dans le grenier. | ask=Quelle suite garde le même narrateur ? | Un bruit m’a réveillé. | Un bruit l’a réveillée. | Un bruit a réveillé Nina.
+Début : nous étions perdus. | ask=Quelle suite garde les mêmes personnages ? | Nous avons suivi une étoile. | Ils ont suivi une étoile. | Elle a suivi une étoile.
+Début : Clovis avait soif. | ask=Quelle suite garde le même personnage ? | Il a bu à la source. | Elle a bu à la source. | Nous avons bu à la source.
+Début : les deux sœurs étaient dans la tour. | ask=Quelle suite garde les mêmes personnages ? | Elles ont crié par la fenêtre. | Ils ont crié par la fenêtre. | Elle a crié par la fenêtre.
+Le géant a baissé la tête. Le géant a regardé Lulu. | ask=Par quoi remplacer « Le géant » la deuxième fois ? | Il | Elle | Ils
+Les souris ont dansé. Les souris ont chanté. | ask=Par quoi remplacer « Les souris » la deuxième fois ? | Elles | Elle | Ils
+Le fantôme est entré. Il ___ sa chaîne sur le tapis. | fill=v | ask=Quel verbe garde le passé ? | a traîné | traîne | traînera
+Hector nageait. Le phoque ___ à côté de lui. | fill=v | ask=Quel verbe garde le passé ? | nageait | nage | nagera
+La lampe a tremblé. Une voix a parlé. Gaston a reculé. Puis il a ri. | ask=Combien de phrases ? | 4 | 3 | 5
+Alors, au fond du jardin, le petit train a sifflé. | ask=Combien de phrases ? | 1 | 2 | 3
+Suite : le singe a rendu les lunettes. Félicie voyait de nouveau. | ask=Que peut-on ajouter à la fin ? | Elle a donné une banane au singe. | Le singe a volé ses lunettes. | Elle avait perdu ses lunettes.
+Suite : Emma a suivi la rivière. Elle a vu les lumières du village. | ask=Que peut-on ajouter à la fin ? | Enfin, elle était chez elle. | D’abord, elle était perdue. | Emma ne savait pas où aller.
+Anouk avait peur. | ask=Quelle phrase montre mieux sa peur ? | Anouk tremblait sous sa couverture. | Anouk avait très peur, oui, très peur. | Anouk avait une couverture sur elle.
+Oscar était content. | ask=Quelle phrase montre mieux sa joie ? | Oscar a sauté en l’air. | Oscar était bien content. | Oscar était au fond du puits.
+Je relis ma suite. | ask=Que dois-je vérifier au début de chaque phrase ? | la majuscule | le point | la fin de l’histoire
+-- corrige
+Début : la rue était vide. Suite : la foule criait. | ask=Pourquoi la suite ne va-t-elle pas ? | Au début, il n’y a personne. | Au début, il fait nuit. | Au début, il y a un marché.
+Le chien de Mirabelle est rentré. Elle a pleuré de joie. | ask=Qui est « Elle » ? | Mirabelle | la chienne | la joie
+Début : j’avais dix ans. Suite : j’ai pris mon vélo. | ask=Pourquoi garder « j’ » ? | C’est le même enfant qui raconte. | C’est un autre enfant qui raconte. | C’est le vélo qui raconte.
+Suite : le voleur est parti. Zélie a appelé sa sœur. Elles ont ri. | ask=Qui sont « Elles » ? | Zélie et sa sœur | le voleur et Zélie | les billes
+Suite : ils ont traversé la forêt. Puis la nuit est tombée. | ask=Que faut-il encore écrire ? | la fin | le début | le titre du livre
+Début : il pleuvait. Suite : Jo a ouvert son parapluie. | ask=Pourquoi cette suite va-t-elle bien ? | Un parapluie sert quand il pleut. | Un parapluie sert à dormir. | Il ne pleut jamais sur Jo.

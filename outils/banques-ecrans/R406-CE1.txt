@@ -1,0 +1,184 @@
+== Dans quelle partie ? | ch | ask=Dans quelle partie range-t-on cette phrase ? | hint=Partie 1 : je présente l’animal. Partie 2 : un lieu. Partie 3 : un repas.
+-- aide
+Le panda est un gros animal noir et blanc. | hint=On présente l’animal. | Qui est-ce ? | Où vit-il ? | Que mange-t-il ?
+Il habite dans les forêts de Chine. | hint=On parle d’un lieu. | Où vit-il ? | Qui est-ce ? | Que mange-t-il ?
+Il croque des tiges de bambou toute la journée. | hint=On parle d’un repas. | Que mange-t-il ? | Où vit-il ? | Qui est-ce ?
+La coccinelle est un petit insecte rouge à points noirs. | hint=On présente l’animal. | Qui est-ce ? | Que mange-t-elle ? | Où vit-elle ?
+On trouve la coccinelle dans les jardins. | hint=On parle d’un lieu. | Où vit-elle ? | Que mange-t-elle ? | Qui est-ce ?
+Elle dévore des pucerons. | hint=On parle d’un repas. | Que mange-t-elle ? | Qui est-ce ? | Où vit-elle ?
+-- seul
+Le kangourou est un animal qui saute très loin. | Qui est-ce ? | Où vit-il ? | Que mange-t-il ?
+Il habite dans les plaines d’Australie. | Où vit-il ? | Qui est-ce ? | Que mange-t-il ?
+Il broute de l’herbe, comme une vache. | Que mange-t-il ? | Où vit-il ? | Qui est-ce ?
+La baleine bleue est le plus gros animal du monde. | Qui est-ce ? | Que mange-t-elle ? | Où vit-elle ?
+Elle traverse les océans. | Où vit-elle ? | Qui est-ce ? | Que mange-t-elle ?
+Elle avale des tonnes de toutes petites crevettes. | Que mange-t-elle ? | Où vit-elle ? | Qui est-ce ?
+Le hibou grand-duc est un gros oiseau de nuit. | Qui est-ce ? | Où vit-il ? | Que mange-t-il ?
+Il habite dans les rochers et dans les bois. | Où vit-il ? | Que mange-t-il ? | Qui est-ce ?
+Il attrape des souris et des lapins pour son repas. | Que mange-t-il ? | Qui est-ce ? | Où vit-il ?
+Le scorpion est un petit animal avec un dard au bout de la queue. | Qui est-ce ? | Que mange-t-il ? | Où vit-il ?
+Il se cache sous les pierres. | Où vit-il ? | Qui est-ce ? | Que mange-t-il ?
+Il croque des insectes et des araignées. | Que mange-t-il ? | Où vit-il ? | Qui est-ce ?
+Le castor est un gros rongeur à la queue plate. | Qui est-ce ? | Où vit-il ? | Que mange-t-il ?
+Sa hutte se trouve au bord de la rivière. | Où vit-il ? | Que mange-t-il ? | Qui est-ce ?
+Il ronge l’écorce des arbres pour se nourrir. | Que mange-t-il ? | Qui est-ce ? | Où vit-il ?
+Le koala est un animal gris au gros nez noir. | Qui est-ce ? | Que mange-t-il ? | Où vit-il ?
+Il passe presque toute sa vie en haut des arbres. | Où vit-il ? | Qui est-ce ? | Que mange-t-il ?
+Des feuilles d’eucalyptus : voilà son seul repas. | Que mange-t-il ? | Où vit-il ? | Qui est-ce ?
+La girafe est l’animal le plus haut du monde. | Qui est-ce ? | Où vit-elle ? | Que mange-t-elle ?
+On la rencontre dans la savane, en Afrique. | Où vit-elle ? | Que mange-t-elle ? | Qui est-ce ?
+-- corrige
+Le lynx est un félin aux oreilles pointues. → Qui est-ce ? | ask=Pourquoi ? | On dit qui est l’animal. | On dit où il vit. | On dit ce qu’il mange.
+Le chamois habite dans les montagnes. → Où vit-il ? | ask=Pourquoi ? | On parle d’un lieu. | On parle d’un repas. | On parle d’un ami.
+Le pivert attrape des fourmis avec sa langue. → Que mange-t-il ? | ask=Pourquoi ? | On parle de son repas. | On parle de son nid. | On parle de sa taille.
+— | ask=Par quelle question commence-t-on le texte ? | Qui est-ce ? | Que mange-t-il ? | Où vit-il ?
+— | ask=Pourquoi fait-on trois parties ? | Pour bien ranger les informations. | Pour inventer une histoire. | Pour écrire plus gros.
+Il vit dans la mer. Il mange du poisson. | ask=Que manque-t-il au début ? | qui est l’animal | où il vit | ce qu’il mange
+
+== Vrai, inventé ou mon avis ? | ch | ask=Que dit cette phrase ? | hint=Une information : c’est vrai, je peux vérifier. Mon avis : c’est ce que je pense, moi.
+-- aide
+Le lapin est l’animal le plus mignon. | hint=Tout le monde pense-t-il la même chose ? | mon avis | une information vraie | une chose inventée
+Les crapauds pondent leurs œufs dans l’eau. | hint=On peut le vérifier dans un livre. | une information vraie | mon avis | une chose inventée
+Le dragon garde la porte du château. | hint=Un dragon, cela existe-t-il ? | une chose inventée | une information vraie | mon avis
+Je trouve les araignées horribles. | hint=« Je trouve » : c’est moi qui pense cela. | mon avis | une chose inventée | une information vraie
+Une araignée a huit pattes. | hint=On peut les compter. | une information vraie | une chose inventée | mon avis
+La souris verte parle anglais. | hint=Une vraie souris parle-t-elle ? | une chose inventée | mon avis | une information vraie
+-- seul
+Le petit de la vache s’appelle le veau. | une information vraie | mon avis | une chose inventée
+Un cheval peut dormir debout. | une information vraie | une chose inventée | mon avis
+L’ours brun dort beaucoup en hiver. | une information vraie | mon avis | une chose inventée
+La fourmi porte des choses plus lourdes qu’elle. | une information vraie | une chose inventée | mon avis
+La poule couve ses œufs pendant trois semaines. | une information vraie | mon avis | une chose inventée
+Les chauves-souris sortent la nuit. | une information vraie | une chose inventée | mon avis
+Le chien entend mieux que nous. | une information vraie | mon avis | une chose inventée
+Les serpents sont très laids. | mon avis | une information vraie | une chose inventée
+J’adore les dauphins. | mon avis | une chose inventée | une information vraie
+Le poney est plus beau que le cheval. | mon avis | une information vraie | une chose inventée
+C’est ennuyeux de regarder un escargot. | mon avis | une chose inventée | une information vraie
+Les chatons sont trop drôles ! | mon avis | une information vraie | une chose inventée
+Le tigre est magnifique ! | mon avis | une chose inventée | une information vraie
+Les mouches sont vraiment énervantes. | mon avis | une information vraie | une chose inventée
+La licorne a une corne en or. | une chose inventée | une information vraie | mon avis
+Le loup souffle et la maison s’envole. | une chose inventée | mon avis | une information vraie
+Le renard téléphone au corbeau. | une chose inventée | une information vraie | mon avis
+La fée change la citrouille en voiture. | une chose inventée | mon avis | une information vraie
+Le lion invite la souris à dîner. | une chose inventée | une information vraie | mon avis
+Ma tortue a gagné la course à vélo. | une chose inventée | mon avis | une information vraie
+-- corrige
+Les guépards courent très vite. → une information vraie | ask=Pourquoi ? | On peut le vérifier. | C’est ce que je préfère. | C’est dans un conte.
+Les grenouilles sont dégoûtantes. → mon avis | ask=Pourquoi ? | Tout le monde ne pense pas cela. | On peut le mesurer. | On le lit dans un conte.
+Le petit cochon construit une maison en briques. → une chose inventée | ask=Pourquoi ? | Un vrai cochon ne fait pas cela. | Un vrai cochon a un groin. | Un vrai cochon mange beaucoup.
+— | ask=Où peut-on vérifier une information ? | dans un livre sur les animaux | dans un conte de fées | dans un rêve
+— | ask=Que garde-t-on dans un texte documentaire ? | les informations vraies | les choses inventées | les avis
+Le zèbre est joli. Il a des rayures. | ask=Quelle phrase faut-il garder ? | Il a des rayures. | Le zèbre est joli. | aucune des deux
+
+== J’écris au présent | ch | ask=Quel verbe dit ce qui est toujours vrai ? | fill=v | hint=C’est toujours vrai : j’écris le verbe au présent.
+-- aide
+La cigogne ___ de longues pattes rouges. | hint=avoir au présent, avec « la cigogne ». | a | avait | aura
+Les abeilles ___ dans une ruche. | hint=habiter au présent, avec « les abeilles ». | habitent | habitaient | habiteront
+Le dauphin ___ un animal marin. | hint=être au présent, avec « le dauphin ». | est | était | sera
+Les fourmis ___ six pattes. | hint=avoir au présent, avec « les fourmis ». | ont | avaient | auront
+Le pivert ___ sur les troncs. | hint=taper au présent, avec « le pivert ». | tape | tapait | tapera
+Les chenilles ___ des feuilles. | hint=manger au présent, avec « les chenilles ». | mangent | mangeaient | mangeront
+-- seul
+Le caméléon ___ de couleur. | change | changeait | changera
+Les hérissons ___ la nuit. | chassent | chassaient | chasseront
+L’éléphant ___ une longue trompe. | a | avait | aura
+Les tortues de mer ___ très loin. | nagent | nageaient | nageront
+Les requins ___ des poissons. | sont | étaient | seront
+La taupe ___ des tunnels. | creuse | creusait | creusera
+Le coucou ___ au printemps. | chante | chantait | chantera
+Les pies ___ leur nid en haut des arbres. | fabriquent | fabriquaient | fabriqueront
+Un papillon ___ quatre ailes. | a | avait | aura
+L’araignée ___ sa toile avec du fil très fin. | tisse | tissait | tissera
+Les girafes ___ très hautes. | sont | étaient | seront
+Le serpent ___ sur le sol. | rampe | rampait | rampera
+Les loups ___ pour s’appeler. | hurlent | hurlaient | hurleront
+La grenouille ___ les mouches avec sa langue. | attrape | attrapait | attrapera
+Les escargots ___ leur maison sur le dos. | portent | portaient | porteront
+Le crabe ___ de côté. | marche | marchait | marchera
+Les autruches ne ___ pas. | volent | volaient | voleront
+Le koala ___ longtemps dans son arbre. | reste | restait | restera
+Les marmottes ___ en cas de danger. | sifflent | sifflaient | siffleront
+Nous ___ tous besoin des abeilles. | avons | avions | aurons
+-- corrige
+La baleine respire avec des poumons. | fill= | ask=Pourquoi ce verbe est-il au présent ? | C’est toujours vrai. | C’est déjà fini. | C’est pour demain.
+Les mammouths avaient de longs poils. | fill= | ask=Pourquoi ce verbe n’est-il pas au présent ? | Les mammouths n’existent plus. | Les mammouths sont tout petits. | Les mammouths arrivent demain.
+Le renard a une queue touffue. | fill= | ask=Quel mot est le verbe ? | a | queue | touffue
+Les chouettes chassent les souris. | fill= | ask=Qui chasse ? | les chouettes | les souris | les chats
+Le chat miaule. Les chats miaulent. | fill= | ask=Pourquoi écrit-on « miaulent » dans la phrase 2 ? | Il y a plusieurs chats. | Il fait nuit. | C’est le passé.
+Les canards ont des pattes palmées. | fill= | ask=Quand est-ce vrai ? | toujours | hier seulement | demain seulement
+
+== Les mots justes | ch | ask=Quel mot juste convient ? | fill=v | hint=Un mot juste apprend quelque chose au lecteur.
+-- aide
+Le petit du chien s’appelle le ___. | hint=Il aboie déjà un peu. | chiot | chaton | veau
+L’oiseau attrape la graine avec son ___. | hint=C’est dur et pointu. | bec | nez | museau
+Le poisson nage avec ses ___. | hint=Il n’a ni bras ni jambes. | nageoires | ailes | sabots
+La maison de l’abeille est la ___. | hint=On y trouve du miel. | ruche | niche | grange
+Le mouton est couvert de ___. | hint=On en fait des pulls. | laine | plumes | piquants
+Le cheval ___ très vite dans le pré. | hint=Comment avance un cheval pressé ? | galope | nage | vole
+-- seul
+Le petit de la chèvre s’appelle le ___. | chevreau | poulain | caneton
+Le petit de la jument s’appelle le ___. | poulain | chiot | veau
+Le petit du mouton s’appelle le ___. | agneau | caneton | chaton
+Le cheval pose ses ___ sur le sol. | sabots | griffes | pinces
+Le chat sort ses ___ pour grimper. | griffes | sabots | nageoires
+Le corps du serpent est couvert d’___. | écailles | épines | ailes
+La tortue rentre la tête dans sa ___. | carapace | fourrure | crinière
+Le crabe attrape son repas avec ses ___. | pinces | cornes | plumes
+Le hérisson a le dos couvert de ___. | piquants | plumes | laine
+Le lion mâle a une ___ autour de la tête. | crinière | crête | bosse
+Le coq a une ___ rouge sur la tête. | crête | trompe | corne
+Le renard dort sous la terre, dans son ___. | terrier | poulailler | aquarium
+L’aigle construit son ___ sur un rocher. | nid | terrier | bocal
+La vache passe l’hiver dans l’___. | étable | aquarium | igloo
+Le chien ___ quand on sonne. | aboie | miaule | bêle
+Le serpent ___ sur le sable chaud. | rampe | trotte | galope
+La taupe ___ des galeries sous la terre. | creuse | tricote | chante
+L’araignée ___ une toile entre deux branches. | tisse | creuse | aboie
+Le papillon sort de sa ___. | chrysalide | coquille | tanière
+L’abeille ramasse le ___ des fleurs. | pollen | lait | foin
+-- corrige
+La louve allaite ses louveteaux. | fill= | ask=Que fait-elle ? | Elle donne du lait à ses petits. | Elle chasse des souris. | Elle creuse un terrier.
+La marmotte hiberne. | fill= | ask=Que veut dire « hiberner » ? | passer l’hiver à dormir | partir dans un pays chaud | changer de couleur
+Le lapin est herbivore. | fill= | ask=Que mange-t-il ? | des plantes | des insectes | des poissons
+Les hirondelles migrent. | fill= | ask=Que font-elles ? | Elles partent vers un pays chaud. | Elles dorment tout l’hiver. | Elles changent de plumes.
+Le petit du canard est le caneton. | fill= | ask=Pourquoi écrire « le caneton » et pas « le bébé canard » ? | « caneton » est le mot juste. | « caneton » est plus drôle. | Un canard n’a pas de petit.
+Le hérisson a des trucs sur le dos. | fill= | ask=Quels mots justes remplacent « des trucs » ? | des piquants | des choses | des machins
+
+== Je relis mon texte | ch | ask=Que faut-il faire ? | hint=Je vérifie : de quel animal parle-t-on ? tout est-il vrai ? y a-t-il un avis ?
+-- aide
+Le dauphin nage très vite. Il mange du poisson. Il chante à la radio. | hint=Un vrai dauphin fait-il tout cela ? | enlever ce qui est inventé | enlever un avis | dire de quel animal on parle
+Le zèbre a des rayures. Je le trouve très élégant. Il mange de l’herbe. | hint=« Je le trouve » : qui pense cela ? | enlever un avis | enlever ce qui est inventé | dire de quel animal on parle
+Il a une trompe. Il mange de l’herbe. Il vit en Afrique. | hint=Qui est « il » ? | dire de quel animal on parle | enlever un avis | enlever ce qui est inventé
+Le merle est un oiseau. | ask=Quelle information peut-on ajouter ? | hint=Une chose vraie sur le merle. | Il mange des vers et des fruits. | Il est mon ami. | Il joue de la trompette.
+Le lama a de la laine. Il vit en Amérique. Il crache parfois. | ask=Combien de phrases ? | hint=Je compte les points. | 3 | 2 | 4
+Le rat grimpe. Le rat nage. | ask=Quel mot peut remplacer « le rat » dans la phrase 2 ? | hint=Le rat : masculin, un seul. | il | elle | ils
+-- seul
+Le tigre a des rayures. Il chasse la nuit. Il conduit un camion rouge. | enlever ce qui est inventé | enlever un avis | dire de quel animal on parle
+La vache broute. Elle donne du lait. Elle écrit des chansons. | enlever ce qui est inventé | dire de quel animal on parle | enlever un avis
+L’aigle a un bec crochu. Il vole très haut. Il porte des lunettes. | enlever ce qui est inventé | enlever un avis | dire de quel animal on parle
+Le requin a des dents pointues. Il nage. Il joue aux cartes avec les marins. | enlever ce qui est inventé | dire de quel animal on parle | enlever un avis
+Le cochon a un groin. Il se roule dans la boue. Il achète des bottes. | enlever ce qui est inventé | enlever un avis | dire de quel animal on parle
+La grenouille est verte. C’est mon animal préféré. Elle saute très loin. | enlever un avis | enlever ce qui est inventé | dire de quel animal on parle
+Le rat a une longue queue. Il est affreux. Il mange des graines. | enlever un avis | dire de quel animal on parle | enlever ce qui est inventé
+Le perroquet a des plumes rouges. Il est génial ! Il mange des fruits. | enlever un avis | enlever ce qui est inventé | dire de quel animal on parle
+L’âne a de longues oreilles. J’aime beaucoup les ânes. Il mange du foin. | enlever un avis | dire de quel animal on parle | enlever ce qui est inventé
+Le moustique est un insecte. Je le déteste. Il pond dans l’eau. | enlever un avis | enlever ce qui est inventé | dire de quel animal on parle
+Elle a huit pattes. Elle tisse une toile. Elle mange des mouches. | dire de quel animal on parle | enlever un avis | enlever ce qui est inventé
+Il a des plumes. Il vit dans les bois. Il chante tous les matins. | dire de quel animal on parle | enlever ce qui est inventé | enlever un avis
+Elle est petite et grise. Elle vit dans un trou. Elle mange du blé. | dire de quel animal on parle | enlever un avis | enlever ce qui est inventé
+Il rampe. Il n’a pas de pattes. Il pond des œufs. | dire de quel animal on parle | enlever ce qui est inventé | enlever un avis
+Le chat est un félin. | ask=Quelle information peut-on ajouter ? | Il a des griffes pointues. | Il est vraiment super. | Il lit le journal.
+L’éléphant vit en Afrique et en Asie. | ask=Quelle information peut-on ajouter ? | Il attrape l’herbe avec sa trompe. | Il danse dans un grand cirque de fées. | C’est le plus beau de tous.
+La poule vit à la ferme. | ask=Quelle information peut-on ajouter ? | Elle mange des graines et des vers. | Elle raconte des blagues. | Je l’aime bien.
+Les pies volent. Les pies construisent un nid. | ask=Quel mot peut remplacer « les pies » dans la phrase 2 ? | elles | ils | elle
+L’ours grimpe aux arbres et il aime le miel. | ask=Combien de phrases ? | 1 | 2 | 3
+Le phoque saute dans l’eau. Il attrape un poisson. Il remonte. Il respire. | ask=Combien de phrases ? | 4 | 3 | 5
+-- corrige
+Le lièvre court vite. Il ressemble au lapin. | ask=De quel animal parle ce texte ? | du lièvre | du lapin | du chien
+Le hamster est un rongeur. Il range sa nourriture dans ses joues. | ask=Que peut-on ajouter ? | où il vit | un avis | une chose inventée
+La chouette est jolie. Elle mange des souris. | ask=Pourquoi enlever la phrase 1 ? | C’est un avis. | C’est inventé. | C’est une question.
+Le corbeau tient un fromage et parle au renard. | ask=Est-ce un texte documentaire ? | Non, c’est une histoire inventée. | Oui, on apprend où il vit. | Oui, on apprend son poids.
+Les cygnes sont blancs. Ils ont un long cou. | ask=Qui est « ils » ? | les cygnes | les canards | les lacs
+Le ver de terre n’a pas d’os. | ask=Où peut-on le vérifier ? | dans un livre sur les petites bêtes | dans un conte de fées | dans une chanson

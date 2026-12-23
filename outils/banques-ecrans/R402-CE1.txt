@@ -1,0 +1,184 @@
+== Le conte commence | ch | hint=Un conte commence par une formule. Puis il présente le héros et le lieu.
+-- aide
+— | ask=Quelle phrase peut commencer un conte ? | hint=Je cherche « Il était une fois ». | Il était une fois une ogresse très polie. | Hier, j’ai mangé à la cantine. | La recette demande trois œufs.
+Il était une fois un tailleur qui habitait dans une cave. | ask=Qui est le héros ? | hint=De qui parle-t-on ? | un tailleur | un pirate | un géant
+Il était une fois une fée qui vivait dans une tulipe. | ask=Où vit-elle ? | hint=Je cherche le lieu. | dans une tulipe | dans un palais | dans une grotte
+Il y a bien longtemps, un géant ___ au sommet d’une colline. | fill=v | ask=Quel verbe va bien ? | hint=C’est du passé : habiter à l’imparfait. | habitait | habite | habitera
+En ce temps-là, les animaux ___ comme nous. | fill=v | ask=Quel verbe va bien ? | hint=C’est du passé : parler à l’imparfait, avec « les animaux ». | parlaient | parlent | parleront
+— | ask=Quelle phrase présente un héros de conte ? | hint=Qui peut-on rencontrer dans un conte ? | Un lutin gardait la forêt. | Le bus passe à huit heures. | Il faut deux tomates.
+-- seul
+— | ask=Quelle phrase peut commencer un conte ? | Il était une fois deux sœurs jumelles. | Nous sommes partis en vacances lundi. | Le hérisson mange des insectes.
+— | ask=Quelle phrase peut commencer un conte ? | Il y a très longtemps vivait un roi sans couronne. | Demain, la piscine sera fermée toute la journée. | Chère mamie, je pense bien à toi.
+— | ask=Quelle phrase peut commencer un conte ? | Dans un pays lointain vivait un dragon frileux. | Bonjour Karim, comment vas-tu ? | Coupe le papier en quatre morceaux.
+— | ask=Quelle phrase peut commencer un conte ? | Autrefois, une sirène habitait dans un puits. | Mon équipe a gagné le match de samedi. | La Terre tourne autour du Soleil.
+Il était une fois un tambour qui jouait tout seul. | ask=De qui parle ce conte ? | d’un tambour | d’un musicien | d’une trompette
+Il était une fois une bergère qui avait cent moutons. | ask=De qui parle ce conte ? | d’une bergère | d’une fermière | d’une sorcière
+Dans un royaume de sable vivait un prince timide. | ask=De qui parle ce conte ? | d’un prince | d’un roi | d’une reine
+Il était une fois un nain qui dormait dans un sabot. | ask=Où dormait-il ? | dans un sabot | dans un lit | dans un nid
+Au bord d’un lac glacé vivait une vieille magicienne. | ask=Où vivait-elle ? | au bord d’un lac | en haut d’une tour | au fond d’un bois
+Tout au bout de la forêt, une ogresse avait un beau jardin. | ask=Où était ce jardin ? | au bout de la forêt | derrière le château | au milieu de la mer
+Il était une fois une montagne où ___ des dragons. | fill=v | ask=Quel verbe va bien ? | dormaient | dorment | dormiront
+Il était une fois un roi qui ___ trois filles. | fill=v | ask=Quel verbe va bien ? | avait | a | aura
+Il y a mille ans, cette forêt ___ magique. | fill=v | ask=Quel verbe va bien ? | était | est | sera
+Il était une fois un ours qui ___ des sabots de bois. | fill=v | ask=Quel verbe va bien ? | portait | porte | portera
+En ce temps-là, les fées ___ dans les jardins. | fill=v | ask=Quel verbe va bien ? | dansaient | dansent | danseront
+Dans ce royaume, personne ne ___ jamais. | fill=v | ask=C’était il y a longtemps. Quel verbe va bien ? | chantait | chante | chantera
+— | ask=Quelle phrase présente un héros de conte ? | Un chat botté gardait le moulin. | Le moulin est ouvert le mardi. | Le chat est un mammifère.
+— | ask=Quelle phrase présente un héros de conte ? | La plus jeune des princesses aimait grimper aux arbres. | La visite du château dure une heure et demie. | Il faut mettre un casque pour grimper.
+— | ask=Quelle phrase présente un héros de conte ? | Un petit savetier parlait aux oiseaux. | La mésange pond des œufs blancs. | Le magasin de chaussures est fermé.
+— | ask=Quelle phrase dit où se passe le conte ? | C’était dans un village sans soleil. | C’était un garçon très malin. | C’était une fée de mauvaise humeur.
+-- corrige
+Il était une fois une princesse qui aimait la boue. | ask=À quoi sert « Il était une fois » ? | à commencer le conte | à finir le conte | à dire où est la princesse
+Il était une fois un loup qui avait peur des poules. | ask=Qu’apprend-on ici ? | qui est le héros | où est caché le trésor | comment finit le conte
+Il y a bien longtemps, un ogre cultivait des fraises. | ask=Quand se passe ce conte ? | dans le passé | aujourd’hui | la semaine prochaine
+Il était une fois une aiguille qui parlait. | ask=Pourquoi est-ce un conte ? | Une aiguille parle : c’est magique. | Une aiguille pique : c’est vrai. | On apprend à coudre.
+Dans une vallée perdue vivait un vieux sorcier. | ask=Que dit « Dans une vallée perdue » ? | le lieu | le moment | le nom du héros
+Il était une fois un crapaud qui portait une cravate. | ask=Quel est le verbe à l’imparfait, après « crapaud qui » ? | portait | crapaud | cravate
+
+== Le héros veut quelque chose | ch | hint=Il lui manque quelque chose, ou il a un rêve. Alors il part !
+-- aide
+La princesse avait perdu sa voix. | ask=Que veut-elle ? | hint=Je cherche ce qui lui manque. | retrouver sa voix | garder son silence | perdre sa couronne
+Un petit nuage rêvait de voir le désert. | ask=Que veut-il ? | hint=Je cherche son rêve. | voir le désert | rester à la maison | manger du sable
+Le roi était malade. Son fils est parti chercher ___. | fill=v | ask=Que cherche-t-il pour l’aider ? | hint=De quoi a besoin un malade ? | un remède | un tambour | une épée
+— | ask=Quelle phrase dit ce que veut l’âne ? | hint=Je cherche un rêve, un souhait. | Il rêvait de devenir musicien. | Il avait de longues oreilles. | Il était dans son étable.
+— | ask=Quelle phrase dit ce qui manque au village ? | hint=Je cherche « plus de ». | Il n’y avait plus d’eau au puits. | Le puits était tout rond. | Les maisons étaient petites.
+Il voulait épouser la reine des neiges. ___, il est parti vers le nord. | fill=v | ask=Quel mot convient ? | hint=C’est à cause de son souhait. | Alors | Mais | Autrefois
+-- seul
+Une sorcière n’avait plus de balai. | ask=Que veut-elle ? | trouver un balai | vendre son balai | casser son balai
+Un jeune prince était toujours seul. | ask=Que veut-il ? | avoir un ami | rester seul | fermer sa porte
+La lune ne brillait plus. Une petite fille était triste. | ask=Que veut-elle ? | rallumer la lune | cacher la lune | éteindre les étoiles
+Le chat du meunier rêvait de voir la mer. | ask=Que veut-il ? | aller à la mer | rester au moulin | manger du pain
+Un voleur a emporté la harpe de la fée. | ask=Que veut la fée ? | retrouver sa harpe | donner sa harpe | casser sa harpe
+Un géant avait toujours froid aux pieds. | ask=Que veut-il ? | des chaussettes à sa taille | une boule de neige | un bain glacé
+Dans ce royaume, plus personne ne riait. | ask=Que veut la reine ? | faire rire son peuple | faire pleurer son peuple | faire dormir son peuple
+La poule cherchait ___ pour son poussin perdu dans le noir. | fill=v | ask=Quel mot convient ? | une lumière | une gomme | une cuillère
+La fille du pêcheur est partie : elle voulait ___ son père, prisonnier d’une sirène. | fill=v | ask=Quel verbe convient ? | délivrer | oublier | gronder
+Le lutin avait soif. Il est parti chercher ___. | fill=v | ask=Que cherche-t-il ? | une source | un caillou | un marteau
+— | ask=Quelle phrase dit ce que veut la souris ? | Elle rêvait d’un manteau de plumes. | Elle avait une queue très fine. | Elle habitait sous l’escalier.
+— | ask=Quelle phrase dit ce que veut le dragon ? | Il voulait apprendre à nager. | Il crachait des flammes bleues. | Il était vert avec des ailes.
+— | ask=Quelle phrase dit ce que veut la bergère ? | Elle cherchait son mouton d’or. | Elle portait une cape grise. | Elle avait quinze ans.
+— | ask=Quelle phrase dit ce que veut l’horloger ? | Il rêvait d’arrêter le temps. | Il avait des lunettes rondes. | Il était assis à sa table.
+— | ask=Quelle phrase dit ce qui manque au roi ? | Il avait perdu sa couronne. | Il avait un grand château. | Il avait une barbe blanche.
+— | ask=Quelle phrase dit ce qui manque à la forêt ? | Il n’y avait plus un seul oiseau. | Il y avait beaucoup d’arbres. | Il y avait un petit chemin.
+Le pays n’avait plus de couleurs. ___, une fillette a pris son sac et elle est partie. | fill=v | ask=Quel mot convient ? | Alors | Mais | Demain
+Un matin, le soleil n’est pas venu. | ask=Que va faire le héros ? | chercher le soleil | chercher la pluie | chercher l’ombre
+La princesse ne voulait pas rester dans sa tour. | ask=Que va-t-elle faire ? | s’échapper | fermer la porte à clé | ranger la tour
+Le petit frère était changé en crapaud. | ask=Que veut sa sœur ? | qu’il soit de nouveau un garçon | qu’il saute dans la mare | qu’il mange des mouches
+-- corrige
+Un ogre avait perdu toutes ses dents. Il est parti chez la fée. | ask=Pourquoi part-il ? | Il veut de nouvelles dents. | Il veut voir la mer. | Il aime les voyages.
+Le violon du roi ne jouait plus. Un garçon est parti chercher une corde d’argent. | ask=Pourquoi part-il ? | pour réparer le violon | pour attacher le roi | pour jouer dehors
+Une fourmi rêvait d’être grande comme un ours. | ask=Quel est son souhait ? | être grande | être petite | être un ours en peluche
+Il n’y avait plus de pain au village. Alors la fille du boulanger est partie. | ask=Que cherche-t-elle ? | de la farine | des bijoux | un chapeau
+Le prince avait tout, mais il s’ennuyait. | ask=Que lui manque-t-il ? | quelqu’un pour jouer | un palais | de l’or
+La tour était fermée. La reine cherchait la clé. | ask=Pourquoi cherche-t-elle la clé ? | pour ouvrir la tour | pour fermer la tour | pour vendre la tour
+
+== La rencontre | ch | ask=Quel verbe convient ? | fill=v | hint=Il pose une question : il demande. Il dit après une question : il répond. Il parle fort : il crie.
+-- aide
+En chemin, le garçon a rencontré un ours. « Où vas-tu ? » ___ l’ours. | hint=L’ours pose une question. | demande | répond | ordonne
+« Qui es-tu ? » demande le nain. « Je suis Léna », ___ la fille. | hint=La fille parle après une question. | répond | demande | gronde
+« Au secours ! Je me noie ! » ___ la fourmi. | hint=Elle veut qu’on l’entende de loin. | crie | chuchote | répond
+« As-tu un peu de pain ? » demande la vieille dame. | fill= | ask=Que veut la vieille dame ? | hint=Je lis sa question. | manger | dormir | danser
+Le héros donne son pain à la vieille dame. Que fait-elle pour dire merci ? | fill= | ask=Choisis la suite. | hint=Dans un conte, on aide celui qui est gentil. | Elle lui donne un anneau magique. | Elle lui prend son manteau. | Elle lui ferme la porte.
+En chemin, elle ___ un corbeau. | ask=Quel verbe raconte la rencontre dans le passé ? | hint=rencontrer au passé composé : avoir + rencontré. | a rencontré | rencontre | rencontrera
+-- seul
+« Que cherches-tu ? » ___ la sorcière. | demande | répond | chante
+« Où est le château ? » demande Paul. « Derrière la colline », ___ le hibou. | répond | demande | pleure
+« N’entre pas ! Il y a un piège ! » ___ la souris. | crie | demande | chuchote
+« Chut ! Le géant dort », ___ le chat tout bas. | chuchote | crie | demande
+« Veux-tu être mon ami ? » ___ le dragon. | demande | répond | gronde
+« Combien veux-tu de pièces ? » demande le nain. « Trois », ___ la fille du roi. | répond | demande | hurle
+En chemin, le tailleur ___ une oie blanche. | ask=Quel verbe raconte dans le passé ? | a croisé | croise | croisera
+En chemin, elles ___ un loup au pied d’un arbre. | ask=Quel verbe raconte dans le passé ? | ont trouvé | trouvent | trouveront
+Alors la fée lui ___ une plume d’or. | ask=Quel verbe raconte dans le passé ? | a donné | donne | donnera
+« Peux-tu enlever cette épine de ma patte ? » demande le lion. | fill= | ask=De quoi le lion a-t-il besoin ? | d’une aide | d’un repas | d’un lit
+Le garçon a aidé le lion blessé. | fill= | ask=Que dit alors le lion ? | « Merci, je t’aiderai aussi. » | « Va-t’en, tu m’ennuies. » | « Donne-moi ton goûter. »
+« Prends cette clé : elle ouvre toutes les portes », dit le nain. | fill= | ask=À quoi sert la clé ? | à ouvrir les portes | à couper du bois | à voler
+« Souffle dans ce sifflet, et je viendrai », dit l’aigle. | fill= | ask=À quoi sert le sifflet ? | à appeler l’aigle | à endormir l’aigle | à chasser l’aigle
+« Mange cette noix et tu seras tout petit », dit la fée. | fill= | ask=À quoi sert la noix ? | à passer par un petit trou | à porter une grosse pierre | à cueillir une pomme très haute
+« Le roi est ce vieil homme », dit la grenouille. | fill= | ask=Qui parle ? | la grenouille | le roi | le vieil homme
+« Suis-moi », dit le renard à la petite reine. | fill= | ask=Qui doit suivre l’autre ? | la reine suit le renard | le renard suit la reine | le roi suit le renard
+« J’ai froid », dit la vieille dame. La bergère a donné sa cape. | fill= | ask=Comment est la bergère ? | généreuse | peureuse | paresseuse
+Une fée a dit : « Ne regarde pas derrière toi ! » | fill= | ask=Que doit faire le héros ? | regarder devant lui | se retourner | fermer les yeux et dormir
+En chemin, Marius a rencontré un chien, puis un chat. | fill= | ask=Combien de rencontres y a-t-il ? | deux | une | trois
+« Bonjour, je m’appelle Grignote », dit la souris. | fill= | ask=Que fait la souris ? | Elle se présente. | Elle pose une question. | Elle demande de l’aide.
+-- corrige
+« Où vas-tu si vite ? » demande la tortue. | fill= | ask=Pourquoi « demande » ? | La tortue pose une question. | La tortue se fâche. | La tortue parle tout bas.
+« Je vais chez la fée », répond le lièvre. | fill= | ask=Pourquoi « répond » ? | On lui a posé une question. | Il pose une question. | Il crie très fort.
+Le nain a donné une corde magique à Lou, car Lou l’a aidé. | fill= | ask=Pourquoi le nain donne-t-il la corde ? | pour dire merci | pour attacher Lou | pour se moquer de Lou
+« Attention, le pont bouge ! » crie le cheval. | fill= | ask=Pourquoi crie-t-il ? | Il y a un danger. | Il est content. | Il a sommeil.
+En chemin, une dame aux cheveux bleus a parlé à Sam. | fill= | ask=Que raconte cette phrase ? | une rencontre | la fin du conte | le souhait de Sam
+« Je peux t’aider », dit le corbeau à la princesse. | fill= | ask=Qui va aider ? | le corbeau | la princesse | personne
+
+== Trois fois | ch | hint=Dans un conte, la même chose revient souvent trois fois. La troisième fois, cela marche.
+-- aide
+Le petit frère a tiré, mais rien n’a bougé. La sœur a tiré, mais ___. | fill=v | ask=Quelle phrase revient ? | hint=La même chose recommence. | rien n’a bougé | elle a mangé | tout le monde a dormi
+Le prince a frappé une fois. Il a frappé deux fois. Il a frappé ___. | fill=v | ask=Quels mots conviennent ? | hint=Je compte : une, deux… | trois fois | une fois | deux jours
+Le roi a trois fils. L’aîné part, le deuxième part. | ask=Qui part ensuite ? | hint=Il reste un fils. | le plus jeune | le roi | l’aîné
+La première porte est en bois. La deuxième porte est en fer. La ___ porte est en or. | fill=v | ask=Quel mot convient ? | hint=Après deuxième… | troisième | première | deuxième
+« Plus vite ! » crie le vent. « Plus vite ! » crie la pluie. Et l’orage crie : ___ | fill=v | ask=Quelle phrase revient ? | hint=L’orage dit la même chose. | « Plus vite ! » | « Doucement ! » | « Bonne nuit ! »
+La fille a raté deux fois. La troisième fois, ___. | fill=v | ask=Quelle suite va bien dans un conte ? | hint=La troisième fois, cela marche. | elle a gagné | elle a raté le bus | il y avait deux portes
+-- seul
+Le chat a sauté, mais le mur était trop haut. Le chien a sauté, mais ___. | fill=v | ask=Quelle phrase revient ? | le mur était trop haut | il a trouvé un os | la nuit était belle
+La grenouille chante : « Croa, je veux un roi ! » Le lendemain, elle chante : ___ | fill=v | ask=Quelle phrase revient ? | « Croa, je veux un roi ! » | « Croa, il pleut ! » | « Croa, à table ! »
+Au premier pont, il y avait un loup. Au deuxième pont, il y avait un ours. ___, il y avait un dragon. | fill=v | ask=Quels mots conviennent ? | Au troisième pont | Au premier étage | À la fin de la semaine
+Lundi, l’ogre a mangé un bœuf. Mardi, il a mangé deux bœufs. Mercredi, il a mangé ___. | fill=v | ask=Quels mots conviennent ? | trois bœufs | un bœuf | une carotte
+« Ma maison est trop petite », dit l’ours. « Ma maison est trop petite », dit le lion. | ask=Que dit l’éléphant ? | « Ma maison est trop petite. » | « Ma maison est au bord du lac. » | « Je n’ai plus faim du tout. »
+« As-tu vu mon étoile ? » demande l’enfant au hibou. « Non », dit le hibou. | ask=Que demande l’enfant à la chouette ? | « As-tu vu mon étoile ? » | « As-tu fait tes devoirs ? » | « Es-tu une chouette ? »
+La sœur aînée a essayé la bague : trop petite ! La deuxième sœur a essayé la bague : ___ | fill=v | ask=Quels mots reviennent ? | trop petite ! | très jolie ! | bien cachée !
+La fée a donné trois vœux. Le nain a demandé un gâteau, puis un chapeau. | ask=Combien de vœux reste-t-il ? | un | deux | trois
+Le vent a soufflé sur la maison de paille. Il a soufflé sur la maison de bois. | ask=Que fait-il devant la troisième maison ? | Il souffle encore. | Il repeint la porte. | Il part en vacances.
+Trois princes voulaient ouvrir le coffre. Le premier n’a pas trouvé, le deuxième non plus. | ask=Que se passe-t-il avec le troisième ? | Il ouvre le coffre. | Il y a trois princes. | Il est le premier.
+Et la petite poule a marché, marché, marché. | ask=Combien de fois lit-on « marché » ? | trois fois | deux fois | une fois
+Toc ! Il a frappé chez le lapin. Toc ! Il a frappé chez le blaireau. ___ Il a frappé chez la chouette. | fill=v | ask=Quel mot revient ? | Toc ! | Plouf ! | Miam !
+« Pas assez salé ! » dit le roi. « Pas assez salé ! » dit la reine. Le prince a goûté : ___ | fill=v | ask=Quelle phrase revient ? | « Pas assez salé ! » | « Trop de sucre ! » | « Bonjour, papa ! »
+Le premier jour, la graine n’a pas poussé. Le deuxième jour, elle n’a pas poussé. | ask=Que se passe-t-il le troisième jour ? | Un arbre géant a poussé. | Le premier jour est arrivé. | La graine est dans un sac.
+Un ours est arrivé et le pont a tenu. Un cheval est arrivé et ___. | fill=v | ask=Quelle phrase revient ? | le pont a tenu | l’ours a dormi | la rivière était froide
+L’aînée était rusée, la deuxième était forte, ___ était courageuse. | fill=v | ask=Qui manque-t-il ? | la plus jeune | la plus âgée | la deuxième
+Ils étaient deux, puis trois. Un loup a rencontré les amis et il est venu aussi. Ils étaient ___. | fill=v | ask=Quel mot convient ? | quatre | trois | deux
+« Miroir, où est mon frère ? » a demandé Alix lundi. Mardi, elle a demandé : ___ | fill=v | ask=Quelle phrase revient ? | « Miroir, où est mon frère ? » | « Miroir, quelle heure est-il ? » | « Maman, où est mon pull ? »
+L’âne a poussé la porte, sans succès. Le bœuf a poussé la porte, ___. | fill=v | ask=Quels mots reviennent ? | sans succès | sans chapeau | avec plaisir
+Il a donné du blé au premier oiseau et du blé au deuxième. | ask=Que donne-t-il au troisième oiseau ? | du blé | une chaussure | une lettre
+-- corrige
+Trois fois, la sorcière a tourné autour de l’arbre. | ask=Pourquoi « trois fois » ? | Ce nombre revient souvent dans les contes. | Il y a trois sorcières. | L’arbre est au bout du monde.
+Le loup souffle, la maison tombe. Le loup souffle, la maison tombe. | ask=Pourquoi répéter ? | pour jouer avec le lecteur | pour finir plus vite | pour changer de héros
+Les deux premiers frères ont échoué. Le plus petit a gagné. | ask=Pourquoi est-ce surprenant ? | On pensait qu’il était le plus faible. | On pensait qu’il était le plus grand. | On pensait qu’il était loin.
+« Qui va m’aider ? » « Pas moi », dit le chat. « Pas moi », dit le rat. | ask=Que dira sans doute le canard ? | « Pas moi. » | « Il pleut. » | « J’ai deux ailes. »
+Le roi a posé trois questions à la meunière. | ask=Combien de réponses doit-elle trouver ? | trois | deux | une
+La première clé n’ouvre pas. La deuxième clé n’ouvre pas. | ask=Qu’attend le lecteur ? | la troisième clé | une deuxième porte | la première clé
+
+== Je relis mon conte | ch | hint=Une formule au début ? Un souhait ? Une rencontre ? Une fin heureuse ?
+-- aide
+Il était une fois un prince qui cherchait un ami. En chemin, il a trouvé un chien. | ask=Que faut-il ajouter ? | hint=Et après la rencontre ? | la fin | le début | la rencontre
+La fée était dans son jardin. Elle voulait une rose bleue. | ask=Par quoi peut-on commencer ? | hint=Je cherche la formule du conte. | Il était une fois une fée. | À la fin, la fée est partie. | En chemin, elle a vu une fée.
+— | ask=Quelle phrase peut finir un conte ? | hint=Tout va bien pour toujours. | Et ils ont vécu heureux très longtemps. | Il était une fois un vieux roi. | Mais un jour, la reine est partie.
+Le nain avait froid. La dame a donné un manteau au nain. | ask=Par quoi remplacer « au nain » pour ne pas répéter ? | hint=Je peux dire : Elle … a donné. | lui | elle | nous
+Il était une fois un ogre. En chemin, il rencontre une fée. | ask=Quel verbe faut-il mettre au passé ? | hint=Je cherche le verbe au présent. | rencontre | était | fée
+Un lutin chantait. Un oiseau est venu. Ils sont partis. | ask=Combien de phrases ? | hint=Je compte les points. | 3 | 2 | 4
+-- seul
+Il était une fois une chèvre qui voulait un collier. En chemin, elle a rencontré un renard. | ask=Que faut-il ajouter ? | la fin | la rencontre | le début
+En chemin, il a rencontré une licorne. Enfin, il a trouvé son trésor. | ask=Que faut-il ajouter ? | le début | la fin | la rencontre
+Il était une fois une reine triste. Elle voulait rire. À la fin, elle a ri. | ask=Que faut-il ajouter ? | une rencontre | une fin | un début
+Il était une fois un tigre. En chemin, il a rencontré un singe. Ils sont devenus amis. | ask=Que faut-il ajouter ? | ce que veut le tigre | la fin du conte | la rencontre du singe
+— | ask=Quelle phrase peut finir un conte ? | Depuis ce jour, le soleil brille sur le royaume. | En chemin, elle a rencontré un vieux soldat. | Dans un pays lointain vivait un roi.
+— | ask=Quelle phrase peut finir un conte ? | Et la bergère a dansé avec le roi toute la nuit. | Il y avait autrefois une bergère très pauvre. | La bergère voulait retrouver son mouton perdu.
+— | ask=Quelle phrase peut finir un conte ? | Et plus jamais le dragon n’a embêté le village. | Un matin, un dragon est arrivé au village. | Le dragon habitait derrière le village.
+— | ask=Quelle phrase va au milieu d’un conte ? | En chemin, il a rencontré un éléphant bleu. | Il était une fois un cordonnier très pauvre. | Et ils ont vécu heureux dans leur château.
+— | ask=Quelle phrase va au milieu d’un conte ? | Alors le nain lui a donné trois graines. | Dans un royaume lointain vivait une princesse. | Depuis ce jour, tout le monde est heureux.
+La princesse cherchait sa sœur. La princesse a marché trois jours. | ask=Par quoi remplacer « La princesse » la deuxième fois ? | Elle | Il | Elles
+Le tailleur a cousu une cape. Le tailleur a donné la cape au roi. | ask=Par quoi remplacer « Le tailleur » la deuxième fois ? | Il | Elle | Ils
+Les deux frères avaient faim. Les deux frères ont frappé à une porte. | ask=Par quoi remplacer « Les deux frères » la deuxième fois ? | Ils | Il | Elles
+La fée a levé sa baguette. Le crapaud danse. Le roi a ri. | ask=Quel verbe faut-il mettre au passé ? | danse | a levé | a ri
+Autrefois, un géant habitait ici. Il mange des arbres. Il était seul. | ask=Quel verbe faut-il mettre au passé ? | mange | habitait | était
+L’ogre dormait. Le petit chat entre dans la grotte. Il a volé la clé. | ask=Quel verbe faut-il mettre au passé ? | entre | dormait | a volé
+Il était une fois un sapin. Il voulait marcher. Une fée est passée. Elle a dit oui. | ask=Combien de phrases ? | 4 | 3 | 5
+Il y a très longtemps, dans un pays sans nuit, vivait une chouette fatiguée. | ask=Combien de phrases ? | 1 | 2 | 3
+Alors la porte s’est ouverte. Le trésor était là ! | ask=Combien de phrases ? | 2 | 1 | 3
+La reine cherchait son chat. En chemin, elle a rencontré une vieille dame. | ask=Quelle suite va bien ? | « As-tu vu mon chat ? » a demandé la reine. | « Où est ma reine ? » a demandé la reine. | Il était une fois une reine et un chat.
+Le garçon avait un caillou magique. Il est arrivé devant le mur. | ask=Quelle suite va bien ? | Il a jeté le caillou et le mur est tombé. | Il était une fois un mur et un caillou. | Le garçon voulait un caillou magique.
+-- corrige
+Il était une fois une ourse. Elle voulait dormir. Une fée a chanté. Enfin, l’ourse a dormi. | ask=Pourquoi ce conte est-il complet ? | Il a un début, un souhait, une rencontre, une fin. | Il a quatre phrases qui parlent d’une ourse. | Il parle d’une fée qui chante très bien.
+Il était une fois un roi. C’est fini. | ask=Pourquoi n’est-ce pas un vrai conte ? | Il ne se passe rien. | Il n’y a pas de héros. | Il n’y a pas de formule.
+Et ils ont dansé jusqu’au matin. | ask=Pourquoi est-ce une bonne fin ? | Tout le monde est heureux. | On présente le héros. | Un danger arrive.
+Un loup a rencontré une fée. Elle lui a donné un gâteau. | ask=Qui est « Elle » ? | la fée | la louve | la forêt
+La sorcière a ri. Son chapeau est tombé. | ask=À qui est le chapeau ? | à la sorcière | au roi | au chapelier
+Il était une fois un âne qui voulait voler. Une cigogne l’a aidé. | ask=Que faut-il ajouter ? | la fin | un héros | une rencontre

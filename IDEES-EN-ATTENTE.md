@@ -5,7 +5,7 @@ Rayer ou supprimer une ligne une fois la décision prise.
 
 ## Cartes d'écriture (23/12/2026)
 
-- [ ] **Une carte par genre de texte** (suite, conte, portrait, lettre, documentaire, poème) : le récit est fait du CP au CM2 (`R401`, `R401-CP`…, 24/12/2026) ; attendre l'avis de l'enseignante pour les autres genres. Et choisir quand ouvrir les cartes d'écriture aux élèves.
+- [ ] **Ouvrir les cartes d'écriture aux élèves** : les 7 genres sont faits du CP au CM2 (`R401` à `R407`, 24/12/2026) mais cachés ; choisir quand les ouvrir (dates, sommaire).
 
 ## Personnages sous les mots (26/11/2026)
 

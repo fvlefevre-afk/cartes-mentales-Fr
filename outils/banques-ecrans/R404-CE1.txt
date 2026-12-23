@@ -1,0 +1,184 @@
+== Où va cette phrase ? | ch | ask=Dans quelle partie du portrait va cette phrase ? | hint=Qui est-ce ? Comment est-il ? Qu’aime-t-il ?
+-- aide
+Voici Barnabé, le plus vieux pirate du port. | hint=On apprend son nom. | qui c’est | comment il est | ce qu’il aime
+Il a une longue barbe grise et des bottes noires. | hint=On peut le dessiner. | comment il est | qui c’est | ce qu’il aime
+Il adore jouer de l’accordéon le soir. | hint=Le verbe « adorer » donne la réponse. | ce qu’il aime | qui c’est | comment il est
+Elle s’appelle Olga et elle habite au zoo. | hint=On apprend son nom. | qui c’est | comment elle est | ce qu’elle aime
+Ses cheveux sont frisés et très courts. | hint=On peut la dessiner. | comment elle est | qui c’est | ce qu’elle aime
+— | ask=Par quelle phrase commence un portrait ? | hint=On présente d’abord le personnage. | Voici Tina, ma petite voisine. | Elle porte un gilet orange. | Elle aime grimper aux arbres.
+-- seul
+Voici Oscar, le facteur du village. | qui c’est | comment il est | ce qu’il aime
+Il porte une casquette bleue et un gros sac. | comment il est | ce qu’il aime | qui c’est
+Il aime parler avec tous les chiens. | ce qu’il aime | comment il est | qui c’est
+Je vous présente Lili, la championne de saut. | qui c’est | ce qu’elle aime | comment elle est
+Elle a de longues jambes et un short jaune. | comment elle est | qui c’est | ce qu’elle aime
+Elle adore les trampolines. | ce qu’elle aime | qui c’est | comment elle est
+Mon personnage s’appelle Glouton : c’est un ogre. | qui c’est | ce qu’il aime | comment il est
+Son ventre est rond et ses joues sont rouges. | comment il est | ce qu’il aime | qui c’est
+Il aime la purée, mais il déteste les radis. | ce qu’il aime | comment il est | qui c’est
+Voici Flocon, un ours polaire qui habite près de chez moi. | qui c’est | comment il est | ce qu’il aime
+Sa fourrure est toute blanche. | comment il est | qui c’est | ce qu’il aime
+Il adore glisser sur le ventre. | ce qu’il aime | qui c’est | comment il est
+Cette petite sorcière s’appelle Violette. | qui c’est | comment elle est | ce qu’elle aime
+Elle a un nez pointu et des ongles verts. | comment elle est | ce qu’elle aime | qui c’est
+Elle aime chanter pour ses crapauds. | ce qu’elle aime | comment elle est | qui c’est
+— | ask=Par quelle phrase commence un portrait ? | Voici Marius, le roi des farceurs. | Il a une cravate à pois. | Il adore les blagues.
+— | ask=Par quelle phrase commence un portrait ? | Mon amie s’appelle Fatou. | Ses tresses sont très longues. | Elle aime les échecs.
+— | ask=Quelle phrase peut finir un portrait ? | Et surtout, il adore les tartes ! | Voici Bruno, mon cousin. | Il s’appelle Bruno.
+mo: Voici Pierrot, le gardien du phare.
+mo: Elle porte une cape violette.
+-- corrige
+Il aime les puzzles. → ce qu’il aime | ask=Pourquoi ? | On apprend ce qui lui plaît. | On apprend son nom. | On apprend sa taille.
+Ses oreilles sont immenses. → comment il est | ask=Pourquoi ? | On peut dessiner ses oreilles. | On apprend son nom. | On apprend ce qui lui plaît.
+Voici Irma, la fée du lac. → qui c’est | ask=Pourquoi ? | On présente le personnage. | On décrit ses habits. | On apprend ce qui lui plaît.
+Il porte un manteau troué. → comment il est | ask=Pourquoi ? | On décrit ses habits. | On apprend son âge. | On apprend son nom.
+Elle s’appelle Suzon. → qui c’est | ask=Pourquoi ? | On apprend son nom. | On apprend la couleur de ses yeux. | On apprend ce qui lui plaît.
+Elle adore les orages. → ce qu’elle aime | ask=Pourquoi ? | On apprend ce qui lui plaît. | On décrit son visage. | On présente sa famille.
+
+== Je choisis un mot précis | ch | hint=La couleur, la taille, la forme : le lecteur doit pouvoir dessiner.
+-- aide
+La baleine est grande. | ask=Quel mot est plus fort que « grande » ? | hint=Très, très grande. | immense | petite | bleue
+Le poussin est petit. | ask=Quel mot est plus fort que « petit » ? | hint=Très, très petit. | minuscule | géant | jaune
+Il a des cheveux orange. | ask=Quel mot dit la couleur de ses cheveux ? | hint=On le dit aussi du renard. | roux | courts | raides
+Le savant a des lunettes ___. | fill=v | ask=Quel mot dit la forme ? | hint=Je cherche une forme, comme un ballon. | rondes | noires | neuves
+— | ask=Quelle phrase aide le mieux à dessiner ? | hint=Il faut une couleur, une taille ou une forme. | Il a de petits yeux noirs. | Il a des yeux. | Il a deux yeux et un nez.
+— | ask=Quelle phrase aide le mieux à dessiner ? | hint=Il faut une couleur, une taille ou une forme. | Elle porte une longue jupe rouge. | Elle porte une jupe. | Elle porte une belle jupe.
+-- seul
+Le géant est grand. | ask=Quel mot est plus fort que « grand » ? | gigantesque | petit | lent
+La fourmi est petite. | ask=Quel mot est plus fort que « petite » ? | minuscule | énorme | noire
+Le hérisson est tout rond. | ask=Quel mot dit sa forme ? | rond | tout | hérisson
+Ses cheveux sont frisés. | ask=Comment sont ses cheveux ? | avec des boucles | sans boucles | coupés très court
+Ses cheveux sont raides. | ask=Comment sont ses cheveux ? | sans boucles | avec des boucles | de deux couleurs
+Il a les cheveux blonds. | ask=De quelle couleur sont ses cheveux ? | jaune clair | brun foncé | gris
+Il a un nez ___. | fill=v | ask=Quel mot dit la forme ? | pointu | rouge | froid
+Elle a une robe ___. | fill=v | ask=Quel mot dit la couleur ? | violette | longue | neuve
+L’éléphant a des oreilles ___. | fill=v | ask=Quel mot dit la taille ? | immenses | grises | douces
+Le clown a un pantalon ___. | fill=v | ask=Quel mot dit comment est le tissu ? | rayé | large | court
+La girafe a un cou ___. | fill=v | ask=Quel mot dit la taille ? | très long | tout doux | bien chaud
+La coccinelle a des ailes ___. | fill=v | ask=Quel mot dit la couleur ? | rouges | rondes | fines
+— | ask=Quelle phrase aide le mieux à dessiner ? | Le chat a une queue rayée. | Le chat a une queue. | Le chat a une jolie queue.
+— | ask=Quelle phrase aide le mieux à dessiner ? | Il porte des bottes jaunes. | Il porte des chaussures. | Il porte de belles choses.
+— | ask=Quelle phrase aide le mieux à dessiner ? | Elle a trois petites dents pointues. | Elle a des dents dans la bouche. | Elle a de très belles dents.
+— | ask=Quelle phrase aide le mieux à dessiner ? | Son visage est rond et tout rose. | Son visage est bien. | Son visage est très beau.
+— | ask=Quel mot dit une taille ? | étroit | violet | gentil
+— | ask=Quel mot dit une forme ? | carré | marron | rapide
+— | ask=Quel mot dit une couleur ? | turquoise | immense | ovale
+— | ask=Quel mot dit un caractère ? | timide | mince | blond
+-- corrige
+Le lutin porte un bonnet pointu et vert. | ask=Que sait-on du bonnet ? | sa forme et sa couleur | sa taille et son âge | sa couleur et son prix
+Elle a de grands yeux gris. | ask=Que sait-on de ses yeux ? | leur taille et leur couleur | leur forme et leur âge | leur couleur seulement
+Un monstre minuscule dort dans ma poche. | ask=Pourquoi « minuscule » est-il un bon mot ? | On voit qu’il est très petit. | On voit qu’il est méchant. | On voit qu’il est vert.
+Il porte un manteau rouge à gros boutons. | ask=À quoi servent ces mots ? | à faire voir le manteau | à dire où il va | à dire son nom
+Ses joues sont roses. | ask=Quel mot dit la couleur ? | roses | joues | sont
+La reine a une minuscule couronne. | ask=Comment est la couronne ? | très petite | très lourde | très brillante
+
+== Je compare avec « comme » | ch | ask=Quelle comparaison va bien ? | fill=v | hint=Je cherche une chose qui lui ressemble vraiment.
+-- aide
+Ses yeux sont ronds comme ___. | hint=Qu’est-ce qui est rond ? | des billes | des règles | des crayons
+Ses cheveux sont jaunes comme ___. | hint=Qu’est-ce qui est jaune ? | le blé | la neige | le charbon
+Il est grand comme ___. | hint=Qu’est-ce qui est très haut ? | une tour | une souris | un caillou
+Ses mains sont froides comme ___. | hint=Qu’est-ce qui est froid ? | la glace | le feu | le pain chaud
+Elle saute comme ___. | hint=Quel animal saute bien ? | un kangourou | une tortue | un escargot
+Mon chat est doux comme du coton. | fill= | ask=À quoi compare-t-on le chat ? | hint=Je lis après « comme ». | à du coton | à un lit | à un chien
+-- seul
+Ses dents sont blanches comme ___. | la neige | la nuit | l’herbe
+Sa cape est noire comme ___. | le charbon | le lait | un citron
+Son nez est rouge comme ___. | une cerise | une banane | un nuage
+Ses yeux sont verts comme ___. | l’herbe | le sable | la craie
+Il est petit comme ___. | une fourmi | un géant | une montagne
+Elle court vite comme ___. | le vent | un escargot | un arbre
+Il nage comme ___. | un poisson | une poule | une pierre
+Elle chante comme ___. | un oiseau | un poisson | une porte
+Il est lent comme ___. | un escargot | un lièvre | une fusée
+Ses doigts sont longs et fins comme ___. | des brindilles | des ballons | des briques
+La peau de la tortue est ridée comme ___. | une vieille pomme | une vitre propre | un œuf dur
+Ses cheveux piquent comme ___. | un hérisson | un coussin | une plume
+Sa voix gronde comme ___. | le tonnerre | une plume | un papillon
+Son manteau brille comme ___. | une étoile | une pierre grise | un trou noir
+Il dort comme ___. | une marmotte | un réveil | un moteur
+Ce bébé est léger comme ___. | une plume | un camion | un rocher
+Ce chat est rond comme un ballon. | fill= | ask=Quel mot annonce la comparaison ? | comme | rond | ballon
+Il grimpe comme un singe. | fill= | ask=Que comprend-on ? | Il grimpe très bien. | Il a une queue. | Il mange des bananes.
+— | fill= | ask=Quelle phrase fait une comparaison ? | Il bondit comme une grenouille. | Il bondit dans la mare. | Il bondit très haut.
+— | fill= | ask=Quelle phrase fait une comparaison ? | Sa bouche est large comme un four. | Sa bouche est très large. | Sa bouche est grande ouverte.
+-- corrige
+Elle est rapide comme une fusée. | fill= | ask=Que comprend-on ? | Elle va très vite. | Elle va sur la Lune. | Elle fait du bruit.
+Il mange comme un oiseau. | fill= | ask=Que comprend-on ? | Il mange très peu. | Il mange des graines. | Il mange dans un nid.
+Le ventre de l’ogre est rond comme une citrouille. | fill= | ask=Pourquoi « une citrouille » ? | parce qu’elle est ronde | parce qu’elle est orange | parce qu’elle se mange
+Ses yeux brillent comme des étoiles. | fill= | ask=Pourquoi « des étoiles » ? | parce qu’elles brillent | parce qu’elles sont loin | parce qu’il y en a beaucoup
+Ce géant est fort comme un taureau. | fill= | ask=À quoi compare-t-on le géant ? | à un taureau | à un champ | à une corne
+Elle est belle comme le jour. | fill= | ask=À quoi sert « comme » ? | à comparer | à poser une question | à dire non
+
+== Je montre son caractère | ch | ask=Comment est ce personnage ? | hint=Je regarde ce qu’il fait.
+-- aide
+Il partage toujours son goûter. | hint=Il pense aux autres. | généreux | peureux | paresseux
+Elle se cache quand on lui parle. | hint=Elle n’ose pas répondre. | timide | bavarde | gourmande
+Il mange trois parts de gâteau. | hint=Il adore manger. | gourmand | timide | sportif
+Elle parle sans s’arrêter. | hint=Elle a toujours quelque chose à dire. | bavarde | silencieuse | peureuse
+Karim est gentil. | ask=Quelle phrase le montre ? | hint=Que fait-il pour les autres ? | Il aide son petit frère. | Il est très gentil. | Il a un vélo bleu.
+Léna est courageuse. | ask=Quelle phrase le montre ? | hint=Que fait-elle devant le danger ? | Elle entre dans la grotte la première. | Elle reste derrière ses amis. | Elle a une lampe de poche.
+-- seul
+Il crie dès qu’il voit une araignée. | peureux | courageux | généreux
+Elle pose des questions sur tout. | curieuse | paresseuse | méchante
+Il fait des blagues toute la journée. | drôle | timide | triste
+Elle range ses crayons par couleur. | soigneuse | étourdie | bavarde
+Il oublie son cartable tous les matins. | étourdi | soigneux | gourmand
+Elle reste au lit et ne range jamais rien. | paresseuse | courageuse | sportive
+Il invite toujours ceux qui sont seuls. | gentil | jaloux | peureux
+Elle attend son tour sans râler. | patiente | pressée | gourmande
+Il court, il nage et il fait du vélo. | sportif | paresseux | timide
+Elle dit toujours bonjour et merci. | polie | jalouse | étourdie
+Zoé est gourmande. | ask=Quelle phrase le montre ? | Elle lèche le fond du saladier. | Elle porte un tablier blanc. | Elle est vraiment gourmande.
+Le lutin est farceur. | ask=Quelle phrase le montre ? | Il cache les chaussures des voisins. | Il porte un petit gilet vert. | Il est toujours farceur.
+Le lion est peureux. | ask=Quelle phrase le montre ? | Il saute sur une chaise à cause d’une souris. | Il a une grande crinière rousse. | Il est très, très peureux.
+Mamie est patiente. | ask=Quelle phrase le montre ? | Elle répète dix fois la même règle du jeu. | Elle a des lunettes au bout du nez. | Elle est bien patiente.
+Tom est curieux. | ask=Quelle phrase le montre ? | Il ouvre tous les tiroirs. | Il a huit ans et demi. | Il est curieux, vraiment.
+Le roi est généreux. | ask=Quelle phrase le montre ? | Il donne son manteau à un mendiant. | Il garde tout son or. | Il porte un manteau de laine.
+Inès est timide. | ask=Quelle phrase le montre ? | Elle rougit et baisse les yeux. | Elle a les yeux marron. | Elle parle devant tout le monde.
+Le robot est serviable. | ask=Quelle phrase le montre ? | Il porte les sacs de la voisine. | Il a deux bras en métal. | Il refuse de bouger.
+Sacha est étourdi. | ask=Quelle phrase le montre ? | Il met deux chaussettes différentes. | Il a de grandes chaussettes. | Il range bien ses chaussettes.
+La sorcière est rusée. | ask=Quelle phrase le montre ? | Elle invente un piège pour le loup. | Elle a un chapeau pointu. | Elle tombe dans le piège du loup.
+-- corrige
+Ali prête ses feutres à tout le monde. | ask=Que montre cette phrase ? | Ali est généreux. | Ali est timide. | Ali est étourdi.
+Rose rit même quand elle tombe. | ask=Que montre cette phrase ? | Rose est joyeuse. | Rose est peureuse. | Rose est jalouse.
+Le chevalier tremble devant une poule. | ask=Que montre cette phrase ? | Le chevalier a peur. | Le chevalier a faim. | Le chevalier est en colère.
+L’ogre donne sa soupe au petit chat. | ask=Pourquoi cette phrase est-elle réussie ? | Elle montre qu’il est gentil. | Elle dit la couleur du chat. | Elle dit où est l’ogre.
+Elle ferme la porte sans bruit, car bébé dort. | ask=Que montre cette phrase ? | Elle fait attention aux autres. | Elle est en colère. | Elle veut réveiller le bébé.
+Il recommence son dessin jusqu’à ce qu’il soit réussi. | ask=Que montre cette phrase ? | Il ne se décourage pas. | Il n’aime pas dessiner. | Il est paresseux.
+
+== Je relis mon portrait | ch | ask=Que faut-il ajouter ou changer ? | hint=Qui est-ce ? Peut-on le dessiner ? Qu’aime-t-il ?
+-- aide
+Il a une barbe rousse et un chapeau pointu. Il aime les noix. | hint=Quel est son nom ? | dire qui c’est | dire comment il est | dire ce qu’il aime
+Voici Lola la clown. Elle adore les tartes à la crème. | hint=Peut-on la dessiner ? | dire comment elle est | dire qui c’est | dire ce qu’elle aime
+Voici Rémi. Il a des cheveux bouclés et un pull vert. | hint=On ne sait pas ce qui lui plaît. | dire ce qu’il aime | dire qui c’est | dire comment il est
+Voici un monstre. Il a des yeux. Il a une bouche. | hint=De quelle couleur ? De quelle taille ? | ajouter des couleurs et des tailles | dire que c’est un monstre | enlever le monstre
+Il est grand. Il porte une veste. Il rit. | ask=Combien de phrases ? | hint=Je compte les points et les majuscules. | 3 | 2 | 4
+Il aime la danse. Il est tout bleu. Voici Zigo. | hint=Quelle phrase va au début ? | mettre « Voici Zigo » au début | enlever « Voici Zigo » | mettre « Il est tout bleu » à la fin
+-- seul
+Elle a des bottes rouges et un parapluie. Elle aime la pluie. | dire qui c’est | dire ce qu’elle aime | dire comment elle est
+Il a une moustache noire. Il adore les fromages. | dire qui c’est | dire comment il est | dire ce qu’il aime
+Elle a trois bras et un œil doré. Elle déteste le bruit. | dire qui c’est | dire comment elle est | dire ce qu’elle déteste
+Voici Paul, le boulanger. Il aime siffler. | dire comment il est | dire qui c’est | dire ce qu’il aime
+Voici Mina, ma jument. Elle adore les pommes. | dire comment elle est | dire ce qu’elle aime | dire qui c’est
+Voici le cuisinier du roi. Il aime goûter ses sauces. | dire comment il est | dire qui c’est | dire ce qu’il aime
+Voici Lucie. Elle a une longue tresse et un gilet gris. | dire ce qu’elle aime | dire comment elle est | dire qui c’est
+Voici le géant Balthazar. Ses pieds sont énormes. | dire ce qu’il aime | dire qui c’est | dire comment il est
+Voici Noisette l’écureuil. Sa queue est rousse. | dire ce qu’il aime | dire comment il est | dire qui c’est
+Voici ma poupée. Elle a des cheveux. Elle a une robe. | ajouter des couleurs et des tailles | dire que c’est une poupée | enlever la robe
+Voici mon chien. Il a un nez. Il a des oreilles. | ajouter des couleurs et des tailles | enlever les oreilles | dire que c’est un chien
+Voici le pirate. Il a un chapeau. Il a une veste. | ajouter des couleurs et des tailles | enlever le chapeau | dire que c’est un pirate
+Il aime nager. Il a une bouée. Voici Anatole. | mettre « Voici Anatole » au début | enlever « Voici Anatole » | mettre « Il aime nager » au milieu
+Elle aime lire. Elle est rousse. Voici Lise. | mettre « Voici Lise » au début | mettre « Elle est rousse » à la fin | enlever « Elle aime lire »
+Voici Hector. Il a un long cou et il porte une écharpe. | ask=Combien de phrases ? | 2 | 1 | 3
+Son nez est rond, rouge et brillant. | ask=Combien de phrases ? | 1 | 2 | 3
+Elle rit. Elle saute. Elle tape des mains. Elle chante. | ask=Combien de phrases ? | 4 | 3 | 2
+— | ask=Quelle phrase manque de détails ? | Il a un manteau. | Son manteau est long et gris. | Son manteau vert a six boutons.
+— | ask=Quelle phrase manque de détails ? | Elle a des cheveux. | Ses cheveux noirs sont tressés. | Ses cheveux courts sont blonds.
+— | ask=Quelle phrase manque de détails ? | C’est un animal. | C’est un petit lézard vert. | C’est un vieux chat roux.
+-- corrige
+Voici Basile. Il a un nez rond. Il aime les devinettes. | ask=Ce portrait est-il complet ? | Oui : il a ses trois parties. | Non : on ne sait pas qui c’est. | Non : on ne sait pas ce qu’il aime.
+Voici Nina. Nina a un chat. | ask=Peut-on dessiner Nina ? | Non, on ne sait pas comment elle est. | Oui, on connaît ses cheveux. | Oui, on connaît ses habits.
+Voici mon oncle. Il est grand comme un poteau. | ask=À quoi sert « comme un poteau » ? | à faire voir sa taille | à dire son métier | à dire son âge
+Le lutin est vert. Il porte un bonnet. | ask=Qui est « Il » ? | le lutin | le bonnet | la couleur verte
+Voici Emma. Elle adore le judo. | ask=Pourquoi écrire « Elle » ? | pour ne pas répéter « Emma » | pour parler d’une autre fille | pour parler du judo
+Il a des yeux verts et une bouche immense. | ask=Quels mots aident à dessiner ? | verts et immense | yeux et bouche | des et une

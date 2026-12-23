@@ -1,0 +1,147 @@
+== Je lis le début | ch | hint=Je relis : qui est là ? où ? que se passe-t-il ?
+-- aide
+Le petit cochon est dans la boue. Il glisse. | ask=Qui est là ? | hint=Je lis la première phrase. | un petit cochon | un petit chien | une petite fille
+Maya est sur un gros rocher. L’eau monte. | ask=Où est Maya ? | hint=Je cherche le lieu. | sur un rocher | dans un bateau | dans son lit
+Yanis ouvre une boîte. Oh ! La boîte bouge. | ask=Où s’arrête l’histoire ? | hint=Je lis la dernière phrase. | La boîte bouge. | Yanis ferme la boîte. | Yanis dort.
+Il fait nuit. Un hibou tape à la porte de Nora. | ask=Quand se passe l’histoire ? | hint=Je lis la première phrase. | la nuit | à midi | le matin
+Un bébé phoque est seul sur la glace. | ask=Qui est encore là dans la suite ? | hint=C’est le même animal. | le bébé phoque | un pirate | la maîtresse
+Louis a une carte. La carte montre une île. | ask=Que sait-on déjà ? | hint=Je relis les deux phrases. | Louis a une carte. | Louis a un vélo. | Louis est sur la lune.
+-- seul
+La girafe est dans la cour de l’école. | ask=Où est la girafe ? | dans la cour | dans la savane | dans un arbre
+Kim et Noé sont dans une grotte. Il fait noir. | ask=Où sont-ils ? | dans une grotte | dans la rue | dans une tente
+Le petit train est dans le tunnel. Il ne roule plus. | ask=Où est le train ? | dans le tunnel | à la gare | sur un pont
+Un matin, Alma voit une trace dans la neige. | ask=Quand se passe l’histoire ? | un matin | un soir | la nuit
+Ce soir, papa et Ugo sont sous la tente. | ask=Quand se passe l’histoire ? | le soir | le matin | à midi
+La fourmi porte une grosse miette. Le vent souffle. | ask=Que fait la fourmi ? | Elle porte une miette. | Elle mange un gâteau. | Elle dort sous terre.
+Pablo grimpe dans la cabane. Il entend « crac ». | ask=Que fait Pablo ? | Il grimpe. | Il nage. | Il lit.
+Une étoile tombe dans le jardin de Rita. | ask=Où tombe l’étoile ? | dans le jardin | dans la mer | sur le toit
+Le singe a la clé de la cage. Il rit. | ask=Que sait-on déjà ? | Le singe a la clé. | Le singe a une bosse. | Le singe est à l’école.
+Ada et son chat sont dans un ballon. Le ballon monte. | ask=Que sait-on déjà ? | Le ballon monte. | Le ballon est au sol. | Ada est seule.
+Tim a un œuf bleu. L’œuf a un petit trou. | ask=Que sait-on déjà ? | L’œuf est bleu. | L’œuf est cuit. | Tim a deux œufs.
+Une sirène est dans la piscine de la ville. | ask=Qui est encore là dans la suite ? | la sirène | un dragon | une fermière
+Un petit fantôme a peur du noir. | ask=Qui est encore là dans la suite ? | le petit fantôme | un boulanger | une vache
+Eva et Marin vont à la rivière. Leur chien court devant. | ask=Qui est encore là dans la suite ? | Eva, Marin et le chien | un roi et une reine | une baleine
+La souris est dans le sac de Clara. Clara ouvre le sac. | ask=Où s’arrête l’histoire ? | Clara ouvre le sac. | La souris est au lit. | Clara va chez papi.
+Le chevalier marche. Il voit deux yeux verts dans le noir. | ask=Où s’arrête l’histoire ? | Il voit deux yeux verts. | Il monte à cheval. | Il a une épée.
+Il pleut. Le bonhomme de neige n’a plus de nez. | ask=Quel temps fait-il ? | Il pleut. | Il neige. | Il fait beau.
+Je suis dans la forêt avec ma sœur. | ask=Qui parle dans l’histoire ? | un enfant | un arbre | un loup
+Je suis un petit sapin. J’ai très chaud. | ask=Qui parle dans l’histoire ? | un petit sapin | un petit garçon | un bonhomme de neige
+Le robot de Bilal a une idée. Il va à la cave. | ask=Où va le robot ? | à la cave | au jardin | à la plage
+-- corrige
+Un ours est dans le bus. Les gens ont peur. | ask=Où est l’ours ? | dans le bus | dans un trou | dans la neige
+Le pirate a un perroquet. Le perroquet dit : « Par ici ! » | ask=Où s’arrête l’histoire ? | Le perroquet parle. | Le pirate dort. | Le perroquet mange.
+Mimi la chatte est sur la branche. La branche craque. | ask=Que sait-on déjà ? | La branche craque. | Mimi est par terre. | Mimi est un chien.
+Ce matin, la classe est vide. | ask=Quand se passe l’histoire ? | ce matin | ce soir | cette nuit
+Anouk tient la main du géant. | ask=Qui est encore là dans la suite ? | Anouk et le géant | un poisson rouge | un pompier et un âne
+Je suis une petite goutte. Je tombe du nuage. | ask=Qui parle dans l’histoire ? | une goutte | un oiseau | une fille
+
+== Juste après | ch | ask=Quelle phrase continue l’histoire ? | hint=Je garde les mêmes personnages et le même lieu.
+-- aide
+Le petit cochon a froid. Il voit une cabane. | hint=C’est encore le petit cochon. Où va-t-il ? | Il entre dans la cabane. | La fée fait un gâteau. | Le bateau part.
+Lina entend un bruit dans l’armoire. | hint=Que fait-on quand on entend un bruit ? | Elle ouvre l’armoire. | Elle est à la plage. | Le train arrive.
+Le lion a une épine dans la patte. Une souris passe. | hint=La souris peut aider. | La souris enlève l’épine. | Le facteur a une lettre. | Maman lave le sol.
+Adèle est dans la barque. La barque a un trou. | hint=Que se passe-t-il quand il y a un trou ? | L’eau entre dans la barque. | Adèle fait du ski. | Le lapin a une carotte.
+Marco pousse la porte de la grotte. | hint=Il est encore dans la grotte. | Il voit une petite lumière. | Il est dans sa classe. | Le chat boit du lait.
+Le robot n’a plus de pile. | hint=Peut-il encore bouger ? | Il ne bouge plus. | Il danse très vite. | La poule a un œuf.
+-- seul
+Maël voit un nid par terre. | Il ramasse le nid. | La vache est au pré. | Le roi met sa cape.
+Un gros nuage arrive sur la plage. | Il pleut sur le sable. | Le loup est à l’école. | Zoé ferme son cahier.
+La tortue veut une fraise. La fraise est trop haute. | Une girafe aide la tortue. | Le bus est en retard. | Papi met son pull.
+Ugo suit les petites traces dans la neige. | Il trouve un renard. | Il mange une glace. | La mer est chaude.
+La chèvre est au bord du pont. Le pont bouge. | Elle recule vite. | Elle lit un livre. | Le bébé rit.
+Kim plante une graine rouge. Il pleut toute la nuit. | Le matin, elle voit une fleur. | Le matin, le pirate chante. | Le train est dans la gare.
+Le bébé dragon crache du feu sur la table. | La table brûle ! | La mer monte. | La neige est belle.
+Le ballon de Rayan est sur le toit. | Il va chercher une échelle. | Il met son pyjama. | Le lion boit.
+La petite sorcière dit : « Abracadabra ! » | Une grenouille sort du chapeau. | La maîtresse ouvre un livre. | Le coq est dans le pré.
+Olga est perdue dans le magasin. Une dame arrive. | La dame aide Olga. | Olga fait du ski. | Le canard nage.
+Le chien de Malik gratte la terre. | Il trouve un vieux coffre. | Il lit le journal. | La pluie est rose.
+Il fait très noir. Lucie a une lampe. | Elle allume la lampe. | Elle mange la lampe. | Le soleil est haut.
+Le géant éternue très fort. | Les arbres tombent. | Un bébé écrit. | Le lit est petit.
+Une abeille est dans la voiture de tata. | Tata ouvre la fenêtre. | Tata est au fond de la mer. | Le lapin a des ailes.
+Émile glisse sur la glace. | Il tombe sur les fesses. | Il est sous la tente. | La poire est mûre.
+La reine a perdu sa bague dans l’herbe. | Elle cherche dans l’herbe. | Elle cherche dans l’eau. | Le clown a faim.
+Le petit fantôme entend des pas. | Il se cache. | Il est midi. | Le canard a un bonnet.
+Un oiseau tape au carreau. Il a une lettre. | Awa prend la lettre. | Le four est chaud. | Awa nage avec un requin.
+Titi la puce saute sur le chat. | Le chat se gratte. | Le chat conduit un camion. | Le vélo est bleu.
+La barque arrive sur l’île. | Les amis descendent sur le sable. | Les amis montent dans le métro. | Il y a de la soupe.
+-- corrige
+Le lapin court. Le renard court plus vite. | Le lapin saute dans son trou. | Le lapin met une cravate. | La lune est en pain.
+Rosie coupe la corde. | La chèvre est libre. | La tarte est bonne. | Il est tard à l’école.
+Un singe vole le chapeau de Fabio. | Fabio court après le singe. | Fabio colle un timbre. | La neige tombe dans le lit.
+Le petit train n’a plus de charbon. | Il s’arrête. | Il va encore plus vite. | Il mange du foin.
+Samia souffle sur la fleur blanche. | Les graines volent. | Les vaches volent. | La porte chante.
+Le crocodile ouvre la bouche. | On voit ses dents. | On voit une école. | On voit ses roues.
+
+== D’abord, puis, enfin | ch | hint=D’abord : la première action. Puis : l’action d’après. Enfin : la fin.
+-- aide
+D’abord, Bilal met ses bottes. ___ il sort sous la pluie. | fill=v | ask=Quel mot va ici ? | hint=C’est l’action d’après. | Puis | Enfin | Hier
+___, le chat voit la souris. Puis il court. | fill=v | ask=Quel mot va ici ? | hint=C’est la première action. | D’abord | Enfin | Demain
+Le petit loup a froid. D’abord, il marche. Puis il voit une maison. ___ | fill=v | ask=Quelle phrase finit l’histoire ? | hint=Tout va bien : il n’a plus froid. | Enfin, il est au chaud. | D’abord, il a froid. | Puis il marche encore.
+D’abord, je lave la pomme. Puis je mange la pomme. | ask=Que fait-on en premier ? | hint=Je cherche « d’abord ». | laver la pomme | manger la pomme | couper la pomme
+La barque coule. Puis un dauphin arrive. | ask=Quelle phrase finit bien l’histoire ? | hint=Le dauphin aide les enfants. | Enfin, les enfants sont sur le sable. | D’abord, la barque coule. | Puis la barque coule encore.
+Milo est perdu. ___, il trouve sa maison. | fill=v | ask=C’est la fin. Quel mot va ici ? | hint=C’est la dernière action. | Enfin | D’abord | Hier
+-- seul
+D’abord, la poule pond un œuf. ___ le poussin sort. | fill=v | ask=Quel mot va ici ? | Puis | D’abord | Hier
+D’abord, Kim gonfle le ballon. ___ elle lance le ballon. | fill=v | ask=Quel mot va ici ? | Puis | D’abord | Hier
+___, l’ours se lève. Puis il sort de la grotte. | fill=v | ask=Quel mot va ici ? | D’abord | Enfin | Hier
+___, tata coupe le pain. Puis elle met du beurre. | fill=v | ask=Quel mot va ici ? | D’abord | Enfin | Demain
+Le train roule, roule. ___, il arrive à la gare. | fill=v | ask=C’est la fin. Quel mot va ici ? | Enfin | D’abord | Hier
+Ada cherche partout. ___, elle a sa chaussure ! | fill=v | ask=C’est la fin. Quel mot va ici ? | Enfin | D’abord | Hier
+D’abord, le singe pèle la banane. Puis il mange. | ask=Que fait-il en premier ? | Il pèle la banane. | Il mange. | Il dort.
+D’abord, Tim creuse un trou. Puis il plante un arbre. | ask=Que fait-il en dernier ? | Il plante un arbre. | Il creuse un trou. | Il coupe un arbre.
+D’abord, Eva colle. Puis elle peint. Enfin, elle signe. | ask=Que fait-elle en dernier ? | Elle signe. | Elle peint. | Elle colle.
+D’abord, le chien mouillé entre. Puis il se secoue. | ask=Que se passe-t-il après ? | Il y a de l’eau partout. | Le chien est dehors. | Le chien va entrer.
+Le bébé phoque est seul. Puis il entend un cri. | ask=Quelle phrase finit bien l’histoire ? | Enfin, il est avec sa maman. | D’abord, il est tout seul. | Il crie encore, seul.
+Le dragon n’a plus de feu. Puis il mange un piment. | ask=Quelle phrase finit bien l’histoire ? | Enfin, il crache du feu ! | Il n’a pas de feu. | D’abord, il a faim.
+Le chat de Rita est dans l’arbre. Puis un pompier monte. | ask=Quelle phrase finit bien l’histoire ? | Enfin, Rita caresse son chat. | Le chat est dans l’arbre. | D’abord, le chat grimpe.
+Il fait noir dans la cave. Puis Noé trouve la lampe. | ask=Quelle phrase finit bien l’histoire ? | Enfin, il voit la sortie. | Il ne voit rien du tout. | D’abord, il entre à la cave.
+Le bus de l’école a un pneu crevé. Puis un fermier arrive. | ask=Quelle phrase finit bien l’histoire ? | Enfin, on va à l’école en tracteur ! | D’abord, le pneu est crevé. | Le bus reste sur la route.
+Ali a peur de nager. Puis papa tient sa main. | ask=Quelle phrase finit bien l’histoire ? | Enfin, Ali nage tout seul. | Ali ne veut pas nager. | D’abord, Ali a peur.
+Lola a un secret. Puis elle parle tout bas à Max. | ask=Qui a le secret à la fin ? | Lola et Max | Lola seule | le chat
+La vache est dans la rue. Puis la fermière siffle. | ask=Quelle phrase finit bien l’histoire ? | Enfin, la vache rentre au pré. | La vache est dans la rue. | D’abord, la vache sort.
+D’abord, je mets l’eau. Puis je mets le sirop. Enfin, je bois. | ask=Combien d’actions y a-t-il ? | 3 | 2 | 4
+D’abord, Max tire la porte. Puis il pousse la porte. ___, elle s’ouvre ! | fill=v | ask=C’est la fin. Quel mot va ici ? | Enfin | D’abord | Hier
+-- corrige
+D’abord, la chenille mange. ___ elle dort. Enfin, elle vole. | fill=v | ask=Quel mot va ici ? | Puis | D’abord | Hier
+Le roi a mal aux dents. Puis il va chez le dentiste. | ask=Quelle phrase finit bien l’histoire ? | Enfin, il n’a plus mal. | D’abord, il a mal. | Il a encore très mal.
+D’abord, Léna saute. Puis elle tourne. Enfin, elle salue. | ask=Que fait-elle en premier ? | Elle saute. | Elle tourne. | Elle salue.
+Le ballon rouge monte. Puis il touche un cactus. | ask=Que se passe-t-il après ? | Pan ! Il éclate. | Il est encore plus gros. | Il pousse.
+___, papi met de la pâte dans la poêle. Puis il fait sauter la crêpe. | fill=v | ask=Quel mot va ici ? | D’abord | Enfin | Hier
+La fusée est en panne. Puis Zia répare le moteur. | ask=Quelle phrase finit bien l’histoire ? | Enfin, la fusée décolle. | D’abord, elle est en panne. | La fusée reste là.
+
+== Je relis ma suite | ch | hint=Je garde le même personnage. Une majuscule au début, un point à la fin.
+-- aide
+mo: Le petit cochon a froid. | hint=La majuscule d’abord : Le. Le point à la fin : froid.
+mo: Puis il voit une cabane. | hint=La majuscule d’abord : Puis. Le point à la fin : cabane.
+Lucie est dans la barque. ___ rame très fort. | fill=v | ask=Quel mot parle de Lucie ? | hint=Lucie est une fille. | Elle | Il | Ils
+Le lion a mal. ___ pleure. | fill=v | ask=Quel mot parle du lion ? | hint=le lion : un seul, masculin. | Il | Elle | Elles
+Un ours est dans la neige. Il cherche son gant. | ask=Combien de phrases ? | hint=Je compte les points. | 2 | 1 | 3
+Le chat dort. Puis il a faim. | ask=Quels mots ont une majuscule ? | hint=La majuscule est au début de la phrase. | Le et Puis | chat et faim | dort et il
+-- seul
+mo: Le lion entre dans la grotte.
+mo: Il allume sa petite lampe.
+mo: Puis la porte bouge.
+mo: Enfin, elle trouve la sortie.
+mo: Une souris aide le lion.
+mo: La barque touche le sable.
+mo: D’abord, Kim ouvre la boîte.
+mo: Enfin, il est au chaud.
+Maya monte sur le rocher. ___ voit un bateau. | fill=v | ask=Quel mot parle de Maya ? | Elle | Il | Elles
+Le robot tourne. ___ fait « bip ». | fill=v | ask=Quel mot parle du robot ? | Il | Elle | Ils
+Kim et Zoé courent. ___ sont deux sœurs. | fill=v | ask=Quel mot parle de Kim et Zoé ? | Elles | Elle | Il
+Les deux loups ont faim. ___ sentent la soupe. | fill=v | ask=Quel mot parle des loups ? | Ils | Il | Elle
+La fée tombe dans la mare. | ask=Quelle suite parle encore de la fée ? | Elle est toute mouillée. | Il est tout mouillé. | Ils sont tout mouillés.
+Je suis dans la forêt. J’ai peur. | ask=Dans la suite, qui raconte ? | encore « je » | un ogre | la maîtresse
+Je suis un petit nuage. | ask=Quelle suite garde « je » ? | Je vole sur la mer. | Il vole sur la mer. | Elle vole sur la mer.
+Le géant pleure. Une fille arrive. Elle chante. | ask=Combien de phrases ? | 3 | 2 | 4
+Puis le petit singe grimpe dans l’arbre. | ask=Combien de phrases ? | 1 | 2 | 3
+Papa crie. Maman court. Le chien aboie. Bébé rit. | ask=Combien de phrases ? | 4 | 3 | 5
+La clé tombe. Enfin, la porte est ouverte. | ask=Quels mots ont une majuscule ? | La et Enfin | clé et porte | tombe et est
+Un crabe pince Yanis. Il crie. | ask=Quels mots ont une majuscule ? | Un, Yanis et Il | crabe et pince | crie et pince
+-- corrige
+La grenouille saute dans l’eau. | ask=Quelle suite parle encore de la grenouille ? | Elle nage vers la feuille. | Il nage vers la feuille. | Ils nagent vers la feuille.
+Je suis un vieux vélo. | ask=Quelle suite garde « je » ? | Je roule dans la rue. | Il roule dans la rue. | Elle roule dans la rue.
+Les enfants entrent. ___ voient un trésor. | fill=v | ask=Quel mot parle des enfants ? | Ils | Il | Elle
+Le vent souffle. Le chapeau vole. | ask=Combien de phrases ? | 2 | 1 | 3
+Puis Rita rit. Son chat est là. | ask=Quels mots ont une majuscule ? | Puis, Rita et Son | rit et chat | est et là
+Un âne est dans la classe. | ask=Quelle suite parle encore de l’âne ? | Il mange les craies. | Elle mange les craies. | Elles mangent les craies.

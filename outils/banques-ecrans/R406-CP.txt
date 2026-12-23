@@ -1,0 +1,184 @@
+== Qui est-ce ? | ch | ask=Qui est-ce ? | hint=Je lis bien : comment est-il ? que fait-il ?
+-- aide
+Elle donne du lait. Elle dit meuh. | hint=Elle vit à la ferme. | la vache | la poule | la souris
+Il a une crinière. Il rugit. | hint=C’est le roi des animaux. | le lion | le lapin | le canard
+Elle a huit pattes. Elle fait une toile. | hint=Elle mange les mouches. | l’araignée | la fourmi | la mouche
+Elle est verte. Elle saute dans la mare. | hint=Elle dit coa, coa. | la grenouille | la tortue | la poule
+Je parle du chien. | ask=Quelle phrase va en premier ? | hint=D’abord, je dis qui c’est. | Le chien est un animal. | Il dort dans un panier. | Il aime les os.
+___ a une coquille sur le dos. | fill=v | ask=De qui parle-t-on ? | hint=Il va très lentement. | L’escargot | Le chat | Le mouton
+-- seul
+Il a de longues oreilles. Il saute dans le pré. | le lapin | le cochon | le serpent
+Elle pond des œufs. Elle a des plumes. | la poule | la vache | la souris
+Il a une trompe. Il est très gros. | l’éléphant | le singe | le mouton
+Il n’a pas de pattes. Il rampe. | le serpent | le lézard | le rat
+Elle fait du miel. Elle vole. | l’abeille | la fourmi | l’araignée
+Il a de la laine. Il dit bê. | le mouton | le cheval | le coq
+Il chante le matin. Il a une crête rouge. | le coq | l’âne | le loup
+Il a des nageoires. Il vit dans l’eau. | le poisson | l’oiseau | le lapin
+Il a un bec plat. Il nage sur la mare. | le canard | le coq | le chat
+Il a des piquants. Il se met en boule. | le hérisson | l’ours | le cheval
+Il a des rayures noires et blanches. | le zèbre | le lion | le loup
+Il grimpe dans les arbres. Il mange des noisettes. | l’écureuil | le cochon | la tortue
+Je parle du hibou. | ask=Quelle phrase va en premier ? | Le hibou est un oiseau. | Il dort le jour. | Il mange des souris.
+Je parle de la fourmi. | ask=Quelle phrase va en premier ? | La fourmi est un insecte. | Elle a six pattes. | Elle vit sous la terre.
+Je parle du cochon. | ask=Quelle phrase va en premier ? | Le cochon est un animal de la ferme. | Il a un groin rose. | Il aime la boue.
+Je parle du requin. | ask=Quelle phrase va en premier ? | Le requin est un poisson. | Il a beaucoup de dents. | Il nage vite.
+Je parle du chat. | ask=Quelle phrase va en premier ? | Le chat est un animal. | Il a des moustaches. | Il dort beaucoup.
+___ a un long bec et de longues pattes. | fill=v | ask=De qui parle-t-on ? | La cigogne | La souris | La vache
+___ garde la maison et il aboie. | fill=v | ask=De qui parle-t-on ? | Le chien | Le canard | Le mouton
+___ vit sous la terre et fait des trous. | fill=v | ask=De qui parle-t-on ? | La taupe | La poule | La mouche
+-- corrige
+Elle porte sa carapace. C’est la tortue. | ask=Quel mot aide à trouver ? | carapace | sa | est
+Il a une bosse. C’est le dromadaire. | ask=Quel mot aide à trouver ? | bosse | il | une
+La mouche est un insecte. Elle a deux ailes. | ask=Qui est « elle » ? | la mouche | la fourmi | l’abeille
+Le phoque nage. Il a des moustaches. | ask=Qui est « il » ? | le phoque | le chat | le poisson
+Le lama est un animal. Il a de la laine. | ask=De qui parle-t-on ? | du lama | du mouton | du loup
+Le crabe a des pinces. Il marche de côté. | ask=Combien de choses dit-on sur le crabe ? | 2 | 1 | 3
+
+== Où vit-il ? Que mange-t-il ? | ch | hint=Où ? Je cherche un lieu. Que mange-t-il ? Je cherche son repas.
+-- aide
+La taupe vit ___. | fill=v | ask=Quels mots disent où ? | hint=Je cherche un lieu. | sous la terre | toute seule | très bien
+L’ours vit ___. | fill=v | ask=Quels mots disent où ? | hint=Je cherche un lieu. | dans la forêt | tout seul | très longtemps
+La vache mange ___. | fill=v | ask=Que mange-t-elle ? | hint=Elle est dans le pré. | de l’herbe | une souris | un poisson
+Le singe mange ___. | fill=v | ask=Que mange-t-il ? | hint=Il les prend dans les arbres. | des fruits | des clous | du sable
+Le renard dort dans son terrier. | ask=Où dort-il ? | hint=C’est un trou dans la terre. | dans son terrier | dans un nid | dans la mer
+La souris mange du blé. | ask=Que mange-t-elle ? | hint=Ce sont de petits grains. | du blé | du foin | des os
+-- seul
+Le crabe vit au bord de la mer. | ask=Où vit-il ? | au bord de la mer | dans la forêt | dans un nid
+La marmotte vit à la montagne. | ask=Où vit-elle ? | à la montagne | à la ferme | à la mer
+Le dromadaire vit dans le désert. | ask=Où vit-il ? | dans le désert | dans la neige | dans la mer
+Le petit oiseau est dans le nid. | ask=Où est-il ? | dans le nid | sur le mur | sous la terre
+La baleine vit dans la mer. | ask=Où vit-elle ? | dans la mer | dans la mare | dans le pré
+Le rat vit dans la cave. | ask=Où vit-il ? | dans la cave | sur le toit | dans un arbre
+L’abeille vit dans une ruche. | ask=Où vit-elle ? | dans une ruche | dans un trou | dans une niche
+Le lion mange de la viande. | ask=Que mange-t-il ? | de la viande | des carottes | de l’herbe
+La chenille mange de la salade. | ask=Que mange-t-elle ? | de la salade | des souris | du pain
+Le mouton mange de l’herbe. | ask=Que mange-t-il ? | de l’herbe | de la viande | du poisson
+Le phoque mange du poisson. | ask=Que mange-t-il ? | du poisson | de l’herbe | des pommes
+L’araignée mange des mouches. | ask=Que mange-t-elle ? | des mouches | du foin | du blé
+Le loup vit ___. | fill=v | ask=Quels mots disent où ? | dans les bois | très vieux | en famille
+Le canard vit ___. | fill=v | ask=Quels mots disent où ? | au bord de l’eau | avec sa cane | longtemps
+Le cochon dort ___. | fill=v | ask=Quels mots disent où ? | dans la paille | toute la nuit | sans bruit
+Le panda mange ___. | fill=v | ask=Que mange-t-il ? | du bambou | de la neige | du sable
+La poule mange ___. | fill=v | ask=Que mange-t-elle ? | des graines | des bottes | des chats
+Le chien ronge ___. | fill=v | ask=Que ronge-t-il ? | un os | un nuage | un bol
+L’ours blanc vit sur la glace. Il mange des phoques. | ask=Où vit-il ? | sur la glace | dans le sable | dans un arbre
+La tortue vit au jardin. Elle mange des fraises. | ask=Que mange-t-elle ? | des fraises | des noisettes | des fourmis
+-- corrige
+Le castor vit au bord de la rivière. | ask=Que dit cette phrase ? | où il vit | ce qu’il mange | comment il est
+Le pélican mange des poissons. | ask=Que dit cette phrase ? | ce qu’il mange | où il vit | comment il est
+Le flamant est rose. | ask=Que dit cette phrase ? | comment il est | où il vit | ce qu’il mange
+La chouette vit dans un arbre creux. Elle mange des souris. | ask=Que dit la phrase 2 ? | ce qu’elle mange | où elle vit | comment elle est
+Le merle mange des vers. | ask=À quelle question répond-on ? | Que mange-t-il ? | Où vit-il ? | Comment est-il ?
+Le morse vit au pôle Nord. | ask=À quelle question répond-on ? | Où vit-il ? | Que mange-t-il ? | Qui est-ce ?
+
+== C’est vrai ? | ch | ask=Quelle phrase est vraie ? | hint=Je pense à un vrai animal.
+-- aide
+Je parle du chat. | hint=Que voit-on sur un vrai chat ? | Il a quatre pattes. | Il a des ailes. | Il sait lire.
+Je parle du poisson. | hint=Que fait un vrai poisson ? | Il nage. | Il marche. | Il tricote.
+Je parle de la poule. | hint=Que voit-on sur une vraie poule ? | Elle a des plumes. | Elle a une trompe. | Elle met des bottes.
+Le loup met une robe et parle à la dame. | ask=Est-ce vrai ou inventé ? | hint=Un vrai loup parle-t-il ? | inventé | vrai
+Le hibou vole la nuit. | ask=Est-ce vrai ou inventé ? | hint=On peut le voir en vrai. | vrai | inventé
+J’aime les lapins. | ask=Que dit cette phrase ? | hint=« J’aime » : je parle de moi. | ce que j’aime | où vit le lapin | ce que mange le lapin
+-- seul
+Je parle du cheval. | Il court vite. | Il vole dans le ciel. | Il conduit un bus.
+Je parle de la fourmi. | Elle est petite. | Elle est grosse. | Elle a une trompe.
+Je parle du chien. | Il a un museau. | Il a un bec. | Il pond des œufs.
+Je parle de l’oiseau. | Il a deux ailes. | Il a quatre bras. | Il a des cornes.
+Je parle de la tortue. | Elle marche lentement. | Elle danse la nuit. | Elle saute très haut.
+Je parle de l’ours. | Il a des griffes. | Il a des plumes. | Il fait des gâteaux.
+Je parle de l’escargot. | Il a une coquille. | Il a des roues. | Il a des poils.
+Je parle de la vache. | Elle a quatre pattes. | Elle a six pattes. | Elle a deux pattes.
+Je parle du serpent. | Il rampe. | Il galope. | Il chante.
+Je parle du singe. | Il grimpe aux arbres. | Il dort sous l’eau. | Il a une carapace.
+Un canard va à l’école en bus. | ask=Est-ce vrai ou inventé ? | inventé | vrai
+Le mouton a de la laine. | ask=Est-ce vrai ou inventé ? | vrai | inventé
+Le lion porte une couronne. | ask=Est-ce vrai ou inventé ? | inventé | vrai
+Le lapin saute. | ask=Est-ce vrai ou inventé ? | vrai | inventé
+Un chat lave la vaisselle. | ask=Est-ce vrai ou inventé ? | inventé | vrai
+La mouche vole. | ask=Est-ce vrai ou inventé ? | vrai | inventé
+Je n’aime pas les souris. | ask=Que dit cette phrase ? | ce que je pense | où vit la souris | ce que mange la souris
+Ce lapin est trop mignon ! | ask=Que dit cette phrase ? | ce que je pense | ce qu’il mange | où il vit
+L’âne a de grandes oreilles. | ask=Que dit cette phrase ? | comment il est | ce que je pense | où il vit
+Les vaches sont mes amies. | ask=Que dit cette phrase ? | ce que je pense | où elles vivent | ce qu’elles mangent
+-- corrige
+Un ours lit le journal. → C’est inventé. | ask=Pourquoi ? | Un ours ne lit pas. | Un ours est brun. | Un ours dort.
+La pie a des plumes. → C’est vrai. | ask=Pourquoi ? | La pie est un oiseau. | La pie est petite. | J’aime la pie.
+La souris dit bonjour au roi. → C’est inventé. | ask=Pourquoi ? | Une souris ne parle pas. | Une souris est grise. | Un roi est grand.
+Le requin nage. → C’est vrai. | ask=Pourquoi ? | Le requin est un poisson. | Le requin est gris. | J’ai peur du requin.
+J’adore les poneys. | ask=Que dit cette phrase ? | ce que je pense | ce que mange le poney | où vit le poney
+Une poule pilote un avion. → C’est inventé. | ask=Pourquoi ? | Une poule ne pilote pas. | Une poule est petite. | Un avion est gros.
+
+== J’écris ma phrase | mo | hint=Le mot avec la majuscule d’abord, le mot avec le point à la fin.
+-- aide
+Le chien a un museau. | hint=La majuscule d’abord : Le. Le point à la fin : museau.
+La mouche a six pattes. | hint=La majuscule d’abord : La. Le point à la fin : pattes.
+Le lion dort sous un arbre. | hint=La majuscule d’abord : Le. Le point à la fin : arbre.
+L’abeille fait du miel. | hint=La majuscule d’abord : L’abeille. Le point à la fin : miel.
+La vache donne du lait. | hint=La majuscule d’abord : La. Le point à la fin : lait.
+ch: Le loup vit en forêt. | ask=Combien de mots dans la phrase ? | hint=Je touche chaque mot et je compte. | 5 | 4 | 6
+-- seul
+Le coq chante le matin.
+Le cygne a un long cou.
+Le canard nage sur la mare.
+Un chat a des moustaches.
+Le singe mange une banane.
+La tortue a une carapace.
+Le serpent rampe sur le sable.
+La chenille mange une feuille.
+Le hibou dort le jour.
+Le zèbre a des rayures.
+La poule pond un œuf.
+Le phoque vit dans la mer.
+La baleine est très grosse.
+Le rat court dans la cave.
+ch: Le mouton bêle. | ask=Combien de mots dans la phrase ? | 3 | 2 | 4
+ch: Le requin a de grosses dents. | ask=Combien de mots dans la phrase ? | 6 | 5 | 7
+ch: La chèvre a deux cornes. | ask=Combien de mots dans la phrase ? | 5 | 4 | 6
+ch: Le petit cochon mange. | ask=Combien de mots dans la phrase ? | 4 | 3 | 5
+ch: Un petit ver vit dans la pomme. | ask=Combien de mots dans la phrase ? | 7 | 6 | 8
+ch: Le crabe marche de côté sur le sable. | ask=Combien de mots dans la phrase ? | 8 | 7 | 9
+-- corrige
+ch: Le moineau vole. | ask=Combien de mots dans la phrase ? | 3 | 2 | 4
+ch: La pie a un nid. | ask=Combien de mots dans la phrase ? | 5 | 4 | 6
+ch: Le cerf a de grands bois. | ask=Combien de mots dans la phrase ? | 6 | 5 | 7
+ch: Un papillon boit avec sa trompe. | ask=Combien de mots dans la phrase ? | 6 | 7 | 8
+ch: Le lynx vit seul. | ask=Combien de mots dans la phrase ? | 4 | 3 | 5
+ch: Le gros ours dort dans la grotte. | ask=Combien de mots dans la phrase ? | 7 | 6 | 8
+
+== Je relis mon texte | ch | ask=Quelle phrase faut-il enlever ? | hint=Est-ce vrai ? Parle-t-on du même animal ? Est-ce ce que je pense ?
+-- aide
+Le cheval a des sabots. Il mange du foin. Il parle au roi. | hint=Une phrase est inventée. | Il parle au roi. | Il mange du foin. | Le cheval a des sabots.
+La vache a des cornes. J’aime les vaches. Elle mange de l’herbe. | hint=Une phrase dit ce que je pense. | J’aime les vaches. | La vache a des cornes. | Elle mange de l’herbe.
+Le chat a des griffes. Il ronronne. Le camion est rouge. | hint=Une phrase ne parle pas du chat. | Le camion est rouge. | Il ronronne. | Le chat a des griffes.
+Le loup hurle. Il a des crocs. | ask=Combien de phrases ? | hint=Je compte les points. | 2 | 1 | 3
+Le ver rampe. Il vit sous la terre. | ask=Quels mots ont une majuscule ? | hint=La majuscule est au début de la phrase. | Le et Il | ver et rampe | vit et terre
+Le pigeon vole. | ask=Que peut-on ajouter ? | hint=Je dis une autre chose vraie sur lui. | Il a deux ailes. | Il a une moto. | Il va au cinéma.
+-- seul
+Le lion rugit. Il a une crinière. Il joue du piano. | Il joue du piano. | Il a une crinière. | Le lion rugit.
+La poule pond. Elle met un chapeau. Elle a un bec. | Elle met un chapeau. | La poule pond. | Elle a un bec.
+Le poisson nage. Il fait du vélo. Il a des nageoires. | Il fait du vélo. | Il a des nageoires. | Le poisson nage.
+L’ours est gros. Il conduit un train. Il a des griffes. | Il conduit un train. | L’ours est gros. | Il a des griffes.
+Le mouton a de la laine. Il bêle. J’adore les moutons. | J’adore les moutons. | Il bêle. | Le mouton a de la laine.
+Le rat est petit. Il me fait peur. Il a une queue. | Il me fait peur. | Le rat est petit. | Il a une queue.
+La fourmi est un insecte. C’est ma préférée. Elle a six pattes. | C’est ma préférée. | Elle a six pattes. | La fourmi est un insecte.
+Le canard a un bec. Il vole. Papa lit un livre. | Papa lit un livre. | Il vole. | Le canard a un bec.
+Le singe grimpe. Ma robe est bleue. Il mange des fruits. | Ma robe est bleue. | Le singe grimpe. | Il mange des fruits.
+La taupe creuse. Elle est noire. Le train part. | Le train part. | Elle est noire. | La taupe creuse.
+Le hérisson a des piquants. | ask=Que peut-on ajouter ? | Il mange des insectes. | Il a un parapluie. | Il va au bureau.
+Le coq a une crête. | ask=Que peut-on ajouter ? | Il chante le matin. | Il chante à la radio. | Il joue de la flûte.
+La grenouille saute. | ask=Que peut-on ajouter ? | Elle a quatre pattes. | Elle a quatre roues. | Elle a une clé.
+Le zèbre court. | ask=Que peut-on ajouter ? | Il a des rayures. | Il a un pyjama. | Il a un camion.
+La pie vole. Elle a un nid. Elle est noire et blanche. | ask=Combien de phrases ? | 3 | 2 | 4
+Le chien a quatre pattes et une queue. | ask=Combien de phrases ? | 1 | 2 | 3
+L’âne a de longues oreilles. Il mange du foin. | ask=Combien de phrases ? | 2 | 3 | 1
+Le crabe pince. Il marche de côté. | ask=Quels mots ont une majuscule ? | Le et Il | crabe et pince | marche et côté
+Un phoque nage. Des poissons passent. | ask=Quels mots ont une majuscule ? | Un et Des | phoque et nage | poissons et passent
+La vache broute. Son veau dort. | ask=Quels mots ont une majuscule ? | La et Son | vache et broute | veau et dort
+-- corrige
+Le cochon a un groin. Il va chez le coiffeur. | ask=Pourquoi enlever la phrase 2 ? | Elle est inventée. | Elle est trop longue. | Elle n’a pas de point.
+Le lapin a deux oreilles. Il est trop beau. | ask=Que dit la phrase 2 ? | ce que je pense | ce qu’il mange | où il vit
+Le papillon a quatre ailes. Mon pull est chaud. | ask=Pourquoi enlever la phrase 2 ? | Elle ne parle pas du papillon. | Elle est trop petite. | Elle n’a pas de point.
+Un écureuil grimpe. Il mange des noisettes. | ask=Combien de choses dit-on sur lui ? | 2 | 1 | 3
+Le merle chante. Il est noir. | ask=Pourquoi y a-t-il un point après « chante » ? | La phrase est finie. | Le merle est noir. | Le texte est fini.
+Le lézard aime le soleil. Il a une longue queue. | ask=Pourquoi « Il » a-t-il une majuscule ? | C’est le début d’une phrase. | C’est un prénom. | C’est la fin du texte.

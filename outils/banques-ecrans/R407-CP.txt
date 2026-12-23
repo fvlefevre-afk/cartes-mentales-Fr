@@ -1,0 +1,147 @@
+== Les mots qui riment | ch | ask=Quel mot rime avec « {x} » ? | hint=Je dis les mots tout haut. J’écoute la fin.
+-- aide
+— | x=chat | hint=À la fin de « chat », j’entends « a ». | rat | loup | lion
+— | x=lune | hint=À la fin de « lune », j’entends « une ». | dune | lampe | robe
+— | x=mouton | hint=À la fin de « mouton », j’entends « on ». | maison | brebis | cheval
+La petite souris mange du ___. | x=souris | fill=v | hint=À la fin de « souris », j’entends « i ». | riz | blé | pain
+Le petit canard arrive en ___. | x=canard | fill=v | hint=À la fin de « canard », j’entends « ar ». | retard | bus | train
+Le lapin mange du ___. | x=lapin | fill=v | hint=À la fin de « lapin », j’entends « in ». | pain | riz | miel
+-- seul
+Le hibou dort dans un ___. | x=hibou | fill=v | trou | nid | arbre
+— | x=gâteau | château | maison | tour
+Le bateau a un joli ___. | x=bateau | fill=v | drapeau | nom | mât
+— | x=sapin | matin | midi | soir
+Le lion mange un ___. | x=lion | fill=v | melon | fruit | os
+— | x=loup | genou | pied | main
+Mon vélo tombe dans l’___. | x=vélo | fill=v | eau | herbe | allée
+— | x=banane | cabane | tomate | maison
+Le roi rit avec ___. | x=roi | fill=v | moi | lui | nous
+— | x=vent | blanc | vert | gris
+Le bébé touche mon ___. | x=bébé | fill=v | nez | doigt | bras
+— | x=tasse | classe | table | école
+Zoé boit du ___. | x=Zoé | fill=v | thé | jus | sirop
+— | x=poule | boule | balle | poupée
+La fourmi dort dans son ___. | x=fourmi | fill=v | lit | sac | trou
+— | x=bouche | douche | bain | robe
+Le cochon fait un ___. | x=cochon | fill=v | bond | pas | saut
+— | x=cage | plage | sable | porte
+Le renard arrive très ___. | x=renard | fill=v | tard | vite | loin
+— | x=cloche | poche | sac | manche
+-- corrige
+— | x=tortue | rue | route | pont
+— | x=nuage | page | livre | ligne
+— | x=carotte | botte | robe | sabot
+— | x=joue | roue | vélo | pied
+— | x=fleur | cœur | main | nez
+— | x=bague | vague | sable | mer
+
+== Je répète | ch | ask=Quels mots sont répétés ? | hint=Je cherche les mots qui reviennent.
+-- aide
+Il pleut sur le toit. Il pleut sur le pont. | hint=Je lis le début des deux phrases. | Il pleut | le toit | le pont
+Bonjour le soleil ! Bonjour la mer ! | hint=Je lis le début des deux phrases. | Bonjour | le soleil | la mer
+Dans ma poche, un caillou. Dans ma poche, un bonbon. | hint=Où est le caillou ? Où est le bonbon ? | Dans ma poche | un caillou | un bonbon
+J’aime le rouge. J’aime le bleu. | ask=Quelle phrase continue le poème ? | hint=Je garde le même début : J’aime. | J’aime le jaune. | Le jaune est beau. | Voici du jaune.
+Vole, petit oiseau ! Vole, petit avion ! | ask=Quelle phrase continue le poème ? | hint=Je garde le même début : Vole. | Vole, petite plume ! | La plume est blanche. | Je tiens une plume.
+Dans la mer, un crabe. Dans la mer, un requin. | ask=Quelle phrase continue le poème ? | hint=Je garde le même début : Dans la mer. | Dans la mer, un phoque. | Un phoque nage. | Voici un gros phoque.
+-- seul
+La neige tombe sur mon nez. La neige tombe sur ma main. | La neige tombe | mon nez | ma main
+Au marché, une pomme. Au marché, une poire. | ask=Quelle phrase continue le poème ? | Au marché, une prune. | La prune est mûre. | Je mange une prune.
+Saute, petit lapin ! Saute, petite puce ! | Saute | lapin | puce
+Dors, petite vache ! Dors, petit veau ! | ask=Quelle phrase continue le poème ? | Dors, petite poule ! | La poule a un œuf. | Voici une poule.
+Je vois un phare. Je vois un bateau. | Je vois | un phare | un bateau
+Si j’ai un ballon, je joue. Si j’ai un vélo, je roule. | ask=Quelle phrase continue le poème ? | Si j’ai un livre, je lis. | Le livre est à moi. | Je lis un gros livre.
+Merci le vent ! Merci la pluie ! | Merci | le vent | la pluie
+Ma main dit bonjour. Ma main dit bravo. | ask=Quelle phrase continue le poème ? | Ma main dit au revoir. | Mon pied est petit. | Tu as une main.
+Où va le chat ? Où va le rat ? | Où va | le chat | le rat
+Rouge comme une tomate. Rouge comme une cerise. | ask=Quelle phrase continue le poème ? | Rouge comme une fraise. | La fraise est bonne. | Je lave une fraise.
+Sous mon lit, une balle. Sous mon lit, une chaussette. | Sous mon lit | une balle | une chaussette
+Plic, une goutte sur le toit. Plic, une goutte sur ma tête. | ask=Quelle phrase continue le poème ? | Plic, une goutte sur mon sac. | Mon sac est mouillé. | Je porte mon sac.
+Le vent chante. Le vent danse. | Le vent | chante | danse
+Je suis un ours et je danse. Je suis un singe et je saute. | ask=Quelle phrase continue le poème ? | Je suis un lion et je crie. | Le lion est à côté. | Voici un gros lion.
+Toc toc, ouvre-moi ! Toc toc, c’est Léo ! | Toc toc | ouvre-moi | c’est Léo
+Petite étoile, brille ! Petite lampe, brille ! | ask=Quelle phrase continue le poème ? | Petite bougie, brille ! | La bougie est bleue. | Voici une bougie.
+Un pas, deux pas, je marche. Un pas, deux pas, je cours. | Un pas, deux pas | je marche | je cours
+Dans mon jardin, une fleur. Dans mon jardin, un ver. | ask=Quelle phrase continue le poème ? | Dans mon jardin, un nid. | Le nid est rond. | Je vois un nid.
+La nuit, je rêve. La nuit, je vole. | La nuit | je rêve | je vole
+Tourne, la roue ! Tourne, la toupie ! | ask=Quelle phrase continue le poème ? | Tourne, le manège ! | Le manège est fini. | J’aime le manège.
+-- corrige
+Chut, le bébé dort. Chut, la lune arrive. | Chut | dort | arrive
+Encore un tour ! Encore un saut ! | Encore | tour | saut
+Voici le matin. Voici le soleil. | Voici | matin | soleil
+J’ouvre la porte à Nina. J’ouvre la porte à Tom. | ask=Quelle phrase continue le poème ? | J’ouvre la porte à Zoé. | Zoé a une porte. | Zoé arrive ce soir.
+Vive la fête ! Vive la danse ! | ask=Quelle phrase continue le poème ? | Vive la musique ! | La musique est forte. | J’entends la musique.
+La mer est grande. La mer est bleue. | ask=Quelle phrase continue le poème ? | La mer est belle. | Le sable est chaud. | Mon seau est plein.
+
+== C’est comme… | ch | ask=Quelle image va bien ? | fill=v | hint=Je cherche ce qui se ressemble.
+-- aide
+La neige est blanche comme ___. | hint=Qu’est-ce qui est blanc aussi ? | du lait | du café | du charbon
+Le soleil est rond comme ___. | hint=Qu’est-ce qui est rond aussi ? | un ballon | une règle | un livre
+Le mouton est doux comme ___. | hint=Qu’est-ce qui est doux aussi ? | un coussin | un caillou | un clou
+Léa court vite comme ___. | hint=Qu’est-ce qui va vite aussi ? | le vent | un escargot | une tortue
+La tour est haute comme ___. | hint=Qu’est-ce qui est haut aussi ? | une montagne | une fourmi | une puce
+Papi ronfle fort comme ___. | hint=Qu’est-ce qui fait du bruit aussi ? | un moteur | une plume | une fleur
+-- seul
+La nuit est noire comme ___. | du charbon | la neige | le lait
+Mon lit est mou comme ___. | un nuage | un rocher | une brique
+Le bébé est léger comme ___. | une plume | un camion | un éléphant
+La glace est froide comme ___. | la neige | le feu | le soleil
+Ton nez est rouge comme ___. | une tomate | une banane | un citron
+Le serpent est long comme ___. | une corde | un point | une puce
+Tom saute haut comme ___. | un kangourou | une vache | un escargot
+La lune est jaune comme ___. | un citron | une fraise | un kiwi
+Ma soupe est verte comme ___. | l’herbe | le ciel | la lune
+La mer brille comme ___. | un miroir | un pull | un caillou
+Ma tante est forte comme ___. | un ours | un poussin | une souris
+Zoé nage vite comme ___. | un dauphin | une poule | un caillou
+Le clou est pointu comme ___. | une aiguille | une balle | un œuf
+Le caillou est dur comme ___. | du fer | du beurre | de l’eau
+Le miel est doré comme ___. | le soleil | la nuit | l’herbe
+Nino a faim comme ___. | un ogre | un lit | une chaise
+Le train passe vite comme ___. | un éclair | une limace | un canapé
+La souris est petite comme ___. | une noix | un château | une baleine
+La route tourne comme ___. | un serpent | une règle | un mur
+Le chat dort en rond comme ___. | une boule | un carré | une échelle
+-- corrige
+Je parle de la pluie. | ask=Quelle phrase fait une image ? | fill= | La pluie tape comme un tambour. | La pluie tombe ce matin. | La pluie mouille le sol.
+Je parle du vent. | ask=Quelle phrase fait une image ? | fill= | Le vent crie comme un loup. | Le vent est froid ce soir. | Il y a du vent ce matin.
+Je parle des feuilles. | ask=Quelle phrase fait une image ? | fill= | Les feuilles volent comme des oiseaux. | Les feuilles sont jaunes et rouges. | Les feuilles tombent sur le sol.
+Je parle de ma bulle. | ask=Quelle phrase fait une image ? | fill= | Ma bulle brille comme une perle. | Ma bulle est très grosse. | Ma bulle monte dans la cour.
+Je parle de l’orage. | ask=Quelle phrase fait une image ? | fill= | L’orage gronde comme un ours. | L’orage arrive ce soir. | L’orage est loin de la maison.
+Je parle d’un arbre. | ask=Quelle phrase fait une image ? | fill= | L’arbre est grand comme une tour. | L’arbre a des feuilles vertes. | L’arbre est dans le parc.
+
+== Mon poème | mo | hint=Le mot avec la majuscule d’abord, le mot avec le point à la fin.
+-- aide
+Ma peluche ronronne comme un chat. | hint=La majuscule d’abord : Ma. Le point à la fin : chat.
+La lune me dit bonsoir. | hint=La majuscule d’abord : La. Le point à la fin : bonsoir.
+Un nuage dort dans le ciel. | hint=La majuscule d’abord : Un. Le point à la fin : ciel.
+ch: La mouche rouge se douche. Elle touche ma bouche. | ask=Quel titre va bien ? | hint=De qui parle-t-on ? | La mouche rouge | Le gros camion | Mon école
+ch: La lune dort. Chut ! | ask=Comment dire ces mots ? | hint=Chut ! On ne réveille pas la lune. | tout bas | très fort | en riant
+ch: Boum ! Boum ! Le tambour joue. | ask=Comment dire ces mots ? | hint=Boum : est-ce un petit bruit ? | très fort | tout bas | en dormant
+-- seul
+Le soleil joue à cache-cache.
+ch: Mon chat est gris. Il dort sur mon tapis. | ask=Quel titre va bien ? | Mon chat gris | Mon vélo | La mer
+Mon crayon danse sur la page.
+ch: Dors, petit ours, dors. | ask=Comment dire ces mots ? | tout bas | en criant | très vite
+La pluie chante sur le toit.
+ch: Plic, ploc ! Mes bottes font floc. | ask=Quel titre va bien ? | La pluie | Le soleil | Mon lit
+Le vent raconte une histoire.
+ch: Hourra ! On a gagné ! | ask=Comment dire ces mots ? | avec joie | tout bas | en dormant
+Les étoiles font la ronde.
+ch: Je tourne, je saute, je lève les bras. | ask=Quel titre va bien ? | Je danse | Je dors | Je mange
+Mon cœur bat comme un tambour.
+ch: Vite, vite, le lièvre court ! | ask=Comment dire ces mots ? | vite | lentement | tout bas
+Le matin sourit à la fenêtre.
+ch: Un flocon sur mon nez. Un flocon sur mon gant. | ask=Quel titre va bien ? | La neige | La plage | Le train
+La vague chatouille mes pieds.
+ch: L’escargot glisse, glisse, glisse. | ask=Comment dire ces mots ? | lentement | très vite | en criant
+Une plume vole vers la lune.
+ch: La pomme est ronde. La poire est jaune. Miam ! | ask=Quel titre va bien ? | Les fruits | Les chiens | Le vélo
+Le printemps ouvre ses fleurs.
+ch: Cric, crac ! Qui est là ? J’ai peur. | ask=Comment dire ces mots ? | en tremblant | en riant | en chantant
+-- corrige
+ch: Il souffle, il siffle, il pousse mon bateau. | ask=Quel titre va bien ? | Le vent | La nuit | Le pain
+ch: Tic tac, tic tac, il est midi. | ask=Quel titre va bien ? | L’horloge | Le lapin | La forêt
+ch: Elle a huit pattes. Elle fait sa toile. | ask=Quel titre va bien ? | L’araignée | La vache | La lune
+ch: Bébé dort. Pas de bruit. | ask=Comment dire ces mots ? | tout bas | très fort | en riant
+ch: Au secours, un géant arrive ! | ask=Comment dire ces mots ? | très fort | tout bas | lentement
+ch: Tchou tchou ! Il passe sur le pont. | ask=Quel titre va bien ? | Le train | Le chat | La mer

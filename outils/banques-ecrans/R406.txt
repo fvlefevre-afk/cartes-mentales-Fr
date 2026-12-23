@@ -1,0 +1,221 @@
+== Titres et sous-titres | ch | ask=Quel titre annonce le mieux le sujet ? | hint=Le titre annonce tout le texte. Le sous-titre annonce une partie.
+-- aide
+Ce texte explique comment naît un volcan, où on en trouve et comment on le surveille. | hint=Le titre couvre tout le texte, pas un seul morceau. | Les volcans | La lave | Une belle surprise
+Ce texte présente les missions du pompier, son matériel et sa formation. | hint=Quel titre couvre les trois idées ? | Le métier de pompier | Le camion rouge | Au feu !
+Ce texte parle de la taille des dinosaures, de leur nourriture et de leur disparition. | hint=De quels animaux parle tout le texte ? | Les dinosaures | Le repas du tyrannosaure | Une histoire de géants
+La flûte à bec se jouait déjà au Moyen Âge. Elle est revenue à la mode au vingtième siècle. | ask=Quel sous-titre convient à cette partie ? | hint=On parle du passé de l’instrument. | Son histoire | Sa fabrication | Comment en jouer
+On bouche les trous avec les doigts et on souffle doucement. | ask=Quel sous-titre convient à cette partie ? | hint=On explique ce que fait le musicien. | Comment en jouer | Son histoire | Où l’acheter
+— | ask=Quel sous-titre annonce une partie sur la nourriture du lynx ? | hint=Que mange le lynx ? Que fait-il pour manger ? | Un chasseur de chevreuils | Un pelage tacheté | Un animal protégé
+-- seul
+Ce texte explique d’où vient le chocolat, comment on le fabrique et qui en mange le plus. | Le chocolat | Le petit-déjeuner | Un dessert délicieux
+Ce texte décrit la formation des nuages, leurs formes et leurs noms. | Les nuages | La neige | Un joli ciel
+Ce texte raconte la vie de Marie Curie et ses découvertes. | Marie Curie, une grande savante | Paris autrefois | Mon héroïne préférée
+Ce texte dit comment trier le papier, le verre et le plastique. | Trier ses déchets | Fabriquer du verre | Ma poubelle adorée
+Ce texte présente l’origine des Jeux olympiques, leurs épreuves et leurs médailles. | Les Jeux olympiques | La natation | Vive le sport !
+Ce texte décrit le corps du loup, sa meute et sa chasse. | Le loup gris | Le loup et l’agneau | Les dents du loup
+En 1783, un ballon à air chaud s’élève avec un mouton, un canard et un coq. | ask=Quel sous-titre convient à cette partie ? | Les premiers passagers | Le prix du voyage | La météo
+L’air chaud est plus léger que l’air froid. C’est pourquoi le ballon monte. | ask=Quel sous-titre convient à cette partie ? | Pourquoi il vole | Qui l’a inventé | Où on le voit
+La panthère des neiges a une fourrure épaisse et de larges pattes. | ask=Quel sous-titre convient à cette partie ? | Un corps fait pour le froid | Un repas de roi | Une mère attentive
+Elle attrape surtout des moutons et des chèvres sauvages. | ask=Quel sous-titre convient à cette partie ? | Une chasseuse de montagne | Une fourrure épaisse | Une naissance au printemps
+Il ne reste que quelques milliers de panthères des neiges. Des réserves les protègent. | ask=Quel sous-titre convient à cette partie ? | Un animal menacé | Un animal rapide | Un animal de compagnie
+Le verre est fait avec du sable chauffé à plus de mille degrés. | ask=Quel sous-titre convient à cette partie ? | Sa fabrication | Son recyclage | Ses couleurs
+Un bocal usagé est fondu, puis il devient une bouteille neuve. | ask=Quel sous-titre convient à cette partie ? | Son recyclage | Son invention | Sa couleur
+Au Moyen Âge, on copiait les livres à la main. Cela prenait des mois. | ask=Quel sous-titre convient à cette partie ? | Avant l’imprimerie | Les livres numériques | La bibliothèque de l’école
+Vers 1450, Gutenberg met au point une presse à imprimer. | ask=Quel sous-titre convient à cette partie ? | L’invention de l’imprimerie | Le travail des copistes | Les livres d’aujourd’hui
+— | ask=Quel titre convient à un texte documentaire ? | Le cycle de l’eau | La goutte qui voulait voyager | J’adore la pluie
+— | ask=Quel titre ne donne pas d’avis ? | Les araignées de nos maisons | Les horribles araignées | Vive les araignées !
+— | ask=Quel titre annonce un documentaire sur un métier ? | Une journée avec une vétérinaire | Le dragon malade | Mon chat est le plus beau
+— | ask=Quel sous-titre annonce une partie sur les petits du crocodile ? | De l’œuf au jeune crocodile | Des dents redoutables | Le roi du fleuve
+— | ask=Quel sous-titre annonce une partie sur l’histoire du train ? | Du charbon à l’électricité | Les métiers de la gare | Acheter son billet
+-- corrige
+Titre : « Les oreilles du lapin ». Le texte raconte toute la vie du lapin. | ask=Pourquoi faut-il changer ce titre ? | Il n’annonce qu’une partie du sujet. | Il est beaucoup trop long. | Il donne un avis.
+Titre : « Les fabuleux chevaux ». | ask=Pourquoi ce titre ne convient-il pas à un documentaire ? | Il donne un avis. | Il ne nomme pas l’animal. | Il pose une question.
+Sous-titre : « Que mangent les chouettes ? » | ask=Pourquoi est-ce un bon sous-titre ? | Il annonce ce qu’on va apprendre. | Il donne déjà toutes les réponses. | Il fait rire le lecteur.
+— | ask=À quoi sert un sous-titre ? | À annoncer l’idée d’une partie. | À résumer tout le livre. | À présenter l’auteur.
+Un lecteur veut seulement savoir ce que mange le castor. | ask=Que lit-il d’abord ? | les sous-titres | la dernière phrase | tout le texte, mot à mot
+— | ask=Quelle est la différence entre le titre et un sous-titre ? | Le titre annonce tout le texte, le sous-titre une partie. | Le titre annonce une partie, le sous-titre tout le texte. | Il n’y a aucune différence.
+
+== Un paragraphe, une idée | ch | ask=Quelle phrase faut-il enlever du paragraphe ? | hint=Toutes les phrases d’un paragraphe parlent de la même idée.
+-- aide
+Le manchot vit en bande. Les adultes se serrent contre le froid. Le requin a plusieurs rangées de dents. | hint=De quel animal parle ce paragraphe ? | Le requin a plusieurs rangées de dents. | Les adultes se serrent contre le froid. | Le manchot vit en bande.
+La Lune n’a pas d’air. On n’y entend aucun son. Paris est la capitale de la France. | hint=Une phrase n’a aucun lien avec la Lune. | Paris est la capitale de la France. | On n’y entend aucun son. | La Lune n’a pas d’air.
+Le Rhône prend sa source en Suisse. Il traverse Lyon. | ask=Quelle phrase continue ce paragraphe ? | hint=On suit le trajet du fleuve. | Il se jette dans la mer Méditerranée. | Lyon est connue pour sa cuisine. | La Suisse a de hautes montagnes.
+Le moulin à vent a de grandes ailes. | ask=Quelle phrase continue ce paragraphe ? | hint=À quoi servent les ailes ? | Le vent les pousse et la meule tourne. | Le pain est meilleur le matin. | Le meunier a trois enfants.
+Il griffe les troncs. Il laisse aussi son odeur sur les buissons. | ask=Quelle phrase annonce l’idée de ce paragraphe ? | hint=Pourquoi un tigre fait-il cela ? | Le tigre marque son territoire. | Le tigre est un félin. | Le tigre a faim.
+Elles tombent en automne. Elles repoussent au printemps. | ask=Quelle phrase annonce l’idée de ce paragraphe ? | hint=Qu’est-ce qui tombe et repousse ? | Les feuilles du chêne suivent les saisons. | Les racines du chêne sont longues. | Le bois du chêne est dur.
+-- seul
+L’abeille butine de fleur en fleur. Elle rapporte le nectar à la ruche. Le boulanger vend du pain d’épices. | Le boulanger vend du pain d’épices. | Elle rapporte le nectar à la ruche. | L’abeille butine de fleur en fleur.
+Le gymnaste s’échauffe. Il étire ses muscles. Le gymnase a un toit vert. | Le gymnase a un toit vert. | Il étire ses muscles. | Le gymnaste s’échauffe.
+Les pyramides d’Égypte sont des tombeaux. On les a construites pour les pharaons. Le Nil est un très long fleuve. | Le Nil est un très long fleuve. | On les a construites pour les pharaons. | Les pyramides d’Égypte sont des tombeaux.
+Le castor construit un barrage. Il empile des branches et de la boue. Ses petits naissent les yeux ouverts. | Ses petits naissent les yeux ouverts. | Il empile des branches et de la boue. | Le castor construit un barrage.
+Le volcan gronde. De la fumée sort du cratère. La montagne voisine a des pistes de ski. | La montagne voisine a des pistes de ski. | De la fumée sort du cratère. | Le volcan gronde.
+La trompette est un instrument à vent. Elle a trois pistons. Le tambour se joue avec des baguettes. | Le tambour se joue avec des baguettes. | Elle a trois pistons. | La trompette est un instrument à vent.
+Le plongeur descend lentement. Il respire grâce à sa bouteille. La plage est fermée en hiver. | La plage est fermée en hiver. | Il respire grâce à sa bouteille. | Le plongeur descend lentement.
+Au Moyen Âge, les paysans cultivent le blé. Ils le récoltent en été. Les rois portent une couronne. | Les rois portent une couronne. | Ils le récoltent en été. | Au Moyen Âge, les paysans cultivent le blé.
+La chenille mange beaucoup. Elle change plusieurs fois de peau. | ask=Quelle phrase continue ce paragraphe ? | Puis elle se transforme en chrysalide. | Les oiseaux chantent le matin. | Les fleurs ont besoin d’eau.
+Le Soleil est une étoile. C’est la plus proche de nous. | ask=Quelle phrase continue ce paragraphe ? | Sa lumière met huit minutes à nous parvenir. | La Lune change de forme chaque nuit. | Les télescopes coûtent cher.
+Pour faire du papier, on broie du bois. On y ajoute de l’eau. | ask=Quelle phrase continue ce paragraphe ? | On étale cette pâte, puis on la sèche. | Les cahiers ont souvent des carreaux. | Le crayon est en bois aussi.
+Le braille est une écriture en relief. On la lit avec les doigts. | ask=Quelle phrase continue ce paragraphe ? | Chaque lettre est formée de points. | Les lunettes aident à mieux voir. | Un livre a une couverture.
+Le judo vient du Japon. Il a été créé en 1882. | ask=Quelle phrase continue ce paragraphe ? | Son fondateur s’appelle Jigoro Kano. | Le tennis se joue avec une raquette. | Le Japon est formé de nombreuses îles.
+L’oreille capte les sons. Les vibrations font bouger le tympan. | ask=Quelle phrase continue ce paragraphe ? | Un message part ensuite vers le cerveau. | Le nez reconnaît les odeurs. | Les cheveux cachent les oreilles.
+Il dort le jour, caché sous des feuilles. Il sort à la tombée de la nuit. | ask=Quelle phrase annonce l’idée de ce paragraphe ? | Le hérisson est un animal nocturne. | Le hérisson a des piquants. | Le hérisson aime les limaces.
+On la prend avec un thermomètre. Elle est d’environ trente-sept degrés. | ask=Quelle phrase annonce l’idée de ce paragraphe ? | La température du corps change très peu. | Le médecin a un cabinet. | Un thermomètre est fragile.
+La fraise pousse près du sol. La cerise pousse sur un arbre. | ask=Quelle phrase annonce l’idée de ce paragraphe ? | Les fruits ne poussent pas tous au même endroit. | Les fruits sont pleins de vitamines. | Les fruits coûtent cher en hiver.
+L’autruche court. Le manchot nage. | ask=Quelle phrase annonce l’idée de ce paragraphe ? | Certains oiseaux ne volent pas. | Tous les oiseaux pondent des œufs. | L’autruche est très grande.
+Les dents de devant coupent. Celles du fond écrasent. | ask=Quelle phrase annonce l’idée de ce paragraphe ? | Chaque dent a son rôle. | Il faut se laver les dents. | Les bébés n’ont pas de dents.
+Un feu rouge arrête les voitures. Un panneau en triangle prévient d’un danger. | ask=Quelle phrase annonce l’idée de ce paragraphe ? | Les signaux rendent la route plus sûre. | Les voitures ont quatre roues. | La ville est bruyante.
+-- corrige
+La chouette chasse la nuit. Ses grands yeux voient dans l’ombre. Son vol est silencieux. | ask=Pourquoi ces phrases vont-elles ensemble ? | Elles expliquent comment elle chasse. | Elles disent où elle niche. | Elles racontent sa naissance.
+Le cactus garde l’eau dans sa tige. Il pousse dans le désert. Mon oncle en a un. | ask=Pourquoi enlever la dernière phrase ? | Elle n’apprend rien sur les cactus. | Elle est fausse. | Elle est trop longue.
+— | ask=Que fait-on pour commencer un nouveau paragraphe ? | On va à la ligne. | On change de titre. | On met des guillemets.
+— | ask=Pourquoi faire plusieurs paragraphes ? | Pour séparer les idées. | Pour remplir la page. | Pour répéter la même idée.
+L’ours polaire a une épaisse couche de graisse. Elle le protège du froid. | ask=Quel lien y a-t-il entre les deux phrases ? | La seconde dit à quoi sert la graisse. | La seconde parle d’un autre animal. | La seconde dit le contraire.
+Le métro roule sous la terre. Le bus roule dans la rue. | ask=Quelle idée réunit les deux phrases ? | les transports en ville | les tunnels | les voyages à l’étranger
+
+== Les mots de spécialiste | ch | ask=Quel mot de spécialiste convient ? | fill=v | hint=J’emploie le mot exact, puis je l’explique au lecteur.
+-- aide
+Le hérisson se nourrit surtout d’insectes : c’est un ___. | hint=Dans ce mot, on entend « insecte ». | insectivore | herbivore | rongeur
+Le lion chasse d’autres animaux : c’est un ___. | hint=Il attrape des proies. | prédateur | herbivore | ruminant
+L’animal que le prédateur attrape est sa ___. | hint=Ce mot commence comme « proche ». | proie | meute | tanière
+Le serpent mue : il change de peau. | fill= | ask=Quels mots expliquent « mue » ? | hint=L’explication est après les deux-points. | il change de peau | le serpent | le mot « peau »
+Le cratère, c’est-à-dire l’ouverture du volcan, est très large. | fill= | ask=Quels mots expliquent « cratère » ? | hint=L’explication est après « c’est-à-dire ». | l’ouverture du volcan | est très large | c’est-à-dire
+La chatte fait des petits. | fill= | ask=Quel verbe précis remplace « fait des petits » ? | hint=On le dit des mammifères. | met bas | pond | éclot
+-- seul
+Un animal qui dort le jour et sort la nuit est ___. | nocturne | aquatique | domestique
+Un animal qui a des os, avec une colonne vertébrale, est un ___. | vertébré | insecte | mollusque
+L’escargot et la moule ont un corps mou : ce sont des ___. | mollusques | mammifères | reptiles
+Quand il n’existe plus aucun animal d’une espèce, cette espèce est ___. | éteinte | nocturne | domestique
+Le chien et la vache vivent avec l’homme : ce sont des animaux ___. | domestiques | sauvages | aquatiques
+La science qui étudie les êtres vivants est la ___. | biologie | géographie | géométrie
+Quand l’eau se change en vapeur, elle ___. | s’évapore | gèle | coule
+La trace d’un être vivant très ancien dans la roche est un ___. | fossile | volcan | glacier
+L’instrument qui indique le nord est la ___. | boussole | balance | règle
+Une personne qui fouille le sol pour trouver des objets anciens est un ___. | archéologue | pharmacien | libraire
+La personne qui soigne les animaux est la ___. | vétérinaire | libraire | pilote
+Le chemin que suit la Terre autour du Soleil est son ___. | orbite | ombre | horizon
+Les branchies, qui servent à respirer sous l’eau, sont derrière la tête. | fill= | ask=Quels mots expliquent « branchies » ? | qui servent à respirer sous l’eau | sont derrière la tête | sous l’eau, derrière la tête
+Le cerf brame, c’est-à-dire qu’il pousse un cri puissant. | fill= | ask=Que veut dire « bramer » ? | pousser un cri | perdre ses bois | courir très vite
+Le panda roux est menacé : il risque de disparaître. | fill= | ask=Que veut dire « menacé » ? | en danger de disparaître | très dangereux | très en colère
+L’artisan, une personne qui fabrique à la main, travaille le cuir. | fill= | ask=À quoi servent les deux virgules ? | À expliquer « artisan ». | À poser une question. | À faire parler l’artisan.
+La poule mange des graines. | fill= | ask=Quel verbe précis remplace « mange » ? | picore | broute | tète
+La vache mange l’herbe du pré. | fill= | ask=Quel verbe précis remplace « mange » ? | broute | picore | ronge
+Le castor mange l’écorce des arbres. | fill= | ask=Quel verbe précis remplace « mange » ? | ronge | picore | boit
+L’abeille prend le nectar des fleurs. | fill= | ask=Quel verbe précis remplace « prend » ? | récolte | achète | creuse
+-- corrige
+Le boa est un reptile, comme le lézard. | fill= | ask=Que peut-on dire du lézard ? | C’est un reptile. | C’est un boa. | C’est un insecte.
+Le glacier avance de quelques centimètres par jour. | fill= | ask=Que veut dire « glacier » ici ? | une énorme masse de glace | un marchand de glaces | un homme qui marche
+— | fill= | ask=Pourquoi expliquer un mot de spécialiste ? | Le lecteur ne le connaît peut-être pas. | Le mot est mal écrit. | Le mot est interdit.
+— | fill= | ask=Quels mots annoncent une explication ? | c’est-à-dire | il était une fois | tout à coup
+Le squelette du requin est en cartilage, une matière plus souple que l’os. | fill= | ask=Qu’apprend-on sur le cartilage ? | Il est plus souple que l’os. | Il est plus dur que l’os. | Il est fait d’os.
+Le dauphin respire par une chose sur le dessus de la tête. | fill= | ask=Quel mot de spécialiste faut-il écrire ? | un évent | un tuyau | un bouton
+
+== Fait ou avis ? | ch | ask=Est-ce un fait ou un avis ? | hint=Un fait se vérifie. Un avis change d’une personne à l’autre.
+-- aide
+Le mont Blanc mesure un peu plus de 4 800 mètres. | hint=On peut le mesurer. | un fait | un avis
+Le mont Blanc est la plus belle montagne du monde. | hint=Quelqu’un peut penser le contraire. | un avis | un fait
+L’escalade est un sport passionnant. | hint=Tout le monde pense-t-il cela ? | un avis | un fait
+— | ask=Quelle phrase donne un fait sur le chat ? | hint=On peut le vérifier. | Le chat a des griffes qui se rentrent. | Le chat est trop mignon. | Le chat est plus agréable que le chien.
+Ce pont de pierre est splendide. | ask=Quel mot montre un avis ? | hint=Je cherche un mot qui juge. | splendide | pierre | pont
+Ce gâteau au chocolat est délicieux. | ask=Quel fait peut-on écrire à la place ? | hint=Une chose que l’on peut vérifier. | Ce gâteau contient du cacao et des œufs. | Ce gâteau est vraiment très bon. | Ce gâteau est le meilleur de tous.
+-- seul
+La Seine traverse Paris. | un fait | un avis
+Les romans policiers sont plus intéressants que les contes. | un avis | un fait
+Victor Hugo a écrit « Les Misérables ». | un fait | un avis
+La trompette fait un bruit affreux. | un avis | un fait
+Au bord de la mer, l’eau bout à cent degrés. | un fait | un avis
+L’hiver est la saison la plus triste. | un avis | un fait
+Le rugby se joue avec un ballon ovale. | un fait | un avis
+Tout le monde devrait apprendre à nager. | un avis | un fait
+L’eau de mer contient du sel. | un fait | un avis
+Les robots sont amusants. | un avis | un fait
+— | ask=Quelle phrase donne un fait sur Paris ? | Paris est la capitale de la France. | Paris est une ville magique. | Paris est trop bruyante.
+— | ask=Quelle phrase donne un fait sur la pomme ? | La pomme contient des pépins. | La pomme est meilleure que la poire. | La pomme est un fruit trop acide.
+— | ask=Quelle phrase donne un fait sur le piano ? | Le piano a des touches blanches et noires. | Le piano est trop difficile à apprendre. | Le piano est plus beau que la guitare.
+— | ask=Quelle phrase donne un avis sur la mer ? | La mer est plus reposante que la montagne. | La mer est agitée par le vent. | La mer monte et descend avec les marées.
+Ce musée possède de superbes tableaux. | ask=Quel mot montre un avis ? | superbes | musée | tableaux
+Hélas, la piscine ferme à dix-huit heures. | ask=Quel mot montre un avis ? | hélas | piscine | ferme
+Ces chaussures ridicules ont des semelles en bois. | ask=Quel mot montre un avis ? | ridicules | semelles | bois
+Le guépard est impressionnant. | ask=Quel fait peut-on écrire à la place ? | Le guépard est l’animal terrestre le plus rapide. | Le guépard est vraiment étonnant. | Le guépard mérite notre admiration.
+Cette tour est beaucoup trop haute. | ask=Quel fait peut-on écrire à la place ? | Cette tour mesure cent vingt mètres. | Cette tour est affreuse à voir. | Cette tour devrait être plus basse.
+Ce film est interminable. | ask=Quel fait peut-on écrire à la place ? | Ce film dure trois heures. | Ce film est très ennuyeux. | Ce film aurait dû être plus court.
+-- corrige
+La girafe peut mesurer plus de cinq mètres. → un fait | ask=Pourquoi ? | On peut la mesurer. | On peut l’admirer. | On peut en avoir peur.
+La girafe a une allure comique. → un avis | ask=Pourquoi ? | « comique » est un jugement. | « girafe » est un nom. | « allure » est un mot court.
+Je trouve que la soupe est trop salée. | ask=Quels mots annoncent un avis ? | je trouve que | la soupe | est
+— | ask=Pourquoi ne pas donner son avis dans un documentaire ? | Le lecteur cherche des informations. | Le lecteur n’a pas d’avis. | Un avis est toujours faux.
+— | ask=Comment vérifier un fait ? | en cherchant dans plusieurs documents | en demandant si c’est joli | en votant dans la classe
+— | ask=Dans quel texte donne-t-on son avis ? | la critique d’un livre | la notice d’un jeu | l’article d’un dictionnaire
+
+== J’écris une légende | ch | ask=Quelle légende convient à cette image ? | hint=La légende dit ce que l’on voit et apprend quelque chose, sans donner d’avis.
+-- aide
+Photo : un papillon posé sur une fleur. | hint=Que fait-il sur la fleur ? | Un papillon aspire le nectar avec sa trompe. | Un papillon sort de sa chrysalide. | Quelle belle photo !
+Photo : des manchots debout, collés les uns aux autres. | hint=Que voit-on ? Pourquoi font-ils cela ? | Des manchots se serrent pour avoir chaud. | Des manchots plongent pour pêcher. | Ces manchots me font rire.
+Dessin : un volcan coupé en deux, avec des flèches. | ask=Que met-on au bout des flèches ? | hint=On veut savoir ce que chaque flèche montre. | le nom de chaque partie | la suite de l’histoire | l’avis du dessinateur
+Schéma d’une fleur : la partie colorée. | ask=Quel mot faut-il écrire ? | hint=On les compte : je t’aime, un peu… | pétale | racine | écorce
+Schéma d’un arbre : la partie sous la terre. | ask=Quel mot faut-il écrire ? | hint=Elle boit l’eau du sol. | racine | branche | feuille
+Schéma d’un vélo : la partie que l’on tient avec les mains. | ask=Quel mot faut-il écrire ? | hint=Elle sert à tourner. | guidon | pédale | selle
+-- seul
+Photo : une araignée au centre de sa toile. | L’araignée attend sa proie sur sa toile. | L’araignée porte ses œufs sur son dos. | Quelle horrible bête !
+Photo : un alpiniste attaché à une corde. | L’alpiniste s’assure avec une corde. | L’alpiniste mange au refuge. | L’alpiniste a bien de la chance.
+Photo : une louve et trois louveteaux. | La louve veille sur ses petits. | La meute dévore un cerf. | Ils sont adorables.
+Dessin : un chevalier en armure sur son cheval. | L’armure protège le chevalier au combat. | Le chevalier dîne au château. | Ce dessin est très réussi.
+Photo : la Terre vue d’une fusée. | Vue de l’espace, la Terre paraît bleue. | La Lune est couverte de cratères. | La Terre est vraiment jolie.
+Photo : un boulanger devant son four. | Le boulanger sort le pain du four. | Le boulanger livre le pain en camion. | Ce pain a l’air très bon.
+Photo : un kangourou avec un petit dans sa poche. | Le petit grandit dans la poche de sa mère. | Le kangourou saute une barrière. | Cette poche est amusante.
+Carte : des flèches partent d’Europe vers l’Afrique. | Le trajet des cigognes en automne | La taille des cigognes | Le repas préféré des cigognes
+Schéma d’un insecte : la partie où sont attachées les pattes. | ask=Quel mot faut-il écrire ? | thorax | tête | aile
+Schéma d’un oiseau : ce qui couvre ses ailes. | ask=Quel mot faut-il écrire ? | plumes | poils | écailles
+Schéma d’un poisson : ce qui couvre son corps. | ask=Quel mot faut-il écrire ? | écailles | plumes | laine
+Schéma d’un château fort : le pont qui se lève. | ask=Quel mot faut-il écrire ? | pont-levis | donjon | rempart
+Schéma d’un château fort : la tour la plus haute. | ask=Quel mot faut-il écrire ? | donjon | pont-levis | rempart
+Schéma d’un voilier : le grand poteau qui porte la voile. | ask=Quel mot faut-il écrire ? | mât | coque | ancre
+Schéma d’un voilier : la pièce qui s’accroche au fond de l’eau. | ask=Quel mot faut-il écrire ? | ancre | mât | voile
+Schéma d’un livre : la partie où l’on voit le titre, l’auteur et le dessin. | ask=Quel mot faut-il écrire ? | couverture | page | marque-page
+Schéma du bras : l’articulation au milieu. | ask=Quel mot faut-il écrire ? | coude | genou | cheville
+— | ask=Où écrit-on la légende d’une photo ? | sous la photo | dans le titre | au dos du livre
+Photo : un jeune oiseau de proie. | ask=Quelle légende est la plus précise ? | Jeune faucon crécerelle de trois semaines | Un oiseau sur une branche | Une photo d’oiseau
+Schéma : un nuage, une montagne et une rivière. | Le trajet de l’eau, du nuage à la rivière | C’était un jour de pluie | J’ai dessiné cela hier
+-- corrige
+Légende : « Voici une photo. » | ask=Que faut-il ajouter ? | ce que montre la photo | le nom du lecteur | un point d’exclamation
+Photo : un phoque couché sur la glace. Légende : « Un phoque se repose sur la banquise. » | ask=Pourquoi cette légende convient-elle ? | Elle dit ce que l’on voit, avec un mot précis. | Elle raconte toute la vie du phoque. | Elle donne l’avis du photographe.
+Légende : « Un lion magnifique dans la savane ». | ask=Quel mot faut-il enlever ? | magnifique | lion | savane
+— | ask=À quoi sert une légende ? | À expliquer une image. | À remplacer le titre. | À finir une histoire.
+— | ask=Que montre un schéma légendé ? | les parties et leur nom | les sentiments du héros | les paroles des personnages
+Sur un schéma, une flèche ne touche aucune partie du dessin. | ask=Pourquoi est-ce gênant ? | On ne sait pas ce qu’elle montre. | Le dessin est trop coloré. | Le mot est trop long.
+
+== Je relis mon texte | ch | ask=Quel conseil faut-il donner à l’auteur ? | hint=Je vérifie : le sujet, le présent, une idée par paragraphe, les mots expliqués, les faits vérifiés, pas d’avis.
+-- aide
+La pieuvre a huit bras. Elle est vraiment géniale ! Elle a trois cœurs. | hint=Une phrase ne peut pas se vérifier. | enlever l’avis | expliquer un mot difficile | mettre les verbes au présent
+Le gypaète est un charognard. | hint=Le lecteur comprend-il tous les mots ? | expliquer « charognard » | enlever l’avis | mettre le verbe au présent
+Le castor coupe des arbres. Il construisait des barrages. | hint=Les deux verbes sont-ils au même temps ? | mettre les verbes au présent | enlever l’avis | expliquer « arbres »
+L’ours mange des baies. Il a cinq griffes à chaque patte. Il mange aussi du poisson. | hint=Deux phrases parlent de la même idée. | réunir les phrases sur la nourriture | enlever l’avis | mettre les verbes au présent
+Le kiwi ne vole pas. Il pond un œuf énorme. | hint=On pourrait penser au fruit ! | présenter le sujet au début | enlever l’avis | mettre les verbes au présent
+On dit que les autruches cachent leur tête dans le sable. | hint=Est-ce bien sûr ? | vérifier l’information | enlever l’avis | mettre les verbes au futur
+-- seul
+La clarinette est un instrument à vent. C’est le plus bel instrument. | enlever l’avis | présenter le sujet | mettre les verbes au présent
+Le requin blanc a des dents en triangle. Il est terrifiant. | enlever l’avis | expliquer « dents » | mettre les verbes au présent
+L’Islande est une île. Elle possède des volcans. J’aimerais y aller. | enlever l’avis | expliquer « île » | présenter le sujet
+La cigogne est un échassier. | expliquer « échassier » | enlever l’avis | mettre le verbe au présent
+Le luthier travaille dans son atelier. | expliquer « luthier » | enlever l’avis | mettre le verbe au présent
+Le koala est un marsupial. Il vit en Australie. | expliquer « marsupial » | enlever l’avis | présenter le sujet
+Les éoliennes produisent de l’électricité. | expliquer « éoliennes » | mettre le verbe au présent | enlever l’avis
+La Loire prend sa source en Ardèche. Elle traversera Nantes. | mettre les verbes au présent | enlever l’avis | présenter le sujet
+Le menuisier choisit une planche. Il la coupait avec une scie. | mettre les verbes au présent | présenter le sujet | enlever l’avis
+Les chameaux ont deux bosses. Ils vivaient en Asie. | mettre les verbes au présent | enlever l’avis | expliquer « bosses »
+Le handball se joue avec les mains. Il est né en Europe. Chaque équipe a sept joueurs. | réunir les phrases sur le jeu | enlever l’avis | mettre les verbes au présent
+Le blé se sème souvent en automne. On en fait de la farine. Il se récolte en été. | réunir les phrases sur la culture | enlever l’avis | présenter le sujet
+Vénus est très chaude. Elle tourne autour du Soleil. Il y fait plus de 400 degrés. | réunir les phrases sur la température | mettre les verbes au présent | enlever l’avis
+Il se joue à deux, sur soixante-quatre cases. On y déplace des pièces. | présenter le sujet au début | enlever l’avis | mettre les verbes au présent
+Elle brille la nuit et change de forme. Elle tourne autour de la Terre. | présenter le sujet au début | mettre les verbes au présent | enlever l’avis
+On l’utilise pour écrire au tableau. On l’efface avec un chiffon. | présenter le sujet au début | enlever l’avis | expliquer « chiffon »
+Il paraît que les poissons rouges oublient tout en trois secondes. | vérifier l’information | mettre le verbe au futur | enlever le sujet
+Quelqu’un m’a dit que la muraille de Chine se voit depuis la Lune. | vérifier l’information | mettre le verbe au futur | expliquer « Lune »
+Le Nil est un fleuve. Le Nil coule en Égypte. Le Nil est très long. | remplacer « le Nil » par « il » | enlever l’avis | mettre les verbes au présent
+La chouette hulotte niche dans un trou. La chouette hulotte chasse la nuit. La chouette hulotte mange des mulots. | remplacer le nom par « elle » | enlever l’avis | mettre les verbes au présent
+-- corrige
+Le panda roux n’est pas un ours. Source : le site du zoo. | ask=Pourquoi écrire la source ? | Le lecteur peut vérifier. | Le texte est plus long. | Le panda roux habite au zoo.
+Les vers de terre aèrent le sol : ils creusent des galeries. | ask=À quoi servent les deux-points ? | À annoncer une explication. | À faire parler quelqu’un. | À finir la phrase.
+Titre : « La fourmi ». Le texte parle de l’abeille. | ask=Que faut-il changer ? | le titre | le dernier mot | les verbes
+Sur un seul site, on lit que le chat a neuf vies. | ask=Que faut-il faire ? | Chercher dans un autre document. | Recopier tout de suite. | Ajouter un dessin de chat.
+Le guépard est plus rapide qu’un cheval au galop. | ask=À quoi sert cette comparaison ? | À mieux imaginer sa vitesse. | À parler des chevaux. | À donner un avis.
+— | ask=Pourquoi faire relire son texte à un camarade ? | Il dira ce qu’il n’a pas compris. | Il écrira la fin à ma place. | Il donnera son avis sur les chats.

@@ -1,0 +1,147 @@
+== Bonjour ! | ch | ask=À qui est ce message ? | hint=Je lis le nom après « Bonjour » ou « Cher ».
+-- aide
+Bonjour Papi, je vais à la mer. | hint=Je lis le mot après « Bonjour ». | à Papi | à Mamie | à Tom
+Bonjour Lina, viens chez moi. | hint=Je lis le mot après « Bonjour ». | à Lina | à Papa | à Hugo
+— | ask=Quels mots vont au début du message ? | hint=Je dis bonjour. | Bonjour Léo, | Au revoir Léo, | À bientôt Léo,
+— | ask=Quels mots vont au début du message ? | hint=Je dis bonjour. | Chère Mamie, | Gros bisous, | À demain,
+J’écris à ma sœur. | ask=Par quoi je commence ? | hint=Une sœur : Chère. | Chère Zoé, | Cher papi, | Au revoir,
+J’écris à mon oncle. | ask=Par quoi je commence ? | hint=Un oncle : Cher. | Cher Paul, | Chère Emma, | À bientôt,
+-- seul
+Bonjour Maman, je suis à la ferme. | à Maman | à Papa | à Lou
+Cher Sami, j’ai un petit chat. | à Sami | à Rosa | à Papi
+Chère Nora, il y a de la neige. | à Nora | à Adam | à Mamie
+Bonjour Tonton, je sais nager. | à Tonton | à Papa | à Lina
+Coucou Hugo, je suis malade. | à Hugo | à Emma | à Noé
+Bonjour maîtresse, je suis au lit. | à la maîtresse | à la voisine | à Mamie
+Cher Papa, la fête est lundi. | à Papa | à Tata | à Malo
+Bonjour Inès, merci pour le livre. | à Inès | à Omar | à Jade
+— | ask=Quels mots vont au début du message ? | Cher Omar, | À lundi, | Au revoir Omar,
+— | ask=Quels mots vont au début du message ? | Bonjour Tata, | Gros bisous, | À bientôt Tata,
+— | ask=Quels mots vont au début du message ? | Coucou Jade, | Bisous de Jade, | À demain Jade,
+— | ask=Quels mots vont au début du message ? | Bonjour Madame, | Au revoir Madame, | À bientôt Madame,
+J’écris à ma mamie. | ask=Par quoi je commence ? | Chère Mamie, | Cher Papi, | À samedi,
+J’écris à mon ami Noé. | ask=Par quoi je commence ? | Cher Noé, | Chère Lola, | Gros bisous,
+J’écris à ma tante. | ask=Par quoi je commence ? | Chère Tata, | Cher Tonton, | Au revoir,
+J’écris à mon papa. | ask=Par quoi je commence ? | Cher Papa, | Chère Maman, | À ce soir,
+___ Adam, je suis au zoo. | fill=v | ask=Quel mot dit bonjour ? | Bonjour | Bisous | Merci
+___ Papi, viens à la maison. | fill=v | ask=Quel mot dit bonjour ? | Coucou | Bisous | Demain
+Bonjour les amis, on joue samedi ? | ask=Ce message est pour qui ? | pour les amis | pour Papi | pour la maîtresse
+Bonjour Papa et Maman, je m’amuse bien. | ask=Ce message est pour qui ? | pour Papa et Maman | pour Mamie | pour Papa tout seul
+-- corrige
+Bonjour Anna, mon vélo est bleu. | à Anna | à Rémi | à Papi
+Cher Théo, on a une cabane. | à Théo | à Lou | à Maman
+— | ask=Quels mots vont au début du message ? | Bonjour Monsieur, | Au revoir Monsieur, | À lundi Monsieur,
+J’écris à ma maman. | ask=Par quoi je commence ? | Chère Maman, | Cher Papa, | À bientôt,
+J’écris à mon papi. | ask=Par quoi je commence ? | Cher Papi, | Chère Mamie, | Au revoir,
+Chère Lola, je vais au cirque avec Tom. | ask=À qui est ce message ? | à Lola | à Tom | au clown
+
+== Mon message | ch | ask=Que dit ce message ? | hint=Je cherche ce qu’il veut dire.
+-- aide
+Papi, viens à ma fête samedi. | hint=« Viens » : il invite. | il invite | il dit merci | il dit pardon
+Merci pour le beau livre. | hint=Je lis le premier mot. | il dit merci | il invite | il dit pardon
+Pardon, j’ai cassé ta tasse. | hint=Je lis le premier mot. | il dit pardon | il dit merci | il invite
+Où es-tu ? | ask=Que fait cette phrase ? | hint=Je regarde le point à la fin. | elle demande | elle dit merci | elle raconte
+Je suis à la mer. | ask=Que fait cette phrase ? | hint=Je regarde le point à la fin. | elle raconte | elle demande | elle dit pardon
+Je t’écris pour ___. | fill=v | ask=Quels mots disent merci ? | hint=Je cherche « merci ». | te dire merci | t’inviter | te dire pardon
+-- seul
+Viens jouer chez moi mercredi. | il invite | il dit pardon | il dit merci
+Merci pour les bonbons. | il dit merci | il dit pardon | il invite
+Pardon, j’ai perdu ta balle. | il dit pardon | il invite | il dit merci
+Viens manger des crêpes avec nous. | il invite | il dit merci | il dit pardon
+Merci, ton dessin est très beau. | il dit merci | il invite | il dit pardon
+Pardon, j’ai mangé ta pomme. | il dit pardon | il dit merci | il invite
+Lou, viens voir mon lapin dimanche. | il invite | il dit pardon | il dit merci
+Merci pour le vélo, il roule vite. | il dit merci | il dit pardon | il invite
+As-tu un chat ? | ask=Que fait cette phrase ? | elle demande | elle raconte | elle dit pardon
+Il y a de la neige ici. | ask=Que fait cette phrase ? | elle raconte | elle demande | elle dit merci
+Aimes-tu la soupe ? | ask=Que fait cette phrase ? | elle demande | elle dit merci | elle raconte
+Je joue avec mes cousins. | ask=Que fait cette phrase ? | elle raconte | elle dit pardon | elle demande
+Quand viens-tu ? | ask=Que fait cette phrase ? | elle demande | elle raconte | elle dit merci
+Nous avons un petit chien. | ask=Que fait cette phrase ? | elle raconte | elle demande | elle dit pardon
+Ma fête est ___. | fill=v | ask=Quel mot dit quand ? | samedi | jolie | petite
+La fête est ___. | fill=v | ask=Quels mots disent où ? | dans le jardin | à midi | avec Lina
+mo: Je suis chez Papi.
+mo: Viens voir mon chat !
+mo: Merci pour le gâteau.
+mo: Comment vas-tu ?
+-- corrige
+Viens au parc avec moi. | il invite | il dit pardon | il dit merci
+Merci, tu es une bonne amie. | il dit merci | il invite | il dit pardon
+Pardon, je suis en retard. | il dit pardon | il invite | il dit merci
+As-tu un vélo ? | ask=Quel point dit que l’on demande ? | le point ? | le point . | le point !
+La fête est lundi à dix heures. | ask=Quand est la fête ? | lundi | mardi | dimanche
+Ma fête est à la ferme. | ask=Où est la fête ? | à la ferme | à l’école | au parc
+
+== Au revoir ! | ch | ask=Quels mots vont à la fin du message ? | hint=Je dis au revoir, puis j’écris mon nom.
+-- aide
+— | hint=Je dis au revoir. | À bientôt, | Bonjour, | Coucou,
+— | hint=Je dis au revoir. | Gros bisous, | Cher Papi, | Bonjour Papi,
+Gros bisous, Léo | ask=Qui écrit le message ? | hint=Le nom est à la fin. | Léo | Bisous | Papi
+À bientôt, Emma | ask=Qui écrit le message ? | hint=Le nom est à la fin. | Emma | Maman | Tata
+Je m’appelle Hugo. J’écris à Mamie. | ask=Quel nom j’écris à la fin ? | hint=À la fin, j’écris mon nom. | Hugo | Mamie | Papi
+— | ask=Qu’est-ce qui va tout à la fin ? | hint=Qui a écrit ? | mon nom | bonjour | la date
+-- seul
+— | À demain, | Coucou Tom, | Bonjour Tom,
+— | Au revoir Mamie, | Bonjour Mamie, | Chère Mamie,
+— | À samedi, | Cher Sami, | Bonjour Sami,
+— | Bisous, | Coucou, | Bonjour,
+— | À lundi, maîtresse, | Bonjour maîtresse, | Chère maîtresse,
+— | À très vite, | Bonjour Jade, | Chère Jade,
+Bisous, Nora | ask=Qui écrit le message ? | Nora | Papa | Omar
+À demain, Malo | ask=Qui écrit le message ? | Malo | Lina | Noé
+Bonjour Papi, à samedi ! Tom | ask=Qui écrit le message ? | Tom | Papi | samedi
+Cher Adam, je suis au lac. Bisous, Inès | ask=Qui écrit le message ? | Inès | Adam | on ne sait pas
+Chère Tata, merci ! Bisous, Théo | ask=Qui écrit le message ? | Théo | Tata | merci
+Coucou Lou, viens vite ! À demain, Jade | ask=Qui écrit le message ? | Jade | Lou | demain
+Je m’appelle Rosa. J’écris à Papa. | ask=Quel nom j’écris à la fin ? | Rosa | Papa | Maman
+Je m’appelle Noé. J’écris à Lina. | ask=Quel nom j’écris à la fin ? | Noé | Lina | Tom
+Je m’appelle Anna. J’écris à Hugo. | ask=Quel nom j’écris à la fin ? | Anna | Hugo | Papi
+Nous sommes Léo et Lola. Nous écrivons à Papi. | ask=Quels noms sont à la fin ? | Léo et Lola | Papi et Léo | Papi et Lola
+Gros bisous, ___ | fill=v | ask=Qu’est-ce qui va à la fin ? | Sami | Bonjour | Merci
+mo: À demain Papi !
+mo: Je pense à toi.
+mo: Au revoir Mamie !
+-- corrige
+— | À mardi, | Bonjour Paul, | Cher Paul,
+— | Au revoir Madame, | Bonjour Madame, | Coucou Tom,
+Bonjour Tata, je dors chez Papi. Bisous, Lina | ask=Qui écrit le message ? | Lina | Tata | Papi
+Je m’appelle Omar. J’écris à ma maîtresse. | ask=Quel nom j’écris à la fin ? | Omar | Maîtresse | Tom
+Bisous, Adam | ask=Quel mot dit au revoir ? | Bisous | Adam | les deux mots
+À bientôt, Zoé et Rémi | ask=Combien d’enfants écrivent ? | 2 | 1 | 3
+
+== Je relis mon message | ch | ask=Que manque-t-il ? | hint=Dire bonjour ? Le message ? Dire au revoir ? Mon nom ?
+-- aide
+Bonjour Papi, viens samedi. À bientôt, | hint=Qui écrit ? | mon nom | bonjour | au revoir
+Viens jouer chez moi. Bisous, Tom | hint=Je lis le début. | bonjour | au revoir | mon nom
+Bonjour Lina, je suis au lac. Noé | hint=Je lis la fin. | au revoir | bonjour | mon nom
+Bonjour Mamie. Bisous, Léo | hint=Que veut dire Léo à Mamie ? | le message | bonjour | mon nom
+Je suis au parc. Il y a du soleil. | ask=Combien de phrases ? | hint=Je compte les points. | 2 | 1 | 3
+Viens vite. Mon chat est là. | ask=Quels mots ont une majuscule ? | hint=La majuscule est au début de la phrase. | Viens et Mon | vite et chat | est et là
+-- seul
+Bonjour Tata, merci pour le jeu. Gros bisous, | mon nom | bonjour | le message
+Cher Sami, on va à la piscine lundi. À lundi, | mon nom | au revoir | bonjour
+Coucou Jade, j’ai un lapin blanc. À demain, | mon nom | bonjour | le message
+Je suis à la ferme. Bisous, Emma | bonjour | mon nom | au revoir
+Il pleut ici. À bientôt, Omar | bonjour | au revoir | le message
+Merci pour la balle. Au revoir, Hugo | bonjour | mon nom | au revoir
+Bonjour Papa, j’ai fait un gâteau. Nora | au revoir | bonjour | le message
+Cher Malo, ta casquette est ici. Lou | au revoir | mon nom | bonjour
+Bonjour Rosa. À demain, Inès | le message | bonjour | mon nom
+Cher Papi. Gros bisous, Anna | le message | mon nom | au revoir
+Bonjour Adam, viens à ma fête. À samedi, Lola | rien | bonjour | mon nom
+Chère Maman, je dors bien. Bisous, Théo | rien | au revoir | mon nom
+Je nage. Papa lit. Maman dort. | ask=Combien de phrases ? | 3 | 2 | 1
+Merci pour ton beau dessin. | ask=Combien de phrases ? | 1 | 2 | 3
+Où es-tu ? Je suis au lit. | ask=Combien de phrases ? | 2 | 1 | 3
+La mer est belle. Je joue. | ask=Quels mots ont une majuscule ? | La et Je | mer et belle | est et joue
+Mon vélo roule. Il est neuf. | ask=Quels mots ont une majuscule ? | Mon et Il | vélo et neuf | roule et est
+mo: Je suis à la ferme.
+mo: Où est ton vélo ?
+mo: Bonjour Lou, viens vite !
+-- corrige
+Bonjour Papi, la mer est bleue. Bisous, | mon nom | bonjour | au revoir
+Je suis chez Tom. À demain, Lina | bonjour | au revoir | mon nom
+Cher Noé, voici mon dessin. Jade | au revoir | bonjour | le message
+Bonjour Lou, merci pour la fête. Bisous, Sami | rien | bonjour | mon nom
+Viens lundi. On joue au ballon. | ask=Combien de phrases ? | 2 | 1 | 3
+Mon chien est noir. Il court vite. | ask=Quels mots ont une majuscule ? | Mon et Il | chien et noir | court et vite

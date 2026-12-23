@@ -1,0 +1,180 @@
+== J’enquête sur le début | ch | hint=Je relève les faits, les indices, les promesses du texte et les questions laissées ouvertes.
+-- aide
+Le professeur Ambroise ne quittait jamais son gant gauche, même pour dormir. | ask=Quelle promesse ce début fait-il au lecteur ? | hint=Qu’attend-on de savoir ? | On découvrira ce que cache le gant. | On apprendra à tricoter des gants. | On oubliera vite ce détail.
+Les horloges de la ville avançaient, sauf celle de la prison. | ask=Quel indice mérite une suite ? | hint=Qu’est-ce qui ne fait pas comme les autres ? | l’horloge de la prison | le nombre d’horloges | la taille de la ville
+Je n’avais dit mon nom à personne. Pourtant, le mendiant m’appela Aurélien. | ask=Quelle question reste ouverte ? | hint=Qu’est-ce qui est impossible ? | Comment connaît-il mon nom ? | Quel est mon nom ? | Qui m’a appelé ?
+« Surtout, ne buvez pas l’eau du village », conseilla le cocher avant de repartir au galop. | ask=Quelle suite tient compte de cet avertissement ? | hint=Que fait un voyageur prudent ? | Au dîner, Hortense repoussa discrètement la carafe. | Au dîner, Hortense but trois verres d’eau sans y penser. | Au dîner, Hortense demanda le nom du cheval.
+Dehors, on aurait dit la nuit ; il était pourtant midi. | ask=Quelle suite contredirait ce début ? | hint=Comment est le ciel ? | Le soleil éblouissait les passants. | Les réverbères s’allumèrent. | Les oiseaux se turent.
+Raphaël mentait comme il respirait, et tout le quartier le savait. | ask=Quel ennui cela peut-il lui causer dans la suite ? | hint=Que se passe-t-il s’il dit vrai ? | Personne ne croira son témoignage. | Tout le monde suivra ses conseils. | Il perdra le goût du chocolat.
+-- seul
+L’inconnue portait une robe de bal, des bottes de pluie et un marteau. | ask=Quel détail intrigue le plus et appelle une suite ? | le marteau | la pluie | le bal annuel
+Sous la dernière ligne du testament, une main avait ajouté : « Pardon. » | ask=Quel mystère la suite doit-elle éclaircir ? | qui demande pardon, et de quoi | où se trouve la dernière ligne | combien de mots furent ajoutés
+Le funiculaire n’avait plus servi depuis 1911. Ce soir-là, ses lampes clignotèrent. | ask=Quelle suite respecte le mieux ce début ? | Une couche de poussière recouvrait les banquettes. | Un voyageur habitué montra son abonnement. | Une hôtesse vendait des glaces, comme chaque été.
+Grand-père répétait : « Méfie-toi des gens qui n’ont pas d’ombre. » | ask=Quel personnage attend-on dans la suite ? | quelqu’un que la lumière traverse | quelqu’un qui vend des parasols | quelqu’un qui dessine des ombres
+Séraphine entendait les pensées, sauf quand il pleuvait. | ask=Quelle situation serait la plus intéressante ? | Il se met à pleuvoir au pire moment. | Il fait beau toute la semaine. | Elle s’achète un parapluie jaune.
+Au troisième top, la bibliothèque serait fermée pour cent ans. Deux tops avaient déjà sonné. | ask=Quel rythme la suite doit-elle avoir ? | rapide, avec des phrases courtes | lent, avec une longue description | régulier, comme une recette
+Le narrateur du début avoue : « Je ne vous ai pas tout dit. » | ask=Que peut faire la suite ? | révéler ce qu’il a caché | répéter ce qu’il a déjà dit | remplacer le narrateur
+Un piano jouait dans l’appartement du dessus. L’immeuble n’avait qu’un étage : le mien. | ask=Où est le mystère ? | Il ne peut y avoir personne au-dessus. | Le piano est mal accordé. | L’immeuble est vieux et trop petit.
+Barthélemy avait passé le permis de dompter les ouragans. | ask=Dans quel genre d’histoire sommes-nous ? | une histoire fantaisiste | un reportage sur la météo | un journal intime réaliste
+Depuis la fenêtre du train, Églantine vit une fillette qui lui ressemblait trait pour trait. | ask=Quelle suite exploite cet indice ? | À l’arrêt suivant, la même fillette l’attendait. | À l’arrêt suivant, elle acheta un journal. | À l’arrêt suivant, le train repartit à l’heure.
+Le journal du jour racontait un incendie… qui n’avait pas encore eu lieu. | ask=Quel but le héros peut-il se donner ? | empêcher l’incendie | se faire rembourser le journal | recopier l’article
+La vieille Zénobie posait chaque soir deux assiettes. Elle vivait seule. | ask=Que peut révéler la suite ? | pour qui est la seconde assiette | où elle range ses casseroles | combien de personnes vivent là
+La boussole indiquait toujours la maison de son enfance. | ask=À quoi servira-t-elle sans doute ? | à retrouver son chemin vers les siens | à atteindre le pôle Nord plus vite | à connaître l’heure de la marée
+Il lui restait un secret, un seul, et l’interprète parlait toutes les langues. | ask=Quel danger ce début laisse-t-il deviner ? | L’interprète pourrait tout comprendre. | L’interprète pourrait oublier le secret. | L’interprète pourrait être en vacances.
+Cyprien fut le premier à voir la fissure. Il décida de se taire. | ask=Quelle conséquence la suite peut-elle raconter ? | le remords de n’avoir rien dit | la joie d’avoir prévenu tout le monde | la surprise de découvrir la fissure
+« Tu ouvriras cette enveloppe le jour de tes douze ans. » Il en avait onze et demi. | ask=Quelles suites sont possibles ? | l’attendre ou l’ouvrir trop tôt | l’avoir déjà ouverte à douze ans | ne pas savoir quand l’ouvrir
+La photo de classe comptait vingt-six élèves. La maîtresse en avait vingt-cinq. | ask=Quelle suite prolonge l’énigme ? | Au dernier rang, un visage que nul ne connaissait souriait. | Au dernier rang, le plus grand s’était levé pour la photo. | La photo coûtait douze euros avec le cadre.
+La mer s’était retirée si loin que l’on voyait les cheminées d’une ville engloutie. | ask=Quelle limite de temps ce début suggère-t-il ? | Il faut revenir avant la marée. | Il faut attendre l’automne. | Il faut construire une digue neuve.
+Dès la première page, on sait que Médard ne reviendra pas du bal les mains vides. | ask=Qu’attend le lecteur ? | de savoir ce qu’il rapportera | de savoir s’il ira au bal | de savoir qui est Médard
+Le perroquet révéla la cachette du trésor… mais en latin. | ask=De qui le héros a-t-il besoin ? | d’une personne qui comprend le latin | d’un vétérinaire pour oiseaux rares | d’un plongeur très courageux
+-- corrige
+Début : un vase bleu est cité trois fois. Suite : on n’en reparle pas. | ask=Que ressent le lecteur ? | de la frustration : l’indice ne mène à rien | de la joie : le vase est toujours en place | de la peur : le vase va se briser
+Début : elle avait oublié ses clés. Suite : elle sortit ses clés et entra. | ask=Quelle phrase réparerait la suite ? | Elle appela la voisine, qui gardait un double. | Elle sortit ses clés du sac et poussa la porte. | Elle aimait beaucoup son porte-clés.
+Début inquiétant, suite comique : l’ombre géante était celle d’une souris. | ask=Quand ce choix fonctionne-t-il ? | quand l’explication est logique | quand on oublie l’ombre | quand la souris est vraiment géante
+La suite répond à toutes les questions dès la première ligne. | ask=Quel est l’inconvénient ? | Il n’y a plus de suspense. | Il y a trop de mystère. | Le début devient inutilement court.
+Le début dit : « Ce fut son dernier été dans l’île. » | ask=Que sait déjà le lecteur ? | Le personnage va partir. | Le personnage vient d’arriver. | Le personnage détestait l’été.
+Un auteur s’arrête sur : « Alors elle vit ce que contenait la boîte. » | ask=Pourquoi ne dit-il pas ce que c’est ? | pour laisser imaginer | parce que la boîte est vide | parce que l’histoire est finie
+== J’enchaîne les étapes | ch | hint=Tout de suite après, le problème ou la découverte, l’action, la fin. Chaque étape naît de la précédente.
+-- aide
+Le mendiant tendit la main. Dans sa paume brillait mon médaillon. | ask=Quelle phrase suit immédiatement ? | hint=Quelle est la première réaction du narrateur ? | Je portai la main à mon cou : la chaîne avait disparu. | Je devins bijoutier, dix ans plus tard, à Lisbonne. | Ce médaillon, je l’avais reçu bien avant.
+Hortense versa l’eau de la carafe dans une plante. | ask=Quelle conséquence fait rebondir l’histoire ? | hint=L’eau est dangereuse : que devient la plante ? | La plante se flétrit en un instant. | La plante se trouvait près de la fenêtre. | La carafe était en cristal bleu.
+___, le gant glissa de la main du professeur. | fill=v | ask=Quels mots préparent le mieux la découverte ? | hint=On attendait ce moment. | À l’instant où il saluait la foule | Comme il faisait beau, cet été-là | Plusieurs siècles auparavant
+Raphaël raconta tout ; personne ne le crut. | ask=Quelle action découle de ce problème ? | hint=Les mots ne suffisent pas. | Il partit chercher une preuve. | Il raconta un autre mensonge pour rire. | Il se félicita d’avoir convaincu tout le monde.
+— | ask=Quelle phrase est une fin, et non un nouveau problème ? | hint=Tout est-il réglé ? | L’horloge de la prison se remit à battre avec les autres. | L’horloge de la prison sonna treize coups. | L’horloge de la prison portait des traces de doigts.
+Elle tira la corde, car la cloche seule pouvait réveiller le village. | ask=Que montre le mot « car » ? | hint=Il répond à « pourquoi ? ». | la raison de l’action | la suite de l’action | le moment de l’action
+-- seul
+La bille roula jusqu’au bord de la trappe, hésita, puis tomba. | ask=Quelle phrase suit immédiatement ? | Longtemps après, un « ploc » monta des profondeurs. | Longtemps avant, la bille venait de Venise. | La bille était un jouet apprécié des écoliers.
+« Je sais qui vous êtes », articula le majordome. | ask=Quelle phrase suit immédiatement ? | La comtesse blêmit, mais ne baissa pas les yeux. | La comtesse avait engagé le majordome au printemps. | La comtesse vécut jusqu’à cent deux ans.
+Les deux battants se refermèrent avec un bruit de coffre-fort. | ask=Quelle phrase suit immédiatement ? | Firmin chercha une poignée : il n’y en avait pas. | Firmin franchit le seuil et admira les deux battants. | Firmin préférait les portes coulissantes.
+Le vent tourna la page à sa place. | ask=Quelle phrase suit immédiatement ? | Sur la suivante, son propre prénom était écrit. | Sur la précédente, il avait lu longtemps. | Les pages d’un livre sont numérotées.
+La torche s’éteignit. | ask=Quelle phrase suit immédiatement ? | Aussitôt, le grattement se rapprocha. | Autrefois, on fabriquait des torches. | Bientôt, ce serait l’automne.
+Le plan : attirer le garde vers la cour. Le garde était sourd. | ask=Quelle conséquence est la plus logique ? | Le bruit ne servit à rien : il fallut trouver autre chose. | Le garde entendit le bruit et courut vers la cour. | Le garde expliqua son plan à ses prisonniers.
+Le mot de passe avait changé pendant la nuit. | ask=Quelle action découle de ce problème ? | Églantine observa les lèvres du prochain visiteur. | Églantine donna l’ancien mot de passe et entra. | Églantine avait un très joli prénom.
+Le bateau prenait l’eau et il n’y avait qu’un seau. | ask=Quelle action découle de ce problème ? | Ils se relayèrent, une minute chacun. | Ils posèrent le seau et chantèrent. | Ils se demandèrent d’où vient le mot « seau ».
+La formule ne marchait qu’à deux voix ; Médard était seul. | ask=Quelle action montre son ingéniosité ? | Il chanta face au rocher pour que l’écho lui réponde. | Il chanta seul, sans succès, et rentra. | Il attendit que la formule change.
+Il fallait choisir : sauver le livre ou sauver le chat. | ask=Quelle phrase fait avancer l’histoire ? | Séraphine lança le livre dans la neige et saisit le chat. | Séraphine trouvait ce choix difficile à faire. | Séraphine avait un livre et un chat.
+___, ils comprirent que la carte était celle de leur propre jardin. | fill=v | ask=Quels mots conviennent à cette découverte ? | Après trois jours de marche inutile | Avant de recevoir la carte | Sans jamais regarder la carte
+La corde se rompit. ___, une saillie arrêta sa chute. | fill=v | ask=Quel mot convient ? | Par miracle | Par conséquent | Par malheur
+Tout semblait réglé. ___, le téléphone sonna. | fill=v | ask=Quel mot relance le récit ? | Or | Donc | Car
+La porte résistait. ___, elle glissa un message dessous. | fill=v | ask=Quel mot montre la conséquence ? | Alors | Pourtant | Autrefois
+— | ask=Quelle suite d’événements est la plus logique ? | la branche casse, il tombe, il appelle, on accourt | on accourt, il tombe, il appelle, la branche casse | il appelle, la branche casse, on accourt, il tombe
+Début : une île dont personne ne revient. | ask=Quelle fin répond au début par une surprise ? | Personne n’en revenait, car personne ne voulait repartir. | Personne n’en revenait, et l’on ne sut jamais pourquoi. | L’île avait la forme d’un croissant.
+Début : un luthier fabrique un violon qui refuse de jouer. | ask=Quelle fin répond au début ? | Le violon joua enfin, pour une fillette qui pleurait. | Le luthier ferma sa boutique et partit pêcher. | Le violon était en érable et en épicéa.
+Début : « Je déteste mon frère. » | ask=Quelle fin répond à cette première phrase ? | Le soir venu, je lui gardai la plus grosse part. | Je pris le bus de huit heures pour le collège. | Je n’aimais pas non plus les épinards.
+La suite compte quinze lignes de problème et une demi-ligne d’action. | ask=Que faut-il faire ? | développer l’action | ajouter un problème | supprimer la demi-ligne
+Un orage éclate au moment précis où le héros a besoin de pluie. | ask=Comment rendre cela moins facile ? | annoncer l’orage plus tôt dans le texte | ajouter un arc-en-ciel et un second orage | dire que la pluie est de l’eau
+-- corrige
+« Il ouvrit la porte. Il mourut de rire. Il avait vu son oncle en tutu. » | ask=Quel ordre serait plus clair ? | ouvrir, voir l’oncle, rire | rire, ouvrir, voir l’oncle | voir l’oncle, rire, ouvrir
+« Elle fut sauvée. Voici comment. » | ask=Quel est l’effet de cet ordre ? | On connaît l’issue, on attend l’explication. | On ne sait pas si elle est sauvée. | On n’attend plus rien du tout.
+« Pendant ce temps, à l’autre bout du port, une lanterne s’alluma. » | ask=À quoi sert ce passage ? | à montrer une action qui se déroule en parallèle | à raconter l’enfance d’un personnage | à terminer le récit
+« Trois ans passèrent. » | ask=Quand cette phrase est-elle maladroite ? | juste après un danger qui n’est pas réglé | juste avant une dernière scène apaisée | quand les héros ont vieilli
+Le héros renonce, puis revient sur ses pas. | ask=Qu’apporte cette hésitation ? | Elle rend le personnage plus humain. | Elle rend l’histoire incompréhensible. | Elle remplace la fin.
+La dernière phrase reprend les mots de la première. | ask=Quel effet cela produit-il ? | une boucle qui referme l’histoire | une répétition due à un oubli | un nouveau suspense à régler
+== La même voix | ch | ask=Quelle suite garde la même voix que le début ? | hint=Je garde le narrateur (je, il, elle), les temps (imparfait et passé simple, ou présent), et la façon de parler.
+-- aide
+Je collai mon œil à la serrure. La clé tournait toute seule. | hint=« je » et le passé simple. | Je reculai, le souffle coupé. | Il recula, le souffle coupé. | Je recule, le souffle coupé.
+Le professeur Ambroise ôta son gant. Un murmure parcourut la salle. | hint=« il », et le passé simple. | Il leva sa main de cristal. | Il lève sa main de cristal. | Je levai ma main de cristal.
+Franchement, l’école, c’est pas mon truc. Moi, je préfère les toits. | hint=Le narrateur parle comme à un copain. | Alors hier, j’ai filé en douce, comme d’habitude. | Je m’esquivai donc avec une discrétion infinie. | Il quitta l’établissement scolaire sans autorisation.
+Les lampes ___ quand Hortense entra. | fill=v | ask=Quel verbe convient pour l’arrière-plan ? | hint=Les lampes faisaient cela depuis un moment. | brûlaient | brûlèrent | brûlent
+Aurélien se retourna et ___ le mendiant. | fill=v | ask=Quel verbe convient dans ce récit au passé simple ? | hint=Une action suit l’autre. | reconnut | reconnaissait | reconnaît
+Nous descendîmes au fond du puits. ___ lampe s’éteignit. | fill=v | ask=Quel mot garde le même narrateur ? | hint=La lampe est à nous. | Notre | Leur | Sa
+-- seul
+Très honorée Tante, la croisière se déroule à merveille, hormis les pirates. | Ils ont eu l’obligeance de nous laisser nos chapeaux. | Ces types, ils nous ont tout piqué, trop la honte ! | Elle voyageait avec sa tante et ne craignait rien.
+Moi, Gribouille, chat de gouttière, je connais tous les secrets du quartier. | Cette nuit-là, je suivis l’homme au chapeau de toit en toit. | Cette nuit-là, le chat suivit l’homme au chapeau de toit en toit. | Cette nuit-là, je pris ma voiture pour suivre l’homme.
+Le phare tremble. Une main se pose sur la rambarde. | Lucas ne respire plus. | Lucas ne respirait plus. | Je ne respirai plus.
+La brume se leva. Les cavaliers ne bougeaient pas. | L’un d’eux tira son épée. | L’un d’eux tire son épée. | L’un de nous tirera son épée.
+J’étais jeune, alors, et je croyais aux cartes au trésor. | Je partis donc un matin, sans prévenir personne. | Il partit donc un matin, sans prévenir personne. | Je pars donc demain matin, sans prévenir personne.
+Mardi 4 mai. Cher journal, il s’est passé quelque chose d’incroyable. | Le nouveau de la classe sait parler aux abeilles ! | Le nouveau de la classe savait, dit-on, parler aux abeilles jadis. | Elle referma son journal et descendit dîner.
+Les sœurs Belcourt écoutèrent à la porte. | Leur père parlait à voix basse. | Notre père parlait à voix basse. | Leur père parle à voix basse.
+Il courait encore quand la sirène ___. | fill=v | ask=Quel verbe convient pour l’action soudaine ? | retentit | retentissait | retentira
+La maison ___ le vieux bois et la cannelle ; Séraphine sourit. | fill=v | ask=Quel verbe convient pour décrire ? | sentait | sentit | sentira
+Zénobie posa la seconde assiette, puis ___ la bougie. | fill=v | ask=Quel verbe convient ? | souffla | soufflait | soufflera
+Chaque fois que le train passait, les verres ___. | fill=v | ask=Quel verbe convient à une action répétée ? | tintaient | tintèrent | tinteront
+Le colonel me regarda et ___ glissa une clé. | fill=v | ask=Quel mot garde le même narrateur ? | me | lui | leur
+Ils comptèrent les marches ; ___ jambes tremblaient. | fill=v | ask=Quel mot garde le même narrateur ? | leurs | nos | mes
+La fissure s’élargissait. Cyprien ___ enfin la parole. | fill=v | ask=Quel verbe convient ? | prit | prenait | prend
+Le narrateur du début ignore qui est le voleur. | ask=Quelle phrase ne peut-il pas écrire tout de suite ? | Le voleur, mon voisin Edgar, souriait. | Une ombre longea le mur et disparut. | Je me demandais qui avait la clé.
+Le narrateur sait tout de tous les personnages. | ask=Quelle phrase le montre ? | Elle pensait au bal ; lui, à sa dette. | Je vis deux personnes sur le banc. | Deux personnes étaient assises, silencieuses.
+Le début est comique. | ask=Quelle phrase garde ce ton ? | Le fantôme demanda s’il pouvait finir les frites. | Un silence de glace tomba sur le manoir. | La vieille dame essuya une larme.
+Le début est inquiétant. | ask=Quelle phrase garde ce ton ? | Dans le couloir, un pas s’arrêta. | Dans le couloir, un clown glissa sur une peau de banane. | Dans le couloir, on avait repeint les murs en rose.
+Le début est raconté par une enfant en 1850. | ask=Quelle phrase sonne juste ? | Mère alluma la lampe à huile. | Maman rechargea sa tablette. | Mère envoya un courriel à l’école.
+Le début s’adresse au lecteur : « Vous allez me prendre pour un fou. » | ask=Quelle phrase garde ce jeu avec le lecteur ? | Attendez, vous n’avez encore rien entendu. | Il attendit, car il n’avait rien entendu. | Le fou attendait au bout de la rue.
+-- corrige
+Début : passé simple. Suite : « Il ouvrit la malle. Il y trouva un masque et le met. » | ask=Quel verbe faut-il reprendre ? | met | ouvrit | trouva
+Début : elle marchait. Suite : elle marchait quand un cri retentit. | ask=Pourquoi « retentit » et non « retentissait » ? | Le cri interrompt la marche. | Le cri durait depuis longtemps. | Le cri aura lieu plus tard.
+Début au présent, suite au passé simple. | ask=Dans quel cas est-ce possible ? | si le personnage raconte un souvenir | si l’auteur veut finir plus vite | si l’on a changé de stylo
+Début très soigné, suite : « Bon ben, le duc, il était pas content. » | ask=Qu’est-ce qui ne va pas ? | La façon de parler a changé. | Le duc n’est pas un personnage. | La phrase est au futur.
+Suite : « Je m’évanouis. Pendant ce temps, dans la pièce voisine, Paul lisait. » | ask=Pourquoi est-ce étrange avec un narrateur « je » ? | Il ne peut pas voir ce que fait Paul. | Il ne sait pas ce qu’est un livre. | Il devrait dormir avec Paul.
+Deux narrateurs parlent tour à tour, chacun dans son chapitre. | ask=Comment aider le lecteur ? | indiquer le nom de celui qui raconte | leur donner exactement la même voix | mélanger leurs phrases dans un même chapitre
+== Un dialogue ou une description | ch | hint=Un court dialogue fait avancer l’histoire. Une courte description fait voir le lieu avant l’action. Pas trop long !
+-- aide
+Hortense entra dans la salle à manger. | ask=Quelle description prépare une scène inquiétante ? | hint=Quel détail met mal à l’aise ? | Douze couverts étaient mis ; un seul était sale. | La table était grande, avec une nappe et des chaises. | Des pivoines roses égayaient chaque coin de table.
+« Où as-tu trouvé ce médaillon ? — ___ », dit le mendiant. | fill=v | ask=Quelle réplique relance l’histoire ? | hint=La réponse doit surprendre. | Au cou de ton double | Dans un endroit | Oui, c’est un médaillon
+« Vous mentez », ___ Raphaël, tout bas, pour que lui seul entende. | fill=v | ask=Quel verbe de parole convient ? | hint=« tout bas ». | souffla | hurla | claironna
+Le puits était profond. | ask=Quelle phrase le fait mieux voir ? | hint=Comment montrer la profondeur ? | Le ciel, là-haut, n’était plus qu’une pièce de monnaie. | Le puits était profond, vraiment très profond. | Il s’agissait d’un puits d’une grande profondeur.
+« Reste derrière moi. — ___ », répliqua Séraphine. | fill=v | ask=Quelle réplique montre son caractère courageux ? | hint=Elle n’obéit pas. | Et toi, reste derrière moi | Oui, j’ai trop peur | Il est quelle heure
+— | ask=Où placer une courte description du château ? | hint=Quand le personnage le découvre-t-il ? | au moment où le héros l’aperçoit | au milieu d’un duel à l’épée | après la dernière phrase
+-- seul
+« Qui a fermé la grille ? — ___ », chuchota Firmin. | fill=v | ask=Quelle réplique crée du suspense ? | Personne n’en a la clé, sauf nous | C’est le jardinier, comme chaque soir | La grille est verte et rouillée
+« Tu as changé. — ___ », répondit le marin. | fill=v | ask=Quelle réplique laisse deviner une histoire ? | Trois tempêtes, une île, et plus personne à qui parler | J’ai changé de chaussettes ce matin, les bleues étaient sales | Oui, non, peut-être, bonjour
+« Combien pour ce miroir ? — ___ », dit l’antiquaire. | fill=v | ask=Quelle réplique fait avancer une histoire étrange ? | Il n’est pas à vendre : il choisit | Douze euros, treize avec le clou | Les miroirs sont au fond à droite
+« Ne pars pas ! » ___ Églantine, la voix brisée. | fill=v | ask=Quel verbe de parole convient ? | implora | ironisa | gloussa
+« Naturellement, puisque j’ai toujours raison », ___ Barthélemy en lissant sa moustache. | fill=v | ask=Quel verbe de parole convient ? | se vanta | s’excusa | sanglota
+« Je… je crois que… c’est moi », ___ Médard. | fill=v | ask=Quel verbe de parole convient ? | balbutia | tonna | claironna
+« Encore toi ? — ___ » soupira le fantôme. | fill=v | ask=Quelle réplique montre un fantôme las et drôle ? | Trois cents ans que je hante, et pas un jour de congé ! | Je suis un fantôme et je traverse les murs. | Bonjour, c’est un manoir du siècle dernier.
+« Le code ? — Douze, trente, sept. — ___ » | fill=v | ask=Quelle réplique complique la situation ? | C’était celui d’hier. | Merci, la porte est ouverte. | Douze est un nombre pair.
+La forêt était étrange. | ask=Quelle phrase le fait mieux voir ? | Pas une feuille ne bougeait, malgré le vent. | C’était une forêt des plus étranges. | La forêt avait quelque chose d’étrange.
+L’atelier du luthier était en désordre. | ask=Quelle phrase le fait mieux voir ? | Des violons sans cordes dormaient sous les copeaux. | Le désordre de cet atelier était total. | On ne rangeait jamais cet atelier.
+La vieille dame était très âgée. | ask=Quelle phrase la fait mieux voir ? | Son visage était une carte aux mille chemins. | Elle avait vraiment un très grand âge. | Elle était vieille depuis très longtemps.
+L’orage arrivait. | ask=Quelle phrase le fait mieux ressentir ? | L’air sentait le fer et les hirondelles volaient bas. | L’orage arrivait, il n’était plus très loin. | On savait que l’orage allait arriver.
+Le héros traverse la ville en courant, poursuivi. | ask=Quelle description convient au rythme de la scène ? | Une ruelle, un porche, une odeur de pain : il fonçait. | La ville, fondée au Moyen Âge, comptait neuf églises, dont trois romanes. | Il admira longuement les balcons fleuris de chaque façade.
+Le héros attend, caché dans un placard. | ask=Quel sens faut-il surtout utiliser pour décrire ? | l’ouïe | la vue | le goût
+Je veux décrire une chambre d’enfant abandonnée. | ask=Quel détail en dit le plus ? | un cheval de bois tourné vers le mur | un sol, un plafond et quatre murs | une porte avec une poignée ronde
+Je veux que le lecteur devine que l’hôte est dangereux. | ask=Quel détail choisir ? | Il sourit sans que ses yeux sourient. | Il porte une chemise blanche. | Il a quarante ans environ.
+« Tu te souviens du pont ? — Je n’ai rien oublié. » | ask=À quoi sert ce dialogue ? | à laisser deviner un passé commun | à décrire le pont | à terminer le récit
+« Trois. — Quoi, trois ? — Ils sont trois. » | ask=Quel est le rythme de ce dialogue ? | rapide et tendu | lent et rêveur | long et savant
+Les personnages parlent pendant deux pages du prix du beurre. | ask=Que faut-il faire de ce dialogue ? | le couper, il ne mène à rien | l’allonger encore d’une page | le traduire en vers
+Un dialogue compte vingt répliques sans aucun nom. | ask=Que faut-il ajouter ? | quelques indications sur qui parle | vingt répliques de plus sans nom | un titre à chaque réplique
+-- corrige
+« Il était quatorze heures douze », dit le suspect en rougissant. | ask=Que révèle « en rougissant » ? | Il cache quelque chose. | Il a trop chaud, voilà tout. | Il ne sait pas lire l’heure.
+Une description de la mer précède le naufrage. | ask=À quoi sert-elle ? | à faire monter la tension | à remplacer le naufrage | à montrer que tout ira bien
+« Alors ? — Alors rien. » Le silence retomba. | ask=Que montre ce dialogue très court ? | La gêne entre les deux personnages. | La joie entre les deux personnages. | L’erreur d’un auteur pressé.
+Le papier peint se décollait par lambeaux, comme une vieille peau. | ask=Quel effet produit la comparaison ? | La maison semble vivante et malade. | La maison semble neuve et gaie. | La maison semble très petite.
+« Partez ! » dit-il. Mais sa main retenait la mienne. | ask=Que comprend le lecteur ? | Il voudrait qu’on reste. | Il est pressé d’être seul. | Il ne sait pas dire bonjour.
+Le lustre avait cent vingt-huit pendeloques, dont douze fêlées, et chacune mesurait… | ask=Pourquoi est-ce trop ? | Les détails n’apportent rien à l’histoire. | Les détails font peur au lecteur. | Les détails manquent de chiffres.
+== J’améliore ma suite | ch | ask=Quel conseil donner à l’auteur ? | hint=Je vérifie : rien de contredit, même voix, étapes liées, émotions montrées, dialogue utile, fin qui répond au début.
+-- aide
+Début : midi, et le ciel était noir. Suite : le soleil dora les toits. | hint=Relis la couleur du ciel. | accorder la suite avec le ciel du début | changer midi en minuit dans la suite | dire quels toits sont dorés
+Début : le mendiant savait mon nom. Suite : un voleur, un duel, un bal, une fin. | hint=A-t-on répondu à la question du début ? | expliquer comment il savait mon nom | ajouter un second duel après le bal | enlever le mot « mendiant »
+Suite : Ambroise enleva son gant. Il avait une main. | hint=Le lecteur attendait autre chose ! | révéler une main qui étonne | dire que la main avait cinq doigts | lui remettre son gant
+Suite : Hortense fut triste. Elle fut en colère. Elle fut soulagée. | hint=Les émotions sont nommées, pas montrées. | montrer chaque émotion par un geste | ajouter une quatrième émotion nommée | dire qui fut soulagée
+Suite : « Je te cherchais », dit-il. « Moi aussi », dit-il. | hint=Combien de personnages parlent ? | faire comprendre qu’ils sont deux | dire « dit-il » une troisième fois | supprimer les guillemets
+Suite : Aurélien se battit. Ce fut un long combat. Il gagna. | hint=A-t-on vu le combat ? | raconter deux ou trois moments du combat | dire que le combat fut très long | dire qui gagna le combat
+-- seul
+Début : personne ne savait nager. Suite : tous rejoignirent la rive à la brasse. | trouver un autre moyen de rejoindre la rive | préciser combien ils étaient sur la rive | remplacer la brasse par une autre nage
+Début : la clé ouvre « ce qui n’a pas de porte ». Suite : il ouvrit la porte. | respecter l’énigme posée au début | dire de quelle couleur est la porte | donner une deuxième porte à ouvrir
+Début : le narrateur est la chienne Pataude. Suite : « Je pris un taxi et payai le chauffeur. » | rester à la hauteur d’une chienne | changer le taxi en autobus | donner un nom au chauffeur
+Suite : tout à coup, brusquement, soudain, la porte s’ouvrit. | garder un seul mot de surprise | en ajouter un quatrième | changer la porte en fenêtre
+Suite : Séraphine courut. Séraphine tomba. Séraphine se releva. | varier : elle, la fillette… | dire qui se releva | mettre le dernier verbe au futur
+Suite : les deux sœurs se disputèrent. Elle claqua la porte. | préciser laquelle claqua la porte | dire combien elles étaient | décrire la porte
+Suite : il vit un paysage magnifique. | ask=Quelle phrase fait mieux voir ? | Des îles roses flottaient sur la brume. | Il vit un paysage magnifique et beau. | Le paysage était d’une grande beauté.
+Suite : elle hésita. | ask=Quelle phrase montre mieux son hésitation ? | Sa main s’avança, recula, s’avança encore. | Elle hésita, car elle hésitait souvent. | Elle eut une longue hésitation.
+Suite : ils étaient amis. | ask=Quelle phrase le montre ? | Il coupa sa dernière pomme en deux parts égales. | Ils étaient amis depuis fort longtemps. | Leur amitié était grande et solide.
+Suite : le temps manquait. | ask=Quelle phrase le montre ? | Le sable du sablier formait déjà une pointe en bas. | Il ne restait pas beaucoup de temps du tout. | Le temps manquait de plus en plus.
+Suite : Cyprien avoua tout. On ne sait pas ce que les autres répondirent. | écrire la réaction des autres | dire qui avoua | faire taire Cyprien
+Suite : le train partit à 8 h 04, s’arrêta à 8 h 19, repartit à 8 h 21, arriva à 9 h 02. | supprimer les horaires inutiles | ajouter les horaires du retour | vérifier l’heure de l’arrivée
+Suite : le monstre était en fait un déguisement. Fin. | expliquer qui se déguisait, et pourquoi | dire que le monstre était faux | ajouter un autre monstre
+Début : « Nous étions cinq. » Suite : quatre rentrent, et personne ne s’en étonne. | dire ce que devint le cinquième | écrire que quatre rentrent encore | changer « cinq » en « nombreux »
+Suite : Barthélemy dompta l’ouragan. | ask=Quelle phrase ajouterait une émotion ? | Il s’aperçut alors qu’il pleurait de joie. | L’ouragan venait de l’ouest. | Barthélemy avait passé son permis.
+Suite : la porte grinçait, et la clé tourna, et il entra, et il vit, et il cria. | couper en phrases courtes | ajouter encore trois « et » | supprimer tous les verbes
+— | ask=Quel titre donne envie sans tout révéler ? | Le gant du professeur | Le professeur avait une main de cristal | Histoire avec un début, un milieu et une fin
+— | ask=Quelle dernière phrase referme le mieux l’histoire du journal qui annonce l’avenir ? | Le lendemain, pour la première fois, toutes les pages étaient blanches. | Le lendemain, il lut le journal et il but son café. | Le lendemain, le journal coûtait un euro vingt.
+— | ask=Quelle dernière phrase referme le mieux l’histoire des deux assiettes ? | Ce soir-là, les deux assiettes furent vidées. | Ce soir-là, Zénobie acheta des assiettes. | Ce soir-là, les assiettes étaient rondes.
+— | ask=Quelle dernière phrase referme le mieux l’histoire de l’ombre perdue ? | Au soleil couchant, deux silhouettes n’en firent plus qu’une. | Au soleil couchant, il eut envie d’une glace. | Au soleil couchant, l’ombre n’était toujours pas là.
+-- corrige
+Début : « Il ne faut jamais siffler ici. » Suite : à la dernière ligne, quelqu’un siffle. | ask=Pourquoi est-ce une fin forte ? | On attendait ce danger depuis le début. | On avait oublié cette règle. | On sait enfin siffler.
+Suite : la vieille dame se tut. La tasse, elle, continuait de trembler. | ask=Pourquoi parler de la tasse ? | Elle trahit l’émotion de la vieille dame. | Elle annonce l’heure du thé. | Elle décrit la vaisselle.
+Suite : « Tu viens ? » Il ne répondit pas. Il regardait la mer. | ask=Que laisse entendre ce silence ? | Il n’a pas envie de partir. | Il n’y a personne près de lui. | Il a déjà quitté la plage.
+L’auteur a supprimé la moitié de ses adjectifs. | ask=Pourquoi son texte est-il peut-être meilleur ? | Chaque mot gardé compte davantage. | Un texte court n’a jamais de défaut. | Les adjectifs sont interdits dans un récit.
+Suite : Raphaël dit enfin la vérité, et on le crut. | ask=Pourquoi est-ce une bonne évolution ? | Le menteur du début a changé. | Le menteur ment mieux qu’avant. | Le quartier a tout oublié.
+Deux élèves écrivent deux suites très différentes du même début. | ask=Laquelle est la bonne ? | Les deux, si elles respectent le début. | La plus longue des deux. | Celle qui finit le plus mal.

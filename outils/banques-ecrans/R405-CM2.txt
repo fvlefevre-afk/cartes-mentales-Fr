@@ -1,0 +1,180 @@
+== L’organisation de la lettre | ch | ask=Quel est le rôle de cette phrase dans la lettre ? | hint=Situer, saluer, annoncer le sujet, développer, prendre congé.
+-- aide
+C’est une étrange découverte qui me pousse à vous écrire. | hint=Pourquoi prend-on la plume ? | annoncer le sujet | prendre congé | saluer le lecteur
+Très chère Philomène, | hint=On nomme la personne qui lira. | saluer le lecteur | annoncer le sujet | prendre congé
+Dans l’attente de vous lire, je vous assure de ma gratitude. | hint=On quitte le lecteur. | prendre congé | saluer le lecteur | annoncer le sujet
+La clé était cachée sous la troisième marche, enveloppée dans un ruban. | hint=On donne des détails sur l’affaire. | développer le message | prendre congé | saluer le lecteur
+Haut-Clocher, le 11 novembre 1912 | hint=Quand et où ? | situer la lettre | prendre congé | développer le message
+— | ask=Quelle phrase annonce le mieux le sujet ? | hint=Le lecteur comprend tout de suite. | Je vous écris pour vous proposer un échange de graines. | J’espère que vous allez bien, et votre famille aussi. | Il y a longtemps que je n’ai pas écrit de lettre.
+-- seul
+À bord du Pélican, au large des Açores, ce 3 juin | situer la lettre | saluer le lecteur | annoncer le sujet
+Messieurs les jurés du concours de cabanes, | saluer le lecteur | situer la lettre | prendre congé
+Si je prends la plume aujourd’hui, c’est pour réclamer justice. | annoncer le sujet | saluer le lecteur | prendre congé
+Le premier soir, le vent a arraché la bâche ; le second, il a pris le mât. | développer le message | saluer le lecteur | prendre congé
+Je vous quitte, la cloche du dîner vient de sonner. | prendre congé | annoncer le sujet | saluer le lecteur
+Permettez-moi de vous exposer un problème qui nous préoccupe. | annoncer le sujet | situer la lettre | prendre congé
+D’une part, le carrefour est sombre ; d’autre part, les voitures y roulent vite. | développer le message | saluer le lecteur | prendre congé
+Embrasse les jumeaux, et garde-moi une place près du poêle. | prendre congé | saluer le lecteur | annoncer le sujet
+Mon cher vieux frère de voyage, | saluer le lecteur | prendre congé | développer le message
+Je vous remercie par avance du temps que vous m’accorderez. | prendre congé | saluer le lecteur | situer la lettre
+— | ask=Quelle phrase annonce le mieux le sujet ? | J’ai une grande faveur à te demander. | Je suis assis près de la fenêtre. | Hier, c’était mercredi.
+— | ask=Quelle phrase relie deux paragraphes ? | Mais j’en viens à l’essentiel : ta visite. | Ta visite était prévue depuis longtemps. | Je t’embrasse, à dimanche prochain.
+— | ask=Quel plan convient à une lettre de réclamation ? | les faits, le problème, la demande | la demande, l’au revoir, les faits | les blagues, les faits, une énigme
+— | ask=Quel plan convient à une lettre d’excuses ? | l’aveu, le regret, la réparation | la réparation, la plainte, l’aveu | le regret, l’invitation, la fête
+— | ask=Que contient le premier paragraphe d’une lettre à un inconnu ? | qui je suis et pourquoi j’écris | mes meilleurs souvenirs d’enfance | la liste de mes camarades
+— | ask=Où place-t-on un détail oublié, après la signature ? | dans un post-scriptum | dans la formule d’appel | à côté de la date
+— | ask=Quelle indication appartient à l’enveloppe, pas à la lettre ? | le code postal du destinataire | la formule qui salue le lecteur | la signature de l’expéditeur
+— | ask=Qui est le destinataire d’une lettre ? | celui qui la reçoit | celui qui l’écrit | celui qui la transporte
+— | ask=Qui est l’expéditeur d’une lettre ? | celui qui l’envoie | celui qui la lit | celui qui vend les timbres
+Tu te demandes sûrement ce que contient ce petit paquet. | ask=Que fera sûrement la suite du message ? | expliquer ce qu’il y a dedans | prendre congé tout de suite | saluer une autre personne
+-- corrige
+Une lettre commence par dix lignes sur la météo, puis demande une subvention. | ask=Quel est le défaut du plan ? | La raison arrive trop tard. | La demande arrive trop tôt. | Il manque la météo de demain.
+Cher ami, … Bref, tout cela pour te dire que je me marie ! | ask=Quel est l’effet de cette annonce tardive ? | Elle surprend et amuse un proche. | Elle montre que la nouvelle est triste. | Elle prouve que la lettre est officielle.
+Chaque paragraphe de cette lettre traite d’un seul sujet. | ask=Qu’y gagne le lecteur ? | Il suit facilement les idées. | Il apprend qui a signé. | Il n’a plus rien à lire.
+« Le bateau sombre. Vite, vos ordres ! » | ask=Pourquoi cette lettre n’a-t-elle pas de longue formule ? | Le message est urgent. | L’auteur est mal élevé. | Le lecteur est un enfant.
+« Je te réponds point par point. » | ask=Que sait-on de cette lettre ? | Elle suit une autre lettre. | Elle est la toute première. | Elle ne sera jamais envoyée.
+La lettre est datée de 1912 et parle d’un téléphone portable. | ask=Quel est le problème ? | L’objet n’existait pas à cette date. | La date est écrite trop haut. | Une lettre ne parle jamais d’objets.
+== Le ton qui convient | ch | ask=Quelle phrase convient à cette lettre ? | hint=Je pense à celui qui lira : proche ou inconnu, familier ou officiel, du début à la fin.
+-- aide
+À la conseillère du département | hint=Une lettre officielle : politesse et « vous ». | Nous souhaiterions attirer votre attention sur ce chemin. | Faudrait voir à le réparer, ce chemin ! | Ton chemin, il est tout cassé.
+À mon meilleur ami, après une dispute | hint=On est proches et sincères. | Je n’ai pas été chic avec toi, pardonne-moi. | Veuillez agréer mes regrets les plus sincères. | Je conteste votre version des faits.
+« Je vous saurais gré de me répondre. » | ask=Que veut dire cette formule très polie ? | hint=« gré » : pense à « gratitude ». | Je vous remercierais de me répondre. | Je savais que vous répondriez. | Je refuse votre réponse.
+« T’inquiète, je gère ! » | ask=À qui peut-on écrire cela ? | hint=C’est du langage familier. | à sa grande cousine | à la préfète | à un notaire inconnu
+Madame, je serais heureux de recueillir ___ souvenirs. | fill=v | ask=Quel mot convient pour parler à cette dame ? | hint=On la vouvoie. | vos | tes | leurs
+Mon Titi, surtout, prends soin de ___. | fill=v | ask=Quel mot désigne Titi ? | hint=On le tutoie. | toi | vous | lui
+-- seul
+À un chef cuisinier célèbre | Votre recette de tarte au foin nous intrigue. | Ta tarte au foin, c’est quoi ce délire ? | File-nous ta recette, chef !
+À ma petite cousine de cinq ans | Ton dessin de baleine est sur ma porte ! | Votre œuvre a retenu toute mon attention. | J’accuse réception de votre dessin.
+Au syndic de l’immeuble | L’ascenseur est en panne depuis lundi. | Ton ascenseur, il est nul. | L’ascenseur boude, mon chéri !
+À un écrivain, de la part de la classe | Vos personnages nous ont tenus éveillés. | Tes personnages sont trop stylés, mec. | Tes bouquins, on les a finis.
+À mon arrière-grand-mère | Raconte-moi encore l’histoire du loup. | Je requiers le récit du loup. | Votre récit du loup est attendu, Madame.
+À une scientifique qui étudie les baleines | Pourrions-nous vous poser quelques questions ? | On peut te poser deux ou trois trucs ? | Tu dois répondre à nos questions.
+« Bien à toi » | ask=Quelle formule dit la même chose en vouvoyant ? | Bien à vous | Bien chez vous | Vous êtes bien
+« Salut la compagnie ! » | ask=Quel est le registre de cette formule ? | familier | soutenu | officiel
+« Daignez recevoir mes hommages. » | ask=Quel est le registre de cette formule ? | très soutenu | familier | enfantin
+« Je t’écris en vitesse. » | ask=Quelle phrase dit la même chose à un inconnu ? | Je vous adresse ces quelques lignes à la hâte. | Je te griffonne un truc vite fait. | Je t’écris super vite, là.
+Vous trouverez ___ réponse au dos de cette feuille. | fill=v | ask=Quel mot désigne la réponse de celui qui écrit ? | ma | votre | ta
+Si vous passez par le village, ___ verrez une porte bleue. | fill=v | ask=Quel mot continue le vouvoiement ? | vous | tu | nous
+Je t’ai gardé une part de tarte : c’est ___. | fill=v | ask=Quel mot convient quand on tutoie ? | la tienne | la vôtre | la leur
+x: Madame, notre club serait <honoré> de votre présence. | ask=Clique sur l’adjectif qui donne un ton très poli. | hint=Comment serait le club ? | n=1
+x: Mon <vieux> Gaspard, je débarque chez toi vendredi. | ask=Clique sur l’adjectif qui montre l’amitié, pas l’âge. | hint=Il est juste avant le prénom. | n=1
+x: Vous <pourriez> nous indiquer le bon guichet, Monsieur. | ask=Clique sur le verbe qui adoucit la demande. | hint=Il est au conditionnel. | n=1
+— | ask=Quelle phrase demande sans donner d’ordre ? | Nous aimerions planter un arbre dans la cour. | Plantez un arbre dans la cour. | Il faut que vous plantiez un arbre.
+— | ask=Quelle phrase refuse poliment ? | Je ne pourrai malheureusement pas venir. | Venir ? Certainement pas. | Je n’ai aucune envie de venir.
+— | ask=Quelle phrase se plaint sans être blessante ? | Le bruit nous empêche de dormir. | Vous êtes de vrais sauvages. | Taisez-vous une bonne fois.
+— | ask=Quel couple de formules garde le même ton ? | Ma douce Lison, … Mille tendresses | Ma douce Lison, … Salutations distinguées | Madame la Juge, … Mille tendresses
+-- corrige
+« Monsieur le Directeur, ton hôtel est super. » | ask=Qu’est-ce qui ne s’accorde pas ? | la formule officielle et le tutoiement | le nom « hôtel » et le directeur | le début et la date
+« Votre Majesté, j’ai encore égaré vos pantoufles », écrit Léo à son chat. | ask=Pourquoi ce ton fait-il sourire ? | On parle à un chat comme à un roi. | On parle à un roi comme à un chat. | Le chat a écrit la lettre.
+« Je me permets d’insister. » | ask=Que comprend le lecteur ? | On a déjà demandé une fois. | On renonce à la demande. | On écrit pour la première fois.
+« Nous restons à votre disposition. » | ask=Que propose-t-on au lecteur ? | de l’aider s’il a des questions | de rester immobile chez lui | de lui vendre quelque chose
+« Je suis furieux, mais je reste poli. » | ask=Pourquoi rester poli dans une réclamation ? | Le lecteur aura plus envie d’aider. | Le lecteur croira qu’on est content. | La loi interdit d’être fâché.
+La même nouvelle est écrite à Mamie, puis au maire. | ask=Qu’est-ce qui change ? | les mots choisis pour la dire | les faits qui se sont passés | la personne qui écrit
+== Je demande, j’explique | ch | ask=Quel argument peut convaincre ? | hint=Une bonne raison, expliquée poliment, avec des liens : car, donc, de plus, en effet, cependant.
+-- aide
+Nous demandons un garage à vélos. | hint=À quoi servira-t-il ? | Vingt élèves viennent déjà à vélo chaque jour. | Les vélos ont deux roues et un guidon. | Nous le voulons vraiment beaucoup.
+Je voudrais adopter un chat, Maman. | hint=Qu’est-ce qui rassure une maman ? | Je m’occuperai de sa litière tous les soirs. | Les chats ont des moustaches. | Tous les chats sont des félins.
+Le banc est cassé ; ___, personne ne peut s’y asseoir. | fill=v | ask=Quel mot relie ces idées ? | hint=C’est la conséquence. | par conséquent | en revanche | par exemple
+Nous aimons ce parc, ___ il y manque une fontaine. | fill=v | ask=Quel mot relie ces idées ? | hint=On oppose deux idées. | mais | car | donc
+Je voudrais visiter votre atelier, ___ je rêve de devenir verrier. | fill=v | ask=Quel mot relie ces idées ? | hint=C’est la raison. | car | mais | donc
+— | ask=Quelle demande est la plus claire ? | hint=Sait-on quoi, quand et pour combien de personnes ? | Pourrions-nous venir à vingt-six, le jeudi 4 mai ? | Pourrions-nous venir un de ces jours ? | Pourrions-nous faire quelque chose ?
+-- seul
+Nous aimerions un composteur à la cantine. | Il transformerait nos épluchures en terre. | Le mot « composteur » a dix lettres. | Nos voisins ont une piscine.
+Il faudrait un passage piéton devant l’école. | Les voitures ne ralentissent pas à cet endroit. | L’école a été repeinte en jaune. | Un passage piéton a des bandes blanches.
+Je souhaite m’inscrire au club d’échecs. | Je joue chaque soir avec ma grand-mère. | Un échiquier compte soixante-quatre cases. | J’ai un manteau noir et blanc.
+Nous voudrions emprunter votre barnum. | Il protégera notre exposition de la pluie. | Nous n’avons rien prévu de spécial. | Votre barnum est rectangulaire.
+Papa, j’aimerais aller seul à la boulangerie. | Il n’y a aucune route à traverser. | Le pain est fait avec de la farine. | Tous les autres y vont, sauf moi.
+Notre classe cherche des bénévoles ; ___, savez-vous coudre ? | fill=v | ask=Quel mot introduit la question ? | justement | cependant | par conséquent
+La salle est grande. ___, elle est tout près de l’école. | fill=v | ask=Quel mot ajoute un argument ? | De plus | Pourtant | Donc
+Il pleuvait ; ___ nous avons fini la course. | fill=v | ask=Quel mot montre que c’est surprenant ? | pourtant | donc | en effet
+Votre musée ferme lundi ; nous viendrons ___ mardi. | fill=v | ask=Quel mot annonce la conséquence ? | donc | pourtant | en effet
+Ce livre m’a plu ; ___, je l’ai lu deux fois. | fill=v | ask=Quel mot annonce une preuve ? | en effet | en revanche | malgré tout
+Certains animaux nous fascinent, ___ les poulpes. | fill=v | ask=Quel mot introduit un exemple ? | notamment | sauf | malgré
+— | ask=Quelle demande est la plus claire ? | Pourriez-vous nous prêter trois tentes du 5 au 7 juin ? | Pourriez-vous nous prêter du matériel ? | Pourriez-vous nous aider, un jour, peut-être ?
+— | ask=Quelle demande est la plus claire ? | Quelle est la durée de la visite guidée ? | Comment ça marche, chez vous ? | Et sinon, pour la visite ?
+— | ask=Quelle promesse rassure le lecteur ? | Nous rangerons la salle avant dix-huit heures. | Nous essaierons de ne pas tout casser. | Nous verrons bien ce qui se passera.
+— | ask=Quelle promesse rassure le lecteur ? | Je vous rendrai l’appareil dans son étui. | Je vous le rendrai quand j’y penserai. | Je ne promets rien.
+— | ask=Quelle phrase explique une panne avec précision ? | La lampe s’éteint au bout de deux minutes. | La lampe ne va pas du tout. | La lampe a un souci, je crois.
+— | ask=Quelle phrase répond à l’avance à un refus ? | Si la date ne vous convient pas, choisissez-en une autre. | Si vous refusez, tant pis pour vous. | Vous n’avez pas le droit de refuser.
+— | ask=Quelle phrase tient compte de l’avis du lecteur ? | Je comprends votre inquiétude, mais nous serons prudents. | Votre inquiétude est ridicule. | Je ne veux pas savoir ce que vous en pensez.
+x: Le toit fuit ; nous avons <donc> posé des seaux. | ask=Clique sur le mot qui annonce la conséquence. | hint=Pourquoi a-t-on posé des seaux ? | n=1
+x: Je ne viendrai pas, <car> mon train est supprimé. | ask=Clique sur le mot qui annonce la raison. | hint=Pourquoi ne vient-on pas ? | n=1
+-- corrige
+« Tout le monde a une trottinette, sauf moi. » | ask=Pourquoi cet argument est-il faible ? | Ce n’est sûrement pas vrai. | Il est trop précis. | Il est trop poli.
+« Un filet éviterait que les ballons tombent chez vous. » | ask=Pourquoi cet argument est-il habile ? | Il sert aussi l’intérêt du lecteur. | Il parle seulement des joueurs. | Il accuse le lecteur.
+« Certes, la pièce est petite, mais nous ne serons que huit. » | ask=À quoi sert « Certes » ? | à reconnaître une difficulté | à refuser une invitation | à poser une question
+« Merci d’avance », écrit-on à la fin d’une demande. | ask=Que montre cette formule ? | On espère une réponse favorable. | On a déjà reçu une réponse. | On n’attend rien du lecteur.
+Trois raisons sont données, de la plus faible à la plus forte. | ask=Pourquoi garder la plus forte pour la fin ? | Le lecteur la garde en mémoire. | Le lecteur ne lira pas la fin. | Le lecteur oublie la dernière.
+« Nous avons mesuré : l’eau atteint douze centimètres. » | ask=Pourquoi donner un chiffre ? | Le lecteur peut vérifier les faits. | Le lecteur aime les calculs. | Le chiffre remplace la politesse.
+== Je raconte un souvenir | ch | ask=Quel détail fait revivre le souvenir ? | hint=Un moment précis, des sensations, une émotion : le lecteur s’y croirait.
+-- aide
+Te souviens-tu de la vieille barque ? | hint=Quel détail peut-on voir ou sentir ? | Elle sentait le goudron et les algues. | C’était une barque, sur l’eau. | On s’en souvient bien tous les deux.
+Je repense à ton arrivée. | hint=Quel petit fait n’appartient qu’à ce jour ? | Tu tenais ta valise à deux mains, trempé jusqu’aux os. | Tu es arrivé ce jour-là, comme prévu. | Ton arrivée a été un moment important.
+Quand la tempête ___, nous étions sous la table. | fill=v | ask=Quel verbe raconte l’action soudaine ? | hint=Une action brève : passé composé. | a éclaté | éclatait | éclatera
+Ce soir-là, la lune ___ énorme au-dessus des dunes. | fill=v | ask=Quel verbe décrit le décor ? | hint=Le décor dure : imparfait. | était | a été | sera
+J’en ris encore quand j’y pense. | ask=Que ressent celui qui écrit ? | hint=Que fait-il quand il y pense ? | de l’amusement | de la jalousie | de la honte
+— | ask=Quelle phrase fait partager le souvenir au lecteur ? | hint=On lui parle, on lui demande. | Et toi, qu’as-tu pensé en voyant l’ours en peluche géant ? | L’ours en peluche était dans la vitrine. | Les ours en peluche existent depuis longtemps.
+-- seul
+Je revois notre première nuit au refuge. | Les planches craquaient et tu comptais les moutons tout haut. | Nous avons dormi au refuge pour la première fois. | Ce fut une nuit au refuge, la première.
+Je me rappelle ta voiture bleue. | Il fallait tenir la portière avec une ficelle. | Elle était bleue, je m’en souviens. | Tu avais une voiture de couleur bleue.
+Je pense souvent à la cuisine de grand-mère. | La confiture chantait dans la bassine de cuivre. | La cuisine était une pièce de sa maison. | C’était bien, la cuisine de grand-mère.
+Tu n’as pas oublié notre spectacle ? | Ma fausse moustache est tombée en pleine réplique. | C’était un spectacle avec des spectateurs. | Nous avons fait un spectacle, tu sais.
+J’ai adoré notre marché de nuit. | Tes gants sentaient la cannelle et l’orange. | Il y avait un marché et c’était la nuit. | C’était vraiment un très beau marché.
+Souvent me revient le jour du grand match. | La pluie collait nos maillots, et tu riais. | Le match était grand et important. | Ce jour-là, il y avait un match.
+Nous marchions en silence quand un cerf ___ le sentier. | fill=v | ask=Quel verbe raconte l’action soudaine ? | a traversé | traversait | traversera
+Pendant que tu ___ les crêpes, le chien a volé la pâte. | fill=v | ask=Quel verbe montre une action qui dure ? | retournais | as retourné | retourneras
+Chaque été, nous ___ des noyaux du haut du mur. | fill=v | ask=Quel verbe montre une habitude ? | crachions | avons craché | cracherons
+Tout à coup, ta casquette ___ dans le canal. | fill=v | ask=Quel verbe raconte l’action soudaine ? | s’est envolée | s’envolait | s’envolera
+Mon ventre se nouait à chaque marche. | ask=Que ressentait celui qui écrit ? | de l’appréhension | de la fierté | de l’ennui
+J’aurais voulu que la journée recommence. | ask=Que ressentait celui qui écrit ? | un grand bonheur | une grande colère | un profond ennui
+Je n’ai pas osé te regarder : le vase était en miettes. | ask=Que ressentait celui qui écrit ? | de la gêne | de la fierté | de la faim
+x: L’odeur du foin <coupé> flottait encore sur la route. | ask=Clique sur l’adjectif qui précise l’odeur. | hint=Comment est le foin ? | n=1
+x: La glace <crissait> sous nos bottes. | ask=Clique sur le verbe qui fait entendre un bruit. | hint=Que faisait la glace ? | n=1
+— | ask=Quelle phrase fait partager le souvenir au lecteur ? | Avoue que toi aussi, tu avais le vertige ! | Le pont mesurait soixante mètres. | Les ponts servent à traverser.
+— | ask=Quelle phrase fait appel à l’ouïe ? | Les grillons couvraient nos voix. | La nappe était à carreaux rouges. | Le melon avait un goût de miel.
+— | ask=Quelle phrase fait appel au toucher ? | Le sable brûlait la plante de nos pieds. | Le soleil était rond et orange. | La mer sentait le sel et l’iode.
+— | ask=Quelle phrase dit pourquoi ce souvenir compte ? | Depuis ce jour, je n’ai plus peur de l’eau. | C’était un mardi, vers trois heures. | L’eau du bassin était bleue.
+— | ask=Par quels mots peut-on ouvrir un souvenir ? | Un matin de janvier, tu as frappé à ma porte. | En général, on frappe avant d’entrer. | Demain, tu frapperas à ma porte.
+-- corrige
+Tu avais mis ton bonnet à l’envers. | ask=Pourquoi garder ce petit détail ? | Il rend le souvenir unique. | Il explique la météo du jour. | Il dit comment tricoter un bonnet.
+Les cigales chantaient ; soudain, elles se sont tues. | ask=Pourquoi deux temps différents ? | La première action dure, la seconde est soudaine. | La première est future, la seconde passée. | Les deux actions durent autant.
+Je n’ai pas dit « j’étais ému », j’ai écrit « ma voix s’est cassée ». | ask=Quel est l’avantage ? | On voit l’émotion au lieu de la nommer. | On cache l’émotion au lecteur. | On change complètement de sujet.
+Je ne sais plus si l’herbe était haute, mais je me souviens du silence. | ask=Pourquoi avouer un oubli ? | Le récit paraît plus sincère. | Le récit devient faux. | Le lecteur doit compléter la lettre.
+« Tu te rappelles ? » revient trois fois dans la lettre. | ask=Quel est l’effet de cette répétition voulue ? | Elle rapproche les deux amis. | Elle montre qu’on a tout oublié. | Elle rend la lettre plus officielle.
+J’ai gardé le ticket de manège dans mon portefeuille. | ask=Que montre ce geste ? | Ce moment lui est précieux. | Le manège est encore ouvert. | Il a oublié ce moment.
+== J’améliore ma lettre | ch | ask=Quel conseil faut-il donner à l’auteur ? | hint=Le plan, le ton, « tu » ou « vous », les raisons, les détails, les liens entre les phrases.
+-- aide
+Chère Madame, tu m’as beaucoup appris. Je vous en remercie. | hint=On hésite entre deux façons de parler. | choisir « vous » du début à la fin | dire à qui l’on écrit | ajouter un remerciement
+Monsieur, nous voulons des rideaux. Donnez-les vite. | hint=Aurait-on envie de dire oui ? | adoucir la demande et donner une raison | dire plus clairement ce que l’on veut | répéter le mot « vite » à la fin
+Mon séjour était super. La montagne, super. Les gens, super. | hint=Un mot revient partout. | remplacer « super » par des détails | ajouter que le repas était super | dire où l’on était
+Chère Apolline, tu me manques. Recevez mes salutations distinguées. | hint=Le début et la fin vont-ils ensemble ? | choisir une fin plus affectueuse | choisir un début plus officiel | dire qu’Apolline me manque
+Je pars. Je prends le train. J’arrive mardi. Je suis content. | hint=Les phrases se suivent sans lien. | relier les phrases entre elles | couper encore les phrases | dire quel jour on arrive
+Nous vous avons écrit au sujet du bruit. Merci. | hint=Que doit faire le lecteur ? | dire ce que l’on attend de lui | dire de quoi l’on parle | saluer deux fois
+-- seul
+Madame la Maire, le terrain est plein de trous. Bref, voilà. | terminer par une demande claire | dire quel est le problème | dire à qui l’on écrit
+Cher Oncle Paul, vous m’avez manqué. Ton chien aussi. | choisir « tu » du début à la fin | parler du chien en premier | dire qui m’a manqué
+Bonjour Monsieur, c’est nous. On voudrait venir. À plus ! | se présenter et choisir un ton plus poli | dire ce que l’on voudrait | enlever « Bonjour Monsieur »
+Chère Mina, hier il s’est passé une chose incroyable. Je t’embrasse, Oscar | raconter cette chose incroyable | dire quand elle s’est passée | signer la lettre
+Tu devrais venir parce que c’est bien parce que tu verras. | donner une vraie raison | ajouter un troisième « parce que » | lui dire de rester chez lui
+Je me souviens de tes crêpes. Elles étaient des crêpes. | ajouter une sensation : l’odeur, le goût… | dire de quoi on se souvient | répéter le mot « crêpes »
+Je t’embrasse. Le train part. Cher Louis, j’ai oublié ma veste chez toi. | remettre les parties dans l’ordre | dire où est la veste | prendre congé une deuxième fois
+Vous êtes un voleur : vous avez gardé notre ballon. | exposer les faits sans accuser | accuser aussi son voisin | dire ce qui a été gardé
+Nous étions trente. Nous étions ravis. Nous étions fatigués. | varier les phrases au lieu de répéter « nous étions » | dire combien on était | écrire « nous étions » une fois de plus
+Une lettre de deux pages, sans un seul paragraphe. | aller à la ligne à chaque nouvelle idée | supprimer toutes les virgules | écrire plus petit
+Je voudrais une aide pour mon projet. | expliquer quel est ce projet | dire que l’on veut de l’aide | remplacer « je » par « tu »
+Elle lui a dit qu’elle viendrait avec elle. | dire qui sont ces personnes | ajouter un autre « elle » | mettre la phrase au futur
+Merci pour ton invitation. | ask=Quelle phrase est la mieux améliorée ? | Ton invitation trône déjà sur le réfrigérateur ! | Merci beaucoup pour ta gentille invitation. | Merci pour l’invitation que tu m’as envoyée.
+Le bruit est gênant. | ask=Quelle phrase est la mieux améliorée ? | Dès six heures, la pompe fait vibrer nos vitres. | Le bruit est vraiment très gênant. | Il y a un bruit et il nous gêne.
+Je m’excuse. | ask=Quelle phrase est la mieux améliorée ? | J’ai trahi ton secret, et je le regrette. | Je m’excuse, vraiment, je m’excuse. | Je m’excuse pour ce que j’ai fait.
+On s’est amusés. | ask=Quelle phrase est la mieux améliorée ? | On a ri si fort que le gardien est venu voir. | On s’est amusés comme on s’amuse. | On s’est beaucoup, beaucoup amusés.
+— | ask=Quelle fin convient à une lettre de réclamation ? | J’espère que nous trouverons ensemble une solution. | Vous allez voir ce que vous allez voir. | Gros bisous à toute l’équipe.
+— | ask=Quelle fin convient à une lettre entre amis ? | Vivement ta réponse, je guette le facteur ! | Je demeure à votre entière disposition. | Veuillez croire en mes sentiments distingués.
+— | ask=Quelle première phrase accroche le mieux un ami ? | Assieds-toi : ce que je vais t’annoncer est énorme. | Je t’écris une lettre sur du papier. | Bonjour, comment vas-tu, moi ça va.
+— | ask=Que faut-il vérifier en dernier ? | les accords et la ponctuation | la couleur du timbre | le prénom du facteur
+-- corrige
+« Ta lettre est arrivée froissée, mais ton humour était intact. » | ask=Pourquoi cette phrase plaît-elle au lecteur ? | Elle lui fait un compliment inattendu. | Elle se plaint de son écriture. | Elle lui réclame une nouvelle lettre.
+Cette lettre s’adresse à la conservatrice. On y lit : « Vous nous avez éblouis. » | ask=Pourquoi « éblouis » est-il mieux que « bien plu » ? | Le compliment est plus fort et plus précis. | Le mot est beaucoup plus familier. | Le mot est plus court à écrire.
+L’auteur a barré « tu dois » et écrit « tu pourrais ». | ask=Qu’est-ce qui a changé ? | L’ordre est devenu un conseil. | Le conseil est devenu un ordre. | La phrase parle du passé.
+« J’ai perdu. J’ai perdu, mais j’ai souri. » | ask=Pourquoi la répétition n’est-elle pas un défaut ici ? | Elle est voulue et met en valeur la suite. | Elle montre que l’auteur s’est trompé. | Elle évite de dire ce qui s’est passé.
+Le destinataire de la lettre a douze ans, et il est champion de surf. | ask=Quelle question l’intéressera sûrement ? | Quelle est la plus haute vague que tu aies prise ? | Aimez-vous votre métier de facteur ? | Sais-tu ce qu’est une vague ?
+On lit sa lettre à voix haute avant de l’envoyer. | ask=À quoi cela sert-il ? | à entendre ce qui accroche ou manque | à la faire arriver plus vite | à ne plus avoir besoin de signer

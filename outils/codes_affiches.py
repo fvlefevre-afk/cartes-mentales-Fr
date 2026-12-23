@@ -23,6 +23,7 @@ CODES = {
  'V306-CE2': 'V6', 'V307-CE2': 'V7', 'V308-CE2': 'V8', 'V409-CE2': 'V9', 'V406': 'V6',
  'R401-CP': 'R4', 'R401-CE1': 'R4', 'R401-CE2': 'R4', 'R401-CM2': 'R4',
  'R401': 'R4',   # écriture (essai du 23/12/2026) : le récit
+ **{f'R40{k}{n}': 'R4' for k in range(2, 8) for n in ('', '-CP', '-CE1', '-CE2', '-CM2')},   # conte, suite, portrait, lettre, documentaire, poème (24/12/2026)
 }
 def chip(lid, texte):
     """Étiquette en haut de la carte : « Grammaire — G4 — CP » (appelé aussi par mapgen.build)."""
