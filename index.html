@@ -2183,6 +2183,9 @@ CM2_COPIE.forEach(id=>{const X=(typeof CE2_PLUS!=='undefined'&&CE2_PLUS[id])||nu
   const ec=L.ecrans.filter(e=>!X.retirer.includes(e.titre));
   X.ecrans.forEach(e=>{let k=-1;ec.forEach((x,n)=>{if(x.sec===e.sec)k=n;});ec.splice(k<0?ec.length:k+1,0,e);});
   LESSONS[id2]={sections:L.sections.filter(s=>ec.some(e=>e.sec===s.id)),ecrans:ec,masque:L.sections.filter(s=>!ec.some(e=>e.sec===s.id)&&!(X.demasquer||[]).includes(s.id)).map(s=>s.zone)};
+  /* pas de verbe du 2e groupe au CE2 (23/12/2026) : les exercices des niveaux 2 et 3, communs avec le CM1, qui en ont un sont retirés */
+  if(['C1','C2','C3','C4','C5','G5'].includes(id)){const g2=/(?<![a-zà-ÿ])(fini(?!t par|tion)|chois(?!e")|grandi|obéi|réussi|rempli|rougi|bâti|réfléchi)/i, sans=l=>{const r=l.filter(a=>!g2.test(JSON.stringify(a)));return r.length?r:l;};
+    LESSONS[id2].ecrans=LESSONS[id2].ecrans.map(e=>e.niv?Object.assign({},e,{niv:{2:sans(e.niv[2]),3:sans(e.niv[3])}}):e);}
   /* X.mots : [ancien, nouveau] remplacés dans les textes de la leçon CE2 (G3 : « nom » au lieu de « nom noyau », comme dans les fiches) ; l'identifiant de zone « noyau » est gardé */
   if(X.mots){const ren=s=>{s=s.split('"noyau"').join('"§§noyau§§"');X.mots.forEach(([a,b])=>{s=s.split(a).join(b);});return s.split('"§§noyau§§"').join('"noyau"');};
     LESSONS[id2]=JSON.parse(ren(JSON.stringify(LESSONS[id2])));}});
