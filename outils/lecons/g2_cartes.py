@@ -18,6 +18,11 @@ PALG = {'bleu': ('#1f5fc4', '#dcebfb', '#a9cff5', '#1f5fc4'), 'vert': ('#23845a'
         'turquoise': ('#00838f', '#d5f0f2', '#9fdde4', '#00909e'), 'orange': ('#e67e22', '#ffeacf', '#fcc78a', '#e0640a'), 'rouge': ('#c62828', '#fde3e1', '#f6a9a4', '#c62828')}
 
 
+def ouvrir_chromium(p):
+    try: return p.chromium.launch()
+    except Exception: return p.chromium.launch(executable_path='/opt/pw-browsers/chromium')   # navigateur préinstallé d'une autre version de Playwright
+
+
 def police():
     """Style Andika (même police que les pages de la leçon) à ajouter à la carte."""
     pol = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'polices'))
@@ -79,7 +84,7 @@ def mesurer(lid, ids=('decl', 'inter', 'imp', 'aff', 'neg', 'excl')):
     from playwright.sync_api import sync_playwright
     hp = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sortie', f'{lid}map.html')
     with sync_playwright() as p:
-        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1400, 'height': 933}); pg.goto('file://' + os.path.abspath(hp)); pg.wait_for_timeout(300)
+        b = ouvrir_chromium(p); pg = b.new_page(viewport={'width': 1400, 'height': 933}); pg.goto('file://' + os.path.abspath(hp)); pg.wait_for_timeout(300)
         r = pg.evaluate("""() => [...document.querySelectorAll('.box')].map(bx => { let m = 0;
             [...bx.children].forEach(c => { if (c.tagName !== 'H2') m = Math.max(m, c.getBoundingClientRect().bottom); }); return m; })""")
         b.close()

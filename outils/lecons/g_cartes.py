@@ -7,7 +7,9 @@ import os, sys, ast, shutil
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..'))
 from mapgen import build, CY
-from g2_cartes import PALG, police, mesurer, mettre_dans_le_site
+from g2_cartes import ouvrir_chromium, PALG, police, mesurer, mettre_dans_le_site
+
+from ce2_cadres import CARTES as CE2_CADRES, carte as carte_ce2   # cartes du CE2 sans les cadres non travaillés (23/12/2026)
 
 def garder_html(sortie, image=None):
     """garde la page qui a servi à photographier la carte (sortie/<sortie>map.html) dans cartes-html/<image>.html : la loupe l'affiche en vrai texte (19/11/2026)"""
@@ -21,15 +23,19 @@ PAL_DE = {'indigo': ('#5e35b1', '#ece6fa', '#cdbff0', '#5e35b1'), 'marron': ('#8
 # Couleurs des personnages des classes de mots (26/11/2026, choix de l'enseignante, en teintes foncées lisibles) : déterminant or foncé, nom vert, adjectif prune,
 # verbe rouge, pronom bleu canard, adverbe rose, conjonction orange. Mêmes valeurs que CL_DEF d'index.html ; G3 : CSS_PERSO de g3_cartes.py.
 CODE_PERSOS = '<style>.d{color:#7d6b00}.a{color:#9c128f}.n{color:#0a7d1c;border-color:#0a7d1c}.p{color:#00708a;border-color:#00708a}</style>'
-CSS_CARTE = {'G4': CODE_PERSOS, 'G7': CODE_PERSOS, 'G7-CE2': CODE_PERSOS}
+CSS_CARTE = {'G4': CODE_PERSOS, 'G7': CODE_PERSOS, 'G7-CE2': CODE_PERSOS, 'G4-CE2': CODE_PERSOS}
 MARGE = 24
-ZMAX = {'C2': 1.0, 'C2-CE2': 1.0, 'C3-CE2': 1.1, 'C8-CM2': 1.1, 'C3': 1.1}   # cartes dont un tableau déborderait du cadre si le texte était plus grand
+ZMAX = {'C2': 1.0, 'C1-CE2': 1.1, 'C2-CE2': 1.3, 'C3-CE2': 1.3, 'C8-CM2': 1.1, 'C3': 1.1}   # cartes dont un tableau déborderait du cadre si le texte était plus grand
 ZOOM = [1]   # agrandissement du texte des cadres (cartes aux petits caractères : H) ; choisi par auto()
 ECART_MIN = 205   # espace minimum, entre les cadres du haut et ceux du bas, pour le nuage
 # retouches propres à une carte : (carte, cadre) -> (titre en plus, [(texte à remplacer, remplaçant)])
 RETOUCHES = {('G4', 'inv'): ('font-size:25px;', []), ('G6', 'phrase'): ('font-size:24px;', []),
              ('G6-CE2', 'cc'): ('', [('font-size:20px;padding-right:96px', 'font-size:20px;padding-right:150px')]),
              ('G6-CE2', 'tests'): ('', [('<p class="txt"><b>Je supprime', '<p class="txt" style="font-size:18px;white-space:nowrap;margin-right:-12px"><b>Je supprime')])}
+
+
+def lire_carte(lid):
+    return carte_ce2(lid, lire) if lid in CE2_CADRES else lire(SCRIPTS[lid], lid)
 
 
 def lire(fichier, lid=None):
@@ -95,7 +101,7 @@ def titres(lid, boxes):
     from playwright.sync_api import sync_playwright
     hp = os.path.join(D, '..', 'sortie', f'{lid}map.html')
     with sync_playwright() as p:
-        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1400, 'height': 933}); pg.goto('file://' + os.path.abspath(hp)); pg.wait_for_timeout(300)
+        b = ouvrir_chromium(p); pg = b.new_page(viewport={'width': 1400, 'height': 933}); pg.goto('file://' + os.path.abspath(hp)); pg.wait_for_timeout(300)
         r = pg.evaluate("""() => [...document.querySelectorAll('.box h2')].map(h => [h.getBoundingClientRect().width, parseFloat(getComputedStyle(h).fontSize)])""")
         b.close()
     out = []
@@ -108,7 +114,7 @@ def titres(lid, boxes):
 
 def auto(lid, a, kw, boxes):
     """Pour H : texte agrandi au plus grand facteur (≤ 1,5) qui laisse la place du nuage."""
-    if lid[0] not in 'HVCO': ZOOM[0] = 1; return auto1(lid, a, kw, boxes)
+    if lid[0] not in 'HVCO' and lid not in CE2_CADRES: ZOOM[0] = 1; return auto1(lid, a, kw, boxes)
     for z in [x for x in [1.5, 1.45, 1.4, 1.35, 1.3, 1.25, 1.2, 1.15, 1.1, 1.05, 1.0] if x <= ZMAX.get(lid, 1.5)]:
         ZOOM[0] = z; r = auto1(lid, a, kw, boxes, silencieux=True)
         if (r[1] >= ECART_MIN and r[2] >= 40) or z == 1.0: break
@@ -139,11 +145,16 @@ def auto1(lid, a, kw, boxes, silencieux=False):
     return (zones, Tb - Bi, Tb - max(g[1] + g[3] for k, g in geo.items() if g[1] < CY)) if silencieux else zones
 
 
+def dessiner(lid):
+    boxes, a, kw = lire_carte(lid); return auto(lid, a, kw, style(boxes, lid))
+
+
 if __name__ == '__main__':
-    voulus = sys.argv[1:] or list(SCRIPTS)
+    voulus = sys.argv[1:] or list(dict.fromkeys([*SCRIPTS, *CE2_CADRES]))
     Z = {}
+    from concurrent.futures import ProcessPoolExecutor
+    with ProcessPoolExecutor(4) as ex: Z = dict(zip(voulus, ex.map(dessiner, voulus)))   # chaque carte a ses propres fichiers
     for lid in voulus:
-        boxes, a, kw = lire(SCRIPTS[lid], lid); Z[lid] = auto(lid, a, kw, style(boxes, lid))
         shutil.copy(os.path.join(D, '..', 'sortie', f'{lid}_carte.jpeg'), os.path.join(D, '..', '..', 'images', f'{lid}.jpg'))
         garder_html(lid)
     # zones : une leçon qui a son bloc dans index.html les reçoit directement ; une carte par niveau (G6-CE2…) va dans ZONES_NIV

@@ -1,6 +1,6 @@
 /* propre aux cartes de français : la carte dessinée en vrai texte (CARTE_HTML), sinon son image ; police Andika pour toutes (Poppins n'est pas sur les ordinateurs) */
 const SITE_IMPR={
- css:`.im-carte.map{border-radius:0;box-shadow:none;background:#fdfcf9}.im-carte>img{display:block;width:1400px;height:933px}.im-carte .chip2,.im-carte .masque{z-index:2}.im-carte .chip2{font-family:"Andika",sans-serif}`,
+ css:`.im-carte.map{border-radius:0;box-shadow:none;background:#fdfcf9}.im-carte>img{display:block;width:1400px;height:933px}.im-carte .chip2{z-index:2}.im-carte .chip2{font-family:"Andika",sans-serif}`,
  permis:()=>ENSEIGNANT,
  classes:()=>NIVEAUX,
  classe:()=>niveauChoisi(),
@@ -16,7 +16,7 @@ const SITE_IMPR={
    z.attachShadow({mode:"open"}).innerHTML=`<style>:host{all:initial;position:absolute;left:0;top:0;width:1400px;height:933px}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}${css}
 .im-corps,.box,.box h2,.title,.ex{font-family:"Andika",sans-serif!important}</style><div class="im-corps" lang="fr">${D.body.innerHTML}</div>`;}
   else{const i=new Image();i.alt="";i.src=src;c.appendChild(i);}
-  c.insertAdjacentHTML("beforeend",chipCM2(t)+((LESSONS[id].masque||[]).map(z=>`<span class="masque" style="left:${z[0]}%;top:${z[1]}%;width:${z[2]}%;height:${z[3]}%"></span>`).join("")));};},
+  c.insertAdjacentHTML("beforeend",chipCM2(t));};},
  /* exemple plus large que son cadre pointillé : écrit un peu plus petit */
  ajuster(c){const z=c.firstElementChild&&c.firstElementChild.shadowRoot;if(z)z.querySelectorAll(".ex").forEach(x=>{let t=parseFloat(getComputedStyle(x).fontSize);const m=t*.75;while(x.scrollWidth>x.clientWidth+1&&t>m)x.style.setProperty("font-size",(t-=.5)+"px","important");});}
 };

@@ -96,6 +96,9 @@ Site des leçons interactives (ceintures de français CM1) publié avec GitHub P
   plus de verbes du 2e groupe dans les exercices de conjugaison du CE2 (C1, C2, C4, C5 ; démonstrations de C1, C4 par `mots`). G2 : plus de choix « Fermes / Lit » (le s de « tu » à l'impératif : conjugaison de 6e).
   G6 CE2 : « complément » au lieu de « complément circonstanciel » (`mots`) ; G6 CM1 : plus de « où ? quand ? » dans « Plusieurs compléments » ni dans les indices. O11 : titre « Les noms en -tion, -sion, -ssion », plus de signes phonétiques ([sjɔ̃], [s], [z] → « sion », « s », « z »).
   Les programmes `lecons/*.py` ne sont plus tous d'accord avec `index.html` (ex. relancer `g6.py` ajoute un écran en double) : corriger `index.html` directement, et reporter le texte dans le programme.
+- **Cartes du CE2 sans cadre inutile (23/12/2026, l'enseignante : « pourquoi laisser ces cadres s'ils ne sont pas au programme ? »)** : plus de voile pâle (« masque » supprimé d'`index.html` et de l'impression). Les 12 cartes concernées
+  (G4, G5, G7, C1 à C5, V3, V5, V6, O6) ont une carte propre `images/<id>-CE2.jpg` qui ne dessine que les cadres travaillés au CE2 (`outils/lecons/ce2_cadres.py` : cadres enlevés, places, textes ; `python3 outils/lecons/g_cartes.py G4-CE2 …`).
+  Si des écrans d'un cadre sont retirés du CE2 (`ce2_ajouts.py`), enlever aussi le cadre de la carte. `demasquer` n'a plus d'effet.
 - **CE2 sans le 2e groupe (23/12/2026, demande de l'enseignante : « pour que la carte dise la même chose que la séance »)** : C1, C2, C3, C4 et G5 ont leur carte propre au CE2 (`lecons/ce2_sans_groupe2.py`,
   `python3 outils/lecons/g_cartes.py C1-CE2 …`) ; C206-CE2 : 1er et 3e groupes seulement ; exercices de C1, C4, C6 (C206) et G5 du CE2 sans verbe du 2e groupe à conjuguer. Le CM1 et le CM2 ne changent pas.
   Fabriquer une carte `cases_*` demande la police Poppins installée (sinon la carte change d'allure).
