@@ -32,7 +32,9 @@ CARTES = {
 }
 # consigne ou réponse propre à ces cartes : mots permis à la fois dans « Je regarde » et dans les exercices
 LIBRE = {'R401': {'soudain', 'd', 'abord', 'puis', 'enfin', 'problème', 'début', 'fin', 'personnage', 'récit', 'personne', 'histoire', 'ajouter', 'peur'}}
-for m in ('ecriture_cp_ce1', 'ecriture_ce2_cm2'):
+import glob, os
+# récit des autres classes, puis un fichier par genre : ecriture_g_<genre>.py (CARTES, LIBRE)
+for m in ['ecriture_cp_ce1', 'ecriture_ce2_cm2'] + sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ecriture_g_*.py'))):
     try: M = __import__(m)
     except ModuleNotFoundError as e:
         if e.name != m: raise
