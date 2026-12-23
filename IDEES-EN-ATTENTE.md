@@ -3,6 +3,9 @@
 Propositions faites pendant le travail, auxquelles il n'a pas encore été répondu.
 Rayer ou supprimer une ligne une fois la décision prise.
 
+## Cartes d'écriture (23/12/2026)
+
+- [ ] **Une carte par genre de texte** (suite, conte, portrait, lettre, documentaire, poème) et par classe, sur le modèle de l'essai `R401` « J'écris un récit » : attendre l'avis de l'enseignante sur l'essai. Et choisir quand l'ouvrir aux élèves.
 
 ## Personnages sous les mots (26/11/2026)
 

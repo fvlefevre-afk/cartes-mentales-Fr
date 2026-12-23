@@ -1,0 +1,180 @@
+== Où est-ce dans l’histoire ? | ch | ask=Dans quelle partie du récit place-t-on cette phrase ? | hint=Le début présente. Le problème surprend. Les actions se suivent. La fin règle tout.
+-- aide
+Chaque été, Lina passait ses vacances chez son oncle, au bord d’un lac. | hint=Qui ? Où ? Quand ? | le début | le problème | la fin
+Soudain, la barque se mit à prendre l’eau. | hint=Quelque chose d’inattendu arrive. | le problème | le début | la fin
+D’abord, elle boucha le trou avec son foulard, puis elle rama vers la rive. | hint=Le personnage agit pour s’en sortir. | les actions | le début | la fin
+Depuis ce jour, Lina vérifie toujours sa barque avant de partir. | hint=Tout est réglé : que reste-t-il de l’aventure ? | la fin | le problème | les actions
+Il était une fois un jeune meunier qui vivait seul dans son moulin. | hint=On présente le héros et le lieu. | le début | les actions | la fin
+Enfin rassuré, le meunier referma la porte et s’endormit. | hint=Le héros est tranquille : l’histoire s’arrête. | la fin | le début | le problème
+-- seul
+Sam habitait au dernier étage d’une vieille tour. | le début | le problème | la fin
+Tout à coup, la lumière s’éteignit dans toute la tour. | le problème | le début | la fin
+Il chercha une bougie, puis descendit les marches une à une. | les actions | le début | la fin
+Finalement, le courant revint et tout le monde applaudit. | la fin | le début | le problème
+Un matin d’automne, Tom se promenait dans le bois avec son grand-père. | le début | la fin | les actions
+Mais le sentier avait disparu sous les feuilles : ils étaient perdus. | le problème | le début | la fin
+Ils suivirent d’abord le ruisseau, ensuite ils grimpèrent sur la colline. | les actions | le début | la fin
+Le soir, bien au chaud, ils racontèrent leur aventure en riant. | la fin | le problème | le début
+Léa était la plus jeune joueuse de l’équipe. | le début | les actions | la fin
+Le jour du match, elle s’aperçut que ses chaussures avaient disparu. | le problème | le début | la fin
+Elle fouilla son sac, ensuite elle interrogea ses camarades. | les actions | le début | la fin
+Léa retrouva ses chaussures et marqua le dernier but : quelle journée ! | la fin | le problème | le début
+Dans un petit port vivait un pêcheur très timide. | le début | le problème | les actions
+Une nuit, une tempête emporta son bateau. | le problème | le début | la fin
+Il ramassa des planches, puis il construisit un radeau. | les actions | le début | la fin
+Son bateau retrouvé, le pêcheur n’eut plus jamais peur de demander de l’aide. | la fin | le début | le problème
+C’était un dimanche tranquille ; Hugo lisait dans le jardin. | le début | le problème | la fin
+Soudain, un perroquet se posa sur son livre et cria : « Au secours ! » | le problème | le début | la fin
+Hugo suivit l’oiseau jusqu’à la rue, puis il sonna chez les voisins. | les actions | le début | la fin
+Le perroquet retrouva sa maison, et Hugo gagna un nouvel ami. | la fin | le début | le problème
+-- corrige
+Tout à coup, le pont s’écroula. → le problème | ask=Pourquoi ? | Un événement inattendu arrive. | On présente le personnage. | Tout est réglé.
+Mila vivait dans une ferme avec ses deux frères. → le début | ask=Pourquoi ? | On présente le personnage et le lieu. | Un danger arrive. | Tout est réglé.
+Elle attacha la corde, puis elle descendit dans le puits. → les actions | ask=Pourquoi ? | On raconte ce que fait le personnage, dans l’ordre. | On présente le lieu. | L’histoire s’arrête.
+Finalement, Mila rentra chez elle, fatiguée mais fière. → la fin | ask=Pourquoi ? | Le problème est réglé et on sait ce que ressent le personnage. | Un nouveau problème arrive. | On présente le personnage.
+Mais la clé avait disparu. → le problème | ask=Pourquoi ? | Il manque quelque chose : le personnage devra agir. | On dit où se passe l’histoire. | Tout est réglé.
+Il y a très longtemps, un roi vivait dans un palais de verre. → le début | ask=Pourquoi ? | On dit quand, qui et où. | On dit comment le problème est réglé. | On raconte une suite d’actions.
+== Je plante le décor | ch | ask=Quel verbe convient pour décrire dans un récit au passé ? | fill=v | hint=Pour décrire dans le passé, j’écris mes verbes à l’imparfait.
+-- aide
+Ce matin-là, le village ___ encore. | hint=On décrit dans le passé : dormir à l’imparfait. | dormait | dort | dormira
+De gros nuages ___ le ciel. | hint=couvrir à l’imparfait, avec « de gros nuages ». | couvraient | couvrent | couvriront
+Nous ___ au bord du canal. | hint=habiter à l’imparfait, avec « nous ». | habitions | habitons | habiterons
+Le vieux chien ___ devant la cheminée. | hint=ronfler à l’imparfait. | ronflait | ronfle | ronflera
+Les ruelles ___ désertes. | hint=être à l’imparfait, avec « les ruelles ». | étaient | sont | seront
+Tu ___ un manteau rouge. | hint=porter à l’imparfait, avec « tu ». | portais | portes | porteras
+-- seul
+Ce soir-là, une pluie fine ___ sur les toits. | tombait | tombe | tombera
+Les vitrines ___ dans la rue sombre. | brillaient | brillent | brilleront
+Autrefois, un géant ___ dans cette grotte. | vivait | vit | vivra
+Des herbes hautes ___ l’entrée du château. | cachaient | cachent | cacheront
+À cette époque, je ___ six ans. | avais | aurai | ai
+Une odeur de pain chaud ___ l’escalier. | envahissait | envahit | envahira
+Mes cousins ___ dans une roulotte. | logeaient | logent | logeront
+Au loin, on ___ une cloche. | entendait | entend | entendra
+Le phare ___ les rochers. | éclairait | éclaire | éclairera
+Vous ___ toujours en silence. | marchiez | marchez | marcherez
+Les étoiles ___ une à une. | apparaissaient | apparaissent | apparaîtront
+La cabane ___ au milieu des roseaux. | se dressait | se dresse | se dressera
+Il ___ un froid terrible. | faisait | fait | fera
+Les passants ___ leur écharpe contre eux. | serraient | serrent | serreront
+L’eau du puits ___ noire. | était | est | sera
+Des lanternes ___ au plafond. | pendaient | pendent | pendront
+Personne ne ___ ce vieux magicien. | connaissait | connaît | connaîtra
+Le tapis ___ sous une couche de sable. | disparaissait | disparaît | disparaîtra
+Nous ___ les étoiles depuis la terrasse. | observions | observons | observerons
+Deux corbeaux ___ sur la grille. | veillaient | veillent | veilleront
+-- corrige
+Ce jour-là, le brouillard cachait la rivière. | fill= | ask=Pourquoi ce verbe est-il à l’imparfait ? | Il décrit le décor. | Il annonce ce qui arrivera demain. | Il raconte une action soudaine.
+Les volets claquaient sans arrêt. | fill= | ask=Pourquoi ce verbe est-il à l’imparfait ? | L’action dure ou se répète. | L’action arrive d’un seul coup. | L’action se passera demain.
+Lina portait une vieille casquette. | fill= | ask=À quoi sert cette phrase dans le récit ? | À décrire le personnage. | À régler le problème. | À annoncer la suite.
+Chaque nuit, un renard traversait la cour. | fill= | ask=Pourquoi ce verbe est-il à l’imparfait ? | Cela se passait souvent. | Cela n’arrive qu’une fois. | Cela se passe maintenant.
+Il faisait nuit et le vent soufflait. | fill= | ask=À quoi sert cette phrase dans le récit ? | À planter le décor. | À finir l’histoire. | À faire parler un personnage.
+Tout à coup, le renard a bondi. | fill= | ask=Pourquoi ce verbe n’est-il pas à l’imparfait ? | L’action arrive d’un seul coup. | L’action se répète chaque nuit. | La phrase décrit le décor.
+== Les mots du temps | ch | ask=Quel mot convient ? | fill=v | hint=Commencer : d’abord. Continuer : puis, ensuite. Surprendre : soudain. Finir : enfin, finalement.
+-- aide
+Tout était calme. ___, une vitre se brisa. | hint=C’est une surprise. | Soudain | D’abord | Autrefois
+Pour ouvrir le coffre, il fallut trois essais. ___, Léo tourna la clé à gauche. | hint=C’est le premier essai. | D’abord | Finalement | Le lendemain
+Lina remplit le seau, ___ elle arrosa le feu. | hint=La deuxième action vient juste après. | puis | autrefois | jadis
+Ils cherchèrent toute la journée. ___, le soir, ils trouvèrent la grotte. | hint=C’est le résultat, à la fin. | Enfin | D’abord | Jadis
+Tom s’endormit très tard. ___, il se réveilla à midi. | hint=Une nuit a passé. | Le lendemain | Autrefois | Au même moment
+Sam surveillait la porte. ___, Lina fouillait le bureau. | hint=Les deux actions se passent ensemble. | Pendant ce temps | Le lendemain | Finalement
+-- seul
+Le chat dormait. ___, un aboiement le fit bondir. | Tout à coup | D’abord | Jadis
+Je mis mes bottes, ___ je sortis dans la boue. | puis | autrefois | jadis
+La fusée resta trois jours en panne. ___, elle décolla. | Finalement | D’abord | Jadis
+L’équipage prépara le voyage. ___, il étudia la carte ; ensuite, il chargea les vivres. | D’abord | Enfin | Finalement
+La fête dura toute la nuit. ___, la place était couverte de confettis. | Le lendemain matin | Autrefois | D’abord
+___, bien avant les voitures, on voyageait à cheval. | Autrefois | Soudain | Finalement
+Les pompiers montaient l’échelle. ___, les voisins évacuaient l’immeuble. | Pendant ce temps | Jadis | Le lendemain
+La maîtresse lisait tranquillement. ___, l’alarme retentit. | Soudain | Autrefois | D’abord
+Elle éplucha les pommes, ___ elle les coupa en morceaux. | ensuite | jadis | autrefois
+Après des heures de marche, ils aperçurent ___ la mer. | enfin | d’abord | jadis
+Léa planta une graine. ___, une petite tige sortait de terre. | Une semaine plus tard | Autrefois | Au même instant
+Le magicien leva sa baguette. ___, le lapin disparut. | Aussitôt | Autrefois | Jadis
+Il essaya dix clés. ___, la onzième ouvrit la porte. | Finalement | D’abord | Autrefois
+Hugo jouait dehors. ___, son frère préparait une surprise. | Pendant ce temps | Le lendemain | Jadis
+Ils montèrent la tente ; ___, ils allumèrent la lampe. | ensuite | autrefois | jadis
+Le ciel était bleu. ___, un éclair déchira le ciel. | Brusquement | Jadis | D’abord
+Le gâteau demande de l’ordre : ___, on casse les œufs, puis on ajoute le sucre. | d’abord | enfin | finalement
+Ils se quittèrent fâchés. ___, ils se retrouvèrent et éclatèrent de rire. | Un an plus tard | Autrefois | Au même instant
+Le roi frappa dans ses mains. ___, les gardes accoururent. | Aussitôt | Jadis | Autrefois
+La neige tomba pendant une semaine. ___, le soleil revint. | Enfin | D’abord | Autrefois
+-- corrige
+Tout était silencieux. Tout à coup, une porte claqua. | fill= | ask=À quoi sert « Tout à coup » ? | À annoncer une surprise. | À finir le récit. | À dire que cela arrivait souvent.
+Elle ferma le livre, puis elle éteignit la lampe. | fill= | ask=À quoi sert « puis » ? | À passer à l’action suivante. | À annoncer un danger. | À revenir en arrière.
+Finalement, le trésor resta au fond du lac. | fill= | ask=À quoi sert « Finalement » ? | À annoncer la fin. | À présenter le héros. | À montrer deux actions en même temps.
+Pendant ce temps, le voleur s’enfuyait. | fill= | ask=À quoi sert « Pendant ce temps » ? | À montrer deux actions en même temps. | À annoncer la fin. | À commencer l’histoire.
+Le lendemain, la neige avait fondu. | fill= | ask=À quoi sert « Le lendemain » ? | À dire qu’une nuit a passé. | À annoncer une surprise. | À montrer deux actions en même temps.
+D’abord, il mesura la planche. | fill= | ask=À quoi sert « D’abord » ? | À annoncer la première action. | À annoncer la dernière action. | À dire qu’une nuit a passé.
+== Le mot précis | ch | ask=Quelle phrase fait mieux voir ou ressentir la scène ? | hint=Je remplace « il y a », « une chose », « il va », « il est content » par des mots qui montrent.
+-- aide
+Il y a un arbre. | hint=On doit pouvoir dessiner l’arbre. | Un chêne immense se dresse devant la maison. | On voit un arbre. | Il y a là un arbre.
+Elle a peur. | hint=Que fait son corps ? | Ses mains tremblent. | Elle a très peur. | Elle ressent de la peur.
+Il va vers la porte. | hint=Comment marche-t-il ? | Il se glisse vers la porte. | Il s’en va vers la porte. | Il est allé vers la porte.
+Il voit une chose. | hint=Quelle chose ? Comment est-elle ? | Il aperçoit une boîte rouillée. | Il voit quelque chose. | Il voit un truc.
+Elle est contente. | hint=À quoi le voit-on ? | Un large sourire éclaire son visage. | Elle est très contente. | Elle est vraiment contente.
+Il y a du bruit. | hint=Quel bruit ? | Le parquet craque. | On entend un bruit. | Il y a un bruit.
+-- seul
+Il y a du vent. | Le vent siffle sous les tuiles. | On sent du vent. | Il y a beaucoup de vent.
+Il est en colère. | Il tape du poing sur la table. | Il est très en colère. | Il a de la colère.
+Elle dit non. | Elle murmure un petit « non ». | Elle dit qu’elle dit non. | Elle fait non.
+Il mange une chose. | Il croque une pomme verte. | Il mange un truc. | Il mange quelque chose.
+Il y a une maison. | Une maison étroite penche au bord de la falaise. | On voit une maison. | Il y a là une maison.
+Le chien va vers moi. | Le chien fonce vers moi. | Le chien est allé vers moi. | Le chien vient par là.
+Elle est triste. | Une larme coule sur sa joue. | Elle est très triste. | Elle a de la tristesse.
+Il fait un feu. | Il allume un feu de brindilles. | Il fait un petit feu. | Il a fait un feu.
+Il y a de la lumière. | Une lueur orange danse sur le mur. | On voit de la lumière. | Il y a une lumière.
+Le garçon est fatigué. | Le garçon traîne les pieds en bâillant. | Le garçon est très fatigué. | Le garçon a de la fatigue.
+Il y a des gens. | Des marins déchargent des caisses. | On voit des gens. | Il y a plein de gens.
+Elle a froid. | Elle grelotte sous son écharpe. | Elle a très froid. | Elle ressent le froid.
+L’oiseau est joli. | L’oiseau a des plumes turquoise. | L’oiseau est très joli. | L’oiseau est vraiment beau.
+Il prend une chose dans son sac. | Il sort une vieille boussole de son sac. | Il prend un truc dans son sac. | Il prend quelque chose dans son sac.
+Le chemin est long. | Le chemin serpente jusqu’à la montagne. | Le chemin est très long. | C’est un long chemin.
+Il est surpris. | Il ouvre des yeux ronds. | Il est très surpris. | Il a une surprise.
+Elle va dans l’eau. | Elle plonge dans l’eau glacée. | Elle est allée dans l’eau. | Elle va vers l’eau.
+Il y a une odeur. | Une odeur de fumée pique le nez. | On sent une odeur. | Il y a une drôle d’odeur.
+Il fait noir. | On ne distingue même plus ses propres mains. | Il fait très noir. | C’est tout noir.
+Le lion est méchant. | Le lion montre ses crocs. | Le lion est très méchant. | Le lion n’est pas gentil.
+-- corrige
+Ses genoux tremblent. | ask=Que comprend le lecteur ? | Le personnage a peur ou froid. | Le personnage a faim. | Le personnage s’ennuie.
+Il sort de la pièce sur la pointe des pieds. | ask=Que comprend le lecteur ? | Il ne veut pas faire de bruit. | Il est en retard. | Il est en colère.
+Elle dévore son assiette. | ask=Que montre le verbe « dévorer » ? | Elle a très faim. | Elle n’aime pas ce plat. | Elle mange lentement.
+Un manoir se dresse sur la colline. | ask=Pourquoi ce verbe plutôt que « il y a » ? | Il fait voir une maison haute, qui domine. | Il est plus court. | Il pose une question.
+« Qui est là ? » chuchote Léo. | ask=Que montre le verbe « chuchoter » ? | Léo parle tout bas. | Léo crie. | Léo chante.
+Un sourire éclaire son visage. | ask=Pourquoi cette phrase est-elle réussie ? | Elle montre la joie sans la nommer. | Elle répète le même mot. | Elle dit où se passe l’histoire.
+== Je relis mon récit | ch | ask=Que faut-il ajouter ou changer ? | hint=Je vérifie : qui, où, quand ; un problème ; l’ordre des actions ; une fin ; toujours le même temps.
+-- aide
+Il court. Il tombe. Il se relève. Enfin, il arrive. | hint=Qui est « il » ? Où est-il ? | dire qui est le personnage et où il est | ajouter une fin | enlever le problème
+Lina jouait dans le grenier. Soudain, la trappe se referma. | hint=L’histoire s’arrête au problème. | raconter les actions, puis la fin | dire qui est le personnage | dire où il est
+Sam alla à la piscine. Il nagea. Il rentra chez lui. | hint=Il ne se passe rien d’inattendu. | ajouter un problème | dire qui est le personnage | ajouter un deuxième titre
+Léo marchait dans la rue. Un ballon roula vers lui. Il le lance au joueur. | hint=Un verbe n’est pas au même temps que les autres. | mettre tous les verbes au passé | dire qui est le personnage | ajouter un problème
+Tom ouvrit la boîte. Tom vit une lettre. Tom lut la lettre. | hint=Un mot revient trop souvent. | remplacer « Tom » par « il » | mettre les verbes au présent | dire qui est le personnage
+Mila retrouva son chien. Puis elle le chercha partout. Son chien s’était sauvé. | hint=Que s’est-il passé en premier ? | remettre les actions dans l’ordre | dire qui est le personnage | ajouter une fin
+-- seul
+Un jour, elle trouva une carte. Elle suivit les flèches. Elle découvrit un coffre. | dire qui est le personnage | ajouter une fin | enlever les actions
+Hugo campait au bord d’un étang. Tout à coup, sa tente s’envola. | raconter les actions, puis la fin | dire où il est | dire qui est le personnage
+Samedi, Léa visita un musée. Elle regarda les tableaux. Elle prit le bus pour rentrer. | ajouter un problème | dire qui est le personnage | ajouter le moment
+Le pirate creusa un trou. Le pirate posa le coffre. Le pirate reboucha le trou. | remplacer « le pirate » par « il » | dire qui est le personnage | mettre les verbes au futur
+La reine cherchait sa couronne. Elle regarde sous le trône. Elle appela les gardes. | mettre tous les verbes au passé | ajouter un personnage | dire qui est le personnage
+Le gâteau brûla. Sam le mit au four. Sam prépara la pâte. | remettre les actions dans l’ordre | dire qui est le personnage | ajouter un problème
+Quelqu’un frappa trois coups. Il ouvrit. C’était son cousin ! | dire qui ouvre et où il habite | ajouter une surprise | enlever la fin
+Nina grimpa dans le pommier. Une branche craqua sous ses pieds. | raconter les actions, puis la fin | dire qui est le personnage | ajouter un problème
+Dimanche, Paul alla au zoo. Il vit des singes et des girafes. Il mangea une glace. | ajouter un problème | dire qui est le personnage | ajouter le lieu
+La souris sortit. La souris vit le fromage. La souris s’approcha. | remplacer « la souris » par « elle » | mettre les verbes au futur | enlever les actions
+Le train s’arrêta. Les voyageurs descendent. Lina attrapa sa valise. | mettre tous les verbes au passé | dire où se passe l’histoire | ajouter un personnage
+Le bateau arriva au port. Il quitta l’île. Il traversa la mer. | remettre les actions dans l’ordre | ajouter un lieu | mettre les verbes au présent
+Elle avait très peur. Elle prit sa lampe et descendit. Ce n’était que le chat. | dire qui est « elle » et où elle descend | ajouter une fin | enlever la surprise
+Omar pêchait sur le quai. Soudain, sa ligne se tendit très fort. | raconter les actions, puis la fin | dire où il est | dire qui est le personnage
+Lundi, Zoé alla à l’école. Elle travailla. Elle joua. Elle rentra. | ajouter un problème | ajouter le moment | dire qui est le personnage
+Le dragon s’envola. Le dragon cracha du feu. Le dragon brûla la tour. | remplacer « le dragon » par « il » | dire qui est le personnage | ajouter un danger
+Le vent soufflait. La barque avance vite. Les marins chantaient. | mettre tous les verbes au passé | dire où ils sont | enlever les marins
+Lina sécha ses habits. Elle tomba dans la rivière. Elle traversa le pont. | remettre les actions dans l’ordre | dire qui est le personnage | ajouter un lieu
+Il entra dans la grotte. Un ours grogna. Il recula sans bruit et rentra au village. | dire qui est le personnage | ajouter un problème | ajouter une fin
+Le robot de Léo refusa soudain d’obéir. Il fonça vers la fenêtre ouverte. | raconter les actions, puis la fin | dire à qui est le robot | ajouter un problème
+-- corrige
+Il était tard. Soudain, on frappa. Tom ouvrit. C’était son oncle ! Ils dînèrent ensemble. | ask=Ce récit est-il complet ? | Oui : il a un début, un problème et une fin. | Non : il n’a pas de fin. | Non : on ne sait pas qui ouvre.
+Sam ouvrit la cage. L’oiseau s’envola. Il se posa sur l’armoire. | ask=Qui est « il » dans la dernière phrase ? | L’oiseau. | Sam. | L’armoire.
+Lina perdit son bonnet. Elle fit demi-tour. Elle le retrouva sur un banc. | ask=Pourquoi écrire « le » ? | Pour ne pas répéter « son bonnet ». | Pour annoncer une surprise. | Pour dire le moment.
+Le chat dormait. La souris passa. Il se réveilla. | ask=Pourquoi « dormait » n’est-il pas au même temps que « passa » ? | « dormait » décrit, « passa » raconte une action. | « dormait » se passe demain. | « dormait » est au présent.
+Un matin, Léa partit seule en forêt. | ask=Que sait-on déjà ? | Qui, quand et où. | Comment l’histoire finit. | Quel est le problème.
+Finalement, tout le village dansa jusqu’au matin. | ask=Pourquoi est-ce une bonne fin ? | On sait que tout est réglé et que les gens sont heureux. | On découvre un nouveau problème. | On présente le lieu.

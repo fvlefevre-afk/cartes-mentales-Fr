@@ -42,6 +42,7 @@ with sync_playwright() as p:
     if _sp.run([sys.executable, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'integrer_images.py'), '--verifier'], capture_output=True).returncode:
         pb.append('images intégrées pas à jour : lancer python3 outils/integrer_images.py')
     for lid in ids:
+        if lid[0] == 'R': pg.goto(f + '#' + lid.split('-')[0] + '&niveau=' + (lid.split('-') + ['CM1'])[1] + '&seance'); pg.wait_for_timeout(400)   # écriture, cartes à l'essai sans date d'ouverture (23/12/2026) : lien de séance
         pg.goto(f + '#t=' + lid); pg.wait_for_timeout(250)
         if not pg.query_selector('.sheet.lesson'):
             pb.append(f'{lid} : la leçon ne s’ouvre pas'); print(f'{lid}: ne s’ouvre pas'); continue
