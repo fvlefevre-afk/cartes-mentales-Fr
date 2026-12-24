@@ -1991,6 +1991,18 @@ const aRetenir=t=>!!contenuRetiens(t);
 const BQ_VUS={}, BQ_NB={aide:1,seul:5,corrige:3};
 const RATES_CP={};   /* CP : exercices ratés dans « Seul », par écran (« id|n° d'écran »), refaits dans « Je corrige » (05/12/2026) */
 const bqDe=(t,e)=>(typeof BANQUE_ECRANS!=='undefined'&&BANQUE_ECRANS[t.id]&&BANQUE_ECRANS[t.id][e.titre])||null;
+/* « Seul » (24/12/2026) : quand toutes les phrases d'un écran ont la même réponse (« et », « et », « et »…), 2 phrases sur 5 viennent des autres écrans de la leçon,
+   avec les mêmes choix et une autre réponse ; « Avec aide » ne change pas (on y découvre la règle). */
+const bqRep=a=>a&&a.tasks&&a.tasks.length===1&&a.tasks[0].choose?a.tasks[0].choose[a.tasks[0].ok]:null;
+const BQ_AUTRES={};
+function bqAutres(t,e){ const k=t.id+'|'+e.titre; if(BQ_AUTRES[k]) return BQ_AUTRES[k];
+  const B=BANQUE_ECRANS[t.id]||{}, S=(B[e.titre]||{}).seul||[], R=S.map(bqRep), nb={}; R.forEach(r=>{ nb[r]=(nb[r]||0)+1; });
+  const top=Object.keys(nb).sort((x,y)=>nb[y]-nb[x])[0]; let L=[];
+  if(S.length>=6&&top&&top!=='null'&&nb[top]/S.length>=.9){ const cle=a=>a.tasks[0].choose.slice().sort().join('|'), C=new Set(S.filter(a=>bqRep(a)===top).map(cle)), vues=new Set(S.map(a=>a.p));
+    Object.keys(B).forEach(x=>{ if(x!==e.titre) (B[x].seul||[]).forEach(a=>{ const r=bqRep(a); if(r&&r!==top&&C.has(cle(a))&&!vues.has(a.p)){ vues.add(a.p); L.push(a); } }); }); }
+  return BQ_AUTRES[k]=L; }
+function bqMeler(t,e,c,L){ const A=bqAutres(t,e); if(A.length<4||L.length<4) return L;
+  const M=L.slice(0,L.length-2).concat(bqTirer(c+'autres',A,2)); for(let k=M.length-1;k>0;k--){ const r=Math.floor(Math.random()*(k+1)); [M[k],M[r]]=[M[r],M[k]]; } return M; }
 function bqTirer(cle,L,n){   /* quand tout a été vu, on recommence, mais jamais avec les phrases qu'on vient de faire */
   const vus=BQ_VUS[cle]||(BQ_VUS[cle]=new Set()), der=BQ_VUS[cle+'|der']||new Set(); if(L.every((_,k)=>vus.has(k))) vus.clear();
   const ord=[...L.keys()]; for(let k=ord.length-1;k>0;k--){const r=Math.floor(Math.random()*(k+1));[ord[k],ord[r]]=[ord[r],ord[k]];}
@@ -2062,9 +2074,9 @@ function renderLessonScreen(t,i,direct){
     const okCorrige=a=>a.tasks&&a.tasks.length>=1&&(a.tasks[0].click==='s'||a.tasks[0].click==='v'||a.tasks[0].choose);   /* 04/12/2026 : pas les clics sur d'autres mots (« … est undefined. ») */
     const tirage=()=>{ const c=t.id+'|'+i+'|';
       if(mode==='aide') return bqTirer(c+'aide',BQ.aide,BQ_NB.aide);
-      if(mode==='seul') return bqTirer(c+'seul',BQ.seul,BQ_NB.seul);
+      if(mode==='seul') return bqMeler(t,e,c,bqTirer(c+'seul',BQ.seul,BQ_NB.seul));
       if(mode==='corrige') return bqTirer(c+'corrige',BQ.corrige.filter(okCorrige),BQ_NB.corrige);
-      return bqTirer(c+'aide',BQ.aide,1).concat(bqTirer(c+'seul',BQ.seul,BQ_NB.seul)); };
+      return bqTirer(c+'aide',BQ.aide,1).concat(bqMeler(t,e,c,bqTirer(c+'seul',BQ.seul,BQ_NB.seul))); };
     /* CP (05/12/2026, idée 394) : « Je corrige » = je refais les exercices ratés dans « Seul » (RATES_CP), puis d'autres exercices ordinaires ; jamais « Un élève a écrit… A-t-il raison ? » (trop difficile au CP) */
     const corrCP=mode==='corrige'&&niveauDe(t)==='CP', cleR=t.id+'|'+i;
     const serieCP=()=>{ const rates=(RATES_CP[cleR]||[]).slice(0,BQ_NB.corrige), n=BQ_NB.corrige-rates.length;
