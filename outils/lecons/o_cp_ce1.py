@@ -49,60 +49,60 @@ def muet_raison(g, preuve):
     l = cible(g); m = mot(g)
     c = [f"Parce qu’on dit « {preuve} ».", f"Parce qu’on entend le {l} dans « {m} ».", f"Parce que les mots finissent toujours par un {l}."]
     return it(plein(g), c, f"Je dis « {preuve} » : j’entends le {l}.", f"Pourquoi « {m} » finit-il par un {l} ?", '')
-SONS = {'z': "[z] : zzz", 's': "[s] : sss", 'k': "[k] : k", 'g': "[g] : gue", 'j': "[j] : je"}
+SONS = {'z': "« z » : zzz", 's': "« s » : sss", 'k': "« k » : k", 'g': "« g » : gue", 'j': "« j » : je"}
 def lecture(x, lettre, son, autre, h):
     return it(plein(x), [SONS[son], SONS[autre]], h, f"Dans ce mot, le {lettre} se lit…", '')
 def s_lecture(x):
     t = cible(x)
-    return lecture(x, 's', 'z' if t == 's' else 's', 's' if t == 's' else 'z', "Un s entre deux voyelles : il fait [z]." if t == 's' else "Deux s : ils font [s].")
+    return lecture(x, 's', 'z' if t == 's' else 's', 's' if t == 's' else 'z', "Un s entre deux voyelles : il fait « z »." if t == 's' else "Deux s : ils font « s ».")
 def c_lecture(x, son):
     a = apres(x); return lecture(x, 'c', son, 'k' if son == 's' else 's', f"Après le c, il y a un {a} : il fait [{son}].")
 def s_trou(x):
-    t = cible(x); return it(trou(x), [t, 'ss' if t == 's' else 's'], "Entre deux voyelles, un seul s fait [z]." if t == 's' else "Pour [s] entre deux voyelles, j’écris ss.")
+    t = cible(x); return it(trou(x), [t, 'ss' if t == 's' else 's'], "Entre deux voyelles, un seul s fait « z »." if t == 's' else "Pour « s » entre deux voyelles, j’écris ss.")
 def s_raison(x):
     t = cible(x)
-    c = (["J’entends [z] entre deux voyelles : un seul s.", "J’entends [s] entre deux voyelles.", "On écrit toujours un seul s."] if t == 's' else
-         ["J’entends [s] entre deux voyelles : avec un seul s, on lirait [z].", "J’entends [z] entre deux voyelles.", "On écrit toujours deux s."])
+    c = (["J’entends « z » entre deux voyelles : un seul s.", "J’entends « s » entre deux voyelles.", "On écrit toujours un seul s."] if t == 's' else
+         ["J’entends « s » entre deux voyelles : avec un seul s, on lirait « z ».", "J’entends « z » entre deux voyelles.", "On écrit toujours deux s."])
     return it(plein(x), c, c[0], f"Pourquoi j’écris {t} dans ce mot ?", '')
 def c_trou(x):
     t = cible(x); a = apres(x)
-    if t == 'ç': return it(trou(x), ['ç', 'c'], f"Après, il y a un {a} : sans cédille, on lirait [k].")
-    return it(trou(x), ['c', 'ç'], f"Après, il y a un {a} : le c fait déjà [s].")
+    if t == 'ç': return it(trou(x), ['ç', 'c'], f"Après, il y a un {a} : sans cédille, on lirait « k ».")
+    return it(trou(x), ['c', 'ç'], f"Après, il y a un {a} : le c fait déjà « s ».")
 def c_raison(x):
     t = cible(x); a = apres(x)
-    if t == 'ç': return it(plein(x), [f"Après, il y a un {a} : sans cédille, on lirait [k].", "Après, il y a un e.", "On met toujours une cédille sous le c."], None, "Pourquoi j’écris ç dans ce mot ?", '')
-    return it(plein(x), [f"Après, il y a un {a} : le c fait déjà [s].", "Après, il y a un o.", "Le c n’a jamais de cédille."], None, "Pourquoi le c n’a-t-il pas de cédille ici ?", '')
+    if t == 'ç': return it(plein(x), [f"Après, il y a un {a} : sans cédille, on lirait « k ».", "Après, il y a un e.", "On met toujours une cédille sous le c."], None, "Pourquoi j’écris ç dans ce mot ?", '')
+    return it(plein(x), [f"Après, il y a un {a} : le c fait déjà « s ».", "Après, il y a un o.", "Le c n’a jamais de cédille."], None, "Pourquoi le c n’a-t-il pas de cédille ici ?", '')
 def g_lecture(x, son):
     a = apres(x); return lecture(x, 'g', son, 'j' if son == 'g' else 'g', f"Après le g, il y a un {a} : il fait [{son}].")
 def g_trou(x, autre):
     t = cible(x); a = apres(x)
-    H = {'gu': f"Après, il y a un {a} : sans u, on lirait [j].", 'ge': f"Après, il y a un {a} : sans e, on lirait [g]."}
-    h = H.get(t) or (f"J’entends [j] : j’écris g, sans {autre[1:]}." if apres(x) in ('e', 'i', 'é', 'è', 'ê', 'y') else f"J’entends [g] : j’écris g, sans {autre[1:]}.")
+    H = {'gu': f"Après, il y a un {a} : sans u, on lirait « j ».", 'ge': f"Après, il y a un {a} : sans e, on lirait « g »."}
+    h = H.get(t) or (f"J’entends « j » : j’écris g, sans {autre[1:]}." if apres(x) in ('e', 'i', 'é', 'è', 'ê', 'y') else f"J’entends « g » : j’écris g, sans {autre[1:]}.")
     return it(trou(x), [t, autre], h)
 def g_raison(x, sorte):
     t = cible(x); a = apres(x)
-    C = {'gu': [f"Après, il y a un {a} : sans u, on lirait [j].", "Après, il y a un a.", "On écrit toujours gu."],
-         'ge': [f"Après, il y a un {a} : sans e, on lirait [g].", "Après, il y a un i.", "On écrit toujours ge."],
-         'g': [f"Après, il y a un {a} : g fait déjà [g].", "Après, il y a un e.", "On n’écrit jamais gu."],
-         'gj': [f"Après, il y a un {a} : g fait [j].", "Après, il y a un a.", "Le g fait toujours [j]."]}[sorte]
+    C = {'gu': [f"Après, il y a un {a} : sans u, on lirait « j ».", "Après, il y a un a.", "On écrit toujours gu."],
+         'ge': [f"Après, il y a un {a} : sans e, on lirait « g ».", "Après, il y a un i.", "On écrit toujours ge."],
+         'g': [f"Après, il y a un {a} : g fait déjà « g ».", "Après, il y a un e.", "On n’écrit jamais gu."],
+         'gj': [f"Après, il y a un {a} : g fait « j ».", "Après, il y a un a.", "Le g fait toujours « j »."]}[sorte]
     return it(plein(x), C, None, f"Pourquoi j’écris {t} dans ce mot ?", '')
 ACC = {'é': "l’accent aigu", 'è': "l’accent grave", 'ê': "l’accent circonflexe"}
 H_ACC = {'é': "Il monte vers la droite : l’accent aigu.", 'è': "Il descend vers la droite : l’accent grave.", 'ê': "Un petit chapeau : l’accent circonflexe."}
 def acc_nom(x):
     t = cible(x); return it(plein(x), [ACC[t]] + [v for k, v in ACC.items() if k != t], H_ACC[t], "Quel accent sur le e de ce mot ?", '')
 def acc_son(x):
-    t = cible(x); b = "[é] comme é" if t == 'é' else "[è] comme è"; a = "[è] comme è" if t == 'é' else "[é] comme é"
+    t = cible(x); b = "« é » comme é" if t == 'é' else "« è » comme è"; a = "« è » comme è" if t == 'é' else "« é » comme é"
     return it(plein(x), [b, a], f"Il y a {t} : j’entends {b[:3]}.", "Le e qui a un accent se lit…", '')
 def acc_trou(x, choix):
     t = cible(x); ch = [t] + [c for c in choix if c != t][:2]
     if t == 'e': h = f"Après, il y a deux consonnes ({apres(x, 2)}) : pas d’accent."
-    else: h = {'é': "J’entends [é] : é.", 'è': "J’entends [è] et une seule consonne suit : è.", 'ê': "Mot à mémoriser : ê, le petit chapeau."}[t]
+    else: h = {'é': "J’entends « é » : é.", 'è': "J’entends « è » et une seule consonne suit : è.", 'ê': "Mot à mémoriser : ê, le petit chapeau."}[t]
     return it(trou(x), ch, h)
 def acc_raison(x):
     t = cible(x)
-    C = {'é': ["J’entends [é].", "J’entends [è].", "Après, il y a deux consonnes."], 'è': ["J’entends [è] et une seule consonne suit.", "J’entends [é].", "Après, il y a deux consonnes."],
-         'ê': ["C’est un mot à mémoriser : le e a un petit chapeau.", "J’entends [é].", "Après, il y a deux consonnes."],
-         'e': [f"Après le e, il y a deux consonnes : pas d’accent.", "J’entends [é].", "C’est un mot à mémoriser avec ê."]}[t]
+    C = {'é': ["J’entends « é ».", "J’entends « è ».", "Après, il y a deux consonnes."], 'è': ["J’entends « è » et une seule consonne suit.", "J’entends « é ».", "Après, il y a deux consonnes."],
+         'ê': ["C’est un mot à mémoriser : le e a un petit chapeau.", "J’entends « é ».", "Après, il y a deux consonnes."],
+         'e': [f"Après le e, il y a deux consonnes : pas d’accent.", "J’entends « é ».", "C’est un mot à mémoriser avec ê."]}[t]
     return it(plein(x), C, None, f"Pourquoi j’écris {t} dans ce mot ?", '')
 
 # ---------------- cartes
@@ -142,31 +142,31 @@ def o_muet(rng, ban, cad):
 def o_sc_cp(rng, ban, cad):
     Z = sans(M.S_Z, ban); SS = sans(M.S_SS, ban); CS = sans(M.C_S, ban); CK = sans(M.C_K, ban); CC = sans(M.C_CED, ban)
     for L_ in (Z, SS, CS, CK, CC): rng.shuffle(L_)
-    return [ecr('a', cad['a'], (None, None, "Un s entre deux voyelles fait [z] ; ss fait [s]."), [s_lecture(x) for x in mel(rng, Z[:13], SS[:13])], [s_lecture(x) for x in mel(rng, Z[13:16], SS[13:16])]),
-            ecr('b', cad['b'], (None, None, "Devant e, i, y, le c fait [s] ; devant a, o, u, il fait [k]."), [c_lecture(x, 's') for x in CS[:13]] + [c_lecture(x, 'k') for x in CK[:13]], [c_lecture(x, 's') for x in CS[13:16]] + [c_lecture(x, 'k') for x in CK[13:16]]),
-            ecr('c', cad['c'], ("Complète : s ou ss ?", "hl", "Entre deux voyelles : s fait [z], ss fait [s]."), [s_trou(x) for x in mel(rng, Z[16:29], SS[16:29])], [s_raison(x) for x in mel(rng, Z[29:32], SS[29:32])]),
-            ecr('b', 'Je m’entraîne encore', ("Complète : c ou ç ?", "hl", "Devant a, o, u, pour [s], j’écris ç."), [c_trou(x) for x in mel(rng, CC[:16], CS[16:26])], [c_raison(x) for x in mel(rng, CC[16:19], CS[26:29])])]
+    return [ecr('a', cad['a'], (None, None, "Un s entre deux voyelles fait « z » ; ss fait « s »."), [s_lecture(x) for x in mel(rng, Z[:13], SS[:13])], [s_lecture(x) for x in mel(rng, Z[13:16], SS[13:16])]),
+            ecr('b', cad['b'], (None, None, "Devant e, i, y, le c fait « s » ; devant a, o, u, il fait « k »."), [c_lecture(x, 's') for x in CS[:13]] + [c_lecture(x, 'k') for x in CK[:13]], [c_lecture(x, 's') for x in CS[13:16]] + [c_lecture(x, 'k') for x in CK[13:16]]),
+            ecr('c', cad['c'], ("Complète : s ou ss ?", "hl", "Entre deux voyelles : s fait « z », ss fait « s »."), [s_trou(x) for x in mel(rng, Z[16:29], SS[16:29])], [s_raison(x) for x in mel(rng, Z[29:32], SS[29:32])]),
+            ecr('b', 'Je m’entraîne encore', ("Complète : c ou ç ?", "hl", "Devant a, o, u, pour « s », j’écris ç."), [c_trou(x) for x in mel(rng, CC[:16], CS[16:26])], [c_raison(x) for x in mel(rng, CC[16:19], CS[26:29])])]
 def o_sc_ce1(rng, ban, cad):
     Z = sans(M.S_Z, ban); SS = sans(M.S_SS, ban); CS = sans(M.C_S, ban); CK = sans(M.C_K, ban); CC = sans(M.C_CED, ban)
     for L_ in (Z, SS, CS, CK, CC): rng.shuffle(L_)
-    E1 = ("Complète : s ou ss ?", "hl", "Entre deux voyelles : s fait [z], ss fait [s].")
+    E1 = ("Complète : s ou ss ?", "hl", "Entre deux voyelles : s fait « z », ss fait « s ».")
     return [ecr('a', cad['a'], E1, [s_trou(x) for x in mel(rng, Z[:13], SS[:13])], [s_raison(x) for x in mel(rng, Z[13:16], SS[13:16])]),
-            ecr('b', cad['b'], ("Complète : c ou ç ?", "hl", "Devant a, o, u, pour [s], j’écris ç."), [c_trou(x) for x in mel(rng, CC[:16], CS[:10])], [c_raison(x) for x in mel(rng, CC[16:19], CS[10:13])]),
+            ecr('b', cad['b'], ("Complète : c ou ç ?", "hl", "Devant a, o, u, pour « s », j’écris ç."), [c_trou(x) for x in mel(rng, CC[:16], CS[:10])], [c_raison(x) for x in mel(rng, CC[16:19], CS[10:13])]),
             ecr('c', cad['c'], (None, None, "Je regarde la lettre qui suit le c."), [c_lecture(x, 's') for x in CS[13:26]] + [c_lecture(x, 'k') for x in CK[:13]], [c_lecture(x, 's') for x in CS[26:29]] + [c_lecture(x, 'k') for x in CK[13:16]]),
             ecr('a', 'Je m’entraîne encore', E1, [s_trou(x) for x in mel(rng, Z[16:29], SS[16:29])], [s_raison(x) for x in mel(rng, Z[29:32], SS[29:32])])]
 def o_g_cp(rng, ban, cad):
     G = sans(M.G_G, ban); J = sans(M.G_J, ban); U = sans(M.G_GU, ban)
     for L_ in (G, J, U): rng.shuffle(L_)
-    E3 = ("Complète : g ou gu ?", "hl", "Devant e, i, pour [g], j’écris gu.")
-    return [ecr('a', cad['a'], (None, None, "Devant a, o, u, le g fait [g] ; devant e, i, il fait [j]."), [g_lecture(x, 'g') for x in G[:18]] + [g_lecture(x, 'j') for x in J[:8]], [g_lecture(x, 'g') for x in G[18:22]] + [g_lecture(x, 'j') for x in J[8:10]]),
-            ecr('b', cad['b'], (None, None, "Devant a, o, u, le g fait [g] ; devant e, i, il fait [j]."), [g_lecture(x, 'j') for x in J[10:28]] + [g_lecture(x, 'g') for x in G[22:30]], [g_lecture(x, 'j') for x in J[28:32]] + [g_lecture(x, 'g') for x in G[30:32]]),
+    E3 = ("Complète : g ou gu ?", "hl", "Devant e, i, pour « g », j’écris gu.")
+    return [ecr('a', cad['a'], (None, None, "Devant a, o, u, le g fait « g » ; devant e, i, il fait « j »."), [g_lecture(x, 'g') for x in G[:18]] + [g_lecture(x, 'j') for x in J[:8]], [g_lecture(x, 'g') for x in G[18:22]] + [g_lecture(x, 'j') for x in J[8:10]]),
+            ecr('b', cad['b'], (None, None, "Devant a, o, u, le g fait « g » ; devant e, i, il fait « j »."), [g_lecture(x, 'j') for x in J[10:28]] + [g_lecture(x, 'g') for x in G[22:30]], [g_lecture(x, 'j') for x in J[28:32]] + [g_lecture(x, 'g') for x in G[30:32]]),
             ecr('c', cad['c'], E3, [g_trou(x, 'g') for x in U[:16]] + [g_trou(x, 'gu') for x in G[:10]], [g_raison(x, 'gu') for x in U[16:19]] + [g_raison(x, 'g') for x in G[10:13]]),
             ecr('c', 'Je m’entraîne encore', E3, mel(rng, [g_trou(x, 'g') for x in U[19:]], [g_trou(x, 'gu') for x in J[:26 - len(U[19:])]]), [g_raison(x, 'gj') for x in J[26:29]] + [g_raison(x, 'g') for x in G[13:16]])]
 def o_g_ce1(rng, ban, cad):
     G = sans(M.G_G, ban); J = sans(M.G_J, ban); U = sans(M.G_GU, ban); GE = sans(M.G_GE, ban)
     for L_ in (G, J, U, GE): rng.shuffle(L_)
-    return [ecr('a', cad['a'], ("Complète : g ou gu ?", "hl", "Devant e, i, pour [g], j’écris gu."), mel(rng, [g_trou(x, 'g') for x in U[:14]], [g_trou(x, 'gu') for x in G[:12]]), [g_raison(x, 'gu') for x in U[14:17]] + [g_raison(x, 'g') for x in G[12:15]]),
-            ecr('b', cad['b'], ("Complète : g ou ge ?", "hl", "Devant a, o, pour [j], j’écris ge."), mel(rng, [g_trou(x, 'g') for x in GE[:18]], [g_trou(x, 'ge') for x in G[15:23]]), [g_raison(x, 'ge') for x in GE[18:21]] + [g_raison(x, 'g') for x in G[23:26]]),
+    return [ecr('a', cad['a'], ("Complète : g ou gu ?", "hl", "Devant e, i, pour « g », j’écris gu."), mel(rng, [g_trou(x, 'g') for x in U[:14]], [g_trou(x, 'gu') for x in G[:12]]), [g_raison(x, 'gu') for x in U[14:17]] + [g_raison(x, 'g') for x in G[12:15]]),
+            ecr('b', cad['b'], ("Complète : g ou ge ?", "hl", "Devant a, o, pour « j », j’écris ge."), mel(rng, [g_trou(x, 'g') for x in GE[:18]], [g_trou(x, 'ge') for x in G[15:23]]), [g_raison(x, 'ge') for x in GE[18:21]] + [g_raison(x, 'g') for x in G[23:26]]),
             ecr('c', cad['c'], (None, None, "Je regarde la lettre qui suit le g."), [g_lecture(x, 'j') for x in J[:13]] + [g_lecture(x, 'g') for x in G[26:] + G[:13 - len(G[26:])]], [g_lecture(x, 'j') for x in J[13:16]] + [g_lecture(x, 'g') for x in G[13:16]]),
             ecr('a', 'Je m’entraîne encore', ("Complète avec g, gu ou ge.", "hl", "Je regarde la lettre qui suit."), mel(rng, [g_trou(x, 'g') for x in U[17:] + GE[21:]], [g_trou(x, 'gu') for x in J[16:16 + 26 - len(U[17:] + GE[21:])]]), [g_raison(x, 'gj') for x in J[-6:-3]] + [g_raison(x, 'ge') for x in GE[:3]])]
 def o_acc_cp(rng, ban, cad):
@@ -176,12 +176,12 @@ def o_acc_cp(rng, ban, cad):
     return [ecr('a', cad['a'], E1, mel(rng, [acc_nom(x) for x in A[:18]], [acc_nom(x) for x in G[:4] + X[:4]]), [acc_nom(x) for x in A[18:22] + G[4:5] + X[4:5]]),
             ecr('b', cad['b'], E1, mel(rng, [acc_nom(x) for x in G[5:23]], [acc_nom(x) for x in A[22:26] + X[5:9]]), [acc_nom(x) for x in G[23:27] + A[26:27] + X[9:10]]),
             ecr('c', cad['c'], E1, mel(rng, [acc_nom(x) for x in X[10:28]], [acc_nom(x) for x in A[27:31] + G[27:31]]), [acc_nom(x) for x in X[28:32] + A[31:32] + G[31:32]]),
-            ecr('a', 'Je m’entraîne encore', (None, None, "é se lit [é] ; è et ê se lisent [è]."), mel(rng, [acc_son(x) for x in A[:13]], [acc_son(x) for x in G[:7] + X[:6]]), [acc_son(x) for x in A[13:16] + G[7:9] + X[6:7]])]
+            ecr('a', 'Je m’entraîne encore', (None, None, "é se lit « é » ; è et ê se lisent « è »."), mel(rng, [acc_son(x) for x in A[:13]], [acc_son(x) for x in G[:7] + X[:6]]), [acc_son(x) for x in A[13:16] + G[7:9] + X[6:7]])]
 def o_acc_ce1(rng, ban, cad):
     A = sans(M.E_AIGU, ban); G = sans(M.E_GRAVE, ban); X = sans(M.E_CIRC, ban); S = sans(M.E_SANS, ban)
     for L_ in (A, G, X, S): rng.shuffle(L_)
-    return [ecr('a', cad['a'], ("Complète : é ou è ?", "hl", "J’écoute : [é] s’écrit é ; [è] s’écrit è."), mel(rng, [acc_trou(x, 'éèe') for x in A[:13] + G[:13]]), [acc_raison(x) for x in A[13:16] + G[13:16]]),
-            ecr('b', cad['b'], ("Complète : è ou ê ?", "hl", "[è] s’écrit è ; ê est dans des mots à mémoriser."), mel(rng, [acc_trou(x, 'èêé') for x in G[16:29] + X[:13]]), [acc_raison(x) for x in G[29:32] + X[13:16]]),
+    return [ecr('a', cad['a'], ("Complète : é ou è ?", "hl", "J’écoute : « é » s’écrit é ; « è » s’écrit è."), mel(rng, [acc_trou(x, 'éèe') for x in A[:13] + G[:13]]), [acc_raison(x) for x in A[13:16] + G[13:16]]),
+            ecr('b', cad['b'], ("Complète : è ou ê ?", "hl", "« è » s’écrit è ; ê est dans des mots à mémoriser."), mel(rng, [acc_trou(x, 'èêé') for x in G[16:29] + X[:13]]), [acc_raison(x) for x in G[29:32] + X[13:16]]),
             ecr('c', cad['c'], ("Complète le mot.", "hl", "Devant deux consonnes, le e n’a pas d’accent."), mel(rng, [acc_trou(x, 'eèé') for x in S[:20]] + [acc_trou(x, 'éèe') for x in A[16:22]]), [acc_raison(x) for x in S[20:25] + A[22:23]]),
             ecr('a', 'Je m’entraîne encore', ("Complète le mot.", "hl", "J’écoute, puis je regarde les lettres qui suivent."), mel(rng, [acc_trou(x, 'eèé') for x in S[25:32]] + [acc_trou(x, 'éèê') for x in A[23:30] + G[32:] + X[16:28]]), [acc_raison(x) for x in X[28:30] + A[30:32] + S[32:34]])]
 
@@ -191,9 +191,9 @@ carte('O1-CP', 'Blanche', 'm ou n ?', 'la lettre qui suit', 'm<br>ou n ?', 'Je r
 carte('O2-CP', 'Jaune', 'La lettre muette', 'à la fin du mot', 'La lettre<br>muette', 'Je dis le mot au féminin, ou un mot de la même famille.',
   [('a', 'Au féminin', 'vert', 'je l’entends', 'gran<b>d</b> → gran<b>d</b>e'), ('b', 'Dans la famille', 'orange', 'un mot de la famille', 'lai<b>t</b> → lai<b>t</b>ier'), ('c', 'Je prouve', 'bleu', 'je dis le mot qui aide', 'gro<b>s</b> → gro<b>ss</b>e')], o_muet)
 carte('O3-CP', 'Orange', 's et c', 'comment ils se lisent', 'Le s<br>et le c', 'Je regarde les lettres autour.',
-  [('a', 'Le s', 'vert', 'entre deux voyelles : [z]', 'ro<b>s</b>e · mai<b>s</b>on'), ('b', 'Le c', 'orange', 'devant e, i : [s]', '<b>c</b>erise · <b>c</b>inéma'), ('c', 's ou ss ?', 'bleu', 'ss fait [s]', 'poi<b>ss</b>on')], o_sc_cp, 36)
+  [('a', 'Le s', 'vert', 'entre deux voyelles : « z »', 'ro<b>s</b>e · mai<b>s</b>on'), ('b', 'Le c', 'orange', 'devant e, i : « s »', '<b>c</b>erise · <b>c</b>inéma'), ('c', 's ou ss ?', 'bleu', 'ss fait « s »', 'poi<b>ss</b>on')], o_sc_cp, 36)
 carte('O4-CP', 'Verte', 'Le g', 'g, gu', 'Le g', 'Je regarde la lettre qui suit le g.',
-  [('a', 'g + a, o, u', 'vert', 'g fait [g]', '<b>g</b>are · <b>g</b>omme'), ('b', 'g + e, i', 'orange', 'g fait [j]', '<b>g</b>irafe · pa<b>g</b>e'), ('c', 'gu', 'bleu', 'pour [g] devant e, i', 'ba<b>gu</b>e')], o_g_cp, 40)
+  [('a', 'g + a, o, u', 'vert', 'g fait « g »', '<b>g</b>are · <b>g</b>omme'), ('b', 'g + e, i', 'orange', 'g fait « j »', '<b>g</b>irafe · pa<b>g</b>e'), ('c', 'gu', 'bleu', 'pour « g » devant e, i', 'ba<b>gu</b>e')], o_g_cp, 40)
 carte('O5-CP', 'Bleue', 'Les accents', 'je les nomme', 'Les<br>accents', 'aigu : é ; grave : è ; circonflexe : ê.',
   [('a', 'L’accent aigu', 'vert', 'il monte', 'un b<b>é</b>b<b>é</b>'), ('b', 'L’accent grave', 'orange', 'il descend', 'la m<b>è</b>re'), ('c', 'L’accent circonflexe', 'violet', 'un petit chapeau', 'la t<b>ê</b>te')], o_acc_cp, 36)
 carte('O6-CE1', 'Violette', 'm ou n ?', 'la lettre qui suit', 'm<br>ou n ?', 'Je regarde la lettre qui suit.',
@@ -201,11 +201,11 @@ carte('O6-CE1', 'Violette', 'm ou n ?', 'la lettre qui suit', 'm<br>ou n ?', 'Je
 carte('O7-CE1', 'Marron', 'La lettre muette', 'je la prévois', 'La lettre<br>muette', 'Je dis le mot au féminin, ou un mot de la même famille.',
   [('a', 'Au féminin', 'vert', 'je l’entends', 'froi<b>d</b> → froi<b>d</b>e'), ('b', 'Dans la famille', 'orange', 'un mot de la famille', 'den<b>t</b> → den<b>t</b>iste'), ('c', 'Je prouve', 'bleu', 'je dis le mot qui aide', 'blan<b>c</b> → blan<b>ch</b>e')], o_muet)
 carte('O8-CE1', 'Noire', 's et c', 's ou ss, c ou ç', 'Le s<br>et le c', 'Je regarde les lettres autour.',
-  [('a', 's ou ss ?', 'vert', 'entre deux voyelles', 'vali<b>s</b>e · ta<b>ss</b>e'), ('b', 'c ou ç ?', 'orange', 'devant a, o, u : ç', 'gar<b>ç</b>on'), ('c', '[s] ou [k] ?', 'bleu', 'la lettre qui suit', '<b>c</b>ube · <b>c</b>itron')], o_sc_ce1, 36)
+  [('a', 's ou ss ?', 'vert', 'entre deux voyelles', 'vali<b>s</b>e · ta<b>ss</b>e'), ('b', 'c ou ç ?', 'orange', 'devant a, o, u : ç', 'gar<b>ç</b>on'), ('c', '« s » ou « k » ?', 'bleu', 'la lettre qui suit', '<b>c</b>ube · <b>c</b>itron')], o_sc_ce1, 36)
 carte('O9-CE1', 'Blanche', 'Le g', 'g, gu, ge', 'Le g', 'Je regarde la lettre qui suit le g.',
-  [('a', 'g ou gu ?', 'vert', 'devant e, i : gu', 'ba<b>gu</b>e · <b>g</b>are'), ('b', 'g ou ge ?', 'orange', 'devant a, o : ge', 'pi<b>ge</b>on'), ('c', '[g] ou [j] ?', 'bleu', 'la lettre qui suit', '<b>g</b>omme · <b>g</b>irafe')], o_g_ce1, 40)
+  [('a', 'g ou gu ?', 'vert', 'devant e, i : gu', 'ba<b>gu</b>e · <b>g</b>are'), ('b', 'g ou ge ?', 'orange', 'devant a, o : ge', 'pi<b>ge</b>on'), ('c', '« g » ou « j » ?', 'bleu', 'la lettre qui suit', '<b>g</b>omme · <b>g</b>irafe')], o_g_ce1, 40)
 carte('O10-CE1', 'Jaune', 'Accent ou pas ?', 'é, è, ê ou e', 'Accent<br>ou pas ?', 'J’écoute, puis je regarde les lettres qui suivent.',
-  [('a', 'é', 'vert', 'pour [é]', 'une <b>é</b>cole'), ('b', 'è ou ê', 'orange', 'pour [è]', 'le p<b>è</b>re · la for<b>ê</b>t'), ('c', 'e sans accent', 'bleu', 'devant deux consonnes', 'la t<b>e</b>rre')], o_acc_ce1, 36)
+  [('a', 'é', 'vert', 'pour « é »', 'une <b>é</b>cole'), ('b', 'è ou ê', 'orange', 'pour « è »', 'le p<b>è</b>re · la for<b>ê</b>t'), ('c', 'e sans accent', 'bleu', 'devant deux consonnes', 'la t<b>e</b>rre')], o_acc_ce1, 36)
 
 COUL = {'vert': '#23845a', 'rouge': '#c62828', 'bleu': '#1f5fc4', 'orange': '#e67e22', 'violet': '#7b3fa0'}
 GUIDE = {'a': 'girl', 'b': 'boy', 'c': 'girl'}

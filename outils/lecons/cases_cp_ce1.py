@@ -102,7 +102,7 @@ CARTES = {
           ('b', 'Ils se ressemblent', 'orange', 'je range les mots', f's{_e("oir")} · n{_e("oir")}<br>p{_e("eur")} · coul{_e("eur")}'),
           ('c', 'Dans la phrase', 'bleu', 'je relis ma phrase', 'La <b>neige</b> tombe en hiver.')],
   ecrans=[('a', 'loupe', 'J’écris chaque son', 'girl', 'Je dis le mot lentement, son par son.', ['une valise', ('une *v*alise', 'J’entends [v] : j’écris v.'), ('une va*l*ise', 'J’entends [l] : j’écris l.')]),
-          ('b', 'etiquette', 'Les sons à deux ou trois lettres', 'boy', 'J’écoute le son et je choisis les lettres.', ['un tiroir', ('un tir*oi*r', 'J’entends [oi] : j’écris o, i.'), ('la p*eu*r', 'J’entends [eu] : j’écris e, u.')]),
+          ('b', 'etiquette', 'Les sons à deux ou trois lettres', 'boy', 'J’écoute le son et je choisis les lettres.', ['un tiroir', ('un tir*oi*r', 'J’entends « oi » : j’écris o, i.'), ('la p*eu*r', 'J’entends [eu] : j’écris e, u.')]),
           ('b', 'liste', 'Les mots qui se ressemblent', 'girl', 'Je regarde la fin des mots.', ['un balai', ('un bal*ai*', 'Je sais écrire « balai ».'), ('un ess*ai*', '« essai » a la même fin.')]),
           ('c', 'coche', 'Le mot dans la phrase', 'boy', 'Je relis toute la phrase.', ['En hiver, il tombe de la…', ('En hiver, il tombe de la *neige*.', 'Je relis : la phrase a du sens.')])]),
  'O205-CE1': dict(belt='Jaune', titre='Les mots invariables', sous='ils ne changent jamais', nuage='Les mots<br>invariables', tn=34,
