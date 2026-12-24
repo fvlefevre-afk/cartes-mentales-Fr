@@ -74,40 +74,40 @@ dénouer | ask=Que veut dire ce mot ? | défaire un nœud | faire un nœud | ser
 
 == Ma méthode en 4 étapes | ch | hint=Je lis toute la phrase, je cherche des indices, je propose un sens, je vérifie.
 -- aide
-L’oiseau picore les graines tombées par terre. | ask=« picore » veut dire… | hint=L’oiseau et les graines : que fait-il avec son bec ? | mange à petits coups de bec | chante | creuse un trou
+L’oiseau picore les graines tombées par terre. | ask=« picore » veut dire… | hint=L’oiseau et les graines : que fait-il avec son bec ? | mange à petits coups de bec | chante | creuse un trou avec ses pattes
 Le skieur dévale la pente à toute vitesse. | ask=« dévale » veut dire… | hint=Une pente et la vitesse : il va vers le bas. | descend très vite | monte lentement | regarde
-Le petit garçon trottine derrière sa maman. | ask=« trottine » veut dire… | hint=Un petit garçon derrière sa maman : il avance à petits pas. | marche à petits pas rapides | dort | pleure
-Le feu crépite dans la cheminée. | ask=« crépite » veut dire… | hint=Le feu dans la cheminée fait un bruit. | fait de petits bruits secs | s’éteint | fume
+Le petit garçon trottine derrière sa maman. | ask=« trottine » veut dire… | hint=Un petit garçon derrière sa maman : il avance à petits pas. | marche à petits pas rapides | dort | pleure en serrant son doudou
+Le feu crépite dans la cheminée. | ask=« crépite » veut dire… | hint=Le feu dans la cheminée fait un bruit. | fait de petits bruits secs | s’éteint faute de bois | fume
 La pâte gonfle dans le four. | ask=« gonfle » veut dire… | hint=La pâte du gâteau devient plus grosse. | devient plus grosse | devient plus petite | brûle
 Le hérisson se roule en boule quand il a peur. | ask=« se roule en boule » veut dire… | hint=Il a peur : il se protège. | se met tout rond | s’enfuit | se cache dans l’eau
 -- seul
-L’enfant contemple les étoiles pendant de longues minutes. | ask=« contemple » veut dire… | regarde longtemps | compte | dessine
+L’enfant contemple les étoiles pendant de longues minutes. | ask=« contemple » veut dire… | regarde longtemps | compte une par une | dessine
 Le vent a éparpillé les feuilles dans toute la cour. | ask=« éparpillé » veut dire… | dispersé partout | rassemblé en tas | brûlé
-Le cheval galope dans la prairie. | ask=« galope » veut dire… | court très vite | se repose | mange
+Le cheval galope dans la prairie. | ask=« galope » veut dire… | court très vite | se repose à l’ombre | mange
 La grenouille plonge dans la mare. | ask=« plonge » veut dire… | saute dans l’eau | sort de l’eau | dort au soleil
-Le cuisinier émince les oignons en fines lamelles. | ask=« émince » veut dire… | coupe en tranches fines | fait cuire | épluche
-Le serpent rampe sous les feuilles. | ask=« rampe » veut dire… | avance en glissant sur le sol | vole | saute
-Le ruisseau serpente entre les rochers. | ask=« serpente » veut dire… | fait des virages | s’arrête | déborde
-La maîtresse a félicité Inès pour son beau travail. | ask=« félicité » veut dire… | dit bravo | grondé | puni
-Le chien a enfoui son os dans le jardin. | ask=« enfoui » veut dire… | caché sous la terre | mangé | perdu
-Mon frère bâille : il a sommeil. | ask=« bâille » veut dire… | ouvre grand la bouche de fatigue | rit | tousse
-Les vagues déferlent sur la plage. | ask=« déferlent » veut dire… | arrivent en se brisant | reculent | gèlent
-La fillette fredonne une chanson en dessinant. | ask=« fredonne » veut dire… | chante doucement | crie | écoute
-Le voleur s’est faufilé entre les voitures. | ask=« s’est faufilé » veut dire… | est passé adroitement | s’est arrêté | est tombé
-L’écureuil grignote une noisette. | ask=« grignote » veut dire… | mange par petits morceaux | lance | cache
-Le soleil éblouit le conducteur. | ask=« éblouit » veut dire… | l’empêche de voir avec sa lumière | le réchauffe | le fait rire
-Papa a ficelé le paquet avant de l’envoyer. | ask=« ficelé » veut dire… | attaché avec de la ficelle | ouvert | pesé
+Le cuisinier émince les oignons en fines lamelles. | ask=« émince » veut dire… | coupe en tranches fines | fait cuire dans une poêle | épluche
+Le serpent rampe sous les feuilles. | ask=« rampe » veut dire… | avance en glissant sur le sol | vole | saute de branche en branche
+Le ruisseau serpente entre les rochers. | ask=« serpente » veut dire… | fait des virages | s’arrête | déborde dans les champs
+La maîtresse a félicité Inès pour son beau travail. | ask=« félicité » veut dire… | dit bravo | grondé | puni sévèrement
+Le chien a enfoui son os dans le jardin. | ask=« enfoui » veut dire… | caché sous la terre | mangé jusqu’au bout | perdu
+Mon frère bâille : il a sommeil. | ask=« bâille » veut dire… | ouvre grand la bouche | rit | tousse à cause d’un rhume
+Les vagues déferlent sur la plage. | ask=« déferlent » veut dire… | arrivent en se brisant | reculent vers le large | gèlent
+La fillette fredonne une chanson en dessinant. | ask=« fredonne » veut dire… | chante doucement | crie | écoute en silence
+Le voleur s’est faufilé entre les voitures. | ask=« s’est faufilé » veut dire… | est passé adroitement | s’est arrêté brusquement | est tombé
+L’écureuil grignote une noisette. | ask=« grignote » veut dire… | mange par petits morceaux | lance | cache au pied d’un arbre
+Le soleil éblouit le conducteur. | ask=« éblouit » veut dire… | l’empêche de voir avec sa lumière | le réchauffe après une nuit froide | le fait rire
+Papa a ficelé le paquet avant de l’envoyer. | ask=« ficelé » veut dire… | attaché avec de la ficelle | ouvert avec des ciseaux | pesé
 La pluie ruisselle sur les vitres. | ask=« ruisselle » veut dire… | coule | sèche | gèle
-Le bébé gazouille dans son berceau. | ask=« gazouille » veut dire… | fait de petits sons joyeux | dort | pleure fort
+Le bébé gazouille dans son berceau. | ask=« gazouille » veut dire… | fait de petits sons joyeux | dort | pleure parce qu’il a faim
 Le sportif s’est foulé la cheville en tombant. | ask=« s’est foulé » veut dire… | s’est fait mal | s’est lavé | s’est soigné
-Le vieux pont s’est effondré pendant l’orage. | ask=« s’est effondré » veut dire… | est tombé en morceaux | a été repeint | a été construit
+Le vieux pont s’est effondré pendant l’orage. | ask=« s’est effondré » veut dire… | est tombé en morceaux | a été repeint en blanc | a été construit
 -- corrige
-La neige recouvre les toits du village. | ask=« recouvre » veut dire… | est posée partout dessus | fond | tombe à côté
-Le marin hisse la voile du bateau. | ask=« hisse » veut dire… | fait monter | range | coupe
-Le loup rôde autour de la bergerie. | ask=« rôde » veut dire… | tourne en cherchant | dort | chante
+La neige recouvre les toits du village. | ask=« recouvre » veut dire… | est posée partout dessus | fond aux premiers rayons du soleil | tombe à côté
+Le marin hisse la voile du bateau. | ask=« hisse » veut dire… | fait monter | range dans un coffre | coupe
+Le loup rôde autour de la bergerie. | ask=« rôde » veut dire… | tourne en cherchant | dort dans les buissons | chante
 Lucas a égaré ses clés : il ne sait plus où elles sont. | ask=« égaré » veut dire… | perdu | trouvé | cassé
 Le boxeur esquive le coup de son adversaire. | ask=« esquive » veut dire… | évite | reçoit | rend
-L’abeille butine les fleurs du pommier. | ask=« butine » veut dire… | récolte le nectar | arrose | coupe
+L’abeille butine les fleurs du pommier. | ask=« butine » veut dire… | récolte le nectar | arrose les pétales | coupe
 
 == Quand la phrase ne suffit pas | ch | hint=Si la phrase n’explique pas le mot, je cherche ailleurs.
 -- aide

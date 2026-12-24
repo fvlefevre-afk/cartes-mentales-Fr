@@ -36,40 +36,40 @@ poule · poulet → poule | ask=Pourquoi « poule » d’abord ? | Les cinq prem
 piano · pie · pied → piano | ask=Quelle lettre décide ? | la troisième | la première | la deuxième
 == Les mots repères | ch | ask=Ce mot est-il sur cette page ? | hint=Les mots repères en haut de la page sont le premier et le dernier mot de la page : mon mot doit être entre les deux.
 -- aide
-lapin (repères : lampe – lavabo) | hint=lam, lap, lav : p est entre m et v. | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-cerise (repères : chaise – chien) | hint=ce vient avant ch. | Non, il est avant. | Oui, il est sur la page. | Non, il est après.
-tomate (repères : tigre – toile) | hint=tom vient après toi. | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
-banane (repères : balai – barque) | hint=bal, ban, bar : n est entre l et r. | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-girafe (repères : gâteau – gilet) | hint=gir vient après gil. | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
-mouton (repères : moto – mouvement) | hint=mot, mout, mouv : t est entre o et v. | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+lapin (repères : lampe – lavabo) | hint=lam, lap, lav : p est entre m et v. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+cerise (repères : chaise – chien) | hint=ce vient avant ch. | Non, il est avant cette page. | Oui, il est sur cette page. | Non, il est après cette page.
+tomate (repères : tigre – toile) | hint=tom vient après toi. | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+banane (repères : balai – barque) | hint=bal, ban, bar : n est entre l et r. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+girafe (repères : gâteau – gilet) | hint=gir vient après gil. | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+mouton (repères : moto – mouvement) | hint=mot, mout, mouv : t est entre o et v. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
 -- seul
-renard (repères : règle – repas) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-fusée (repères : fromage – fruit) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
-abeille (repères : abricot – accent) | Non, il est avant. | Oui, il est sur la page. | Non, il est après.
-nuage (repères : noix – numéro) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-dragon (repères : douche – drapeau) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-étoile (repères : été – étui) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-hibou (repères : herbe – heure) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
-pirate (repères : pinceau – pis) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-cadeau (repères : cactus – café) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-lune (repères : lumière – lunettes) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-vache (repères : valise – vapeur) | Non, il est avant. | Oui, il est sur la page. | Non, il est après.
-zoo (repères : zone – zut) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-soupe (repères : sorcière – sourire) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-jardin (repères : jambon – japper) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
-crêpe (repères : crème – cri) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-ours (repères : orteil – oublier) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
-bureau (repères : brosse – bulle) | Non, il est après. | Oui, il est sur la page. | Non, il est avant.
-tasse (repères : tarte – taxi) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
-gomme (repères : gorge – goûter) | Non, il est avant. | Oui, il est sur la page. | Non, il est après.
-poisson (repères : poire – poivre) | Oui, il est sur la page. | Non, il est avant. | Non, il est après.
+renard (repères : règle – repas) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+fusée (repères : fromage – fruit) | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+abeille (repères : abricot – accent) | Non, il est avant cette page. | Oui, il est sur cette page. | Non, il est après cette page.
+nuage (repères : noix – numéro) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+dragon (repères : douche – drapeau) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+étoile (repères : été – étui) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+hibou (repères : herbe – heure) | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+pirate (repères : pinceau – pis) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+cadeau (repères : cactus – café) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+lune (repères : lumière – lunettes) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+vache (repères : valise – vapeur) | Non, il est avant cette page. | Oui, il est sur cette page. | Non, il est après cette page.
+zoo (repères : zone – zut) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+soupe (repères : sorcière – sourire) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+jardin (repères : jambon – japper) | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+crêpe (repères : crème – cri) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+ours (repères : orteil – oublier) | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+bureau (repères : brosse – bulle) | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+tasse (repères : tarte – taxi) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+gomme (repères : gorge – goûter) | Non, il est avant cette page. | Oui, il est sur cette page. | Non, il est après cette page.
+poisson (repères : poire – poivre) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
 -- corrige
-lapin (lampe – lavabo) → sur la page | ask=Pourquoi ? | lap est entre lam et lav. | lapin commence par l. | lapin est un animal.
-cerise (chaise – chien) → avant | ask=Pourquoi ? | ce vient avant ch : e est avant h. | cerise est un fruit. | cerise a six lettres.
-tomate (tigre – toile) → après | ask=Pourquoi ? | tom vient après toi : m est après i. | tomate est rouge. | tomate commence par t.
+lapin (lampe – lavabo) → sur la page | ask=Pourquoi ? | lap est entre lam et lav. | lapin commence par l, comme lavabo. | lapin est un animal.
+cerise (chaise – chien) → avant | ask=Pourquoi ? | ce vient avant ch : e est avant h. | cerise est un fruit. | cerise commence par c, comme chaise et chien.
+tomate (tigre – toile) → après | ask=Pourquoi ? | tom vient après toi : m est après i. | tomate est rouge. | tomate commence par t, comme tigre et toile.
 banane (balai – barque) → sur la page | ask=Pourquoi ? | ban est entre bal et bar. | banane est jaune. | banane a trois a.
-girafe (gâteau – gilet) → après | ask=Pourquoi ? | gir vient après gil : r est après l. | girafe est grande. | girafe commence par g.
-vache (valise – vapeur) → avant | ask=Pourquoi ? | vac vient avant val : c est avant l. | vache est un animal. | vache a cinq lettres.
+girafe (gâteau – gilet) → après | ask=Pourquoi ? | gir vient après gil : r est après l. | girafe est grande. | girafe commence par g, comme gâteau et gilet.
+vache (valise – vapeur) → avant | ask=Pourquoi ? | vac vient avant val : c est avant l. | vache est un animal. | vache a cinq lettres, une de moins que valise.
 == Je lis l’article | ch | hint=L’article donne le mot, sa nature (n. = nom, v. = verbe, adj. = adjectif), son genre (m. ou f.), puis son sens et un exemple.
 -- aide
 hérisson, n. m. Petit animal couvert de piquants. | ask=Quelle est la nature du mot ? | hint=n. m. | un nom masculin | un verbe | un adjectif

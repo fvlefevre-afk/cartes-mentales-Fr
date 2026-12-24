@@ -148,40 +148,40 @@ un poisson vivan___ | t | d | s
 
 == Je prouve | ch | hint=Je cherche un mot de la même famille ou le féminin.
 -- aide
-— | fill= | ask=Pourquoi « sport » finit-il par t ? | hint=Je cherche un mot de la même famille : sportif. | On prononce le t dans « sportif ». | Tous les mots finissent par t. | C’est un nom.
-— | fill= | ask=Pourquoi « long » finit-il par g ? | hint=Je cherche le féminin : longue. | On prononce le g dans « longue ». | Il y a un n avant. | C’est un mot court.
-— | fill= | ask=Pourquoi « dos » finit-il par s ? | hint=Je cherche un mot de la même famille : dossier. | On prononce le s dans « dossier ». | C’est un pluriel. | C’est un mot court.
-— | fill= | ask=Pourquoi « froid » finit-il par d ? | hint=Je cherche le féminin : froide. | On prononce le d dans « froide ». | Tous les mots finissent par d. | C’est un adjectif.
-— | fill= | ask=Pourquoi « saut » finit-il par t ? | hint=Je cherche un mot de la même famille : sauter. | On prononce le t dans « sauter ». | Il y a un u avant. | C’est un mot court.
-— | fill= | ask=Pourquoi « blanc » finit-il par c ? | hint=Je cherche le féminin : blanche. | On prononce le son « ch » dans « blanche ». | Tous les mots finissent par c. | C’est une couleur.
+— | fill= | ask=Pourquoi « sport » finit-il par t ? | hint=Je cherche un mot de la même famille : sportif. | On prononce le t dans « sportif ». | On prononce le t dans « sortir ». | C’est un nom.
+— | fill= | ask=Pourquoi « long » finit-il par g ? | hint=Je cherche le féminin : longue. | On prononce le g dans « longue ». | On prononce le g dans « langue ». | On entend le g à la fin de « long ».
+— | fill= | ask=Pourquoi « dos » finit-il par s ? | hint=Je cherche un mot de la même famille : dossier. | On prononce le s dans « dossier ». | On prononce le s dans « danser ». | On entend le s à la fin de « dos ».
+— | fill= | ask=Pourquoi « froid » finit-il par d ? | hint=Je cherche le féminin : froide. | On prononce le d dans « froide ». | On prononce le d dans « foudre ». | On entend le d à la fin de « froid ».
+— | fill= | ask=Pourquoi « saut » finit-il par t ? | hint=Je cherche un mot de la même famille : sauter. | On prononce le t dans « sauter ». | On prononce le t dans « santé ». | On entend le t à la fin de « saut ».
+— | fill= | ask=Pourquoi « blanc » finit-il par c ? | hint=Je cherche le féminin : blanche. | On prononce le son « ch » dans « blanche ». | On prononce le son « ch » dans « planche ». | On entend le c à la fin de « blanc ».
 -- seul
-— | fill= | ask=Pourquoi « dent » finit-il par t ? | On prononce le t dans « dentiste ». | Tous les mots finissent par t. | C’est un mot court.
-— | fill= | ask=Pourquoi « rond » finit-il par d ? | On prononce le d dans « ronde ». | Il y a un n avant. | C’est un adjectif.
-— | fill= | ask=Pourquoi « toit » finit-il par t ? | On prononce le t dans « toiture ». | Tous les mots finissent par t. | C’est un nom.
-— | fill= | ask=Pourquoi « gros » finit-il par s ? | On prononce le s dans « grosse ». | C’est un pluriel. | C’est un mot court.
-— | fill= | ask=Pourquoi « bord » finit-il par d ? | On prononce le d dans « border ». | Il y a un r avant. | C’est un nom.
-— | fill= | ask=Pourquoi « lent » finit-il par t ? | On prononce le t dans « lente ». | Tous les mots finissent par t. | C’est un mot court.
-— | fill= | ask=Pourquoi « tapis » finit-il par s ? | On prononce le s dans « tapisser ». | C’est un pluriel. | C’est un nom.
-— | fill= | ask=Pourquoi « haut » finit-il par t ? | On prononce le t dans « hauteur ». | Il y a un u avant. | C’est un mot court.
-— | fill= | ask=Pourquoi « rang » finit-il par g ? | On prononce le g dans « ranger ». | Il y a un n avant. | C’est un nom.
-— | fill= | ask=Pourquoi « court » finit-il par t ? | On prononce le t dans « courte ». | Tous les mots finissent par t. | C’est un adjectif.
-— | fill= | ask=Pourquoi « enfant » finit-il par t ? | On prononce le t dans « enfantin ». | Il y a un n avant. | C’est un nom.
-— | fill= | ask=Pourquoi « camp » finit-il par p ? | On prononce le p dans « camper ». | Il y a un m avant. | C’est un mot court.
-— | fill= | ask=Pourquoi « droit » finit-il par t ? | On prononce le t dans « droite ». | Tous les mots finissent par t. | C’est un adjectif.
-— | fill= | ask=Pourquoi « sang » finit-il par g ? | On prononce le g dans « sanguin ». | Il y a un n avant. | C’est un mot court.
-— | fill= | ask=Pourquoi « accord » finit-il par d ? | On prononce le d dans « accorder ». | Il y a un r avant. | C’est un nom.
-— | fill= | ask=Pourquoi « chaud » finit-il par d ? | On prononce le d dans « chaude ». | Tous les mots finissent par d. | C’est un adjectif.
-— | fill= | ask=Pourquoi « repos » finit-il par s ? | On prononce le s dans « reposer ». | C’est un pluriel. | C’est un nom.
-— | fill= | ask=Pourquoi « blond » finit-il par d ? | On prononce le d dans « blonde ». | Il y a un n avant. | C’est une couleur.
-— | fill= | ask=Pourquoi « début » finit-il par t ? | On prononce le t dans « débuter ». | Tous les mots finissent par t. | C’est un nom.
-— | fill= | ask=Pourquoi « bavard » finit-il par d ? | On prononce le d dans « bavarde ». | Il y a un r avant. | C’est un mot long.
+— | fill= | ask=Pourquoi « dent » finit-il par t ? | On prononce le t dans « dentiste ». | On prononce le t dans « tente ». | On entend le t à la fin de « dent ».
+— | fill= | ask=Pourquoi « rond » finit-il par d ? | On prononce le d dans « ronde ». | On prononce le d dans « rendre ». | C’est un adjectif.
+— | fill= | ask=Pourquoi « toit » finit-il par t ? | On prononce le t dans « toiture ». | On prononce le t dans « étoile ». | On entend le t à la fin de « toit ».
+— | fill= | ask=Pourquoi « gros » finit-il par s ? | On prononce le s dans « grosse ». | On prononce le s dans « brosse ». | C’est un mot court.
+— | fill= | ask=Pourquoi « bord » finit-il par d ? | On prononce le d dans « border ». | On prononce le d dans « bondir ». | On entend le d à la fin de « bord ».
+— | fill= | ask=Pourquoi « lent » finit-il par t ? | On prononce le t dans « lente ». | On prononce le t dans « lentille ». | On entend le t à la fin de « lent ».
+— | fill= | ask=Pourquoi « tapis » finit-il par s ? | On prononce le s dans « tapisser ». | On prononce le s dans « tasse ». | On entend le s à la fin de « tapis ».
+— | fill= | ask=Pourquoi « haut » finit-il par t ? | On prononce le t dans « hauteur ». | On prononce le t dans « hotte ». | C’est un mot court.
+— | fill= | ask=Pourquoi « rang » finit-il par g ? | On prononce le g dans « ranger ». | On prononce le g dans « orange ». | On entend le g à la fin de « rang ».
+— | fill= | ask=Pourquoi « court » finit-il par t ? | On prononce le t dans « courte ». | On prononce le t dans « couture ». | C’est un adjectif.
+— | fill= | ask=Pourquoi « enfant » finit-il par t ? | On prononce le t dans « enfantin ». | On prononce le t dans « fantôme ». | On entend le t à la fin du mot « enfant ».
+— | fill= | ask=Pourquoi « camp » finit-il par p ? | On prononce le p dans « camper ». | On prononce le p dans « lampe ». | On entend le p à la fin de « camp ».
+— | fill= | ask=Pourquoi « droit » finit-il par t ? | On prononce le t dans « droite ». | On prononce le t dans « étroite ». | On entend le t à la fin de « droit ».
+— | fill= | ask=Pourquoi « sang » finit-il par g ? | On prononce le g dans « sanguin ». | On prononce le g dans « sangle ». | C’est un mot court.
+— | fill= | ask=Pourquoi « accord » finit-il par d ? | On prononce le d dans « accorder ». | On prononce le d dans « coudre ». | C’est un nom.
+— | fill= | ask=Pourquoi « chaud » finit-il par d ? | On prononce le d dans « chaude ». | On prononce le d dans « chandelle ». | On entend le d à la fin de « chaud ».
+— | fill= | ask=Pourquoi « repos » finit-il par s ? | On prononce le s dans « reposer ». | On prononce le s dans « repasser ». | C’est un nom.
+— | fill= | ask=Pourquoi « blond » finit-il par d ? | On prononce le d dans « blonde ». | On prononce le d dans « bandeau ». | On entend le d à la fin de « blond ».
+— | fill= | ask=Pourquoi « début » finit-il par t ? | On prononce le t dans « débuter ». | On prononce le t dans « butin ». | On entend le t à la fin de « début ».
+— | fill= | ask=Pourquoi « bavard » finit-il par d ? | On prononce le d dans « bavarde ». | On prononce le d dans « moutarde ». | C’est un mot long.
 -- corrige
-— | fill= | ask=Pourquoi « lourd » finit-il par d ? | On prononce le d dans « lourde ». | Il y a un r avant. | C’est un adjectif.
-— | fill= | ask=Pourquoi « coup » finit-il par p ? | On prononce le p dans « couper ». | Tous les mots finissent par p. | C’est un mot court.
-— | fill= | ask=Pourquoi « fort » finit-il par t ? | On prononce le t dans « forte ». | Il y a un r avant. | C’est un mot court.
-— | fill= | ask=Pourquoi « tricot » finit-il par t ? | On prononce le t dans « tricoter ». | Tous les mots finissent par t. | C’est un nom.
-— | fill= | ask=Pourquoi « retard » finit-il par d ? | On prononce le d dans « retarder ». | Il y a un r avant. | C’est un nom.
-— | fill= | ask=Pourquoi « épais » finit-il par s ? | On prononce le s dans « épaisse ». | C’est un pluriel. | C’est un adjectif.
+— | fill= | ask=Pourquoi « lourd » finit-il par d ? | On prononce le d dans « lourde ». | On prononce le d dans « sourde ». | On entend le d à la fin de « lourd ».
+— | fill= | ask=Pourquoi « coup » finit-il par p ? | On prononce le p dans « couper ». | On prononce le p dans « soupe ». | On entend le p à la fin de « coup ».
+— | fill= | ask=Pourquoi « fort » finit-il par t ? | On prononce le t dans « forte ». | On prononce le t dans « porte ». | C’est un mot court.
+— | fill= | ask=Pourquoi « tricot » finit-il par t ? | On prononce le t dans « tricoter ». | On prononce le t dans « trotter ». | On entend le t à la fin de « tricot ».
+— | fill= | ask=Pourquoi « retard » finit-il par d ? | On prononce le d dans « retarder ». | On prononce le d dans « regarder ». | C’est un nom.
+— | fill= | ask=Pourquoi « épais » finit-il par s ? | On prononce le s dans « épaisse ». | On prononce le s dans « caisse ». | On entend le s à la fin du mot « épais ».
 
 == Je mémorise | ch | ask=Pour écrire la fin de « {x} », que fais-je ? | hint=Si un mot proche m’aide, je l’utilise ; sinon, je l’apprends par cœur.
 -- aide

@@ -324,23 +324,23 @@ Dans la cour, Samir cherche son bonnet. | ask=Quel est le complément circonstan
 Le vétérinaire soigne un cheval à l’écurie. | un cheval | à l’écurie
 == La virgule | ch | ask=Pourquoi y a-t-il une virgule ? | hint=En début de phrase, le complément circonstanciel est suivi d’une virgule.
 -- aide
-Ce soir, nous irons au cinéma. | Elle sépare le complément « Ce soir », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Sur la plage, les enfants courent. | Elle sépare le complément « Sur la plage », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Pendant la nuit, il a neigé. | Elle sépare le complément « Pendant la nuit », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Au marché, maman achète des fruits. | Elle sépare le complément « Au marché », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Chaque dimanche, papi fait des crêpes. | Elle sépare le complément « Chaque dimanche », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Dans la classe, les élèves lisent. | Elle sépare le complément « Dans la classe », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Ce soir, nous irons au cinéma. | Elle suit le complément « Ce soir ». | Elle sépare le sujet « nous » et le verbe « irons ». | Elle termine la phrase.
+Sur la plage, les enfants courent. | Elle sépare le complément « Sur la plage », placé au début. | Elle sépare le sujet « les enfants » et le verbe « courent ». | Elle termine la phrase.
+Pendant la nuit, il a neigé. | Elle sépare le complément « Pendant la nuit », placé au début. | Elle sépare le sujet « il » et le verbe « a neigé ». | Elle termine la phrase.
+Au marché, maman achète des fruits. | Elle suit le complément « Au marché ». | Elle sépare le sujet « maman » et le verbe « achète ». | Elle termine la phrase.
+Chaque dimanche, papi fait des crêpes. | Elle suit le complément « Chaque dimanche ». | Elle sépare le sujet « papi » et le verbe « fait ». | Elle termine la phrase.
+Dans la classe, les élèves lisent. | Elle sépare le complément « Dans la classe », placé au début. | Elle sépare le sujet « les élèves » et le verbe « lisent ». | Elle termine la phrase.
 -- seul
-L’été dernier, nous sommes allés à la mer. | Elle sépare le complément « L’été dernier », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Après l’école, Hugo fait ses devoirs. | Elle sépare le complément « Après l’école », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Sous le pont, un canard nage. | Elle sépare le complément « Sous le pont », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-En automne, les feuilles tombent. | Elle sépare le complément « En automne », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Avec ses amis, Nina joue aux cartes. | Elle sépare le complément « Avec ses amis », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Tout à coup, le tonnerre gronde. | Elle sépare le complément « Tout à coup », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Dans le grenier, papa a trouvé une malle. | Elle sépare le complément « Dans le grenier », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Au printemps, les arbres fleurissent. | Elle sépare le complément « Au printemps », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Avant le repas, je me lave les mains. | Elle sépare le complément « Avant le repas », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Le samedi, ma sœur fait de la danse. | Elle sépare le complément « Le samedi », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+L’été dernier, nous sommes allés à la mer. | Elle sépare le complément « L’été dernier », placé au début. | Elle sépare le sujet « nous » et le verbe « sommes allés ». | Elle termine la phrase.
+Après l’école, Hugo fait ses devoirs. | Elle suit le complément « Après l’école ». | Elle sépare le sujet « Hugo » et le verbe « fait ». | Elle termine la phrase.
+Sous le pont, un canard nage. | Elle sépare le complément « Sous le pont », placé au début. | Elle sépare le sujet « un canard » et le verbe « nage ». | Elle termine la phrase.
+En automne, les feuilles tombent. | Elle sépare le complément « En automne », placé au début. | Elle sépare le sujet « les feuilles » et le verbe « tombent ». | Elle termine la phrase.
+Avec ses amis, Nina joue aux cartes. | Elle suit le complément « Avec ses amis ». | Elle sépare le sujet « Nina » et le verbe « joue ». | Elle termine la phrase.
+Tout à coup, le tonnerre gronde. | Elle sépare le complément « Tout à coup », placé au début. | Elle sépare le sujet « le tonnerre » et le verbe « gronde ». | Elle termine la phrase.
+Dans le grenier, papa a trouvé une malle. | Elle suit le complément « Dans le grenier ». | Elle sépare le sujet « papa » et le verbe « a trouvé ». | Elle termine la phrase.
+Au printemps, les arbres fleurissent. | Elle sépare le complément « Au printemps », placé au début. | Elle sépare le sujet « les arbres » et le verbe « fleurissent ». | Elle termine la phrase.
+Avant le repas, je me lave les mains. | Elle suit le complément « Avant le repas ». | Elle sépare le sujet « je » et le verbe « me lave ». | Elle termine la phrase.
+Le samedi, ma sœur fait de la danse. | Elle suit le complément « Le samedi ». | Elle sépare le sujet « ma sœur » et le verbe « fait ». | Elle termine la phrase.
 — | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Dans la forêt, nous ramassons des châtaignes. | Dans la forêt nous, ramassons des châtaignes. | Dans, la forêt nous ramassons des châtaignes.
 — | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | En hiver, les ours dorment. | En hiver les ours, dorment. | En, hiver les ours dorment.
 — | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Demain, Samir partira en voyage. | Demain Samir, partira en voyage. | Demain Samir partira, en voyage.
@@ -352,12 +352,12 @@ Le samedi, ma sœur fait de la danse. | Elle sépare le complément « Le samedi
 — | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Depuis lundi, il pleut. | Depuis lundi il, pleut. | Depuis, lundi il pleut.
 — | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Le soir, maman lit une histoire. | Le soir maman, lit une histoire. | Le soir maman lit, une histoire.
 -- corrige
-Cet hiver, nous irons à la montagne. | Elle sépare le complément « Cet hiver », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
-Au bord du lac, papa pêche. | Elle sépare le complément « Au bord du lac », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Cet hiver, nous irons à la montagne. | Elle suit le complément « Cet hiver ». | Elle sépare le sujet « nous » et le verbe « irons ». | Elle termine la phrase.
+Au bord du lac, papa pêche. | Elle suit le complément « Au bord du lac ». | Elle sépare le sujet « papa » et le verbe « pêche ». | Elle termine la phrase.
 Hier soir, j’ai vu une étoile filante. | Elle sépare le complément « Hier soir », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
 — | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Au cirque, le clown fait rire. | Au cirque le clown, fait rire. | Au, cirque le clown fait rire.
 — | ask=Quelle phrase a sa virgule bien placée ? | hint=La virgule se place après le complément circonstanciel placé au début. | Ce midi, nous mangeons des frites. | Ce midi nous, mangeons des frites. | Ce midi nous mangeons, des frites.
-Tous les jours, Nina promène son chien. | Elle sépare le complément « Tous les jours », placé au début. | Elle sépare le sujet et le verbe. | Elle termine la phrase.
+Tous les jours, Nina promène son chien. | Elle suit le complément « Tous les jours ». | Elle sépare le sujet « Nina » et le verbe « promène ». | Elle termine la phrase.
 == Plusieurs compléments | ch | ask=Combien de compléments circonstanciels ? | hint=Je cherche les groupes que je peux déplacer ou supprimer.
 -- aide
 Le dimanche, mon oncle lave sa voiture dans la rue. | 2 | 1 | 3

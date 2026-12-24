@@ -1,32 +1,32 @@
 == Encore une fois | ch | ask=Que veut dire ce mot ? | hint=re- au début : encore une fois.
 -- aide
-relire | hint=J’entends « lire » : je lis encore une fois. | lire encore une fois | ne plus lire
-revoir | hint=J’entends « voir » : je vois encore une fois. | voir encore une fois | ne rien voir
+relire | hint=J’entends « lire » : je lis encore une fois. | lire encore une fois | lire pour la première fois
+revoir | hint=J’entends « voir » : je vois encore une fois. | voir encore une fois | voir pour la première fois
 rejouer | hint=J’entends « jouer » : je joue encore une fois. | jouer encore une fois | finir de jouer
-recompter | hint=J’entends « compter » : je compte encore une fois. | compter encore une fois | ne pas compter
-replier | hint=J’entends « plier » : je plie encore une fois. | plier encore une fois | ouvrir en grand
-redire | hint=J’entends « dire » : je dis encore une fois. | dire encore une fois | ne rien dire
+recompter | hint=J’entends « compter » : je compte encore une fois. | compter encore une fois | compter pour la première fois
+replier | hint=J’entends « plier » : je plie encore une fois. | plier encore une fois | ouvrir le papier en grand
+redire | hint=J’entends « dire » : je dis encore une fois. | dire encore une fois | ne plus rien dire à personne
 -- seul
-recoller | coller encore une fois | enlever la colle
-refermer | fermer encore une fois | ouvrir
-remonter | monter encore une fois | descendre
-recopier | copier encore une fois | effacer
-repeindre | peindre encore une fois | enlever la peinture
-replanter | planter encore une fois | arracher
-relancer | lancer encore une fois | attraper
-relaver | laver encore une fois | salir
-recoudre | coudre encore une fois | couper le fil
-regonfler | gonfler encore une fois | crever
-recouper | couper encore une fois | coller
-redemander | demander encore une fois | répondre
-revenir | venir encore une fois | partir
-remettre | mettre encore une fois | enlever
-redessiner | dessiner encore une fois | gommer
-reprendre | prendre encore une fois | laisser
-rechanter | chanter encore une fois | se taire
-recommencer | commencer encore une fois | arrêter
-redonner | donner encore une fois | garder
-réécouter | écouter encore une fois | ne pas écouter
+recoller | coller encore une fois | enlever toute la colle
+refermer | fermer encore une fois | ouvrir la porte et la fenêtre
+remonter | monter encore une fois | descendre tout en bas
+recopier | copier encore une fois | effacer tous les mots écrits
+repeindre | peindre encore une fois | peindre pour la première fois
+replanter | planter encore une fois | planter pour la première fois
+relancer | lancer encore une fois | attraper le ballon avec la main
+relaver | laver encore une fois | salir avec de la boue
+recoudre | coudre encore une fois | couper le fil avec des ciseaux
+regonfler | gonfler encore une fois | enlever l’air du ballon
+recouper | couper encore une fois | coller les morceaux ensemble
+redemander | demander encore une fois | donner la bonne réponse
+revenir | venir encore une fois | venir pour la première fois
+remettre | mettre encore une fois | enlever son manteau
+redessiner | dessiner encore une fois | dessiner pour la première fois
+reprendre | prendre encore une fois | laisser tout sur la table
+rechanter | chanter encore une fois | se taire pendant la chanson
+recommencer | commencer encore une fois | s’arrêter avant la fin
+redonner | donner encore une fois | garder tout pour soi
+réécouter | écouter encore une fois | écouter pour la première fois
 -- corrige
 Tom relit son livre. | ask=Combien de fois a-t-il lu ce livre ? | hint=re- : encore une fois. | plus d’une fois | une seule fois
 Je recolle l’image. | ask=Quel petit mot est caché dans « recolle » ? | hint=J’enlève re-. | colle | école | corde
@@ -111,33 +111,33 @@ un vendeur | une personne | un arbre
 
 == Plus petit | ch | ask=Quel mot va bien ? | hint=-ette à la fin : petit. | fill=hl
 -- aide
-Une petite maison, c’est une ___. | hint=maison + ette. | maisonnette | maison | chemise
-Une petite cloche, c’est une ___. | hint=cloche + ette. | clochette | cloche | poche
-Une petite jupe, c’est une ___. | hint=jupe + ette. | jupette | jupe | soupe
+Une petite maison, c’est une ___. | hint=maison + ette. | maisonnette | maison | trottinette
+Une petite cloche, c’est une ___. | hint=cloche + ette. | clochette | cloche | fourchette
+Une petite jupe, c’est une ___. | hint=jupe + ette. | jupette | jupe | chaussette
 Une petite poche, c’est une ___. | hint=poche + ette. | pochette | poche | cloche
-Une petite boule, c’est une ___. | hint=boule + ette. | boulette | boule | poule
-Une petite chanson, c’est une ___. | hint=chanson + ette. | chansonnette | chanson | maison
+Une petite boule, c’est une ___. | hint=boule + ette. | boulette | boule | brouette
+Une petite chanson, c’est une ___. | hint=chanson + ette. | chansonnette | chanson | marionnette
 -- seul
-Une petite pièce de monnaie, c’est une ___. | piécette | pièce | niche
-Une petite statue, c’est une ___. | statuette | statue | tortue
-Une petite tarte, c’est une ___. | tartelette | tarte | carte
-Une petite fleur, c’est une ___. | fleurette | fleur | peur
-Une petite planche, c’est une ___. | planchette | planche | branche
-Une petite poule, c’est une ___. | poulette | poule | boule
-Une petite affiche, c’est une ___. | affichette | affiche | fiche
-Une petite caisse, c’est une ___. | caissette | caisse | classe
-Une petite hache, c’est une ___. | hachette | hache | vache
-Une petite bûche, c’est une ___. | bûchette | bûche | ruche
-Une petite voiture, c’est une ___. | voiturette | voiture | peinture
-Une petite chaîne, c’est une ___. | chaînette | chaîne | laine
-Une petite corde, c’est une ___. | cordelette | corde | porte
-Une petite boucle, c’est une ___. | bouclette | boucle | bouche
-Une petite goutte, c’est une ___. | gouttelette | goutte | route
-Une petite branche, c’est une ___. | branchette | branche | planche
-Une petite vache, c’est une ___. | vachette | vache | hache
-Une petite chambre, c’est une ___. | chambrette | chambre | jambe
-Une petite histoire, c’est une ___. | historiette | histoire | poire
-Une petite barque, c’est une ___. | barquette | barque | marque
+Une petite pièce de monnaie, c’est une ___. | piécette | pièce | fourchette
+Une petite statue, c’est une ___. | statuette | statue | trottinette
+Une petite tarte, c’est une ___. | tartelette | tarte | serviette
+Une petite fleur, c’est une ___. | fleurette | fleur | allumette
+Une petite planche, c’est une ___. | planchette | planche | bicyclette
+Une petite poule, c’est une ___. | poulette | poule | chaussette
+Une petite affiche, c’est une ___. | affichette | affiche | étiquette
+Une petite caisse, c’est une ___. | caissette | caisse | fourchette
+Une petite hache, c’est une ___. | hachette | hache | noisette
+Une petite bûche, c’est une ___. | bûchette | bûche | raquette
+Une petite voiture, c’est une ___. | voiturette | voiture | trottinette
+Une petite chaîne, c’est une ___. | chaînette | chaîne | chaussette
+Une petite corde, c’est une ___. | cordelette | corde | bicyclette
+Une petite boucle, c’est une ___. | bouclette | boucle | barrette
+Une petite goutte, c’est une ___. | gouttelette | goutte | serviette
+Une petite branche, c’est une ___. | branchette | branche | brouette
+Une petite vache, c’est une ___. | vachette | vache | mouette
+Une petite chambre, c’est une ___. | chambrette | chambre | clochette
+Une petite histoire, c’est une ___. | historiette | histoire | devinette
+Une petite barque, c’est une ___. | barquette | barque | trottinette
 -- corrige
 une clochette | ask=Que veut dire ce mot ? | fill= | hint=-ette : petit. | une petite cloche | une grande cloche | une cloche rouge
 une maisonnette | ask=Que veut dire ce mot ? | fill= | hint=-ette : petit. | une petite maison | une grande maison | une maison vide

@@ -252,37 +252,37 @@ Tu parles ___ ton frère. | à | ce | ces
 ___ fleurs sentent bon. | Ces | Cette | À
 == Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Je vérifie chaque mot.
 -- aide
-___ ours est énorme. | hint=« ours » commence par une voyelle : cet. | Cet | Ce
-___ île est déserte. | hint=« une île » : féminin → cette. | Cette | Cet
-___ hôpital est neuf. | hint=« hôpital » : le h ne se prononce pas → cet. | Cet | Ce
+___ ours est énorme. | hint=« ours » commence par une voyelle : cet. | Cet | Ce | Cette
+___ île est déserte. | hint=« une île » : féminin → cette. | Cette | Ce | Cet
+___ hôpital est neuf. | hint=« hôpital » : le h ne se prononce pas → cet. | Cet | Ce | Cette
 Ces ___ sont mûrs. | hint=Après ces : un nom au pluriel. | fruits | fruit
 ___ bientôt ! | hint=En début de phrase, À s’écrit avec son accent. | À | A
-___ armoire est lourde. | hint=« une armoire » : féminin → cette. | Cette | Cet
+___ armoire est lourde. | hint=« une armoire » : féminin → cette. | Cette | Ce | Cet
 -- seul
-___ oiseau siffle. | Cet | Ce
-___ idée est géniale. | Cette | Cet
+___ oiseau siffle. | Cet | Ce | Cette
+___ idée est géniale. | Cette | Ce | Cet
 Ces ___ sont sales. | assiettes | assiette
-___ homme porte un chapeau. | Cet | Ce
-___ autruche court vite. | Cette | Cet
+___ homme porte un chapeau. | Cet | Ce | Cette
+___ autruche court vite. | Cette | Ce | Cet
 ___ tout à l’heure ! | À | A
-Ces ___ sont pointus. | crayons | crayon
-___ hôtel est complet. | Cet | Ce
-___ horloge sonne. | Cette | Cet
-___ éléphant barrit. | Cet | Ce
+Ce ___ est pointu. | crayon | crayons
+___ hôtel est complet. | Cet | Ce | Cette
+___ horloge sonne. | Cette | Ce | Cet
+___ éléphant barrit. | Cet | Ce | Cette
 Ces ___ miaulent. | chats | chat
-___ affiche est déchirée. | Cette | Cet
+___ affiche est déchirée. | Cette | Ce | Cet
 ___ lundi ! | À | A
-___ escalier est raide. | Cet | Ce
-___ abeille butine. | Cette | Cet
-Ces ___ roulent vite. | voitures | voiture
-___ habitant est gentil. | Cet | Ce
-___ odeur est agréable. | Cette | Cet
-___ insecte pique. | Cet | Ce
+___ hibou dort le jour. | Ce | Cet | Cette
+___ abeille butine. | Cette | Ce | Cet
+Cette ___ roule vite. | voiture | voitures
+___ habitant est gentil. | Cet | Ce | Cette
+___ odeur est agréable. | Cette | Ce | Cet
+___ moustique pique. | Ce | Cet | Cette
 Ces ___ sont fermées. | portes | porte
 -- corrige
-___ arbre est très vieux. | fill=t | Cet | Ce
-___ image est belle. | fill=t | Cette | Cet
+___ arbre est très vieux. | fill=t | Cet | Ce | Cette
+___ image est belle. | fill=t | Cette | Ce | Cet
 Ces ___ sont en retard. | fill=t | trains | train
-___ orage fait peur. | fill=t | Cet | Ce
-___ église est ancienne. | fill=t | Cette | Cet
-___ ogre est terrible. | fill=t | Cet | Ce
+___ orage fait peur. | fill=t | Cet | Ce | Cette
+___ église est ancienne. | fill=t | Cette | Ce | Cet
+___ géant est terrible. | fill=t | Ce | Cet | Cette

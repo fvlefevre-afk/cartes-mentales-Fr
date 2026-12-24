@@ -32,7 +32,7 @@ un chien obéissant | fill= | ask=Pourquoi « obéissant » finit-il par un t ? 
 un loup gourmand | fill= | ask=Pourquoi « gourmand » finit-il par un d ? | Parce qu’on dit « gourmande ». | Parce qu’on entend le d dans « gourmand ». | Parce que les mots finissent toujours par un d.
 un sac lourd | fill= | ask=Pourquoi « lourd » finit-il par un d ? | Parce qu’on dit « lourde ». | Parce qu’on entend le d dans « lourd ». | Parce que les mots finissent toujours par un d.
 un chat gras | fill= | ask=Pourquoi « gras » finit-il par un s ? | Parce qu’on dit « grasse ». | Parce qu’on entend le s dans « gras ». | Parce que les mots finissent toujours par un s.
-un fromage frais | fill= | ask=Pourquoi « frais » finit-il par un s ? | Parce qu’on dit « fraîche ». | Parce qu’on entend le s dans « frais ». | Parce que les mots finissent toujours par un s.
+un garçon surpris | fill= | ask=Pourquoi « surpris » finit-il par un s ? | Parce qu’on dit « surprise ». | Parce qu’on entend le s dans « surpris ». | Parce qu’on dit « très surpris ».
 un chemin court | fill= | ask=Pourquoi « court » finit-il par un t ? | Parce qu’on dit « courte ». | Parce qu’on entend le t dans « court ». | Parce que les mots finissent toujours par un t.
 
 == Dans la famille | ch | ask=Quelle lettre muette à la fin ? | fill=hl | hint=Je dis le mot au féminin, ou un mot de la même famille.
@@ -74,40 +74,40 @@ un fruit | fill= | ask=Pourquoi « fruit » finit-il par un t ? | Parce qu’on 
 
 == Je prouve | ch | hint=Je dis le mot qui fait entendre la lettre.
 -- aide
-un chemin étroit | fill= | ask=Pourquoi « étroit » finit-il par un t ? | hint=Je dis « étroite » : j’entends le t. | Parce qu’on dit « étroite ». | Parce qu’on entend le t dans « étroit ». | Parce que les mots finissent toujours par un t.
-un bond | fill= | ask=Pourquoi « bond » finit-il par un d ? | hint=Je dis « bondir » : j’entends le d. | Parce qu’on dit « bondir ». | Parce qu’on entend le d dans « bond ». | Parce que les mots finissent toujours par un d.
-un escargot lent | fill= | ask=Pourquoi « lent » finit-il par un t ? | hint=Je dis « lente » : j’entends le t. | Parce qu’on dit « lente ». | Parce qu’on entend le t dans « lent ». | Parce que les mots finissent toujours par un t.
-un loup méchant | fill= | ask=Pourquoi « méchant » finit-il par un t ? | hint=Je dis « méchante » : j’entends le t. | Parce qu’on dit « méchante ». | Parce qu’on entend le t dans « méchant ». | Parce que les mots finissent toujours par un t.
-un coup | fill= | ask=Pourquoi « coup » finit-il par un p ? | hint=Je dis « couper » : j’entends le p. | Parce qu’on dit « couper ». | Parce qu’on entend le p dans « coup ». | Parce que les mots finissent toujours par un p.
-il est grand | fill= | ask=Pourquoi « grand » finit-il par un d ? | hint=Je dis « grande » : j’entends le d. | Parce qu’on dit « grande ». | Parce qu’on entend le d dans « grand ». | Parce que les mots finissent toujours par un d.
+un chemin étroit | fill= | ask=Pourquoi « étroit » finit-il par un t ? | hint=Je dis « étroite » : j’entends le t. | Parce qu’on dit « étroite ». | Parce qu’on dit « étroits ». | Parce qu’on dit « tarte ».
+un bond | fill= | ask=Pourquoi « bond » finit-il par un d ? | hint=Je dis « bondir » : j’entends le d. | Parce qu’on dit « bondir ». | Parce qu’on entend le d dans « bond ». | Parce qu’on dit « des bonds ».
+un escargot lent | fill= | ask=Pourquoi « lent » finit-il par un t ? | hint=Je dis « lente » : j’entends le t. | Parce qu’on dit « lente ». | Parce qu’on entend le t dans « lent ». | Parce qu’on dit « très lent ».
+un loup méchant | fill= | ask=Pourquoi « méchant » finit-il par un t ? | hint=Je dis « méchante » : j’entends le t. | Parce qu’on dit « méchante ». | Parce qu’on dit « méchants ». | Parce qu’on dit « chanter ».
+un coup | fill= | ask=Pourquoi « coup » finit-il par un p ? | hint=Je dis « couper » : j’entends le p. | Parce qu’on dit « couper ». | Parce qu’on entend le p dans « coup ». | Parce qu’on dit « des coups ».
+il est grand | fill= | ask=Pourquoi « grand » finit-il par un d ? | hint=Je dis « grande » : j’entends le d. | Parce qu’on dit « grande ». | Parce qu’on entend le d dans « grand ». | Parce qu’on dit « très grand ».
 -- seul
-un mur haut | fill= | ask=Pourquoi « haut » finit-il par un t ? | Parce qu’on dit « haute ». | Parce qu’on entend le t dans « haut ». | Parce que les mots finissent toujours par un t.
-un banc | fill= | ask=Pourquoi « banc » finit-il par un c ? | Parce qu’on dit « la banquette ». | Parce qu’on entend le c dans « banc ». | Parce que les mots finissent toujours par un c.
-un pot | fill= | ask=Pourquoi « pot » finit-il par un t ? | Parce qu’on dit « le potier ». | Parce qu’on entend le t dans « pot ». | Parce que les mots finissent toujours par un t.
-un garçon blond | fill= | ask=Pourquoi « blond » finit-il par un d ? | Parce qu’on dit « blonde ». | Parce qu’on entend le d dans « blond ». | Parce que les mots finissent toujours par un d.
-il est petit | fill= | ask=Pourquoi « petit » finit-il par un t ? | Parce qu’on dit « petite ». | Parce qu’on entend le t dans « petit ». | Parce que les mots finissent toujours par un t.
-un début | fill= | ask=Pourquoi « début » finit-il par un t ? | Parce qu’on dit « débuter ». | Parce qu’on entend le t dans « début ». | Parce que les mots finissent toujours par un t.
-le transport | fill= | ask=Pourquoi « transport » finit-il par un t ? | Parce qu’on dit « transporter ». | Parce qu’on entend le t dans « transport ». | Parce que les mots finissent toujours par un t.
-un chien gourmand | fill= | ask=Pourquoi « gourmand » finit-il par un d ? | Parce qu’on dit « gourmande ». | Parce qu’on entend le d dans « gourmand ». | Parce que les mots finissent toujours par un d.
-un saut | fill= | ask=Pourquoi « saut » finit-il par un t ? | Parce qu’on dit « sauter ». | Parce qu’on entend le t dans « saut ». | Parce que les mots finissent toujours par un t.
-un enfant bavard | fill= | ask=Pourquoi « bavard » finit-il par un d ? | Parce qu’on dit « bavarde ». | Parce qu’on entend le d dans « bavard ». | Parce que les mots finissent toujours par un d.
-le sport | fill= | ask=Pourquoi « sport » finit-il par un t ? | Parce qu’on dit « sportif ». | Parce qu’on entend le t dans « sport ». | Parce que les mots finissent toujours par un t.
-un clown amusant | fill= | ask=Pourquoi « amusant » finit-il par un t ? | Parce qu’on dit « amusante ». | Parce qu’on entend le t dans « amusant ». | Parce que les mots finissent toujours par un t.
-le retard | fill= | ask=Pourquoi « retard » finit-il par un d ? | Parce qu’on dit « retarder ». | Parce qu’on entend le d dans « retard ». | Parce que les mots finissent toujours par un d.
-un rat | fill= | ask=Pourquoi « rat » finit-il par un t ? | Parce qu’on dit « le raton ». | Parce qu’on entend le t dans « rat ». | Parce que les mots finissent toujours par un t.
-un tapis | fill= | ask=Pourquoi « tapis » finit-il par un s ? | Parce qu’on dit « tapisser ». | Parce qu’on entend le s dans « tapis ». | Parce que les mots finissent toujours par un s.
-un pull épais | fill= | ask=Pourquoi « épais » finit-il par un s ? | Parce qu’on dit « épaisse ». | Parce qu’on entend le s dans « épais ». | Parce que les mots finissent toujours par un s.
-un goût | fill= | ask=Pourquoi « goût » finit-il par un t ? | Parce qu’on dit « goûter ». | Parce qu’on entend le t dans « goût ». | Parce que les mots finissent toujours par un t.
-un sanglot | fill= | ask=Pourquoi « sanglot » finit-il par un t ? | Parce qu’on dit « sangloter ». | Parce qu’on entend le t dans « sanglot ». | Parce que les mots finissent toujours par un t.
-un garçon intelligent | fill= | ask=Pourquoi « intelligent » finit-il par un t ? | Parce qu’on dit « intelligente ». | Parce qu’on entend le t dans « intelligent ». | Parce que les mots finissent toujours par un t.
-un ami absent | fill= | ask=Pourquoi « absent » finit-il par un t ? | Parce qu’on dit « absente ». | Parce qu’on entend le t dans « absent ». | Parce que les mots finissent toujours par un t.
+un mur haut | fill= | ask=Pourquoi « haut » finit-il par un t ? | Parce qu’on dit « haute ». | Parce qu’on entend le t dans « haut ». | Parce qu’on dit « très haut ».
+un banc | fill= | ask=Pourquoi « banc » finit-il par un c ? | Parce qu’on dit « la banquette ». | Parce qu’on dit « bancs ». | Parce qu’on dit « bouquet ».
+un pot | fill= | ask=Pourquoi « pot » finit-il par un t ? | Parce qu’on dit « le potier ». | Parce qu’on entend le t dans « pot ». | Parce qu’on dit « des pots ».
+un garçon blond | fill= | ask=Pourquoi « blond » finit-il par un d ? | Parce qu’on dit « blonde ». | Parce qu’on entend le d dans « blond ». | Parce qu’on dit « très blond ».
+il est petit | fill= | ask=Pourquoi « petit » finit-il par un t ? | Parce qu’on dit « petite ». | Parce qu’on entend le t dans « petit ». | Parce qu’on dit « très petit ».
+un début | fill= | ask=Pourquoi « début » finit-il par un t ? | Parce qu’on dit « débuter ». | Parce qu’on entend le t dans « début ». | Parce qu’on dit « des débuts ».
+le transport | fill= | ask=Pourquoi « transport » finit-il par un t ? | Parce qu’on dit « transporter ». | Parce qu’on dit « transports ». | Parce qu’on dit « sortir ».
+un chien gourmand | fill= | ask=Pourquoi « gourmand » finit-il par un d ? | Parce qu’on dit « gourmande ». | Parce qu’on dit « gourmands ». | Parce qu’on dit « commander ».
+un saut | fill= | ask=Pourquoi « saut » finit-il par un t ? | Parce qu’on dit « sauter ». | Parce qu’on entend le t dans « saut ». | Parce qu’on dit « des sauts ».
+un enfant bavard | fill= | ask=Pourquoi « bavard » finit-il par un d ? | Parce qu’on dit « bavarde ». | Parce qu’on entend le d dans « bavard ». | Parce qu’on dit « très bavard ».
+le sport | fill= | ask=Pourquoi « sport » finit-il par un t ? | Parce qu’on dit « sportif ». | Parce qu’on dit « sport ». | Parce qu’on dit « sortir ».
+un clown amusant | fill= | ask=Pourquoi « amusant » finit-il par un t ? | Parce qu’on dit « amusante ». | Parce qu’on dit « amusants ». | Parce qu’on dit « santé ».
+le retard | fill= | ask=Pourquoi « retard » finit-il par un d ? | Parce qu’on dit « retarder ». | Parce qu’on dit « retards ». | Parce qu’on dit « regarder ».
+un rat | fill= | ask=Pourquoi « rat » finit-il par un t ? | Parce qu’on dit « le raton ». | Parce qu’on entend le t dans « rat ». | Parce qu’on dit « des rats ».
+un tapis | fill= | ask=Pourquoi « tapis » finit-il par un s ? | Parce qu’on dit « tapisser ». | Parce qu’on entend le s dans « tapis ». | Parce qu’on dit « deux tapis ».
+un pull épais | fill= | ask=Pourquoi « épais » finit-il par un s ? | Parce qu’on dit « épaisse ». | Parce qu’on entend le s dans « épais ». | Parce qu’on dit « très épais ».
+un goût | fill= | ask=Pourquoi « goût » finit-il par un t ? | Parce qu’on dit « goûter ». | Parce qu’on dit « goûts ». | Parce qu’on dit « goutte ».
+un sanglot | fill= | ask=Pourquoi « sanglot » finit-il par un t ? | Parce qu’on dit « sangloter ». | Parce qu’on dit « sanglots ». | Parce qu’on dit « glouton ».
+un garçon intelligent | fill= | ask=Pourquoi « intelligent » finit-il par un t ? | Parce qu’on dit « intelligente ». | Parce qu’on dit « intelligents ». | Parce qu’on dit « tente ».
+un ami absent | fill= | ask=Pourquoi « absent » finit-il par un t ? | Parce qu’on dit « absente ». | Parce qu’on dit « absents ». | Parce qu’on dit « sentir ».
 -- corrige
-le nord | fill= | ask=Pourquoi « nord » finit-il par un d ? | Parce qu’on dit « nordique ». | Parce qu’on entend le d dans « nord ». | Parce que les mots finissent toujours par un d.
-un renard | fill= | ask=Pourquoi « renard » finit-il par un d ? | Parce qu’on dit « le renardeau ». | Parce qu’on entend le d dans « renard ». | Parce que les mots finissent toujours par un d.
-un chat gris | fill= | ask=Pourquoi « gris » finit-il par un s ? | Parce qu’on dit « grise ». | Parce qu’on entend le s dans « gris ». | Parce que les mots finissent toujours par un s.
-un garçon content | fill= | ask=Pourquoi « content » finit-il par un t ? | Parce qu’on dit « contente ». | Parce qu’on entend le t dans « content ». | Parce que les mots finissent toujours par un t.
-un oncle anglais | fill= | ask=Pourquoi « anglais » finit-il par un s ? | Parce qu’on dit « anglaise ». | Parce qu’on entend le s dans « anglais ». | Parce que les mots finissent toujours par un s.
-un écrit | fill= | ask=Pourquoi « écrit » finit-il par un t ? | Parce qu’on dit « écrite ». | Parce qu’on entend le t dans « écrit ». | Parce que les mots finissent toujours par un t.
+le nord | fill= | ask=Pourquoi « nord » finit-il par un d ? | Parce qu’on dit « nordique ». | Parce qu’on dit « nord ». | Parce qu’on dit « corde ».
+un renard | fill= | ask=Pourquoi « renard » finit-il par un d ? | Parce qu’on dit « le renardeau ». | Parce qu’on dit « renards ». | Parce qu’on dit « regarder ».
+un chat gris | fill= | ask=Pourquoi « gris » finit-il par un s ? | Parce qu’on dit « grise ». | Parce qu’on entend le s dans « gris ». | Parce qu’on dit « très gris ».
+un garçon content | fill= | ask=Pourquoi « content » finit-il par un t ? | Parce qu’on dit « contente ». | Parce qu’on dit « contents ». | Parce qu’on dit « conter ».
+un oncle anglais | fill= | ask=Pourquoi « anglais » finit-il par un s ? | Parce qu’on dit « anglaise ». | Parce qu’on entend le s dans « anglais ». | Parce qu’on dit « en anglais ».
+un écrit | fill= | ask=Pourquoi « écrit » finit-il par un t ? | Parce qu’on dit « écrite ». | Parce qu’on entend le t dans « écrit ». | Parce qu’on dit « des écrits ».
 
 == Je m’entraîne encore | ch | ask=Quelle lettre muette à la fin ? | fill=hl | hint=Je dis le mot au féminin, ou un mot de la même famille.
 -- aide

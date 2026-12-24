@@ -37,39 +37,39 @@
 
 == L’article | ch | hint=Je lis l’article : il dit le sens du mot.
 -- aide
-— | ask=Dans le dictionnaire, que veut dire « banquise » ? | hint=L’article dit : « banquise » : mer gelée près des pôles. | mer gelée près des pôles | plage de sable | forêt de sapins
-— | ask=Dans le dictionnaire, que veut dire « prairie » ? | hint=L’article dit : « prairie » : grand terrain couvert d’herbe. | grand terrain couvert d’herbe | grande forêt | ville à la campagne
-— | ask=Dans le dictionnaire, que veut dire « étable » ? | hint=L’article dit : « étable » : bâtiment où vivent les vaches. | bâtiment où vivent les vaches | cabane du berger | garage à tracteur
-— | ask=Dans le dictionnaire, que veut dire « caravane » ? | hint=L’article dit : « caravane » : logement sur roues tirée par une voiture. | logement sur roues tirée par une voiture | grand camion | petit train
-— | ask=Dans le dictionnaire, que veut dire « chaumière » ? | hint=L’article dit : « chaumière » : petite habitation au toit de paille. | petite habitation au toit de paille | grand château | immeuble en ville
-— | ask=Dans le dictionnaire, que veut dire « quai » ? | hint=L’article dit : « quai » : bord où s’arrêtent les bateaux ou les trains. | bord où s’arrêtent les bateaux ou les trains | toit de la gare | ticket de bus
+— | ask=Dans le dictionnaire, que veut dire « banquise » ? | hint=L’article dit : « banquise » : mer gelée près des pôles. | mer gelée près des pôles | plage de sable au bord de la mer | forêt de sapins
+— | ask=Dans le dictionnaire, que veut dire « prairie » ? | hint=L’article dit : « prairie » : grand terrain couvert d’herbe. | grand terrain couvert d’herbe | grande forêt | village entouré de champs et de bois
+— | ask=Dans le dictionnaire, que veut dire « étable » ? | hint=L’article dit : « étable » : bâtiment où vivent les vaches. | bâtiment où vivent les vaches | cabane du berger | bâtiment où l’on range le tracteur
+— | ask=Dans le dictionnaire, que veut dire « caravane » ? | hint=L’article dit : « caravane » : logement sur roues tiré par une voiture. | logement sur roues tiré par une voiture | grand camion qui livre des colis | petit train
+— | ask=Dans le dictionnaire, que veut dire « chaumière » ? | hint=L’article dit : « chaumière » : petite habitation au toit de paille. | petite habitation au toit de paille | grand château entouré d’eau et de murs | immeuble en ville
+— | ask=Dans le dictionnaire, que veut dire « quai » ? | hint=L’article dit : « quai » : bord où s’arrêtent les bateaux ou les trains. | bord où s’arrêtent les bateaux ou les trains | toit de la gare qui protège de la pluie | ticket de bus
 -- seul
 — | ask=Dans le dictionnaire, que veut dire « saumon » ? | grand poisson | petit oiseau | insecte des bois
-— | ask=Dans le dictionnaire, que veut dire « grotte » ? | trou profond dans la roche | cabane en bois | tour de château
+— | ask=Dans le dictionnaire, que veut dire « grotte » ? | trou profond dans la roche | cabane en bois dans la forêt | tour de château
 — | ask=Dans le dictionnaire, que veut dire « louveteau » ? | petit du loup | petit du lion | grand loup gris
-— | ask=Dans le dictionnaire, que veut dire « cartable » ? | sac pour porter ses affaires d’école | boîte pour les crayons | livre de lecture
-— | ask=Dans le dictionnaire, que veut dire « falaise » ? | grand rocher à pic au bord de la mer | plage de sable fin | petite colline
-— | ask=Dans le dictionnaire, que veut dire « violon » ? | instrument de musique à cordes | instrument à vent | tambour africain
-— | ask=Dans le dictionnaire, que veut dire « potager » ? | jardin où l’on fait pousser des légumes | jardin plein de fleurs | grande forêt
-— | ask=Dans le dictionnaire, que veut dire « fanfare » ? | groupe de musiciens qui jouent en marchant | chanteur seul | salle de concert
-— | ask=Dans le dictionnaire, que veut dire « grenier » ? | pièce tout en haut, sous le toit | pièce sous la terre | jardin public
-— | ask=Dans le dictionnaire, que veut dire « tanière » ? | abri d’une bête sauvage | nid d’un oiseau | cour de la ferme
-— | ask=Dans le dictionnaire, que veut dire « épouvantail » ? | faux bonhomme qui fait peur aux oiseaux | jouet d’enfant | statue de jardin
-— | ask=Dans le dictionnaire, que veut dire « marmite » ? | grande casserole avec un couvercle | petite assiette | cuillère en bois
-— | ask=Dans le dictionnaire, que veut dire « hérisson » ? | petit animal couvert de piquants | gros oiseau | poisson plat
-— | ask=Dans le dictionnaire, que veut dire « lavabo » ? | petit bassin pour se laver les mains | grande baignoire | machine à laver
-— | ask=Dans le dictionnaire, que veut dire « pelouse » ? | terrain couvert d’herbe courte | champ de blé | chemin de terre
-— | ask=Dans le dictionnaire, que veut dire « volcan » ? | montagne qui crache du feu | grande vague | lac gelé
-— | ask=Dans le dictionnaire, que veut dire « oasis » ? | endroit avec de l’eau dans le désert | île au milieu de la mer | grande ville
-— | ask=Dans le dictionnaire, que veut dire « girouette » ? | objet qui montre d’où vient le vent | cloche d’église | toit pointu
-— | ask=Dans le dictionnaire, que veut dire « igloo » ? | abri fait de blocs de neige | tente de camping | cabane dans un arbre
-— | ask=Dans le dictionnaire, que veut dire « cigale » ? | insecte qui chante l’été | oiseau de nuit | petite grenouille
+— | ask=Dans le dictionnaire, que veut dire « cartable » ? | sac pour porter ses affaires d’école | boîte pour ranger ses crayons de couleur | livre de lecture
+— | ask=Dans le dictionnaire, que veut dire « falaise » ? | grand rocher à pic au bord de la mer | longue plage de sable fin au bord de la mer | petite colline
+— | ask=Dans le dictionnaire, que veut dire « violon » ? | instrument de musique à cordes | instrument dans lequel on souffle | tambour africain
+— | ask=Dans le dictionnaire, que veut dire « potager » ? | jardin où l’on fait pousser des légumes | jardin où l’on cueille des fleurs | grande forêt
+— | ask=Dans le dictionnaire, que veut dire « fanfare » ? | groupe de musiciens qui jouent en marchant | chanteur seul | salle où l’on va écouter de la musique
+— | ask=Dans le dictionnaire, que veut dire « grenier » ? | pièce tout en haut, sous le toit | pièce sous la terre, où il fait frais | jardin public
+— | ask=Dans le dictionnaire, que veut dire « tanière » ? | abri d’une bête sauvage | nid d’un oiseau en haut d’un arbre | cour de la ferme
+— | ask=Dans le dictionnaire, que veut dire « épouvantail » ? | faux bonhomme qui fait peur aux oiseaux | jouet d’enfant | statue en pierre qui décore un jardin
+— | ask=Dans le dictionnaire, que veut dire « marmite » ? | grande casserole avec un couvercle | petite assiette pour manger le dessert | cuillère en bois
+— | ask=Dans le dictionnaire, que veut dire « hérisson » ? | petit animal couvert de piquants | gros oiseau qui chasse la nuit | poisson plat
+— | ask=Dans le dictionnaire, que veut dire « lavabo » ? | petit bassin pour se laver les mains | grande baignoire | machine qui lave le linge de la maison
+— | ask=Dans le dictionnaire, que veut dire « pelouse » ? | terrain couvert d’herbe courte | champ où l’on fait pousser du blé | chemin de terre
+— | ask=Dans le dictionnaire, que veut dire « volcan » ? | montagne qui crache du feu | grande vague qui recouvre la plage | lac gelé
+— | ask=Dans le dictionnaire, que veut dire « oasis » ? | endroit avec de l’eau dans le désert | petite île perdue au milieu de la mer | grande ville
+— | ask=Dans le dictionnaire, que veut dire « girouette » ? | objet qui montre d’où vient le vent | cloche qui sonne en haut d’une église | toit pointu
+— | ask=Dans le dictionnaire, que veut dire « igloo » ? | abri fait de blocs de neige | tente de camping | cabane en haut d’un arbre
+— | ask=Dans le dictionnaire, que veut dire « cigale » ? | insecte qui chante l’été | oiseau qui chante la nuit | petite grenouille
 -- corrige
-— | ask=Dans le dictionnaire, que veut dire « phare » ? | tour qui éclaire la mer la nuit | grand bateau | port de pêche
-— | ask=Dans le dictionnaire, que veut dire « mairie » ? | bâtiment où travaille le maire | grande école | magasin de jouets
+— | ask=Dans le dictionnaire, que veut dire « phare » ? | tour qui éclaire la mer la nuit | grand bateau qui transporte des voitures | port de pêche
+— | ask=Dans le dictionnaire, que veut dire « mairie » ? | bâtiment où travaille le maire | bâtiment où apprennent les élèves | magasin de jouets
 — | ask=Dans le dictionnaire, que veut dire « boussole » ? | objet qui indique le nord | objet qui donne l’heure | objet qui mesure la chaleur
 — | ask=Dans le dictionnaire, que veut dire « moisson » ? | récolte des céréales | plantation d’arbres | fête du village
-— | ask=Dans le dictionnaire, que veut dire « hangar » ? | grand abri pour ranger le matériel | petite cabane d’enfant | château de luxe
+— | ask=Dans le dictionnaire, que veut dire « hangar » ? | grand abri pour ranger le matériel | petite cabane où jouent les enfants | château de luxe
 — | ask=Dans le dictionnaire, que veut dire « écurie » ? | endroit où vivent les chevaux | endroit où vivent les poules | immeuble de ville
 
 == Je cherche | ch | hint=Mêmes premières lettres : je regarde la suivante.

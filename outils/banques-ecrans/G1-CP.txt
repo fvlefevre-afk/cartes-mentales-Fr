@@ -74,40 +74,40 @@ La princesse danse | fill= | un point | un point d’interrogation | une virgule
 
 == Des mots qui disent quelque chose | ch | ask=Laquelle est une phrase ? | hint=Une phrase dit qui fait quoi.
 -- aide
-— | hint=« Lucas saute dans la flaque. » dit qui fait quoi : c’est une phrase. | Lucas saute dans la flaque. | un gros ballon
-— | hint=« Le soleil brille. » dit qui fait quoi : c’est une phrase. | Le soleil brille. | la petite maison
-— | hint=« Nina boit du lait. » dit qui fait quoi : c’est une phrase. | Nina boit du lait. | un chien noir
-— | hint=« Le lapin a de grandes oreilles. » dit qui fait quoi : c’est une phrase. | Le lapin a de grandes oreilles. | une belle fleur
-— | hint=« Papi coupe le pain. » dit qui fait quoi : c’est une phrase. | Papi coupe le pain. | le vélo bleu
-— | hint=« La vache donne du lait. » dit qui fait quoi : c’est une phrase. | La vache donne du lait. | une grande tour
+— | hint=« Lucas saute dans la flaque. » dit qui fait quoi : c’est une phrase. | Lucas saute dans la flaque. | un gros ballon rouge et bleu
+— | hint=« Le soleil brille. » dit qui fait quoi : c’est une phrase. | Le soleil brille. | la petite maison en bois
+— | hint=« Nina boit du lait. » dit qui fait quoi : c’est une phrase. | Nina boit du lait. | un chien noir et blanc
+— | hint=« Le lapin a de grandes oreilles. » dit qui fait quoi : c’est une phrase. | Le lapin a de grandes oreilles. | une belle fleur dans le jardin
+— | hint=« Papi coupe le pain. » dit qui fait quoi : c’est une phrase. | Papi coupe le pain. | le vélo bleu de mon frère
+— | hint=« La vache donne du lait. » dit qui fait quoi : c’est une phrase. | La vache donne du lait. | une très grande tour
 -- seul
-— | Le train part à midi. | le pain chaud
-— | Inès dessine une fleur. | un ours brun
-— | Le loup a faim. | la jolie robe
+— | Le train part à midi. | le bon pain chaud du matin
+— | Inès dessine une fleur. | un ours brun et son petit
+— | Le loup a faim. | la jolie robe de Zoé
 — | La neige tombe. | un vieux livre
 — | Mamie fait un gâteau. | le gâteau au chocolat
 — | Le poisson nage. | une boîte vide
-— | Hugo met son manteau. | la voiture verte
-— | La lune est ronde. | un petit lapin
-— | Le cheval galope. | le ciel bleu
-— | Zoé chante une chanson. | une souris grise
-— | Le vent souffle fort. | le grand arbre
+— | Hugo met son manteau. | la voiture verte de papa
+— | La lune est ronde. | un petit lapin gris et blanc
+— | Le cheval galope. | le grand ciel bleu
+— | Zoé chante une chanson. | une petite souris grise
+— | Le vent souffle fort. | le grand arbre de la cour
 — | Mon frère lave la voiture. | une glace à la fraise
-— | Le canard nage sur la mare. | la chaise cassée
+— | Le canard nage sur la mare. | la chaise de la cuisine
 — | Sami ferme la fenêtre. | un bonnet de laine
-— | La maîtresse écrit au tableau. | le lait froid
-— | Le petit ours a froid. | une étoile jaune
-— | Lina ramasse des feuilles. | un bateau blanc
-— | Le coq chante le matin. | la porte ouverte
-— | Le facteur apporte une lettre. | le loup méchant
-— | Noé range ses jouets. | une tasse de thé
+— | La maîtresse écrit au tableau. | le lait froid dans le verre
+— | Le petit ours a froid. | une belle étoile jaune
+— | Lina ramasse des feuilles. | un bateau blanc sur l’eau
+— | Le coq chante le matin. | la porte de la maison
+— | Le facteur apporte une lettre. | le loup méchant de la forêt
+— | Noé range ses jouets. | une tasse de thé vert
 -- corrige
-— | La tortue avance doucement. | le camion du facteur
-— | Emma colle une image. | un sac lourd
+— | La tortue avance doucement. | le camion rouge du facteur
+— | Emma colle une image. | un sac très lourd à porter
 — | Il pleut sur la ville. | la cour de l’école
-— | Le singe grimpe à l’arbre. | une poule blanche
-— | Ma sœur porte une robe. | le chapeau du clown
-— | Le bateau est sur l’eau. | un nid d’oiseau
+— | Le singe grimpe à l’arbre. | une poule blanche et ses poussins
+— | Ma sœur porte une robe. | le grand chapeau du clown
+— | Le bateau est sur l’eau. | un nid d’oiseau dans l’arbre
 
 == Les trois choses d’une phrase | ch | ask=Laquelle est une phrase ? | hint=Une phrase a une majuscule, un point et du sens.
 -- aide

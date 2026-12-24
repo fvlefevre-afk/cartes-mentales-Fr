@@ -72,40 +72,40 @@ Elle a une peur bleue. → Elle a très peur. | ask=Pourquoi ? | « Bleue » ren
 J’ai une faim de loup. → J’ai très faim. | ask=Pourquoi ? | On compare à un loup qui a toujours faim. | Je mange un loup. | Le loup a faim de moi.
 == Le lien entre les deux sens | ch | ask=Pourquoi emploie-t-on ce mot ? | hint=Le sens figuré garde une ressemblance avec le sens propre.
 -- aide
-le pied de la table | hint=Mon pied est en bas de mon corps. | C’est le bas qui la soutient, comme mes pieds. | La table a des orteils. | La table marche.
-la tête du cortège | hint=Ma tête est en haut, devant. | C’est le devant, comme la tête est en haut du corps. | Le cortège a des yeux. | On y met un chapeau.
-les dents de la scie | hint=Les dents coupent. | Elles sont pointues et coupent, comme des dents. | La scie mange. | La scie se brosse les dents.
-le bras du fauteuil | hint=Mes bras sont sur les côtés. | Il est sur le côté, comme un bras. | Le fauteuil fait des câlins. | Le fauteuil a une main.
-une feuille de papier | hint=Une feuille d’arbre est fine et plate. | Elle est fine et plate, comme une feuille d’arbre. | Elle pousse sur un arbre. | Elle est verte.
-le cœur de la ville | hint=Le cœur est au centre du corps. | C’est le centre, comme le cœur dans le corps. | La ville a un cœur qui bat. | La ville est amoureuse.
+le pied de la table | hint=Mon pied est en bas de mon corps. | C’est le bas qui la soutient, comme mes pieds. | Elle a cinq orteils, comme un vrai pied. | La table marche.
+la tête du cortège | hint=Ma tête est en haut, devant. | C’est le devant, comme la tête est en haut du corps. | Le cortège a des yeux et une bouche, comme une tête. | On y met un chapeau.
+les dents de la scie | hint=Les dents coupent. | Elles sont pointues et coupent, comme des dents. | La scie mange le bois, comme nous mangeons du pain. | La scie se brosse les dents.
+le bras du fauteuil | hint=Mes bras sont sur les côtés. | Il est sur le côté, comme un bras. | Le fauteuil fait des câlins. | Il a une main au bout, comme un vrai bras.
+une feuille de papier | hint=Une feuille d’arbre est fine et plate. | Elle est fine et plate, comme une feuille d’arbre. | Elle pousse sur une branche au printemps. | Elle est verte.
+le cœur de la ville | hint=Le cœur est au centre du corps. | C’est le centre, comme le cœur dans le corps. | Il bat très vite, comme quand on court. | La ville est amoureuse.
 -- seul
-le bec de la bouilloire | C’est la partie pointue par où sort l’eau, comme un bec. | La bouilloire picore. | La bouilloire est un oiseau.
-le dos de la cuillère | C’est le côté arrondi, comme le dos. | La cuillère a une colonne. | La cuillère dort sur le dos.
-les ailes du moulin | Elles tournent dans le vent, comme des ailes. | Le moulin vole. | Le moulin a des plumes.
-le nez de l’avion | C’est la pointe devant, comme le nez. | L’avion sent les odeurs. | L’avion éternue.
-la bouche de métro | C’est l’ouverture où l’on entre, comme une bouche. | Le métro mange les gens. | Le métro parle.
-le pied de la montagne | C’est le bas, comme le pied du corps. | La montagne marche. | La montagne a des chaussures.
-l’œil du cyclone | C’est le centre rond, comme un œil. | Le cyclone voit. | Le cyclone pleure.
-le col de la bouteille | C’est la partie étroite en haut, comme le cou. | La bouteille porte une chemise. | La bouteille a froid.
-les bras de la rivière | Ce sont les parties qui s’écartent, comme des bras. | La rivière nage. | La rivière porte un sac.
-la queue de la casserole | C’est la partie longue pour la tenir, comme une queue. | La casserole est un chat. | La casserole remue.
-la tête du clou | C’est le haut plat, comme la tête. | Le clou réfléchit. | Le clou a des cheveux.
-les dents du peigne | Elles sont pointues et serrées, comme des dents. | Le peigne mord. | Le peigne mange.
-le ventre du bateau | C’est le milieu arrondi, comme un ventre. | Le bateau a faim. | Le bateau mange.
-la gueule du four | C’est l’ouverture qui avale, comme une gueule. | Le four aboie. | Le four mord.
-les doigts de pied | Ils sont au bout, comme les doigts de la main. | Les pieds écrivent. | Les pieds applaudissent.
-le cou de la girafe | C’est le vrai cou de l’animal : sens propre. | C’est une image. | La girafe porte une écharpe.
-la langue de terre | Elle est longue et étroite, comme une langue. | La terre parle. | La terre goûte.
-les jambes du compas | Ce sont les deux branches, comme des jambes. | Le compas court. | Le compas porte des chaussettes.
-le dos du livre | C’est le côté qu’on voit sur l’étagère, comme le dos. | Le livre a mal au dos. | Le livre dort.
-le cœur de la pomme | C’est le centre, comme le cœur. | La pomme est amoureuse. | La pomme bat.
+le bec de la bouilloire | C’est la partie pointue par où sort l’eau, comme un bec. | La bouilloire a deux ailes. | La bouilloire picore des graines, comme un oiseau.
+le dos de la cuillère | C’est le côté arrondi, comme le dos. | La cuillère a une colonne. | La cuillère dort sur le dos, comme nous.
+les ailes du moulin | Elles tournent dans le vent, comme des ailes. | Le moulin vole. | Elles ont des plumes, comme les ailes d’un oiseau.
+le nez de l’avion | C’est la pointe devant, comme le nez. | Il sent les odeurs, comme le nez d’un chien. | L’avion éternue.
+la bouche de métro | C’est l’ouverture où l’on entre, comme une bouche. | Elle mange les gens, comme l’ogre du conte. | Le métro parle.
+le pied de la montagne | C’est le bas, comme le pied du corps. | La montagne marche, comme une personne. | La montagne a des chaussures.
+l’œil du cyclone | C’est le centre rond, comme un œil. | Le cyclone voit. | Il pleure quand il pleut, comme un œil.
+le col de la bouteille | C’est la partie étroite en haut, comme le cou. | La bouteille porte une chemise avec un col. | La bouteille a froid.
+les bras de la rivière | Ce sont les parties qui s’écartent, comme des bras. | La rivière nage. | Elle porte des objets très lourds, comme une personne.
+la queue de la casserole | C’est la partie longue pour la tenir, comme une queue. | La casserole est un chat. | Elle remue quand elle est contente, comme un petit chien.
+la tête du clou | C’est le haut plat, comme la tête. | Le clou réfléchit, comme une personne. | Le clou a des cheveux.
+les dents du peigne | Elles sont pointues et serrées, comme des dents. | Le peigne mord les cheveux, comme un chien. | Le peigne mange.
+le ventre du bateau | C’est le milieu arrondi, comme un ventre. | Le bateau a faim, comme quand le ventre gargouille. | Le bateau mange.
+la gueule du four | C’est l’ouverture qui avale, comme une gueule. | Le four aboie très fort, comme un chien. | Le four mord.
+les doigts de pied | Ils sont au bout, comme les doigts de la main. | Ils savent écrire, comme les doigts de la main. | Les pieds applaudissent.
+le cou de la girafe | C’est le vrai cou de l’animal : sens propre. | C’est une image pour dire « le haut » : sens figuré. | La girafe porte une écharpe.
+la langue de terre | Elle est longue et étroite, comme une langue. | La terre parle. | Elle goûte l’eau de la mer, comme une vraie langue.
+les jambes du compas | Ce sont les deux branches, comme des jambes. | Le compas court vite, comme un sportif. | Le compas porte des chaussettes.
+le dos du livre | C’est le côté qu’on voit sur l’étagère, comme le dos. | Le livre a mal au dos. | Le livre dort sur l’étagère, couché sur le dos.
+le cœur de la pomme | C’est le centre, comme le cœur. | La pomme est amoureuse. | La pomme bat très fort, comme un cœur.
 -- corrige
-le pied de la table | ask=Quel est le point commun avec mon pied ? | fill= | hint=Pense à leur place. | Ils sont en bas et soutiennent. | Ils ont des orteils. | Ils marchent.
-les dents de la scie | ask=Quel est le point commun avec mes dents ? | fill= | hint=Pense à ce qu’elles font. | Elles sont pointues et coupent. | Elles sont blanches. | Elles se brossent.
+le pied de la table | ask=Quel est le point commun avec mon pied ? | fill= | hint=Pense à leur place. | Ils sont en bas et soutiennent. | Ils ont tous les deux des orteils. | Ils marchent.
+les dents de la scie | ask=Quel est le point commun avec mes dents ? | fill= | hint=Pense à ce qu’elles font. | Elles sont pointues et coupent. | Elles sont blanches. | Elles se lavent avec du dentifrice.
 le bras du fauteuil | ask=Quel est le point commun avec mon bras ? | fill= | hint=Pense à leur place. | Ils sont sur le côté. | Ils portent des sacs. | Ils ont une main.
 une feuille de papier | ask=Quel est le point commun avec une feuille d’arbre ? | fill= | hint=Pense à leur forme. | Elles sont fines et plates. | Elles sont vertes. | Elles tombent en automne.
 le cœur de la ville | ask=Quel est le point commun avec mon cœur ? | fill= | hint=Pense à leur place. | Ils sont au centre. | Ils battent. | Ils sont rouges.
-le nez de l’avion | ask=Quel est le point commun avec mon nez ? | fill= | hint=Pense à leur place. | Ils sont devant, en pointe. | Ils sentent les odeurs. | Ils éternuent.
+le nez de l’avion | ask=Quel est le point commun avec mon nez ? | fill= | hint=Pense à leur place. | Ils sont devant, en pointe. | Ils sentent les odeurs. | Ils éternuent quand il fait froid.
 == Je choisis le bon sens | ch | ask=Dans cette phrase, que veut dire le mot en gras ? | hint=Je relis la phrase : elle m’aide à choisir le bon sens.
 -- aide
 Je mets la *clé* dans la serrure. | hint=On ouvre la porte. | l’objet qui ouvre la porte | la solution d’un problème | un signe de musique

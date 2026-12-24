@@ -136,9 +136,9 @@ un ta___eur de pierre | hint=Après a, une voyelle : ill. | ill | oi | oy
 un v___age | hint=Devant la voyelle a : oy = oi + i. | oy | oi | ill
 un enfant j___eux | hint=Devant la voyelle e : oy = oi + i. | oy | oi | ill
 -- corrige
-une noix | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas d’autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
-une baignoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas d’autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
-une patinoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas d’autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
-un tiroir | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas d’autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
-le couloir | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas d’autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
-une mâchoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas d’autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
+une noix | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas de voyelle juste après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
+une baignoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas de voyelle juste après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
+une patinoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas de voyelle juste après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
+un tiroir | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas de voyelle juste après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
+le couloir | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas de voyelle juste après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
+une mâchoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | Il n’y a pas de voyelle juste après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y vaut deux i : il est entre deux voyelles.
