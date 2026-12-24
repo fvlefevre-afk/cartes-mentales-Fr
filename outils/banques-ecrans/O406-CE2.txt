@@ -28,7 +28,7 @@ un pâtissier | pâte | pas | patte
 relancer | lancer | lent | lampe
 une sucette | sucer | sucre | sec
 -- corrige
-la beauté | ask=Pourquoi « beauté » s’écrit-il avec eau ? | fill= | hint=beau + té. | Il vient de « beau » et garde son écriture. | Le son [o] s’écrit toujours eau. | Il vient de « bateau ».
+la beauté | ask=Pourquoi « beauté » s’écrit-il avec eau ? | fill= | hint=beau + té. | Il vient de « beau » et garde son écriture. | « o » s’écrit toujours eau. | Il vient de « bateau ».
 un chanteur | ask=Quel est le mot de base ? | fill= | hint=chant + eur. | chant | chanteur | eur
 une fillette | ask=Quel est le mot de base ? | fill= | hint=fille + ette. | fille | fillette | ette
 un jardinier | ask=Pourquoi « jardinier » commence-t-il comme « jardin » ? | fill= | hint=jardin + ier. | Il vient de « jardin ». | Il vient de « jarre ». | C’est un hasard.
@@ -36,12 +36,12 @@ refaire | ask=Quel est le mot de base ? | fill= | hint=re + faire. | faire | ref
 la saleté | ask=Quel est le mot de base ? | fill= | hint=sale + té. | sale | salle | saleté
 == La lettre muette de la fin | ch | ask=Quelle lettre muette faut-il écrire ? | hint=Je cherche un mot de la même famille : la lettre muette s’y entend. | fill=hl
 -- aide
-un chan___ | hint=chanter : j’entends [t]. | t | d | s
-gran___ | hint=grande : j’entends [d]. | d | t | s
-un ran___ | hint=ranger : j’entends [g]. | g | c | d
-le lai___ | hint=laitier : j’entends [t]. | t | d | s
-un brui___ | hint=bruiter : j’entends [t]. | t | d | s
-blan___ | hint=blanche : j’entends [ch], je mets un c. | c | d | t
+un chan___ | hint=chanter : j’entends le t. | t | d | s
+gran___ | hint=grande : j’entends le d. | d | t | s
+un ran___ | hint=ranger : j’entends le g. | g | c | d
+le lai___ | hint=laitier : j’entends le t. | t | d | s
+un brui___ | hint=bruiter : j’entends le t. | t | d | s
+blan___ | hint=blanche : j’entends « ch », je mets un c. | c | d | t
 -- seul
 un cham___ | p | t | s
 lon___ | g | t | d
@@ -138,7 +138,7 @@ vrai + ment | vraiment | vrément | vraimant
 -- corrige
 un chanteur | ask=Quelle est la fin ajoutée ? | fill= | hint=chant + eur. | -eur | -teur | -ant
 une fillette | ask=Pourquoi deux t ? | fill= | hint=fille + ette. | La fin -ette s’écrit avec deux t. | On double toujours après fille. | Il y a deux filles.
-la beauté | ask=Pourquoi « eau » ? | fill= | hint=beau + té. | On garde l’écriture de « beau ». | Le son [o] s’écrit toujours eau. | C’est un mot irrégulier.
+la beauté | ask=Pourquoi « eau » ? | fill= | hint=beau + té. | On garde l’écriture de « beau ». | « o » s’écrit toujours eau. | C’est un mot irrégulier.
 un jardinier | ask=Quelle est la fin ajoutée ? | fill= | hint=jardin + ier. | -ier | -nier | -er
 lentement | ask=Quel est l’adjectif de base ? | fill= | hint=lente + ment. | lente | lent | lentement
 un nageur | ask=Quel est le verbe de base ? | fill= | hint=nag(er) + eur. | nager | nage | nageur

@@ -1,11 +1,11 @@
-== é | ch | ask=Complète : é ou è ? | fill=hl | hint=J’écoute : [é] s’écrit é ; [è] s’écrit è.
+== é | ch | ask=Complète : é ou è ? | fill=hl | hint=J’écoute : « é » s’écrit é ; « è » s’écrit è.
 -- aide
-la col___re | hint=J’entends [è] et une seule consonne suit : è. | è | é | e
-il se l___ve | hint=J’entends [è] et une seule consonne suit : è. | è | é | e
-un si___cle | hint=J’entends [è] et une seule consonne suit : è. | è | é | e
-une f___e | hint=J’entends [é] : é. | é | è | e
-tr___s | hint=J’entends [è] et une seule consonne suit : è. | è | é | e
-un po___me | hint=J’entends [è] et une seule consonne suit : è. | è | é | e
+la col___re | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
+il se l___ve | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
+un si___cle | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
+une f___e | hint=J’entends « é » : é. | é | è | e
+tr___s | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
+un po___me | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
 -- seul
 une ch___vre | è | é | e
 un num___ro | é | è | e
@@ -28,21 +28,21 @@ une journ___e | é | è | e
 une cuill___re | è | é | e
 la lumi___re | è | é | e
 -- corrige
-le cinéma | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends [é]. | J’entends [è]. | Après, il y a deux consonnes.
-une écharpe | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends [é]. | J’entends [è]. | Après, il y a deux consonnes.
-une église | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends [é]. | J’entends [è]. | Après, il y a deux consonnes.
-une rivière | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends [è] et une seule consonne suit. | J’entends [é]. | Après, il y a deux consonnes.
-une panthère | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends [è] et une seule consonne suit. | J’entends [é]. | Après, il y a deux consonnes.
-le frère | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends [è] et une seule consonne suit. | J’entends [é]. | Après, il y a deux consonnes.
+le cinéma | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
+une écharpe | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
+une église | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
+une rivière | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
+une panthère | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
+le frère | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
 
-== è ou ê | ch | ask=Complète : è ou ê ? | fill=hl | hint=[è] s’écrit è ; ê est dans des mots à mémoriser.
+== è ou ê | ch | ask=Complète : è ou ê ? | fill=hl | hint=« è » s’écrit è ; ê est dans des mots à mémoriser.
 -- aide
 une temp___te | hint=Mot à mémoriser : ê, le petit chapeau. | ê | è | é
 un h___tre | hint=Mot à mémoriser : ê, le petit chapeau. | ê | è | é
 g___ner | hint=Mot à mémoriser : ê, le petit chapeau. | ê | è | é
-une fermi___re | hint=J’entends [è] et une seule consonne suit : è. | è | ê | é
-une fl___che | hint=J’entends [è] et une seule consonne suit : è. | è | ê | é
-la fi___vre | hint=J’entends [è] et une seule consonne suit : è. | è | ê | é
+une fermi___re | hint=J’entends « è » et une seule consonne suit : è. | è | ê | é
+une fl___che | hint=J’entends « è » et une seule consonne suit : è. | è | ê | é
+la fi___vre | hint=J’entends « è » et une seule consonne suit : è. | è | ê | é
 -- seul
 un ch___ne | ê | è | é
 une ni___ce | è | ê | é
@@ -65,12 +65,12 @@ arr___ter | ê | è | é
 ___tre | ê | è | é
 une gu___pe | ê | è | é
 -- corrige
-un modèle | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends [è] et une seule consonne suit. | J’entends [é]. | Après, il y a deux consonnes.
-une barrière | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends [è] et une seule consonne suit. | J’entends [é]. | Après, il y a deux consonnes.
-une boulangère | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends [è] et une seule consonne suit. | J’entends [é]. | Après, il y a deux consonnes.
-une crêpe | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends [é]. | Après, il y a deux consonnes.
-la tête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends [é]. | Après, il y a deux consonnes.
-une conquête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends [é]. | Après, il y a deux consonnes.
+un modèle | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
+une barrière | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
+une boulangère | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
+une crêpe | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends « é ». | Après, il y a deux consonnes.
+la tête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends « é ». | Après, il y a deux consonnes.
+une conquête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends « é ». | Après, il y a deux consonnes.
 
 == e sans accent | ch | ask=Complète le mot. | fill=hl | hint=Devant deux consonnes, le e n’a pas d’accent.
 -- aide
@@ -102,19 +102,19 @@ un ins___cte | e | è | é
 une fill___tte | e | è | é
 le th___ | é | è | e
 -- corrige
-de l’herbe | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends [é]. | C’est un mot à mémoriser avec ê.
-une terrasse | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends [é]. | C’est un mot à mémoriser avec ê.
-le ventre | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends [é]. | C’est un mot à mémoriser avec ê.
-une veste | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends [é]. | C’est un mot à mémoriser avec ê.
-certain | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends [é]. | C’est un mot à mémoriser avec ê.
-une soirée | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends [é]. | J’entends [è]. | Après, il y a deux consonnes.
+de l’herbe | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends « é ». | C’est un mot à mémoriser avec ê.
+une terrasse | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends « é ». | C’est un mot à mémoriser avec ê.
+le ventre | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends « é ». | C’est un mot à mémoriser avec ê.
+une veste | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends « é ». | C’est un mot à mémoriser avec ê.
+certain | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends « é ». | C’est un mot à mémoriser avec ê.
+une soirée | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
 
 == Je m’entraîne encore | ch | ask=Complète le mot. | fill=hl | hint=J’écoute, puis je regarde les lettres qui suivent.
 -- aide
-pr___s | hint=J’entends [è] et une seule consonne suit : è. | è | é | ê
+pr___s | hint=J’entends « è » et une seule consonne suit : è. | è | é | ê
 une cr___te | hint=Mot à mémoriser : ê, le petit chapeau. | ê | é | è
-une ann___e | hint=J’entends [é] : é. | é | è | ê
-un z___bre | hint=J’entends [è] et une seule consonne suit : è. | è | é | ê
+une ann___e | hint=J’entends « é » : é. | é | è | ê
+un z___bre | hint=J’entends « è » et une seule consonne suit : è. | è | é | ê
 un v___rre | hint=Après, il y a deux consonnes (rr) : pas d’accent. | e | è | é
 honn___te | hint=Mot à mémoriser : ê, le petit chapeau. | ê | é | è
 -- seul
@@ -139,9 +139,9 @@ la mati___re | è | é | ê
 une b___lle fleur | e | è | é
 une nois___tte | e | è | é
 -- corrige
-une crêperie | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends [é]. | Après, il y a deux consonnes.
-une pêche | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends [é]. | Après, il y a deux consonnes.
-le réveil | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends [é]. | J’entends [è]. | Après, il y a deux consonnes.
-un pré | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends [é]. | J’entends [è]. | Après, il y a deux consonnes.
-une ferme | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends [é]. | C’est un mot à mémoriser avec ê.
-une trompette | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends [é]. | C’est un mot à mémoriser avec ê.
+une crêperie | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends « é ». | Après, il y a deux consonnes.
+une pêche | fill= | ask=Pourquoi j’écris ê dans ce mot ? | C’est un mot à mémoriser : le e a un petit chapeau. | J’entends « é ». | Après, il y a deux consonnes.
+le réveil | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
+un pré | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
+une ferme | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends « é ». | C’est un mot à mémoriser avec ê.
+une trompette | fill= | ask=Pourquoi j’écris e dans ce mot ? | Après le e, il y a deux consonnes : pas d’accent. | J’entends « é ». | C’est un mot à mémoriser avec ê.

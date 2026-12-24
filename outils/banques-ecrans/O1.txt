@@ -109,7 +109,7 @@ lancer | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit es
 un danger | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un g : ni m, ni b, ni p. | La lettre qui suit est un p. | Le mot finit par r.
 le ventilateur | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un m. | C’est un mot long.
 
-== Tous ces sons | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
+== an, en, in, on | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
 -- aide
 une a___poule | hint=Après, il y a un p : j’écris m. | m | n
 la ce___dre | hint=Après, il y a un d : j’écris n. | n | m

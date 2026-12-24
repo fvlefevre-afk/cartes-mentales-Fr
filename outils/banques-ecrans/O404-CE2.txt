@@ -1,11 +1,11 @@
-== J’écris chaque son | ch | ask=Quelle lettre manque ? | hint=Je dis le mot lentement, son par son : chaque son s’écrit. | fill=hl
+== La lettre qui manque | ch | ask=Quelle lettre manque ? | hint=Je lis le mot lentement, morceau par morceau : quelle lettre manque ? | fill=hl
 -- aide
-un en___ant | hint=J’entends [f]. | f | v | p
-une pl___nte | hint=J’entends [a] dans [an]. | a | o | e
-le ma___in | hint=J’entends [t]. | t | d | p
-une ca___otte | hint=J’entends [r]. | r | l | v
-un ti___oir | hint=J’entends [r]. | r | l | t
-le tra___ail | hint=J’entends [v]. | v | f | b
+un en___ant | hint=Ici, on lit « f ». | f | v | p
+une pl___nte | hint=a et n se lisent ensemble : « an », comme dans « grand ». | a | o | e
+le ma___in | hint=Ici, on lit « t ». | t | d | p
+une ca___otte | hint=Ici, on lit « r ». | r | l | v
+un ti___oir | hint=Ici, on lit « r ». | r | l | t
+le tra___ail | hint=Ici, on lit « v ». | v | f | b
 -- seul
 un la___in | p | b | d
 la cham___re | b | p | d
@@ -28,20 +28,20 @@ la por___e | t | d | p
 une ar___oire | m | n | p
 le dé___ail | t | d | p
 -- corrige
-un enfant | ask=Combien de sons dans ce mot ? | fill= | hint=en - f - an : le t ne s’entend pas. | 3 | 4 | 2
-la chambre | ask=Quelle lettre fait le son [b] ? | fill= | hint=cham-bre. | b | m | r
-un lapin | ask=Quel son à deux lettres y a-t-il ? | fill= | hint=la-pin. | in | an | on
+un enfant | ask=Quelles lettres se lisent « an », au début ? | fill= | hint=en-fant. | en | an | am
+la chambre | ask=Quelle lettre se lit « b » ? | fill= | hint=cham-bre. | b | m | r
+un lapin | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=la-pin. | in | an | on
 une carotte | ask=Combien de t ? | fill= | hint=ca-ro-tte. | 2 | 1 | 3
-le matin | ask=Quelle lettre fait le son [t] ? | fill= | hint=ma-tin. | t | m | n
-le travail | ask=Quelles lettres font le son de la fin ? | fill= | hint=tra-vail. | ail | eil | ouil
-== Les sons à plusieurs lettres | ch | ask=Que faut-il écrire ? | hint=Je dis le mot et j’écoute le son qui manque. Je pense aux mots de la série. | fill=hl
+le matin | ask=Quelle lettre se lit « t » ? | fill= | hint=ma-tin. | t | m | n
+le travail | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=tra-vail. | ail | eil | ouil
+== Les lettres qui vont ensemble | ch | ask=Que faut-il écrire ? | hint=Quelles lettres se lisent ensemble ici ? Je pense aux mots de la série. | fill=hl
 -- aide
-un bat___ | hint=Le son [o] à la fin : eau, comme dans « château ». | eau | au | o
-la m___son | hint=Le son [è] : ai, comme dans « maison ». | ai | è | ei
-le sol___ | hint=Un nom masculin en [èy] : -eil. | eil | eille | ail
-la n___ge | hint=Le son [è] : ei, comme dans « reine ». | ei | ai | è
-j___ne | hint=Le son [o] : au, comme dans « chaud ». | au | eau | o
-le ch___ | hint=Le son [an] : am devant p. | amp | anp | emp
+un bat___ | hint=À la fin, eau se lit « o », comme dans « château ». | eau | au | o
+la m___son | hint=ai se lit « è », comme dans « maison ». | ai | è | ei
+le sol___ | hint=Un nom masculin : -eil, comme dans « réveil ». | eil | eille | ail
+la n___ge | hint=ei se lit « è », comme dans « reine ». | ei | ai | è
+j___ne | hint=au se lit « o », comme dans « chaud ». | au | eau | o
+le ch___ | hint=am se lit « an » : m devant p. | amp | anp | emp
 -- seul
 un ois___ | eau | au | o
 ch___d | au | eau | o
@@ -64,19 +64,19 @@ la r___e | ou | oo | u
 le jard___ | in | ain | ein
 dem___ | ain | in | ein
 -- corrige
-un bateau | ask=Quelles lettres font le son [o] ? | fill= | hint=ba-teau. | eau | au | o
-la maison | ask=Quelles lettres font le son [è] ? | fill= | hint=mai-son. | ai | ei | è
-le soleil | ask=Quelles lettres font le son de la fin ? | fill= | hint=so-leil. | eil | ail | ille
-la neige | ask=Quelles lettres font le son [è] ? | fill= | hint=nei-ge. | ei | ai | è
-un chien | ask=Quelles lettres font le son de la fin ? | fill= | hint=chi-en. | ien | ain | in
-le tiroir | ask=Quelles lettres font le son de la fin ? | fill= | hint=ti-roir. | oir | our | eur
+un bateau | ask=Quelles lettres se lisent « o » ? | fill= | hint=ba-teau. | eau | au | o
+la maison | ask=Quelles lettres se lisent « è » ? | fill= | hint=mai-son. | ai | ei | è
+le soleil | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=so-leil. | eil | ail | ille
+la neige | ask=Quelles lettres se lisent « è » ? | fill= | hint=nei-ge. | ei | ai | è
+un chien | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=chi-en. | ien | ain | in
+le tiroir | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=ti-roir. | oir | our | eur
 == La bonne écriture | ch | ask=Quel mot est bien écrit ? | hint=Je regarde le mot dans ma tête, je pense à la série de la semaine.
 -- aide
-le jardin | hint=Le son [in] s’écrit in, comme dans « matin ». | jardin | jardain | jardein
+le jardin | hint=Les lettres in se lisent ensemble, comme dans « matin ». | jardin | jardain | jardein
 une galette | hint=-ette, comme dans « baguette ». | galette | galète | galaite
 le couloir | hint=-oir, comme dans « miroir ». | couloir | couloire | coulouar
 le gâteau | hint=-eau, comme dans « bateau ». | gâteau | gâtau | gâto
-le printemps | hint=Le son [in] au début : in. | printemps | praintemps | preintemps
+le printemps | hint=Au début, les lettres in se lisent ensemble. | printemps | praintemps | preintemps
 la tête | hint=ê, comme dans « fête ». | tête | tète | taite
 -- seul
 le voisin | voisin | voisain | voizin
@@ -100,9 +100,9 @@ la plante | plante | plente | plantte
 le vent | vent | vant | ven
 la chambre | chambre | chanbre | chembre
 -- corrige
-la maison | ask=Pourquoi « ai » ? | fill= | hint=mai-son. | Le son [è] s’écrit ai dans ce mot : je le mémorise. | ai fait toujours [a]. | On écrit toujours ai.
-un bateau | ask=Pourquoi « eau » ? | fill= | hint=ba-teau. | Le son [o] s’écrit eau à la fin de ce mot. | eau fait toujours [é]. | On écrit toujours o.
-le soleil | ask=Pourquoi « -eil » ? | fill= | hint=le soleil. | C’est un nom masculin en [èy] : -eil. | C’est un nom féminin. | On écrit toujours -eille.
+la maison | ask=Pourquoi « ai » ? | fill= | hint=mai-son. | ai se lit « è » dans ce mot : je le mémorise. | ai se lit toujours « a ». | On écrit toujours ai.
+un bateau | ask=Pourquoi « eau » ? | fill= | hint=ba-teau. | eau se lit « o » à la fin de ce mot. | eau se lit toujours « é ». | On écrit toujours o.
+le soleil | ask=Pourquoi « -eil » ? | fill= | hint=le soleil. | C’est un nom masculin : -eil. | C’est un nom féminin. | On écrit toujours -eille.
 le miroir | ask=Pourquoi « -oir » ? | fill= | hint=le miroir. | C’est un nom d’objet en -oir. | On écrit toujours -oire. | C’est un verbe.
 la galette | ask=Pourquoi « -ette » ? | fill= | hint=ga-lette. | Beaucoup de noms finissent par -ette. | On écrit toujours -ète. | C’est un verbe.
 la chambre | ask=Pourquoi « am » ? | fill= | hint=cham-bre. | Devant b, on écrit m. | Devant b, on écrit n. | On écrit toujours an.
@@ -136,9 +136,9 @@ Le ___ est jaune. | soleil | soleille | réveil
 Papa a beaucoup de ___ au bureau. | travail | travaille | portail
 Nous fêtons ton anniversaire : c’est la ___. | fête | faite | tête
 -- corrige
-Le chien dort. | ask=Pourquoi « chien » s’écrit-il « ien » ? | fill= | hint=chi-en. | Le son de la fin s’écrit ien : je le mémorise. | On écrit toujours ein. | ien fait [an].
-Il fait chaud. | ask=Quelles lettres font le son [o] dans « chaud » ? | fill= | hint=ch-au-d. | au | eau | o
-La reine sourit. | ask=Quelles lettres font le son [è] dans « reine » ? | fill= | hint=rei-ne. | ei | ai | è
+Le chien dort. | ask=Pourquoi « chien » s’écrit-il « ien » ? | fill= | hint=chi-en. | Les lettres ien se lisent ensemble : je le mémorise. | On écrit toujours ein. | ien se lit « an ».
+Il fait chaud. | ask=Quelles lettres se lisent « o » dans « chaud » ? | fill= | hint=ch-au-d. | au | eau | o
+La reine sourit. | ask=Quelles lettres se lisent « è » dans « reine » ? | fill= | hint=rei-ne. | ei | ai | è
 Je mange une carotte. | ask=Combien de t dans « carotte » ? | fill= | hint=ca-ro-tte. | 2 | 1 | 3
 Le soleil brille. | ask=Pourquoi « soleil » finit-il par -eil ? | fill= | hint=le soleil. | C’est un nom masculin. | C’est un nom féminin. | C’est un verbe.
-Le train part. | ask=Quelles lettres font le son [in] dans « train » ? | fill= | hint=tr-ain. | ain | in | ein
+Le train part. | ask=Quelles lettres se lisent « in » dans « train » ? | fill= | hint=tr-ain. | ain | in | ein

@@ -33,7 +33,7 @@ un doigt | ask=Quelle lettre ne s’entend pas, avant le t ? | fill= | hint=d-o-
 le temps | ask=Quelles lettres ne s’entendent pas, à la fin ? | fill= | hint=t-e-m-p-s. | p et s | m et s | t et p
 un pied | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=p-i-e-d. | d | e | p
 gros | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=g-r-o-s. | s | o | r
-le fils | ask=Quelle lettre s’entend à la fin ? | fill= | hint=On dit [fis]. | s | l | aucune
+le fils | ask=Quelle lettre s’entend à la fin ? | fill= | hint=Le l est muet : « fils » rime avec « vis ». | s | l | aucune
 == Les mots avec œ | ch | ask=Que faut-il écrire ? | hint=Dans ces mots, o et e sont collés : œ. Je les apprends un par un. | fill=hl
 -- aide
 le c___ur | hint=cœur : œu. | œu | eu | oeu
@@ -68,12 +68,12 @@ le cœur | ask=Quelles lettres sont collées ? | fill= | hint=c-œ-u-r. | o et e
 ma sœur | ask=Combien de lettres dans « sœur » ? | fill= | hint=s, œ, u, r. | 4 | 3 | 5
 un œuf | ask=Quelle lettre est au début ? | fill= | hint=Elle est collée. | œ | e | u
 un œil | ask=Quelle lettre est au début ? | fill= | hint=Elle est collée. | œ | e | i
-un bœuf | ask=Quelles lettres font le son du milieu ? | fill= | hint=b-œu-f. | œu | eu | ou
-un vœu | ask=Quelles lettres font le son de la fin ? | fill= | hint=v-œu. | œu | eu | ou
+un bœuf | ask=Quelles lettres se lisent ensemble, au milieu ? | fill= | hint=b-œu-f. | œu | eu | ou
+un vœu | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=v-œu. | œu | eu | ou
 == Je les écris de mémoire | ch | ask=Quel mot est bien écrit ? | hint=Je regarde le mot dans ma tête : ces mots ne suivent pas de règle.
 -- aide
-une femme | hint=Le son [a] s’écrit e, puis deux m. | femme | fame | famme
-monsieur | hint=mon- se dit [mə]. | monsieur | messieur | mosieur
+une femme | hint=La lettre e se lit « a », puis il y a deux m. | femme | fame | famme
+monsieur | hint=mon se lit « me », comme dans « melon ». | monsieur | messieur | mosieur
 toujours | hint=Un s à la fin, même avec un seul jour. | toujours | toujour | toujoure
 beaucoup | hint=eau, puis -coup. | beaucoup | bocoup | beaucou
 longtemps | hint=long + temps. | longtemps | lontemps | longtemp
@@ -100,11 +100,11 @@ pourtant | pourtant | pourtan | pourtent
 le cœur | cœur | queur | cœure
 ma sœur | sœur | seur | sœure
 -- corrige
-une femme | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=On dit [fam]. | Le son [a] s’écrit e : c’est irrégulier. | Le son [a] s’écrit toujours e. | C’est un mot de la même famille que « fumer ».
+une femme | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=« femme » rime avec « dame ». | La lettre e se lit « a » : c’est irrégulier. | La lettre e se lit toujours « a ». | C’est un mot de la même famille que « fumer ».
 toujours | ask=Ce mot change-t-il ? | fill= | hint=toujours, avec un s, toujours pareil. | Non : il est invariable, il garde son s. | Oui : il prend un s au pluriel. | Oui : il change avec la personne.
-sept | ask=Quelle lettre ne s’entend pas ? | fill= | hint=On dit [sèt]. | p | s | t
-monsieur | ask=Comment se lit « mon » dans ce mot ? | fill= | hint=On dit [məsjø]. | comme « me » | comme « mon » | comme « ma »
-beaucoup | ask=Quelles lettres font le son [o] ? | fill= | hint=b-eau-coup. | eau | au | o
+sept | ask=Quelle lettre ne s’entend pas ? | fill= | hint=« sept » rime avec « galette ». | p | s | t
+monsieur | ask=Comment se lit « mon » dans ce mot ? | fill= | hint=« monsieur » commence comme « melon ». | comme « me » | comme « mon » | comme « ma »
+beaucoup | ask=Quelles lettres se lisent « o » ? | fill= | hint=b-eau-coup. | eau | au | o
 le temps | ask=Quelles lettres ne s’entendent pas ? | fill= | hint=t-em-p-s. | p et s | e et m | t et e
 == Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase et je choisis le mot bien écrit. | fill=hl
 -- aide
@@ -138,7 +138,7 @@ Une ___ et un homme marchent. | femme | famme | fame
 -- corrige
 J’ai sept ans. | ask=Pourquoi « sept » a-t-il un p ? | fill= | hint=On ne l’entend pas. | C’est un mot irrégulier : je le mémorise. | Le p s’entend. | Tous les nombres ont un p.
 Il fait nuit. | ask=Pourquoi un t à la fin de « nuit » ? | fill= | hint=On pense à « nuitée ». | Le t ne s’entend pas, mais il est là. | Le t s’entend. | C’est un verbe.
-Ma sœur rit. | ask=Comment s’écrit le son du milieu de « sœur » ? | fill= | hint=s-œu-r. | œu | eu | ou
+Ma sœur rit. | ask=Quelles lettres se lisent ensemble au milieu de « sœur » ? | fill= | hint=s-œu-r. | œu | eu | ou
 J’ai mal au doigt. | ask=Quelles lettres ne s’entendent pas dans « doigt » ? | fill= | hint=doi-g-t. | g et t | d et o | o et i
 Il porte un gros sac. | ask=Quelle lettre ne s’entend pas dans « gros » ? | fill= | hint=On pense à « grosse ». | s | g | r
 Il est tard. | ask=Quelle lettre ne s’entend pas dans « tard » ? | fill= | hint=On pense à « tarder ». | d | t | r

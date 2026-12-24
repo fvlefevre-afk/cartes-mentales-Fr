@@ -68,7 +68,7 @@ Je congèle, puis je ___. | décongèle | congèle | gèle
 décoller | ask=Quel morceau a-t-on ajouté au début ? | fill= | hint=dé + coller. | dé- | re- | col-
 déplier | ask=Que veut dire ce mot ? | fill= | hint=dé- : le contraire. | le contraire de plier | plier encore une fois
 dévisser | ask=Quel mot est caché dedans ? | fill= | hint=J’enlève dé-. | visser | lisser | glisser
-démonter | ask=Quel signe y a-t-il sur le e de « dé » ? | fill= | hint=J’entends [é]. | un accent | une cédille
+démonter | ask=Quel signe y a-t-il sur le e de « dé » ? | fill= | hint=J’entends « é ». | un accent | une cédille
 débrancher | ask=Que veut dire ce mot ? | fill= | hint=dé- : le contraire. | le contraire de brancher | brancher encore une fois
 un désert | ask=Est-ce que dé- veut dire « le contraire » ici ? | fill= | hint=Un désert, c’est quoi ? | Non : c’est un endroit plein de sable. | Oui : le contraire.
 

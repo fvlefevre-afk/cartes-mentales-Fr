@@ -33,16 +33,16 @@ livre | ask=Combien de lettres dans ce mot ? | hint=l, i, v, r, e. | 5 | 4 | 6
 jour | ask=Combien de lettres dans ce mot ? | hint=j, o, u, r. | 4 | 3 | 5
 moto | ask=Quelle lettre est là deux fois ? | hint=m, o, t, o. | o | m | t
 rouge | ask=Quelle est la dernière lettre ? | hint=Je ne l’entends pas. | e | g | r
-sac | ask=Quelle est la dernière lettre ? | hint=J’entends [k] à la fin. | c | s | a
+sac | ask=Quelle est la dernière lettre ? | hint=J’entends « k » à la fin. | c | s | a
 
 == J’écris chaque son | ch | ask=Quelle lettre manque ? | hint=Je dis le mot tout doucement. | fill=hl
 -- aide
-un li___re | hint=J’entends [v]. Je le lis. | v | f | b
-une ro___e | hint=J’entends [b]. Elle est dans l’armoire. | b | d | p
-l’é___ole | hint=J’entends [k]. J’y vais le matin. | c | t | l
-un vé___o | hint=J’entends [l]. Il a deux roues. | l | r | n
-une to___ate | hint=J’entends [m]. Elle est rouge. | m | n | p
-la ta___le | hint=J’entends [b]. Je mange dessus. | b | d | t
+un li___re | hint=J’entends « v ». Je le lis. | v | f | b
+une ro___e | hint=J’entends « b ». Elle est dans l’armoire. | b | d | p
+l’é___ole | hint=J’entends « k ». J’y vais le matin. | c | t | l
+un vé___o | hint=J’entends « l ». Il a deux roues. | l | r | n
+une to___ate | hint=J’entends « m ». Elle est rouge. | m | n | p
+la ta___le | hint=J’entends « b ». Je mange dessus. | b | d | t
 -- seul
 une mo___o | t | d | p
 un a___imal | n | l | r
@@ -65,11 +65,11 @@ une ju___e | p | b | d
 une ti___elire | r | l | n
 un ar___re | b | d | p
 -- corrige
-noir | ask=Quelles lettres font le son [oi] ? | fill= | hint=Comme dans « roi ». | o et i | o et u | a et i
-rouge | ask=Quelles lettres font le son [ou] ? | fill= | hint=Comme dans « loup ». | o et u | o et i | o et n
+noir | ask=Quelles lettres font le son « oi » ? | fill= | hint=Comme dans « roi ». | o et i | o et u | a et i
+rouge | ask=Quelles lettres font le son « ou » ? | fill= | hint=Comme dans « loup ». | o et u | o et i | o et n
 mamie | ask=Quelle lettre est muette ? | fill= | hint=Je ne l’entends pas, à la fin. | e | i | a
 sous | ask=Quelle lettre est muette ? | fill= | hint=Je ne l’entends pas, à la fin. | le s de la fin | le s du début | le u
-ici | ask=Quelle lettre fait le son [s] ? | fill= | hint=Elle est devant un i. | c | i
+ici | ask=Quelle lettre fait le son « s » ? | fill= | hint=Elle est devant un i. | c | i
 école | ask=Quel signe y a-t-il sur la première lettre ? | fill= | hint=é : je le dis avec la bouche étirée. | un accent | une cédille | un point
 
 == Un mot qui ressemble | ch | ask=Quel mot finit avec les mêmes lettres ? | hint=Je regarde la fin des deux mots.

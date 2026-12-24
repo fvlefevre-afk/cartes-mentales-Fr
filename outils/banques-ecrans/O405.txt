@@ -1,11 +1,11 @@
 == Les lettres qui surprennent | ch | hint=Ces mots sont irréguliers : une lettre ne s’entend pas ou ne se lit pas comme d’habitude. Je les apprends un par un.
 -- aide
-second | ask=Quelle lettre fait le son [g] ? | hint=On dit [səgɔ̃]. | c | g | s
-sept | ask=Quelle lettre ne s’entend pas ? | hint=On dit [sèt]. | p | t | s
-une femme | ask=Quelle lettre fait le son [a] ? | hint=On dit [fam]. | e | a | m
-un doigt | ask=Quelles lettres ne s’entendent pas ? | hint=On dit [dwa]. | g et t | d et o | i et g
-le temps | ask=Quelles lettres ne s’entendent pas ? | hint=On dit [tã]. | p et s | m et p | t et e
-monsieur | ask=Comment se lit « on » dans ce mot ? | hint=On dit [məsjø]. | comme « e » | comme « on » | comme « o »
+second | ask=Quelle lettre se lit « g » ? | hint=Je lis le mot : au milieu, « g » comme dans « gare ». | c | g | s
+sept | ask=Quelle lettre ne s’entend pas ? | hint=« sept » rime avec « galette ». | p | t | s
+une femme | ask=Quelle lettre se lit « a » ? | hint=« femme » rime avec « dame ». | e | a | m
+un doigt | ask=Quelles lettres ne s’entendent pas ? | hint=« doigt » rime avec « roi ». | g et t | d et o | i et g
+le temps | ask=Quelles lettres ne s’entendent pas ? | hint=« temps » rime avec « grand ». | p et s | m et p | t et e
+monsieur | ask=Comment se lit « on » dans ce mot ? | hint=« monsieur » commence comme « melon ». | comme « e » | comme « on » | comme « o »
 -- seul
 le fils | ask=Quelle lettre s’entend à la fin ? | s | l | aucune
 la nuit | ask=Quelle lettre ne s’entend pas ? | t | u | n
@@ -14,7 +14,7 @@ le dos | ask=Quelle lettre ne s’entend pas ? | s | d | o
 gros | ask=Quelle lettre ne s’entend pas ? | s | g | r
 le bras | ask=Quelle lettre ne s’entend pas ? | s | b | r
 tard | ask=Quelle lettre ne s’entend pas ? | d | t | r
-seconde | ask=Quelle lettre fait le son [g] ? | c | g | d
+seconde | ask=Quelle lettre se lit « g » ? | c | g | d
 la femme | ask=Combien de m ? | 2 | 1 | 3
 sept | ask=Quelle lettre ne s’entend pas ? | p | e | t
 le doigt | ask=Quelle lettre ne s’entend pas, avant le t ? | g | i | o
@@ -22,14 +22,14 @@ le temps | ask=Quelle lettre ne s’entend pas, avant le s ? | p | m | e
 beaucoup | ask=Quelle lettre ne s’entend pas, à la fin ? | p | u | c
 toujours | ask=Quelle lettre ne s’entend pas, à la fin ? | s | r | u
 longtemps | ask=Quelles lettres ne s’entendent pas, à la fin ? | p et s | m et p | t et s
-presque | ask=Quelles lettres font le son [k] ? | qu | s | e
+presque | ask=Quelles lettres se lisent « k » ? | qu | s | e
 aujourd’hui | ask=Quelle lettre ne s’entend pas, avant le ’ ? | d | r | j
 peut-être | ask=Quel signe relie les deux mots ? | un trait d’union | une apostrophe | un point
 vraiment | ask=Quelle lettre ne s’entend pas, à la fin ? | t | n | m
 pourtant | ask=Quelle lettre ne s’entend pas, à la fin ? | t | n | p
 -- corrige
-second | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=On dit [səgɔ̃]. | Le c se lit [g] : c’est irrégulier. | Le c se lit toujours [g]. | Le d s’entend.
-une femme | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=On dit [fam]. | Le e se lit [a] : c’est irrégulier. | Le e se lit toujours [a]. | Le m ne s’écrit qu’une fois.
+second | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=Je lis le mot : au milieu, « g » comme dans « gare ». | Le c se lit « g » : c’est irrégulier. | Le c se lit toujours « g ». | Le d s’entend.
+une femme | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=« femme » rime avec « dame ». | Le e se lit « a » : c’est irrégulier. | Le e se lit toujours « a ». | Le m ne s’écrit qu’une fois.
 le temps | ask=Quel mot de la même famille montre le p ? | fill= | hint=Un mot avec « temp- ». | temporaire | tante | tapis
 un doigt | ask=Quel mot de la même famille montre le g ? | fill= | hint=Un mot avec « doig- ». | doigté | doux | doit
 aujourd’hui | ask=Quel signe y a-t-il dans ce mot ? | fill= | hint=aujourd’hui. | une apostrophe | un trait d’union | un accent
@@ -67,7 +67,7 @@ un ___il ouvert | œ | e | o
 un nœud | ask=Quelle lettre ne s’entend pas ? | fill= | hint=nœu-d : le d est muet, je le mémorise. | d | n | u
 une œuvre | ask=Combien de lettres ? | fill= | hint=œ, u, v, r, e. | 5 | 6 | 4
 le cœur | ask=Quelles lettres sont collées ? | fill= | hint=c-œ-u-r. | o et e | e et u | u et r
-un bœuf | ask=Quelle lettre s’entend à la fin ? | fill= | hint=On dit [bœf]. | f | u | aucune
+un bœuf | ask=Quelle lettre s’entend à la fin ? | fill= | hint=« bœuf » rime avec « neuf ». | f | u | aucune
 un œil | ask=Quel est le pluriel de « œil » ? | fill= | hint=C’est un pluriel irrégulier. | des yeux | des œils | des œuils
 un vœu | ask=Quel est le pluriel de « vœu » ? | fill= | hint=Comme « jeu » : x. | des vœux | des vœus | des vœu
 == Les mots à ne pas rater | ch | ask=Quel mot est bien écrit ? | hint=Ces petits mots très fréquents s’écrivent de façon surprenante. Ils sont invariables : ils ne changent jamais.
@@ -102,7 +102,7 @@ peut-être | peut-être | peu-être | peutétre
 -- corrige
 toujours | ask=Ce mot change-t-il au pluriel ? | fill= | hint=toujours garde son s. | Non : il est invariable. | Oui : il perd son s au singulier. | Oui : il prend un x.
 beaucoup | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=beau-cou-p. | p | u | c
-après | ask=Quel accent y a-t-il sur le e ? | fill= | hint=J’entends [è]. | un accent grave | un accent aigu | un accent circonflexe
+après | ask=Quel accent y a-t-il sur le e ? | fill= | hint=La lettre se lit « è », comme dans « mère ». | un accent grave | un accent aigu | un accent circonflexe
 dehors | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=de-hor-s. | s | r | h
 longtemps | ask=Quel mot s’y cache ? | fill= | hint=long + temps. | temps | tant | tante
 pendant | ask=Quelle est la fin de ce mot ? | fill= | hint=pen-dant. | -ant | -ent | -an
@@ -136,7 +136,7 @@ Il pleut : restons ___. | dedans | dedan | dedent
 J’ai ___ fini. | presque | preske | presqe
 Il fait froid ___. | dehors | dehor | déhors
 -- corrige
-Il habite au second étage. | ask=Quelle lettre se lit [g] dans « second » ? | fill= | hint=se-cond. | c | s | d
+Il habite au second étage. | ask=Quelle lettre se lit « g » dans « second » ? | fill= | hint=se-cond. | c | s | d
 Ce tableau est une œuvre. | ask=Quelles lettres sont collées dans « œuvre » ? | fill= | hint=œ-u-v-r-e. | o et e | u et v | r et e
 Aujourd’hui, il fait beau. | ask=Quel signe y a-t-il dans « aujourd’hui » ? | fill= | hint=aujourd’hui. | une apostrophe | un trait d’union | un point
 Il est peut-être malade. | ask=Quel signe relie « peut » et « être » ? | fill= | hint=peut-être. | un trait d’union | une apostrophe | une virgule

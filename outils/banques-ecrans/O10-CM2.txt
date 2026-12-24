@@ -1,11 +1,11 @@
-== J’écris -eur | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Un nom en « eur » : -eur.
+== J’écris -eur | ch | ask=Complète avec la bonne fin. | fill=hl | hint=La fin -eur s’écrit sans e.
 -- aide
-la chal___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
-une od___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
-une doul___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
-une fl___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
-la haut___ | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
-la sav___ d’un fruit | hint=J’entends « eur » à la fin : -eur, sans e. | eur | eure | œur
+la chal___ | hint=La fin -eur s’écrit sans e. | eur | eure | œur
+une od___ | hint=La fin -eur s’écrit sans e. | eur | eure | œur
+une doul___ | hint=La fin -eur s’écrit sans e. | eur | eure | œur
+une fl___ | hint=La fin -eur s’écrit sans e. | eur | eure | œur
+la haut___ | hint=La fin -eur s’écrit sans e. | eur | eure | œur
+la sav___ d’un fruit | hint=La fin -eur s’écrit sans e. | eur | eure | œur
 -- seul
 la val___ | eur | eure | œur
 la larg___ | eur | eure | œur
@@ -112,7 +112,7 @@ Il est deux h___. | hint=Une exception : l’heure. | eure | eur | œur
 C’est la meill___ idée ! | hint=Un adjectif au féminin : -eure. | eure | eur | œur
 Du b___ sur ma tartine. | hint=Une exception : le beurre. | eurre | eure | eur
 Le bébé pl___ dans son lit. | hint=Le verbe pleurer : il pleure. | eure | eur | œur
-la chal___ du soleil | hint=Un nom en « eur » : -eur. | eur | eure | œur
+la chal___ du soleil | hint=La fin -eur s’écrit sans e. | eur | eure | œur
 la porte intéri___ | hint=Un adjectif au féminin : -eure. | eure | eur | œur
 -- seul
 On part dans une h___. | eure | eur | œur
