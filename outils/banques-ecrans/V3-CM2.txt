@@ -73,39 +73,39 @@ balayage | ask=Quel est le mot de base ? | balayer | bal | âge
 == re- : à nouveau | ch | ask=Que veut dire ce mot ? | hint=re- devant un verbe : encore une fois.
 -- aide
 revenir | hint=Venir encore une fois. | venir encore une fois | ne pas venir | venir avant
-refermer | hint=Fermer encore une fois. | fermer encore une fois | ouvrir | fermer très fort
+refermer | hint=Fermer encore une fois. | fermer encore une fois | ouvrir encore une fois | fermer très fort
 redire | hint=Dire encore une fois. | dire encore une fois | ne rien dire | dire tout bas
 recompter | hint=Compter encore une fois. | compter encore une fois | ne pas compter | compter vite
-remonter | hint=Monter encore une fois. | monter encore une fois | descendre | monter très haut
-réessayer | hint=Essayer encore une fois. | essayer encore une fois | abandonner | essayer avant
+remonter | hint=Monter encore une fois. | monter encore une fois | descendre encore une fois | monter très haut
+réessayer | hint=Essayer encore une fois. | essayer encore une fois | abandonner encore une fois | essayer avant
 -- seul
-recommencer | commencer encore une fois | arrêter | commencer plus tard
+recommencer | commencer encore une fois | arrêter encore une fois | commencer plus tard
 refaire | faire encore une fois | ne pas faire | faire très bien
 rejouer | jouer encore une fois | ne plus jouer | jouer seul
-relancer | lancer encore une fois | attraper | lancer loin
-réchauffer | chauffer encore une fois | refroidir | brûler
-recoudre | coudre encore une fois | découdre | couper
+relancer | lancer encore une fois | attraper encore une fois | lancer loin
+réchauffer | chauffer encore une fois | refroidir encore une fois | brûler
+recoudre | coudre encore une fois | découdre encore une fois | couper
 repeindre | peindre encore une fois | effacer la peinture | peindre en blanc
-replanter | planter encore une fois | arracher | arroser
-reprendre | prendre encore une fois | laisser | donner
-reconstruire | construire encore une fois | démolir | dessiner
-redessiner | dessiner encore une fois | gommer | colorier
-réapprendre | apprendre encore une fois | oublier | enseigner
-recoller | coller encore une fois | décoller | découper
-rechercher | chercher encore une fois | trouver | perdre
-redemander | demander encore une fois | refuser | répondre
+replanter | planter encore une fois | arracher encore une fois | arroser
+reprendre | prendre encore une fois | laisser encore une fois | donner
+reconstruire | construire encore une fois | démolir encore une fois | dessiner
+redessiner | dessiner encore une fois | gommer encore une fois | colorier
+réapprendre | apprendre encore une fois | oublier encore une fois | enseigner
+recoller | coller encore une fois | décoller encore une fois | découper
+rechercher | chercher encore une fois | trouver encore une fois | perdre
+redemander | demander encore une fois | refuser encore une fois | répondre
 réentendre | entendre encore une fois | ne pas entendre | entendre mal
-reboucher | boucher encore une fois | déboucher | percer
+reboucher | boucher encore une fois | déboucher encore une fois | percer
 revoir | voir encore une fois | ne pas voir | voir de loin
-reboire | boire encore une fois | avoir soif | verser
-réimprimer | imprimer encore une fois | effacer | découper
+reboire | boire encore une fois | avoir soif | verser encore une fois
+réimprimer | imprimer encore une fois | effacer encore une fois | découper
 -- corrige
-renouer | nouer encore une fois | dénouer | couper
-réinventer | inventer encore une fois | copier | oublier
-remanger | manger encore une fois | avoir faim | cuisiner
-refroidir | rendre plus froid | froid encore une fois | réchauffer
-redescendre | descendre encore une fois | monter | tomber
-retracer | tracer encore une fois | effacer | mesurer
+renouer | nouer encore une fois | dénouer encore une fois | couper
+réinventer | inventer encore une fois | copier encore une fois | oublier
+remanger | manger encore une fois | avoir faim | cuisiner encore une fois
+refroidir | rendre plus froid | froid encore une fois | réchauffer encore une fois
+redescendre | descendre encore une fois | monter encore une fois | tomber
+retracer | tracer encore une fois | effacer encore une fois | mesurer
 == dé-, in-, im-, mal- : le contraire | ch | ask=Quel est son contraire, avec un préfixe ? | hint=dé-, in-, im- ou mal- donnent le contraire.
 -- aide
 monter | hint=dé- : le contraire. | démonter | remonter | montage
