@@ -368,24 +368,24 @@ Nous visitons des château___ en Bretagne. | hint=Les mots en -eau prennent un x
 Elle porte deux anneau___ aux doigts. | hint=Les mots en -eau prennent un x au pluriel. | x | s
 -- seul
 Le musée expose de beaux tableau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
-Les taureau___ sont dans le pré. | hint=Les mots en -eau prennent un x au pluriel. | x | s
+Les escargot___ sortent après la pluie. | hint=« escargot » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
 Nous visitons des lieu___ célèbres. | hint=Les mots en -eu prennent un x au pluriel. | x | s
-Ils enfilent leurs manteau___ pour sortir. | hint=Les mots en -eau prennent un x au pluriel. | x | s
+Tom range ses stylo___ dans sa trousse. | hint=« stylo » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
 Les ruisseau___ descendent de la montagne. | hint=Les mots en -eau prennent un x au pluriel. | x | s
 Elle a de longs cheveu___ blonds. | hint=Les mots en -eu prennent un x au pluriel. | x | s
 Maman lave les rideau___ du salon. | hint=Les mots en -eau prennent un x au pluriel. | x | s
 Le plombier change les tuyau___ . | hint=Les mots en -au prennent aussi un x : un tuyau, des tuyaux. | x | s
-Le maître range ses pinceau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
+Les robot___ de ce film sont drôles. | hint=« robot » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
 Mon oncle a trois neveu___ . | hint=Les mots en -eu prennent un x au pluriel. | x | s
-Le berger garde ses agneau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
+Nina connaît les numéro___ de ses amis. | hint=« numéro » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
 Nous avons reçu des cadeau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
 Les pompiers éteignent les feu___ . | hint=Les mots en -eu prennent un x au pluriel. | x | s
-Le peintre lave ses seau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
+Cette école de musique a deux piano___ . | hint=« piano » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
 Dans le désert, il y a des chameau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
 Elle coupe la pomme en quatre morceau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
 Les sac___ sont lourds. | hint=« sac » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
 Les bateau___ rentrent au port. | hint=Les mots en -eau prennent un x au pluriel. | x | s
-Les chapeau___ sont accrochés au mur. | hint=Les mots en -eau prennent un x au pluriel. | x | s
+Mamie colle des photo___ dans un album. | hint=« photo » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
 Les ballon___ volent dans le ciel. | hint=« ballon » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
 -- corrige
 un bureau → des bureaux | ask=Pourquoi ce mot prend-il un x au pluriel ? | hint=Regarde la fin du mot au singulier. | fill= | Il finit par -eau. | Il finit par -al. | Il finit par -s.

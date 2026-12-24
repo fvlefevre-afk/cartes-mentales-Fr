@@ -9,24 +9,24 @@ le feu___age | hint=Après eu : ill. | ill | il | y
 -- seul
 une bata___e | ill | il | y
 la ta___e | ill | il | y
-une vola___e | ill | il | y
-une mura___e | ill | il | y
-une éca___e | ill | il | y
+c’est tout pare___ | hint=Après, il n’y a plus de lettre. À la fin d’un mot masculin : il. | il | ill | y
+un vie___ homme | hint=Après, il n’y a plus de lettre. À la fin d’un mot masculin : il. | il | ill | y
+un coup d’œ___ | hint=Après, il n’y a plus de lettre. À la fin d’un mot masculin : il. | il | ill | y
 un ma___ot | ill | il | y
 une corbe___e | ill | il | y
 une grose___e | ill | il | y
 une merve___e | ill | il | y
 une citrou___e | ill | il | y
-des nou___es | ill | il | y
-la rou___e | ill | il | y
+un recue___ de poèmes | hint=Après, il n’y a plus de lettre. À la fin d’un mot masculin : il. | il | ill | y
+essu___er la table | hint=Le y fait deux i, comme dans « essui-ier » : y. | y | ill | il
 fou___er | ill | il | y
 le brou___ard | ill | il | y
-chatou___er | ill | il | y
+un cra___on | hint=Le y fait deux i, comme dans « crai-ion » : y. | y | ill | il
 cue___ir | ill | il | y
 accue___ir | ill | il | y
-bou___ir | ill | il | y
+pa___er ses achats | hint=Le y fait deux i, comme dans « pai-ier » : y. | y | ill | il
 a___eurs | ill | il | y
-un pa___asson | ill | il | y
+un tu___au | hint=Le y fait deux i, comme dans « tui-iau » : y. | y | ill | il
 -- corrige
 travailler | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
 une vieille | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
@@ -115,12 +115,12 @@ un mouch___r | hint=J’entends « oi » : oi. | oi | oy | ill
 une hist___re | hint=J’entends « oi » : oi. | oi | oy | ill
 une vict___re | hint=J’entends « oi » : oi. | oi | oy | ill
 -- seul
-le trott___r | oi | oy | ill
+un bou___on chaud | hint=Après ou, une voyelle : ill. | ill | oi | oy
 un mir___r | oi | oy | ill
 un p___sson | oi | oy | ill
 une b___sson | oi | oy | ill
-une n___sette | oi | oy | ill
-le t___t | oi | oy | ill
+une feu___e d’arbre | hint=Après eu, une voyelle : ill. | ill | oi | oy
+une abe___e | hint=Après e, une voyelle : ill. | ill | oi | oy
 un d___gt | oi | oy | ill
 il fait fr___d | oi | oy | ill
 à dr___te | oi | oy | ill
@@ -128,13 +128,13 @@ n___r | oi | oy | ill
 le b___s | oi | oy | ill
 le m___s de mai | oi | oy | ill
 une framb___se | oi | oy | ill
-une ard___se | oi | oy | ill
-une ___e | oi | oy | ill
+une pa___ette | hint=Après a, une voyelle : ill. | ill | oi | oy
+une tena___e | hint=Après a, une voyelle : ill. | ill | oi | oy
 la j___e | oi | oy | ill
 la l___ | oi | oy | ill
-un p___l | oi | oy | ill
-la m___tié | oi | oy | ill
-une cr___x | oi | oy | ill
+un ta___eur de pierre | hint=Après a, une voyelle : ill. | ill | oi | oy
+un v___age | hint=Devant la voyelle a : oy = oi + i. | oy | oi | ill
+un enfant j___eux | hint=Devant la voyelle e : oy = oi + i. | oy | oi | ill
 -- corrige
 une noix | fill= | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.
 une baignoire | fill= | ask=Pourquoi j’écris oi dans ce mot ? | J’entends « oi » sans autre voyelle après : oi. | Après, il y a une voyelle : oy = oi + i. | Le y fait deux i : il est entre deux voyelles.

@@ -9,24 +9,24 @@ le feu___age | hint=Après eu : ill. | ill | il | y
 -- seul
 une bata___e | ill | il | y
 la ta___e | ill | il | y
-une vola___e | ill | il | y
-une mura___e | ill | il | y
-une éca___e | ill | il | y
+c’est tout pare___ | hint=Après, il n’y a plus de lettre. À la fin d’un mot masculin : il. | il | ill | y
+un vie___ homme | hint=Après, il n’y a plus de lettre. À la fin d’un mot masculin : il. | il | ill | y
+un coup d’œ___ | hint=Après, il n’y a plus de lettre. À la fin d’un mot masculin : il. | il | ill | y
 un ma___ot | ill | il | y
 une corbe___e | ill | il | y
 une grose___e | ill | il | y
 une merve___e | ill | il | y
 une citrou___e | ill | il | y
-des nou___es | ill | il | y
-la rou___e | ill | il | y
+un recue___ de poèmes | hint=Après, il n’y a plus de lettre. À la fin d’un mot masculin : il. | il | ill | y
+débla___er la neige | hint=Le y fait deux i, comme dans « déblai-ier » : y. | y | ill | il
 fou___er | ill | il | y
 le brou___ard | ill | il | y
-chatou___er | ill | il | y
+paga___er sur le lac | hint=Le y fait deux i, comme dans « pagai-ier » : y. | y | ill | il
 cue___ir | ill | il | y
 accue___ir | ill | il | y
-bou___ir | ill | il | y
+un écu___er à cheval | hint=Le y fait deux i, comme dans « écui-ier » : y. | y | ill | il
 a___eurs | ill | il | y
-un pa___asson | ill | il | y
+de la bru___ère violette | hint=Le y fait deux i, comme dans « brui-ière » : y. | y | ill | il
 -- corrige
 travailler | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
 une vieille | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y fait deux i : il est entre deux voyelles.
@@ -121,7 +121,7 @@ bru___ant | hint=brui-iant : y. | y | ill | i
 essa___er | y | ill | i
 bala___er | y | ill | i
 effra___er | y | ill | i
-une ra___ure | y | ill | i
+un bou___on de légumes | hint=Après ou, j’entends un seul i : ill. | ill | y | i
 la ma___onnaise | y | ill | i
 ennu___er | y | ill | i
 essu___er | y | ill | i
@@ -129,15 +129,15 @@ ennu___eux | y | ill | i
 le pa___s | y | ill | i
 un pa___san | y | ill | i
 un pa___sage | y | ill | i
-une la___ette | y | ill | i
-un essa___age | y | ill | i
+une tena___e | hint=Après a, j’entends un seul i : ill. | ill | y | i
+un feu___eton | hint=Après eu, j’entends un seul i : ill. | ill | y | i
 un bala___eur | y | ill | i
 le gru___ère | y | ill | i
-éga___er | y | ill | i
-une abba___e | y | ill | i
-un coba___e | y | ill | i
-un fu___ard | y | ill | i
-fu___ant | y | ill | i
+un p___ano | hint=Après la consonne p, un seul i : i. | i | y | ill
+de la v___ande | hint=Après la consonne v, un seul i : i. | i | y | ill
+un cam___on | hint=Après la consonne m, un seul i : i. | i | y | ill
+un av___on | hint=Après la consonne v, un seul i : i. | i | y | ill
+un ta___eur de pierre | hint=Après a, j’entends un seul i : ill. | ill | y | i
 -- corrige
 délayer | fill= | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.
 rayer | fill= | ask=Pourquoi j’écris y dans ce mot ? | Le y fait deux i : il est entre deux voyelles. | J’entends « oi » sans autre voyelle après : oi. | Après une voyelle, au milieu du mot : ill.

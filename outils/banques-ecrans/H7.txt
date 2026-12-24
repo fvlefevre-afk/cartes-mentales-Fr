@@ -10,23 +10,23 @@ Le soleil ___ couche. | hint=Devant le verbe « couche » : se. | se | s’est |
 Mon oncle ___ rase. | se | s’est | ce
 Les élèves ___ mettent en rang. | se | s’est | ce
 Le chien ___ gratte. | se | s’est | ce
-Ma sœur ___ maquille. | se | s’est | ce
-Les joueurs ___ serrent la main. | se | s’est | ce
-Le hibou ___ perche sur la branche. | se | s’est | ce
+Je connais ___ monsieur. | hint=Devant le nom « monsieur » : ce. | ce | se | s’est
+Hier, Léo ___ couché tard. | hint=« couché » est un participe passé : s’est. | s’est | se | ce
+Léa caresse ___ poney. | hint=Devant le nom « poney » : ce. | ce | se | s’est
 Lucas ___ trompe souvent. | se | s’est | ce
 Les poissons ___ nourrissent d’algues. | se | s’est | ce
 Papi ___ repose au salon. | se | s’est | ce
 La porte ___ ferme toute seule. | se | s’est | ce
-Les vagues ___ brisent sur les rochers. | se | s’est | ce
+Le lapin ___ enfui dans le bois. | hint=« enfui » est un participe passé : s’est. | s’est | se | ce
 Ma tante ___ promène au parc. | se | s’est | ce
-Le lézard ___ chauffe au soleil. | se | s’est | ce
+Nous prenons ___ chemin. | hint=Devant le nom « chemin » : ce. | ce | se | s’est
 Les enfants ___ disputent. | se | s’est | ce
-Le bus ___ remplit vite. | se | s’est | ce
+Tu lis ___ livre ? | hint=Devant le nom « livre » : ce. | ce | se | s’est
 Inès ___ penche à la fenêtre. | se | s’est | ce
-Les nuages ___ forment. | se | s’est | ce
+Nina ___ déguisée en fée. | hint=« déguisée » est un participe passé : s’est. | s’est | se | ce
 Le coureur ___ prépare. | se | s’est | ce
 Mes copines ___ parlent tout bas. | se | s’est | ce
-Le lion ___ secoue. | se | s’est | ce
+Le verre ___ renversé sur la table. | hint=« renversé » est un participe passé : s’est. | s’est | se | ce
 -- corrige
 Le chat ___ lèche les pattes. | se | s’est | ce
 Ma voisine ___ dépêche. | se | s’est | ce
@@ -82,25 +82,25 @@ Le bébé ___ endormi. | hint=« endormi » est un participe passé : s’est. |
 Le vase ___ brisé. | hint=« brisé » est un participe passé : s’est. | s’est | se | c’est
 -- seul
 Le chien ___ gratté. | s’est | se | c’est
-Ma sœur ___ maquillée. | s’est | se | c’est
-Le hibou ___ perché sur le toit. | s’est | se | c’est
+Les canards ___ suivent sur l’étang. | hint=« suivent » est un verbe conjugué : se. | se | s’est | c’est
+Chaque nuit, la chouette ___ pose sur le toit. | hint=« pose » est un verbe conjugué : se. | se | s’est | c’est
 Lucas ___ blessé au genou. | s’est | se | c’est
 Papi ___ reposé. | s’est | se | c’est
 La porte ___ fermée. | s’est | se | c’est
 Ma tante ___ promenée. | s’est | se | c’est
 Le lézard ___ chauffé au soleil. | s’est | se | c’est
-Le bus ___ rempli. | s’est | se | c’est
-Inès ___ penchée. | s’est | se | c’est
+Cours, ___ le dernier bus ! | hint=Je peux dire : cela est le dernier bus. J’écris c’est. | c’est | s’est | se
+Demain, ___ la fête de l’école. | hint=Je peux dire : cela est la fête de l’école. J’écris c’est. | c’est | s’est | se
 Le coureur ___ préparé. | s’est | se | c’est
-Le lion ___ secoué. | s’est | se | c’est
+Le dimanche, mes parents ___ reposent. | hint=« reposent » est un verbe conjugué : se. | se | s’est | c’est
 Mon père ___ coupé le doigt. | s’est | se | c’est
-La neige ___ mise à tomber. | s’est | se | c’est
+Les skieurs ___ lancent sur la piste. | hint=« lancent » est un verbe conjugué : se. | se | s’est | c’est
 Le maître ___ fâché. | s’est | se | c’est
 Le voleur ___ sauvé. | s’est | se | c’est
 La princesse ___ réveillée. | s’est | se | c’est
-Mon frère ___ baigné. | s’est | se | c’est
+Regarde, ___ mon école. | hint=Je peux dire : cela est mon école. J’écris c’est. | c’est | s’est | se
 La voiture ___ arrêtée. | s’est | se | c’est
-Le pirate ___ battu. | s’est | se | c’est
+Je crois que ___ une chouette. | hint=Je peux dire : cela est une chouette. J’écris c’est. | c’est | s’est | se
 -- corrige
 Ma voisine ___ dépêchée. | s’est | se | c’est
 Le chat ___ couché. | s’est | se | c’est

@@ -157,19 +157,19 @@ une temp___te | ê | e | è
 pr___t | ê | e | è
 ___tre | ê | e | è
 un ch___ne | ê | e | è
-un h___tre | ê | e | è
-honn___te | ê | e | è
-une qu___te | ê | e | è
+une l___ttre | hint=Deux consonnes suivent, tt : e sans accent. | e | ê | è
+une vip___re | hint=Une consonne puis un e muet : r + e. | è | ê | e
+une fourch___tte | hint=Deux consonnes suivent, tt : e sans accent. | e | ê | è
 un p___cheur | ê | e | è
 r___ver | ê | e | è
 une b___tise | ê | e | è
-t___tu | ê | e | è
+un si___ge | hint=Une consonne puis un e muet : g + e. | è | ê | e
 un v___tement | ê | e | è
-g___ner | ê | e | è
-un anc___tre | ê | e | è
-une b___che | ê | e | è
+un él___ve | hint=Une consonne puis un e muet : v + e. | è | ê | e
+la m___r | hint=Une consonne à la fin du mot : e sans accent. | e | ê | è
+la t___rre | hint=Deux consonnes suivent, rr : e sans accent. | e | ê | è
 emp___cher | ê | e | è
-une cr___te | ê | e | è
+une rivi___re | hint=Une consonne puis un e muet : r + e. | è | ê | e
 pr___ter | ê | e | è
 -- corrige
 une enquête | fill= | ask=Pourquoi j’écris ê dans ce mot ? | hint=Un mot avec ê : je mémorise une enquête. | Parce que c’est un mot à mémoriser. | Parce qu’il y a deux consonnes après. | Parce que j’entends [é].

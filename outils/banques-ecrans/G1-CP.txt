@@ -45,23 +45,23 @@ Le bateau est sur l’eau ___ | hint=La phrase raconte quelque chose : un point.
 Adam lance la balle ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
 -- seul
 La grenouille saute dans l’eau ___ | . | ? | !
-Le boulanger fait du pain ___ | . | ? | !
+Où est ma balle ___ | hint=C’est une question : un point d’interrogation. | ? | . | !
 Jade arrose les fleurs ___ | . | ? | !
 Le pompier monte à l’échelle ___ | . | ? | !
 Le bus arrive ___ | . | ? | !
-Paul a un vélo bleu ___ | . | ? | !
+Quel âge as-tu ___ | hint=C’est une question : un point d’interrogation. | ? | . | !
 L’oiseau fait son nid ___ | . | ? | !
-Rose a perdu sa clé ___ | . | ? | !
+Qui a faim ___ | hint=C’est une question : un point d’interrogation. | ? | . | !
 Le roi porte une couronne ___ | . | ? | !
 La fusée part dans le ciel ___ | . | ? | !
-Le hibou vole la nuit ___ | . | ? | !
+Comment vas-tu ___ | hint=C’est une question : un point d’interrogation. | ? | . | !
 Maman ouvre la porte ___ | . | ? | !
 Le garçon tape dans le ballon ___ | . | ? | !
-La fée a une baguette ___ | . | ? | !
+Au secours ___ | hint=On crie : un point d’exclamation. | ! | . | ?
 Léo prend son cartable ___ | . | ? | !
 La pluie mouille le jardin ___ | . | ? | !
-Le mouton a de la laine ___ | . | ? | !
-Mila met ses bottes ___ | . | ? | !
+Comme tu es grand ___ | hint=On est surpris : un point d’exclamation. | ! | . | ?
+Que c’est beau ___ | hint=On est content et surpris : un point d’exclamation. | ! | . | ?
 Le clown fait rire les enfants ___ | . | ? | !
 Le dragon crache du feu ___ | . | ? | !
 -- corrige

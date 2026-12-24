@@ -44,30 +44,30 @@ Hugo (garde) le bébé le lundi.
 [Tom] (attrape) le ballon chaque semaine.
 [Le pompier] (trie) les papiers pendant les vacances.
 -- seul
-[Nos grands-parents] (gonflent) les ballons cet après-midi.
-[La fillette] (range) ses affaires le lundi.
-[Ma sœur] (aide) la voisine mercredi.
+Cet après-midi, [nos grands-parents] (gonflent) les ballons.
+Le lundi, [la fillette] (range) ses affaires.
+Mercredi, [ma sœur] (aide) la voisine.
 [Les garçons] (décorent) leur chambre tous les jours.
-[Tom] (caresse) le poney dimanche.
+Dimanche, [Tom] (caresse) le poney.
 [Zoé] (ouvre) la fenêtre ce matin.
-[Les élèves] (écoutent) de la musique dimanche.
+En classe, [les élèves] (écoutent) de la musique.
 [Mamie] (trie) les papiers cet après-midi.
-[Noé] (trie) les papiers chaque semaine.
+Chaque semaine, [Hugo] (trie) les papiers.
 [Nos grands-parents] (mangent) une crêpe mercredi.
-[La voisine] (plie) le linge ce week-end.
-[Noé] (prend) le bus pendant les vacances.
+Ce week-end, [la voisine] (plie) le linge.
+Pendant les vacances, [Léo] (prend) le bus.
 [Les voisins] (cherchent) leurs clés ce week-end.
 [Le pompier] (apprend) une poésie chaque semaine.
-[Zoé] (cueille) des cerises à midi.
+Dans le jardin, [Inès] (cueille) des cerises.
 [Les voisins] (trient) les papiers cet après-midi.
 [Jade] (apprend) une poésie mercredi.
-[Jade] (caresse) le poney avant le dîner.
+Avant le dîner, [Lina] (caresse) le poney.
 [Les voisins] (cueillent) des cerises chaque semaine.
 [Lucas] (écoute) de la musique le lundi.
 -- corrige
-[Tom] (fait) un gâteau ce week-end.
+Ce week-end, [Tom] (fait) un gâteau.
 [Les voisins] (ramassent) les feuilles à midi.
-[La voisine] (ramasse) les feuilles avant le dîner.
+Avant le dîner, [la voisine] (ramasse) les feuilles.
 [Inès] (cueille) des cerises cet après-midi.
 [Les garçons] (préparent) le goûter ce week-end.
 [Sami] (lit) une histoire le lundi.

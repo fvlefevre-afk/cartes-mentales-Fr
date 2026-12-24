@@ -38,36 +38,36 @@ Nous suivons ___ route. | la | le | les
 -- aide
 Ma veste ? Je ___ ferme. | hint=La remplace « ma veste ». | la | le | les
 Ta lettre ? Je ___ lis ce soir. | hint=La remplace « ta lettre ». | la | le | les
-Mes bottes ? Je ___ cire. | hint=Les remplace « mes bottes » : pluriel. | la | le | les
-Mon gâteau ? Je ___ partage. | hint=Le remplace « mon gâteau » : masculin. | la | le | les
+Mes bottes ? Je ___ cire. | hint=Les remplace « mes bottes » : pluriel. | les | la | le
+Mon gâteau ? Je ___ partage. | hint=Le remplace « mon gâteau » : masculin. | le | la | les
 La soupe ? Papa ___ réchauffe. | hint=La remplace « la soupe ». | la | le | les
 Cette fleur, je ___ cueille. | hint=La remplace « cette fleur ». | la | le | les
 -- seul
 Ma tante ? Je ___ vois dimanche. | la | le | les
 Ta chambre ? Tu ___ ranges. | la | le | les
-Mon cahier ? Je ___ range. | la | le | les
+Mon cahier ? Je ___ range. | hint=« Mon cahier » : masculin singulier → le. | le | la | les
 La chatte ? Lucas ___ caresse. | la | le | les
-Ces cartes ? Je ___ mélange. | la | le | les
+Ces cartes ? Je ___ mélange. | hint=« Ces cartes » : au pluriel → les. | les | la | le
 Cette photo, je ___ garde. | la | le | les
-Mon pull ? Je ___ plie. | la | le | les
-La salade ? Maman ___ lave. | la | le | les
+Mon pull ? Je ___ plie. | hint=« Mon pull » : masculin singulier → le. | le | la | les
+Ton dessin ? Tu ___ colories. | hint=« Ton dessin » : masculin singulier → le. | le | la | les
 Ta trottinette ? Tu ___ prêtes ? | la | le | les
-Mes billes ? Je ___ compte. | la | le | les
-Cette pomme, je ___ coupe. | la | le | les
+Mes billes ? Je ___ compte. | hint=« Mes billes » : au pluriel → les. | les | la | le
+Tes lunettes ? Tu ___ cherches partout. | hint=« Tes lunettes » : au pluriel → les. | les | la | le
 La maîtresse ? Nous ___ saluons. | la | le | les
-Ce film ? Je ___ connais. | la | le | les
+Ce film ? Je ___ connais. | hint=« Ce film » : masculin singulier → le. | le | la | les
 Ta copine ? Tu ___ invites ? | la | le | les
 Cette lampe, je ___ répare. | la | le | les
 La musique ? Je ___ baisse. | la | le | les
-Mes chaussettes ? Je ___ cherche. | la | le | les
+Mes chaussettes ? Je ___ cherche. | hint=« Mes chaussettes » : au pluriel → les. | les | la | le
 Ta chanson ? Je ___ fredonne. | la | le | les
 La bouteille ? Je ___ remplis. | la | le | les
 Ta voisine ? Tu ___ salues. | la | le | les
 -- corrige
 Ma cousine ? Je ___ rejoins. | la | le | les
-Ton vélo ? Tu ___ répares. | la | le | les
+Ton vélo ? Tu ___ répares. | hint=« Ton vélo » : masculin singulier → le. | le | la | les
 La radio ? Je ___ coupe. | la | le | les
-Ces feuilles ? Je ___ ramasse. | la | le | les
+Ces feuilles ? Je ___ ramasse. | hint=« Ces feuilles » : au pluriel → les. | les | la | le
 Cette tarte, Paul ___ dévore. | la | le | les
 Ma gourde ? Je ___ remplis. | la | le | les
 == c’est : cela est | ch | ask=Complète la phrase. | fill=hl | hint=« C’est » veut dire « cela est ».
@@ -110,7 +110,7 @@ Je vois que ___ ouvert. | fill=circ | c’est | s’est | ses
 -- aide
 L’an dernier, ___ mon maître. | hint=« L’an dernier » : au passé → c’était. | c’était | c’est | s’était
 Autrefois, ___ une ferme. | hint=« Autrefois » : au passé → c’était. | c’était | c’est | s’était
-Ce matin, ___ calme. | hint=« Ce matin » est passé : c’était. | c’était | c’est | s’était
+Hier matin, ___ calme. | hint=« Hier matin » est passé : c’était. | c’était | c’est | s’était
 Quand j’étais petit, ___ mon jouet. | hint=« Quand j’étais petit » : au passé → c’était. | c’était | c’est | s’était
 La semaine dernière, ___ la fête. | hint=« La semaine dernière » : au passé → c’était. | c’était | c’est | s’était
 Avant, ___ un champ. | hint=« Avant » : au passé → c’était. | c’était | c’est | s’était
@@ -118,27 +118,27 @@ Avant, ___ un champ. | hint=« Avant » : au passé → c’était. | c’était
 L’été dernier, ___ génial. | c’était | c’est | s’était
 Il y a deux ans, ___ ma classe. | c’était | c’est | s’était
 Autrefois, ___ un moulin. | c’était | c’est | s’était
-Ce matin, ___ difficile. | c’était | c’est | s’était
+Demain, ___ mercredi. | hint=« Demain » n’est pas au passé : je garde c’est. | c’est | c’était | s’était
 Tout petit, il avait un doudou : ___ un lapin. | c’était | c’est | s’était
 L’an passé, ___ la même maîtresse. | c’était | c’est | s’était
-Autrefois, ___ un village. | c’était | c’est | s’était
+Bientôt, ___ les vacances. | hint=« Bientôt » n’est pas au passé : je garde c’est. | c’est | c’était | s’était
 La nuit dernière, ___ la tempête. | c’était | c’est | s’était
-Il y a longtemps, ___ une forêt. | c’était | c’est | s’était
-Dimanche dernier, ___ jour de fête. | c’était | c’est | s’était
+Le chat ___ caché sous le lit. | hint=« caché » est un participe passé : s’était = se + était. | s’était | c’était | c’est
+Samedi prochain, ___ la fête du village. | hint=« Samedi prochain » n’est pas au passé : je garde c’est. | c’est | c’était | s’était
 Quand nous étions petits, ___ notre jeu. | c’était | c’est | s’était
 Le mois dernier, ___ Noël. | c’était | c’est | s’était
-Au temps des rois, ___ un château. | c’était | c’est | s’était
+Ma sœur ___ endormie dans le train. | hint=« endormie » est un participe passé : s’était = se + était. | s’était | c’était | c’est
 Lundi dernier, ___ la rentrée. | c’était | c’est | s’était
-Ce matin, ___ froid. | c’était | c’est | s’était
+En ce moment, ___ l’hiver. | hint=« En ce moment » n’est pas au passé : je garde c’est. | c’est | c’était | s’était
 L’hiver dernier, ___ très long. | c’était | c’est | s’était
-Avant, ___ une boulangerie. | c’était | c’est | s’était
+Tom ___ perdu dans la forêt. | hint=« perdu » est un participe passé : s’était = se + était. | s’était | c’était | c’est
 En juin dernier, ___ la kermesse. | c’était | c’est | s’était
 Samedi dernier, ___ mon anniversaire. | c’était | c’est | s’était
-Tout à l’heure, ___ trop tard. | c’était | c’est | s’était
+Maintenant, ___ ton tour. | hint=« Maintenant » n’est pas au passé : je garde c’est. | c’est | c’était | s’était
 -- corrige
 L’an dernier, ___ mon copain. | c’était | c’est | s’était
 Autrefois, ___ une école. | c’était | c’est | s’était
-Ce matin, ___ amusant. | c’était | c’est | s’était
+Hier matin, ___ amusant. | c’était | c’est | s’était
 Il y a cent ans, ___ un jardin. | c’était | c’est | s’était
 Quand j’avais trois ans, ___ ma chambre. | c’était | c’est | s’était
 La veille, ___ dimanche. | c’était | c’est | s’était
@@ -221,14 +221,14 @@ Cette chemise, je vais ___ laver. | hint=La est devant le verbe « laver » : il
 Je suis content parce que ___ samedi. | hint=Je peux dire : cela est samedi. | c’est | s’est | ses
 ___ grande tour est haute. | hint=Un adjectif se glisse entre la et le nom « tour ». | La | Le | Les
 L’an dernier, ___ ma voisine. | hint=Au passé : c’était, avec une apostrophe. | c’était | c’est | s’était
-Les fraises ? Je ___ lave. | hint=« Les fraises » : au pluriel → les. | la | le | les
+Les fraises ? Je ___ lave. | hint=« Les fraises » : au pluriel → les. | les | la | le
 -- seul
 Ta règle ? Je ne ___ trouve pas. | la | le | les
 Cette assiette, je vais ___ sécher. | la | le | les
 Ta montre ? Tu peux ___ retirer. | la | le | les
 Cette lettre, il ne ___ lit pas. | la | le | les
-Les cerises ? Je ___ mange. | la | le | les
-Le journal ? Papa ___ lit. | la | le | les
+Les cerises ? Je ___ mange. | hint=« Les cerises » : au pluriel → les. | les | la | le
+Le journal ? Papa ___ lit. | hint=« Le journal » : masculin singulier → le. | le | la | les
 ___ vieille horloge sonne. | La | Le | Les
 Je pleure parce que ___ triste. | c’est | s’est | ses
 Je crois que ___ fermé. | c’est | s’est | ses
@@ -237,7 +237,7 @@ ___ un lapin ou un lièvre ? | C’est | S’est | Ses
 L’été dernier, ___ la canicule. | c’était | c’est | s’était
 Autrefois, ___ une gare. | c’était | c’est | s’était
 Ce matin, ___ la panique. | c’était | c’est | s’était
-Je ne ___ connais pas. | la | c’est | le
+Cette dame ? Je ne ___ connais pas. | la | c’est | le
 ___ toujours pareil ! | C’est | La | Le
 ___ petite chienne aboie. | La | C’est | Le
 Oui, ___ bien lui. | c’est | la | le
@@ -249,4 +249,4 @@ Cette pomme, je vais ___ couper. | fill=circ | la | le | les
 Je rentre parce que ___ tard. | fill=circ | c’est | s’est | ses
 ___ belle étoile brille. | fill=circ | La | Le | Les
 Autrefois, ___ un pont. | fill=circ | c’était | c’est | s’était
-Les pâtes ? Je ___ goûte. | fill=circ | la | le | les
+Les pâtes ? Je ___ goûte. | fill=circ | hint=« Les pâtes » : au pluriel → les. | les | la | le

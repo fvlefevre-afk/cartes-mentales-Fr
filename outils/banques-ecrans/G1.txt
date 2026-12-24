@@ -117,29 +117,29 @@ Dans un mois, nous (déménagerons) à Lille.
 -- seul
 Depuis ce matin, [mes voisins] (semblent) très inquiets.
 [La soupe de ma grand-mère] (devient) trop salée.
-[Léa] (paraît) très heureuse de son cadeau.
-[Le ciel] (est) gris ce matin.
-[Mes cousins] (restent) calmes pendant le film.
+Ce matin, [Léa] (paraît) très heureuse de son cadeau.
+Au-dessus de la ville, [le ciel] (est) gris.
+Dans le noir, [mes cousins] (restent) calmes pendant le film.
 [Cette histoire] (semble) un peu longue.
-[Le petit chaton] (devient) un gros chat.
+En quelques mois, [le petit chaton] (devient) un gros chat.
 [Les élèves] (sont) prêts pour la dictée.
 [Ton manteau] (paraît) trop grand pour toi.
-[La route de montagne] (reste) glissante en hiver.
+En hiver, [la route de montagne] (reste) glissante.
 [Nous] (sommes) contents de nos résultats.
 [Le gâteau au chocolat] (semble) délicieux.
 [Mon frère] (devient) très grand.
-[Les feuilles des arbres] (deviennent) rouges en automne.
+En automne, [les feuilles des arbres] (deviennent) rouges.
 [Vous] (êtes) en avance aujourd’hui.
-[La mer] (reste) calme toute la journée.
-[Le magicien] (paraît) très mystérieux.
+Malgré le vent, [la mer] (reste) calme toute la journée.
+Avec sa cape noire, [le magicien] (paraît) très mystérieux.
 [Tu] (sembles) inquiet ce matin.
 [Ce livre] (est) passionnant.
-[Les rues de la ville] (sont) désertes le dimanche.
+Le dimanche, [les rues de la ville] (sont) désertes.
 -- corrige
-[Le lac] (est) gelé en janvier.
+En janvier, [le lac] (est) gelé.
 [Mes chaussures] (deviennent) trop petites.
 [La boulangère] (semble) de bonne humeur.
-[Le musée] (reste) fermé le lundi.
+Le lundi, [le musée] (reste) fermé.
 [Ces fraises] (paraissent) sucrées.
 [Mon cartable] (est) très lourd.
 == Qui est-ce qui… ? | sv
@@ -151,32 +151,32 @@ Depuis ce matin, [mes voisins] (semblent) très inquiets.
 [Le gros nuage noir] (cache) le soleil.
 [Les joueurs de l’équipe de foot] (s’entraînent) le mercredi.
 -- seul
-[Le gardien du vieux château] (ouvre) la lourde porte.
-[Toutes les élèves de la chorale] (chantent) devant leurs parents.
+Chaque matin, [le gardien du vieux château] (ouvre) la lourde porte.
+Samedi soir, [toutes les élèves de la chorale] (chantent) devant leurs parents.
 [Le chat roux de la boulangère] (somnole) sur le comptoir.
-[Les feuilles du vieux chêne] (tombent) doucement.
+Une à une, [les feuilles du vieux chêne] (tombent) doucement.
 [Le directeur de l’école] (accueille) les nouveaux élèves.
-[Mes amis du centre de loisirs] (préparent) une surprise.
+En secret, [mes amis du centre de loisirs] (préparent) une surprise.
 [La petite fille aux cheveux bouclés] (saute) à la corde.
-[Les camions de pompiers] (traversent) la ville.
+À toute vitesse, [les camions de pompiers] (traversent) la ville.
 [Le professeur de musique] (distribue) les partitions.
-[Les canards de l’étang] (nagent) vers le pont.
+Sans bruit, [les canards de l’étang] (nagent) vers le pont.
 [Le grand frère de Sacha] (passe) son permis.
-[Les habitants du village] (décorent) la place.
-[Le vieux bateau du pêcheur] (rentre) au port.
+Avant la fête, [les habitants du village] (décorent) la place.
+Au coucher du soleil, [le vieux bateau du pêcheur] (rentre) au port.
 [La voiture de mes parents] (tombe) en panne.
 [Les branches du pommier] (touchent) le toit.
-[Le fils de la boulangère] (livre) le pain.
+À vélo, [le fils de la boulangère] (livre) le pain.
 [Les enfants de la colonie] (montent) dans le car.
-[Le petit lapin blanc] (mange) une carotte.
+Au fond du pré, [le petit lapin blanc] (mange) une carotte.
 [Les clowns du cirque] (font) rire le public.
 [La maman de Nina] (conduit) un autobus.
 -- corrige
-[Les amis de mon frère] (jouent) aux cartes.
+Le dimanche, [les amis de mon frère] (jouent) aux cartes.
 [Le vieux moulin de la colline] (tourne) encore.
 [La cousine de Tom] (habite) à Marseille.
 [Les cerises du jardin] (mûrissent) au soleil.
-[Le bruit des voitures] (réveille) le bébé.
+Très tôt, [le bruit des voitures] (réveille) le bébé.
 [Les maîtresses de l’école] (organisent) une kermesse.
 == J’encadre avec « c’est… qui » | cq
 -- aide
@@ -223,25 +223,25 @@ Pendant la récréation, [les élèves] (courent) dans la cour.
 Le mercredi, [mon cousin] (nage) à la piscine de la ville.
 Dans le grenier, [une souris] (grignote) un vieux carton.
 -- seul
-Dans le jardin, [les enfants] (cueillent) des fraises avec leur grand-mère.
+[Les enfants] (cueillent) des fraises dans le jardin avec leur grand-mère.
 Le dimanche, [mon père] (prépare) des crêpes pour toute la famille.
 Depuis une heure, [la pluie] (tombe) sur le toit de la maison.
-Chaque matin, [le facteur] (passe) devant notre école à vélo.
+[Le facteur] (passe) chaque matin devant notre école à vélo.
 Au milieu de la nuit, [le bébé] (pleure) dans son lit.
 Pendant les vacances, [nous] (campons) au bord d’une rivière.
-Dans la cuisine, [maman] (coupe) des légumes pour la soupe.
+[Maman] (coupe) des légumes dans la cuisine pour la soupe.
 À la fin du spectacle, [les acteurs] (saluent) le public.
 Sous le pont, [la rivière] (coule) très vite.
-Après le dîner, [mon grand-père] (raconte) des histoires de pirates.
+[Mon grand-père] (raconte) des histoires de pirates après le dîner.
 En automne, [les cerfs] (brament) dans la forêt.
 Au supermarché, [ma tante] (achète) des fruits et des légumes.
 Après le repas, [les invités] (dansent) sur la terrasse.
-Pendant le cours de sport, [Tom] (lance) le ballon très loin.
+[Tom] (lance) le ballon très loin pendant le cours de sport.
 Sur la plage, [les mouettes] (volent) au-dessus des vagues.
 Le samedi matin, [mes parents] (font) les courses au marché.
 En hiver, [les ours] (dorment) dans leur tanière.
 Dans la classe, [la maîtresse] (écrit) la date au tableau.
-Ce week-end, [mon oncle] (repeint) les volets de sa maison.
+[Mon oncle] (repeint) les volets de sa maison ce week-end.
 Au fond du jardin, [le chien] (enterre) un os.
 -- corrige
 Ce matin, [le jardinier] (tond) la pelouse du parc.
@@ -259,30 +259,30 @@ Après le goûter, [mon frère] (fait) ses devoirs dans sa chambre.
 [Le vent du nord] (souffle) très fort. | il | Le vent : un seul, masculin : il.
 [Les poules de la ferme] (picorent) des graines. | elles | Les poules : plusieurs, féminin : elles.
 -- seul
-[Ma cousine et sa meilleure amie] (jouent) au tennis. | elles | Deux filles : elles.
-[Le chien du boulanger] (dort) devant la porte. | il | Un seul animal, masculin : il.
-[La maîtresse de ma sœur] (corrige) les cahiers. | elle | Une seule personne, féminin : elle.
-[Les joueurs de l’équipe] (fêtent) leur victoire. | ils | Plusieurs joueurs, masculin : ils.
+Le samedi, [ma cousine et sa meilleure amie] (jouent) au tennis. | elles | Deux filles : elles.
+Tout l’après-midi, [le chien du boulanger] (dort) devant la porte. | il | Un seul animal, masculin : il.
+Le soir, [la maîtresse de ma sœur] (corrige) les cahiers. | elle | Une seule personne, féminin : elle.
+Après le match, [les joueurs de l’équipe] (fêtent) leur victoire. | ils | Plusieurs joueurs, masculin : ils.
 [Mon oncle et ma tante] (arrivent) ce soir. | ils | Un homme et une femme : ils.
 [La pluie] (tombe) depuis ce matin. | elle | La pluie, féminin : elle.
-[Les fleurs du jardin] (sentent) bon. | elles | Les fleurs : plusieurs, féminin : elles.
-[Le directeur de l’école] (parle) aux parents. | il | Un seul homme : il.
+Au printemps, [les fleurs du jardin] (sentent) bon. | elles | Les fleurs : plusieurs, féminin : elles.
+Devant le portail, [le directeur de l’école] (parle) aux parents. | il | Un seul homme : il.
 [Les élèves de CM1] (préparent) une exposition. | ils | Des filles et des garçons : ils.
-[Ma grand-mère] (tricote) un bonnet. | elle | Une seule personne, féminin : elle.
+Près du feu, [ma grand-mère] (tricote) un bonnet. | elle | Une seule personne, féminin : elle.
 [Les nuages gris] (cachent) la lune. | ils | Les nuages : plusieurs, masculin : ils.
 [La voiture de mon père] (démarre) mal. | elle | La voiture, féminin : elle.
-[Le train de nuit] (traverse) la campagne. | il | Le train, masculin : il.
+À grande vitesse, [le train de nuit] (traverse) la campagne. | il | Le train, masculin : il.
 [Léa et Nina] (chantent) dans la chorale. | elles | Deux filles : elles.
 [Hugo et sa sœur] (font) du vélo. | ils | Un garçon et une fille : ils.
 [La lune] (éclaire) le chemin. | elle | La lune, féminin : elle.
 [Les chevaux du centre équestre] (galopent) dans le pré. | ils | Les chevaux : plusieurs, masculin : ils.
-[Mon petit frère] (construit) une tour en briques. | il | Un seul garçon : il.
-[Les vagues de la mer] (frappent) les rochers. | elles | Les vagues : plusieurs, féminin : elles.
+Avec patience, [mon petit frère] (construit) une tour en briques. | il | Un seul garçon : il.
+Pendant la tempête, [les vagues de la mer] (frappent) les rochers. | elles | Les vagues : plusieurs, féminin : elles.
 [Le soleil] (chauffe) le sable de la plage. | il | Le soleil, masculin : il.
 -- corrige
 [Les tantes de Maya] (habitent) à Nice. | elles | Plusieurs femmes : elles.
-[Le chat de la voisine] (miaule) devant la porte. | il | Un seul animal, masculin : il.
-[La neige] (recouvre) les montagnes. | elle | La neige, féminin : elle.
+Chaque soir, [le chat de la voisine] (miaule) devant la porte. | il | Un seul animal, masculin : il.
+En hiver, [la neige] (recouvre) les montagnes. | elle | La neige, féminin : elle.
 [Les pompiers de la caserne] (lavent) le camion. | ils | Plusieurs pompiers, masculin : ils.
 [Ma mère et mon père] (travaillent) à l’hôpital. | ils | Une femme et un homme : ils.
 [Les pommes du panier] (sont) rouges. | elles | Les pommes : plusieurs, féminin : elles.
@@ -295,30 +295,30 @@ Après le goûter, [mon frère] (fait) ses devoirs dans sa chambre.
 [Les filles et les garçons] (chantent) ensemble.
 [La pluie et le vent] (secouent) les volets.
 -- seul
-[Les chats et le chien de la voisine] (dorment) au soleil.
+Toute la journée, [les chats et le chien de la voisine] (dorment) au soleil.
 Ce soir, [Tom et sa sœur] (regardent) un film.
-[Le maire et ses adjoints] (inaugurent) la nouvelle école.
-[Le boulanger et la boulangère] (pétrissent) la pâte.
+Ce samedi, [le maire et ses adjoints] (inaugurent) la nouvelle école.
+Avant l’aube, [le boulanger et la boulangère] (pétrissent) la pâte.
 [Mon oncle, ma tante et mes cousins] (arrivent) demain.
-[Les pommes et les poires] (mûrissent) dans le verger.
-[Léo et son grand-père] (pêchent) au bord de l’étang.
-[La maîtresse et le directeur] (accueillent) les parents.
+En septembre, [les pommes et les poires] (mûrissent) dans le verger.
+Le dimanche, [Léo et son grand-père] (pêchent) au bord de l’étang.
+Devant l’école, [la maîtresse et le directeur] (accueillent) les parents.
 [Le lion et la lionne] (dorment) à l’ombre.
 [Samir et moi] (jouons) aux échecs.
 [Ma tante et ma sœur] (choisissent) une robe.
 [Les canards et les oies] (nagent) sur l’étang.
 [Le facteur et son collègue] (trient) le courrier.
-[Une vache et son veau] (broutent) dans le pré.
+Au loin, [une vache et son veau] (broutent) dans le pré.
 Chaque matin, [Maya et Hugo] (prennent) le bus.
-[Le vent et la neige] (bloquent) la route.
+En montagne, [le vent et la neige] (bloquent) la route.
 [Mes cousins et leurs amis] (campent) dans la forêt.
 [Le pianiste et la chanteuse] (saluent) le public.
 [Les élèves et leurs parents] (visitent) le collège.
 [Le renard et le loup] (rôdent) près de la ferme.
 -- corrige
-[Papa et maman] (rentrent) tard ce soir.
+Ce soir, [papa et maman] (rentrent) tard.
 [Les poules et les canards] (picorent) dans la cour.
 [Mon frère et son ami] (réparent) un vélo.
 [La reine et le roi] (saluent) la foule.
 [Nina et sa cousine] (dessinent) des fleurs.
-[Le chat et la souris] (courent) dans la maison.
+À toute allure, [le chat et la souris] (courent) dans la maison.

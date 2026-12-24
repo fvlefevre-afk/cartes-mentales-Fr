@@ -7,33 +7,33 @@
 [Lucas] (gonfle) les ballons à midi.
 [Lina] (garde) le bébé ce matin.
 -- seul
-[Lucas] (construit) une cabane tous les jours.
-[Jade] (gonfle) les ballons mercredi.
+Dans la forêt, [Léo] (construit) une cabane.
+Mercredi, [Léa] (gonfle) les ballons.
 [Les voisins] (ouvrent) la fenêtre chaque semaine.
 [Nos grands-parents] (colorient) un dessin ce matin.
-[Mon oncle] (écrit) une lettre dimanche.
-[Les joueurs] (regardent) un film avant le dîner.
+Dimanche, [mon oncle] (écrit) une lettre.
+Avant le dîner, [les joueurs] (regardent) un film.
 [Hugo] (trie) les papiers tous les jours.
-[Paul] (ramasse) les feuilles à midi.
+Dans le parc, [Sam] (ramasse) les feuilles.
 [Le maître] (trie) les papiers tous les jours.
-[Le pompier] (joue) du piano après l’école.
+Après l’école, [Nina] (joue) du piano.
 [Nos grands-parents] (achètent) du pain chaque semaine.
-[Nos grands-parents] (aident) la voisine le soir.
-[Mes amis] (écrivent) une lettre ce week-end.
+Le soir, [nos grands-parents] (aident) la voisine.
+Ce week-end, [mes amis] (écrivent) une lettre.
 [Rose] (aide) la voisine mercredi.
 [Le pompier] (range) ses affaires à midi.
 [Mon frère] (cherche) ses clés dimanche.
-[Lucas] (boit) un jus d’orange cet après-midi.
-[Les jumeaux] (nettoient) la cuisine cet après-midi.
+Au goûter, [Tom] (boit) un jus d’orange.
+Cet après-midi, [les jumeaux] (nettoient) la cuisine.
 [Mon frère] (prend) le bus mercredi.
 [Mamie] (décore) sa chambre ce week-end.
 -- corrige
 [Le docteur] (plie) le linge ce week-end.
-[Hugo] (lave) la voiture mercredi.
+Mercredi, [Hugo] (lave) la voiture.
 [Les garçons] (trient) les papiers tous les jours.
 [Nos grands-parents] (achètent) du pain pendant les vacances.
 [Lucas] (plante) des fleurs mercredi.
-[Ma cousine] (mange) une crêpe cet après-midi.
+Cet après-midi, [ma cousine] (mange) une crêpe.
 
 == Je change le sujet | ch | ask=Quelle forme ? | hint=je -e, tu -es, nous -ons, vous -ez, ils -ent. | fill=v
 -- aide
