@@ -23,10 +23,10 @@ TION = [F('tion', p, h) for p, h in [
  ('la créa___', 'Pense à créer.'), ('une répara___', 'Pense à réparer.'), ('une construc___', 'Le plus fréquent : -tion.')]]
 # écran 2 : -sion (après une voyelle, j'entends « z ») ; après n : quelques mots à mémoriser
 SION = [F('sion', p, h) for p, h in [
- ('la télévi___', 'Après i, j’entends « z ».'), ('une révi___', 'Après i, j’entends « z ». Pense à réviser.'), ('la vi___', 'Après i, j’entends « z ».'),
- ('une conclu___', 'Après u, j’entends « z ». Pense à conclure.'), ('une explo___', 'Après o, j’entends « z ». Pense à exploser.'), ('une colli___', 'Après i, j’entends « z ».'),
- ('une confu___', 'Après u, j’entends « z ». Pense à confondre.'), ('une éva___', 'Après a, j’entends « z ». Pense à s’évader.'), ('une illu___', 'Après u, j’entends « z ».'),
- ('une occa___', 'Après a, j’entends « z ».'), ('la ten___', 'Après n : un mot en -sion à mémoriser.'), ('la pen___', 'Après n : un mot en -sion à mémoriser.')]]
+ ('la télévi___', 'Après i, s se lit « z ».'), ('une révi___', 'Après i, s se lit « z ». Pense à réviser.'), ('la vi___', 'Après i, s se lit « z ».'),
+ ('une conclu___', 'Après u, s se lit « z ». Pense à conclure.'), ('une explo___', 'Après o, s se lit « z ». Pense à exploser.'), ('une colli___', 'Après i, s se lit « z ».'),
+ ('une confu___', 'Après u, s se lit « z ». Pense à confondre.'), ('une éva___', 'Après a, s se lit « z ». Pense à s’évader.'), ('une illu___', 'Après u, s se lit « z ».'),
+ ('une occa___', 'Après a, s se lit « z ».'), ('la ten___', 'Après n : un mot en -sion à mémoriser.'), ('la pen___', 'Après n : un mot en -sion à mémoriser.')]]
 # écran 3 : -ssion (entre deux voyelles, pour « s »)
 SSION = [F('ssion', p, h) for p, h in [
  ('une pa___', 'Entre deux voyelles : « s » → ss.'), ('une expre___', 'Entre deux voyelles : « s » → ss.'), ('une impre___', 'Entre deux voyelles : « s » → ss.'),
@@ -45,16 +45,16 @@ FAMILLE = [
 # écran 5 : je prouve (la bonne règle et deux règles qui ne conviennent pas à ce mot)
 def P(mot, bon, a, b, hint, fin):
     return {'p': '', 'tasks': [{'choose': [bon, a, b], 'ok': 0, 'hint': hint, 'ask': 'Pourquoi %s dans « %s » ?' % (fin, mot)}]}
-R_Z = 'Parce qu’après la voyelle, j’entends « z ».'
+R_Z = 'Parce qu’après la voyelle, s se lit « z ».'
 R_S = 'Parce qu’entre deux voyelles, « s » s’écrit ss.'
 R_T = 'Parce que c’est l’écriture la plus fréquente.'
 def verbe(v): return 'Parce que le verbe de la famille est « %s ».' % v
 PROUVE = [
- P('télévision', R_Z, R_S, R_T, 'Écoute le son avant -ion.', '-sion'), P('passion', R_S, R_Z, R_T, 'Un seul s ferait « z ».', '-ssion'), P('collection', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion'),
+ P('télévision', R_Z, R_S, R_T, 'Comment se lit la lettre avant -ion ?', '-sion'), P('passion', R_S, R_Z, R_T, 'Un seul s se lirait « z ».', '-ssion'), P('collection', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion'),
  P('permission', verbe('permettre'), R_Z, R_T, 'Cherche le verbe de la famille.', '-ssion'), P('invention', verbe('inventer'), R_Z, R_S, 'Cherche le verbe de la famille.', '-tion'),
- P('discussion', verbe('discuter'), R_Z, R_T, 'Cherche le verbe de la famille.', '-ssion'), P('explosion', R_Z, R_S, R_T, 'Écoute le son avant -ion.', '-sion'),
+ P('discussion', verbe('discuter'), R_Z, R_T, 'Cherche le verbe de la famille.', '-ssion'), P('explosion', R_Z, R_S, R_T, 'Comment se lit la lettre avant -ion ?', '-sion'),
  P('révision', verbe('réviser'), R_S, R_T, 'Cherche le verbe de la famille.', '-sion'), P('communication', verbe('communiquer'), R_Z, R_S, 'Cherche le verbe de la famille.', '-tion'),
- P('expression', R_S, R_Z, R_T, 'Un seul s ferait « z ».', '-ssion'), P('vision', R_Z, R_S, R_T, 'Écoute le son avant -ion.', '-sion'), P('population', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion'),
+ P('expression', R_S, R_Z, R_T, 'Un seul s se lirait « z ».', '-ssion'), P('vision', R_Z, R_S, R_T, 'Comment se lit la lettre avant -ion ?', '-sion'), P('population', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion'),
 ]
 BANQUE = {'tion': TION, 'sion': SION, 'ssion': SSION, 'famille': FAMILLE, 'prouve': PROUVE}
 ORDRE = ['tion', 'sion', 'ssion', 'famille', 'prouve']   # les 5 écrans de la leçon, dans l'ordre de PLUS['O11']

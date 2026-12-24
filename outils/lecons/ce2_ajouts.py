@@ -160,9 +160,9 @@ lecon('V6', ['Les <b>homonymes</b> : des mots qui se disent pareil mais n’ont 
 # =============================================================== ORTHOGRAPHE
 lecon('O1', ['Devant <b>m, b, p</b>, j’écris <b>m</b> : une jambe, un pompier.'])
 lecon('O2', ['Pour trouver la lettre muette, je cherche un mot de la même famille : un chat → un chaton, beau → beauté.'])
-lecon('O3', ['Le son « s » : s, ss entre deux voyelles, c devant e, i, y, ç devant a, o, u.'])
-lecon('O4', ['Le son « k » : c devant a, o, u ; qu devant e, i ; k dans quelques mots.'])
-lecon('O5', ['Le son « g » : g devant a, o, u ; gu devant e, i.'])
+lecon('O3', ['s et ss, c et ç : entre deux voyelles, s se lit « z » et ss se lit « s » ; c se lit « s » devant e, i, y ; ç se lit « s » devant a, o, u.'])
+lecon('O4', ['c, qu et k : j’écris c devant a, o, u ; qu devant e, i ; k dans quelques mots.'])
+lecon('O5', ['La lettre g : g se lit « g » devant a, o, u ; j’écris gu devant e, i.'])
 lecon('O6', ['<b>ill</b> après une voyelle (la paille) ; le son « oi » s’écrit <b>oi</b> (le roi).'], [3, 5, 6], titre='ill ; oi')
 
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sortie')

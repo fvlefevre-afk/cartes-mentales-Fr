@@ -153,7 +153,7 @@ A11 = 'Complète avec la bonne fin.'
 def e11(c, p, bon, hint, mot):
     return Q(p, bon, [x for x in ('tion', 'sion', 'ssion') if x != bon], hint, A11, mot, ('O11', c))
 def P11(mot, bon, a, b, hint, fin): return C('Pourquoi %s dans « %s » ?' % (fin, mot), bon, a, b, hint)
-R_Z = 'Parce qu’après la voyelle, j’entends « z ».'
+R_Z = 'Parce qu’après la voyelle, s se lit « z ».'
 R_S = 'Parce qu’entre deux voyelles, « s » s’écrit ss.'
 R_T = 'Parce que c’est l’écriture la plus fréquente.'
 def verbe(v): return 'Parce que le verbe de la famille est « %s ».' % v
@@ -162,16 +162,16 @@ def O11(c):
     if c == 2:
         return [
          [e11(c, 'une nota___', 'tion', FREQ, 'notation'), e11(c, 'une ques___', 'tion', FREQ, 'question'), e11(c, 'la sta___', 'tion', FREQ, 'station'), e11(c, 'une na___', 'tion', FREQ, 'nation')],
-         [e11(c, 'une inva___', 'sion', 'Après a, j’entends « z ».', 'invasion'), e11(c, 'une déci___', 'sion', 'Après i, j’entends « z ».', 'décision'),
-          e11(c, 'une fu___', 'sion', 'Après u, j’entends « z ».', 'fusion'), e11(c, 'une diver___', 'sion', 'Après r : un mot en -sion à mémoriser.', 'diversion')],
+         [e11(c, 'une inva___', 'sion', 'Après a, s se lit « z ».', 'invasion'), e11(c, 'une déci___', 'sion', 'Après i, s se lit « z ».', 'décision'),
+          e11(c, 'une fu___', 'sion', 'Après u, s se lit « z ».', 'fusion'), e11(c, 'une diver___', 'sion', 'Après r : un mot en -sion à mémoriser.', 'diversion')],
          [e11(c, 'une mi___', 'ssion', 'Entre deux voyelles : « s » → ss.', 'mission'), e11(c, 'une conce___', 'ssion', 'Pense à concéder : -ssion.', 'concession'),
           e11(c, 'une admi___', 'ssion', 'Pense à admettre : -ssion.', 'admission'), e11(c, 'une soumi___', 'ssion', 'Pense à soumettre : -ssion.', 'soumission')],
          [Q('augmenter → une augmenta___', 'tion', ['sion', 'ssion'], 'Les verbes en -er donnent le plus souvent -tion.', A11, 'augmentation', ('O11', c)),
           Q('adopter → une adop___', 'tion', ['sion', 'ssion'], 'Les verbes en -er donnent le plus souvent -tion.', A11, 'adoption', ('O11', c)),
           Q('supprimer → une suppre___', 'ssion', ['tion', 'sion'], 'supprimer : -ssion.', A11, 'suppression', ('O11', c)),
           Q('étendre → une exten___', 'sion', ['tion', 'ssion'], 'étendre : -sion.', A11, 'extension', ('O11', c))],
-         [P11('question', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion'), P11('décision', R_Z, R_S, R_T, 'Écoute le son avant -ion.', '-sion'),
-          P11('mission', R_S, R_Z, R_T, 'Un seul s ferait « z ».', '-ssion'), P11('admission', verbe('admettre'), R_Z, R_T, 'Cherche le verbe de la famille.', '-ssion')]]
+         [P11('question', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion'), P11('décision', R_Z, R_S, R_T, 'Comment se lit la lettre avant -ion ?', '-sion'),
+          P11('mission', R_S, R_Z, R_T, 'Un seul s se lirait « z ».', '-ssion'), P11('admission', verbe('admettre'), R_Z, R_T, 'Cherche le verbe de la famille.', '-ssion')]]
     return [
      [e11(c, 'Nous préparons l’inaugura___ de la nouvelle école.', 'tion', FREQ, 'inauguration'), e11(c, 'Le médecin donne une prescrip___ très claire.', 'tion', FREQ, 'prescription'),
       e11(c, 'Notre classe visite l’exposi___ de peinture.', 'tion', FREQ, 'exposition'), e11(c, 'Le jury annonce la sélec___ des plus beaux dessins.', 'tion', FREQ, 'sélection')],
@@ -183,7 +183,7 @@ def O11(c):
       Q('exclure → une exclu___', 'sion', ['tion', 'ssion'], 'Les verbes en -clure donnent -sion.', A11, 'exclusion', ('O11', c)),
       Q('omettre → une omi___', 'ssion', ['tion', 'sion'], 'Les verbes en -mettre donnent -ssion.', A11, 'omission', ('O11', c)),
       Q('punir → une puni___', 'tion', ['sion', 'ssion'], 'Les verbes en -ir donnent -tion.', A11, 'punition', ('O11', c))],
-     [P11('station', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion'), P11('confusion', R_Z, R_S, R_T, 'Écoute le son avant -ion.', '-sion'),
+     [P11('station', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion'), P11('confusion', R_Z, R_S, R_T, 'Comment se lit la lettre avant -ion ?', '-sion'),
       P11('commission', verbe('commettre'), R_Z, R_T, 'Cherche le verbe de la famille.', '-ssion'), P11('inauguration', R_T, R_Z, R_S, 'Le plus fréquent.', '-tion')]]
 NIV['O11'] = {2: O11(2), 3: O11(3)}
 

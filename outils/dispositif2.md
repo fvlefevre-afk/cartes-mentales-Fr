@@ -20,9 +20,9 @@ Préfixe retenu : O (Orthographe).
 |---|---|---|---|---|---|
 | O1 | Blanche | m devant m, b, p (nasalisation) | P1 | — | jeu de cartes O1 |
 | O2 | Rose | Lettres finales muettes : je m'appuie sur un mot de la même famille | P2 | après V4 (familles de mots) | Alpha Quizz |
-| O3 | Jaune | Le son [s] : s, ss, c, ç | P2/P3 | — | jeu de cartes O3 |
-| O4 | Orange | Le son [k] : c, qu, k | P3 | — | jeu de cartes O4 |
-| O5 | Verte | Le son [g] : g, gu (et g / ge devant a, o, u pour le son [ʒ]) | P4 | — | jeu de cartes O5 |
+| O3 | Jaune | Les lettres s et ss, c et ç | P2/P3 | — | jeu de cartes O3 |
+| O4 | Orange | Les lettres c, qu et k | P3 | — | jeu de cartes O4 |
+| O5 | Verte | La lettre g : g, gu, ge (et g / ge devant a, o, u pour le son [ʒ]) | P4 | — | jeu de cartes O5 |
 | O6 | Bleue | ill / y pour le son [j] ; oi / oy pour le son [wa] | P4/P5 | — | Ortho Dobble |
 
 Pour les élèves, pas de termes savants : « le son », « la lettre », « devant », « un mot de la même famille ». Les termes « graphème », « phonème », « nasalisation » n'apparaissent que dans le titre des corrigés.
@@ -97,9 +97,9 @@ Les ceintures O1 à O6 existent aussi en CM2, avec le même numéro, la même co
 |---|---|---|---|
 | O1 | Blanche | m devant m, b, p | Les préfixes em-, im- (emporter, impossible, immangeable) |
 | O2 | Rose | Lettres finales muettes | Des familles moins évidentes (accroc → accrocher, respect → respecter, fusil → fusiller) |
-| O3 | Jaune | Le son [s] : s, ss, c, ç | t devant -ion (attention, opération) |
-| O4 | Orange | Le son [k] : c, qu, k | ch et cc (chorale, orchestre, accord, occuper) |
-| O5 | Verte | Le son [g] : g, gu, ge | Les verbes en -guer : le u reste (nous naviguons, il conjuguait) |
+| O3 | Jaune | Les lettres s et ss, c et ç | t devant -ion (attention, opération) |
+| O4 | Orange | Les lettres c, qu et k | ch et cc (chorale, orchestre, accord, occuper) |
+| O5 | Verte | La lettre g : g, gu, ge | Les verbes en -guer : le u reste (nous naviguons, il conjuguait) |
 | O6 | Bleue | ill / y ; oi / oy | -eil / -eille, -ail / -aille, -ueil après c ou g (accueil, orgueil) |
 
 Le programme 2025 garde en CM2 le même objectif qu’en CM1 : écrire correctement les mots fréquents en s’appuyant sur les régularités et la formation des mots. Cahier de progrès : parcours C de la fiche « O - cahier de progrès ».
@@ -112,9 +112,9 @@ Les ceintures O1 à O6 existent aussi au CE2, avec le même numéro, la même co
 |---|---|---|
 | O1 | Blanche | m devant m, b, p |
 | O2 | Rose | Lettres finales muettes : la famille m’aide (beau → beauté) |
-| O3 | Jaune | Le son [s] : s, ss, c, ç |
-| O4 | Orange | Le son [k] : c, qu, k |
-| O5 | Verte | Le son [g] : g, gu, ge |
+| O3 | Jaune | Les lettres s et ss, c et ç |
+| O4 | Orange | Les lettres c, qu et k |
+| O5 | Verte | La lettre g : g, gu, ge |
 | O6 | Bleue | ill ; oi (sans y ni oy) |
 | O7 | Violette | CE2 seulement : les sons [o] (o, au, eau), [é] (é, er, ez), [è] (è, ê, ai, ei) et les accents |
 

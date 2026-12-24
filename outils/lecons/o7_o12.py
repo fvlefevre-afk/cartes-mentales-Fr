@@ -56,17 +56,17 @@ def prouve(*qs):
 
 # ================================================================ O7 : e, é, è, ê (CE2)
 lesson('O7-CE2', 'Violette', 'CE2', 'e, é, è, ê : accent ou pas', 'é, e sans accent, è, ê', 'e, é, è, ê<br><small>accent ou pas ?</small>', [
- ('eaigu', 'J’écris é', txt('Quand j’entends <b>[é]</b>, j’écris <b>é</b>.', 100) + ex('une %é%cole', 'la sant%é%', 'une id%é%e')),
+ ('eaigu', 'J’écris é', txt('La lettre <b>é</b> se lit « é ».', 100) + ex('une %é%cole', 'la sant%é%', 'une id%é%e')),
  ('e', 'J’écris e', txt('<b>Deux consonnes</b> après, ou une consonne à la <b>fin</b> : <b>e</b> sans accent.') + ex('b%e%|ll|e · t%e%|rr|e', 'la m%e%|r| · le s%e%|l|', size=20)),
  ('egrave', 'J’écris è', txt('Une consonne, puis un <b>e muet</b> : <b>è</b>. Devant un <b>s</b> final aussi.') + ex('la m%è%|r|e · la rivi%è%|r|e', 'le progr%è%|s| · le succ%è%|s|', size=19)),
  ('ecirc', 'J’écris ê', txt('Le <b>ê</b> : je <b>mémorise</b> ces mots.', 110) + ex('la t%ê%te · la f%ê%te', 'la for%ê%t · la b%ê%te', size=20)),
- ('prouve', 'Je prouve', txt('Je regarde <b>ce qui suit</b>.') + ex('b%e%|ll|e : deux consonnes → e', 'm%è%|r|e : une consonne + e muet → è', 'une %é%cole : j’entends [é] → é', size=19)),
+ ('prouve', 'Je prouve', txt('Je regarde <b>ce qui suit</b>.') + ex('b%e%|ll|e : deux consonnes → e', 'm%è%|r|e : une consonne + e muet → è', 'une %é%cole : j’entends le é → é', size=19)),
 ], [
- E('eaigu', 'point', 'J’écris é', 'girl', 'Quand j’entends [é], j’écris é.',
-   ['une %é%cole', 'la sant%é%', ('une id%é%e', 'Le son [é], bouche presque fermée : é.')],
-   Q('une ___cole', ['é', 'e', 'è'], 'J’entends [é].', 'Complète avec la bonne lettre.', fill=H),
-   [Q('la sant___', ['é', 'e', 'è'], 'J’entends [é] à la fin.', 'Complète avec la bonne lettre.', fill=H),
-    Q('un ___lève', ['é', 'e', 'è'], 'J’entends [é] au début.', 'Complète avec la bonne lettre.', fill=H)]),
+ E('eaigu', 'point', 'J’écris é', 'girl', 'La lettre é, avec son accent aigu, se lit « é ».',
+   ['une %é%cole', 'la sant%é%', ('une id%é%e', 'é se lit « é », la bouche presque fermée.')],
+   Q('une ___cole', ['é', 'e', 'è'], 'Au début, on lit « é ».', 'Complète avec la bonne lettre.', fill=H),
+   [Q('la sant___', ['é', 'e', 'è'], 'À la fin, on lit « é ».', 'Complète avec la bonne lettre.', fill=H),
+    Q('un ___lève', ['é', 'e', 'è'], 'Au début, on lit « é ».', 'Complète avec la bonne lettre.', fill=H)]),
  E('e', 'attention', 'J’écris e', 'boy', 'Deux consonnes après, ou une consonne finale : e sans accent.',
    ['b%e%|ll|e', 't%e%|rr|e', ('la m%e%|r|', 'Deux consonnes, ou une consonne à la fin : e, sans accent.')],
    Q('la t___rre', ['e', 'é', 'è'], 'Deux consonnes suivent : rr.', 'Complète avec la bonne lettre.', fill=H),
@@ -91,23 +91,23 @@ lesson('O7-CE2', 'Violette', 'CE2', 'e, é, è, ê : accent ou pas', 'é, e sans
    ['b%e%lle', ('b%e%|ll|e', 'Je prouve : deux consonnes (ll) → e, sans accent.'), ('m%è%|r|e', 'Je prouve : une consonne et un e muet → è.')],
    Q('', ['Parce qu’il y a deux consonnes après : ll.', 'Parce que c’est un adjectif.', 'Parce que le mot est court.'], 'Regarde ce qui suit.', 'Pourquoi e sans accent dans « belle » ?'),
    [Q('', ['Parce qu’il y a une consonne puis un e muet.', 'Parce que c’est un nom.', 'Parce que c’est un mot court.'], 'Regarde ce qui suit.', 'Pourquoi è dans « mère » ?'),
-    Q('', ['Parce que j’entends [é].', 'Parce qu’il y a deux consonnes.', 'Parce que c’est un nom.'], 'Écoute le son.', 'Pourquoi é dans « école » ?')]),
+    Q('', ['Parce que la lettre se lit « é ».', 'Parce qu’il y a deux consonnes.', 'Parce que c’est un nom.'], 'Lis le mot : comment se lit cette lettre ?', 'Pourquoi é dans « école » ?')]),
 ])
 
 # ================================================================ O8 : -é, -ée, -té, -tié
-lesson('O8', 'Marron', 'CM1', 'Les noms en [é]', '-é, -ée, -té, -tié', 'Les noms en [é]<br><small>-é, -ée, -té, -tié</small>', [
+lesson('O8', 'Marron', 'CM1', 'Les noms en -é, -ée, -té, -tié', 'je regarde le genre et le sens du nom', 'Les noms en<br>-é, -ée, -té, -tié', [
  ('masc', 'Masculin : -é', txt('Un nom <b>masculin</b> : <b>-é</b>, sans e. Sauf : le mus<b>ée</b>, le lyc<b>ée</b>.', 100) + ex('un caf%é%', 'un bl%é%', 'un march%é%')),
  ('fem', 'Féminin : -ée', txt('Un nom <b>féminin</b> : <b>-ée</b>, avec e.') + ex('une id%ée%', 'une journ%ée%', 'une ann%ée%', size=20)),
  ('te', 'Une qualité : -té', txt('Une <b>qualité</b>, un <b>état</b> : <b>-té</b>, sans e. Sauf un <b>contenu</b>, une <b>action</b> : <b>-tée</b>.') + ex('la san%té% · la liber%té%', 'sauf : la dic%tée% · la mon%tée%', size=19)),
  ('tie', 'Trois noms : -tié', txt('Je <b>mémorise</b> ces trois noms.', 110) + ex('la moi%tié%', 'l’ami%tié%', 'la pi%tié%', size=20)),
  ('prouve', 'Je prouve', txt('Je regarde <b>le genre</b> du nom.') + ex('un caf%é% : masculin → é', 'une id%ée% : féminin → ée', 'la san%té% : un état → té', size=19)),
 ], [
- E('masc', 'point', 'Masculin : -é', 'girl', 'Un nom masculin en [é] s’écrit -é, sans e (sauf quelques noms : le musée, le lycée).',
+ E('masc', 'point', 'Masculin : -é', 'girl', 'Ces noms masculins finissent par -é, sans e (sauf quelques noms : le musée, le lycée).',
    ['un caf%é%', 'un bl%é%', ('un march%é%', 'Un, le : masculin → -é.')],
    Q('un foss___', ['é', 'ée', 'er'], 'Le nom est masculin : un fossé.', 'Complète avec la bonne fin.', fill=H),
    [Q('un canap___', ['é', 'ée', 'er'], 'Le nom est masculin : un canapé.', 'Complète avec la bonne fin.', fill=H),
     Q('le th___', ['é', 'ée', 'er'], 'Le nom est masculin : le thé.', 'Complète avec la bonne fin.', fill=H)]),
- E('fem', 'mots', 'Féminin : -ée', 'boy', 'Un nom féminin en [é] s’écrit -ée, avec e.',
+ E('fem', 'mots', 'Féminin : -ée', 'boy', 'Ces noms féminins finissent par -ée, avec e.',
    ['une id%ée%', 'une journ%ée%', ('une ann%ée%', 'Une, la : féminin → -ée.')],
    Q('une araign___', ['ée', 'é', 'er'], 'Le nom est féminin : une araignée.', 'Complète avec la bonne fin.', fill=H),
    [Q('une pens___', ['ée', 'é', 'er'], 'Le nom est féminin : une pensée.', 'Complète avec la bonne fin.', fill=H),
@@ -117,7 +117,7 @@ lesson('O8', 'Marron', 'CM1', 'Les noms en [é]', '-é, -ée, -té, -tié', 'Les
    Q('la fier___', ['té', 'tée', 'tié'], 'C’est une qualité : la fierté.', 'Complète avec la bonne fin.', fill=H),
    [Q('la bon___', ['té', 'tée', 'tié'], 'C’est une qualité : la bonté.', 'Complète avec la bonne fin.', fill=H),
     Q('la vérit___', ['é', 'ée', 'ier'], 'C’est une vérité : -té, sans e.', 'Complète avec la bonne fin.', fill=H)]),
- E('te', 'liste', 'Sauf : -tée', 'boy', 'Quelques noms en [té] disent un contenu ou une action : ils s’écrivent -tée, avec e. Je les mémorise.',
+ E('te', 'liste', 'Sauf : -tée', 'boy', 'Quelques noms disent un contenu ou une action : ils s’écrivent -tée, avec e. Je les mémorise.',
    ['la dic%tée%', 'la mon%tée%', ('la por%tée%', 'Un contenu, une action : -tée.')],
    Q('la dic___', ['tée', 'té', 'tié'], 'Ce qu’on dicte : la dictée.', 'Complète avec la bonne fin.', fill=H),
    [Q('la mon___', ['tée', 'té', 'tié'], 'L’action de monter : la montée.', 'Complète avec la bonne fin.', fill=H),
@@ -175,17 +175,17 @@ lesson('O9', 'Noire', 'CM1', 'Les consonnes doubles', 'début de mot et famille'
 
 # ================================================================ O10 : les noms en -eur
 lesson('O10', 'Or', 'CM1', 'Les noms en -eur', 'sans e', 'Les noms en -eur<br><small>sans e</small>', [
- ('eur', 'J’écris -eur', txt('Un nom en <b>[œr]</b> : <b>-eur</b>, sans e.', 100) + ex('le bonh%eur%', 'la coul%eur%', 'la p%eur%', size=20)),
+ ('eur', 'J’écris -eur', txt('La fin <b>-eur</b> s’écrit <b>sans e</b>.', 100) + ex('le bonh%eur%', 'la coul%eur%', 'la p%eur%', size=20)),
  ('verbe', 'Le verbe m’aide', txt('Un nom d’<b>agent</b> : je pense au <b>verbe</b>. Au féminin : <b>-euse</b>, <b>-trice</b>.') + ex('chanter → un chant%eur%', 'une chant%euse% · une ac%trice%', size=19)),
  ('exc', 'Exceptions', txt('Je les <b>mémorise</b>.') + ex('l’h%eure% · la dem%eure%', 'le b%eurre% · le l%eurre%', size=20)),
  ('coeur', 'cœur, sœur, chœur', txt('<b>œur</b> : trois noms à <b>mémoriser</b>.', 110) + ex('le c%œur%', 'la s%œur%', 'le ch%œur%', size=20)),
  ('prouve', 'Je prouve', txt('Je cherche le <b>verbe</b>, sinon je <b>mémorise</b>.') + ex('un chant%eur% : chanter', 'la coul%eur% : sans e', 'l’h%eure% : une exception', size=19)),
 ], [
- E('eur', 'point', 'J’écris -eur', 'girl', 'Un nom en [œr] s’écrit -eur, sans e.',
-   ['le bonh%eur%', 'la coul%eur%', ('la p%eur%', 'Un nom en [œr] : -eur, sans e.')],
-   Q('la chal___', ['eur', 'eure', 'œur'], 'Un nom en [œr] : la chaleur.', 'Complète avec la bonne fin.', fill=H),
-   [Q('le malh___', ['eur', 'eure', 'œur'], 'Un nom en [œr] : le malheur.', 'Complète avec la bonne fin.', fill=H),
-    Q('une fl___', ['eur', 'eure', 'œur'], 'Un nom en [œr] : une fleur.', 'Complète avec la bonne fin.', fill=H)]),
+ E('eur', 'point', 'J’écris -eur', 'girl', 'La fin -eur s’écrit sans e.',
+   ['le bonh%eur%', 'la coul%eur%', ('la p%eur%', 'La fin -eur : pas de e après le r.')],
+   Q('la chal___', ['eur', 'eure', 'œur'], 'La fin -eur s’écrit sans e : la chaleur.', 'Complète avec la bonne fin.', fill=H),
+   [Q('le malh___', ['eur', 'eure', 'œur'], 'La fin -eur s’écrit sans e : le malheur.', 'Complète avec la bonne fin.', fill=H),
+    Q('une fl___', ['eur', 'eure', 'œur'], 'La fin -eur s’écrit sans e : une fleur.', 'Complète avec la bonne fin.', fill=H)]),
  E('verbe', 'remplacer', 'Le verbe m’aide', 'boy', 'Pour un nom d’agent, je pense au verbe.',
    ['chanter → un chant%eur%', 'voler → un vol%eur%', ('danser → un dans%eur%', 'Le nom d’agent finit par -eur.')],
    Q('un nag___', ['eur', 'eure', 'œur'], 'Pense à nager.', 'Complète avec la bonne fin.', fill=H),
@@ -208,30 +208,30 @@ lesson('O10', 'Or', 'CM1', 'Les noms en -eur', 'sans e', 'Les noms en -eur<br><s
     Q('le ch___r', ['œu', 'eu'], 'Un nom à mémoriser.', 'Complète avec les bonnes lettres.', fill=H)]),
  E('prouve', 'coche', 'Je prouve', 'girl', 'Je cherche le verbe, sinon je mémorise.',
    ['un chant%eur%', ('un chant%eur%', 'Je prouve : chanter → un chanteur, -eur sans e.'), ('l’h%eure%', 'Je prouve : c’est une exception, je la mémorise.')],
-   Q('', ['Parce qu’un nom en [œr] s’écrit -eur.', 'Parce que le mot est court.', 'Parce que c’est un animal.'], 'Pense à chanter.', 'Pourquoi -eur dans « chanteur » ?'),
+   Q('', ['Parce que la fin -eur s’écrit sans e.', 'Parce que le mot est court.', 'Parce que c’est un animal.'], 'Pense à chanter.', 'Pourquoi -eur dans « chanteur » ?'),
    [Q('', ['Parce que c’est une exception.', 'Parce que c’est un verbe.', 'Parce que le mot est long.'], 'Je mémorise.', 'Pourquoi un e dans « heure » ?'),
     Q('', ['Parce que c’est un des trois noms en œur.', 'Parce que c’est un verbe.', 'Parce que le mot est court.'], 'Je mémorise.', 'Pourquoi œur dans « sœur » ?')]),
 ])
 
 # ================================================================ O11 : -tion, -sion, -ssion
-lesson('O11', 'Argent', 'CM1', 'Les noms en -tion, -sion, -ssion', 'le son « sion » à la fin du nom', 'Les noms en<br>-tion, -sion, -ssion', [
+lesson('O11', 'Argent', 'CM1', 'Les noms en -tion, -sion, -ssion', 'je regarde la lettre d’avant et le verbe', 'Les noms en<br>-tion, -sion, -ssion', [
  ('tion', 'J’écris -tion', txt('L’écriture <b>la plus fréquente</b> : <b>-tion</b>.', 100) + ex('une na%tion%', 'une ac%tion%', 'une inven%tion%', size=20)),
- ('sion', 'J’écris -sion', txt('Après une <b>voyelle</b>, j’entends <b>« z »</b> <span style="white-space:nowrap">: <b>-sion</b>.</span> Après <b>n, r</b> : souvent <b>-tion</b> ; quelques <b>-sion</b> à mémoriser.') + ex('une déci%sion% · la vi%sion%', 'une atten%tion% · la ver%sion%', size=18)),
- ('ssion', 'J’écris -ssion', txt('Entre deux <b>voyelles</b>, pour le son « s » : <b>ss</b>.') + ex('une mi%ssion%', 'une pa%ssion%', 'une permi%ssion%', size=20)),
+ ('sion', 'J’écris -sion', txt('Après une <b>voyelle</b>, s se lit <b>« z »</b> <span style="white-space:nowrap">: <b>-sion</b>.</span> Après <b>n, r</b> : souvent <b>-tion</b> ; quelques <b>-sion</b> à mémoriser.') + ex('une déci%sion% · la vi%sion%', 'une atten%tion% · la ver%sion%', size=18)),
+ ('ssion', 'J’écris -ssion', txt('Entre deux <b>voyelles</b>, <b>ss</b> se lit « s ».') + ex('une mi%ssion%', 'une pa%ssion%', 'une permi%ssion%', size=20)),
  ('famille', 'Le verbe m’aide', txt('Je pense au <b>verbe</b> de la famille.', 110) + ex('décider → une déci%sion%', 'permettre → une permi%ssion%', 'inventer → une inven%tion%', size=18)),
  ('prouve', 'Je prouve', txt('Je regarde <b>la lettre avant</b> et je pense au <b>verbe</b>.') + ex('une déci%sion% : après i, « z »', 'une mi%ssion% : entre deux voyelles, « s »', 'une na%tion% : le plus fréquent', size=18)),
 ], [
- E('tion', 'point', 'J’écris -tion', 'girl', 'Le son « sion » s’écrit le plus souvent -tion.',
+ E('tion', 'point', 'J’écris -tion', 'girl', 'La fin la plus fréquente est -tion : ici, t se lit « s ».',
    ['une na%tion%', 'une ac%tion%', ('une inven%tion%', 'L’écriture la plus fréquente : -tion.')],
    Q('une sta___', ['tion', 'sion', 'ssion'], 'Le plus fréquent : -tion.', 'Complète avec la bonne fin.', fill=H),
    [Q('une solu___', ['tion', 'sion', 'ssion'], 'Le plus fréquent : -tion.', 'Complète avec la bonne fin.', fill=H),
     Q('une informa___', ['tion', 'sion', 'ssion'], 'Pense à informer.', 'Complète avec la bonne fin.', fill=H)]),
- E('sion', 'mots', 'J’écris -sion', 'boy', 'Après une voyelle, j’entends « z » : -sion. Après n ou r, c’est souvent -tion (attention, portion) ; quelques mots en -sion (tension, version) : je les mémorise.',
+ E('sion', 'mots', 'J’écris -sion', 'boy', 'Après une voyelle, s se lit « z » : -sion. Après n ou r, c’est souvent -tion (attention, portion) ; quelques mots en -sion (tension, version) : je les mémorise.',
    ['une déci%sion%', 'une atten%tion%', ('la ten%sion%', 'Après n : souvent -tion ; la tension, à mémoriser.')],
-   Q('une divi___', ['sion', 'tion', 'ssion'], 'Après i, j’entends « z ».', 'Complète avec la bonne fin.', fill=H),
+   Q('une divi___', ['sion', 'tion', 'ssion'], 'Après i, s se lit « z ».', 'Complète avec la bonne fin.', fill=H),
    [Q('une inten___', ['tion', 'sion', 'ssion'], 'Après n : souvent -tion.', 'Complète avec la bonne fin.', fill=H),
     Q('la ver___', ['sion', 'tion', 'ssion'], 'Après r : un mot en -sion à mémoriser.', 'Complète avec la bonne fin.', fill=H)]),
- E('ssion', 'attention', 'J’écris -ssion', 'girl', 'Entre deux voyelles, pour le son « s », j’écris ss.',
+ E('ssion', 'attention', 'J’écris -ssion', 'girl', 'Entre deux voyelles, ss se lit « s » : -ssion.',
    ['une mi%ssion%', 'une pa%ssion%', ('une permi%ssion%', 'Un seul s entre deux voyelles ferait « z » : ss.')],
    Q('une discu___', ['ssion', 'sion', 'tion'], 'Entre deux voyelles : « s » → ss.', 'Complète avec la bonne fin.', fill=H),
    [Q('une profe___', ['ssion', 'sion', 'tion'], 'Entre deux voyelles : « s » → ss.', 'Complète avec la bonne fin.', fill=H),
@@ -242,8 +242,8 @@ lesson('O11', 'Argent', 'CM1', 'Les noms en -tion, -sion, -ssion', 'le son « si
    [Q('une révi___', ['sion', 'tion', 'ssion'], 'Pense à réviser.', 'Complète avec la bonne fin.', fill=H),
     Q('une imita___', ['tion', 'sion', 'ssion'], 'Pense à imiter.', 'Complète avec la bonne fin.', fill=H)]),
  E('prouve', 'coche', 'Je prouve', 'girl', 'Je regarde la lettre avant et je pense au verbe.',
-   ['une déci%sion%', ('une déci%sion%', 'Je prouve : après i, j’entends « z » → -sion.'), ('une mi%ssion%', 'Je prouve : entre deux voyelles, « s » → -ssion.')],
-   Q('', ['Parce qu’après i, j’entends « z ».', 'Parce que le mot est long.', 'Parce que c’est un verbe.'], 'Écoute le son avant -ion.', 'Pourquoi -sion dans « décision » ?'),
+   ['une déci%sion%', ('une déci%sion%', 'Je prouve : après i, s se lit « z » → -sion.'), ('une mi%ssion%', 'Je prouve : entre deux voyelles, « s » → -ssion.')],
+   Q('', ['Parce qu’après i, s se lit « z ».', 'Parce que le mot est long.', 'Parce que c’est un verbe.'], 'Comment se lit la lettre avant -ion ?', 'Pourquoi -sion dans « décision » ?'),
    [Q('', ['Parce qu’entre deux voyelles, « s » s’écrit ss.', 'Parce que le mot est court.', 'Parce que c’est un animal.'], 'Un seul s ferait « z ».', 'Pourquoi -ssion dans « mission » ?'),
     Q('', ['Parce que c’est l’écriture la plus fréquente.', 'Parce que le mot est court.', 'Parce que c’est un verbe.'], 'Le plus fréquent.', 'Pourquoi -tion dans « nation » ?')]),
 ])

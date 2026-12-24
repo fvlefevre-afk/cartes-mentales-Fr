@@ -41,9 +41,9 @@ FAM = [
  ('O','Orthographe','#1e8a5a',[
   ('O1','Blanche',1,'m devant m, b, p (mots simples)','m devant m, b, p','Préfixes em-, im-'),
   ('O2','Rose',2,'Lettres muettes : la famille m’aide (beau → beauté)','Lettres muettes, le féminin m’aide','Familles moins évidentes'),
-  ('O3','Jaune',2,'Le son « s » : s, ss, c, ç','Le son « s » : s, ss, c, ç','t devant -ion'),
-  ('O4','Orange',3,'Le son « k » : c, qu, k','Le son « k » : c, qu, k','ch, cc'),
-  ('O5','Verte',4,'Le son « g » : g, gu, ge','Le son « g » : g, gu, ge','Verbes en -guer'),
+  ('O3','Jaune',2,'Les lettres s et ss, c et ç','Les lettres s et ss, c et ç','t devant -ion'),
+  ('O4','Orange',3,'Les lettres c, qu et k','Les lettres c, qu et k','ch, cc'),
+  ('O5','Verte',4,'La lettre g : g, gu, ge','La lettre g : g, gu, ge','Verbes en -guer'),
   ('O6','Bleue',4,'ill et oi seulement','ill, y ; oi, oy','-eil / -eille, -ueil'),
   ('O7','Violette',2,'Les sons « o », « é », « è » et les accents (CE2 seulement)',('—','pas en CM1'),('—','pas en CM2'))]),
 ]
