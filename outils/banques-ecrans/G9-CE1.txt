@@ -112,36 +112,36 @@ Jade trie les papiers cet après-midi. | ask=« trie » : quelle classe ? | verb
 == Le pronom sujet | ch
 -- aide
 Tu cours très vite après l’école. | ask=« Tu » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
-Vous dessinez un château chaque semaine. | ask=« Vous » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
+Vous dessinez un château chaque semaine. | ask=« un » : quelle classe ? | hint=Il est devant un nom : un déterminant. | déterminant | pronom personnel sujet | nom propre
 Inès arrose les tomates pendant les vacances. | ask=« Inès » : quelle classe ? | hint=Une majuscule : un nom propre. | nom propre | pronom personnel sujet | déterminant
-Il répare son vélo mercredi. | ask=« Il » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
+Il répare son vélo mercredi. | ask=« son » : quelle classe ? | hint=Il est devant un nom : un déterminant. | déterminant | pronom personnel sujet | nom propre
 Je lis une bande dessinée tous les jours. | ask=« Je » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
 Nous rangeons nos affaires ce week-end. | ask=« Nous » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
 -- seul
 Vous cherchez vos clés ce week-end. | ask=« Vous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Vous ouvrez la fenêtre avant le dîner. | ask=« Vous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Ils promènent le chien ce week-end. | ask=« Ils » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Vous ouvrez la fenêtre avant le dîner. | ask=« la » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
+Ils promènent le chien ce week-end. | ask=« le » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
 Il lit une histoire ce week-end. | ask=« Il » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
 Elles dansent dans le salon mercredi. | ask=« Elles » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Vous écoutez la musique samedi matin. | ask=« Vous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Vous écoutez la musique samedi matin. | ask=« la » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
 Tom coupe le pain chaque semaine. | ask=« Tom » : quelle classe ? | nom propre | pronom personnel sujet | déterminant
 Noé colorie un dessin le soir. | ask=« Noé » : quelle classe ? | nom propre | pronom personnel sujet | déterminant
-Je écris une lettre chaque semaine. | ask=« Je » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Je colle une image chaque semaine. | ask=« Je » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
 Nous jouons au ballon ce matin. | ask=« Nous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
 Tu tries les papiers ce week-end. | ask=« Tu » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
 Zoé coupe le pain mercredi. | ask=« Zoé » : quelle classe ? | nom propre | pronom personnel sujet | déterminant
 Elles apprennent une poésie le lundi. | ask=« Elles » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Nous plantons des fleurs dimanche. | ask=« Nous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Nous plantons des fleurs dimanche. | ask=« des » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
 Nous regardons un film ce matin. | ask=« Nous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Je range mes jouets cet après-midi. | ask=« Je » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Je range mes jouets cet après-midi. | ask=« mes » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
 Hugo attrape le ballon pendant les vacances. | ask=« Hugo » : quelle classe ? | nom propre | pronom personnel sujet | déterminant
 Je fais un puzzle le soir. | ask=« Je » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Nous préparons un gâteau à midi. | ask=« Nous » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Tu attrapes le ballon avant le dîner. | ask=« Tu » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Nous préparons un gâteau à midi. | ask=« un » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
+Tu attrapes le ballon avant le dîner. | ask=« le » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
 -- corrige
-Elles cueillent des cerises ce week-end. | ask=« Elles » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Elles cueillent des cerises ce week-end. | ask=« des » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
 Ils construisent une cabane pendant les vacances. | ask=« Ils » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Il prépare le goûter le lundi. | ask=« Il » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Il prépare le goûter le lundi. | ask=« le » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
 Il arrose les fleurs le soir. | ask=« Il » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
-Ils ramassent les feuilles ce matin. | ask=« Ils » : quelle classe ? | pronom personnel sujet | déterminant | nom propre
+Ils ramassent les feuilles ce matin. | ask=« les » : quelle classe ? | déterminant | pronom personnel sujet | nom propre
 Elles plient le linge après l’école. | ask=« Elles » : quelle classe ? | pronom personnel sujet | déterminant | nom propre

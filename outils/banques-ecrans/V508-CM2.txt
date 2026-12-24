@@ -37,39 +37,39 @@ une eau fraîche → frais | ask=Pourquoi ? | « fraîche » est le féminin de 
 == Les marques d’usage | ch | ask=Que veut dire cette marque ? | hint=Ces marques disent dans quelle situation on emploie le mot ou le sens.
 -- aide
 fam. | hint=Le niveau de langue. | familier : entre proches | littéraire : dans les livres | vieilli : ancien
-litt. | hint=Un mot recherché. | littéraire : dans les livres | familier | technique
-vx | hint=Le mot ne s’emploie presque plus. | vieux, vieilli | vulgaire | voir aussi
+litt. | hint=Un mot recherché. | littéraire : dans les livres | familier : entre copains ou en famille | technique
+vx | hint=Le mot ne s’emploie presque plus. | vieux, vieilli | vulgaire, grossier | voir aussi
 fig. | hint=Le sens n’est pas le sens premier. | sens figuré | sens propre | familier
-spécialt | hint=Un sens plus précis. | spécialement : sens précis d’un domaine | spécifique : rare | spectacle
-péj. | hint=Le mot est employé pour critiquer. | péjoratif : avec mépris | pluriel | prépositions
+spécialt | hint=Un sens plus précis. | spécialement : sens précis d’un domaine | spécifique : rare | spectacle : mot du théâtre et du cinéma
+péj. | hint=Le mot est employé pour critiquer. | péjoratif : avec mépris | pluriel : plusieurs | prépositions
 -- seul
 fam. | familier | fameux | famille
 litt. | littéraire | littoral | lit
-vx | vieux, vieilli | voix | vers
+vx | vieux, vieilli | voix : ce qu’on entend | vers
 fig. | figuré | figure | figurant
-péj. | péjoratif | pays | pêche
-v. tr. | verbe transitif : avec un complément | verbe très | voyelle tranquille
-v. intr. | verbe intransitif : sans complément | verbe introduit | vaste intérieur
-loc. | locution : groupe de mots | local | logement
+péj. | péjoratif | pays | péninsule
+v. tr. | verbe transitif : avec un complément | verbe transitoire : qui ne dure pas | voyelle tranquille
+v. intr. | verbe intransitif : sans complément | verbe interrogatif : pour poser une question | vaste intérieur
+loc. | locution : groupe de mots | localité : petite ville ou village | logement
 syn. | synonyme | symbole | syllabe
-contr. | contraire | contrat | contour
+contr. | contraire | contraction | contour
 n. m. inv. | nom masculin invariable | nom muet invité | nombre moyen inverse
 adj. inv. | adjectif invariable | adverbe inventé | adjectif invité
 pron. | pronom | prononcer | prénom
-prép. | préposition | prépare | prénom
+prép. | préposition | préparation | prénom
 conj. | conjonction | conjugaison | conjoint
 adv. | adverbe | adjectif | adverse
-interj. | interjection | intérieur | interdit
-p. p. | participe passé | petit pain | pas possible
+interj. | interjection | interrogation | interdit
+p. p. | participe passé | petit pain | première personne
 abrév. | abréviation | abri | abreuvoir
-etym. | étymologie : origine du mot | étiquette | étendue
+etym. | étymologie : origine du mot | étiquette : papier collé sur un objet | étendue
 -- corrige
-« bouquin, n. m. fam. Livre. » | ask=Que nous apprend « fam. » ? | Le mot est familier : on l’emploie entre proches. | Le mot est très ancien. | Le mot est savant.
-« courroux, n. m. litt. Colère. » | ask=Que nous apprend « litt. » ? | Le mot est littéraire : on le lit dans les livres. | Le mot est familier. | Le mot est anglais.
-« occire, v. vx Tuer. » | ask=Que nous apprend « vx » ? | Le mot est vieilli : on ne l’emploie presque plus. | Le mot est familier. | Le mot est nouveau.
-« loup, n. m. fig. Homme méchant. » | ask=Que nous apprend « fig. » ? | Ce sens est figuré : c’est une image. | Ce sens est le sens premier. | Le mot est familier.
-« manger, v. tr. » | ask=Que nous apprend « v. tr. » ? | C’est un verbe qui peut avoir un complément. | C’est un nom. | C’est un verbe sans complément.
-« vite, adv. » | ask=Que nous apprend « adv. » ? | C’est un adverbe : il ne change pas. | C’est un adjectif. | C’est un verbe.
+« bouquin, n. m. fam. Livre. » | ask=Que nous apprend « fam. » ? | Le mot est familier : on l’emploie entre proches. | Le mot est très ancien. | Le mot est savant : on l’emploie dans les sciences.
+« courroux, n. m. litt. Colère. » | ask=Que nous apprend « litt. » ? | Le mot est littéraire : on le lit dans les livres. | Le mot est familier. | Le mot est anglais : il vient d’un autre pays.
+« occire, v. vx Tuer. » | ask=Que nous apprend « vx » ? | Le mot est vieilli : on ne l’emploie presque plus. | Le mot est familier. | Le mot est nouveau : il vient d’entrer dans le dictionnaire.
+« loup, n. m. fig. Homme méchant. » | ask=Que nous apprend « fig. » ? | Ce sens est figuré : c’est une image. | Ce sens est le sens premier, le plus courant. | Le mot est familier.
+« manger, v. tr. » | ask=Que nous apprend « v. tr. » ? | C’est un verbe qui peut avoir un complément. | C’est un verbe qui n’a jamais de complément. | C’est un verbe sans complément.
+« vite, adv. » | ask=Que nous apprend « adv. » ? | C’est un adverbe : il ne change pas. | C’est un adjectif : il s’accorde avec le nom. | C’est un verbe.
 == L’origine du mot | ch | hint=Entre parenthèses, le dictionnaire donne l’étymologie : la langue d’où vient le mot et son sens d’origine.
 -- aide
 hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=De quelle langue vient ce mot ? | hint=« du grec ». | du grec | du latin | de l’anglais

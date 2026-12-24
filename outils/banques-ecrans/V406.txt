@@ -72,40 +72,40 @@ la feuille (de papier, de l’arbre) | ask=Quel est le point commun des deux sen
 la souris (de l’ordinateur, l’animal) | ask=Pourquoi l’objet s’appelle-t-il une souris ? | fill= | Il est petit, avec un fil comme une queue. | Il mange du fromage. | Il court vite.
 == Même sens ou pas ? | ch | ask=Le mot en gras a-t-il le même sens dans les deux phrases ? | hint=Je cherche le sens dans chaque phrase, puis je compare.
 -- aide
-Je bois un *verre* d’eau. · Il remplit un *verre* de jus. | hint=Le récipient pour boire, dans les deux. | Oui, le même sens. | Non, deux sens différents.
-J’ouvre la *porte*. · Il *porte* un sac. | hint=Une ouverture ; un verbe. | Non, deux sens différents. | Oui, le même sens.
-Le *bouton* de ma veste. · Le *bouton* de rose. | hint=Ce qui ferme ; une fleur pas ouverte. | Non, deux sens différents. | Oui, le même sens.
-J’ai un *bouton* sur le nez. · Le *bouton* de rose. | hint=Une petite boule sur la peau ; une fleur pas encore ouverte. | Non, deux sens différents. | Oui, le même sens.
-La *glace* fond. · La *glace* du lac est épaisse. | hint=L’eau gelée, dans les deux. | Oui, le même sens. | Non, deux sens différents.
-Le *cours* de piano. · Le *cours* de la Loire. | hint=Une leçon ; le trajet d’un fleuve. | Non, deux sens différents. | Oui, le même sens.
+Je bois un *verre* d’eau. · Il remplit un *verre* de jus. | hint=Le récipient pour boire, dans les deux. | Oui, le même sens. | Non, deux sens.
+J’ouvre la *porte*. · Il *porte* un sac. | hint=Une ouverture ; un verbe. | Non, deux sens. | Oui, le même sens.
+Le *bouton* de ma veste. · Le *bouton* de rose. | hint=Ce qui ferme ; une fleur pas ouverte. | Non, deux sens. | Oui, le même sens.
+J’ai un *bouton* sur le nez. · Le *bouton* de rose. | hint=Une petite boule sur la peau ; une fleur pas encore ouverte. | Non, deux sens. | Oui, le même sens.
+La *glace* fond. · La *glace* du lac est épaisse. | hint=L’eau gelée, dans les deux. | Oui, le même sens. | Non, deux sens.
+Le *cours* de piano. · Le *cours* de la Loire. | hint=Une leçon ; le trajet d’un fleuve. | Non, deux sens. | Oui, le même sens.
 -- seul
-Le *pied* de la lampe. · Le *pied* du lit. | Oui, le même sens. | Non, deux sens différents.
-La *feuille* de l’arbre. · La *feuille* de papier. | Non, deux sens différents. | Oui, le même sens.
-Le *temps* passe. · Le *temps* qu’il fait. | Non, deux sens différents. | Oui, le même sens.
-La *souris* grignote. · La *souris* trotte. | Oui, le même sens. | Non, deux sens différents.
-La *clé* de la porte. · La *clé* de la voiture. | Oui, le même sens. | Non, deux sens différents.
-La *clé* du mystère. · La *clé* de la porte. | Non, deux sens différents. | Oui, le même sens.
-Le lait a *tourné*. · La voiture a *tourné*. | Non, deux sens différents. | Oui, le même sens.
-Il *souffle* les bougies. · Il *souffle* sur sa soupe. | Oui, le même sens. | Non, deux sens différents.
-Il *souffle* la réponse. · Il *souffle* les bougies. | Non, deux sens différents. | Oui, le même sens.
-La *pêche* est mûre. · La *pêche* est juteuse. | Oui, le même sens. | Non, deux sens différents.
-La *pêche* est mûre. · La *pêche* au saumon. | Non, deux sens différents. | Oui, le même sens.
-Ce pain est *dur*. · Ce caillou est *dur*. | Oui, le même sens. | Non, deux sens différents.
-Ce pain est *dur*. · Ce problème est *dur*. | Non, deux sens différents. | Oui, le même sens.
-La *grue* soulève. · La *grue* s’envole. | Non, deux sens différents. | Oui, le même sens.
-Le *verre* de la vitre. · Le *verre* de la fenêtre. | Oui, le même sens. | Non, deux sens différents.
-L’*avocat* plaide. · L’*avocat* est mûr. | Non, deux sens différents. | Oui, le même sens.
-La *lettre* B. · La *lettre* A. | Oui, le même sens. | Non, deux sens différents.
-La *lettre* B. · La *lettre* à Mamie. | Non, deux sens différents. | Oui, le même sens.
-Le *train* part. · Le *train* arrive. | Oui, le même sens. | Non, deux sens différents.
-Le *train* part. · Nous marchons d’un bon *train*. | Non, deux sens différents. | Oui, le même sens.
+Le *pied* de la lampe. · Le *pied* du lit. | Oui, le même sens. | Non, deux sens.
+La *feuille* de l’arbre. · La *feuille* de papier. | Non, deux sens. | Oui, le même sens.
+Le *temps* passe. · Le *temps* qu’il fait. | Non, deux sens. | Oui, le même sens.
+La *souris* grignote. · La *souris* trotte. | Oui, le même sens. | Non, deux sens.
+La *clé* de la porte. · La *clé* de la voiture. | Oui, le même sens. | Non, deux sens.
+La *clé* du mystère. · La *clé* de la porte. | Non, deux sens. | Oui, le même sens.
+Le lait a *tourné*. · La voiture a *tourné*. | Non, deux sens. | Oui, le même sens.
+Il *souffle* les bougies. · Il *souffle* sur sa soupe. | Oui, le même sens. | Non, deux sens.
+Il *souffle* la réponse. · Il *souffle* les bougies. | Non, deux sens. | Oui, le même sens.
+La *pêche* est mûre. · La *pêche* est juteuse. | Oui, le même sens. | Non, deux sens.
+La *pêche* est mûre. · La *pêche* au saumon. | Non, deux sens. | Oui, le même sens.
+Ce pain est *dur*. · Ce caillou est *dur*. | Oui, le même sens. | Non, deux sens.
+Ce pain est *dur*. · Ce problème est *dur*. | Non, deux sens. | Oui, le même sens.
+La *grue* soulève. · La *grue* s’envole. | Non, deux sens. | Oui, le même sens.
+Le *verre* de la vitre. · Le *verre* de la fenêtre. | Oui, le même sens. | Non, deux sens.
+L’*avocat* plaide. · L’*avocat* est mûr. | Non, deux sens. | Oui, le même sens.
+La *lettre* B. · La *lettre* A. | Oui, le même sens. | Non, deux sens.
+La *lettre* B. · La *lettre* à Mamie. | Non, deux sens. | Oui, le même sens.
+Le *train* part. · Le *train* arrive. | Oui, le même sens. | Non, deux sens.
+Le *train* part. · Nous marchons d’un bon *train*. | Non, deux sens. | Oui, le même sens.
 -- corrige
-La clé du mystère. · La clé de la porte. → deux sens | ask=Pourquoi ? | La solution, puis l’objet en métal. | C’est le même objet. | Les deux ouvrent une porte.
+La clé du mystère. · La clé de la porte. → deux sens | ask=Pourquoi ? | La solution, puis l’objet en métal. | C’est le même objet. | Les deux servent à ouvrir une porte.
 Le temps passe. · Le temps qu’il fait. → deux sens | ask=Pourquoi ? | La durée, puis la météo. | C’est la même chose. | Les deux parlent de la pluie.
-Ce pain est dur. · Ce caillou est dur. → même sens | ask=Pourquoi ? | Les deux veulent dire « pas tendre, solide ». | L’un est difficile. | L’un est méchant.
-Le lait a tourné. · La voiture a tourné. → deux sens | ask=Pourquoi ? | Devenir aigre, puis changer de direction. | Les deux font un tour. | Les deux se boivent.
-La pêche est mûre. · La pêche au saumon. → deux sens | ask=Pourquoi ? | Un fruit, puis l’action d’attraper des poissons. | Deux fruits. | Deux poissons.
-L’avocat plaide. · L’avocat est mûr. → deux sens | ask=Pourquoi ? | Une personne, puis un fruit. | Deux fruits. | Deux personnes.
+Ce pain est dur. · Ce caillou est dur. → même sens | ask=Pourquoi ? | Les deux veulent dire « pas tendre, solide ». | L’un est difficile, l’autre est très méchant. | L’un est sec, l’autre est mou.
+Le lait a tourné. · La voiture a tourné. → deux sens | ask=Pourquoi ? | Devenir aigre, puis changer de direction. | Les deux font un tour complet sur eux-mêmes. | Les deux se boivent.
+La pêche est mûre. · La pêche au saumon. → deux sens | ask=Pourquoi ? | Un fruit, puis l’action d’attraper des poissons. | Deux fruits. | Un fruit, puis un arbre qui pousse près de l’eau.
+L’avocat plaide. · L’avocat est mûr. → deux sens | ask=Pourquoi ? | Une personne, puis un fruit. | Deux fruits. | Deux personnes au travail.
 == J’emploie le bon sens | ch | ask=Quelle phrase emploie le mot avec ce sens ? | hint=Je lis le sens demandé, puis je cherche la phrase où le mot a ce sens.
 -- aide
 tourner = devenir aigre | hint=Un aliment qui se gâte. | La crème a tourné. | La roue tourne. | Il tourne la page.

@@ -100,12 +100,12 @@ Elles vous accueillent. | ask=Dans cette phrase, « elles » est… | sujet | co
 Tu les nourris. | ask=Dans cette phrase, « les » est… | complément | sujet
 Je te protège. | ask=Dans cette phrase, « te » est… | complément | sujet
 -- corrige
-Vous nous rejoignez. → « nous » est complément. | ask=Pourquoi ? | hint=Qui rejoint ? | Le sujet est « vous » : c’est lui qui rejoint. | « nous » est au début. | « nous » est au pluriel.
+Vous nous rejoignez. → « nous » est complément. | ask=Pourquoi ? | hint=Qui rejoint ? | Le sujet est « vous » : c’est lui qui rejoint. | « nous » est au début. | Le verbe « rejoignez » s’accorde avec « nous ».
 Nous vous aidons. → « nous » est sujet. | ask=Pourquoi ? | hint=Qui aide ? | C’est « nous » qui aide. | « nous » est au pluriel. | « nous » est avant « vous ».
-Il la suit. → « la » est complément. | ask=Pourquoi ? | hint=Qui suit ? | Le sujet est « il » : « la » est suivie. | « la » est un féminin. | « la » est avant le verbe.
+Il la suit. → « la » est complément. | ask=Pourquoi ? | hint=Qui suit ? | Le sujet est « il » : « la » est suivie. | Le verbe « suit » s’accorde avec « la ». | « la » est avant le verbe.
 Elle me répond. → « elle » est sujet. | ask=Pourquoi ? | hint=Qui répond ? | C’est « elle » qui répond. | « elle » est au début. | « elle » est un féminin.
-Tu les gardes. → « les » est complément. | ask=Pourquoi ? | hint=Qui garde ? | Le sujet est « tu » : « les » sont gardés. | « les » est au pluriel. | « les » est un déterminant.
-Je vous écoute. → « vous » est complément. | ask=Pourquoi ? | hint=Qui écoute ? | Le sujet est « je » : « vous » êtes écoutés. | « vous » est au pluriel. | « vous » est après « je ».
+Tu les gardes. → « les » est complément. | ask=Pourquoi ? | hint=Qui garde ? | Le sujet est « tu » : « les » sont gardés. | « les » est au pluriel. | « les » est un déterminant placé devant un nom.
+Je vous écoute. → « vous » est complément. | ask=Pourquoi ? | hint=Qui écoute ? | Le sujet est « je » : « vous » êtes écoutés. | « vous » est au pluriel. | Le verbe « écoute » s’accorde avec « vous ».
 == Je remplace les deux groupes | ch | ask=Quelle phrase remplace les deux groupes par des pronoms ? | hint=Je remplace d’abord le sujet, puis le complément, que je place devant le verbe.
 -- aide
 Ma sœur prépare le repas. | hint=Ma sœur → elle ; le repas → le. | Elle le prépare. | Elle la prépare. | Il le prépare.

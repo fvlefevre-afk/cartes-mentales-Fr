@@ -109,36 +109,36 @@ L’eau jaillit. | ask=Que veut dire « jaillir » ? | fill= | hint=Avec force. 
 == Je définis le mot | ch | ask=Quelle est la bonne définition ? | hint=Je pense à la leçon où j’ai appris ce mot, et je vérifie chaque mot de la définition.
 -- aide
 un archipel | hint=Il y a plusieurs îles. | un groupe d’îles | une très grande île | un lac salé
-un vertébré | hint=vertèbre : un os du dos. | un animal qui a une colonne vertébrale | un animal sans os | une plante
-une monarchie | hint=mono = un seul. | un pays gouverné par un roi | un pays sans chef | une ville
-un polygone | hint=poly = plusieurs. | une figure à plusieurs côtés droits | un cercle | une ligne courbe
-un estuaire | hint=La mer entre dans le fleuve. | l’embouchure large d’un fleuve | la source d’un fleuve | une montagne
-un compositeur | hint=Il écrit de la musique. | une personne qui écrit de la musique | un chanteur | un peintre
+un vertébré | hint=vertèbre : un os du dos. | un animal qui a une colonne vertébrale | un animal dont le corps est mou, sans squelette | une plante
+une monarchie | hint=mono = un seul. | un pays gouverné par un roi | un pays dont les habitants élisent le chef | une ville
+un polygone | hint=poly = plusieurs. | une figure à plusieurs côtés droits | une figure ronde tracée au compas | une ligne courbe
+un estuaire | hint=La mer entre dans le fleuve. | l’embouchure large d’un fleuve | l’endroit où un fleuve prend sa source | une montagne
+un compositeur | hint=Il écrit de la musique. | une personne qui écrit de la musique | une personne qui chante sur scène | un peintre
 -- seul
-une démocratie | un pays où le peuple choisit ses dirigeants | un pays gouverné par un roi | une armée
-un invertébré | un animal sans colonne vertébrale | un animal à quatre pattes | un poisson
-un parallélogramme | un quadrilatère aux côtés opposés parallèles | un triangle | un cercle
-un volcan | une montagne d’où sort de la lave | une rivière souterraine | un désert
+une démocratie | un pays où le peuple choisit ses dirigeants | un pays où un roi prend seul toutes les décisions | une armée
+un invertébré | un animal sans colonne vertébrale | un animal à quatre pattes couvert de poils | un poisson
+un parallélogramme | un quadrilatère aux côtés opposés parallèles | un triangle dont deux côtés ont la même longueur | un cercle
+un volcan | une montagne d’où sort de la lave | une montagne couverte de neige toute l’année | un désert
 un sculpteur | une personne qui façonne des statues | une personne qui écrit des livres | un musicien
-une colonie | un territoire dominé par un pays étranger | une grande ville | un village
-la préhistoire | la période avant l’invention de l’écriture | le Moyen Âge | notre époque
+une colonie | un territoire dominé par un pays étranger | un pays qui se gouverne tout seul | un village
+la préhistoire | la période avant l’invention de l’écriture | la période des rois et des châteaux forts | notre époque
 un herbivore | un animal qui mange des plantes | un animal qui mange de la viande | une plante
-un rectangle | un quadrilatère à quatre angles droits | une figure à trois côtés | un cercle
-une péninsule | une terre presque entourée d’eau | un groupe d’îles | une plaine
-un symbole | un signe qui représente une idée | un mot très long | une couleur
-un hémisphère | une moitié de la Terre | un pôle | une île
+un rectangle | un quadrilatère à quatre angles droits | un quadrilatère sans aucun angle droit | un cercle
+une péninsule | une terre presque entourée d’eau | un groupe d’îles | une terre complètement entourée d’eau
+un symbole | un signe qui représente une idée | un mot qui a plusieurs sens différents | une couleur
+un hémisphère | une moitié de la Terre | la ligne qui fait le tour de la Terre | une île
 un vaccin | ce qui protège contre une maladie | un médicament contre la toux | un pansement
-une symphonie | une grande œuvre pour orchestre | une chanson courte | un instrument
-un siège (militaire) | l’encerclement d’une ville par une armée | une chaise | un roi
-une équation | une égalité avec une inconnue | une figure | une addition simple
-un glacier | une grande masse de glace qui avance lentement | un marchand de glaces | une mer
-une constellation | un groupe d’étoiles qui forment une figure | une planète | un satellite
-un autoportrait | un portrait de l’artiste par lui-même | un portrait d’un roi | une photo
-la germination | le moment où la graine commence à pousser | la chute des feuilles | la floraison
+une symphonie | une grande œuvre pour orchestre | une chanson courte pour les enfants | un instrument
+un siège (militaire) | l’encerclement d’une ville par une armée | une chaise | une bataille sur la mer entre deux flottes
+une équation | une égalité avec une inconnue | une figure | une addition de plusieurs nombres entiers
+un glacier | une grande masse de glace qui avance lentement | un gros bloc de glace qui flotte sur la mer | une mer
+une constellation | un groupe d’étoiles qui forment une figure | une planète qui tourne autour du Soleil | un satellite
+un autoportrait | un portrait de l’artiste par lui-même | un portrait du roi peint par un artiste | une photo
+la germination | le moment où la graine commence à pousser | le moment où les feuilles tombent en automne | la floraison
 -- corrige
 un archipel → un groupe d’îles | ask=Quel est un exemple d’archipel ? | les Antilles | le Sahara | les Alpes
 un vertébré → un animal à colonne vertébrale | ask=Lequel est un vertébré ? | le chat | l’escargot | le ver de terre
-une monarchie → un pays gouverné par un roi | ask=Comment s’appelle le chef d’une monarchie ? | un roi ou une reine | un président élu | un maire
+une monarchie → un pays gouverné par un roi | ask=Comment s’appelle le chef d’une monarchie ? | un roi ou une reine | un président élu par le peuple | un maire
 un polygone → une figure à plusieurs côtés | ask=Lequel est un polygone ? | le triangle | le cercle | l’ovale
 un compositeur → une personne qui écrit de la musique | ask=Lequel est un compositeur ? | Mozart | Molière | Monet
 la préhistoire → avant l’écriture | ask=Qu’est-ce qui marque la fin de la préhistoire ? | l’invention de l’écriture | l’invention de la roue | la découverte de l’Amérique

@@ -28,11 +28,11 @@ Tu me l’apporteras. | ask=Dans cette phrase, « me » est… | pronom complém
 Elles nous ressemblent. | ask=Dans cette phrase, « nous » est… | pronom complément | pronom sujet
 Je leur souhaite bonne chance. | ask=Dans cette phrase, « leur » est… | pronom complément | pronom sujet
 -- corrige
-Nous vous suivons. → « vous » est complément. | ask=Pourquoi ? | hint=Qui suit ? | Le sujet est « nous » : « vous » est suivi. | « vous » est au pluriel. | « vous » est après « nous ».
-Elle lui obéit. → « lui » est complément. | ask=Pourquoi ? | hint=Qui obéit ? | Le sujet est « elle » : on obéit à lui. | « lui » est au masculin. | « lui » est avant le verbe.
+Nous vous suivons. → « vous » est complément. | ask=Pourquoi ? | hint=Qui suit ? | Le sujet est « nous » : « vous » est suivi. | Le verbe « suivons » s’accorde avec « vous ». | « vous » est après « nous ».
+Elle lui obéit. → « lui » est complément. | ask=Pourquoi ? | hint=Qui obéit ? | Le sujet est « elle » : on obéit à lui. | Le verbe « obéit » s’accorde avec « lui ». | « lui » est avant le verbe.
 Ils te cherchent. → « ils » est sujet. | ask=Pourquoi ? | hint=Qui cherche ? | C’est « ils » qui cherche. | « ils » est au début. | « ils » est au pluriel.
-Je les invite. → « les » est complément. | ask=Pourquoi ? | hint=Qui invite ? | Le sujet est « je » : « les » sont invités. | « les » est au pluriel. | « les » est un déterminant.
-Tu nous écoutes. → « nous » est complément. | ask=Pourquoi ? | hint=Qui écoute ? | Le sujet est « tu » : « nous » sommes écoutés. | « nous » est au pluriel. | « nous » est avant le verbe.
+Je les invite. → « les » est complément. | ask=Pourquoi ? | hint=Qui invite ? | Le sujet est « je » : « les » sont invités. | « les » est au pluriel. | « les » est un déterminant placé devant un nom.
+Tu nous écoutes. → « nous » est complément. | ask=Pourquoi ? | hint=Qui écoute ? | Le sujet est « tu » : « nous » sommes écoutés. | « nous » est au pluriel. | Le verbe « écoutes » s’accorde avec « nous ».
 Vous leur parlez. → « vous » est sujet. | ask=Pourquoi ? | hint=Qui parle ? | C’est « vous » qui parle. | « vous » est au début. | « vous » est au pluriel.
 == COD ou COI ? | ch | hint=Je remplace le pronom par le groupe : s’il faut « à » devant, c’est un COI ; sinon, c’est un COD.
 -- aide

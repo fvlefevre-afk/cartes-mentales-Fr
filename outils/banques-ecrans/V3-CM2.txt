@@ -216,38 +216,38 @@ respirer | ask=Qu’on peut respirer : | respirable | respiration | respiratoire
 gentil | ask=D’une manière gentille : | gentiment | gentillesse | gentilhomme
 == Je comprends un mot inconnu | ch | hint=Je découpe le mot : préfixe, mot de base, suffixe.
 -- aide
-Ce paysage est inoubliable. | ask=« inoubliable » veut dire… | hint=in- : pas · oubli(er) · -able : qu’on peut. | qu’on ne peut pas oublier | qu’on oublie souvent | très oublié
+Ce paysage est inoubliable. | ask=« inoubliable » veut dire… | hint=in- : pas · oubli(er) · -able : qu’on peut. | qu’on ne peut pas oublier | qu’on oublie dès le lendemain | très oublié
 Le chien a déterré son os. | ask=« déterré » veut dire… | hint=dé- : le contraire · enterrer. | sorti de la terre | caché sous la terre | mangé
-Ce plat est immangeable : il est tout brûlé. | ask=« immangeable » veut dire… | hint=im- : pas · mange(r) · -able : qu’on peut. | qu’on ne peut pas manger | très bon | tout chaud
+Ce plat est immangeable : il est tout brûlé. | ask=« immangeable » veut dire… | hint=im- : pas · mange(r) · -able : qu’on peut. | qu’on ne peut pas manger | qu’on mange avec plaisir | tout chaud
 Le joueur est malchanceux. | ask=« malchanceux » veut dire… | hint=mal- : pas · chance. | qui n’a pas de chance | qui a beaucoup de chance | qui joue mal
-Ce sac est réutilisable. | ask=« réutilisable » veut dire… | hint=ré- : à nouveau · utilis(er) · -able. | qu’on peut utiliser à nouveau | qu’on jette | tout neuf
-Le roi est un grand voyageur. | ask=« voyageur » veut dire… | hint=voyag(er) · -eur : la personne qui… | une personne qui voyage | un grand voyage | une valise
+Ce sac est réutilisable. | ask=« réutilisable » veut dire… | hint=ré- : à nouveau · utilis(er) · -able. | qu’on peut utiliser à nouveau | qu’on jette après une seule fois | tout neuf
+Le roi est un grand voyageur. | ask=« voyageur » veut dire… | hint=voyag(er) · -eur : la personne qui… | une personne qui voyage | un grand voyage | une valise à roulettes
 -- seul
-Ce chemin est impraticable. | ask=« impraticable » veut dire… | où l’on ne peut pas passer | très pratique | très large
-Le magicien a fait réapparaître la colombe. | ask=« réapparaître » veut dire… | apparaître à nouveau | disparaître | voler
-Cette histoire est invraisemblable. | ask=« invraisemblable » veut dire… | qu’on a du mal à croire | très vraie | très courte
-Ce chemin de montagne est inaccessible. | ask=« inaccessible » veut dire… | où l’on ne peut pas aller | très facile d’accès | tout près
-Ma sœur est très bavarde : c’est une grande parleuse. | ask=« parleuse » veut dire… | une personne qui parle | une parole | une langue
-Le camion est déchargé. | ask=« déchargé » veut dire… | vidé de son chargement | rempli | réparé
+Ce chemin est impraticable. | ask=« impraticable » veut dire… | où l’on ne peut pas passer | où l’on passe très facilement | très large
+Le magicien a fait réapparaître la colombe. | ask=« réapparaître » veut dire… | apparaître à nouveau | disparaître | voler vers le public
+Cette histoire est invraisemblable. | ask=« invraisemblable » veut dire… | qu’on a du mal à croire | très vraie | qu’on raconte souvent
+Ce chemin de montagne est inaccessible. | ask=« inaccessible » veut dire… | où l’on ne peut pas aller | très facile d’accès | qui se trouve tout près d’ici
+Ma sœur est très bavarde : c’est une grande parleuse. | ask=« parleuse » veut dire… | une personne qui parle | une parole gentille | une langue
+Le camion est déchargé. | ask=« déchargé » veut dire… | vidé de son chargement | rempli de marchandises | réparé
 Cet enfant est désobéissant. | ask=« désobéissant » veut dire… | qui n’obéit pas | qui obéit toujours | qui écoute bien
-Cette tache est ineffaçable. | ask=« ineffaçable » veut dire… | qu’on ne peut pas effacer | facile à effacer | toute petite
-Le peintre a repeint la porte du garage. | ask=« repeint » veut dire… | peint à nouveau | lavé | cassé
-Il a répondu malpoliment. | ask=« malpoliment » veut dire… | d’une manière pas polie | très poliment | à voix basse
+Cette tache est ineffaçable. | ask=« ineffaçable » veut dire… | qu’on ne peut pas effacer | qu’on efface d’un coup d’éponge | toute petite
+Le peintre a repeint la porte du garage. | ask=« repeint » veut dire… | peint à nouveau | lavé à grande eau | cassé
+Il a répondu malpoliment. | ask=« malpoliment » veut dire… | d’une manière pas polie | très poliment | en parlant à voix basse
 Ce jouet est démontable. | ask=« démontable » veut dire… | qu’on peut démonter | qu’on ne peut pas monter | très grand
-Le skieur est un grand descendeur. | ask=« descendeur » veut dire… | une personne qui descend | une descente | une pente
-Le nageur avance silencieusement. | ask=« silencieusement » veut dire… | sans faire de bruit | très vite | en criant
-Ce pont est infranchissable. | ask=« infranchissable » veut dire… | qu’on ne peut pas traverser | très solide | très court
+Le skieur est un grand descendeur. | ask=« descendeur » veut dire… | une personne qui descend | une descente | une pente très raide
+Le nageur avance silencieusement. | ask=« silencieusement » veut dire… | sans faire de bruit | très vite | en criant très fort
+Ce pont est infranchissable. | ask=« infranchissable » veut dire… | qu’on ne peut pas traverser | qu’on traverse sans danger | très court
 La chanteuse a rechanté sa chanson préférée. | ask=« rechanté » veut dire… | chanté à nouveau | arrêté de chanter | écouté
-Le vent a décoiffé Lina. | ask=« décoiffé » veut dire… | a dérangé ses cheveux | a coiffé | a peigné
-Ce texte est relu par la maîtresse. | ask=« relu » veut dire… | lu à nouveau | pas lu | écrit
-La fillette est inséparable de son chien. | ask=« inséparable » veut dire… | qu’on ne peut pas séparer | souvent seule | très gentille
+Le vent a décoiffé Lina. | ask=« décoiffé » veut dire… | a dérangé ses cheveux | a coiffé | a peigné ses longs cheveux
+Ce texte est relu par la maîtresse. | ask=« relu » veut dire… | lu à nouveau | pas lu | écrit au tableau
+La fillette est inséparable de son chien. | ask=« inséparable » veut dire… | qu’on ne peut pas séparer | qui joue souvent toute seule | très gentille
 Le fromage a un goût désagréable. | ask=« désagréable » veut dire… | pas agréable | très agréable | très salé
-Le marchand a remballé ses légumes. | ask=« remballé » veut dire… | emballé à nouveau | vendu | lavé
+Le marchand a remballé ses légumes. | ask=« remballé » veut dire… | emballé à nouveau | vendu à bas prix | lavé
 -- corrige
-Ce tissu est infroissable. | ask=« infroissable » veut dire… | qu’on ne peut pas froisser | toujours froissé | très doux
+Ce tissu est infroissable. | ask=« infroissable » veut dire… | qu’on ne peut pas froisser | qui se froisse très facilement | très doux
 Le clown a défait son nœud. | ask=« défait » veut dire… | dénoué | serré | fait
-Ce livre est introuvable. | ask=« introuvable » veut dire… | qu’on ne peut pas trouver | facile à trouver | très lourd
-Le cycliste a regonflé son pneu. | ask=« regonflé » veut dire… | gonflé à nouveau | dégonflé | crevé
+Ce livre est introuvable. | ask=« introuvable » veut dire… | qu’on ne peut pas trouver | qu’on trouve dans toutes les librairies | très lourd
+Le cycliste a regonflé son pneu. | ask=« regonflé » veut dire… | gonflé à nouveau | dégonflé | crevé sur un clou
 Ce champignon est comestible : il est mangeable. | ask=« mangeable » veut dire… | qu’on peut manger | qu’on ne peut pas manger | très gros
 Le garçon est maladroit. | ask=« maladroit » veut dire… | pas adroit | très adroit | malade
 == Je classe par sens | ch

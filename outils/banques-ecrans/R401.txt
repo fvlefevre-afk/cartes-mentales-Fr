@@ -144,37 +144,37 @@ Un manoir se dresse sur la colline. | ask=Pourquoi ce verbe plutôt que « il y 
 Un sourire éclaire son visage. | ask=Pourquoi cette phrase est-elle réussie ? | Elle montre la joie sans la nommer. | Elle répète le même mot. | Elle dit où se passe l’histoire.
 == Je relis mon récit | ch | ask=Que faut-il ajouter ou changer ? | hint=Je vérifie : qui, où, quand ; un problème ; l’ordre des actions ; une fin ; toujours le même temps.
 -- aide
-Il court. Il tombe. Il se relève. Enfin, il arrive. | hint=Qui est « il » ? Où est-il ? | dire qui est le personnage et où il est | ajouter une fin | enlever le problème
-Lina jouait dans le grenier. Soudain, la trappe se referma. | hint=L’histoire s’arrête au problème. | raconter les actions, puis la fin | dire qui est le personnage | dire où il est
+Il court. Il tombe. Il se relève. Enfin, il arrive. | hint=Qui est « il » ? Où est-il ? | dire qui court, et où | ajouter une fin | enlever le problème
+Lina jouait dans le grenier. Soudain, la trappe se referma. | hint=L’histoire s’arrête au problème. | raconter les actions, puis la fin | dire qui est le personnage | dire dans quel endroit se trouve Lina
 Sam alla à la piscine. Il nagea. Il rentra chez lui. | hint=Il ne se passe rien d’inattendu. | ajouter un problème | dire qui est le personnage | ajouter un deuxième titre
-Léo marchait dans la rue. Un ballon roula vers lui. Il le lance au joueur. | hint=Un verbe n’est pas au même temps que les autres. | mettre tous les verbes au passé | dire qui est le personnage | ajouter un problème
+Léo marchait dans la rue. Un ballon roula vers lui. Il le lance au joueur. | hint=Un verbe n’est pas au même temps que les autres. | mettre tous les verbes au passé | dire qui est le personnage | dire dans quel endroit marche Léo
 Tom ouvrit la boîte. Tom vit une lettre. Tom lut la lettre. | hint=Un mot revient trop souvent. | remplacer « Tom » par « il » | mettre les verbes au présent | dire qui est le personnage
-Mila retrouva son chien. Puis elle le chercha partout. Son chien s’était sauvé. | hint=Que s’est-il passé en premier ? | remettre les actions dans l’ordre | dire qui est le personnage | ajouter une fin
+Mila retrouva son chien. Puis elle le chercha partout. Son chien s’était sauvé. | hint=Que s’est-il passé en premier ? | remettre les actions dans l’ordre | dire qui est le personnage | dire quel animal Mila a perdu
 -- seul
-Un jour, elle trouva une carte. Elle suivit les flèches. Elle découvrit un coffre. | dire qui est le personnage | ajouter une fin | enlever les actions
-Hugo campait au bord d’un étang. Tout à coup, sa tente s’envola. | raconter les actions, puis la fin | dire où il est | dire qui est le personnage
+Un jour, elle trouva une carte. Elle suivit les flèches. Elle découvrit un coffre. | dire qui est le personnage | ajouter une fin | enlever la découverte du coffre
+Hugo campait au bord d’un étang. Tout à coup, sa tente s’envola. | raconter les actions, puis la fin | dire dans quel endroit campe Hugo | dire qui est le personnage
 Samedi, Léa visita un musée. Elle regarda les tableaux. Elle prit le bus pour rentrer. | ajouter un problème | dire qui est le personnage | ajouter le moment
-Le pirate creusa un trou. Le pirate posa le coffre. Le pirate reboucha le trou. | remplacer « le pirate » par « il » | dire qui est le personnage | mettre les verbes au futur
-La reine cherchait sa couronne. Elle regarde sous le trône. Elle appela les gardes. | mettre tous les verbes au passé | ajouter un personnage | dire qui est le personnage
-Le gâteau brûla. Sam le mit au four. Sam prépara la pâte. | remettre les actions dans l’ordre | dire qui est le personnage | ajouter un problème
-Quelqu’un frappa trois coups. Il ouvrit. C’était son cousin ! | dire qui ouvre et où il habite | ajouter une surprise | enlever la fin
-Nina grimpa dans le pommier. Une branche craqua sous ses pieds. | raconter les actions, puis la fin | dire qui est le personnage | ajouter un problème
+Le pirate creusa un trou. Le pirate posa le coffre. Le pirate reboucha le trou. | remplacer « le pirate » par « il » | dire qui est le personnage | mettre tous les verbes au futur
+La reine cherchait sa couronne. Elle regarde sous le trône. Elle appela les gardes. | mettre tous les verbes au passé | ajouter un personnage | dire qui a perdu sa couronne
+Le gâteau brûla. Sam le mit au four. Sam prépara la pâte. | remettre les actions dans l’ordre | dire qui est le personnage | dire ce que Sam a mis dans le four
+Quelqu’un frappa trois coups. Il ouvrit. C’était son cousin ! | dire qui ouvre et où il habite | dire qui a frappé trois coups à la porte | enlever la fin
+Nina grimpa dans le pommier. Une branche craqua sous ses pieds. | raconter les actions, puis la fin | dire qui est le personnage | dire dans quel arbre grimpe Nina
 Dimanche, Paul alla au zoo. Il vit des singes et des girafes. Il mangea une glace. | ajouter un problème | dire qui est le personnage | ajouter le lieu
-La souris sortit. La souris vit le fromage. La souris s’approcha. | remplacer « la souris » par « elle » | mettre les verbes au futur | enlever les actions
-Le train s’arrêta. Les voyageurs descendent. Lina attrapa sa valise. | mettre tous les verbes au passé | dire où se passe l’histoire | ajouter un personnage
+La souris sortit. La souris vit le fromage. La souris s’approcha. | remplacer « la souris » par « elle » | dire quel animal s’approche du fromage | enlever les actions
+Le train s’arrêta. Les voyageurs descendent. Lina attrapa sa valise. | mettre tous les verbes au passé | dire ce que Lina attrape en descendant | ajouter un personnage
 Le bateau arriva au port. Il quitta l’île. Il traversa la mer. | remettre les actions dans l’ordre | ajouter un lieu | mettre les verbes au présent
-Elle avait très peur. Elle prit sa lampe et descendit. Ce n’était que le chat. | dire qui est « elle » et où elle descend | ajouter une fin | enlever la surprise
-Omar pêchait sur le quai. Soudain, sa ligne se tendit très fort. | raconter les actions, puis la fin | dire où il est | dire qui est le personnage
+Elle avait très peur. Elle prit sa lampe et descendit. Ce n’était que le chat. | dire qui est « elle » et où elle va | ajouter une fin | dire quel animal faisait du bruit en bas
+Omar pêchait sur le quai. Soudain, sa ligne se tendit très fort. | raconter les actions, puis la fin | dire dans quel endroit pêche Omar | dire qui est le personnage
 Lundi, Zoé alla à l’école. Elle travailla. Elle joua. Elle rentra. | ajouter un problème | ajouter le moment | dire qui est le personnage
-Le dragon s’envola. Le dragon cracha du feu. Le dragon brûla la tour. | remplacer « le dragon » par « il » | dire qui est le personnage | ajouter un danger
-Le vent soufflait. La barque avance vite. Les marins chantaient. | mettre tous les verbes au passé | dire où ils sont | enlever les marins
-Lina sécha ses habits. Elle tomba dans la rivière. Elle traversa le pont. | remettre les actions dans l’ordre | dire qui est le personnage | ajouter un lieu
-Il entra dans la grotte. Un ours grogna. Il recula sans bruit et rentra au village. | dire qui est le personnage | ajouter un problème | ajouter une fin
-Le robot de Léo refusa soudain d’obéir. Il fonça vers la fenêtre ouverte. | raconter les actions, puis la fin | dire à qui est le robot | ajouter un problème
+Le dragon s’envola. Le dragon cracha du feu. Le dragon brûla la tour. | remplacer « le dragon » par « il » | dire qui est le personnage | dire ce que le dragon a brûlé
+Le vent soufflait. La barque avance vite. Les marins chantaient. | mettre tous les verbes au passé | dire où ils sont | remplacer « les marins » par « ils »
+Lina sécha ses habits. Elle tomba dans la rivière. Elle traversa le pont. | remettre les actions dans l’ordre | dire qui est le personnage | dire dans quoi Lina est tombée
+Il entra dans la grotte. Un ours grogna. Il recula sans bruit et rentra au village. | dire qui est le personnage | dire quel animal a grogné dans la grotte | ajouter une fin
+Le robot de Léo refusa soudain d’obéir. Il fonça vers la fenêtre ouverte. | raconter les actions, puis la fin | dire à qui appartient ce drôle de robot | ajouter un problème
 -- corrige
-Il était tard. Soudain, on frappa. Tom ouvrit. C’était son oncle ! Ils dînèrent ensemble. | ask=Ce récit est-il complet ? | Oui : il a un début, un problème et une fin. | Non : il n’a pas de fin. | Non : on ne sait pas qui ouvre.
+Il était tard. Soudain, on frappa. Tom ouvrit. C’était son oncle ! Ils dînèrent ensemble. | ask=Ce récit est-il complet ? | Oui : il a un début, un problème et une fin. | Non : il n’a pas de fin. | Non : on ne sait pas qui ouvre la porte à l’oncle.
 Sam ouvrit la cage. L’oiseau s’envola. Il se posa sur l’armoire. | ask=Qui est « il » dans la dernière phrase ? | L’oiseau. | Sam. | L’armoire.
-Lina perdit son bonnet. Elle fit demi-tour. Elle le retrouva sur un banc. | ask=Pourquoi écrire « le » ? | Pour ne pas répéter « son bonnet ». | Pour annoncer une surprise. | Pour dire le moment.
-Le chat dormait. La souris passa. Il se réveilla. | ask=Pourquoi « dormait » n’est-il pas au même temps que « passa » ? | « dormait » décrit, « passa » raconte une action. | « dormait » se passe demain. | « dormait » est au présent.
+Lina perdit son bonnet. Elle fit demi-tour. Elle le retrouva sur un banc. | ask=Pourquoi écrire « le » ? | Pour ne pas répéter « son bonnet ». | Pour annoncer une belle surprise. | Pour dire le moment.
+Le chat dormait. La souris passa. Il se réveilla. | ask=Pourquoi « dormait » n’est-il pas au même temps que « passa » ? | « dormait » décrit, « passa » raconte une action. | « dormait » se passe demain. | « dormait » est au présent, « passa » est au futur.
 Un matin, Léa partit seule en forêt. | ask=Que sait-on déjà ? | Qui, quand et où. | Comment l’histoire finit. | Quel est le problème.
-Finalement, tout le village dansa jusqu’au matin. | ask=Pourquoi est-ce une bonne fin ? | On sait que tout est réglé et que les gens sont heureux. | On découvre un nouveau problème. | On présente le lieu.
+Finalement, tout le village dansa jusqu’au matin. | ask=Pourquoi est-ce une bonne fin ? | On sait que tout est réglé. | On découvre un nouveau problème. | On présente le lieu.
