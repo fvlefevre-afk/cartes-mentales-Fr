@@ -68,7 +68,7 @@ un voyageur | voyager | voir | voter
 un patineur | ask=Quel morceau a-t-on ajouté à la fin ? | hint=patin + eur. | -eur | patin- | re-
 un boxeur | ask=Quel morceau a-t-on ajouté à la fin ? | hint=box + eur. | -eur | box- | re-
 un rameur | ask=Quel morceau a-t-on ajouté à la fin ? | hint=ram + eur. | -eur | ram- | dé-
-un docteur | ask=Dans « docteur », y a-t-il un verbe caché ? | hint=« Docter » ne veut rien dire. | Non : on ne trouve pas de verbe. | Oui : le verbe « dormir ». | Oui : le verbe « donner ».
+un docteur | ask=Dans « docteur », y a-t-il un verbe caché ? | hint=J’enlève -eur : il ne reste pas un verbe. | Non : on ne trouve pas de verbe. | Oui : le verbe « dormir ». | Oui : le verbe « donner ».
 une fleur | ask=Dans « fleur », -eur dit-il « celui qui… » ? | hint=Une fleur n’est pas une personne. | Non : une fleur est une plante. | Oui : c’est celui qui fleurit. | Oui : c’est un métier.
 un lanceur de balles | ask=Quel verbe aide à écrire « lanceur » ? | hint=lanc + eur. | lancer | laisser | lasser
 

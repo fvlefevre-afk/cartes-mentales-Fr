@@ -131,7 +131,7 @@ vite | promptement | en vitesse | à fond
 aider | secourir | filer un coup de main | dépanner
 travailler | œuvrer | bosser | trimer
 rire | s’esclaffer | rigoler | se marrer
-tomber | chuter | se casser la figure | se gameller
+tomber | chuter | se casser la figure | dégringoler
 partir | s’éloigner | se tirer | filer
 un repas | un festin | une bouffe | un casse-croûte
 une erreur | une méprise | une boulette | une gaffe

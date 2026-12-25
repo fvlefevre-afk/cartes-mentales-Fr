@@ -422,3 +422,44 @@ vérifier vérifiaient=i6 vérifiais=i12 vérifiait=i3 vérifie=p13 vérifierez=
 creuser creuse=p13 creusent=p6 creusait=i3 creusé=P
 souvenir souviens=p12 souvient=p3 souviennent=p6
 moquer moque=p13 moques=p2 moquent=p6 moquait=i3 moqué=P
+préférer préférez=p5 préférons=p4
+espérer espères=p2 espérez=p5 espérons=p4
+céder cède=p13 cédez=p5 cédons=p4
+célébrer célèbre=p13 célèbres=p2 célébrons=p4
+soulever soulevez=p5 soulevons=p4 soulèves=p2
+compléter complètes=p2 complétons=p4
+emmener emmenez=p5 emmènes=p2
+mener menons=p4 mènes=p2
+semer semez=p5 sèmes=p2
+jeter jette=p13 jettes=p2
+employer emploies=p2 employons=p4
+appuyer appuyez=p5 appuyons=p4
+aboyer aboyez=p5 aboyons=p4
+tracer trace=p13 tracent=p6 traces=p2
+remplacer remplace=p13 remplacent=p6 remplaces=p2
+forcer force=p13 forcent=p6 forces=p2
+arranger arrange=p13 arrangent=p6 arranges=p2
+appeler appellera=f3 appellerez=f5
+balayer balaiera=f3 balaierai=f1 balayais=i12
+bâtir bâtirons=f4 bâtiront=f6
+changer changeait=i3
+effacer effacera=f3 effaçait=i3 effaçais=i12
+choisir choisirons=f4
+commencer commencions=i4 commencez=p5 commençons=p4
+corriger corrigeons=p4 corrigez=p5 corrigions=i4
+employer employait=i3 emploies=p2
+envoyer enverrai=f1
+essayer essaient=p6 essaie=p13 essayaient=i6
+essuyer essuyaient=i6
+grandir grandirons=f4
+jeter jette=p13 jettes=p2 jetterai=f1 jetaient=i6
+manger mangeais=i12 mangeait=i3
+obéir obéiront=f6
+partager partageait=i3
+pincer pince=p13 pinçait=i3 pinçaient=i6
+plonger plongeais=i12 plongeait=i3
+prononcer prononcions=i4
+protéger protégions=i4
+remplir remplirez=f5
+tutoyer tutoie=p13 tutoies=p2 tutoyait=i3
+finir finirons=f4

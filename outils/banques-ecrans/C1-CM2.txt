@@ -108,76 +108,76 @@ Je ___ la vaisselle. | lave | laves | lavent
 Mon frère ___ un ballon. | gonfle | gonfles | gonflent
 == Des radicaux qui changent (1) | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Devant une terminaison muette (-e, -es, -ent), le radical change ; avec « nous » et « vous », il ne change pas.
 -- aide
-Je ___ ma valise. | hint=Devant une terminaison muette, e devient è : je pèse. | pèse | pese | pèsent
-Nous ___ le chien. | hint=Avec « nous », la terminaison s’entend : pas d’accent grave. | promenons | promènons | promènent
-Tu ___ un caillou. | hint=-eter : deux t devant une terminaison muette. | jettes | jètes | jetes
-Elles ___ la glace au chocolat. | hint=é devient è devant une terminaison muette. | préfèrent | préférent | préfère
-Vous ___ les fiches. | hint=Avec « vous », pas de changement : complétez. | complétez | complètez | complètent
-Il ___ son nom. | hint=-eler : deux l devant une terminaison muette. | épelle | épèle | épele
+Je p___se ma valise. | fill=hl | hint=La terminaison -e est muette : le e du radical change. | è | e | é
+Nous ___ le chien. | hint=Avec « nous », la terminaison n’est pas muette : pas d’accent grave. | promenons | promènent | promène
+Tu je___es un caillou. | fill=hl | hint=-eter : deux t devant une terminaison muette. | tt | t
+Elles ___ la glace au chocolat. | hint=é devient è devant une terminaison muette. | préfèrent | préfère | préférons
+Vous compl___tez les fiches. | fill=hl | hint=Avec « vous », la terminaison n’est pas muette : le radical de « compléter » ne change pas. | é | è
+Il épe___e son nom. | fill=hl | hint=-eler : deux l devant une terminaison muette. | ll | l
 -- seul
-Le fermier ___ des graines. | sème | seme | sèment
-Nous ___ les papiers. | jetons | jettons | jettent
-Tu ___ ton linge. | sèches | séches | seches
-Mes amis ___ gagner. | espèrent | espérent | espère
-Vous ___ vos enfants à l’école. | menez | ménez | mènent
-Ce soir, il ___ . | gèle | gele | gèlent
-Je ___ un magazine. | feuillette | feuillète | feuilletes
-Nous ___ la nature. | protégeons | protègeons | protègent
-Tu ___ ta place à une dame. | cèdes | cédes | cèdent
-Elles ___ un grand jardin. | possèdent | possédent | possède
-Vous ___ les paquets. | ficelez | ficellez | ficellent
-Mon frère ___ son pull. | enlève | enleve | enlèvent
-Nous ___ nos cheveux. | séchons | sèchons | sèchent
-Tu ___ ton ami au téléphone. | rappelles | rapèles | rappeles
-Les guides ___ les touristes. | mènent | ménent | mène
-Vous ___ votre anniversaire. | célébrez | célèbrez | célèbrent
-Je ___ ma petite sœur au parc. | promène | promene | promènent
-Ma mère ___ le volume. | règle | régle | règlent
-Nous ___ des tomates. | semons | sèmons | sèment
-Tu ___ le dessert. | préfères | préféres | préfère
+Le fermier s___me des graines. | fill=hl | è | e | é
+Nous je___ons les papiers. | fill=hl | t | tt
+Tu s___ches ton linge. | fill=hl | è | é | e
+Mes amis ___ gagner. | espèrent | espère | espérons
+Vous ___ vos enfants à l’école. | menez | mènent | mène
+Ce soir, il g___le. | fill=hl | è | e | é
+Je feuille___e un magazine. | fill=hl | tt | t
+Nous prot___geons la nature. | fill=hl | é | è
+Tu ___ ta place à une dame. | cèdes | cède | cédons
+Elles poss___dent un grand jardin. | fill=hl | è | é
+Vous fice___ez les paquets. | fill=hl | l | ll
+Mon frère ___ son pull. | enlève | enlèvent | enlevons
+— | fill= | ask=Avec « je », le é de « sécher » devient… | è | ê | e
+Tu rappe___es ton ami au téléphone. | fill=hl | ll | l
+— | fill= | ask=Quelle forme a le même radical que « je mène » ? | hint=Je regarde les lettres avant la terminaison, avec les accents. | ils mènent | nous menons | vous menez
+Vous ___ votre anniversaire. | célébrez | célèbrent | célèbre
+Je ___ ma petite sœur au parc. | promène | promènes | promenons
+Ma mère r___gle le volume. | fill=hl | è | é
+— | fill= | ask=Pourquoi n’y a-t-il pas d’accent dans « nous semons » ? | hint=Compare « nous semons » et « ils sèment ». | La terminaison -ons n’est pas muette. | Le sujet « nous » est au pluriel. | Le verbe finit par -er à l’infinitif.
+Tu ___ le dessert. | préfères | préfère | préférez
 -- corrige
-Je ___ le sac. | soulève | souleve | soulèvent
-Tu ___ ta balle. | jettes | jètes | jetes
-Les élèves ___ la phrase. | complètent | complétent | complète
-Nous ___ nos cousins au cinéma. | emmenons | emmènons | emmènent
-Mon père ___ du blé. | sème | seme | sèment
-Vous ___ les fleurs fanées. | jetez | jettez | jettent
+Je ___ le sac. | soulève | soulèves | soulevons
+Tu ___ ta balle. | jettes | jette | jetons
+Les élèves ___ la phrase. | complètent | complète | complétons
+Nous ___ nos cousins au cinéma. | emmenons | emmènent | emmenez
+— | fill= | ask=Quelle forme a le même radical que « il sème » ? | hint=Je regarde les lettres avant la terminaison, avec les accents. | tu sèmes | nous semons | vous semez
+Vous ___ les fleurs fanées. | jetez | jettent | jetons
 == Des radicaux qui changent (2) | ch | ask=Complète avec le verbe au présent. | fill=t | hint=-ger : un e devant o ; -cer : ç devant o ; -yer : i devant un e muet.
 -- aide
-Nous ___ dans la mer. | hint=-ger : un e devant o. | nageons | nagons | nagez
-Je ___ ma chambre. | hint=-yer : y devient i devant un e muet. | nettoie | nettoye | nettoies
-Nous ___ nos cahiers. | hint=-cer : ç devant o. | plaçons | placons | plaçez
-Tu ___ une lettre. | hint=-yer : i devant un e muet. | envoies | envoyes | envoie
-Nous ___ nos jouets. | hint=-ger : un e devant o. | partageons | partagons | partagez
-Elles ___ sur le bouton. | hint=-yer : i devant un e muet. | appuient | appuyent | appuie
+Nous na___ons dans la mer. | fill=hl | hint=-ger : un e devant o. | ge | g
+Je ___ ma chambre. | hint=-yer : y devient i devant un e muet. | nettoie | nettoies | nettoyons
+Nous pla___ons nos cahiers. | fill=hl | hint=-cer : ç devant o. | ç | c
+Tu envo___es une lettre. | fill=hl | hint=-yer : i devant un e muet. | i | y
+Nous ___ nos jouets. | hint=-ger : un e devant o. | partageons | partagez | partagent
+Elles ___ sur le bouton. | hint=-yer : i devant un e muet. | appuient | appuie | appuyons
 -- seul
-Nous ___ le ballon. | lançons | lancons | lancez
-Vous ___ la ligne. | hint=Devant e, pas de cédille : effacez. | effacez | effaçez | effaçons
-Nous ___ en train. | voyageons | voyagons | voyagez
-Le chien ___ toute la nuit. | aboie | aboye | aboies
-Nous ___ vers la sortie. | avançons | avancons | avancez
-Nous ___ dans la piscine. | plongeons | plongons | plongez
-Ils ___ des outils. | emploient | employent | emploie
-Nous ___ un cercle. | traçons | tracons | tracez
-Vous ___ de place. | hint=Devant e, pas de e en plus : changez. | changez | changeez | changeons
-Nous ___ le mot. | prononçons | prononcons | prononcez
-Tu ___ ton frère. | ennuies | ennuyes | ennuie
-Nous ___ la tête. | bougeons | bougons | bougez
-Les élèves ___ leurs dessins. | envoient | envoyent | envoie
-Nous ___ les assiettes. | rangeons | rangons | rangez
-Maman ___ sur la sonnette. | appuie | appuye | appuies
-Nous ___ la table. | déplaçons | déplacons | déplacez
-Vous ___ vos bottes. | hint=Avec « vous », la terminaison s’entend : le y reste. | nettoyez | nettoiez | nettoient
-Nous ___ la pâte. | mélangeons | mélangons | mélangez
-Tu ___ les vitres. | nettoies | nettoyes | nettoie
-Nous ___ nos idées. | échangeons | échangons | échangez
+Nous lan___ons le ballon. | fill=hl | ç | c
+Vous effa___ez la ligne. | fill=hl | hint=Quelle lettre suit le c ? La cédille sert devant a, o et u. | c | ç
+Nous ___ en train. | voyageons | voyagez | voyagent
+Le chien abo___e toute la nuit. | fill=hl | i | y
+Nous avan___ons vers la sortie. | fill=hl | ç | c
+Nous plon___ons dans la piscine. | fill=hl | ge | g
+Ils ___ des outils. | emploient | emploie | employons
+Nous ___ un cercle. | traçons | tracez | tracent
+Vous chan___ez de place. | fill=hl | hint=Quelle lettre suit le g ? On ajoute un e devant a et o. | g | ge
+— | fill= | ask=Pourquoi écrit-on un ç dans « nous prononçons » ? | hint=Compare « nous prononçons » et « vous prononcez ». | Parce que la lettre o suit le c. | Parce que le sujet est au pluriel. | Parce que le verbe est au présent.
+Tu ennu___es ton frère. | fill=hl | i | y
+Nous bou___ons la tête. | fill=hl | ge | g
+Les élèves ___ leurs dessins. | envoient | envoie | envoyons
+Nous ___ les assiettes. | rangeons | rangez | rangent
+Maman appu___e sur la sonnette. | fill=hl | i | y
+— | fill= | ask=Quel verbe prend un ç avec « nous » ? | hint=La cédille se place sous une lettre c. | déplacer | ranger | jouer
+Vous netto___ez vos bottes. | fill=hl | hint=Avec « vous », la terminaison n’est pas muette. | y | i
+Nous mélan___ons la pâte. | fill=hl | ge | g
+Tu ___ les vitres. | nettoies | nettoie | nettoyez
+— | fill= | ask=Avec « nous », quel verbe finit par -eons ? | hint=On ajoute un e entre le g et le o. | échanger | dessiner | avancer
 -- corrige
-Nous ___ nos crayons. | remplaçons | remplacons | remplacez
-Tu ___ un message. | envoies | envoyes | envoie
-Nous ___ nos photos. | arrangeons | arrangons | arrangez
-Les chiens ___ . | aboient | aboyent | aboie
-Nous ___ notre voix. | forçons | forcons | forcez
-Nous ___ en Espagne. | voyageons | voyagons | voyagez
+Nous ___ nos crayons. | remplaçons | remplacez | remplacent
+Tu ___ un message. | envoies | envoie | envoyons
+Nous ___ nos photos. | arrangeons | arrangez | arrangent
+Les chiens ___ . | aboient | aboie | aboyons
+Nous ___ notre voix. | forçons | forcez | forcent
+— | fill= | ask=Pourquoi y a-t-il un e après le g dans « nous dirigeons » ? | hint=Compare « nous dirigeons » et « vous dirigez ». | Parce que la lettre o suit le g. | Parce que le sujet est au pluriel. | Parce que l’infinitif finit par -er.
 == Le 2e groupe : -ir avec -iss- | ch | ask=Complète avec le verbe au présent. | fill=t | hint=2e groupe : -is, -is, -it, -issons, -issez, -issent.
 -- aide
 Nous ___ la cabane. | bâtissons | bâtissez | bâtit
@@ -256,7 +256,7 @@ Je ___ à la piscine. | vais | vas | va
 Nous ___ un gâteau. | faisons | faites | font
 Ils ___ de Paris. | viennent | vient | venons
 Tu ___ le train. | prends | prend | prennent
-Vous ___ la vérité. | dites | disez | disent
+Vous ___ la vérité. | dites | disons | disent
 Elles ___ voir un film. | veulent | veut | voulez
 -- seul
 Tu ___ au cinéma. | vas | va | vais
@@ -282,7 +282,7 @@ Ils ___ la réponse. | disent | dit | dites
 -- corrige
 Je ___ à la plage. | vais | vas | va
 Ils ___ le bus. | prennent | prend | prenons
-Vous ___ du bruit. | faites | faisez | font
+Vous ___ du bruit. | faites | faisons | font
 Elle ___ demain. | vient | viens | viennent
 Nous ___ jouer. | pouvons | pouvez | peuvent
 Tu ___ la montagne. | vois | voit | voient
@@ -324,23 +324,23 @@ Elle ___ une décision. | ask=Complète avec « prendre ». | hint=Avec elle, le
 Vous ___ bien. | ask=Complète avec « voir ». | hint=Avec vous, le radical est voy-. | voyez | voient | vois
 == tu : -s ou -x | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Avec « tu » : -s, ou -x pour vouloir et pouvoir.
 -- aide
-Tu ___ ce livre ? | veux | veut | veus
-Tu ___ entrer. | peux | peut | peus
+Tu veu___ ce livre ? | fill=hl | x | s | t
+Tu ___ entrer. | peux | peut | peuvent
 Tu ___ bien. | dessines | dessine | dessinent
 Tu ___ ton travail. | termines | termine | terminent
-Tu ___ ton bol. | remplis | remplit | remplix
-Tu ___ un dessert. | choisis | choisit | choisix
+Tu ___ ton bol. | remplis | remplit | remplissent
+Tu choisi___ un dessert. | fill=hl | s | x | t
 -- seul
-Tu ___ du pain. | veux | veut | veus
-Tu ___ m’aider ? | peux | peut | peus
-Tu ___ à la gare. | vas | va | vax
-Tu ___ un gâteau. | fais | fait | faix
+Tu ___ du pain. | veux | veut | voulons
+Tu peu___ m’aider ? | fill=hl | x | s | t
+Tu va___ à la gare. | fill=hl | s | x
+Tu ___ un gâteau. | fais | fait | font
 Tu ___ ton vélo. | prends | prend | prennent
 Tu ___ trop vite. | parles | parle | parlent
 Tu ___ tes amis. | vois | voit | voient
 Tu ___ la vérité. | dis | dit | disent
 Tu ___ avec nous ? | viens | vient | viennent
-Tu ___ à ta maîtresse. | obéis | obéit | obéix
+Tu obéi___ à ta maîtresse. | fill=hl | s | x | t
 Tu ___ ta chambre. | ranges | range | rangent
 Tu ___ jouer dehors. | peux | peut | peuvent
 Tu ___ une glace. | veux | veut | veulent
@@ -352,48 +352,48 @@ Tu ___ vite. | cours | court | courent
 Tu ___ beaucoup. | grandis | grandit | grandissent
 Tu ___ la porte. | ouvres | ouvre | ouvrent
 -- corrige
-Tu ___ un câlin ? | veux | veut | veus
-Tu ___ sortir. | peux | peut | peus
+Tu ___ un câlin ? | veux | veut | veulent
+Tu ___ sortir. | peux | peut | pouvons
 Tu ___ ton goûter. | prends | prend | prennent
 Tu ___ du bruit. | fais | fait | faites
 Tu ___ très bien. | nages | nage | nagent
 Tu ___ ta réponse. | choisis | choisit | choisissent
 == Les exceptions | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Pas de -ez : vous êtes, vous faites, vous dites. Pas de -ent : ils sont, ils ont, ils vont, ils font.
 -- aide
-Vous ___ du bruit. | faites | faisez | font
+Vous fai___ du bruit. | fill=hl | tes | sez | sons
 Ils ___ en vacances. | sont | est | êtes
-Vous ___ des mensonges. | dites | disez | disent
-Elles ___ au marché. | vont | allent | allez
-Vous ___ très sages. | êtes | étez | sont
-Ils ___ un chien. | ont | avent | a
+Vous ___ des mensonges. | dites | disons | disent
+Elles ___ au marché. | vont | va | allez
+Vous ___ très sages. | êtes | sommes | sont
+Ils ___ un chien. | ont | avons | a
 -- seul
-Mes amis ___ du judo. | font | faisent | faites
-Vous ___ au revoir. | dites | disez | disent
-Les enfants ___ à la plage. | vont | allent | va
-Vous ___ en retard. | êtes | étez | sommes
-Mes cousins ___ un chat. | ont | avent | a
-Vous ___ vos devoirs. | faites | faisez | faisons
-Les filles ___ contentes. | sont | sontent | êtes
-Vous ___ la vérité. | dites | disez | dit
-Ils ___ au cinéma. | vont | allent | allez
-Mes parents ___ une voiture. | ont | avent | avez
-Vous ___ prêts ? | êtes | étez | sont
-Les élèves ___ un exposé. | font | faisent | faites
-Vous ___ merci. | dites | disez | disent
-Elles ___ à l’école. | vont | allent | vas
+Mes amis ___ du judo. | font | fait | faites
+Vous di___ au revoir. | fill=hl | tes | sez | sent
+Les enfants ___ à la plage. | vont | allons | va
+Vous ___ en retard. | êtes | sont | sommes
+— | fill= | ask=Avec « ils », quel verbe ne finit pas par -ent ? | hint=Je conjugue chaque verbe avec « ils ». | avoir | jouer | prendre
+Vous fai___ vos devoirs. | fill=hl | tes | sez | sons
+Les filles ___ contentes. | sont | est | êtes
+Vous ___ la vérité. | dites | disent | dit
+Ils ___ au cinéma. | vont | va | allons
+Mes parents ___ une voiture. | ont | a | avez
+— | fill= | ask=Avec « vous », quel verbe ne finit pas par -ez ? | hint=Je conjugue chaque verbe avec « vous ». | dire | chanter | venir
+Les élèves ___ un exposé. | font | faisons | fait
+Vous di___ merci. | fill=hl | tes | sez | sons
+Elles ___ à l’école. | vont | vas | allez
+— | fill= | ask=Avec « vous », quels verbes finissent par -tes ? | hint=Je conjugue chaque verbe avec « vous ». | être, faire et dire | avoir, aller et venir | jouer, finir et voir
 Ils ___ très drôles. | sont | est | sommes
-Vous ___ un gâteau. | faites | faisez | font
-Les chats ___ faim. | ont | avent | a
-Mes sœurs ___ à la danse. | vont | allent | va
-Vous ___ gentils. | êtes | étez | sont
-Les pompiers ___ leur travail. | font | faisent | fait
+Vous ___ un gâteau. | faites | faisons | font
+Les chats ___ faim. | ont | a | avons
+Mes sœurs ___ à la danse. | vont | va | allez
+Vous ___ gentils. | êtes | sont | sommes
 -- corrige
-Vous ___ une cabane. | faites | faisez | font
-Ils ___ au parc. | vont | allent | vas
-Vous ___ des blagues. | dites | disez | disent
+Vous ___ une cabane. | faites | faisons | font
+Ils ___ au parc. | vont | va | allons
+Vous ___ des blagues. | dites | disons | disent
 Les poules ___ dans la cour. | sont | est | sommes
-Vous ___ en avance. | êtes | étez | sont
-Les enfants ___ des jouets. | ont | avent | a
+Vous ___ en avance. | êtes | sommes | sont
+Les enfants ___ des jouets. | ont | a | avons
 == Le sujet composé | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Je remplace le sujet par un pronom : nous, vous ou ils.
 -- aide
 Ma sœur et moi ___ au foot. | hint=« Ma sœur et moi » : je dis « nous ». | jouons | jouez | jouent

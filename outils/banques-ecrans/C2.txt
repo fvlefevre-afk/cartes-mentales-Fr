@@ -296,7 +296,7 @@ Dans une minute, mon frère ___ sur le bouton. | appuiera | appuieras | appuiera
 
 == Les pièges | ch | ask=Complète la phrase. | fill=t | hint=Je trouve le sujet, puis j’écris la bonne terminaison.
 -- aide
-Demain, je ___ mes amis. | hint=Avec « je » : -rai, même si on entend « ré ». | inviterai | inviteras | invitera
+Demain, je ___ mes amis. | hint=Avec « je » : -rai, sans s à la fin. | inviterai | inviteras | invitera
 Ce soir, tu ___ ta grand-mère. | hint=remercier : on garde le e ; avec « tu » : -ras. | remercieras | remerciera | remercierai
 Bientôt, mes cousins ___ chez nous. | hint=Avec « ils » : -ront, avec un t. | viendront | viendrons | viendra
 Demain, nous ___ le haut de la tour. | hint=voir : deux r, nous verrons. | verrons | verront | verra

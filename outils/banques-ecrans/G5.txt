@@ -250,7 +250,7 @@ Les arbres ___ au printemps. | hint=Avec « ils » : -issent. | fleurissent | fl
 Vous ___ bien. | hint=Avec « vous » : -issez. | réfléchissez | réfléchissons | réfléchissent
 Il ___ le plus gros gâteau. | hint=Avec « il » : -it. | choisit | choisis | choisissent
 Je ___ mon dessin. | hint=Avec « je » : -is. | réussis | réussit | réussissent
-== Pas tous les verbes en -ir | ch | ask=Lequel est du 2e groupe ? | hint=Je dis « nous… » : j’entends -iss- ?
+== Pas tous les verbes en -ir | ch | ask=Lequel est du 2e groupe ? | hint=Je conjugue avec « nous » : est-ce que le verbe finit par -issons ?
 -- aide
 — | applaudir | sortir | venir
 — | obéir | courir | dormir
@@ -274,17 +274,17 @@ Je ___ mon dessin. | hint=Avec « je » : -is. | réussis | réussit | réussiss
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | nous bâtissons | nous courons | nous sortons
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | ils obéissent | ils dorment | ils viennent
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | vous guérissez | vous servez | vous ouvrez
-— | ask=Avec « nous », « dormir » devient… | hint=Dormir n’est pas du 2e groupe : pas de -iss-. | nous dormons | nous dormissons
-— | ask=Avec « nous », « bâtir » devient… | hint=Bâtir est du 2e groupe : -iss-. | nous bâtissons | nous bâtons
-— | ask=Avec « nous », « sortir » devient… | hint=Sortir n’est pas du 2e groupe : pas de -iss-. | nous sortons | nous sortissons
-— | ask=Avec « nous », « obéir » devient… | hint=Obéir est du 2e groupe : -iss-. | nous obéissons | nous obéons
-— | ask=Avec « nous », « courir » devient… | hint=Courir n’est pas du 2e groupe : pas de -iss-. | nous courons | nous courissons
+Nous dorm___ sous la tente. | fill=hl | ask=Complète avec le verbe au présent. | hint=Dormir n’est pas du 2e groupe : pas de -iss-. | ons | issons
+Nous bât___ une cabane. | fill=hl | ask=Complète avec le verbe au présent. | hint=Bâtir est du 2e groupe : -iss-. | issons | ons
+Nous sort___ du bus. | fill=hl | ask=Complète avec le verbe au présent. | hint=Sortir n’est pas du 2e groupe : pas de -iss-. | ons | issons
+Nous obé___ à nos parents. | fill=hl | ask=Complète avec le verbe au présent. | hint=Obéir est du 2e groupe : -iss-. | issons | ons
+— | ask=« courir » est-il du 2e groupe ? | Non : nous courons. | Oui : il finit par -ir. | Non : il finit par -er.
 -- corrige
 — | salir | venir | ouvrir
 — | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous offrons : pas de -iss-. | offrir | jaunir | punir
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | elles nourrissent | elles sortent | elles courent
-— | ask=Avec « nous », « guérir » devient… | hint=Guérir est du 2e groupe : -iss-. | nous guérissons | nous guérons
-— | ask=Avec « nous », « servir » devient… | hint=Servir n’est pas du 2e groupe : pas de -iss-. | nous servons | nous servissons
+— | ask=« guérir » est-il du 2e groupe ? | Oui : nous guérissons. | Oui, comme tous les verbes en -ir. | Non : il finit par -ir.
+— | ask=« servir » est-il du 2e groupe ? | Non : nous servons. | Oui : il finit par -ir. | Non : il finit par -er.
 — | garnir | mentir | tenir
 == Ma méthode en 4 étapes | ch | fill=v
 -- aide

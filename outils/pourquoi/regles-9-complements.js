@@ -107,6 +107,7 @@ function suiteSure(p,g){ return suite(bas(net(p)).replace(/^(un|une|des|le|la|le
 function pourquoiO(x){
   const {w,r,ask,id}=x, pt=petit(x), P=bas(net(x.p))||bas(cite(ask));
   if(/^(On n’écrit jamais|On met toujours|On écrit toujours|Le . (?:n’a|fait) (?:jamais|toujours)|Tous les)|toujours|jamais/.test(w)&&!/^Ce mot s’écrit/.test(w)) return TROP(x);
+  if(/^Le . se prononce à la fin/.test(w)) return 'Dis le mot : cette lettre ne se prononce pas.';
   if(/on entend le . (dans|à la fin)/i.test(w)) return 'Dis le mot : cette lettre ne se prononce pas.'; if(/^J’entends/.test(w)) return 'Dis le mot à voix haute : ce n’est pas ce que tu entends.';
   const g=((ask||'').match(/j’écris ([mn]) |écrit-il avec ([mn])/)||[]).slice(1).find(Boolean);
   if(/^(La lettre qui suit|Après le [mn], il y a)/.test(w)){ const s=g&&suiteSure(P,g); return s&&!w.includes(' '+s)?(pt?`Regarde après le ${g} : c’est « ${s} ».`:`La lettre qui suit le ${g} est « ${s} ». Relis la règle.`):'Regarde bien quelle lettre vient juste après.'; }

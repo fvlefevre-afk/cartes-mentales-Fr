@@ -327,13 +327,13 @@ Le prince est parti. → La princesse est ___ . | partie | parti | parties
 Les routes sont ___. | hint=Les routes : féminin pluriel. | glissantes | glissante | glissants
 Mon grand-père paraît ___. | hint=Mon grand-père : masculin singulier. | fatigué | fatiguée | fatigués
 Les petites chattes semblent ___. | hint=Les petites chattes : féminin pluriel. | affamées | affamée | affamés
-Ces vieux arbres restent ___. | hint=Ces vieux arbres : masculin pluriel. | solides | solide | solidés
+Ces vieux arbres restent ___. | hint=Ces vieux arbres : masculin pluriel. | solides | solide | solidement
 La grande salle devient ___. | hint=La grande salle : féminin singulier. | silencieuse | silencieux | silencieuses
-Les nouveaux élèves sont ___. | hint=Les nouveaux élèves : masculin pluriel. | timides | timide | timidés
+Les nouveaux élèves sont ___. | hint=Les nouveaux élèves : masculin pluriel. | timides | timide | timidité
 -- seul
 Mes tantes paraissent ___. | heureuses | heureux | heureuse
 Le petit garçon reste ___. | sérieux | sérieuse | sérieuses
-Ces belles fleurs semblent ___. | fragiles | fragile | fragilés
+Ces belles fleurs semblent ___. | fragiles | fragile | fragilité
 La vieille porte est ___. | fermée | fermé | fermées
 Les jeunes chiots deviennent ___. | joueurs | joueur | joueuses
 Ma cousine semble ___. | surprise | surpris | surprises
@@ -350,13 +350,13 @@ Cette vieille maison est ___. | abandonnée | abandonné | abandonnées
 Les murs du château paraissent ___. | épais | épaisse | épaisses
 Ma jeune sœur devient ___. | grande | grand | grandes
 Les eaux du lac sont ___. | calmes | calme | calmé
-Le gros chien reste ___. | immobile | immobiles | immobilé
+Le gros chien reste ___. | immobile | immobiles | immobilité
 -- corrige
 Les feuilles mortes sont ___. | hint=Les feuilles : féminin pluriel. | sèches | sèche | secs
-Mes chaussures neuves semblent ___. | hint=Mes chaussures : féminin pluriel. | confortables | confortable | confortablé
+Mes chaussures neuves semblent ___. | hint=Mes chaussures : féminin pluriel. | confortables | confortable | confortablement
 Le vieux pont paraît ___. | hint=Le vieux pont : masculin singulier. | dangereux | dangereuse | dangereuses
 Les grandes vagues deviennent ___. | hint=Les grandes vagues : féminin pluriel. | violentes | violente | violents
-La jeune reine reste ___. | hint=La jeune reine : féminin singulier. | sage | sages | sagé
+La jeune reine reste ___. | hint=La jeune reine : féminin singulier. | sage | sages | sagesse
 Les chevaux du cirque sont ___. | hint=Les chevaux : masculin pluriel. | blancs | blanc | blanches
 == Le participe avec avoir et le COD placé avant | ch | ask=Complète avec le participe bien accordé. | fill=pr
 -- aide

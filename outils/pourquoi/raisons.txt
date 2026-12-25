@@ -220,3 +220,194 @@ a fait naître | a planté des graines | Le doute ne pousse pas dans la terre.
 a fait naître | a perdu | Le doute n’a pas disparu : au contraire, il est arrivé.
 m’a expliqué | a allumé ma lampe | C’est une expression : personne n’allume de lampe.
 m’a expliqué | a réparé | C’est une expression : la lanterne n’est pas cassée.
+## Des radicaux qui changent (1)
+è | e | La terminaison est muette : ici, un e sans accent ne suffit pas.
+è | é | Cet accent ne va pas devant une terminaison muette.
+è | ê | Ce n’est pas le bon accent. Pense à « il préfère ».
+é | è | L’accent grave va devant une terminaison muette. Avec « nous » et « vous », elle ne l’est pas.
+tt | t | Une seule lettre ne suffit pas : la terminaison est muette.
+t | tt | On double la lettre devant une terminaison muette. Ici, elle ne l’est pas.
+ll | l | Une seule lettre ne suffit pas : la terminaison est muette.
+l | ll | On double la lettre devant une terminaison muette. Ici, elle ne l’est pas.
+ils mènent | nous menons | Dans « nous menons », il n’y a pas d’accent : le radical est différent.
+ils mènent | vous menez | Dans « vous menez », il n’y a pas d’accent : le radical est différent.
+tu sèmes | nous semons | Dans « nous semons », il n’y a pas d’accent : le radical est différent.
+tu sèmes | vous semez | Dans « vous semez », il n’y a pas d’accent : le radical est différent.
+La terminaison -ons n’est pas muette. | Le sujet « nous » est au pluriel. | « ils » est aussi au pluriel, et on écrit « ils sèment » avec un accent.
+La terminaison -ons n’est pas muette. | Le verbe finit par -er à l’infinitif. | C’est vrai, mais « ils sèment » vient du même verbe et a un accent.
+## Des radicaux qui changent (2)
+ge | g | Devant o, la lettre g seule se lit comme dans « gâteau ».
+g | ge | Devant e, la lettre g se lit déjà comme dans « girafe » : n’ajoute rien.
+ç | c | Devant o, la lettre c sans cédille se lit comme dans « carte ».
+c | ç | Devant e, la lettre c se lit déjà comme dans « cerise » : la cédille ne sert à rien.
+i | y | La terminaison est muette : cette lettre de l’infinitif change.
+y | i | La terminaison n’est pas muette : le radical de l’infinitif ne change pas.
+Parce que la lettre o suit le c. | Parce que le sujet est au pluriel. | « vous » est aussi au pluriel, et « vous prononcez » n’a pas de cédille.
+Parce que la lettre o suit le c. | Parce que le verbe est au présent. | « vous prononcez » est aussi au présent, et il n’a pas de cédille.
+déplacer | ranger | « ranger » finit par -ger : il n’y a pas de c avant la terminaison.
+déplacer | jouer | Dans « jouer », il n’y a pas de c.
+échanger | dessiner | « dessiner » ne finit pas par -ger : on écrit « nous dessinons ».
+échanger | avancer | « avancer » finit par -cer : on écrit « nous avançons ».
+Parce que la lettre o suit le g. | Parce que le sujet est au pluriel. | « vous » est aussi au pluriel, et on écrit « vous dirigez » sans e en plus.
+Parce que la lettre o suit le g. | Parce que l’infinitif finit par -er. | « dessiner » finit aussi par -er, et on écrit « nous dessinons ».
+## tu : -s ou -x
+x | s | Ce verbe est une exception : avec « tu », il ne finit pas comme les autres.
+x | t | La terminaison -t va avec « il » ou « elle ».
+s | x | La terminaison -x est seulement pour « vouloir » et « pouvoir ».
+s | t | La terminaison -t va avec « il » ou « elle ».
+## Les exceptions
+tes | sez | Ce verbe est une exception : avec « vous », il ne finit pas par -ez.
+tes | sons | La terminaison -ons va avec « nous ».
+tes | sent | La terminaison -ent va avec « ils » ou « elles ».
+avoir | jouer | On écrit « ils jouent » : la terminaison est -ent.
+avoir | prendre | On écrit « ils prennent » : la terminaison est -ent.
+dire | chanter | On écrit « vous chantez » : la terminaison est -ez.
+dire | venir | On écrit « vous venez » : la terminaison est -ez.
+être, faire et dire | avoir, aller et venir | On écrit « vous avez », « vous allez », « vous venez » : la terminaison est -ez.
+être, faire et dire | jouer, finir et voir | On écrit « vous jouez », « vous finissez », « vous voyez » : la terminaison est -ez.
+## Pas tous les verbes en -ir
+ons | issons | Ce verbe n’est pas du 2e groupe : il ne prend pas -iss-.
+issons | ons | Ce verbe est du 2e groupe : il manque un morceau avant -ons.
+Non : nous courons. | Oui : il finit par -ir. | Tous les verbes en -ir ne sont pas du 2e groupe. Conjugue avec « nous ».
+Non : nous courons. | Non : il finit par -er. | Regarde la fin de « courir » : ce n’est pas -er.
+Oui : nous guérissons. | Oui, comme tous les verbes en -ir. | « dormir » finit par -ir, mais il n’est pas du 2e groupe : nous dormons.
+Oui : nous guérissons. | Non : il finit par -ir. | Un verbe en -ir peut être du 2e groupe. Conjugue avec « nous ».
+Non : nous servons. | Oui : il finit par -ir. | Tous les verbes en -ir ne sont pas du 2e groupe. Conjugue avec « nous ».
+Non : nous servons. | Non : il finit par -er. | Regarde la fin de « servir » : ce n’est pas -er.
+nous bâtissons | nous courons | On ne voit pas -iss- dans « nous courons » : ce n’est pas le 2e groupe.
+nous bâtissons | nous sortons | On ne voit pas -iss- dans « nous sortons » : ce n’est pas le 2e groupe.
+ils obéissent | ils dorment | On ne voit pas -iss- dans « ils dorment » : ce n’est pas le 2e groupe.
+ils obéissent | ils viennent | On ne voit pas -iss- dans « ils viennent » : ce n’est pas le 2e groupe.
+vous guérissez | vous servez | On ne voit pas -iss- dans « vous servez » : ce n’est pas le 2e groupe.
+vous guérissez | vous ouvrez | On ne voit pas -iss- dans « vous ouvrez » : ce n’est pas le 2e groupe.
+elles nourrissent | elles sortent | On ne voit pas -iss- dans « elles sortent » : ce n’est pas le 2e groupe.
+elles nourrissent | elles courent | On ne voit pas -iss- dans « elles courent » : ce n’est pas le 2e groupe.
+## Le sujet et l’attribut
+timides | timidement | « timidement » est un adverbe. Ici, il faut un adjectif.
+faciles | facilement | « facilement » est un adverbe. Ici, il faut un adjectif.
+## L’attribut dans la chaîne
+solides | solidement | « solidement » est un adverbe. Ici, il faut un adjectif.
+timides | timidité | « timidité » est un nom. Ici, il faut un adjectif.
+fragiles | fragilité | « fragilité » est un nom. Ici, il faut un adjectif.
+immobile | immobilité | « immobilité » est un nom. Ici, il faut un adjectif.
+confortables | confortablement | « confortablement » est un adverbe. Ici, il faut un adjectif.
+sage | sagesse | « sagesse » est un nom. Ici, il faut un adjectif.
+
+## Les verbes du 2e groupe
+ss | s | Entre deux voyelles, un seul s se lit « z » : ce n’est pas le bon morceau.
+iss | i | Il manque un morceau entre le radical et la fin du verbe.
+iss | is | Entre deux voyelles, un seul s se lit « z » : ce n’est pas le bon morceau.
+iss | ir | Avec un r, le verbe n’est plus au temps demandé. Relis la parenthèse.
+
+## Les verbes en -cer et en -ger
+ç | c | Devant a ou o, la lettre c toute seule se lit comme dans « cou ».
+ç | ce | Le e s’ajoute après g, pas après c. Pense à un autre signe.
+ge | g | Devant a ou o, la lettre g toute seule se lit comme dans « gare ».
+ge | gu | Avec un u, le g se lirait comme dans « guitare ».
+c | ç | Regarde la lettre qui suit : devant i, la cédille ne sert à rien.
+c | ce | Regarde la lettre qui suit : devant i, on n’ajoute rien.
+g | ge | Devant e ou i, le g se lit déjà comme dans « girafe » : le e ne sert à rien.
+g | gu | Avec un u, le g se lirait comme dans « guitare ».
+remplacer | plonger | « plonger » finit par -ger : il n’y a pas de c à changer.
+remplacer | chanter | « chanter » finit par -ter : il n’y a pas de c à changer.
+diriger | placer | « placer » finit par -cer : il n’y a pas de g avant la terminaison.
+diriger | marcher | « marcher » finit par -cher : il n’y a pas de g avant la terminaison.
+
+## Les verbes en -eler et en -eter
+ll | l | Le e qui suit est muet : une seule consonne ne suffit pas pour ce verbe.
+l | ll | Regarde ce qui suit : ce n’est pas un e muet.
+tt | t | Le e qui suit est muet : une seule consonne ne suffit pas pour ce verbe.
+t | tt | Regarde ce qui suit : ce n’est pas un e muet.
+ète | ette | Ce verbe ne double pas sa consonne : pense à l’autre solution.
+ète | ete | Devant un e muet, le e du radical ne reste pas tout seul.
+èlera | ellera | Ce verbe ne double pas sa consonne : pense à l’autre solution.
+èlera | elera | Devant un e muet, le e du radical ne reste pas tout seul.
+ellent | èlent | Ce verbe ne prend pas d’accent : pense à l’autre solution.
+ellent | elent | La fin du verbe est muette : le radical doit changer.
+et | ett | Regarde ce qui suit : ce n’est pas un e muet, donc le radical ne change pas.
+et | èt | Regarde ce qui suit : ce n’est pas un e muet, donc le radical ne change pas.
+èles | elles | Ce verbe ne double pas sa consonne : pense à l’autre solution.
+èles | eles | La fin du verbe est muette : le radical doit changer.
+è | e | Devant un e muet, le e du radical ne reste pas tout seul.
+è | é | L’accent aigu se lit comme dans « bébé ». Ici, il en faut un autre.
+è | ê | L’accent circonflexe ne sert pas dans ce verbe.
+è | el | Ce verbe ne double pas sa consonne : pense à l’autre solution.
+appeler | geler | « geler » ne double pas sa consonne : il prend un accent.
+appeler | peler | « peler » ne double pas sa consonne : il prend un accent.
+acheter | jeter | « jeter » ne prend pas d’accent : il double sa consonne.
+acheter | appeler | « appeler » ne prend pas d’accent : il double sa consonne.
+
+## Les verbes en -yer
+i | y | Le e qui suit est muet : dans ce verbe, le y ne reste pas.
+y | i | Regarde ce qui suit : ce n’est pas un e muet, donc la lettre ne change pas.
+y | yi | Avec un i de plus, le verbe est à l’imparfait. On cherche le présent.
+yi | y | C’est la forme du présent. Il manque la marque de l’imparfait.
+yi | i | Garde la lettre du radical, puis ajoute la marque de l’imparfait.
+ier | yer | Le e qui suit est muet : dans ce verbe, le y ne reste pas.
+ier | yr | Au futur, le e de l’infinitif reste, et le y ne reste pas.
+oie | oit | Ce verbe est du 1er groupe. Quelle est sa terminaison avec « il » ?
+oie | oye | Devant un e muet, le y ne reste pas dans ce verbe.
+avec ils | avec nous | Avec « nous », la terminaison est -ons : il n’y a pas de e muet.
+avec ils | avec vous | Avec « vous », la terminaison est -ez : le e n’est pas muet.
+
+## Des adverbes en -ment
+sage | sages | « sages » est au pluriel. On part du singulier.
+sage | sagesse | « sagesse » est un nom. On part de l’adjectif.
+heureuse | heureux | « heureux » est au masculin. Cherche le féminin.
+heureuse | heureuses | « heureuses » est au pluriel. On part du singulier.
+ère | er | C’est la fin du masculin. Dis l’adjectif au féminin.
+ère | ére | Les lettres sont justes, mais l’accent ne va pas.
+sérieusement | sérieuse | « sérieuse » est l’adjectif au féminin. Il manque la fin de l’adverbe.
+sérieusement | sérieux | « sérieux » est l’adjectif au masculin, pas l’adverbe.
+calmement | calmes | « calmes » est l’adjectif au pluriel. Un adverbe ne change jamais.
+calmement | calmer | « calmer » est un verbe à l’infinitif, pas un adverbe.
+facilement | faciles | « faciles » est l’adjectif au pluriel. Un adverbe ne change jamais.
+facilement | facilité | « facilité » est un nom : on dit « la facilité ».
+se | x | C’est la fin du masculin. Dis l’adjectif au féminin.
+se | s | Il manque une lettre : dis l’adjectif au féminin.
+longue | long | « long » est au masculin. Cherche le féminin.
+longue | longueur | « longueur » est un nom. On part de l’adjectif.
+ement | ment | Il manque une lettre : cet adjectif change au féminin.
+tristement | triste | « triste » est l’adjectif. Il manque la fin de l’adverbe.
+tristement | tristesse | « tristesse » est un nom : on dit « la tristesse ».
+attentive | attentif | « attentif » est au masculin. Cherche le féminin.
+attentive | attention | « attention » est un nom. On part de l’adjectif.
+franche | franc | « franc » est au masculin. Cherche le féminin.
+franche | franchise | « franchise » est un nom. On part de l’adjectif.
+naturellement | naturelle | « naturelle » est l’adjectif au féminin. Il manque la fin de l’adverbe.
+naturellement | naturels | « naturels » est l’adjectif au pluriel. Un adverbe ne change jamais.
+ète | et | C’est la fin du masculin. Dis l’adjectif au féminin.
+ète | éte | Les lettres sont justes, mais l’accent ne va pas.
+silencieusement | silencieuse | « silencieuse » est l’adjectif au féminin. Il manque la fin de l’adverbe.
+silencieusement | silence | « silence » est un nom : on dit « le silence ».
+ve | f | C’est la fin du masculin. Dis l’adjectif au féminin.
+sèche | sec | « sec » est au masculin. Cherche le féminin.
+sèche | sécher | « sécher » est un verbe. On part de l’adjectif.
+nerveusement | nerveuse | « nerveuse » est l’adjectif au féminin. Il manque la fin de l’adverbe.
+nerveusement | nerveux | « nerveux » est l’adjectif au masculin, pas l’adverbe.
+ment | ement | Regarde la dernière lettre de l’adjectif : on n’ajoute pas de e.
+seule | seul | « seul » est au masculin. Cherche le féminin.
+seule | seuls | « seuls » est au masculin pluriel. Cherche le féminin singulier.
+cruelle + ment | cruel + ment | « cruel » est au masculin. Cherche le féminin.
+cruelle + ment | cruauté + ment | « cruauté » est un nom. On part de l’adjectif.
+vrai | vraie | « vraie » est au féminin. Ici, l’adjectif finit par une voyelle : on garde le masculin.
+vrai | vérité | « vérité » est un nom. On part de l’adjectif.
+tendre | tendres | « tendres » est au pluriel. On part du singulier.
+tendre | tendresse | « tendresse » est un nom. On part de l’adjectif.
+affreusement | affreuse | « affreuse » est l’adjectif au féminin. Il manque la fin de l’adverbe.
+affreusement | affreux | « affreux » est l’adjectif au masculin, pas l’adverbe.
+discrète | discret | « discret » est au masculin. Cherche le féminin.
+discrète | discrétion | « discrétion » est un nom. On part de l’adjectif.
+largement | large | « large » est l’adjectif. Il manque la fin de l’adverbe.
+largement | largeur | « largeur » est un nom : on dit « la largeur ».
+amicale + ment | amical + ment | « amical » est au masculin. Cherche le féminin.
+amicale + ment | amitié + ment | « amitié » est un nom. On part de l’adjectif.
+généreusement | généreuse | « généreuse » est l’adjectif au féminin. Il manque la fin de l’adverbe.
+généreusement | générosité | « générosité » est un nom : on dit « la générosité ».
+
+## Le mot à chercher
+œil | œillet | « œillet » est le nom d’une fleur : ce n’est pas le singulier cherché.
+caillou | caillouteux | « caillouteux » est un adjectif. On cherche un nom.
+bocal | bocage | « bocage » est un paysage de haies : il ne parle pas de la même chose.
+récital | réciter | « réciter » est un verbe. On cherche un nom.
+corail | chorale | « chorale » est un groupe de chanteurs : il ne parle pas de la même chose.

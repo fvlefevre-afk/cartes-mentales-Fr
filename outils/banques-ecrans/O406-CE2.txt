@@ -34,14 +34,14 @@ une fillette | ask=Quel est le mot de base ? | fill= | hint=fille + ette. | fill
 un jardinier | ask=Pourquoi « jardinier » commence-t-il comme « jardin » ? | fill= | hint=jardin + ier. | Il vient de « jardin ». | Il vient de « jarre ». | C’est un hasard.
 refaire | ask=Quel est le mot de base ? | fill= | hint=re + faire. | faire | refaire | re
 la saleté | ask=Quel est le mot de base ? | fill= | hint=sale + té. | sale | salle | saleté
-== La lettre muette de la fin | ch | ask=Quelle lettre muette faut-il écrire ? | hint=Je cherche un mot de la même famille : la lettre muette s’y entend. | fill=hl
+== La lettre muette de la fin | ch | ask=Quelle lettre muette faut-il écrire ? | hint=Je cherche un mot de la même famille : la lettre muette s’y prononce. | fill=hl
 -- aide
-un chan___ | hint=chanter : j’entends le t. | t | d | s
-gran___ | hint=grande : j’entends le d. | d | t | s
-un ran___ | hint=ranger : j’entends le g. | g | c | d
-le lai___ | hint=laitier : j’entends le t. | t | d | s
-un brui___ | hint=bruiter : j’entends le t. | t | d | s
-blan___ | hint=blanche : j’entends « ch », je mets un c. | c | d | t
+un chan___ | hint=Le t se lit dans « chanter ». | t | d | s
+gran___ | hint=Le d se lit dans « grande ». | d | t | s
+un ran___ | hint=Le g se lit dans « ranger ». | g | c | d
+le lai___ | hint=Le t se lit dans « laitier ». | t | d | s
+un brui___ | hint=Le t se lit dans « bruiter ». | t | d | s
+blan___ | hint=blanche : au masculin, il reste le c. | c | d | t
 -- seul
 un cham___ | p | t | s
 lon___ | g | t | d
@@ -57,48 +57,48 @@ gri___ | s | t | x
 un bon___ | d | t | s
 le ri___ | z | s | t
 épai___ | s | t | x
-le ver___ | t | d | s
+le dépar___ | t | d | s
 le bor___ | d | t | s
 le pla___ | t | s | d
 le cha___ | t | s | d
 le sau___ | t | d | s
 le froi___ | d | t | s
 -- corrige
-un chant | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le t dans ce mot. | chanter | chanson | chance
-grand | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le d dans ce mot. | grande | gratin | grain
-un rang | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le g dans ce mot. | ranger | ramer | raconter
-le lait | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le t dans ce mot. | laitier | laine | laisser
-long | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le g dans ce mot. | longue | loin | lune
-un tapis | ask=Quel mot de la même famille m’aide ? | fill= | hint=J’entends le s dans ce mot. | tapisser | taper | tableau
-== Le début ajouté | ch | ask=Quel mot est bien écrit ? | hint=Je reconnais le début ajouté (re-, dé-, dés-) et je garde l’écriture du mot de base.
+un chant | ask=Quel mot de la même famille m’aide ? | fill= | hint=On prononce le t dans ce mot. | chanter | champion | chance
+grand | ask=Quel mot de la même famille m’aide ? | fill= | hint=On prononce le d dans ce mot. | grande | gratin | grain
+un rang | ask=Quel mot de la même famille m’aide ? | fill= | hint=On prononce le g dans ce mot. | ranger | ramer | raconter
+le lait | ask=Quel mot de la même famille m’aide ? | fill= | hint=On prononce le t dans ce mot. | laitier | laine | laisser
+long | ask=Quel mot de la même famille m’aide ? | fill= | hint=On prononce le g dans ce mot. | longue | loin | lune
+un tapis | ask=Quel mot de la même famille m’aide ? | fill= | hint=On prononce le s dans ce mot. | tapisser | taper | tableau
+== Le début ajouté | ch | ask=Que faut-il écrire ? | fill=hl | hint=Je reconnais le début ajouté (re-, dé-, dés-) et je garde l’écriture du mot de base.
 -- aide
-re + faire | hint=Je garde « faire ». | refaire | refère | reffaire
-dé + coller | hint=Je garde « coller » avec deux l. | décoller | décoler | déscoller
-re + tourner | hint=Je garde « tourner ». | retourner | retournner | retouner
-dés + ordre | hint=Devant une voyelle : dés-. | désordre | déordre | désorde
-re + plier | hint=Je garde « plier ». | replier | repplier | replié
-dé + monter | hint=Je garde « monter ». | démonter | démontter | désmonter
+faire encore : ___ | hint=« Encore une fois », c’est re-. | refaire | défaire | faire
+le contraire de « coller » : déco___er | hint=Je garde les lettres de « coller ». | ll | l
+tourner encore : ___ | hint=« Encore une fois », c’est re-. Je garde « tourner », sans rien changer. | retourner | détourner | tourner
+le contraire de l’ordre : le ___ordre | hint=Devant une voyelle, on écrit un s en plus. | dés | dé | des
+plier encore : ___ | hint=« Encore une fois », c’est re-. | replier | déplier | plier
+le contraire de « monter » : ___monter | hint=Le mot de base commence par une consonne. | dé | dés | re
 -- seul
-re + dire | redire | reddire | redir
-dé + faire | défaire | déffaire | désfaire
-re + venir | revenir | revenire | revvenir
-dés + obéir | désobéir | déobéir | désobéire
-re + coller | recoller | recoler | reccoller
-dé + couper | découper | découpper | déscouper
-re + mettre | remettre | remètre | rematre
-dé + plier | déplier | dépplier | désplier
-re + lire | relire | rellire | relir
-dés + habiller | déshabiller | déhabiller | déshabiler
-re + partir | repartir | reppartir | repartire
-dé + boucher | déboucher | déssboucher | débouché
-re + dessiner | redessiner | redesiner | reddessiner
-dés + agréable | désagréable | déagréable | désagréabl
-re + monter | remonter | remontter | remonnter
-dé + ranger | déranger | désranger | déranjer
-re + jouer | rejouer | rejjouer | rejoouer
-dé + gonfler | dégonfler | dégonfller | désgonfler
-re + passer | repasser | repaser | reppasser
-dé + visser | dévisser | déviser | désvisser
+dire encore : ___ | redire | prédire | dire
+le contraire de « faire » : ___ | défaire | refaire | faire
+venir encore : ___ | revenir | prévenir | venir
+le contraire de « obéir » : ___obéir | dés | dé | des
+coller encore : reco___er | ll | l
+couper en morceaux : ___couper | dé | dés | des
+mettre encore : rem___re | ett | èt | et
+le contraire de « plier » : ___ | déplier | replier | plier
+lire encore : ___ | relire | relier | lire
+le contraire de « habiller » : ___habiller | dés | dé | des
+partir encore : ___ | repartir | répartir | partir
+le contraire de « boucher » : ___boucher | dé | dés | re
+dessiner encore : rede___iner | ss | s | c
+le contraire de « agréable » : ___agréable | dés | dé | re
+monter encore : re___er | mont | mond | mon
+le contraire de « ranger » : déran___er | g | j | gu
+jouer encore : ___ | rejouer | déjouer | jouer
+le contraire de « gonfler » : dégon___er | fl | ffl | f
+passer encore : repa___er | ss | s | c
+le contraire de « visser » : dévi___er | ss | s | c
 -- corrige
 refaire | ask=Quel est le début ajouté ? | fill= | hint=re + faire. | re- | ref- | fai-
 décoller | ask=Pourquoi deux l ? | fill= | hint=dé + coller. | On garde l’écriture de « coller ». | On double toujours après dé-. | Il y a deux syllabes.
@@ -106,35 +106,35 @@ désordre | ask=Pourquoi dés- et pas dé- ? | fill= | hint=dés + ordre. | Deva
 retourner | ask=Quel est le mot de base ? | fill= | hint=re + tourner. | tourner | retour | tour
 désobéir | ask=Quel est le début ajouté ? | fill= | hint=dés + obéir. | dés- | dé- | désob-
 redire | ask=Que veut dire re- ici ? | fill= | hint=redire : dire encore. | de nouveau | le contraire | avant
-== La fin ajoutée | ch | ask=Quel mot est bien écrit ? | hint=Je garde l’écriture du mot de base, puis j’ajoute la fin : -eur, -ette, -ier, -té, -ment.
+== La fin ajoutée | ch | ask=Que faut-il écrire ? | fill=hl | hint=Je garde l’écriture du mot de base, puis j’ajoute la fin : -eur, -ette, -ier, -té, -ment.
 -- aide
-chant + eur | hint=Je garde « chant ». | chanteur | chenteur | chantteur
-fille + ette | hint=fill + ette : deux t. | fillette | fillete | fiette
-jardin + ier | hint=Je garde « jardin ». | jardinier | jardignier | jardainier
-beau + té | hint=Je garde « beau ». | beauté | boté | bauté
-lent + ement | hint=lente + ment. | lentement | lantement | lentemant
-danse + eur | hint=dans(er) + eur. | danseur | danceur | dansseur
+Il chante : c’est un ch___teur. | hint=Je garde les lettres de « chant ». | an | en | am
+une petite fille : une fill___ | hint=La même fin que « maisonnette ». | ette | ète | aite
+Il s’occupe du jardin : c’est le ___. | hint=jardin + ier. | jardinier | jardinière | jardinage
+Elle est belle, il est beau : la b___té | hint=Je garde les lettres de « beau ». | eau | au | o
+lente : l___tement | hint=Je garde les lettres de « lente ». | en | an | em
+Il danse : c’est un dan___eur. | hint=Je garde les lettres de « danse ». | s | c | ss
 -- seul
-nage + eur | nageur | najeur | nagueur
-maison + ette | maisonnette | maisonette | mézonnette
-ferme + ier | fermier | fairmier | fermmier
-propre + té | propreté | proprté | propretée
-douce + ment | doucement | doussement | doucemant
-jou + eur | joueur | jouer | joueure
-camion + ette | camionnette | camionette | camionnete
-lait + ier | laitier | létier | laitié
-sale + té | saleté | salté | salleté
-grande + ment | grandement | grandemant | grantement
-coiff + eur | coiffeur | coifeur | quoiffeur
-tarte + ette | tartelette | tartlette | tartellette
-poire + ier | poirier | poirrier | poiriér
-fier + té | fierté | fiertée | fièreté
-lourde + ment | lourdement | lourdemant | lourdment
-pêch + eur | pêcheur | pécheur | pêcheure
-chanson + ette | chansonnette | chansonette | chensonnette
-pomme + ier | pommier | pomier | pommié
-bon + té | bonté | bontée | bonnté
-vrai + ment | vraiment | vrément | vraimant
+Il nage : c’est un na___eur. | g | j | gu
+une petite maison : une maiso___ette | nn | n
+Il travaille à la ferme : c’est le ___. | fermier | fermière | fermeture
+La cuisine est propre : la propre___ | té | tée | ter
+douce : dou___ement | c | ss | s
+Il joue : c’est un ___. | joueur | jouer | joueuse
+un petit camion : une camio___ette | nn | n
+Il livre le lait : c’est le ___. | laitier | laitière | laitage
+Le sol est sale : la ___ | saleté | salle | saler
+grande : grande___ | ment | mant | men
+Il coupe les cheveux : c’est un coi___eur. | ff | f | ph
+une petite tarte : une tart___ | elette | lette | ellette
+un arbre qui donne des poires : un ___ | poirier | poireau | poire
+Il est fier : la fier___ | té | tée | ter
+lourde : lour___ment | de | d | te
+Il va à la pêche : c’est un p___cheur. | ê | é | è
+une petite chanson : une ch___sonnette | an | en | am
+un arbre qui donne des pommes : un po___ier | mm | m
+Il est bon : la ___ | bonté | bonne | bonbon
+vrai : ___ment | vrai | vraie | vré
 -- corrige
 un chanteur | ask=Quelle est la fin ajoutée ? | fill= | hint=chant + eur. | -eur | -teur | -ant
 une fillette | ask=Pourquoi deux t ? | fill= | hint=fille + ette. | La fin -ette s’écrit avec deux t. | On double toujours après fille. | Il y a deux filles.

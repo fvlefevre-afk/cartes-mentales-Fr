@@ -1,34 +1,34 @@
-== Les lettres qui surprennent | ch | hint=Ces mots sont irréguliers : une lettre ne s’entend pas ou ne se lit pas comme d’habitude. Je les apprends un par un.
+== Les lettres qui surprennent | ch | hint=Ces mots sont irréguliers : une lettre est muette ou ne se lit pas comme d’habitude. Je les apprends un par un.
 -- aide
 second | ask=Quelle lettre se lit « g » ? | hint=Je lis le mot : au milieu, « g » comme dans « gare ». | c | g | s
-sept | ask=Quelle lettre ne s’entend pas ? | hint=« sept » rime avec « galette ». | p | t | s
+sept | ask=Quelle lettre est muette ? | hint=« sept » rime avec « galette ». | p | t | s
 une femme | ask=Quelle lettre se lit « a » ? | hint=« femme » rime avec « dame ». | e | a | m
-un doigt | ask=Quelles lettres ne s’entendent pas ? | hint=« doigt » rime avec « roi ». | g et t | d et o | i et g
-le temps | ask=Quelles lettres ne s’entendent pas ? | hint=« temps » rime avec « grand ». | p et s | m et p | t et e
+un doigt | ask=Quelles lettres sont muettes ? | hint=« doigt » rime avec « roi ». | g et t | d et o | i et g
+le temps | ask=Quelles lettres sont muettes ? | hint=« temps » rime avec « grand ». | p et s | m et p | t et e
 monsieur | ask=Comment se lit « on » dans ce mot ? | hint=« monsieur » commence comme « melon ». | comme « e » | comme « on » | comme « o »
 -- seul
-le fils | ask=Quelle lettre s’entend à la fin ? | s | l | aucune
-la nuit | ask=Quelle lettre ne s’entend pas ? | t | u | n
-un pied | ask=Quelle lettre ne s’entend pas ? | d | p | i
-le dos | ask=Quelle lettre ne s’entend pas ? | s | d | o
-gros | ask=Quelle lettre ne s’entend pas ? | s | g | r
-le bras | ask=Quelle lettre ne s’entend pas ? | s | b | r
-tard | ask=Quelle lettre ne s’entend pas ? | d | t | r
+le fils | ask=Quelle lettre se lit à la fin ? | s | l | aucune
+la nuit | ask=Quelle lettre est muette ? | t | u | n
+un pied | ask=Quelle lettre est muette ? | d | p | i
+le dos | ask=Quelle lettre est muette ? | s | d | o
+gros | ask=Quelle lettre est muette ? | s | g | r
+le bras | ask=Quelle lettre est muette ? | s | b | r
+tard | ask=Quelle lettre est muette ? | d | t | r
 seconde | ask=Quelle lettre se lit « g » ? | c | g | d
 la femme | ask=Combien de m ? | 2 | 1 | 3
-sept | ask=Quelle lettre ne s’entend pas ? | p | e | t
-le doigt | ask=Quelle lettre ne s’entend pas, avant le t ? | g | i | o
-le temps | ask=Quelle lettre ne s’entend pas, avant le s ? | p | m | e
-beaucoup | ask=Quelle lettre ne s’entend pas, à la fin ? | p | u | c
-toujours | ask=Quelle lettre ne s’entend pas, à la fin ? | s | r | u
-longtemps | ask=Quelles lettres ne s’entendent pas, à la fin ? | p et s | m et p | t et s
+sept | ask=Quelle lettre est muette ? | p | e | t
+le doigt | ask=Quelle lettre est muette, avant le t ? | g | i | o
+le temps | ask=Quelle lettre est muette, avant le s ? | p | m | e
+beaucoup | ask=Quelle lettre est muette, à la fin ? | p | u | c
+toujours | ask=Quelle lettre est muette, à la fin ? | s | r | u
+longtemps | ask=Quelles lettres sont muettes, à la fin ? | p et s | m et p | t et s
 presque | ask=Quelles lettres se lisent « k » ? | qu | s | e
-aujourd’hui | ask=Quelle lettre ne s’entend pas, avant le ’ ? | d | r | j
+aujourd’hui | ask=Quelle lettre est muette, après le ’ ? | h | u | i
 peut-être | ask=Quel signe relie les deux mots ? | un trait d’union | une apostrophe | un point
-vraiment | ask=Quelle lettre ne s’entend pas, à la fin ? | t | n | m
-pourtant | ask=Quelle lettre ne s’entend pas, à la fin ? | t | n | p
+vraiment | ask=Quelle lettre est muette, à la fin ? | t | n | m
+pourtant | ask=Quelle lettre est muette, à la fin ? | t | n | p
 -- corrige
-second | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=Je lis le mot : au milieu, « g » comme dans « gare ». | Le c se lit « g » : c’est irrégulier. | Le c se lit toujours « g ». | Le d s’entend.
+second | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=Je lis le mot : au milieu, « g » comme dans « gare ». | Le c se lit « g » : c’est irrégulier. | Le c se lit toujours « g ». | Le d se prononce.
 une femme | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=« femme » rime avec « dame ». | Le e se lit « a » : c’est irrégulier. | Le e se lit toujours « a ». | Le m ne s’écrit qu’une fois.
 le temps | ask=Quel mot de la même famille montre le p ? | fill= | hint=Un mot avec « temp- ». | temporaire | tante | tapis
 un doigt | ask=Quel mot de la même famille montre le g ? | fill= | hint=Un mot avec « doig- ». | doigté | doux | doit
@@ -36,18 +36,18 @@ aujourd’hui | ask=Quel signe y a-t-il dans ce mot ? | fill= | hint=aujourd’h
 peut-être | ask=Quels signes y a-t-il dans ce mot ? | fill= | hint=peut-être. | un trait d’union et un accent circonflexe | une apostrophe | un accent aigu
 == Les mots avec œ | ch | ask=Que faut-il écrire ? | fill=hl | hint=o et e sont collés : œ. Je les apprends un par un.
 -- aide
-un n___ud | hint=nœud : œu, et un d muet. | œu | eu | ou
-une ___uvre | hint=œuvre : œu. | œu | eu | ou
-le c___ur | hint=cœur : œu. | œu | eu | oeu
-un b___uf | hint=bœuf : œu. | œu | eu | ou
-ma s___ur | hint=sœur : œu. | œu | eu | ou
+un n___d | hint=nœud : œu, et un d muet. | œu | eu | ou
+une ___vre | hint=œuvre : œu. | œu | eu | ou
+le c___r | hint=cœur : œu. | œu | eu | ou
+un b___f | hint=bœuf : œu. | œu | eu | ou
+ma s___r | hint=sœur : œu. | œu | eu | ou
 un ___il | hint=œil : œ. | œ | e | oe
 -- seul
 un nœu___ | d | t | s
-une ___uvre d’art | œu | eu | ou
-le c___ur | œu | eu | ou
-un b___uf | œu | eu | ou
-ma s___ur | œu | eu | ou
+une ___vre d’art | œu | eu | ou
+le c___r | œu | eu | ou
+un b___f | œu | eu | ou
+ma s___r | œu | eu | ou
 un ___uf | œ | e | o
 un v___u | œ | e | o
 un ___il | œ | e | o
@@ -59,86 +59,86 @@ la s___ | œur | eur | our
 un b___ | œuf | euf | ouf
 un v___ | œu | eu | ou
 un n___ | œud | eud | oeu
-les ___ | œufs | eufs | oufs
+une boîte d’___fs | œu | eu | ou
 mon c___ur | œ | e | o
 ta s___ur | œ | e | o
 un ___il ouvert | œ | e | o
 -- corrige
-un nœud | ask=Quelle lettre ne s’entend pas ? | fill= | hint=nœu-d : le d est muet, je le mémorise. | d | n | u
+un nœud | ask=Quelle lettre est muette ? | fill= | hint=nœu-d : le d est muet, je le mémorise. | d | n | u
 une œuvre | ask=Combien de lettres ? | fill= | hint=œ, u, v, r, e. | 5 | 6 | 4
 le cœur | ask=Quelles lettres sont collées ? | fill= | hint=c-œ-u-r. | o et e | e et u | u et r
-un bœuf | ask=Quelle lettre s’entend à la fin ? | fill= | hint=« bœuf » rime avec « neuf ». | f | u | aucune
-un œil | ask=Quel est le pluriel de « œil » ? | fill= | hint=C’est un pluriel irrégulier. | des yeux | des œils | des œuils
-un vœu | ask=Quel est le pluriel de « vœu » ? | fill= | hint=Comme « jeu » : x. | des vœux | des vœus | des vœu
-== Les mots à ne pas rater | ch | ask=Quel mot est bien écrit ? | hint=Ces petits mots très fréquents s’écrivent de façon surprenante. Ils sont invariables : ils ne changent jamais.
+un bœuf | ask=Quelle lettre se lit à la fin ? | fill= | hint=« bœuf » rime avec « neuf ». | f | u | aucune
+un œil | ask=Que devient ce mot au pluriel ? | fill= | hint=J’en ai deux : je dis « des… ». | Il change complètement : des yeux. | Il prend seulement un s. | Il ne change pas.
+un vœu | ask=Comment écrire ce mot au pluriel ? | fill= | hint=Il fait comme « un jeu, des jeux ». | J’ajoute un x. | J’ajoute un s. | Je n’ajoute rien.
+== Les mots à ne pas rater | ch | ask=Que faut-il écrire ? | fill=hl | hint=Ces petits mots très fréquents s’écrivent de façon surprenante. Ils sont invariables : ils ne changent jamais.
 -- aide
-aujourd’hui | hint=au + jour + d’ + hui. | aujourd’hui | aujourdhui | aujourd’hu
-peut-être | hint=peut + trait d’union + être. | peut-être | peut-ètre | peutêtre
-beaucoup | hint=eau, puis -coup. | beaucoup | bocoup | beaucou
-longtemps | hint=long + temps. | longtemps | lontemps | longtemp
-ensuite | hint=en + suite. | ensuite | ansuite | ensuitte
-dedans | hint=de + dans. | dedans | dedan | dedent
+aujourd’___ | hint=Trois lettres : la première est muette. | hui | ui | hu
+___-être | hint=Je pense au verbe pouvoir, avec « il ». | peut | peu | peux
+beau___ | hint=La même fin que dans « un coup de pied ». | coup | cou | coût
+long___ | hint=Je pense aux heures qui passent. | temps | tant | tend
+en___uite | hint=Je pense à la suite d’une histoire. | s | c | ss
+de___ | hint=C’est le contraire de « dehors ». | dans | dent | danse
 -- seul
-toujours | toujours | toujour | toujoure
-presque | presque | preske | presqe
-vraiment | vraiment | vrément | vraimant
-pourtant | pourtant | pourtan | pourtent
-avant | avant | avan | avent
-après | après | aprés | aprè
-pendant | pendant | pandant | pendent
-dehors | dehors | dehor | déhors
-autour | autour | otour | autoure
-depuis | depuis | depui | depuit
-jamais | jamais | jamai | jamé
-souvent | souvent | souvant | souven
-aussi | aussi | ausi | aussit
-alors | alors | alor | alord
-puis | puis | pui | puit
-donc | donc | don | donk
-ensuite | ensuite | ansuite | ensuit
-dedans | dedans | dedan | dedent
-aujourd’hui | aujourd’hui | aujourdhui | aujour d’hui
-peut-être | peut-être | peu-être | peutétre
+touj___ | ours | our | oure
+pres___ | que | ke | qu
+vrai___ | ment | mant | men
+pour___ | tant | temps | tend
+av___t | an | en | am
+apr___s | è | é | ê
+p___dant | en | an | em
+de___ | hors | or | ors
+___tour | au | o | eau
+dep___ | uis | ui | uit
+jam___ | ais | ai | ait
+souv___ | ent | ant | en
+au___i | ss | s | c
+al___ | ors | or | ords
+Je me lave, ___ je m’habille. | puis | puits | peux
+Il pleut, ___ je rentre. | donc | don | dont
+___suite | en | an | em
+ded___s | an | en | am
+aujour___hui | d’ | d | t’
+peut-___tre | ê | è | e
 -- corrige
 toujours | ask=Ce mot change-t-il au pluriel ? | fill= | hint=toujours garde son s. | Non : il est invariable. | Oui : il perd son s au singulier. | Oui : il prend un x.
-beaucoup | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=beau-cou-p. | p | u | c
+beaucoup | ask=Quelle lettre est muette, à la fin ? | fill= | hint=beau-cou-p. | p | u | c
 après | ask=Quel accent y a-t-il sur le e ? | fill= | hint=La lettre se lit « è », comme dans « mère ». | un accent grave | un accent aigu | un accent circonflexe
-dehors | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=de-hor-s. | s | r | h
+dehors | ask=Quelle lettre est muette, à la fin ? | fill= | hint=de-hor-s. | s | r | h
 longtemps | ask=Quel mot s’y cache ? | fill= | hint=long + temps. | temps | tant | tante
 pendant | ask=Quelle est la fin de ce mot ? | fill= | hint=pen-dant. | -ant | -ent | -an
-== Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase et je choisis le mot bien écrit. | fill=hl
+== Le mot dans la phrase | ch | ask=Que faut-il écrire ? | fill=hl | hint=Je relis toute la phrase, puis je choisis.
 -- aide
-Il habite au ___ étage. | hint=Après le premier. | second | segond | secon
-Les vacances d’été continuent en ___. | hint=Le huitième mois. | août | oût | aoû
-Il a fait un ___ à son lacet. | hint=On l’attache. | nœud | neud | nœu
-___, il fait beau. | hint=Le jour où nous sommes. | Aujourd’hui | Aujourdhui | Aujour d’hui
-Elle est ___ malade. | hint=Ce n’est pas sûr. | peut-être | peut-ètre | peutêtre
-Ce tableau est une ___ d’art. | hint=Un travail d’artiste. | œuvre | euvre | œuvres
+Il habite au se___ond étage. | hint=Après le premier. Cette lettre se lit « g », c’est surprenant. | c | g | gu
+Les vacances d’été continuent en a___t. | hint=Le huitième mois. Un accent est à mémoriser. | oû | ou | où
+Il a fait un n___d à son lacet. | hint=On l’attache. Pense aux lettres collées. | œu | eu | ou
+Aujourd’___, il fait beau. | hint=C’est le jour où nous sommes. | hui | huit | oui
+Elle est ___-être malade. | hint=Ce n’est pas sûr : cela se peut. | peut | peu | peux
+Ce tableau est une ___vre d’art. | hint=Un travail d’artiste. Pense aux lettres collées. | œu | eu | ou
 -- seul
-J’ai mal au ___. | doigt | doit | doi
-Le ___ de mon voisin a dix ans. | fils | fis | fisse
-Il fait ___ : on voit les étoiles. | nuit | nui | nuie
-Le chat dort ___ la pluie. | pendant | pandant | pendent
-Je joue ___ avec mon chien. | souvent | souvant | souven
-Il ne ment ___. | jamais | jamai | jamé
-Le cheval galope ___ du champ. | autour | otour | autoure
-Je me lave les mains ___ de manger. | avant | avan | avent
-Ma ___ lit un livre. | sœur | seur | sœure
-Le ___ laboure le champ. | bœuf | beuf | bœufe
-Une ___ ouvre la porte. | femme | fame | famme
-Bonjour, ___ ! | monsieur | messieur | mosieur
-Mon ___ bat très vite. | cœur | queur | cœure
-Il est ___ : il faut dormir. | tard | tar | tart
-J’ai ___ de travail. | beaucoup | bocoup | beaucou
-Nous sommes ___ en retard. | toujours | toujour | toujoure
-Il range ses jouets, ___ il se couche. | ensuite | ansuite | ensuit
-Il pleut : restons ___. | dedans | dedan | dedent
-J’ai ___ fini. | presque | preske | presqe
-Il fait froid ___. | dehors | dehor | déhors
+J’ai mal au doi___. | gt | t | g
+Le ___ de mon voisin a dix ans. | fils | fil | fille
+Il fait n___ : on voit les étoiles. | uit | ui | uie
+Le chat dort p___dant la pluie. | en | an | em
+Je joue souv___ avec mon chien. | ent | ant | en
+Il ne ment jam___. | ais | ai | ait
+Le cheval galope ___tour du champ. | au | o | eau
+Je me lave les mains ___ de manger. | avant | devant | avance
+Ma s___r lit un livre. | œu | eu | ou
+Le b___ laboure le champ. | œuf | euf | ouf
+Une f___me ouvre la porte. | em | am | a
+Bonjour, m___sieur ! | on | e | es
+Mon ___ bat très vite. | cœur | chœur | cour
+Il est tar___ : il faut dormir. | d | t | s
+J’ai b___coup de travail. | eau | au | o
+Nous sommes ___jours en retard. | tou | tous | tout
+Il range ses jouets, ___suite il se couche. | en | an | em
+Il pleut : restons ded___. | ans | ens | an
+J’ai pres___ fini. | que | ke | qu
+Il fait froid de___. | hors | or | ors
 -- corrige
 Il habite au second étage. | ask=Quelle lettre se lit « g » dans « second » ? | fill= | hint=se-cond. | c | s | d
 Ce tableau est une œuvre. | ask=Quelles lettres sont collées dans « œuvre » ? | fill= | hint=œ-u-v-r-e. | o et e | u et v | r et e
 Aujourd’hui, il fait beau. | ask=Quel signe y a-t-il dans « aujourd’hui » ? | fill= | hint=aujourd’hui. | une apostrophe | un trait d’union | un point
 Il est peut-être malade. | ask=Quel signe relie « peut » et « être » ? | fill= | hint=peut-être. | un trait d’union | une apostrophe | une virgule
 Je joue souvent dehors. | ask=Lequel de ces mots est invariable ? | fill= | hint=Il ne change jamais. | souvent | joue | Je
-Il a fait un nœud. | ask=Quelle lettre ne s’entend pas dans « nœud » ? | fill= | hint=nœu-d. | d | n | u
+Il a fait un nœud. | ask=Quelle lettre est muette dans « nœud » ? | fill= | hint=nœu-d. | d | n | u

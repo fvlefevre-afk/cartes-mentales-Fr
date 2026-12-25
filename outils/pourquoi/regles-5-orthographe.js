@@ -62,7 +62,7 @@ function lettresFausses(x){
   return ''; }
 /* mots sans famille qui aide, ou dont la famille montre une autre lettre (jus, juteux) */
 const MUETTE_SANS={};
-'corps temps toujours jamais dehors dedans souvent beaucoup trop velours jus printemps longtemps puits poids pois fois mois alors ailleurs moins plus sous dessous dessus vers très après près tabac cauchemar quand autant avant devant pendant maintenant comment dont tant volontiers parfois autrefois quelquefois sans gars remords hareng'.split(' ').forEach(m=>MUETTE_SANS[m]=1);
+'sirop corps temps toujours jamais dehors dedans souvent beaucoup trop velours jus printemps longtemps puits poids pois fois mois alors ailleurs moins plus sous dessous dessus vers très après près tabac cauchemar quand autant avant devant pendant maintenant comment dont tant volontiers parfois autrefois quelquefois sans gars remords hareng'.split(' ').forEach(m=>MUETTE_SANS[m]=1);
 /* réponses mal écrites des exercices : on ne les cite jamais */
 const MAL=new Set(MAL_TXT.split(' '));
 /* « Pourquoi j'écris… ? » : la raison choisie est comparée à la lettre qui suit vraiment */

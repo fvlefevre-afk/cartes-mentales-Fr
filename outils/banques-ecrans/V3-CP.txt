@@ -3,7 +3,7 @@
 — | ask=Quel mot est de la famille de « lait » ? laid, laitier, lapin | hint=« laitier » : on entend « lait » dedans, et ça parle de la même chose. | laitier | laid | lapin
 — | ask=Quel mot est de la famille de « jardin » ? jardinier, jarre, jaune | hint=« jardinier » : on entend « jardin » dedans, et ça parle de la même chose. | jardinier | jaune | jarre
 — | ask=Quel mot est de la famille de « fleur » ? fleuriste, fleuve, flèche | hint=« fleuriste » : on entend « fleur » dedans, et ça parle de la même chose. | fleuriste | flèche | fleuve
-— | ask=Quel mot est de la famille de « pain » ? boulangerie, panier, pantalon | hint=« boulangerie » : on entend « pain » dedans, et ça parle de la même chose. | boulangerie | panier | pantalon
+— | ask=Quel mot est de la famille de « ours » ? oublier, ourson, outil | hint=« ourson » : on entend « ours » dedans, et ça parle de la même chose. | ourson | outil | oublier
 — | ask=Quel mot est de la famille de « neige » ? enneigé, nappe, nez | hint=« enneigé » : on entend « neige » dedans, et ça parle de la même chose. | enneigé | nez | nappe
 — | ask=Quel mot est de la famille de « boulanger » ? boulangerie, boule, bouleau | hint=« boulangerie » : on entend « boulanger » dedans, et ça parle de la même chose. | boulangerie | boule | bouleau
 -- seul
@@ -18,7 +18,7 @@
 — | ask=Quel mot est de la famille de « mer » ? marin, merle, mère | marin | mère | merle
 — | ask=Quel mot est de la famille de « jour » ? joue, jouet, journée | journée | joue | jouet
 — | ask=Quel mot est de la famille de « glace » ? glacier, gland, glisser | glacier | glisser | gland
-— | ask=Quel mot est de la famille de « poule » ? pouce, poulailler, poulet | poulailler | poulet | pouce
+— | ask=Quel mot est de la famille de « poule » ? pouce, poulailler, poupée | poulailler | poupée | pouce
 — | ask=Quel mot est de la famille de « lapin » ? lacet, lampe, lapereau | lapereau | lampe | lacet
 — | ask=Quel mot est de la famille de « nuage » ? nuageux, nuit, nul | nuageux | nuit | nul
 — | ask=Quel mot est de la famille de « froid » ? fromage, front, refroidir | refroidir | fromage | front

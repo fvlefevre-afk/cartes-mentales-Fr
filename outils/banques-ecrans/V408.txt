@@ -109,32 +109,32 @@ toile, n. f. 1. Tissu. 2. Tableau. | ask=Où est le genre du mot ? | dans « n. 
 == Le mot à chercher | ch | ask=Quel mot dois-je chercher dans le dictionnaire ? | hint=Le dictionnaire donne les verbes à l’infinitif, les noms au singulier, les adjectifs au masculin singulier.
 -- aide
 Ils chantaient. | hint=Un verbe : l’infinitif. | chanter | chantaient | chant
-des chevaux | hint=Un nom : le singulier. | cheval | chevaux | chevale
+des chevaux | hint=Un nom : le singulier. | cheval | chevaux | chevalier
 une robe bleue | hint=L’adjectif : au masculin. | bleu | bleue | bleues
 Nous irons. | hint=Le verbe aller, au futur. | aller | irons | ira
-des yeux | hint=Un nom au pluriel irrégulier. | œil | yeux | yeu
+des yeux | hint=Un nom au pluriel irrégulier. | œil | yeux | œillet
 une fille heureuse | hint=L’adjectif : au masculin. | heureux | heureuse | heureuses
 -- seul
 Elle courait. | courir | courait | cours
-des bijoux | bijou | bijoux | bijous
+des bijoux | bijou | bijoux | bijoutier
 des fleurs blanches | blanc | blanches | blanche
 Vous faites. | faire | faites | fait
-des travaux | travail | travaux | travau
+des travaux | travail | travaux | travailleur
 une chienne | chien | chienne | chiennes
 Ils prirent. | prendre | prirent | pris
-des journaux | journal | journaux | journaus
+des journaux | journal | journaux | journaliste
 une histoire vraie | vrai | vraie | vraies
 Je voulais. | vouloir | voulais | veux
-des animaux | animal | animaux | animals
+des animaux | animal | animaux | animalerie
 des pommes rouges | rouge | rouges | rougeâtre
 Tu peux. | pouvoir | peux | peut
-des cailloux | caillou | cailloux | caillous
+des cailloux | caillou | cailloux | caillouteux
 une mer calme | calme | calmes | calmement
 Ils sont venus. | venir | venus | sont
-des châteaux | château | châteaux | châtau
+des châteaux | château | châteaux | châtelain
 une voix douce | doux | douce | douces
 Nous avons vu. | voir | vu | avons
-des genoux | genou | genoux | genous
+des genoux | genou | genoux | genouillère
 -- corrige
 Ils chantaient. → chanter | ask=Pourquoi ? | Le dictionnaire donne les verbes à l’infinitif. | Le dictionnaire donne l’imparfait. | Le dictionnaire donne le pluriel.
 des chevaux → cheval | ask=Pourquoi ? | Le dictionnaire donne les noms au singulier. | Le dictionnaire donne le pluriel. | « cheval » est un verbe.
