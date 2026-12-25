@@ -2,7 +2,7 @@
 -- aide
 Quand il pleuvait, les voisins ___ (cuisiner) une soupe. | fill=v | hint=« les voisins », c’est « ils » : -aient. | cuisinaient | cuisinait | cuisinions
 Quand il pleuvait, je ___ (peigner) la poupée. | fill=v | hint=Avec « je » : -ais. | peignais | peignaient | peignions
-Pendant les vacances de l’an dernier, tu ___ (ranger) le placard. | fill=v | hint=Avec « tu » : -ais. | rangais | rangait | rangiez
+Pendant les vacances de l’an dernier, tu ___ (ranger) le placard. | fill=v | hint=Avec « tu » : -ais. | rangeais | rangait | rangiez
 L’an passé, chaque mercredi, Mamie ___ (goûter) la tarte. | fill=v | hint=« Mamie », c’est « elle » : -ait. | goûtait | goûtions | goûtaient
 Pendant les vacances de l’an dernier, nous ___ (marcher) dans la forêt. | fill=v | hint=Avec « nous » : -ions. | marchions | marchiez | marchaient
 Pendant les vacances de l’an dernier, vous ___ (arroser) les tomates. | fill=v | hint=Avec « vous » : -iez. | arrosiez | arrosions | arrosaient
@@ -56,7 +56,7 @@ Quand il pleuvait, on ___ (coller) des gommettes. | fill=v | collait | collions 
 L’an passé, chaque mercredi, nous ___ (garder) le bébé. | fill=v | gardions | gardiez | gardaient
 L’an dernier, chaque soir, vous ___ (marcher) dans la forêt. | fill=v | marchiez | marchions | marchaient
 L’an dernier, chaque soir, mes sœurs ___ (chercher) le chat. | fill=v | cherchaient | cherchait | cherchions
-Il y a longtemps, le dimanche, je ___ (ranger) le placard. | fill=v | rangais | rangaient | rangions
+Il y a longtemps, le dimanche, je ___ (ranger) le placard. | fill=v | rangeais | rangaient | rangions
 Avant, tous les jours, tu ___ (tourner) la page. | fill=v | tournais | tournait | tourniez
 Quand il pleuvait, Lina ___ (découper) des étoiles. | fill=v | découpait | découpions | découpaient
 Pendant les vacances de l’an dernier, vous ___ (caresser) le chien. | fill=v | caressiez | caressions | caressaient

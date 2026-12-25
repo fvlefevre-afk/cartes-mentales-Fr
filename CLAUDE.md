@@ -114,6 +114,11 @@ Site des leçons interactives (ceintures de français CM1) publié avec GitHub P
   Natures de G3 : `natures(txt)` d'après des listes relues sur toutes les phrases de G3 ; après un changement de phrase ou une nouvelle phrase, vérifier le repérage et lancer `python3 outils/tester_personnages.py`.
   Option A choisie : les couleurs d'origine (`CL_DEF`) suivent les personnages, en teintes foncées lisibles (cela remplace le code du 17/11). Dessins modifiables : ⚙ Réglages › Personnages des classes de mots (publiés dans ouvertures.json `{persos:{…}}`).
   Cartes mentales G3, G4, G7 (et variantes) redessinées à ces couleurs (`g3_cartes.py`, `g_cartes.py G4 G7 G7-CE2`). Recoloration des cartes en HTML (`carteCouleursCss`) : seulement les mots (`b`, `span`) et les ronds, jamais les cadres.
+- **« Pourquoi c'est faux » (25/12/2026)** : quand l'élève répond faux, la bulle dit ce qui ne va pas dans SA réponse (sans la bonne réponse au 1er essai ; avec elle au 2e essai et en « Avec aide » ; bouton 🔊). Règles : `outils/pourquoi/regles-*.js`
+  (une par famille), raisons écrites à la main : `outils/pourquoi/raisons.txt` (« ## écran », puis `bonne réponse | réponse fausse | raison` ; elles passent avant les règles), formes des verbes `formes.txt`, réponses mal écrites à ne jamais citer `mal-ecrites.txt`.
+  Rien n'est ajouté aux exercices (l'export vers le tableau de bord ne change pas) ; le moteur commun (BIB-JS) n'est pas touché : accroche dans `bad` de `startAtoi`. Pas de raison sûre = l'indice général reste.
+  Après tout changement là-dedans : `python3 outils/pourquoi.py` (bloc `/*POURQUOI-JS*/`, jamais à la main), `node outils/verifier_pourquoi.mjs`, `python3 outils/tester_pourquoi.py`. **Après l'ajout ou le changement d'exercices : `node outils/verifier_pourquoi.mjs`** (et compléter
+  `mal-ecrites.txt` ou `raisons.txt` s'il le faut ; `--sans=<fichier>` liste les réponses sans raison, `--liste=<fichier>` tous les messages à relire).
 - G6 : compléments d’objet en indigo (#5e35b1), compléments circonstanciels en marron (#8d5524), sur la carte et dans les écrans
   (classe `lecon-G6`), pour ne pas reprendre le vert de l’adjectif ni l’orange du déterminant (choix de l’enseignante, 23/10/2026).
 - Une leçon peut garder un champ `html` (ex. tableau des verbes de C1) : il s’affiche sous la carte et à l’impression.
