@@ -117,7 +117,7 @@ brill___ | hint=L’adjectif « brillant » finit par -ant. | amment | emment | 
 -- seul
 appar___ | emment | amment | ement
 puiss___ | amment | emment | ament
-oblig___ | amment | emment | ament
+oblige___ | amment | emment | ament
 innoc___ | emment | amment | ement
 ard___ | emment | amment | ement
 prud___ | emment | amment | ement

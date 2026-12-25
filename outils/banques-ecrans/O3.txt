@@ -129,7 +129,7 @@ un tron___on | ç | c | ss
 un commer___ant | ç | c | ss
 un aper___u | ç | c | ss
 con___u | ç | c | ss
-un fian___é | ç | c | ss
+un fian___é | c | ç | ss
 les fian___ailles | ç | c | ss
 Fran___ois | ç | c | ss
 une ger___ure | ç | c | ss

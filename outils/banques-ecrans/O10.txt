@@ -127,7 +127,7 @@ la lèvre supéri___ | eure | eur | œur
 la partie inféri___ | eure | eur | œur
 une raison maj___ | eure | eur | œur
 Mon frère pl___ souvent. | eure | eur | œur
-La plume eff___ ma joue. | eure | eur | œur
+La plume effl___ ma joue. | eure | eur | œur
 Il fond du b___ dans la poêle. | eurre | eure | eur
 un pot de b___ salé | eurre | eure | eur
 une tartine de b___ et de confiture | eurre | eure | eur
@@ -135,7 +135,7 @@ la fraîch___ du soir | eur | eure | œur
 une od___ de pain | eur | eure | œur
 la doul___ au genou | eur | eure | œur
 la lent___ de l’escargot | eur | eure | œur
-la long___ du fil | eur | eure | œur
+la longu___ du fil | eur | eure | œur
 une err___ de calcul | eur | eure | œur
 la haut___ du mur | eur | eure | œur
 -- corrige
