@@ -74,7 +74,7 @@ La semaine dernière, nous avons ___ (décorer) le sapin. | fill=v | décoré | 
 
 == Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir au passé composé : avec avoir, puis été ou eu.
 -- aide
-Dimanche dernier, nous ___ (être) en classe. | fill=v | hint=Avec « nous » : « avons été ». | avons été | avez été | ont été
+Lundi dernier, nous ___ (être) en classe. | fill=v | hint=Avec « nous » : « avons été ». | avons été | avez été | ont été
 Dimanche dernier, vous ___ (avoir) faim. | fill=v | hint=Avec « vous » : « avez eu ». | avez eu | avons eu | ont eu
 Ce matin, mes cousins ___ (être) en classe. | fill=v | hint=« mes cousins », c’est « ils » : « ont été ». | ont été | a été | avons été
 Hier, tu ___ (être) en vacances. | fill=v | hint=Avec « tu » : « as été ». | as été | a été | avez été

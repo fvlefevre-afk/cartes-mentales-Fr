@@ -49,7 +49,7 @@
 — | ask=La pièce de la maison est grande. — J’ai une pièce dans ma tirelire. — Que veut dire « pièce » dans la 2e phrase ? | de l’argent | une partie de la maison | un jouet
 — | ask=Le tour de la maison est long. — La tour du château est haute. — Que veut dire « tour » dans la 2e phrase ? | une partie haute du château | un voyage | une course
 — | ask=Je me lave les mains. — Le volcan crache de la lave. — Que veut dire « lave » dans la 2e phrase ? | la roche en feu du volcan | il se lave | du savon
-— | ask=La porte est ouverte. — Je porte mon sac. — Que veut dire « porte » dans la 2e phrase ? | il tient et emmène | l’entrée de la maison | une fenêtre
+— | ask=La porte est ouverte. — Je porte mon sac. — Que veut dire « porte » dans la 2e phrase ? | je le tiens et je l’emmène | l’entrée de la maison | une fenêtre
 — | ask=Le chien a une queue. — Il y a une longue queue au magasin. — Que veut dire « queue » dans la 2e phrase ? | des gens les uns derrière les autres | la queue du chien | un panier
 — | ask=Le bouton de ma veste est tombé. — J’ai un bouton sur le nez. — Que veut dire « bouton » dans la 2e phrase ? | un petit rond rouge sur la peau | un bouton de veste | un nez
 — | ask=La carte de France est au mur. — Je joue aux cartes. — Que veut dire « cartes » dans la 2e phrase ? | un jeu | un dessin de pays | une lettre
@@ -93,7 +93,7 @@
 — | ask=L’ogre a un appétit énorme. — Que veut dire « appétit » ? | l’envie de manger | l’envie de dormir | l’envie de jouer
 — | ask=La souris trottine dans la cuisine. — Que veut dire « trottine » ? | elle marche à petits pas rapides | elle dort dans un petit trou | elle mange
 — | ask=Le bateau tangue sur les vagues. — Que veut dire « tangue » ? | il bouge d’avant en arrière | il coule | il s’arrête au bord de la plage
-— | ask=Le petit ours hiberne tout l’hiver. — Que veut dire « hiberne » ? | il dort pendant l’hiver | il pêche dans la rivière | il chasse
+— | ask=La marmotte hiberne tout l’hiver. — Que veut dire « hiberne » ? | elle dort pendant l’hiver | elle pêche dans la rivière | elle chasse
 — | ask=La pluie ruisselle sur la vitre. — Que veut dire « ruisselle » ? | elle coule | elle gèle | elle sèche
 — | ask=Le hérisson se met en boule quand il a peur. — Que veut dire « hérisson » ? | un petit animal avec des piquants | un oiseau avec un long bec | un poisson
 — | ask=Le jardinier arrose le potager. — Que veut dire « potager » ? | le jardin des légumes | la maison du jardinier | la forêt

@@ -35,7 +35,7 @@ Le maître ___ tourne vers nous. | se | s’est | ce
 Les oiseaux ___ baignent. | se | s’est | ce
 Mon frère ___ couche tard. | se | s’est | ce
 
-== je me, tu te, il se | ch | ask=Complète avec le bon mot. | fill=circ | hint=je me, tu te, il se, elle se, ils se.
+== je me, tu te, il se | ch | ask=Complète avec le pronom de la même personne que le sujet. | fill=circ | hint=je me, tu te, il se, elle se, ils se.
 -- aide
 Je ___ brosse les dents. | hint=Avec je : me. | me | te | se
 Tu ___ peignes. | hint=Avec tu : te. | te | se | me

@@ -47,8 +47,8 @@ le béta___ | il | ille | y
 un ra___ | il | ille | y
 le cora___ | il | ille | y
 un vitra___ | il | ille | y
-un somme___ | il | ille | y
-un déta___ | il | ille | y
+un poitra___ | il | ille | y
+un épouvanta___ | il | ille | y
 un orte___ | il | ille | y
 un appare___ | il | ille | y
 un conse___ | il | ille | y
@@ -80,7 +80,7 @@ une myrt___ | hint=Après une consonne : ille. | ille | il | y
 une past___ | hint=Après une consonne : ille. | ille | il | y
 -- seul
 une brind___ | ille | il | y
-une past___ | ille | il | y
+le ver se tort___ | ille | il | y
 une gr___ | ille | il | y
 la van___ | ille | il | y
 une béqu___ | ille | il | y
@@ -130,7 +130,7 @@ le m___s de mai | oi | oy | ill
 une framb___se | oi | oy | ill
 une pa___ette | hint=Après a, une voyelle : ill. | ill | oi | oy
 une tena___e | hint=Après a, une voyelle : ill. | ill | oi | oy
-la j___e | oi | oy | ill
+la v___x | oi | oy | ill
 la l___ | oi | oy | ill
 un ta___eur de pierre | hint=Après a, une voyelle : ill. | ill | oi | oy
 un v___age | hint=Devant la voyelle a : oy = oi + i. | oy | oi | ill

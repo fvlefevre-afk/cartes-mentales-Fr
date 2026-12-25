@@ -12,7 +12,7 @@
 — | robe | regarde | le
 — | bateau | miaule | la
 — | lune | répond | un
-— | arbre | lave | une
+— | arbre | tombe | une
 — | crayon | rit | les
 — | vache | dessine | des
 — | école | cherche | mon
@@ -31,7 +31,7 @@
 — | pain | arrive | un
 — | bonbon | sourit | une
 — | pomme | perd | les
-— | loup | sort | des
+— | loup | saute | des
 — | clé | mange | mon
 — | main | boit | ma
 
@@ -111,10 +111,10 @@
 
 == Je range dans la bonne boîte | ch | ask={x} : nom, verbe ou petit mot ?
 -- aide
-— | x=train | hint=On peut dire : un ou une train. | nom | verbe | petit mot
+— | x=train | hint=On peut dire : un train. | nom | verbe | petit mot
 — | x=arrive | hint=C’est ce que l’on fait : il arrive. | verbe | nom | petit mot
 — | x=des | hint=Il se met devant un nom. | petit mot | nom | verbe
-— | x=bateau | hint=On peut dire : un ou une bateau. | nom | verbe | petit mot
+— | x=bateau | hint=On peut dire : un bateau. | nom | verbe | petit mot
 — | x=cherche | hint=C’est ce que l’on fait : il cherche. | verbe | nom | petit mot
 — | x=mon | hint=Il se met devant un nom. | petit mot | nom | verbe
 -- seul
@@ -140,7 +140,7 @@
 — | x=vient | verbe | nom | petit mot
 -- corrige
 — | x=cheval | nom | verbe | petit mot
-— | x=lave | verbe | nom | petit mot
+— | x=saute | verbe | nom | petit mot
 — | x=bonbon | nom | verbe | petit mot
 — | x=mange | verbe | nom | petit mot
 — | x=loup | nom | verbe | petit mot

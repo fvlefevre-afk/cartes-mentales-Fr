@@ -42,7 +42,7 @@ Mes amis ___ jouer chez moi. | ask=Complète avec « venir » au présent. | hin
 Tu ___ toujours la vérité. | ask=Complète avec « dire » au présent. | hint=Avec « tu » : tu dis. | dis | dit | disons
 Nous ___ de la piscine. | ask=Complète avec « venir » au présent. | hint=Avec « nous » : nous venons. | venons | viens | vient
 Les enfants ___ merci. | ask=Complète avec « dire » au présent. | hint=Avec « ils » : ils disent. | disent | dis | dit
-Ma tante ___ dîner ce soir. | ask=Complète avec « venir » au présent. | hint=Avec « il » : il vient. | vient | viens | venons
+Ma tante ___ dîner ce soir. | ask=Complète avec « venir » au présent. | hint=Avec « elle » : elle vient. | vient | viens | venons
 -- seul
 Vous ___ avec nous au cirque ? | ask=Complète avec « venir » au présent. | venez | viens | vient
 Je ___ te voir demain. | ask=Complète avec « venir » au présent. | viens | vient | venons
@@ -79,7 +79,7 @@ Tu ___ du gâteau ? | ask=Complète avec « vouloir » au présent. | hint=Avec 
 Nous ___ jouer dehors. | ask=Complète avec « pouvoir » au présent. | hint=Avec « nous » : nous pouvons. | pouvons | peux | peut
 Mes amis ___ aller au parc. | ask=Complète avec « vouloir » au présent. | hint=Avec « ils » : ils veulent. | veulent | veux | veut
 Vous ___ entrer. | ask=Complète avec « pouvoir » au présent. | hint=Avec « vous » : vous pouvez. | pouvez | peux | peut
-Ma sœur ___ un chiot. | ask=Complète avec « vouloir » au présent. | hint=Avec « il » : il veut. | veut | veux | voulons
+Ma sœur ___ un chiot. | ask=Complète avec « vouloir » au présent. | hint=Avec « elle » : elle veut. | veut | veux | voulons
 -- seul
 Le chat ___ sauter très haut. | ask=Complète avec « pouvoir » au présent. | peut | peux | pouvons
 Je ___ devenir pilote. | ask=Complète avec « vouloir » au présent. | veux | veut | voulons

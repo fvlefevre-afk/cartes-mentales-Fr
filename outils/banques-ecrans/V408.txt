@@ -21,7 +21,7 @@ Comment dit-on « bonjour » en allemand ? | un dictionnaire bilingue | un dicti
 Combien de pattes a une araignée ? | une encyclopédie | un dictionnaire bilingue | un dictionnaire des synonymes
 « Médecin » est-il masculin ou féminin ? | un dictionnaire de la langue | un dictionnaire bilingue | un atlas
 Je cherche un mot plus précis que « faire ». | un dictionnaire des synonymes | un dictionnaire bilingue | une encyclopédie
-Que veut dire « arc-en-ciel » en italien ? | un dictionnaire bilingue | un dictionnaire de la langue | un atlas
+Comment dit-on « arc-en-ciel » en italien ? | un dictionnaire bilingue | un dictionnaire de la langue | un atlas
 Je veux connaître la vie des abeilles. | une encyclopédie | un dictionnaire des synonymes | un dictionnaire bilingue
 Je ne comprends pas le mot « fourbu ». | un dictionnaire de la langue | un atlas | un dictionnaire bilingue
 Je cherche un contraire de « léger ». | un dictionnaire des synonymes et des contraires | une encyclopédie | un atlas
@@ -111,7 +111,7 @@ toile, n. f. 1. Tissu. 2. Tableau. | ask=Où est le genre du mot ? | dans « n. 
 Ils chantaient. | hint=Un verbe : l’infinitif. | chanter | chantaient | chant
 des chevaux | hint=Un nom : le singulier. | cheval | chevaux | chevalier
 une robe bleue | hint=L’adjectif : au masculin. | bleu | bleue | bleues
-Nous irons. | hint=Le verbe aller, au futur. | aller | irons | ira
+Nous irons. | hint=Un verbe au futur : l’infinitif. | aller | irons | ira
 des yeux | hint=Un nom au pluriel irrégulier. | œil | yeux | œillet
 une fille heureuse | hint=L’adjectif : au masculin. | heureux | heureuse | heureuses
 -- seul

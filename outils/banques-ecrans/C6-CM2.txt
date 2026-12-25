@@ -137,7 +137,7 @@ Les fées ___ un vœu. | ask=Complète avec « faire » au passé simple. | fire
 Le meunier ___ au marché. | ask=Complète avec « aller » au passé simple. | alla | allait | allèrent
 -- corrige
 Le roi fit un discours. → fit | ask=À quel temps est « fit » ? | fill= | Au passé simple de faire, 3e personne du singulier. | Au présent de faire. | À l’imparfait de faire.
-Les soldats allèrent au combat. → allèrent | ask=À quel temps est « allèrent » ? | fill= | Au passé simple de aller, 3e personne du pluriel. | À l’imparfait de aller. | Au futur de aller.
+Les soldats allèrent au combat. → allèrent | ask=À quel temps est « allèrent » ? | fill= | Au passé simple d’aller, 3e personne du pluriel. | À l’imparfait d’aller. | Au futur d’aller.
 Le géant vint au village. → vint | ask=À quel temps est « vint » ? | fill= | Au passé simple de venir, 3e personne du singulier. | Au présent de venir. | Au futur de venir.
 Les enfants virent un loup. → virent | ask=À quel temps est « virent » ? | fill= | Au passé simple de voir, 3e personne du pluriel. | Au présent de voir. | À l’imparfait de voir.
 Le chevalier prit son épée. → prit | ask=À quel temps est « prit » ? | fill= | Au passé simple de prendre, 3e personne du singulier. | Au présent de prendre. | Au passé composé de prendre.

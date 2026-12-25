@@ -324,33 +324,33 @@ Nina dessine une étoile dorée. | ask=Pourquoi « dorée » s’écrit-il ainsi
 Le bébé tient un hochet bleu. | ask=Pourquoi « bleu » s’écrit-il sans e ? | hint=Je cherche le nom, puis je regarde s’il est masculin ou féminin. | fill= | Parce que « hochet » est masculin. | Parce que « hochet » est féminin. | Parce que « hochet » est au pluriel.
 == Des féminins qui changent | ch | ask=Complète avec l’adjectif qui convient. | fill=pr
 -- aide
-Tom porte une chemise ___ . | hint=Au féminin, « blanc » devient « blanche ». | blanche | blanc | blancs
-Nous suivons une route ___ . | hint=Au féminin, « long » devient « longue ». | longue | long | longs
-Il prépare une tarte ___ . | hint=Au féminin, « délicieux » devient « délicieuse ». | délicieuse | délicieux | délicieuses
-Samir mange une pomme ___ . | hint=Au féminin, « frais » devient « fraîche ». | fraîche | frais | fraîches
-Elle regarde une photo ___ . | hint=Au féminin, « ancien » devient « ancienne » : la consonne se double. | ancienne | ancien | anciens
-Nina verse une crème ___ . | hint=Au féminin, « épais » devient « épaisse » : la consonne se double. | épaisse | épais | épaisses
+Tom porte une chemise ___ . | hint=Au féminin, -c devient -che. | blanche | blanc | blancs
+Nous suivons une route ___ . | hint=Au féminin, -g devient -gue. | longue | long | longs
+Il prépare une tarte ___ . | hint=Au féminin, -eux devient -euse. | délicieuse | délicieux | délicieuses
+Samir mange une pomme ___ . | hint=Au féminin, -ais devient -aîche. | fraîche | frais | fraîches
+Elle regarde une photo ___ . | hint=Au féminin, la consonne se double, puis e. | ancienne | ancien | anciens
+Nina verse une crème ___ . | hint=Au féminin, la consonne se double, puis e. | épaisse | épais | épaisses
 -- seul
-Léo boit une ___ limonade. | hint=Au féminin, « bon » devient « bonne » : la consonne se double. | bonne | bon | bons
-Elle caresse une chatte ___ . | hint=Au féminin, « curieux » devient « curieuse ». | curieuse | curieux | curieuses
-Il admire une danseuse ___ . | hint=Au féminin, « joyeux » devient « joyeuse ». | joyeuse | joyeux | joyeuses
-Nous avons une voisine ___ . | hint=Au féminin, « sérieux » devient « sérieuse ». | sérieuse | sérieux | sérieuses
-Elle lit une histoire ___ . | hint=Au féminin, « long » devient « longue ». | longue | long | longs
-Elle porte une ___ robe. | hint=Au féminin, « nouveau » devient « nouvelle ». | nouvelle | nouveau | nouvelles
+Léo boit une ___ limonade. | hint=Au féminin, la consonne se double, puis e. | bonne | bon | bons
+Elle caresse une chatte ___ . | hint=Au féminin, -eux devient -euse. | curieuse | curieux | curieuses
+Il admire une danseuse ___ . | hint=Au féminin, -eux devient -euse. | joyeuse | joyeux | joyeuses
+Nous avons une voisine ___ . | hint=Au féminin, -eux devient -euse. | sérieuse | sérieux | sérieuses
+Elle lit une histoire ___ . | hint=Au féminin, -g devient -gue. | longue | long | longs
+Elle porte une ___ robe. | hint=Au féminin, -eau devient -elle. | nouvelle | nouveau | nouvelles
 Ma grand-mère est une femme ___ . | hint=-f devient -ve. | sportive | sportif | sportives
 Ce soir, c’est la ___ fois. | hint=-er devient -ère. | dernière | dernier | derniers
 Une valise ___ se porte facilement. | hint=-er devient -ère. | légère | léger | légers
-Nina a une chatte ___ . | hint=Au féminin, « roux » devient « rousse ». | rousse | roux | rousses
-Cette réponse est ___ . | hint=Au féminin, « faux » devient « fausse ». | fausse | faux | fausses
-Il habite une ___ maison. | hint=Au féminin, « vieux » devient « vieille ». | vieille | vieux | vieilles
+Nina a une chatte ___ . | hint=Au féminin, -x devient -sse. | rousse | roux | rousses
+Cette réponse est ___ . | hint=Au féminin, -x devient -sse. | fausse | faux | fausses
+Il habite une ___ maison. | hint=Au féminin, -ieux devient -ieille. | vieille | vieux | vieilles
 La reine est une femme ___ . | hint=-el : la consonne se double, puis e. | cruelle | cruel | cruels
 Ma sœur est très ___ . | hint=-f devient -ve. | active | actif | actives
 Elle a gagné la ___ place. | hint=-er devient -ère. | première | premier | premiers
 Une ___ bête s’enfuit. | hint=-eux devient -euse. | peureuse | peureux | peureuses
 Une chèvre ___ ne fait aucun bruit. | hint=-et : la consonne se double, puis e. | muette | muet | muettes
 La fillette est ___ de son dessin. | hint=-er devient -ère. | fière | fier | fiers
-Une branche ___ craque. | hint=Au féminin, « sec » devient « sèche ». | sèche | sec | sèches
-Une ___ princesse danse. | hint=Au féminin, « beau » devient « belle ». | belle | beau | belles
+Une branche ___ craque. | hint=Au féminin, -ec devient -èche. | sèche | sec | sèches
+Une ___ princesse danse. | hint=Au féminin, -eau devient -elle. | belle | beau | belles
 -- corrige
 vif → vive | ask=Comment se forme ce féminin ? | hint=Compare la fin du masculin et du féminin. | fill= | -f devient -ve. | La consonne se double. | -x devient -se.
 jaloux → jalouse | ask=Comment se forme ce féminin ? | hint=Compare la fin du masculin et du féminin. | fill= | -x devient -se. | -f devient -ve. | -er devient -ère.
@@ -407,7 +407,7 @@ mes bottes noires | ask=Avec quel mot « noires » s’accorde-t-il ? | hint=L�
 ce garçon curieux | ask=Pourquoi « curieux » s’écrit-il ainsi ? | hint=Je cherche le nom noyau, puis je regarde son genre et son nombre. | fill= | Parce que « garçon » est masculin singulier. | Parce que « garçon » est féminin pluriel. | Parce que « garçon » est féminin singulier.
 Elle prépare des gâteaux ___. | hint=Le nom noyau « gâteaux » est masculin pluriel : l’adjectif s’accorde avec lui. | sucrés | sucré | sucrée
 la porte lourde | ask=Avec quel mot « lourde » s’accorde-t-il ? | hint=L’adjectif prend le genre et le nombre du nom noyau. | fill= | porte | la | lourde
-nos neuves chaussures | ask=Pourquoi « neuves » s’écrit-il ainsi ? | hint=Je cherche le nom noyau, puis je regarde son genre et son nombre. | fill= | Parce que « chaussures » est féminin pluriel. | Parce que « chaussures » est masculin pluriel. | Parce que « chaussures » est féminin singulier.
+nos chaussures neuves | ask=Pourquoi « neuves » s’écrit-il ainsi ? | hint=Je cherche le nom noyau, puis je regarde son genre et son nombre. | fill= | Parce que « chaussures » est féminin pluriel. | Parce que « chaussures » est masculin pluriel. | Parce que « chaussures » est féminin singulier.
 Nina caresse ses chattes ___ . | hint=Le nom noyau « chattes » est féminin pluriel : l’adjectif s’accorde avec lui. | grises | gris | grise
 Hugo porte un pull ___ . | hint=Le nom noyau « pull » est masculin singulier : l’adjectif s’accorde avec lui. | rayé | rayée | rayés
 Les ___ montagnes sont enneigées. | hint=Le nom noyau « montagnes » est féminin pluriel : l’adjectif s’accorde avec lui. | hautes | haute | hauts

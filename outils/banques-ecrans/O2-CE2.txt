@@ -29,7 +29,7 @@
 — | x=rang | g | n | r
 -- corrige
 — | x=lourd | d | r | l
-— | x=haut | t | h | u
+— | x=haut | t | a | u
 — | x=épais | s | p | i
 — | x=camp | p | m | c
 — | x=chant | t | n | c
@@ -88,7 +88,7 @@ le ven___ | t | d | s
 un pla___ | t | d | s
 le plom___ | b | p | d
 un outi___ | l | t | s
-le por___ | c | t | s
+la viande de por___ | c | t | s
 le hau___ | t | d | s
 un fago___ | t | d | s
 un bavar___ | d | t | s

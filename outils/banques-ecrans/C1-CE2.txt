@@ -72,12 +72,12 @@ Je ___ une lettre à mamie. | poste | postes | postent
 Mon frère ___ ses jouets. | prête | prêtes | prêtent
 == Je trouve l’infinitif | ch
 -- aide
-— | ask=Quel est l’infinitif de « nous mangeons » ? | hint=L’infinitif se termine par -er : manger. | manger | mangeons | mange
-— | ask=Quel est l’infinitif de « tu ranges » ? | hint=L’infinitif se termine par -er : ranger. | ranger | ranges | rangez
-— | ask=Quel est l’infinitif de « elle saute » ? | hint=L’infinitif se termine par -er : sauter. | sauter | saute | sautent
-— | ask=Quel est l’infinitif de « vous dessinez » ? | hint=L’infinitif se termine par -er : dessiner. | dessiner | dessinez | dessine
-— | ask=Quel est l’infinitif de « ils regardent » ? | hint=L’infinitif se termine par -er : regarder. | regarder | regardent | regarde
-— | ask=Quel est l’infinitif de « tu as » ? | hint=C’est le verbe avoir. | avoir | as | ai
+— | ask=Quel est l’infinitif de « nous mangeons » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | manger | mangeons | mange
+— | ask=Quel est l’infinitif de « tu ranges » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | ranger | ranges | rangez
+— | ask=Quel est l’infinitif de « elle saute » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | sauter | saute | sautent
+— | ask=Quel est l’infinitif de « vous dessinez » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | dessiner | dessinez | dessine
+— | ask=Quel est l’infinitif de « ils regardent » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | regarder | regardent | regarde
+— | ask=Quel est l’infinitif de « tu as » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | avoir | as | ai
 -- seul
 — | ask=Quel est l’infinitif de « je marche » ? | marcher | marche | marches
 — | ask=Quel est l’infinitif de « nous sommes » ? | être | sommes | sont
@@ -100,12 +100,12 @@ Mon frère ___ ses jouets. | prête | prêtes | prêtent
 — | ask=Quel est l’infinitif de « nous allons » ? | aller | allons | va
 — | ask=Quel est l’infinitif de « ils font » ? | faire | font | fait
 -- corrige
-— | ask=Quel est l’infinitif de « il a » ? | hint=C’est le verbe avoir. | avoir | a | as
-— | ask=Quel est l’infinitif de « je suis » ? | hint=C’est le verbe être. | être | suis | es
-— | ask=Quel est l’infinitif de « tu vas » ? | hint=C’est le verbe aller. | aller | vas | va
-— | ask=Quel est l’infinitif de « elle fait » ? | hint=C’est le verbe faire. | faire | fait | font
-— | ask=Quel est l’infinitif de « vous dites » ? | hint=C’est le verbe dire. | dire | dites | dit
-— | ask=Quel est l’infinitif de « ils prennent » ? | hint=C’est le verbe prendre. | prendre | prennent | prend
+— | ask=Quel est l’infinitif de « il a » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | avoir | a | as
+— | ask=Quel est l’infinitif de « je suis » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | être | suis | es
+— | ask=Quel est l’infinitif de « tu vas » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | aller | vas | va
+— | ask=Quel est l’infinitif de « elle fait » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | faire | fait | font
+— | ask=Quel est l’infinitif de « vous dites » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | dire | dites | dit
+— | ask=Quel est l’infinitif de « ils prennent » ? | hint=Je dis « il faut… » devant le verbe : je trouve l’infinitif. | prendre | prennent | prend
 == Le 1er groupe : -er | ch | ask=Complète avec le verbe au présent. | fill=t | hint=1er groupe : -e, -es, -e, -ons, -ez, -ent.
 -- aide
 Je ___ mon goûter. | hint=Avec « je » : -e. | prépare | prépares | préparent

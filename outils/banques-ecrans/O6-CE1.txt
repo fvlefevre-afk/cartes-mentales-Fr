@@ -63,7 +63,7 @@ la via___de | n | m
 i___viter | n | m
 le me___ton | n | m
 une pe___dule | n | m
-un ca___ard | n | m
+une de___t | n | m
 -- corrige
 une orange | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
 le pantalon | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
@@ -74,12 +74,12 @@ vendre | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a u
 
 == Je prouve | ch | hint=Je regarde la lettre qui suit.
 -- aide
-un conte | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un t : ni b ni p. | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-le matin | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Rien après le n : ni b ni p. | Rien après le n : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-le linge | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un g : ni b ni p. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-embrasser | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Après le m, il y a un b. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
-penser | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un s : ni b ni p. | Après le n, il y a un s : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-trembler | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Après le m, il y a un b. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+un conte | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+le matin | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Rien après le n : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+le linge | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+embrasser | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+penser | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le n, il y a un s : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+trembler | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
 -- seul
 tendre | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un d : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
 content | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.

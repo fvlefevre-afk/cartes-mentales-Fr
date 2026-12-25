@@ -1,20 +1,20 @@
-== Le même début | ch | hint=Je cherche le même début.
+== Le même début | ch | hint=Je cherche un mot qui parle de la même chose.
 -- aide
-— | ask=Quel mot est de la famille de « lait » ? laid, laitier, lapin | hint=« laitier » : on entend « lait » dedans, et ça parle de la même chose. | laitier | laid | lapin
-— | ask=Quel mot est de la famille de « jardin » ? jardinier, jarre, jaune | hint=« jardinier » : on entend « jardin » dedans, et ça parle de la même chose. | jardinier | jaune | jarre
-— | ask=Quel mot est de la famille de « fleur » ? fleuriste, fleuve, flèche | hint=« fleuriste » : on entend « fleur » dedans, et ça parle de la même chose. | fleuriste | flèche | fleuve
-— | ask=Quel mot est de la famille de « ours » ? oublier, ourson, outil | hint=« ourson » : on entend « ours » dedans, et ça parle de la même chose. | ourson | outil | oublier
-— | ask=Quel mot est de la famille de « neige » ? enneigé, nappe, nez | hint=« enneigé » : on entend « neige » dedans, et ça parle de la même chose. | enneigé | nez | nappe
-— | ask=Quel mot est de la famille de « boulanger » ? boulangerie, boule, bouleau | hint=« boulangerie » : on entend « boulanger » dedans, et ça parle de la même chose. | boulangerie | boule | bouleau
+— | ask=Quel mot est de la famille de « lait » ? laid, laitier, lapin | hint=Il vend du lait. | laitier | laid | lapin
+— | ask=Quel mot est de la famille de « jardin » ? jardinier, jarre, jaune | hint=Il travaille au jardin. | jardinier | jaune | jarre
+— | ask=Quel mot est de la famille de « fleur » ? fleuriste, fleuve, flèche | hint=Elle vend des fleurs. | fleuriste | flèche | fleuve
+— | ask=Quel mot est de la famille de « ours » ? oublier, ourson, outil | hint=C’est un petit ours. | ourson | outil | oublier
+— | ask=Quel mot est de la famille de « neige » ? enneigé, nappe, nez | hint=Tout couvert de neige. | enneigé | nez | nappe
+— | ask=Quel mot est de la famille de « boulanger » ? boulangerie, boule, bouleau | hint=J’y achète mon pain. | boulangerie | boule | bouleau
 -- seul
 — | ask=Quel mot est de la famille de « chant » ? champ, chanteur, chat | chanteur | chat | champ
 — | ask=Quel mot est de la famille de « dormir » ? dorer, dortoir, dos | dortoir | dos | dorer
-— | ask=Quel mot est de la famille de « lire » ? lecture, lion, lit | lecture | lit | lion
+— | ask=Quel mot est de la famille de « lire » ? lecture, lion, litre | lecture | litre | lion
 — | ask=Quel mot est de la famille de « poisson » ? poire, poison, poissonnier | poissonnier | poison | poire
 — | ask=Quel mot est de la famille de « soleil » ? ensoleillé, sol, soldat | ensoleillé | sol | soldat
 — | ask=Quel mot est de la famille de « sable » ? ensablé, sabre, salade | ensablé | sabre | salade
 — | ask=Quel mot est de la famille de « terre » ? tarte, terrain, terrible | terrain | terrible | tarte
-— | ask=Quel mot est de la famille de « lune » ? lunaire, lundi, lunettes | lunaire | lunettes | lundi
+— | ask=Quel mot est de la famille de « lune » ? luge, lunaire, lutin | lunaire | lutin | luge
 — | ask=Quel mot est de la famille de « mer » ? marin, merle, mère | marin | mère | merle
 — | ask=Quel mot est de la famille de « jour » ? joue, jouet, journée | journée | joue | jouet
 — | ask=Quel mot est de la famille de « glace » ? glacier, gland, glisser | glacier | glisser | gland
@@ -22,7 +22,7 @@
 — | ask=Quel mot est de la famille de « lapin » ? lacet, lampe, lapereau | lapereau | lampe | lacet
 — | ask=Quel mot est de la famille de « nuage » ? nuageux, nuit, nul | nuageux | nuit | nul
 — | ask=Quel mot est de la famille de « froid » ? fromage, front, refroidir | refroidir | fromage | front
-— | ask=Quel mot est de la famille de « patin » ? patinoire, patte, pâtes | patinoire | patte | pâtes
+— | ask=Quel mot est de la famille de « patin » ? patate, patinoire, pâtes | patinoire | patate | pâtes
 — | ask=Quel mot est de la famille de « école » ? écolier, écorce, écouter | écolier | écorce | écouter
 — | ask=Quel mot est de la famille de « fer » ? ferme, fermer, ferraille | ferraille | ferme | fermer
 — | ask=Quel mot est de la famille de « chaud » ? chauffer, chausson, chauve | chauffer | chausson | chauve
@@ -32,20 +32,20 @@
 — | ask=Quel mot est de la famille de « peindre » ? peigne, peine, peinture | peinture | peigne | peine
 — | ask=Quel mot est de la famille de « nager » ? nageur, nappe, neige | nageur | neige | nappe
 — | ask=Quel mot est de la famille de « dessin » ? dessert, dessiner, dessous | dessiner | dessous | dessert
-— | ask=Quel mot est de la famille de « pied » ? pie, piège, piéton | piéton | pie | piège
+— | ask=Quel mot est de la famille de « pied » ? pie, pierre, piéton | piéton | pie | pierre
 — | ask=Quel mot est de la famille de « coiffer » ? coffre, coiffeur, coin | coiffeur | coin | coffre
 
 == Nom et verbe | ch | hint=Je cherche le même début.
 -- aide
-— | ask=Quel verbe est de la famille de « un saut » ? | hint=« un saut » → « sauter » : la même famille. | sauter | sortir | saler
-— | ask=Quel verbe est de la famille de « une danse » ? | hint=« une danse » → « danser » : la même famille. | danser | dormir | dîner
-— | ask=Quel verbe est de la famille de « un jeu » ? | hint=« un jeu » → « jouer » : la même famille. | jouer | jeter | jurer
-— | ask=Quel verbe est de la famille de « un dessin » ? | hint=« un dessin » → « dessiner » : la même famille. | dessiner | descendre | dessert
-— | ask=Quel verbe est de la famille de « un cri » ? | hint=« un cri » → « crier » : la même famille. | crier | cuire | creuser
-— | ask=Quel verbe est de la famille de « un vol » ? | hint=« un vol » → « voler » : la même famille. | voler | voir | vendre
+— | ask=Quel verbe est de la famille de « un saut » ? | hint=Quand je fais un saut, je… | sauter | sortir | saler
+— | ask=Quel verbe est de la famille de « une danse » ? | hint=Quand je fais une danse, je… | danser | dormir | dîner
+— | ask=Quel verbe est de la famille de « un jeu » ? | hint=Quand je fais un jeu, je… | jouer | jeter | jurer
+— | ask=Quel verbe est de la famille de « un dessin » ? | hint=Quand je fais un dessin, je… | dessiner | descendre | dormir
+— | ask=Quel verbe est de la famille de « un cri » ? | hint=Quand je pousse un cri, je… | crier | cuire | creuser
+— | ask=Quel verbe est de la famille de « un vol » ? | hint=Que fait l’oiseau dans le ciel ? | voler | voir | vendre
 -- seul
 — | ask=Quel verbe est de la famille de « une nage » ? | nager | neiger | nouer
-— | ask=Quel verbe est de la famille de « un rire » ? | rire | rouler | rêver
+— | ask=Quel verbe est de la famille de « un voyage » ? | voyager | verser | vider
 — | ask=Quel verbe est de la famille de « une glissade » ? | glisser | gonfler | gagner
 — | ask=Quel verbe est de la famille de « un lavage » ? | laver | lever | lancer
 — | ask=Quel verbe est de la famille de « une course » ? | courir | coudre | coller
@@ -59,7 +59,7 @@
 — | ask=Quel verbe est de la famille de « un appel » ? | appeler | apporter | attendre
 — | ask=Quel verbe est de la famille de « un nettoyage » ? | nettoyer | noter | nager
 — | ask=Quel verbe est de la famille de « une cuisson » ? | cuire | cueillir | courir
-— | ask=Quel verbe est de la famille de « un sourire » ? | sourire | souffler | sortir
+— | ask=Quel verbe est de la famille de « une brosse » ? | brosser | briller | brûler
 — | ask=Quel verbe est de la famille de « une pêche » ? | pêcher | peser | percer
 — | ask=Quel verbe est de la famille de « un rangement » ? | ranger | rêver | rougir
 — | ask=Quel verbe est de la famille de « une lecture » ? | lire | lier | lever
@@ -100,7 +100,7 @@
 — | ask=Le contraire de « lacer » | délacer | relacer | lancer
 — | ask=Le contraire de « brancher » | débrancher | rebrancher | branche
 — | ask=Écrire de nouveau : quel mot ? | réécrire | décrire | crier
-— | ask=Le contraire de « poser » un tableau | déposer | reposer | poser
+— | ask=Le contraire de « rouler » le tapis | dérouler | enrouler | rouleau
 -- corrige
 — | ask=Le contraire de « clouer » | déclouer | reclouer | clou
 — | ask=Le contraire de « coudre » | découdre | recoudre | courir
@@ -109,14 +109,14 @@
 — | ask=Chauffer de nouveau : quel mot ? | réchauffer | déchausser | chauve
 — | ask=Le contraire de « ficeler » | déficeler | reficeler | ficelle
 
-== Je m’entraîne encore | ch | hint=Je cherche le même début.
+== Je m’entraîne encore | ch | hint=Je cherche un mot qui parle de la même chose.
 -- aide
-— | ask=Quel mot est de la famille de « cuisine » ? cuisinier, cuisse, cuivre | hint=« cuisinier » : on entend « cuisine » dedans, et ça parle de la même chose. | cuisinier | cuisse | cuivre
-— | ask=Quel mot est de la famille de « voler » ? envol, volcan, volet | hint=« envol » : on entend « voler » dedans, et ça parle de la même chose. | envol | volet | volcan
-— | ask=Quel mot est de la famille de « roi » ? roue, roux, royaume | hint=« royaume » : on entend « roi » dedans, et ça parle de la même chose. | royaume | roue | roux
-— | ask=Quel mot est de la famille de « porte » ? porc, portail, portrait | hint=« portail » : on entend « porte » dedans, et ça parle de la même chose. | portail | portrait | porc
-— | ask=Quel mot est de la famille de « garde » ? gardien, gare, gâteau | hint=« gardien » : on entend « garde » dedans, et ça parle de la même chose. | gardien | gare | gâteau
-— | ask=Quel mot est de la famille de « sel » ? saler, selle, semaine | hint=« saler » : on entend « sel » dedans, et ça parle de la même chose. | saler | selle | semaine
+— | ask=Quel mot est de la famille de « cuisine » ? cuisinier, cuisse, cuivre | hint=Il travaille à la cuisine. | cuisinier | cuisse | cuivre
+— | ask=Quel mot est de la famille de « voler » ? envol, voiture, volcan | hint=L’oiseau quitte sa branche. | envol | voiture | volcan
+— | ask=Quel mot est de la famille de « roi » ? roue, roux, royaume | hint=C’est le pays du roi. | royaume | roue | roux
+— | ask=Quel mot est de la famille de « porte » ? porc, portail, portrait | hint=C’est une grande porte. | portail | portrait | porc
+— | ask=Quel mot est de la famille de « garde » ? gardien, gare, gâteau | hint=Il garde la maison. | gardien | gare | gâteau
+— | ask=Quel mot est de la famille de « sel » ? saler, selle, semaine | hint=Mettre du sel. | saler | selle | semaine
 -- seul
 — | ask=Quel mot est de la famille de « riz » ? rire, rivière, rizière | rizière | rire | rivière
 — | ask=Quel mot est de la famille de « fruit » ? frite, front, fruitier | fruitier | frite | front

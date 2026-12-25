@@ -1,11 +1,11 @@
 == Je trouve l’infinitif | ch | ask=Quel est l’infinitif du verbe ? | hint=L’infinitif est le nom du verbe : je dis « il faut… ».
 -- aide
-Nous dansons. | hint=Il faut danser. | danser | dansons | dansez
-Ils font du vélo. | hint=Il faut faire. | faire | font | fait
-Tu prendras le bus. | hint=Il faut prendre. | prendre | prendras | prends
-Je jouais dehors. | hint=Il faut jouer. | jouer | jouais | joue
-Elle a mangé. | hint=Il faut manger. | manger | mangé | mange
-Vous venez. | hint=Il faut venir. | venir | venez | vient
+Nous dansons. | danser | dansons | dansez
+Ils font du vélo. | faire | font | fait
+Tu prendras le bus. | prendre | prendras | prends
+Je jouais dehors. | jouer | jouais | joue
+Elle a mangé. | manger | mangé | mange
+Vous venez. | venir | venez | vient
 -- seul
 Nous allons au marché. | aller | allons | va
 Il dit bonjour. | dire | dit | dis
@@ -36,12 +36,12 @@ Je peux sortir. → pouvoir | ask=Quel est l’infinitif de « peux » ? Pourquo
 Vous direz la vérité. → dire | ask=Pourquoi ? | On dit « il faut dire ». | C’est la forme conjuguée. | « direz » est l’infinitif.
 == Radical et terminaison | ch | ask=Comment le verbe est-il coupé ? | hint=Le radical vient de l’infinitif ; la terminaison change avec la personne et le temps.
 -- aide
-nous chantons | hint=chanter : radical chant, terminaison -ons. | chant + ons | chan + tons | chanto + ns
-vous jouiez | hint=jouer : radical jou, terminaison -iez. | jou + iez | joui + ez | jo + uiez
-ils dansent | hint=danser : radical dans, terminaison -ent. | dans + ent | danse + nt | dan + sent
-tu marchais | hint=marcher : radical march, terminaison -ais. | march + ais | marcha + is | mar + chais
-je parle | hint=parler : radical parl, terminaison -e. | parl + e | par + le | pa + rle
-elle regardait | hint=regarder : radical regard, terminaison -ait. | regard + ait | regarda + it | regar + dait
+nous chantons | hint=L’infinitif est « chanter » : le radical est devant -er. | chant + ons | chan + tons | chanto + ns
+vous jouiez | hint=L’infinitif est « jouer » : le radical est devant -er. | jou + iez | joui + ez | jo + uiez
+ils dansent | hint=L’infinitif est « danser » : le radical est devant -er. | dans + ent | danse + nt | dan + sent
+tu marchais | hint=L’infinitif est « marcher » : le radical est devant -er. | march + ais | marcha + is | mar + chais
+je parle | hint=L’infinitif est « parler » : le radical est devant -er. | parl + e | par + le | pa + rle
+elle regardait | hint=L’infinitif est « regarder » : le radical est devant -er. | regard + ait | regarda + it | regar + dait
 -- seul
 nous cherchons | cherch + ons | cher + chons | cherc + hons
 vous lavez | lav + ez | la + vez | lave + z
@@ -57,7 +57,7 @@ je comptais | compt + ais | compta + is | comp + tais
 il pleure | pleur + e | pleu + re | ple + ure
 nous gagnions | gagn + ions | gagni + ons | gag + nions
 vous rentrez | rentr + ez | ren + trez | rentre + z
-ils nageaient | nag + eaient | nage + aient | na + geaient
+ils jouaient | jou + aient | joua + ient | jo + uaient
 tu aimais | aim + ais | aima + is | ai + mais
 je ferme | ferm + e | fer + me | fe + rme
 elle sautait | saut + ait | sauta + it | sau + tait
@@ -72,12 +72,12 @@ je regarde → regard + e | ask=Pourquoi ? | regard vient de regarder ; -e va av
 elle parlait → parl + ait | ask=Pourquoi ? | parl vient de parler ; -ait va avec elle à l’imparfait. | parl est la terminaison. | -ait vient de l’infinitif.
 == Quel temps ? | ch | ask=À quel temps est le verbe ? | hint=-ais, -ait, -ions, -iez, -aient : imparfait. -rai, -ras, -ra, -rons, -rez, -ront : futur. Aujourd’hui : présent.
 -- aide
-Nous jouions. | hint=-ions : imparfait. | imparfait | présent | futur
-Tu chanteras. | hint=-ras : futur. | futur | présent | imparfait
-Ils dansent. | hint=-ent, maintenant : présent. | présent | imparfait | futur
-Je marchais. | hint=-ais : imparfait. | imparfait | futur | présent
-Vous parlerez. | hint=-rez : futur. | futur | imparfait | présent
-Elle regarde. | hint=maintenant : présent. | présent | futur | imparfait
+Nous jouions. | hint=Je regarde la terminaison : -ions. | imparfait | présent | futur
+Tu chanteras. | hint=Je regarde la terminaison : -ras. | futur | présent | imparfait
+Ils dansent. | hint=On peut dire : « En ce moment, ils dansent. » | présent | imparfait | futur
+Je marchais. | hint=Je regarde la terminaison : -ais. | imparfait | futur | présent
+Vous parlerez. | hint=Je regarde la terminaison : -rez. | futur | imparfait | présent
+Elle regarde. | hint=On peut dire : « En ce moment, elle regarde. » | présent | futur | imparfait
 -- seul
 Il cherchait. | imparfait | présent | futur
 Nous rangerons. | futur | imparfait | présent
@@ -108,12 +108,12 @@ Vous marcherez. → futur | ask=Pourquoi ? | La terminaison -rez est celle du fu
 Elle regardait. → imparfait | ask=Pourquoi ? | La terminaison -ait est celle de l’imparfait. | La terminaison -ra est celle de l’imparfait. | La terminaison -e est celle de l’imparfait.
 == Le groupe du verbe | ch | ask=À quel groupe appartient ce verbe ? | hint=1er groupe : infinitif en -er (sauf aller). 3e groupe : verbes irréguliers.
 -- aide
-chanter | hint=Infinitif en -er : 1er groupe. | 1er groupe | 3e groupe
-prendre | hint=L’infinitif ne finit pas par -er : 3e groupe. | 3e groupe | 1er groupe
+chanter | hint=L’infinitif finit par -er, et ce n’est pas aller. | 1er groupe | 3e groupe
+prendre | hint=L’infinitif ne finit pas par -er. | 3e groupe | 1er groupe
 aller | hint=aller finit par -er, mais il est irrégulier : je vais, nous allons. | 3e groupe | 1er groupe
-jouer | hint=Infinitif en -er : 1er groupe. | 1er groupe | 3e groupe
-venir | hint=L’infinitif ne finit pas par -er : 3e groupe. | 3e groupe | 1er groupe
-parler | hint=Infinitif en -er : 1er groupe. | 1er groupe | 3e groupe
+jouer | hint=L’infinitif finit par -er, et ce n’est pas aller. | 1er groupe | 3e groupe
+venir | hint=L’infinitif ne finit pas par -er. | 3e groupe | 1er groupe
+parler | hint=L’infinitif finit par -er, et ce n’est pas aller. | 1er groupe | 3e groupe
 -- seul
 danser | 1er groupe | 3e groupe
 nous faisons → faire | 3e groupe | 1er groupe

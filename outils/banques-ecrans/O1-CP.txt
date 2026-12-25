@@ -74,12 +74,12 @@ le lundi | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a
 
 == Je vérifie | ch | hint=Je regarde la lettre qui suit.
 -- aide
-embrasser | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Après le m, il y a un b. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
-un singe | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un g : ni b ni p. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-impatient | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Après le m, il y a un p. | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
-une fontaine | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un t : ni b ni p. | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-important | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Après le m, il y a un p. | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
-une orange | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Après le n, il y a un g : ni b ni p. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+embrasser | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Regarde bien la lettre après le m. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+un singe | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Regarde bien la lettre après le n. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+impatient | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Regarde bien la lettre après le m. | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+une fontaine | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Regarde bien la lettre après le n. | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+important | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Regarde bien la lettre après le m. | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
+une orange | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Regarde bien la lettre après le n. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
 -- seul
 une tempête | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a un p. | Après le m, il y a un t. | On écrit toujours m.
 tendre | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un d : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.

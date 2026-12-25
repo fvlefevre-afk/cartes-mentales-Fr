@@ -111,10 +111,10 @@ une impression | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | ss est entr
 
 == Le verbe m’aide | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Je pense au verbe.
 -- aide
-respirer → la respira___ | hint=Un verbe en -er : -tion. | tion | sion | ssion
+respirer → la respira___ | hint=Un verbe en -er, souvent : -tion. | tion | sion | ssion
 diviser → une divi___ | hint=Diviser : s se lit « z ». | sion | tion | ssion
 émettre → une émi___ | hint=-mettre donne -mission. | ssion | tion | sion
-réparer → une répara___ | hint=Un verbe en -er : -tion. | tion | sion | ssion
+réparer → une répara___ | hint=Un verbe en -er, souvent : -tion. | tion | sion | ssion
 exploser → une explo___ | hint=Exploser : s se lit « z ». | sion | tion | ssion
 discuter → une discu___ | hint=Entre deux voyelles, ss se lit « s ». | ssion | tion | sion
 -- seul

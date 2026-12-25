@@ -67,7 +67,7 @@ Le miroir répondait toujours vrai, même quand la vérité blessait. | ask=Quel
 Le héros, fatigué, regarda son allié terrasser le monstre à sa place. | ask=Pourquoi est-ce un défaut ? | L’allié doit aider, pas remplacer le héros. | L’allié ne doit jamais rencontrer le monstre. | Le héros ne doit jamais être fatigué.
 L’adversaire voulait la source, car son propre peuple manquait d’eau. | ask=Qu’est-ce que cela apporte au conte ? | Le méchant devient plus humain. | Le méchant devient invincible. | Le héros devient inutile.
 Le conte compte neuf alliés, dont six ne disent rien et ne font rien. | ask=Que faut-il faire ? | garder ceux qui jouent un rôle | en ajouter un dixième | leur donner le même prénom
-La vieille femme n’aida que celui qui l’avait saluée. | ask=Que récompense-t-elle ? | la politesse du cadet | la richesse du cadet | la force du cadet
+La vieille femme n’aida que celui qui l’avait saluée. | ask=Que récompense-t-elle ? | la politesse | la richesse | la force
 Le pêcheur relâcha le poisson, sans savoir qu’il était enchanté. | ask=Pourquoi est-ce important qu’il ne le sache pas ? | Sa bonté est sincère. | Sa bonté est calculée. | Il a mal regardé son filet.
 — | ask=Pourquoi un héros trop fort est-il moins intéressant ? | On ne tremble jamais pour lui. | On tremble tout le temps pour lui. | On ne comprend pas sa quête.
 == De plus en plus difficile | ch | ask=Quelle suite convient le mieux ? | hint=Trois essais : deux échecs, puis une réussite. Les mots se répètent, la difficulté augmente, la troisième fois surprend.

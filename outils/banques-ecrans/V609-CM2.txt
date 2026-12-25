@@ -64,19 +64,19 @@ L’outil du peintre pour mélanger les couleurs est la ___. | palette | spatule
 Une peinture faite avec de l’eau et des couleurs fines est une ___. | aquarelle | fresque | sculpture
 Le seigneur vivait dans un ___. | château fort | gratte-ciel | igloo
 -- corrige
-La source d’un fleuve. | ask=Qu’est-ce que la source ? | fill= | hint=Où il naît. | l’endroit où il naît | l’endroit où il se jette | sa rive
-Un animal carnivore. | ask=Que mange un carnivore ? | fill= | hint=carne = viande. | de la viande | des plantes | de tout
-Le produit de 4 × 5. | ask=Qu’est-ce qu’un produit en mathématiques ? | fill= | hint=La multiplication. | le résultat d’une multiplication | le résultat d’une addition | un objet vendu
-Une décennie. | ask=Combien d’années ? | fill= | hint=déci = dix. | 10 | 100 | 1 000
+La source d’un fleuve. | ask=Qu’est-ce que la source ? | fill= | hint=Le fleuve commence là. | l’endroit où il naît | l’endroit où il se jette | sa rive
+Un animal carnivore. | ask=Que mange un carnivore ? | fill= | hint=Le lion est carnivore. | de la viande | des plantes | de tout
+Le produit de 4 × 5. | ask=Qu’est-ce qu’un produit en mathématiques ? | fill= | hint=4 × 5 = 20 : 20 est le produit. | le résultat d’une multiplication | le résultat d’une addition | un objet vendu
+Une décennie. | ask=Combien d’années ? | fill= | hint=En latin, decem = dix. | 10 | 100 | 1 000
 Une presqu’île. | ask=Qu’est-ce qu’une presqu’île ? | fill= | hint=presque une île. | une terre presque entourée d’eau | une île | un lac
 La rotation de la Terre. | ask=Combien de temps dure une rotation de la Terre ? | fill= | hint=Un jour et une nuit. | un jour | une année | un mois
 == Les nuances | ch | ask=Quel verbe convient le mieux ? | fill=hl | hint=Ces verbes ont un sens proche, mais chacun a une nuance : je choisis celui qui va exactement avec la phrase.
 -- aide
 Le savant ___ les cellules au microscope. | hint=Regarder avec attention, pour étudier. | observe | aperçoit | épie
-Au loin, j’___ un bateau. | hint=Voir un court instant, de loin. | aperçois | contemple | observe
+Un court instant, on ___ un bateau au loin. | hint=Voir à peine, de loin. | aperçoit | contemple | observe
 Le détective ___ le suspect sans être vu. | hint=Surveiller en cachette. | épie | contemple | aperçoit
 Assis sur la falaise, il ___ le coucher du soleil. | hint=Regarder longtemps avec admiration. | contemple | épie | aperçoit
-Il ___ son ami à l’oreille. | hint=Parler tout bas. | chuchote | hurle | annonce
+Il ___ un secret à l’oreille de son ami. | hint=Parler tout bas. | chuchote | hurle | annonce
 Le directeur ___ la date de la fête. | hint=Faire savoir officiellement. | annonce | chuchote | bredouille
 -- seul
 Le timide ___ une excuse. | bredouille | proclame | hurle
@@ -85,17 +85,17 @@ Le ruisseau ___ doucement. | murmure | hurle | gronde
 Le tonnerre ___ au loin. | gronde | murmure | chuchote
 Le marcheur ___ dans la boue. | patauge | flâne | galope
 Le promeneur ___ dans les rues, sans se presser. | flâne | se précipite | patauge
-Les élèves ___ vers la sortie. | se précipitent | flânent | rampent
+Pressés, les élèves ___ vers la sortie. | se précipitent | flânent | rampent
 Le blessé ___ jusqu’à la porte. | se traîne | gambade | galope
 L’agneau ___ dans le pré. | gambade | se traîne | rampe
 Le savant ___ une théorie. | élabore | bricole | griffonne
 Il ___ un mot sur un coin de papier. | griffonne | calligraphie | grave
 Le moine ___ un manuscrit avec soin. | calligraphie | griffonne | gribouille
-Le chat ___ un oiseau sur la branche. | guette | aperçoit | contemple
+Prêt à bondir, le chat ___ un oiseau. | guette | aperçoit | contemple
 L’astronome ___ les étoiles toute la nuit. | observe | aperçoit | épie
 Elle ___ un sourire, à peine visible. | esquisse | affiche | crie
 Le vainqueur ___ un grand sourire. | affiche | esquisse | cache
-Le chien ___ son os dans le jardin. | enfouit | expose | jette
+Le chien creuse et ___ son os dans la terre. | enfouit | expose | jette
 Le musée ___ des tableaux célèbres. | expose | enfouit | cache
 Le robinet ___ goutte à goutte. | fuit | jaillit | déborde
 L’eau ___ de la source avec force. | jaillit | fuit | stagne
@@ -105,7 +105,7 @@ J’aperçois un bateau. | ask=Pourquoi « aperçois » ? | fill= | hint=De loin
 Le détective épie le suspect. | ask=Pourquoi « épie » ? | fill= | hint=En cachette. | Il le surveille sans être vu. | Il l’admire. | Il le voit de loin, par hasard.
 Il contemple le coucher du soleil. | ask=Pourquoi « contemple » ? | fill= | hint=Avec admiration. | Il le regarde longtemps avec admiration. | Il le surveille. | Il l’étudie.
 Le timide bredouille. | ask=Que veut dire « bredouiller » ? | fill= | hint=Il est gêné. | parler de façon hésitante | crier fort | chanter
-L’eau jaillit. | ask=Que veut dire « jaillir » ? | fill= | hint=Avec force. | sortir avec force | couler doucement | rester immobile
+L’eau jaillit. | ask=Que veut dire « jaillir » ? | fill= | hint=Elle monte très haut, d’un coup. | sortir avec force | couler doucement | rester immobile
 == Je définis le mot | ch | ask=Quelle est la bonne définition ? | hint=Je pense à la leçon où j’ai appris ce mot, et je vérifie chaque mot de la définition.
 -- aide
 un archipel | hint=Il y a plusieurs îles. | un groupe d’îles | une très grande île | un lac salé
@@ -113,7 +113,7 @@ un vertébré | hint=vertèbre : un os du dos. | un animal qui a une colonne ver
 une monarchie | hint=mono = un seul. | un pays gouverné par un roi | un pays dont les habitants élisent le chef | une ville
 un polygone | hint=poly = plusieurs. | une figure à plusieurs côtés droits | une figure ronde tracée au compas | une ligne courbe
 un estuaire | hint=La mer entre dans le fleuve. | l’embouchure large d’un fleuve | l’endroit où un fleuve prend sa source | une montagne
-un compositeur | hint=Il écrit de la musique. | une personne qui écrit de la musique | une personne qui chante sur scène | un peintre
+un compositeur | hint=Il invente des morceaux. | une personne qui écrit de la musique | une personne qui chante sur scène | un peintre
 -- seul
 une démocratie | un pays où le peuple choisit ses dirigeants | un pays où un roi prend seul toutes les décisions | une armée
 un invertébré | un animal sans colonne vertébrale | un animal à quatre pattes couvert de poils | un poisson

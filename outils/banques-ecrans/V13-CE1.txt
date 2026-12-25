@@ -1,11 +1,11 @@
 == Les expressions | ch | hint=Je me demande si l’image est vraie.
 -- aide
-— | ask=Que veut dire « être né sous une bonne étoile » ? | hint=Ce n’est pas pour de vrai : « être né sous une bonne étoile », c’est avoir de la chance. | avoir de la chance | être né le soir | aimer les étoiles
-— | ask=Que veut dire « ne pas avoir froid aux yeux » ? | hint=Ce n’est pas pour de vrai : « ne pas avoir froid aux yeux », c’est être courageux. | être courageux | porter des lunettes | avoir chaud
-— | ask=Que veut dire « prendre ses jambes à son cou » ? | hint=Ce n’est pas pour de vrai : « prendre ses jambes à son cou », c’est s’enfuir en courant. | s’enfuir en courant | se faire mal au cou | faire de la gymnastique
-— | ask=Que veut dire « faire chou blanc » ? | hint=Ce n’est pas pour de vrai : « faire chou blanc », c’est ne rien trouver, échouer. | ne rien trouver, échouer | cuisiner un chou | planter des choux
-— | ask=Que veut dire « raconter des salades » ? | hint=Ce n’est pas pour de vrai : « raconter des salades », c’est raconter des mensonges. | raconter des mensonges | faire une salade | aimer les légumes
-— | ask=Que veut dire « avoir un coup de foudre » ? | hint=Ce n’est pas pour de vrai : « avoir un coup de foudre », c’est tomber amoureux tout de suite. | tomber amoureux tout de suite | être touché par l’orage | avoir peur de l’orage
+— | ask=Que veut dire « être né sous une bonne étoile » ? | hint=Tout lui réussit, il gagne souvent. | avoir de la chance | être né le soir | aimer les étoiles
+— | ask=Que veut dire « ne pas avoir froid aux yeux » ? | hint=Le pompier entre dans la maison en feu. | être courageux | porter des lunettes | avoir chaud
+— | ask=Que veut dire « prendre ses jambes à son cou » ? | hint=Le voleur voit arriver la police. | s’enfuir en courant | se faire mal au cou | faire de la gymnastique
+— | ask=Que veut dire « faire chou blanc » ? | hint=J’ai cherché partout, pour rien. | ne rien trouver, échouer | cuisiner un chou | planter des choux
+— | ask=Que veut dire « raconter des salades » ? | hint=Il ne faut pas croire tout ce qu’il dit. | raconter des mensonges | faire une salade | aimer les légumes
+— | ask=Que veut dire « avoir un coup de foudre » ? | hint=Le prince voit la princesse et son cœur bat. | tomber amoureux tout de suite | être touché par l’orage | avoir peur de l’orage
 -- seul
 — | ask=Que veut dire « rouler sur l’or » ? | être très riche | rouler à vélo | porter des bijoux
 — | ask=Que veut dire « avoir le cafard » ? | être triste | avoir un insecte | avoir peur du noir
@@ -74,12 +74,12 @@
 
 == Sens figuré | ch | hint=Je me demande si l’image est vraie.
 -- aide
-— | ask=Le vieux château a une histoire riche. — Que veut dire « riche » ici ? | hint=C’est une image : « riche » veut dire ici « pleine de choses ». | pleine de choses | avec beaucoup d’argent | très chère
-— | ask=Cette idée a germé dans sa tête. — Que veut dire « germé » ici ? | hint=C’est une image : « germé » veut dire ici « elle est née peu à peu ». | elle est née peu à peu | elle a poussé comme une graine | elle a disparu
-— | ask=La foule gronde devant le stade. — Que veut dire « gronde » ici ? | hint=C’est une image : « gronde » veut dire ici « elle fait un bruit sourd de colère ». | elle fait un bruit sourd de colère | elle punit | elle chante
-— | ask=Un torrent de larmes coule sur ses joues. — Que veut dire « torrent » ici ? | hint=C’est une image : « torrent » veut dire ici « une grande quantité ». | une grande quantité | une rivière de montagne | une goutte
-— | ask=Une vague de froid arrive sur la France. — Que veut dire « vague » ici ? | hint=C’est une image : « vague » veut dire ici « une grande quantité qui arrive d’un coup ». | une grande quantité qui arrive d’un coup | une vague de la mer | un nuage
-— | ask=La lune veille sur la ville. — Que veut dire « veille » ici ? | hint=C’est une image : « veille » veut dire ici « elle semble surveiller ». | elle semble surveiller | elle ne dort pas | elle se lève
+— | ask=Le vieux château a une histoire riche. — Que veut dire « riche » ici ? | hint=C’est une image. Il s’y est passé beaucoup d’événements. | pleine de choses | avec beaucoup d’argent | très chère
+— | ask=Cette idée a germé dans sa tête. — Que veut dire « germé » ici ? | hint=C’est une image. Au début, l’idée était toute petite. | elle est née peu à peu | elle a poussé comme une graine | elle a disparu
+— | ask=La foule gronde devant le stade. — Que veut dire « gronde » ici ? | hint=C’est une image. Les gens ne sont pas contents. | elle fait un bruit sourd de colère | elle punit | elle chante
+— | ask=Un torrent de larmes coule sur ses joues. — Que veut dire « torrent » ici ? | hint=C’est une image. Il pleure beaucoup. | une grande quantité | une rivière de montagne | une goutte
+— | ask=Une vague de froid arrive sur la France. — Que veut dire « vague » ici ? | hint=C’est une image. D’un seul coup, il fait froid partout. | une grande quantité qui arrive d’un coup | une vague de la mer | un nuage
+— | ask=La lune veille sur la ville. — Que veut dire « veille » ici ? | hint=C’est une image. On dirait qu’elle regarde les maisons. | elle semble surveiller | elle ne dort pas | elle se lève
 -- seul
 — | ask=Lucas dévore son livre. — Que veut dire « dévore » ici ? | il le lit avec passion | il le mange | il le déchire
 — | ask=Les mots lui manquent. — Que veut dire « manquent » ici ? | il ne trouve pas quoi dire | il a perdu ses livres | il oublie son nom
@@ -111,12 +111,12 @@
 
 == Je m’entraîne encore | ch | hint=Je me demande si l’image est vraie.
 -- aide
-— | ask=Que veut dire « avoir des yeux derrière la tête » ? | hint=Ce n’est pas pour de vrai : « avoir des yeux derrière la tête », c’est tout voir. | tout voir | avoir quatre yeux | porter des lunettes
-— | ask=Que veut dire « avoir le moral dans les chaussettes » ? | hint=Ce n’est pas pour de vrai : « avoir le moral dans les chaussettes », c’est être triste, découragé. | être triste, découragé | avoir des chaussettes | avoir froid aux pieds
-— | ask=Que veut dire « être aux anges » ? | hint=Ce n’est pas pour de vrai : « être aux anges », c’est être très heureux. | être très heureux | voler dans le ciel | faire un rêve
-— | ask=Que veut dire « faire la sourde oreille » ? | hint=Ce n’est pas pour de vrai : « faire la sourde oreille », c’est faire semblant de ne pas entendre. | faire semblant de ne pas entendre | avoir mal aux oreilles | chanter faux
-— | ask=Que veut dire « se casser la tête » ? | hint=Ce n’est pas pour de vrai : « se casser la tête », c’est se donner beaucoup de mal pour trouver. | se donner beaucoup de mal pour trouver | tomber par terre | avoir mal à la tête
-— | ask=Que veut dire « il n’y a pas un chat » ? | hint=Ce n’est pas pour de vrai : « il n’y a pas un chat », c’est il n’y a personne. | il n’y a personne | les chats sont partis | il y a des chiens
+— | ask=Que veut dire « avoir des yeux derrière la tête » ? | hint=Rien n’échappe à la maîtresse. | tout voir | avoir quatre yeux | porter des lunettes
+— | ask=Que veut dire « avoir le moral dans les chaussettes » ? | hint=Il n’a plus envie de rien. | être triste, découragé | avoir des chaussettes | avoir froid aux pieds
+— | ask=Que veut dire « être aux anges » ? | hint=Lina a eu le cadeau dont elle rêvait. | être très heureux | voler dans le ciel | faire un rêve
+— | ask=Que veut dire « faire la sourde oreille » ? | hint=On m’appelle pour ranger, je ne réponds pas. | faire semblant de ne pas entendre | avoir mal aux oreilles | chanter faux
+— | ask=Que veut dire « se casser la tête » ? | hint=Ce problème est très difficile. | se donner beaucoup de mal pour trouver | tomber par terre | avoir mal à la tête
+— | ask=Que veut dire « il n’y a pas un chat » ? | hint=La rue est toute vide. | il n’y a personne | les chats sont partis | il y a des chiens
 -- seul
 — | ask=Que veut dire « être comme deux gouttes d’eau » ? | se ressembler beaucoup | être mouillé | pleurer
 — | ask=Que veut dire « avoir l’eau à la bouche » ? | avoir très envie de manger | avoir soif | se brosser les dents

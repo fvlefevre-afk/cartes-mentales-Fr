@@ -212,7 +212,7 @@ C’est un pays ___ la capitale est Rome. | hint=La capitale de ce pays. | dont 
 C’est l’élève ___ la maîtresse est contente. | hint=La maîtresse est contente de cet élève. | dont | que | qui
 Voici le pull ___ je t’ai parlé. | hint=Je t’ai parlé de ce pull. | dont | que | qui
 C’est la dame ___ habite en face. | hint=Qui habite en face ? La dame : c’est le sujet. | qui | dont | que
-C’est un animal ___ on ne voit que la nuit. | hint=On ne voit cet animal que la nuit : pas de « de ». | que | dont | qui
+C’est un animal ___ je vois seulement la nuit. | hint=Je vois cet animal seulement la nuit : pas de « de ». | que | dont | qui
 Voici la fleur ___ le parfum est doux. | hint=Le parfum de la fleur. | dont | que | qui
 == Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Je vérifie chaque mot.
 -- aide
@@ -236,7 +236,7 @@ Viens, ___ l’heure. | c’est | s’est | ses
 ___ un lapin ou un lièvre ? | C’est | S’est | Ses
 L’été dernier, ___ la canicule. | c’était | c’est | s’était
 Autrefois, ___ une gare. | c’était | c’est | s’était
-Ce matin, ___ la panique. | c’était | c’est | s’était
+Hier matin, ___ la panique. | c’était | c’est | s’était
 Cette dame ? Je ne ___ connais pas. | la | c’est | le
 ___ toujours pareil ! | C’est | La | Le
 ___ petite chienne aboie. | La | C’est | Le

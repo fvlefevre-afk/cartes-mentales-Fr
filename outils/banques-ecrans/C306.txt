@@ -34,7 +34,7 @@ ils jouaient → -ai- | ask=Pourquoi ? | À l’imparfait, la marque de temps es
 vous finissez → aucune | ask=Pourquoi ? | Au présent, il n’y a pas de marque de temps. | -ez est la marque du futur. | -iss- est la marque de l’imparfait.
 je regarderai → -r- | ask=Pourquoi ? | Au futur, la marque de temps est -r- ; -ai est la marque de personne. | -ai- est la marque de l’imparfait. | -r- est le radical.
 vous parliez → -i- | ask=Pourquoi ? | À l’imparfait, avec vous, la marque de temps est -i-. | -i- est la marque du futur. | -i- est le radical.
-== La marque de personne | ch | ask=Quelle est la marque de personne ? | hint=La marque de personne est tout à la fin : -s, -x, -t, -ons, -ez, -nt…
+== La marque de personne | ch | ask=Quelle est la marque de personne ? | hint=La marque de personne est tout à la fin : -s, -t, -ai, -as, -a, -ons, -ez, -ent, -ont.
 -- aide
 tu chantais | hint=Avec tu : -s. | -s | -ai- | -ais
 nous jouerons | hint=Avec nous : -ons. | -ons | -r- | -rons

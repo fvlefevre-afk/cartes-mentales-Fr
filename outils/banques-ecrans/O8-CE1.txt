@@ -9,7 +9,7 @@ un ba___in | hint=Pour « s » entre deux voyelles, j’écris ss. | ss | s
 -- seul
 la vite___e | ss | s
 pa___er | ss | s
-une ca___e | s | ss
+une ca___e du jeu | s | ss
 une bro___e | ss | s
 un pa___age | ss | s
 un va___e | s | ss
@@ -17,7 +17,7 @@ la pare___e | ss | s
 pou___er | ss | s
 le dé___ert | s | ss
 la maître___e | ss | s
-une ro___e | s | ss
+une ro___e rouge | s | ss
 une chemi___e | s | ss
 une mai___on | s | ss
 une boi___on | ss | s
@@ -83,12 +83,12 @@ un exercice | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a
 -- seul
 une puce | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 un médecin | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
-une bicyclette | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
+un pouce | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 ici | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 le centre | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 le cirque | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 cent | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
-un cochon | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
+une carotte | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
 le coton | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
 un coq | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
 un canard | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
@@ -120,16 +120,16 @@ une pri___on | hint=Entre deux voyelles, un seul s fait « z ». | s | ss
 -- seul
 gli___er | ss | s
 une pau___e | s | ss
-un poi___on | ss | s
+un poi___on rouge | ss | s
 pe___er | s | ss
 une ro___ée | s | ss
 la mou___e | ss | s
-le poi___on | s | ss
-un cou___in | ss | s
+le poi___on de la sorcière | s | ss
+le cou___in du canapé | ss | s
 une a___iette | ss | s
 un héri___on | ss | s
 un maga___in | s | ss
-un cou___in | s | ss
+mon cou___in Hugo | s | ss
 un ra___oir | s | ss
 une prince___e | ss | s
 un de___in | ss | s

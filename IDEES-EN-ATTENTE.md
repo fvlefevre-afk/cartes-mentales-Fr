@@ -7,8 +7,21 @@ Rayer ou supprimer une ligne une fois la décision prise.
 
 - [x] **Les quelque 600 formes mal écrites proposées comme réponses fausses** : remplacées le 25/12/2026 (accord de l'enseignante) par de vraies formes, des trous de lettres (« na___ons » : ge / g), des mots de la famille ou des questions de règle ; signes de prononciation (C406-CM2), indices « j'entends » de l'orthographe du CE2 au CM2 et « poulet » (V3-CP) corrigés aussi.
 - [x] **« La lettre muette » à la place de « la lettre qu'on n'entend pas »** : fait le 25/12/2026 dans toutes les cartes d'orthographe du CE2 au CM2 (écrans, exercices, images O2, O305-CE2, O406-CE2) ; « il y a un t dans « chaton » » à la place de « j'entends ».
-- [ ] **Relire le sens des questions des cartes de français (25/12/2026)** : l'écran « La famille m'aide à écrire » (V4) avait des bonnes réponses comptées fausses (« grandeur » pour « grand ») et des exemples faux (« tabac → tabatière »), invisibles aux contrôles automatiques. Proposé : relire toutes les cartes, vocabulaire et orthographe d'abord, à la recherche de deux bonnes réponses ou d'une explication fausse.
 - [x] **Vocabulaire V4 (CE2 à CM2), écran « La famille m’aide à écrire »** : « Un mot de la famille me montre la lettre muette » (fait le 25/12/2026, avec la carte dessinée).
+- [x] **Relire le sens des questions des cartes de français** : fait le 25/12/2026 (accord de l'enseignante). Toutes les cartes et toutes les classes lues ; environ 1 300 exercices corrigés dans `outils/banques-ecrans/` (deux bonnes réponses, bonne réponse comptée fausse, indice faux, indice qui donnait la réponse, intrus de la même famille) et une quinzaine de démonstrations ou leçons.
+
+## Points vus en relisant les cartes de français, à trancher par l'enseignante (25/12/2026)
+
+- [ ] a) **Homophones (H2 à H6)** : des écrans où la bonne réponse est toujours la même (l'élève peut répondre sans réfléchir). Proposé : mélanger les deux homophones dans chaque série.
+- [ ] b) **Indices « Avec aide » qui récitent la règle entière** (V3-CM2, V204-CP et d'autres) : laissés quand c'est la leçon.
+- [ ] c) **Au-dessus de la classe** : passé composé dans R403-CE1, passé simple au CM1 (R401, V408 « Ils prirent. »), imparfait dans O3-CP, verbes irréguliers dans l'imparfait et le futur du CE2 (C2, C3) alors que la leçon les renvoie à C7.
+- [ ] d) **« des jolies boîtes » ou « de jolies boîtes »** (G3-CP, G7, G8-CE1) : la règle soignée est « de » devant l'adjectif.
+- [ ] e) **« demain » avec le présent** (C2, C3) : « Demain, je pars » se dit aussi ; l'exercice attend le futur.
+- [ ] f) **Même exercice posé deux fois** (C8, V5-CP « L'alphabet », V10-CE1 « fruit ») et 4e démonstration qui répète la première (plusieurs cartes CP et CE1).
+- [ ] g) **Mots discutables en niveaux de langue** (V14-CE1, V307-CE2) : « extrêmement », « bicyclette », « automobile », « la face », « splendide » donnés comme soutenus.
+- [ ] h) **Sens figuré discutable** (V306-CE2) : « rouge de colère », « vert de peur ».
+- [ ] i) **Détails d'orthographe** : O10 « trois noms seulement » en -œur (il y a aussi « rancœur ») ; O12 « assidûment » (sans accent depuis 1990) ; « gymnase » dans O4-CP (y pas dans la règle) ; « ficelle » dans C406 ; O2 « corps » / « corporel » ; O2-CP « banc » / « banquette ».
+- [ ] j) **Vocabulaire** : V5 « la froideur » comme contraire de la chaleur ; V7-CE1 « une fleuristerie » (rare) ; V4 « dos → dossier », « pain → panier » (lien peu visible) ; V1 « vêtement → chaussure » ; R407 (CM1) « En quoi se ressemblent-ils ? ».
 
 ## Cartes d'écriture (23/12/2026)
 

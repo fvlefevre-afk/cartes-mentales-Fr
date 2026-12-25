@@ -76,7 +76,7 @@ Je colle la feuille avec de la ___. | colle | neige | soupe
 -- aide
 Je vole dans le ciel. J’ai un pilote. | hint=J’ai des ailes en métal. | l’avion | le bateau | l’oiseau
 Je ponds des œufs. | hint=Je vis à la ferme. | la poule | la vache | le chien
-Tu bois dedans. | hint=Je suis souvent en verre. | le verre | le couteau | la chaise
+Tu bois dedans. | hint=Tu me remplis d’eau. | le verre | le couteau | la chaise
 Tu t’assois dessus. | hint=J’ai quatre pieds. | la chaise | la porte | la colle
 J’aboie. | hint=Je suis un animal de la maison. | le chien | le cheval | la poule
 Je suis un fruit jaune et long. | hint=Le singe m’adore. | la banane | la tomate | la cerise
@@ -114,7 +114,7 @@ Je te soigne quand tu es malade. | le docteur | le boulanger | le facteur
 cartable | hint=Un cartable, c’est pour porter ses affaires. | Je porte mon cartable. | Je mange mon cartable.
 gâteau | hint=Un gâteau, ça se mange. | Maman coupe le gâteau. | Le gâteau court vite.
 oiseau | hint=Un oiseau a des ailes. | L’oiseau vole. | L’oiseau lit un livre.
-pluie | hint=La pluie mouille. | La pluie mouille la cour. | La pluie fait ses devoirs.
+pluie | hint=Quand elle tombe, je prends mon parapluie. | La pluie mouille la cour. | La pluie fait ses devoirs.
 table | hint=On pose des choses dessus. | Je pose le verre sur la table. | La table boit du lait.
 école | hint=J’y vais le matin. | Je vais à l’école. | L’école dort dans mon lit.
 -- seul

@@ -45,14 +45,14 @@ L’avion plane ___ ses ailes. | hint=Les ailes l’aident. | grâce à | malgr�
 Beaucoup de fruits poussent sur des arbres : ___, la pomme et la cerise. | hint=On cite deux fruits. | par exemple | cependant | c’est pourquoi
 -- seul
 Le glacier fond peu à peu ___ les étés sont plus chauds. | parce que | donc | pourtant
-Le bois flotte, ___ il est moins dense que l’eau. | car | donc | mais
+Le bois flotte, ___ il est moins dense que l’eau. | car | par exemple | mais
 Le fer coule dans l’eau ; ___, un bateau en fer flotte. | pourtant | donc | par exemple
 Le verre se recycle sans fin : ___ on le trie. | c’est pourquoi | par exemple | cependant
 Les plantes fabriquent leur nourriture ___ la lumière. | grâce à | malgré | sans
 Le chêne perd ses feuilles en automne, ___ le sapin garde ses aiguilles. | alors que | parce que | si bien que
 Cet animal est ovipare, ___ qu’il pond des œufs. | c’est-à-dire | bien | sans
 Plusieurs planètes ont des anneaux, ___ Saturne et Uranus. | comme | sans | malgré
-Au Moyen Âge, les livres étaient rares, ___ on les copiait à la main. | car | donc | pourtant
+Au Moyen Âge, les livres étaient rares, ___ il fallait des mois pour en copier un. | car | donc | pourtant
 La peau brûle au soleil ; ___, on met de la crème et un chapeau. | c’est pourquoi | cependant | par exemple
 ___ son poids, l’hippopotame court vite. | Malgré | Grâce à | Afin de
 La banquise se réduit ___ du réchauffement de la planète. | à cause | au lieu | à côté

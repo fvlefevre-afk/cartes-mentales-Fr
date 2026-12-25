@@ -74,12 +74,12 @@ Avant le dîner, [la voisine] (ramasse) les feuilles.
 
 == Je supprime un complément | ch | ask=Que peut-on supprimer ? | hint=Je barre le groupe : la phrase doit rester juste.
 -- aide
-Mes parents gardent le bébé dimanche. | hint=Je barre « dimanche » : « Mes parents gardent le bébé. » La phrase reste juste. | dimanche | Mes parents | gardent
-Noé joue du piano chaque semaine. | hint=Je barre « chaque semaine » : « Noé joue du piano. » La phrase reste juste. | chaque semaine | Noé | joue
-Mon voisin lit une histoire le lundi. | hint=Je barre « le lundi » : « Mon voisin lit une histoire. » La phrase reste juste. | le lundi | Mon voisin | lit
-Les voisins coupent le pain cet après-midi. | hint=Je barre « cet après-midi » : « Les voisins coupent le pain. » La phrase reste juste. | cet après-midi | Les voisins | coupent
-Lucas boit un jus d’orange avant le dîner. | hint=Je barre « avant le dîner » : « Lucas boit un jus d’orange. » La phrase reste juste. | avant le dîner | Lucas | boit
-Rose garde le bébé le lundi. | hint=Je barre « le lundi » : « Rose garde le bébé. » La phrase reste juste. | le lundi | Rose | garde
+Mes parents gardent le bébé dimanche. | hint=Sans ce groupe : « Mes parents gardent le bébé. » La phrase reste juste. | dimanche | Mes parents | gardent
+Noé joue du piano chaque semaine. | hint=Sans ce groupe : « Noé joue du piano. » La phrase reste juste. | chaque semaine | Noé | joue
+Mon voisin lit une histoire le lundi. | hint=Sans ce groupe : « Mon voisin lit une histoire. » La phrase reste juste. | le lundi | Mon voisin | lit
+Les voisins coupent le pain cet après-midi. | hint=Sans ce groupe : « Les voisins coupent le pain. » La phrase reste juste. | cet après-midi | Les voisins | coupent
+Lucas boit un jus d’orange avant le dîner. | hint=Sans ce groupe : « Lucas boit un jus d’orange. » La phrase reste juste. | avant le dîner | Lucas | boit
+Rose garde le bébé le lundi. | hint=Sans ce groupe : « Rose garde le bébé. » La phrase reste juste. | le lundi | Rose | garde
 -- seul
 Nos grands-parents jouent du piano tous les jours. | tous les jours | Nos grands-parents | jouent
 Le facteur ouvre la fenêtre chaque semaine. | chaque semaine | Le facteur | ouvre

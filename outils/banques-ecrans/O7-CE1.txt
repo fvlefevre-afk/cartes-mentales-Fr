@@ -59,7 +59,7 @@ le regar___ | d | t | s
 un ta___ | s | t | d
 le chan___ | t | d | s
 un ron___ | d | t | s
-un cha___ | t | d | s
+un cha___ noir | t | d | s
 le ri___ | z | t | d
 le tro___ | t | d | s
 un toi___ | t | d | s
@@ -74,12 +74,12 @@ un fruit | fill= | ask=Pourquoi « fruit » finit-il par un t ? | Parce qu’on 
 
 == Je prouve | ch | hint=Je dis le mot qui fait entendre la lettre.
 -- aide
-un chemin étroit | fill= | ask=Pourquoi « étroit » finit-il par un t ? | hint=Je dis « étroite » : j’entends le t. | Parce qu’on dit « étroite ». | Parce qu’on dit « étroits ». | Parce qu’on dit « tarte ».
-un bond | fill= | ask=Pourquoi « bond » finit-il par un d ? | hint=Je dis « bondir » : j’entends le d. | Parce qu’on dit « bondir ». | Parce qu’on entend le d dans « bond ». | Parce qu’on dit « des bonds ».
-un escargot lent | fill= | ask=Pourquoi « lent » finit-il par un t ? | hint=Je dis « lente » : j’entends le t. | Parce qu’on dit « lente ». | Parce qu’on entend le t dans « lent ». | Parce qu’on dit « très lent ».
-un loup méchant | fill= | ask=Pourquoi « méchant » finit-il par un t ? | hint=Je dis « méchante » : j’entends le t. | Parce qu’on dit « méchante ». | Parce qu’on dit « méchants ». | Parce qu’on dit « chanter ».
-un coup | fill= | ask=Pourquoi « coup » finit-il par un p ? | hint=Je dis « couper » : j’entends le p. | Parce qu’on dit « couper ». | Parce qu’on entend le p dans « coup ». | Parce qu’on dit « des coups ».
-il est grand | fill= | ask=Pourquoi « grand » finit-il par un d ? | hint=Je dis « grande » : j’entends le d. | Parce qu’on dit « grande ». | Parce qu’on entend le d dans « grand ». | Parce qu’on dit « très grand ».
+un chemin étroit | fill= | ask=Pourquoi « étroit » finit-il par un t ? | hint=Je dis au féminin : une rue… | Parce qu’on dit « étroite ». | Parce qu’on dit « étroits ». | Parce qu’on dit « tarte ».
+un bond | fill= | ask=Pourquoi « bond » finit-il par un d ? | hint=Je cherche le verbe : faire un bond, c’est… | Parce qu’on dit « bondir ». | Parce qu’on entend le d dans « bond ». | Parce qu’on dit « des bonds ».
+un escargot lent | fill= | ask=Pourquoi « lent » finit-il par un t ? | hint=Je dis au féminin : une tortue… | Parce qu’on dit « lente ». | Parce qu’on entend le t dans « lent ». | Parce qu’on dit « très lent ».
+un loup méchant | fill= | ask=Pourquoi « méchant » finit-il par un t ? | hint=Je dis au féminin : une louve… | Parce qu’on dit « méchante ». | Parce qu’on dit « méchants ». | Parce qu’on dit « chanter ».
+un coup | fill= | ask=Pourquoi « coup » finit-il par un p ? | hint=Je cherche un verbe de la même famille. | Parce qu’on dit « couper ». | Parce qu’on entend le p dans « coup ». | Parce qu’on dit « des coups ».
+il est grand | fill= | ask=Pourquoi « grand » finit-il par un d ? | hint=Je dis au féminin : elle est… | Parce qu’on dit « grande ». | Parce qu’on entend le d dans « grand ». | Parce qu’on dit « très grand ».
 -- seul
 un mur haut | fill= | ask=Pourquoi « haut » finit-il par un t ? | Parce qu’on dit « haute ». | Parce qu’on entend le t dans « haut ». | Parce qu’on dit « très haut ».
 un banc | fill= | ask=Pourquoi « banc » finit-il par un c ? | Parce qu’on dit « la banquette ». | Parce qu’on dit « bancs ». | Parce qu’on dit « bouquet ».

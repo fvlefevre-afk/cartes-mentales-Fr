@@ -198,7 +198,7 @@ Je m’intéresse <aux dinosaures>.
 Tom sourit <à la boulangère>.
 Ils discutent <du film>.
 Je me moque <de la pluie>.
-Le maître tient <à la sortie>.
+Le maître renonce <à la sortie>.
 Nous nous servons <de nos dictionnaires>.
 Elle tient <à son doudou>.
 Il succède <à son père>.
@@ -469,11 +469,11 @@ Ma tante tricote un bonnet. | 0 | 1 | 2
 == Attribut ou complément d’objet ? | ch
 -- aide
 Mon oncle est boulanger. | ask=« boulanger » est… | hint=Le verbe est être, sembler, paraître, devenir ou rester : il dit qui est ou comment est le sujet. | attribut du sujet | COD
-Mon oncle prépare le pain. | ask=« le pain » est… | hint=Ce n’est pas le sujet : c’est ce que le sujet fait. | COD | attribut du sujet
+Mon oncle prépare le pain. | ask=« le pain » est… | hint=Ces mots ne disent pas qui est le sujet : ils complètent le verbe. | COD | attribut du sujet
 Ce garçon semble timide. | ask=« timide » est… | hint=Le verbe est être, sembler, paraître, devenir ou rester : il dit qui est ou comment est le sujet. | attribut du sujet | COD
-Ce garçon aide sa voisine. | ask=« sa voisine » est… | hint=Ce n’est pas le sujet : c’est ce que le sujet fait. | COD | attribut du sujet
+Ce garçon aide sa voisine. | ask=« sa voisine » est… | hint=Ces mots ne disent pas qui est le sujet : ils complètent le verbe. | COD | attribut du sujet
 La chenille devient un papillon. | ask=« un papillon » est… | hint=Le verbe est être, sembler, paraître, devenir ou rester : il dit qui est ou comment est le sujet. | attribut du sujet | COD
-La chenille mange une feuille. | ask=« une feuille » est… | hint=Ce n’est pas le sujet : c’est ce que le sujet fait. | COD | attribut du sujet
+La chenille mange une feuille. | ask=« une feuille » est… | hint=Ces mots ne disent pas qui est le sujet : ils complètent le verbe. | COD | attribut du sujet
 -- seul
 Léa reste calme. | ask=« calme » est… | attribut du sujet | COD
 Léa range sa trousse. | ask=« sa trousse » est… | COD | attribut du sujet
@@ -497,8 +497,8 @@ Ce chemin semble dangereux. | ask=« dangereux » est… | attribut du sujet | C
 Les randonneurs suivent ce chemin. | ask=« ce chemin » est… | COD | attribut du sujet
 -- corrige
 Sami est le capitaine. | ask=« le capitaine » est… | hint=Le verbe est être, sembler, paraître, devenir ou rester : il dit qui est ou comment est le sujet. | attribut du sujet | COD
-Sami écoute le capitaine. | ask=« le capitaine » est… | hint=Ce n’est pas le sujet : c’est ce que le sujet fait. | COD | attribut du sujet
+Sami écoute le capitaine. | ask=« le capitaine » est… | hint=Ces mots ne disent pas qui est le sujet : ils complètent le verbe. | COD | attribut du sujet
 Les rues paraissent désertes. | ask=« désertes » est… | hint=Le verbe est être, sembler, paraître, devenir ou rester : il dit qui est ou comment est le sujet. | attribut du sujet | COD
-Le balayeur nettoie les rues. | ask=« les rues » est… | hint=Ce n’est pas le sujet : c’est ce que le sujet fait. | COD | attribut du sujet
+Le balayeur nettoie les rues. | ask=« les rues » est… | hint=Ces mots ne disent pas qui est le sujet : ils complètent le verbe. | COD | attribut du sujet
 Cette fille deviendra une grande athlète. | ask=« une grande athlète » est… | hint=Le verbe est être, sembler, paraître, devenir ou rester : il dit qui est ou comment est le sujet. | attribut du sujet | COD
-Cette fille admire une grande athlète. | ask=« une grande athlète » est… | hint=Ce n’est pas le sujet : c’est ce que le sujet fait. | COD | attribut du sujet
+Cette fille admire une grande athlète. | ask=« une grande athlète » est… | hint=Ces mots ne disent pas qui est le sujet : ils complètent le verbe. | COD | attribut du sujet

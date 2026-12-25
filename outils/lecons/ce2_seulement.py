@@ -72,7 +72,7 @@ ecrans = [
    Q('Tu ___ venir avec nous.', ['peux', 'peut', 'peus'], 'pouvoir, avec tu : un x.', 'Complète avec « pouvoir » au présent.', fill='v'),
    [Q('Les filles ___ jouer.', ['veulent', 'voulent', 'veut'], 'vouloir, avec ils : ils veulent.', 'Complète avec « vouloir » au présent.', fill='v'),
     Q('Je ___ un verre d’eau.', ['veux', 'veut', 'veus'], 'vouloir, avec je : un x.', 'Complète avec « vouloir » au présent.', fill='v')]),
- E('voir', 'loupe', 'voir et prendre', 'boy', 'voir et prendre : le radical change avec nous et ils.',
+ E('voir', 'loupe', 'voir et prendre', 'boy', 'voir et prendre : le radical change avec nous et vous.',
    ['je voi§s§ · nous voy§ons§ · ils voi§ent§', 'je prend§s§ · il prend · nous pren§ons§ · ils prenn§ent§',
     ('il prend : pas de t !', '')],
    Q('Ils ___ le bus.', ['prennent', 'prenent', 'prendent'], 'prendre, avec ils : ils prennent.', 'Complète avec « prendre » au présent.', fill='v'),

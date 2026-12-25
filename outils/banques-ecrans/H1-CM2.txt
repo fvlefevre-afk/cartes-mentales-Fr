@@ -231,7 +231,7 @@ Quel métier ___ ton père ? | a | est
 Où ___ les ciseaux ? | sont | ont
 Combien de pattes ___ une araignée ? | a | est
 Comme ___ grands, ces arbres ! | sont | ont
-Quelle couleur ___ ton vélo ? | a | est
+Combien de vitesses ___ ton vélo ? | a | est
 Où ___-tu ? | es | as
 Qu’___ ton chien dans la gueule ? | a | est
 Comme ___ drôle, ce clown ! | est | a

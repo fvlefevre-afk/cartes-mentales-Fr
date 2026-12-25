@@ -46,9 +46,9 @@ Maintenant, je ___ mes lacets tout seul. | hint=« Maintenant » : c’est le pr
 -- seul
 Quand j’étais petite, je ___ des comptines. | chantais | chante | chanterai
 Bientôt, les hirondelles ___ du sud. | reviendront | reviennent | revenaient
-Tous les matins, le boulanger ___ le pain. | prépare | préparera | préparait
+En ce moment, le boulanger ___ le pain. | prépare | préparera | préparait
 L’été dernier, nous ___ à la mer. | allions | allons | irons
-Ce soir, vous ___ vos devoirs. | ferez | faites | faisiez
+Demain soir, vous ___ vos devoirs. | ferez | faites | faisiez
 En ce moment, mon père ___ à la maison. | travaille | travaillera | travaillait
 Au Moyen Âge, les chevaliers ___ des épées. | portaient | portent | porteront
 Plus tard, je ___ pilote. | serai | suis | étais
@@ -59,7 +59,7 @@ Avant, les gens ___ leur eau au puits. | prenaient | prennent | prendront
 Maintenant, nous ___ la réponse. | trouvons | trouverons | trouvions
 Dans une semaine, les élèves ___ en classe verte. | seront | sont | étaient
 L’hiver dernier, il ___ très froid. | faisait | fait | fera
-Tous les jours, tu ___ ton chat. | nourris | nourriras | nourrissais
+En ce moment, tu ___ ton chat. | nourris | nourriras | nourrissais
 Demain, vous ___ vos amis. | inviterez | invitez | invitiez
 Il y a longtemps, ma grand-mère ___ des lettres à sa sœur. | envoyait | envoie | enverra
 Maintenant, je ___ mon goûter. | prends | prendrai | prenais
@@ -111,12 +111,12 @@ Il y a longtemps, les bergers ___ leurs moutons. | gardaient | gardait | gardiez
 
 == Le radical de « nous » | ch | ask=Complète avec le verbe à l’imparfait. | fill=t | hint=À l’imparfait : le radical de « nous », puis -ais, -ais, -ait, -ions, -iez, -aient.
 -- aide
-Avant, je ___ toujours le même dessert. | hint=nous choisissons → je choisissais. | choisissais | choisissait | choisissions
-Quand tu étais petit, tu ___ vite. | hint=nous grandissons → tu grandissais. | grandissais | grandissait | grandissiez
-L’an dernier, le maître ___ les bavards. | hint=nous punissons → il punissait. | punissait | punissais | punissaient
-Pendant le spectacle, nous ___ très fort. | hint=nous applaudissons → nous applaudissions. | applaudissions | applaudissiez | applaudissaient
-Avant, vous ___ vos gourdes à la fontaine. | hint=nous remplissons → vous remplissiez. | remplissiez | remplissions | remplissaient
-Avant, mes parents me ___ bonne nuit. | hint=nous disons → ils disaient. | disaient | disait | disiez
+Avant, je ___ toujours le même dessert. | hint=nous choisissons → choisiss-, puis la terminaison avec « je ». | choisissais | choisissait | choisissions
+Quand tu étais petit, tu ___ vite. | hint=nous grandissons → grandiss-, puis la terminaison avec « tu ». | grandissais | grandissait | grandissiez
+L’an dernier, le maître ___ les bavards. | hint=nous punissons → puniss-, puis la terminaison avec « il ». | punissait | punissais | punissaient
+Pendant le spectacle, nous ___ très fort. | hint=nous applaudissons → applaudiss-, puis la terminaison avec « nous ». | applaudissions | applaudissiez | applaudissaient
+Avant, vous ___ vos gourdes à la fontaine. | hint=nous remplissons → rempliss-, puis la terminaison avec « vous ». | remplissiez | remplissions | remplissaient
+Avant, mes parents me ___ bonne nuit. | hint=nous disons → dis-, puis la terminaison avec « ils ». | disaient | disait | disiez
 -- seul
 Avant, je ___ toujours mes exercices. | réussissais | réussissait | réussissions
 L’an dernier, les cerisiers ___ en avril. | fleurissaient | fleurissait | fleurissiez
@@ -185,12 +185,12 @@ Ce jour-là, les enfants ___ contents. | étaient | était | étiez
 
 == Les verbes irréguliers | ch | ask=Complète avec le verbe à l’imparfait. | fill=t | hint=À l’imparfait : le radical de « nous », puis -ais, -ais, -ait, -ions, -iez, -aient.
 -- aide
-Avant, nous ___ à l’école à pied. | hint=nous allons → nous allions. | allions | alliez | allaient
-Quand tu étais petit, tu ___ ta tante tous les dimanches. | hint=nous voyons → tu voyais. | voyais | voyait | voyiez
-L’an dernier, mon frère ___ le car. | hint=nous prenons → il prenait. | prenait | prenais | prenaient
-Pendant les vacances, vous ___ du vélo. | hint=nous faisons → vous faisiez. | faisiez | faisions | faisaient
-Avant, mes cousins ___ souvent chez nous. | hint=nous venons → ils venaient. | venaient | venait | veniez
-Quand j’étais petit, je ___ toujours un bonbon. | hint=nous voulons → je voulais. | voulais | voulait | voulions
+Avant, nous ___ à l’école à pied. | hint=nous allons → all-, puis la terminaison avec « nous ». | allions | alliez | allaient
+Quand tu étais petit, tu ___ ta tante tous les dimanches. | hint=nous voyons → voy-, puis la terminaison avec « tu ». | voyais | voyait | voyiez
+L’an dernier, mon frère ___ le car. | hint=nous prenons → pren-, puis la terminaison avec « il ». | prenait | prenais | prenaient
+Pendant les vacances, vous ___ du vélo. | hint=nous faisons → fais-, puis la terminaison avec « vous ». | faisiez | faisions | faisaient
+Avant, mes cousins ___ souvent chez nous. | hint=nous venons → ven-, puis la terminaison avec « ils ». | venaient | venait | veniez
+Quand j’étais petit, je ___ toujours un bonbon. | hint=nous voulons → voul-, puis la terminaison avec « je ». | voulais | voulait | voulions
 -- seul
 L’été dernier, tu ___ à la plage tous les jours. | allais | allait | alliez
 Avant, je ___ la mer de ma fenêtre. | voyais | voyait | voyions
@@ -222,12 +222,12 @@ L’an dernier, je ne ___ pas nager. | pouvais | pouvait | pouvions
 
 == Les radicaux qui changent | ch | ask=Complète avec le verbe à l’imparfait. | fill=t | hint=À l’imparfait : le radical de « nous », puis -ais, -ais, -ait, -ions, -iez, -aient.
 -- aide
-Avant, je ___ mon chien le soir. | hint=nous promenons → je promenais : pas de è. | promenais | promenait | promenions
-L’an dernier, tu ___ tes papiers par terre. | hint=nous jetons → tu jetais : un seul t. | jetais | jetait | jetiez
-Quand j’étais petit, mon père ___ la cuisine le dimanche. | hint=nous nettoyons → il nettoyait : le y. | nettoyait | nettoyais | nettoyions
-Avant, nous ___ notre pain au village. | hint=nous achetons → nous achetions : pas de è. | achetions | achetiez | achetaient
-Pendant les vacances, vous ___ souvent vos cousins au téléphone. | hint=nous rappelons → vous rappeliez : un seul l. | rappeliez | rappelions | rappelaient
-Avant, les chiens du voisin ___ toute la nuit. | hint=nous aboyons → ils aboyaient : le y. | aboyaient | aboyait | aboyiez
+Avant, je ___ mon chien le soir. | hint=nous promenons → promen- (pas de è), puis la terminaison avec « je ». | promenais | promenait | promenions
+L’an dernier, tu ___ tes papiers par terre. | hint=nous jetons → jet- (un seul t), puis la terminaison avec « tu ». | jetais | jetait | jetiez
+Quand j’étais petit, mon père ___ la cuisine le dimanche. | hint=nous nettoyons → nettoy- (le y reste), puis la terminaison avec « il ». | nettoyait | nettoyais | nettoyions
+Avant, nous ___ notre pain au village. | hint=nous achetons → achet- (pas de è), puis la terminaison avec « nous ». | achetions | achetiez | achetaient
+Pendant les vacances, vous ___ souvent vos cousins au téléphone. | hint=nous rappelons → rappel- (un seul l), puis la terminaison avec « vous ». | rappeliez | rappelions | rappelaient
+Avant, les chiens du voisin ___ toute la nuit. | hint=nous aboyons → aboy- (le y reste), puis la terminaison avec « ils ». | aboyaient | aboyait | aboyiez
 -- seul
 Avant, tu ___ ton manteau en arrivant. | enlevais | enlevait | enleviez
 Quand j’étais petite, j’___ mes poupées en promenade. | emmenais | emmenait | emmenions
@@ -259,9 +259,9 @@ Avant, mon chien ___ après les chats. | aboyait | aboyais | aboyions
 
 == Les pièges | ch | ask=Complète la phrase. | fill=t | hint=Je trouve le sujet, puis j’écris la bonne terminaison.
 -- aide
-Avant, je ___ tous les étés. | hint=-ger : je nageais, avec un e devant a. | nageais | nageait | nageaient
+Avant, je ___ tous les étés. | hint=-ger : un e devant a ; avec « je » : -ais. | nageais | nageait | nageaient
 L’an dernier, nous ___ souvent nos cahiers. | hint=oublier : le i du verbe, puis -ions. | oubliions | oublions | oubliiez
-Quand tu étais petit, tu ___ la balle très loin. | hint=-cer : tu lançais, avec ç devant a. | lançais | lançait | lançaient
+Quand tu étais petit, tu ___ la balle très loin. | hint=-cer : ç devant a ; avec « tu » : -ais. | lançais | lançait | lançaient
 Avant, nous ___ la table ensemble. | hint=-ger : avec -ions, pas de e. | rangions | rangiez | rangeaient
 Pendant la fête, les enfants ___ de joie. | hint=Avec « ils » : -aient. | criaient | criait | criais
 L’an dernier, vous ___ la musique. | hint=étudier : le i du verbe, puis -iez. | étudiiez | étudiez | étudiions

@@ -2,7 +2,7 @@
 -- aide
 la col___re | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
 il se l___ve | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
-un si___cle | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
+un si___cle | hint=J’entends « è » ; devant cl, il faut l’accent : è. | è | é | e
 une f___e | hint=J’entends « é » : é. | é | è | e
 tr___s | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
 un po___me | hint=J’entends « è » et une seule consonne suit : è. | è | é | e
@@ -29,8 +29,8 @@ une cuill___re | è | é | e
 la lumi___re | è | é | e
 -- corrige
 le cinéma | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
-une écharpe | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
-une église | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
+une écurie | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
+un légume | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « é ». | J’entends « è ». | Après, il y a deux consonnes.
 une rivière | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
 une panthère | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
 le frère | fill= | ask=Pourquoi j’écris è dans ce mot ? | J’entends « è » et une seule consonne suit. | J’entends « é ». | Après, il y a deux consonnes.
@@ -42,7 +42,7 @@ un h___tre | hint=Mot à mémoriser : ê, le petit chapeau. | ê | è | é
 g___ner | hint=Mot à mémoriser : ê, le petit chapeau. | ê | è | é
 une fermi___re | hint=J’entends « è » et une seule consonne suit : è. | è | ê | é
 une fl___che | hint=J’entends « è » et une seule consonne suit : è. | è | ê | é
-la fi___vre | hint=J’entends « è » et une seule consonne suit : è. | è | ê | é
+la fi___vre | hint=J’entends « è » ; devant vr, il faut l’accent : è. | è | ê | é
 -- seul
 un ch___ne | ê | è | é
 une ni___ce | è | ê | é
@@ -114,7 +114,7 @@ une soirée | fill= | ask=Pourquoi j’écris é dans ce mot ? | J’entends « 
 pr___s | hint=J’entends « è » et une seule consonne suit : è. | è | é | ê
 une cr___te | hint=Mot à mémoriser : ê, le petit chapeau. | ê | é | è
 une ann___e | hint=J’entends « é » : é. | é | è | ê
-un z___bre | hint=J’entends « è » et une seule consonne suit : è. | è | é | ê
+un z___bre | hint=J’entends « è » ; devant br, il faut l’accent : è. | è | é | ê
 un v___rre | hint=Après, il y a deux consonnes (rr) : pas d’accent. | e | è | é
 honn___te | hint=Mot à mémoriser : ê, le petit chapeau. | ê | é | è
 -- seul

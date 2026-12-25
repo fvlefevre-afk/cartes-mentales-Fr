@@ -37,12 +37,12 @@ Mars · Vénus · Jupiter | planètes | pays | métiers
 
 == Les mots rangés dessous | x | hint=Quel mot appartient à cette étiquette ?
 -- aide
-lampe · <renard> · cahier · nuage | ask=Clique sur le mot qui va sous « animaux ». | hint=Un renard vit dans la forêt.
-<tulipe> · chaise · stylo · route | ask=Clique sur le mot qui va sous « fleurs ». | hint=On met une tulipe dans un vase.
-pont · <marteau> · nuage · lapin | ask=Clique sur le mot qui va sous « outils ». | hint=Le marteau sert à planter des clous.
-cheval · <robe> · fenêtre · étoile | ask=Clique sur le mot qui va sous « vêtements ». | hint=On porte une robe.
-<lundi> · avion · tasse · loup | ask=Clique sur le mot qui va sous « jours ». | hint=Lundi est un jour de la semaine.
-ballon · <carotte> · oreille · mur | ask=Clique sur le mot qui va sous « légumes ». | hint=La carotte pousse dans le potager.
+lampe · <renard> · cahier · nuage | ask=Clique sur le mot qui va sous « animaux ». | hint=Il vit dans la forêt.
+<tulipe> · chaise · stylo · route | ask=Clique sur le mot qui va sous « fleurs ». | hint=On la met dans un vase.
+pont · <marteau> · nuage · lapin | ask=Clique sur le mot qui va sous « outils ». | hint=Il sert à planter des clous.
+cheval · <robe> · fenêtre · étoile | ask=Clique sur le mot qui va sous « vêtements ». | hint=On la porte sur soi.
+<lundi> · avion · tasse · loup | ask=Clique sur le mot qui va sous « jours ». | hint=Il vient juste après dimanche.
+ballon · <carotte> · oreille · mur | ask=Clique sur le mot qui va sous « légumes ». | hint=Elle pousse dans le potager.
 -- seul
 porte · <sapin> · gomme · livre | ask=Clique sur le mot qui va sous « arbres ».
 <camion> · fraise · lune · nez | ask=Clique sur le mot qui va sous « véhicules ».
@@ -148,12 +148,12 @@ ch: — | ask=Quel mot va sous l’étiquette « fleurs » ? | marguerite | chê
 
 == Convenir à tous les mots | x | ask=Clique sur l’intrus. | hint=Quel mot ne va pas avec les autres ?
 -- aide
-lapin · <tabouret> · renard · ours | hint=Un tabouret n’est pas un animal.
-pantalon · jupe · <brosse> · pull | hint=Une brosse n’est pas un vêtement.
-<marteau> · violon · flûte · piano | hint=Un marteau n’est pas un instrument de musique.
-judo · <ballon> · tennis · natation | hint=Un ballon n’est pas un sport : c’est un objet.
-lundi · mardi · <mai> · vendredi | hint=Mai n’est pas un jour : c’est un mois.
-moineau · merle · <mouche> · pie | hint=Une mouche n’est pas un oiseau.
+lapin · <tabouret> · renard · ours | hint=Les autres sont des animaux.
+pantalon · jupe · <brosse> · pull | hint=Les autres se portent sur soi.
+<marteau> · violon · flûte · piano | hint=Les autres servent à faire de la musique.
+judo · <ballon> · tennis · natation | hint=Les autres sont des sports.
+lundi · mardi · <mai> · vendredi | hint=Les autres sont des jours de la semaine.
+moineau · merle · <mouche> · pie | hint=Les autres sont des oiseaux.
 -- seul
 sapin · chêne · <rose> · bouleau
 table · lit · <assiette> · buffet
@@ -185,12 +185,12 @@ ch: avion · bateau · train | ask=Quelle étiquette convient à tous ces mots ?
 
 == Éviter les répétitions | ch | fill=et | hint=Je choisis un mot qui évite la répétition : l’étiquette.
 -- aide
-Lina a un chaton. Elle caresse le petit ___. | hint=Un chaton est un animal. | animal | chaton | chien
-Mamie cueille des tulipes. Elle met les ___ dans un vase. | hint=Une tulipe est une fleur. | fleurs | tulipes | légumes
-Sami joue du violon. Cet ___ a quatre cordes. | hint=Un violon est un instrument. | instrument | violon | outil
-Nous avons vu un aigle. L’___ volait très haut. | hint=Un aigle est un oiseau. | oiseau | aigle | insecte
-Papa répare la tondeuse. Cette ___ fait beaucoup de bruit. | hint=Une tondeuse est une machine. | machine | tondeuse | voiture
-Le menuisier prend son rabot. Il range ensuite cet ___. | hint=Un rabot est un outil. | outil | rabot | jouet
+Lina a un chaton. Elle caresse le petit ___. | hint=Quel mot regroupe chaton, lapin et cheval ? | animal | chaton | chien
+Mamie cueille des tulipes. Elle met les ___ dans un vase. | hint=Quel mot regroupe tulipe, rose et lilas ? | fleurs | tulipes | légumes
+Sami joue du violon. Cet ___ a quatre cordes. | hint=Quel mot regroupe violon, flûte et piano ? | instrument | violon | outil
+Nous avons vu un aigle. L’___ volait très haut. | hint=Quel mot regroupe aigle, merle et pigeon ? | oiseau | aigle | insecte
+Papa répare la tondeuse. Cette ___ fait beaucoup de bruit. | hint=Quel mot regroupe tondeuse, aspirateur et lave-linge ? | machine | tondeuse | voiture
+Le menuisier prend son rabot. Il range ensuite cet ___. | hint=Quel mot regroupe rabot, scie et marteau ? | outil | rabot | jouet
 -- seul
 Léo a enfilé son anorak. Ce ___ est bien chaud. | vêtement | anorak | meuble
 Mon oncle a acheté un camion. Le ___ est garé devant la maison. | véhicule | camion | vélo

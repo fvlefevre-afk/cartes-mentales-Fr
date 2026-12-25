@@ -1,10 +1,10 @@
 == Avant : le préfixe | ch | hint=Je cherche le mot de départ, puis ce qu’on a ajouté.
 -- aide
-— | ask=Décompose le mot : regonfler | hint=« regonfler » = re- + gonfler. | re- + gonfler | dé- + gonfler | re- + voir
-— | ask=Décompose le mot : repartir | hint=« repartir » = re- + partir. | re- + partir | dé- + boutonner | dé- + coudre
+— | ask=Décompose le mot : regonfler | hint=C’est gonfler encore une fois. | re- + gonfler | dé- + gonfler | re- + voir
+— | ask=Décompose le mot : repartir | hint=C’est partir encore une fois. | re- + partir | dé- + boutonner | dé- + coudre
 — | ask=Le contraire de « boucher » : quel mot ? | hint=dé- : le contraire. | déboucher | reboucher | boucher
 — | ask=Le contraire de « coiffer » : quel mot ? | hint=dé- : le contraire. | décoiffer | recoiffer | coiffer
-— | ask=Décompose le mot : déclouer | hint=« déclouer » = dé- + clouer. | dé- + clouer | re- + clouer | re- + nouer
+— | ask=Décompose le mot : déclouer | hint=C’est enlever les clous. | dé- + clouer | re- + clouer | re- + nouer
 — | ask=« charger de nouveau » : quel mot ? | hint=re- : de nouveau. | recharger | décharger | charger
 -- seul
 — | ask=Décompose le mot : reclouer | re- + clouer | dé- + clouer | re- + coudre
@@ -22,7 +22,7 @@
 — | ask=Décompose le mot : décharger | dé- + charger | re- + charger | re- + gonfler
 — | ask=« boucher de nouveau » : quel mot ? | reboucher | déboucher | boucher
 — | ask=« nouer de nouveau » : quel mot ? | renouer | dénouer | nouer
-— | ask=Le contraire de « placer » : quel mot ? | déplacer | replacer | placer
+— | ask=Le contraire de « plier » : quel mot ? | déplier | replier | plier
 — | ask=Décompose le mot : déplacer | dé- + placer | re- + placer | dé- + boutonner
 — | ask=Décompose le mot : débrancher | dé- + brancher | re- + brancher | re- + lacer
 — | ask=Décompose le mot : déficeler | dé- + ficeler | re- + ficeler | dé- + boucher
@@ -37,26 +37,26 @@
 
 == Après : le suffixe | ch | hint=Je cherche le mot de départ, puis ce qu’on a ajouté.
 -- aide
-— | ask=Dans « vendeur », quel morceau a-t-on ajouté à la fin ? | hint=« vendre » + -eur = « vendeur ». | -eur | -iste | -ier
-— | ask=Dans « fermier », quel est le mot de départ ? | hint=« fermier » vient de « ferme » ; on a ajouté -ier. | ferme | fer | fermer
-— | ask=Dans « nettoyage », quel est le mot de départ ? | hint=« nettoyage » vient de « nettoyer » ; on a ajouté -age. | nettoyer | net | nez
-— | ask=Dans « plumier », quel est le mot de départ ? | hint=« plumier » vient de « plume » ; on a ajouté -ier. | plume | pluie | plomb
-— | ask=Dans « joueur », quel morceau a-t-on ajouté à la fin ? | hint=« jouer » + -eur = « joueur ». | -eur | -ier | -age
-— | ask=Dans « lavage », quel morceau a-t-on ajouté à la fin ? | hint=« laver » + -age = « lavage ». | -age | -ier | -eur
+— | ask=Dans « vendeur », quel morceau a-t-on ajouté à la fin ? | hint=Je pars de « vendre » et je regarde la fin. | -eur | -iste | -ier
+— | ask=Dans « fermier », quel est le mot de départ ? | hint=Où travaille le fermier ? | ferme | fer | fermer
+— | ask=Dans « nettoyage », quel est le mot de départ ? | hint=Que fait-on avec une éponge ? | nettoyer | net | nez
+— | ask=Dans « plumier », quel est le mot de départ ? | hint=Autrefois, on écrivait avec. | plume | pluie | plomb
+— | ask=Dans « joueur », quel morceau a-t-on ajouté à la fin ? | hint=Je pars de « jouer » et je regarde la fin. | -eur | -ier | -age
+— | ask=Dans « lavage », quel morceau a-t-on ajouté à la fin ? | hint=Je pars de « laver » et je regarde la fin. | -age | -ier | -eur
 -- seul
 — | ask=Dans « pommier », quel est le mot de départ ? | pomme | pompe | paume
 — | ask=Dans « skieur », quel morceau a-t-on ajouté à la fin ? | -eur | -ier | -oir
 — | ask=Dans « tartelette », quel est le mot de départ ? | tarte | tard | tasse
 — | ask=Dans « arrosoir », quel morceau a-t-on ajouté à la fin ? | -oir | -ier | -ette
 — | ask=Dans « maisonnette », quel morceau a-t-on ajouté à la fin ? | -ette | -age | -iste
-— | ask=Dans « voleur », quel est le mot de départ ? | voler | volet | vol
+— | ask=Dans « voleur », quel est le mot de départ ? | voler | volet | voile
 — | ask=Dans « savonnette », quel morceau a-t-on ajouté à la fin ? | -ette | -ier | -iste
 — | ask=Dans « glacier », quel morceau a-t-on ajouté à la fin ? | -ier | -eur | -age
 — | ask=Dans « camionnette », quel est le mot de départ ? | camion | camp | câlin
 — | ask=Dans « jardinier », quel est le mot de départ ? | jardin | jarre | jaune
 — | ask=Dans « poissonnier », quel est le mot de départ ? | poisson | poison | poids
 — | ask=Dans « clochette », quel morceau a-t-on ajouté à la fin ? | -ette | -age | -iste
-— | ask=Dans « patineur », quel est le mot de départ ? | patiner | patte | patin
+— | ask=Dans « patineur », quel est le mot de départ ? | patiner | patte | pâte
 — | ask=Dans « pianiste », quel morceau a-t-on ajouté à la fin ? | -iste | -eur | -age
 — | ask=Dans « pâtissier », quel morceau a-t-on ajouté à la fin ? | -ier | -age | -ette
 — | ask=Dans « danseur », quel est le mot de départ ? | danser | dent | dans
@@ -65,19 +65,19 @@
 — | ask=Dans « sucrier », quel morceau a-t-on ajouté à la fin ? | -ier | -eur | -oir
 — | ask=Dans « prunier », quel morceau a-t-on ajouté à la fin ? | -ier | -oir | -ette
 -- corrige
-— | ask=Dans « pêcheur », quel est le mot de départ ? | pêcher | pêche | percer
+— | ask=Dans « pêcheur », quel est le mot de départ ? | pêcher | pencher | percer
 — | ask=Dans « menteur », quel morceau a-t-on ajouté à la fin ? | -eur | -age | -oir
 — | ask=Dans « cerisier », quel morceau a-t-on ajouté à la fin ? | -ier | -oir | -iste
 — | ask=Dans « dentiste », quel morceau a-t-on ajouté à la fin ? | -iste | -ier | -ette
-— | ask=Dans « séchoir », quel est le mot de départ ? | sécher | sec | seau
+— | ask=Dans « séchoir », quel est le mot de départ ? | sécher | sel | seau
 — | ask=Dans « nageur », quel est le mot de départ ? | nager | neige | nez
 
 == Le contraire | ch | hint=in-, im-, il-, ir-, dé-, dés-, mal-, mé- peuvent dire le contraire.
 -- aide
 — | ask=Quel mot veut dire le contraire de « honnête » ? | hint=mal- + honnête = le contraire. | malhonnête | malpropre | impair
-— | ask=« inattentif » : quel est le mot de départ ? | hint=« inattentif » = in- + attentif. | attentif | utile | prudent
+— | ask=« inattentif » : quel est le mot de départ ? | hint=J’enlève in- au début. | attentif | utile | prudent
 — | ask=Quel mot veut dire le contraire de « content » ? | hint=mé- + content = le contraire. | mécontent | imprudent | impoli
-— | ask=« infini » : quel est le mot de départ ? | hint=« infini » = in- + fini. | fini | confortable | mangeable
+— | ask=« infini » : quel est le mot de départ ? | hint=J’enlève in- au début. | fini | confortable | mangeable
 — | ask=Quel mot veut dire le contraire de « égal » ? | hint=in- + égal = le contraire. | inégal | immangeable | désagréable
 — | ask=Quel mot veut dire le contraire de « confortable » ? | hint=in- + confortable = le contraire. | inconfortable | impatient | impossible
 -- seul
@@ -113,9 +113,9 @@
 -- aide
 — | ask=« ficeler de nouveau » : quel mot ? | hint=re- : de nouveau. | reficeler | déficeler | ficeler
 — | ask=« coiffer de nouveau » : quel mot ? | hint=re- : de nouveau. | recoiffer | décoiffer | coiffer
-— | ask=Décompose le mot : recharger | hint=« recharger » = re- + charger. | re- + charger | dé- + charger | re- + dire
+— | ask=Décompose le mot : recharger | hint=C’est charger encore une fois. | re- + charger | dé- + charger | re- + dire
 — | ask=« plier de nouveau » : quel mot ? | hint=re- : de nouveau. | replier | déplier | plier
-— | ask=Décompose le mot : revenir | hint=« revenir » = re- + venir. | re- + venir | dé- + plier | dé- + placer
+— | ask=Décompose le mot : revenir | hint=C’est venir encore une fois. | re- + venir | dé- + plier | dé- + placer
 — | ask=Le contraire de « coudre » : quel mot ? | hint=dé- : le contraire. | découdre | recoudre | coudre
 -- seul
 — | ask=Décompose le mot : recompter | re- + compter | re- + placer | re- + plier
@@ -126,7 +126,7 @@
 — | ask=Décompose le mot : relacer | re- + lacer | dé- + lacer | dé- + charger
 — | ask=Décompose le mot : revisser | re- + visser | dé- + visser | re- + commencer
 — | ask=Décompose le mot : refermer | re- + fermer | dé- + visser | re- + voir
-— | ask=Le contraire de « monter » : quel mot ? | démonter | remonter | monter
+— | ask=Le contraire de « monter » (une tente) : quel mot ? | démonter | remonter | monter
 — | ask=« boutonner de nouveau » : quel mot ? | reboutonner | déboutonner | boutonner
 — | ask=Le contraire de « brancher » : quel mot ? | débrancher | rebrancher | brancher
 — | ask=Décompose le mot : recommencer | re- + commencer | re- + charger | re- + descendre

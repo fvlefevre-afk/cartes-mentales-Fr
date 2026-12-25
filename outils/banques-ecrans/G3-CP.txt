@@ -74,12 +74,12 @@
 
 == Tous les mots changent | ch | ask=Quel mot va dans le groupe ? | hint=Tous les mots du groupe vont ensemble. | fill=circ
 -- aide
-une grande ___ | hint=Les mots du groupe vont ensemble : une grande tour. | tour | arbre | bateaux
-un gros ___ | hint=Les mots du groupe vont ensemble : un gros chien. | chien | poule | souris
-des jolies ___ | hint=Les mots du groupe vont ensemble : des jolies fleurs. | fleurs | fleur | ballon
-une grosse ___ | hint=Les mots du groupe vont ensemble : une grosse vache. | vache | cochon | lapins
-un grand ___ | hint=Les mots du groupe vont ensemble : un grand arbre. | arbre | maison | fleurs
-des gros ___ | hint=Les mots du groupe vont ensemble : des gros camions. | camions | camion | tortue
+une grande ___ | hint=« une » : féminin, une seule. | tour | arbre | bateaux
+un gros ___ | hint=« un » : masculin, un seul. | chien | poule | souris
+des jolies ___ | hint=« des » : plusieurs. | fleurs | fleur | ballon
+une grosse ___ | hint=« une » : féminin, une seule. | vache | cochon | lapins
+un grand ___ | hint=« un » : masculin, un seul. | arbre | maison | fleurs
+des gros ___ | hint=« des » : plusieurs. | camions | camion | tortue
 -- seul
 une jolie ___ | robe | bonnet | robes
 un joli ___ | dessin | image | dessins
@@ -112,9 +112,9 @@ un ___ gâteau | bon | bonne | bonnes
 == Les trois petits mots | ch | hint=un, une : un seul ; des : plusieurs.
 -- aide
 — | ask=Où y a-t-il plusieurs lapins ? | hint=« des » : plusieurs. | des lapins | un lapin
-— | ask=Où y a-t-il une seule poule ? | hint=« une » : un seul. | une poule | des poules
+— | ask=Où y a-t-il une seule poule ? | hint=« une » : une seule. | une poule | des poules
 — | ask=Où y a-t-il plusieurs ballons ? | hint=« des » : plusieurs. | des ballons | un ballon
-— | ask=Où y a-t-il une seule fleur ? | hint=« une » : un seul. | une fleur | des fleurs
+— | ask=Où y a-t-il une seule fleur ? | hint=« une » : une seule. | une fleur | des fleurs
 — | ask=Où y a-t-il plusieurs chiens ? | hint=« des » : plusieurs. | des chiens | un chien
 — | ask=Où y a-t-il un seul vélo ? | hint=« un » : un seul. | un vélo | des vélos
 -- seul

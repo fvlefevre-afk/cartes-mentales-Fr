@@ -41,7 +41,7 @@ cerise (repères : chaise – chien) | hint=ce vient avant ch. | Non, il est ava
 tomate (repères : tigre – toile) | hint=tom vient après toi. | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
 banane (repères : balai – barque) | hint=bal, ban, bar : n est entre l et r. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
 girafe (repères : gâteau – gilet) | hint=gir vient après gil. | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
-mouton (repères : moto – mouvement) | hint=mot, mout, mouv : t est entre o et v. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+mouton (repères : moto – mouvement) | hint=mot vient avant mou ; mout vient avant mouv. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
 -- seul
 renard (repères : règle – repas) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
 fusée (repères : fromage – fruit) | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
@@ -67,7 +67,7 @@ poisson (repères : poire – poivre) | Oui, il est sur cette page. | Non, il es
 lapin (lampe – lavabo) → sur la page | ask=Pourquoi ? | lap est entre lam et lav. | lapin commence par l, comme lavabo. | lapin est un animal.
 cerise (chaise – chien) → avant | ask=Pourquoi ? | ce vient avant ch : e est avant h. | cerise est un fruit. | cerise commence par c, comme chaise et chien.
 tomate (tigre – toile) → après | ask=Pourquoi ? | tom vient après toi : m est après i. | tomate est rouge. | tomate commence par t, comme tigre et toile.
-banane (balai – barque) → sur la page | ask=Pourquoi ? | ban est entre bal et bar. | banane est jaune. | banane a trois a.
+banane (balai – barque) → sur la page | ask=Pourquoi ? | ban est entre bal et bar. | banane est jaune. | banane a deux a.
 girafe (gâteau – gilet) → après | ask=Pourquoi ? | gir vient après gil : r est après l. | girafe est grande. | girafe commence par g, comme gâteau et gilet.
 vache (valise – vapeur) → avant | ask=Pourquoi ? | vac vient avant val : c est avant l. | vache est un animal. | vache a cinq lettres, une de moins que valise.
 == Je lis l’article | ch | hint=L’article donne le mot, sa nature (n. = nom, v. = verbe, adj. = adjectif), son genre (m. ou f.), puis son sens et un exemple.
@@ -119,7 +119,7 @@ Je range la *lettre* dans l’enveloppe. (lettre : 1. Signe de l’alphabet. 2. 
 Le mot « chat » a quatre *lettres*. (lettre : 1. Signe de l’alphabet. 2. Message écrit qu’on envoie.) | le sens 1 | le sens 2
 Le *plateau* du serveur est lourd. (plateau : 1. Support plat pour porter des objets. 2. Terrain plat en hauteur.) | le sens 1 | le sens 2
 Les vaches broutent sur le *plateau*. (plateau : 1. Support plat pour porter des objets. 2. Terrain plat en hauteur.) | le sens 2 | le sens 1
-Le *bureau* de mon père est rangé. (bureau : 1. Table pour écrire. 2. Lieu où l’on travaille.) | le sens 1 | le sens 2
+Je pose mon cahier sur le *bureau*. (bureau : 1. Table pour écrire. 2. Lieu où l’on travaille.) | le sens 1 | le sens 2
 Maman part au *bureau* le matin. (bureau : 1. Table pour écrire. 2. Lieu où l’on travaille.) | le sens 2 | le sens 1
 La *grue* soulève les poutres. (grue : 1. Grand oiseau à long cou. 2. Machine pour soulever.) | le sens 2 | le sens 1
 La *grue* vole vers le sud. (grue : 1. Grand oiseau à long cou. 2. Machine pour soulever.) | le sens 1 | le sens 2

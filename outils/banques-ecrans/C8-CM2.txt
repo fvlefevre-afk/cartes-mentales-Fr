@@ -109,7 +109,7 @@ Déjà avant, j’___ lu une histoire. | ask=Complète avec l’auxiliaire. | hi
 == Avec être, j’accorde | ch | ask=Complète avec le participe passé. | fill=t
 -- aide
 Avant notre arrivée, ma sœur était ___. | hint=Avec être, j’accorde avec le sujet : ma sœur : féminin singulier. | partie | parti | parties
-La veille, les enfants étaient ___ tard. | hint=Avec être, j’accorde avec le sujet : les enfants : masculin pluriel. | rentrés | rentré | rentrées
+La veille, les enfants étaient ___ tard. | hint=Avec être, j’accorde avec le sujet : les enfants : masculin pluriel. | rentrés | rentré | rentrée
 Ce jour-là, mes tantes étaient ___ en train. | hint=Avec être, j’accorde avec le sujet : mes tantes : féminin pluriel. | venues | venu | venus
 Avant midi, le facteur était ___. | hint=Avec être, j’accorde avec le sujet : le facteur : masculin singulier. | passé | passée | passés
 Avant l’orage, les hirondelles étaient ___. | hint=Avec être, j’accorde avec le sujet : les hirondelles : féminin pluriel. | parties | parti | partis

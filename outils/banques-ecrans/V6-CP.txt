@@ -1,11 +1,11 @@
 == Pour de faux | ch | hint=Je me demande : c’est pour de vrai ?
 -- aide
-— | ask=Que veut dire « avoir une faim de loup » ? | hint=Ce n’est pas pour de vrai : « avoir une faim de loup », c’est avoir très faim. | avoir très faim | manger un loup | avoir peur du loup
-— | ask=Que veut dire « avoir un chat dans la gorge » ? | hint=Ce n’est pas pour de vrai : « avoir un chat dans la gorge », c’est avoir du mal à parler. | avoir du mal à parler | avoir avalé un chat | aimer les chats
-— | ask=Que veut dire « poser un lapin » ? | hint=Ce n’est pas pour de vrai : « poser un lapin », c’est ne pas venir au rendez-vous. | ne pas venir au rendez-vous | poser un lapin par terre | donner un lapin
-— | ask=Que veut dire « avoir la tête dans les nuages » ? | hint=Ce n’est pas pour de vrai : « avoir la tête dans les nuages », c’est rêver, ne pas faire attention. | rêver, ne pas faire attention | voler dans le ciel | avoir mal à la tête
-— | ask=Que veut dire « avoir le cœur sur la main » ? | hint=Ce n’est pas pour de vrai : « avoir le cœur sur la main », c’est être très généreux. | être très généreux | avoir mal au cœur | tenir son cœur
-— | ask=Que veut dire « casser les pieds » ? | hint=Ce n’est pas pour de vrai : « casser les pieds », c’est embêter quelqu’un. | embêter quelqu’un | marcher sur les pieds | se faire mal aux pieds
+— | ask=Que veut dire « avoir une faim de loup » ? | hint=Je mangerais bien trois assiettes ! | avoir très faim | manger un loup | avoir peur du loup
+— | ask=Que veut dire « avoir un chat dans la gorge » ? | hint=Ma voix est bizarre. | avoir du mal à parler | avoir avalé un chat | aimer les chats
+— | ask=Que veut dire « poser un lapin » ? | hint=Mon ami m’attend tout seul. | ne pas venir au rendez-vous | poser un lapin par terre | donner un lapin
+— | ask=Que veut dire « avoir la tête dans les nuages » ? | hint=Léa n’écoute pas la maîtresse. | rêver, ne pas faire attention | voler dans le ciel | avoir mal à la tête
+— | ask=Que veut dire « avoir le cœur sur la main » ? | hint=Il donne tout aux autres. | être très généreux | avoir mal au cœur | tenir son cœur
+— | ask=Que veut dire « casser les pieds » ? | hint=« Arrête, laisse-moi tranquille ! » | embêter quelqu’un | marcher sur les pieds | se faire mal aux pieds
 -- seul
 — | ask=Que veut dire « coûter les yeux de la tête » ? | coûter très cher | faire mal aux yeux | ne rien coûter
 — | ask=Que veut dire « tomber dans les pommes » ? | perdre connaissance | tomber sur des pommes | cueillir des pommes
@@ -32,17 +32,17 @@
 — | ask=Que veut dire « être haut comme trois pommes » ? | être tout petit | être très grand | aimer les pommes
 — | ask=Que veut dire « tourner sept fois sa langue dans sa bouche » ? | réfléchir avant de parler | tirer la langue | manger trop vite
 — | ask=Que veut dire « avoir un appétit d’oiseau » ? | manger très peu | manger des graines | avoir très faim
-— | ask=Que veut dire « être rouge comme une tomate » ? | devenir tout rouge de honte | aimer les tomates | avoir chaud au soleil
+— | ask=Que veut dire « être rouge comme une tomate » ? | devenir tout rouge de honte | aimer les tomates | cueillir des tomates
 — | ask=Que veut dire « être léger comme une plume » ? | ne pas peser lourd | avoir des plumes | voler
 
 == Pour de vrai ou façon de parler ? | ch | ask=Pour de vrai ou une façon de parler ? | hint=Est-ce que ça se passe pour de vrai ?
 -- aide
-Tom a un poil dans la main. | hint=Non, ça ne se passe pas pour de vrai : c’est une image. | une façon de parler | pour de vrai
-Il pleut. | hint=Oui, ça se passe pour de vrai. | pour de vrai | une façon de parler
-Papa est fort comme un lion. | hint=Non, ça ne se passe pas pour de vrai : c’est une image. | une façon de parler | pour de vrai
-Mon chat a quatre pattes. | hint=Oui, ça se passe pour de vrai. | pour de vrai | une façon de parler
-La tomate est rouge. | hint=Oui, ça se passe pour de vrai. | pour de vrai | une façon de parler
-Il est têtu comme une mule. | hint=Non, ça ne se passe pas pour de vrai : c’est une image. | une façon de parler | pour de vrai
+Tom a un poil dans la main. | hint=Tom n’aime pas travailler. | une façon de parler | pour de vrai
+Il pleut. | hint=Est-ce que je peux le voir dehors ? | pour de vrai | une façon de parler
+Papa est fort comme un lion. | hint=Papa est-il un lion ? | une façon de parler | pour de vrai
+Mon chat a quatre pattes. | hint=Je compte les pattes du chat. | pour de vrai | une façon de parler
+La tomate est rouge. | hint=Je pense à une tomate du marché. | pour de vrai | une façon de parler
+Il est têtu comme une mule. | hint=Est-il vraiment une mule ? | une façon de parler | pour de vrai
 -- seul
 Le loup vit dans la forêt. | pour de vrai | une façon de parler
 Papi ronfle comme un tracteur. | une façon de parler | pour de vrai
@@ -111,12 +111,12 @@ J’appuie sur le bouton de la lampe. | ask=Que veut dire « bouton » ici ? | p
 
 == Je m’entraîne encore | ch | hint=Je me demande : c’est pour de vrai ?
 -- aide
-— | ask=Que veut dire « faire la tête » ? | hint=Ce n’est pas pour de vrai : « faire la tête », c’est bouder. | bouder | dessiner une tête | faire une grimace
-— | ask=Que veut dire « avoir du pain sur la planche » ? | hint=Ce n’est pas pour de vrai : « avoir du pain sur la planche », c’est avoir beaucoup de travail. | avoir beaucoup de travail | faire du pain | couper du pain
-— | ask=Que veut dire « être dans la lune » ? | hint=Ce n’est pas pour de vrai : « être dans la lune », c’est rêver, ne pas écouter. | rêver, ne pas écouter | voyager dans l’espace | regarder la lune
-— | ask=Que veut dire « avoir la langue bien pendue » ? | hint=Ce n’est pas pour de vrai : « avoir la langue bien pendue », c’est parler beaucoup. | parler beaucoup | tirer la langue | avoir mal à la langue
-— | ask=Que veut dire « marcher sur des œufs » ? | hint=Ce n’est pas pour de vrai : « marcher sur des œufs », c’est faire très attention. | faire très attention | casser des œufs | faire une omelette
-— | ask=Que veut dire « quand les poules auront des dents » ? | hint=Ce n’est pas pour de vrai : « quand les poules auront des dents », c’est jamais. | jamais | demain | tout de suite
+— | ask=Que veut dire « faire la tête » ? | hint=Il est fâché, il ne parle plus. | bouder | dessiner une tête | faire une grimace
+— | ask=Que veut dire « avoir du pain sur la planche » ? | hint=Papa n’a pas fini sa journée ! | avoir beaucoup de travail | faire du pain | couper du pain
+— | ask=Que veut dire « être dans la lune » ? | hint=Tom n’a pas entendu la question. | rêver, ne pas écouter | voyager dans l’espace | regarder la lune
+— | ask=Que veut dire « avoir la langue bien pendue » ? | hint=Elle ne se tait pas une minute. | parler beaucoup | tirer la langue | avoir mal à la langue
+— | ask=Que veut dire « marcher sur des œufs » ? | hint=Un œuf se casse vite ! | faire très attention | casser des œufs | faire une omelette
+— | ask=Que veut dire « quand les poules auront des dents » ? | hint=As-tu déjà vu une poule avec des dents ? | jamais | demain | tout de suite
 -- seul
 — | ask=Que veut dire « avoir un trou de mémoire » ? | oublier quelque chose | avoir un trou dans la tête | se souvenir
 — | ask=Que veut dire « couper la parole » ? | parler pendant que l’autre parle | couper avec des ciseaux | se taire

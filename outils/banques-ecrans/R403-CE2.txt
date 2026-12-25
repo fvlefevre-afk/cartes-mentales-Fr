@@ -81,17 +81,17 @@ J’avais peur, mais ___ frère riait. | fill=v | ask=Quel mot garde le même na
 -- seul
 Je suis une pièce de deux euros. | Hier, on m’a perdue dans une fontaine. | Hier, on l’a perdue dans une fontaine. | Hier, elle est tombée dans une fontaine.
 Le tigre s’ennuyait dans son panier. | Il a griffé le coussin. | J’ai griffé le coussin. | Vous avez griffé le coussin.
-Avec ma cousine, j’ai construit un radeau. | Le courant nous a emportés. | Le courant les a emportés. | Le courant l’a emportée.
+Avec ma cousine, j’ai construit un radeau. | Le courant nous a emportés. | Le courant les a emportés. | Le courant a emporté son radeau.
 Les pirates ont compté leurs pièces. | Il leur manquait un doublon. | Il nous manquait un doublon. | Il me manquait un doublon.
 Moi, le vieux chêne, j’ai vu passer des rois. | Un jour, un enfant a gravé son nom sur mon tronc. | Un jour, un enfant a gravé son nom sur son tronc. | Un jour, une fille a pendu une balançoire à ses branches.
 Sibylle a reçu un message codé. | Elle a sorti son carnet. | J’ai sorti mon carnet. | Tu as sorti ton carnet.
 Quand j’ai ouvert les yeux, la plage était vide. | Quelqu’un avait pris mes chaussures. | Quelqu’un avait pris ses chaussures. | Quelqu’un avait pris leurs chaussures.
-Le roi et son bouffon étaient perdus dans la forêt. | Ils ont suivi un papillon. | Nous avons suivi un papillon. | Il a suivi un papillon.
+Le roi et son bouffon étaient perdus dans la forêt. | Ils ont suivi un papillon. | Nous avons suivi un papillon. | J’ai suivi un papillon.
 Ma grand-mère m’a confié une clé. | « Garde-la bien », m’a-t-elle dit. | « Garde-la bien », lui a-t-elle dit. | « Garde-la bien », leur a-t-elle dit.
 Le détective a ouvert ___ carnet et il a noté l’indice. | fill=v | ask=Quel mot garde le même narrateur ? | son | mon | notre
 J’ai couru jusqu’au port. Le capitaine ___ cherchait partout. | fill=v | ask=Quel mot garde le même narrateur ? | me | le | les
 Octavie serrait ___ lampe contre elle. | fill=v | ask=Quel mot garde le même narrateur ? | sa | ma | notre
-Nous étions sept sur la barque. ___ vivres étaient mouillés. | fill=v | ask=Quel mot garde le même narrateur ? | Nos | Leurs | Mes
+Nous étions sept sur la barque. ___ vivres étaient mouillés. | fill=v | ask=Quel mot garde le même narrateur ? | Nos | Leurs | Vos
 Je ne savais pas nager. ___ pieds ne touchaient plus le fond. | fill=v | ask=Quel mot garde le même narrateur ? | Mes | Ses | Tes
 Les jumelles ont ouvert le livre. Une lumière ___ a aspirées. | fill=v | ask=Quel mot garde le même narrateur ? | les | nous | m’
 « Je déteste le brouillard », a dit Côme. | ask=Qui raconte ? | un narrateur qui parle de Côme | Côme, le personnage | le brouillard
@@ -172,7 +172,7 @@ Suite : le train est arrivé. Je me suis réveillé : c’était un rêve. | a
 Suite : elle a lancé la corde et elle l’a attrapée. | ask=Que faut-il préciser si Capucine et Zoé sont ensemble ? | qui lance et qui attrape | la couleur de la corde | le temps qu’il fait
 Suite : le dragon a éternué. Fin. | ajouter ce qui change après l’éternuement | dire quel animal a éternué | mettre un titre à la place de la fin
 -- corrige
-Début : Tao adorait les énigmes. Suite : il a résolu celle du sphinx. | ask=Pourquoi cette suite est-elle logique ? | Le début annonce qu’il est doué pour cela. | Le début dit qu’il a peur des énigmes. | Le sphinx est un ami de Tao.
+Début : Tao adorait les énigmes. Suite : il a résolu celle du sphinx. | ask=Pourquoi cette suite est-elle logique ? | Le début dit qu’il aime les énigmes. | Le début dit qu’il a peur des énigmes. | Le sphinx est un ami de Tao.
 Suite : le gardien s’est endormi. Il ronflait. | ask=Pourquoi « ronflait » est-il à l’imparfait ? | Cela dure un moment. | Cela se passera demain. | Cela n’arrive qu’un instant.
 Suite : Prune a tendu la main à l’inconnu. Il l’a serrée. | ask=Que remplace « l’ » ? | la main | Prune | l’inconnu
 Début : « Entre ! » a dit la voix. Suite : j’ai fait un pas. | ask=Pourquoi cette suite commence-t-elle bien ? | Elle répond tout de suite à la voix. | Elle raconte la fin. | Elle présente la voix.

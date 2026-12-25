@@ -49,7 +49,7 @@ un médecin | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » 
 un cil | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 voici | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 facile | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
-un cercle | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
+un cerceau | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 une cible | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 un canard | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
 un carré | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
@@ -89,7 +89,7 @@ une a___iette | ss | s
 un ca___is | ss | s
 tou___er | ss | s
 une phra___e | s | ss
-une ru___e | s | ss
+la ru___e du renard | s | ss
 po___er | s | ss
 une blou___e | s | ss
 un ra___oir | s | ss

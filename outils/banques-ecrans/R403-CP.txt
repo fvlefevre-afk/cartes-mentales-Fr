@@ -24,7 +24,7 @@ Eva et Marin vont à la rivière. Leur chien court devant. | ask=Qui est encore 
 La souris est dans le sac de Clara. Clara ouvre le sac. | ask=Où s’arrête l’histoire ? | Clara ouvre le sac. | La souris est au lit. | Clara va chez papi.
 Le chevalier marche. Il voit deux yeux verts dans le noir. | ask=Où s’arrête l’histoire ? | Il voit deux yeux verts. | Il monte à cheval. | Il a une épée.
 Il pleut. Le bonhomme de neige n’a plus de nez. | ask=Quel temps fait-il ? | Il pleut. | Il neige. | Il fait beau.
-Je suis dans la forêt avec ma sœur. | ask=Qui parle dans l’histoire ? | un enfant | un arbre | un loup
+Je suis dans la forêt avec ma sœur. | ask=Qui parle dans l’histoire ? | un enfant | un arbre | un bus
 Je suis un petit sapin. J’ai très chaud. | ask=Qui parle dans l’histoire ? | un petit sapin | un petit garçon | un bonhomme de neige
 Le robot de Bilal a une idée. Il va à la cave. | ask=Où va le robot ? | à la cave | au jardin | à la plage
 -- corrige
@@ -41,7 +41,7 @@ Le petit cochon a froid. Il voit une cabane. | hint=C’est encore le petit coch
 Lina entend un bruit dans l’armoire. | hint=Que fait-on quand on entend un bruit ? | Elle ouvre l’armoire. | Elle est à la plage. | Le train arrive.
 Le lion a une épine dans la patte. Une souris passe. | hint=La souris peut aider. | La souris enlève l’épine. | Le facteur a une lettre. | Maman lave le sol.
 Adèle est dans la barque. La barque a un trou. | hint=Que se passe-t-il quand il y a un trou ? | L’eau entre dans la barque. | Adèle fait du ski. | Le lapin a une carotte.
-Marco pousse la porte de la grotte. | hint=Il est encore dans la grotte. | Il voit une petite lumière. | Il est dans sa classe. | Le chat boit du lait.
+Marco pousse la porte de la grotte. | hint=Il est encore à la grotte. | Il voit une petite lumière. | Il est dans sa classe. | Le chat boit du lait.
 Le robot n’a plus de pile. | hint=Peut-il encore bouger ? | Il ne bouge plus. | Il danse très vite. | La poule a un œuf.
 -- seul
 Maël voit un nid par terre. | Il ramasse le nid. | La vache est au pré. | Le roi met sa cape.

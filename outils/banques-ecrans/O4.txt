@@ -141,10 +141,10 @@ un ___iz | qu | c | k
 -- corrige
 quatre-vingt-dix | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
 un quart d’heure | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
-quoique | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
-la quinzaine | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
-quelconque | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
-jusque | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
+quoique | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
+la quinzaine | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
+quelconque | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
+jusque | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
 
 == J’écris k | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je mémorise ces mots.
 -- aide
@@ -166,7 +166,7 @@ le ___arting | k | c | qu
 un anora___ | k | c | qu
 le s___i | k | c | qu
 un par___ing | k | c | qu
-un bifte___ | k | c | qu
+un biftec___ | k | c | qu
 un bi___ini | k | c | qu
 un o___api | k | c | qu
 un ya___ | k | c | qu
@@ -176,12 +176,12 @@ le wee___-end | k | c | qu
 le ___ung-fu | k | c | qu
 un ma___i | k | c | qu
 -- corrige
-un karaoké | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
-un kilt | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
+un karaoké | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après le c, il y a une consonne, ou c’est la fin du mot. | Après le c, il y a un a, un o ou un u.
+un kilt | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après le c, il y a une consonne, ou c’est la fin du mot. | Après le c, il y a un a, un o ou un u.
 une polka | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
 un kart | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
 un steak | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
-un smoking | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
+un smoking | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après le c, il y a une consonne, ou c’est la fin du mot. | Après le c, il y a un a, un o ou un u.
 
 == Je prouve | ch | hint=Je regarde les lettres autour.
 -- aide
@@ -208,14 +208,14 @@ un taquin | ask=Pourquoi j’écris qu dans ce mot ? | Après, il y a un e ou un
 une coquille | ask=Pourquoi j’écris qu dans ce mot ? | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
 quatorze | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
 pourquoi | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
-quelqu’un | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
+quelqu’un | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
 un kayak | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
 le karaté | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
-un kimono | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
+un kimono | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après le c, il y a une consonne, ou c’est la fin du mot. | Après le c, il y a un a, un o ou un u.
 -- corrige
 une écurie | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un a, un o ou un u. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
 un acteur | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a une consonne, ou c’est la fin du mot. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
 une pastèque | ask=Pourquoi j’écris qu dans ce mot ? | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
-le ketchup | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
-quinze | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
+le ketchup | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après le c, il y a une consonne, ou c’est la fin du mot. | Après le c, il y a un a, un o ou un u.
+quinze | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
 un cochon | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un a, un o ou un u. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.

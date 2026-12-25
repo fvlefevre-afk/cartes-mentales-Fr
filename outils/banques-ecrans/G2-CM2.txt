@@ -108,12 +108,12 @@ Quand commence le spectacle ? | interrogative
 Le maître lit une poésie à la classe. | déclarative
 == Phrase simple ou complexe ? | ch | ask=Cette phrase est…
 -- aide
-Le bébé pleure et sa maman le console. | hint=Je compte les verbes conjugués : il y en a deux. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
-Les enfants construisent une cabane. | hint=Je compte les verbes conjugués : il n’y en a qu’un. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
-Je lis pendant que ma sœur dessine. | hint=Je compte les verbes conjugués : il y en a deux. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
-Ma tante habite à Lyon. | hint=Je compte les verbes conjugués : il n’y en a qu’un. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
-Quand la cloche sonne, les élèves rentrent. | hint=Je compte les verbes conjugués : il y en a deux. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
-Le facteur apporte une lettre. | hint=Je compte les verbes conjugués : il n’y en a qu’un. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
+Le bébé pleure et sa maman le console. | hint=Je cherche les verbes conjugués et je les compte. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
+Les enfants construisent une cabane. | hint=Je cherche les verbes conjugués et je les compte. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
+Je lis pendant que ma sœur dessine. | hint=Je cherche les verbes conjugués et je les compte. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
+Ma tante habite à Lyon. | hint=Je cherche les verbes conjugués et je les compte. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
+Quand la cloche sonne, les élèves rentrent. | hint=Je cherche les verbes conjugués et je les compte. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
+Le facteur apporte une lettre. | hint=Je cherche les verbes conjugués et je les compte. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
 -- seul
 Il fait beau, nous allons à la plage. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
 Nous irons au cinéma samedi. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
@@ -136,12 +136,12 @@ Mes parents ont acheté une nouvelle voiture. | simple : un seul verbe conjugué
 Nous sortirons quand le soleil reviendra. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
 Pendant les vacances, Léa a appris à nager. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
 -- corrige
-Le chanteur salue et le public applaudit. | hint=Je compte les verbes conjugués : il y en a deux. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
-La maîtresse corrige nos cahiers. | hint=Je compte les verbes conjugués : il n’y en a qu’un. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
-Elle rit parce que le clown tombe. | hint=Je compte les verbes conjugués : il y en a deux. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
-Les chevaux galopent dans le pré. | hint=Je compte les verbes conjugués : il n’y en a qu’un. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
-Le chien de Léa aboie dès que la porte s’ouvre. | hint=Je compte les verbes conjugués : il y en a deux. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
-Demain, il neigera sur la montagne. | hint=Je compte les verbes conjugués : il n’y en a qu’un. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
+Le chanteur salue et le public applaudit. | hint=Je cherche les verbes conjugués et je les compte. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
+La maîtresse corrige nos cahiers. | hint=Je cherche les verbes conjugués et je les compte. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
+Elle rit parce que le clown tombe. | hint=Je cherche les verbes conjugués et je les compte. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
+Les chevaux galopent dans le pré. | hint=Je cherche les verbes conjugués et je les compte. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
+Le chien de Léa aboie dès que la porte s’ouvre. | hint=Je cherche les verbes conjugués et je les compte. | complexe : deux verbes conjugués | simple : un seul verbe conjugué
+Demain, il neigera sur la montagne. | hint=Je cherche les verbes conjugués et je les compte. | simple : un seul verbe conjugué | complexe : deux verbes conjugués
 == Des mots qui relient | ch | ask=Quel mot relie les deux parties ? | fill=pr
 -- aide
 Je reste à l’intérieur ___ il fait trop froid. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | parce qu’ | donc | si
@@ -152,32 +152,32 @@ Je t’appellerai ___ je serai arrivé. | hint=La cause : parce que. La conséqu
 Tu peux sortir ___ tu as fini tes devoirs. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | si | donc | ou
 -- seul
 Il pleuvait, ___ nous sommes restés à la maison. | donc | parce que | si
-Le chien aboie ___ quelqu’un sonne. | quand | donc | ou
+Le chien aboie ___ quelqu’un sonne. | quand | avant | ou
 Je mange une pomme ___ j’ai faim. | parce que | donc | mais
 Il était malade, ___ il n’est pas venu. | donc | quand | si
-Nous partirons ___ le soleil se lèvera. | quand | donc | parce que
+Nous partirons ___ le soleil se lèvera. | quand | donc | si
 Je t’aide ___ tu veux. | si | donc | mais
-Elle sourit ___ elle est contente. | parce qu’ | donc | ou
+Elle sourit ___ elle est contente. | parce qu’ | mais | ou
 Le magasin est fermé, ___ nous reviendrons demain. | donc | si | quand
-Les oiseaux partent ___ l’hiver arrive. | quand | donc | mais
+Les oiseaux partent ___ l’hiver arrive. | quand | avant | pour
 Je prendrai le bus ___ il pleut. | s’ | donc | mais
 J’ai bien révisé, ___ j’ai réussi. | donc | si | quand
-Tom pleure ___ il est tombé. | parce qu’ | donc | ou
+Tom pleure ___ il est tombé. | parce qu’ | mais | ou
 Range ta chambre ___ tu veux jouer. | si | donc | mais
-Mamie tricote ___ elle regarde la télé. | pendant qu’ | donc | si
-Le chat miaule ___ il a faim. | parce qu’ | donc | ou
-J’ai oublié mon livre, ___ je l’emprunte à Sami. | donc | si | quand
+Mamie tricote ___ elle regarde la télé. | pendant qu’ | avant | pour
+Le chat miaule ___ il a faim. | parce qu’ | mais | ou
+J’ai oublié mon livre, ___ j’emprunte celui de Sami. | donc | si | quand
 Nous jouerons dehors ___ la pluie s’arrête. | si | donc | mais
-Le bébé dort ___ Papa lit. | pendant que | donc | si
+Le bébé dort ___ Papa lit. | pendant que | avant | pour
 Je suis en retard ___ le réveil n’a pas sonné. | parce que | donc | si
 Il neigera ___ il fait très froid. | s’ | donc | mais
 -- corrige
 Elle a gagné, ___ elle saute de joie. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | donc | si | quand
-Les voitures démarrent ___ le feu passe au vert. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | quand | donc | mais
-Je lirai ___ tu dormiras. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | pendant que | donc | si
-Prends ton manteau, ___ tu auras froid. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | sinon | quand | si
-Il fait nuit ___ nous rentrons. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | quand | donc | mais
-Le sol est mouillé ___ il a plu. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | parce qu’ | donc | ou
+Les voitures démarrent ___ le feu passe au vert. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | quand | avant | pour
+Je lirai ___ tu dormiras. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | pendant que | avant | si
+Prends ton manteau, ___ tu auras froid. | hint=Si tu ne le prends pas, que va-t-il arriver ? | sinon | parce qu’ | avant
+Il fait nuit ___ nous rentrons. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | quand | avant | pour
+Le sol est mouillé ___ il a plu. | hint=La cause : parce que. La conséquence : donc. Le moment : quand. La condition : si. | parce qu’ | mais | ou
 == Trois façons de poser une question | ch | ask=Comment cette question est-elle posée ? | hint=Y a-t-il « est-ce que » ? Le sujet est-il après le verbe ? Sinon, c’est la voix qui pose la question.
 -- aide
 Est-ce que tes parents viennent à la fête ? | avec « est-ce que » | avec la voix | le sujet après le verbe

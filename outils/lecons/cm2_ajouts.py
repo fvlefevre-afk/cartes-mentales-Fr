@@ -401,7 +401,7 @@ lecon('O9', ['Le préfixe <b>in-</b> devient <b>il-, ir-, im-</b> devant l, r, m
 
 # O10 : le féminin -euse, -trice est dans la leçon du CM1 depuis le 12/11/2026 (idée 254 du tableau de bord, exemple de réussite Eduscol du CM1) : plus d'ajout du CM2.
 
-lecon('O11', ['Le <b>verbe de la famille</b> décide de la fin du nom : -quer → -cation (communiquer → communication), -ter → -tion, -mettre → -mission, -der et -clure → -sion. Exception : discuter → discussion.'],
+lecon('O11', ['Le <b>verbe de la famille</b> décide de la fin du nom : -quer → -cation (communiquer → communication), -ter → -tion, -mettre → -mission, souvent -der, -clure → -sion. Exception : discuter → discussion.'],
  E('famille', 'remplacer', 'Le verbe de la famille décide', 'boy', 'Je regarde la fin du verbe : elle décide de la fin du nom.',
    ['communiquer → communi%cation%', 'inventer → inven%tion%', ('admettre → admi%ssion%', 'Verbe en -mettre : -mission.')],
    Q('une indi___', ['cation', 'tion', 'sion'], 'Pense à indiquer : -quer → -cation.', 'Complète avec la bonne fin.', fill=H),

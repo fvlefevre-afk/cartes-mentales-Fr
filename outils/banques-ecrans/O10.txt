@@ -135,7 +135,7 @@ la fraîch___ du soir | eur | eure | œur
 une od___ de pain | eur | eure | œur
 la doul___ au genou | eur | eure | œur
 la lent___ de l’escargot | eur | eure | œur
-la long___ du fil | eur | eure | œur
+la longu___ du fil | eur | eure | œur
 une err___ de calcul | eur | eure | œur
 la haut___ du mur | eur | eure | œur
 -- corrige

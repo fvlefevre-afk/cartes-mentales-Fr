@@ -45,14 +45,14 @@ Chaque soir, je ___ une histoire à ma petite sœur. | hint=« Chaque soir » : 
 -- seul
 Tous les matins, le facteur ___ le courrier. | apporte | apportera
 La semaine prochaine, nous ___ au cinéma. | irons | allons
-Aujourd’hui, le vent ___ très fort. | souffle | soufflera
+En ce moment, le vent ___ très fort. | souffle | soufflera
 Bientôt, les hirondelles ___ du sud. | reviendront | reviennent
 D’habitude, tu ___ à pied. | viens | viendras
 Plus tard, mon frère ___ vétérinaire. | sera | est
 En ce moment, vous ___ un exercice. | faites | ferez
 Demain soir, je ___ mes valises. | ferai | fais
 Chaque mercredi, ma grand-mère ___ des crêpes. | prépare | préparera
-Cet été, mes parents ___ un bateau. | loueront | louent
+L’été prochain, mes parents ___ un bateau. | loueront | louent
 Actuellement, nous ___ les fractions. | étudions | étudierons
 Dans deux jours, tu ___ ton anniversaire. | fêteras | fêtes
 Le dimanche, mon oncle ___ dans le parc. | marche | marchera
@@ -61,7 +61,7 @@ Maintenant, le chien ___ sa balle. | rapporte | rapportera
 Tout à l’heure, vous ___ la réponse. | trouverez | trouvez
 En ce moment, ma sœur ___ au téléphone. | parle | parlera
 Lundi prochain, les élèves ___ en sortie. | iront | vont
-Aujourd’hui, je ___ en avance. | suis | serai
+Maintenant, je ___ en avance. | suis | serai
 Demain, tu ___ ta chambre. | rangeras | ranges
 -- corrige
 Demain, nous ___ un pique-nique. | ferons | faisons

@@ -1,11 +1,11 @@
 == La phrase m’aide | ch | hint=Je lis toute la phrase, puis je cherche un mot connu.
 -- aide
-— | ask=La sorcière mélange la potion dans sa grande marmite. — Que veut dire « marmite » ? | hint=Les mots autour m’aident : « marmite », c’est « une grande casserole ». | une grande casserole | un balai | un chapeau pointu
-— | ask=Le loup s’approche à pas feutrés : personne ne l’entend. — Que veut dire « à pas feutrés » ? | hint=Les mots autour m’aident : « à pas feutrés », c’est « sans bruit ». | sans bruit | en courant | en criant
-— | ask=Au cirque, l’acrobate fait des cabrioles sur la piste. — Que veut dire « cabrioles » ? | hint=Les mots autour m’aident : « cabrioles », c’est « des sauts et des culbutes ». | des sauts et des culbutes | des grimaces | des chansons pour les enfants
-— | ask=Le marchand vante ses tomates : « Les meilleures du marché ! » — Que veut dire « vante » ? | hint=Les mots autour m’aident : « vante », c’est « il dit qu’elles sont très bonnes ». | il dit qu’elles sont très bonnes | il les jette à la poubelle | il les mange
-— | ask=Le chaton miaule devant sa gamelle vide : il a faim. — Que veut dire « gamelle » ? | hint=Les mots autour m’aident : « gamelle », c’est « le bol où il mange ». | le bol où il mange | le panier où il dort | son jouet
-— | ask=Le petit chien jappe joyeusement quand Nina rentre. — Que veut dire « jappe » ? | hint=Les mots autour m’aident : « jappe », c’est « il aboie avec une petite voix ». | il aboie avec une petite voix | il dort en rond dans son panier | il mange
+— | ask=La sorcière mélange la potion dans sa grande marmite. — Que veut dire « marmite » ? | hint=On la pose sur le feu. | une grande casserole | un balai | un chapeau pointu
+— | ask=Le loup s’approche à pas feutrés : personne ne l’entend. — Que veut dire « à pas feutrés » ? | hint=Personne ne l’entend. | sans bruit | en courant | en criant
+— | ask=Au cirque, l’acrobate fait des cabrioles sur la piste. — Que veut dire « cabrioles » ? | hint=L’acrobate bouge tout son corps. | des sauts et des culbutes | des grimaces | des chansons pour les enfants
+— | ask=Le marchand vante ses tomates : « Les meilleures du marché ! » — Que veut dire « vante » ? | hint=Il veut que les gens les achètent. | il dit qu’elles sont très bonnes | il les jette à la poubelle | il les mange
+— | ask=Le chaton miaule devant sa gamelle vide : il a faim. — Que veut dire « gamelle » ? | hint=Elle est vide et il a faim. | le bol où il mange | le panier où il dort | son jouet
+— | ask=Le petit chien jappe joyeusement quand Nina rentre. — Que veut dire « jappe » ? | hint=Quel bruit fait un petit chien content ? | il aboie avec une petite voix | il dort en rond dans son panier | il mange
 -- seul
 — | ask=Le serpent rampe sous les feuilles sans faire de bruit. — Que veut dire « rampe » ? | il avance en glissant sur le sol | il saute | il saute de branche en branche
 — | ask=Le berger rassemble son troupeau de moutons avant la nuit. — Que veut dire « troupeau » ? | un groupe d’animaux | une cabane | un chien qui garde la maison
@@ -37,14 +37,14 @@
 
 == Un mot caché | ch | hint=Je cherche un mot que je connais dans le mot nouveau.
 -- aide
-— | ask=« patinoire » : quel mot connu reconnais-tu dedans ? | hint=Dans « patinoire », j’entends « patin ». | patin · l’endroit où l’on fait du patin | patte · l’endroit où l’on soigne les pattes | pâtes · des pâtes
-— | ask=« plumier » : quel mot connu reconnais-tu dedans ? | hint=Dans « plumier », j’entends « plume ». | plume · une boîte pour les plumes et crayons | pluie · un objet pour se protéger de la pluie | pluriel · plusieurs
-— | ask=« lionceau » : quel mot connu reconnais-tu dedans ? | hint=Dans « lionceau », j’entends « lion ». | lion · un petit lion | lier · attacher | ligne · un long trait
-— | ask=« dortoir » : quel mot connu reconnais-tu dedans ? | hint=Dans « dortoir », j’entends « dormir ». | dormir · la salle où l’on dort | dorer · rendre doré | dos · l’endroit où l’on pose son dos
-— | ask=« bergerie » : quel mot connu reconnais-tu dedans ? | hint=Dans « bergerie », j’entends « berger ». | berger · où dorment les moutons du berger | berge · une maison au bord de la rivière | bergère · un fauteuil
-— | ask=« dentiste » : quel mot connu reconnais-tu dedans ? | hint=Dans « dentiste », j’entends « dent ». | dent · le docteur des dents | dentelle · un tissu avec des trous | dans · dans la maison
+— | ask=« patinoire » : quel mot connu reconnais-tu dedans ? | hint=On y glisse sur la glace. | patin · l’endroit où l’on fait du patin | patte · l’endroit où l’on soigne les pattes | pâtes · des pâtes
+— | ask=« plumier » : quel mot connu reconnais-tu dedans ? | hint=Autrefois, on écrivait avec. | plume · une boîte pour les plumes et crayons | pluie · un objet pour se protéger de la pluie | pluriel · plusieurs
+— | ask=« lionceau » : quel mot connu reconnais-tu dedans ? | hint=C’est un animal qui rugit. | lion · un petit lion | lier · attacher | ligne · un long trait
+— | ask=« dortoir » : quel mot connu reconnais-tu dedans ? | hint=On y va la nuit. | dormir · la salle où l’on dort | dorer · rendre doré | dos · l’endroit où l’on pose son dos
+— | ask=« bergerie » : quel mot connu reconnais-tu dedans ? | hint=Il garde les moutons. | berger · où dorment les moutons du berger | berge · une maison au bord de la rivière | bergère · un fauteuil
+— | ask=« dentiste » : quel mot connu reconnais-tu dedans ? | hint=Il regarde dans ma bouche. | dent · le docteur des dents | dentelle · un tissu avec des trous | dans · dans la maison
 -- seul
-— | ask=« poussin » : quel mot connu reconnais-tu dedans ? | pousser · il pousse | poule · le petit de la poule | pouce · le doigt
+— | ask=« chaton » : quel mot connu reconnais-tu dedans ? | chat · un petit chat | château · la maison du roi | chapeau · sur la tête
 — | ask=« fruitier » : quel mot connu reconnais-tu dedans ? | fruit · un arbre qui donne des fruits | frite · un plat pour servir des frites | frit · cuit dans l’huile
 — | ask=« jardinier » : quel mot connu reconnais-tu dedans ? | jardin · celui qui s’occupe du jardin | jarre · celui qui fabrique de grandes jarres | jaune · une couleur
 — | ask=« sablier » : quel mot connu reconnais-tu dedans ? | sable · un objet pour mesurer le temps avec du sable | sabre · une épée | sablé · une boîte pour ranger les biscuits sablés
@@ -74,12 +74,12 @@
 
 == Je vérifie | ch | hint=Je remplace le mot par son sens : la phrase doit rester juste.
 -- aide
-— | ask=Le lapin s’est réfugié dans son terrier pour échapper au renard. — Que veut dire « réfugié » ? | hint=Je remplace « réfugié » par « il s’est mis à l’abri » : ça va avec le reste. | il s’est mis à l’abri | il s’est perdu | il s’est endormi dans l’herbe
-— | ask=Les enfants pataugent dans les flaques avec leurs bottes. — Que veut dire « pataugent » ? | hint=Je remplace « pataugent » par « ils marchent dans l’eau » : ça va avec le reste. | ils marchent dans l’eau | ils nagent | ils dorment sous un arbre
-— | ask=Après la neige, les enfants font une bataille de boules de neige : ils sont ravis. — Que veut dire « ravis » ? | hint=Je remplace « ravis » par « très contents » : ça va avec le reste. | très contents | très tristes | très fâchés
-— | ask=Les feuilles mortes tourbillonnent dans le vent d’automne. — Que veut dire « tourbillonnent » ? | hint=Je remplace « tourbillonnent » par « elles tournent en l’air » : ça va avec le reste. | elles tournent en l’air | elles poussent sur les branches | elles brûlent
-— | ask=L’araignée tisse sa toile entre deux branches. — Que veut dire « tisse » ? | hint=Je remplace « tisse » par « elle fabrique avec des fils » : ça va avec le reste. | elle fabrique avec des fils | elle mange une petite mouche | elle casse
-— | ask=Le pâtissier saupoudre le gâteau de sucre glace. — Que veut dire « saupoudre » ? | hint=Je remplace « saupoudre » par « il en met un peu partout dessus » : ça va avec le reste. | il en met un peu partout dessus | il le coupe en petites parts | il le cuit
+— | ask=Le lapin s’est réfugié dans son terrier pour échapper au renard. — Que veut dire « réfugié » ? | hint=Dans son terrier, le renard ne peut pas l’attraper. | il s’est mis à l’abri | il s’est perdu | il s’est endormi dans l’herbe
+— | ask=Les enfants pataugent dans les flaques avec leurs bottes. — Que veut dire « pataugent » ? | hint=Il y a des flaques et ils ont des bottes. | ils marchent dans l’eau | ils nagent | ils dorment sous un arbre
+— | ask=Après la neige, les enfants font une bataille de boules de neige : ils sont ravis. — Que veut dire « ravis » ? | hint=Ils jouent dans la neige : sont-ils tristes ? | très contents | très tristes | très fâchés
+— | ask=Les feuilles mortes tourbillonnent dans le vent d’automne. — Que veut dire « tourbillonnent » ? | hint=Que fait le vent avec les feuilles ? | elles tournent en l’air | elles poussent sur les branches | elles brûlent
+— | ask=L’araignée tisse sa toile entre deux branches. — Que veut dire « tisse » ? | hint=La toile est faite de fils très fins. | elle fabrique avec des fils | elle mange une petite mouche | elle casse
+— | ask=Le pâtissier saupoudre le gâteau de sucre glace. — Que veut dire « saupoudre » ? | hint=Le sucre glace est une poudre. | il en met un peu partout dessus | il le coupe en petites parts | il le cuit
 -- seul
 — | ask=La porte grince quand on l’ouvre : il faut mettre de l’huile. — Que veut dire « grince » ? | elle fait un bruit aigu | elle se ferme toute seule | elle se casse
 — | ask=Le vent est si fort que les branches ploient vers le sol. — Que veut dire « ploient » ? | elles se courbent | elles brillent | elles fleurissent
@@ -111,12 +111,12 @@
 
 == Je m’entraîne encore | ch | hint=Je lis toute la phrase, puis je cherche un mot connu.
 -- aide
-— | ask=La neige tombe à gros flocons sur le village. — Que veut dire « flocons » ? | hint=Les mots autour m’aident : « flocons », c’est « les petits morceaux de neige ». | les petits morceaux de neige | les gros nuages gris dans le ciel | les gouttes de pluie
-— | ask=La maîtresse distribue les cahiers : chaque élève reçoit le sien. — Que veut dire « distribue » ? | hint=Les mots autour m’aident : « distribue », c’est « elle les donne à chacun ». | elle les donne à chacun | elle les ramasse | elle les range dans l’armoire
-— | ask=Le pirate enterre son coffre sur une île déserte. — Que veut dire « déserte » ? | hint=Les mots autour m’aident : « déserte », c’est « où il n’y a personne ». | où il n’y a personne | où il y a beaucoup de monde | très chaude
-— | ask=Le dragon crache des flammes et tout le village s’enfuit. — Que veut dire « s’enfuit » ? | hint=Les mots autour m’aident : « s’enfuit », c’est « il se sauve ». | il se sauve | il dort | il danse de joie
-— | ask=Le ciel est menaçant : de gros nuages noirs arrivent. — Que veut dire « menaçant » ? | hint=Les mots autour m’aident : « menaçant », c’est « il annonce l’orage ». | il annonce l’orage | il est tout bleu | il est clair
-— | ask=Le boulanger se lève à l’aube, quand le jour se lève à peine. — Que veut dire « l’aube » ? | hint=Les mots autour m’aident : « l’aube », c’est « le tout début du jour ». | le tout début du jour | le milieu de la nuit | midi
+— | ask=La neige tombe à gros flocons sur le village. — Que veut dire « flocons » ? | hint=C’est blanc, froid et léger. | les petits morceaux de neige | les gros nuages gris dans le ciel | les gouttes de pluie
+— | ask=La maîtresse distribue les cahiers : chaque élève reçoit le sien. — Que veut dire « distribue » ? | hint=À la fin, chaque élève a son cahier. | elle les donne à chacun | elle les ramasse | elle les range dans l’armoire
+— | ask=Le pirate enterre son coffre sur une île déserte. — Que veut dire « déserte » ? | hint=Le pirate ne veut pas être vu. | où il n’y a personne | où il y a beaucoup de monde | très chaude
+— | ask=Le dragon crache des flammes et tout le village s’enfuit. — Que veut dire « s’enfuit » ? | hint=Le dragon fait très peur. | il se sauve | il dort | il danse de joie
+— | ask=Le ciel est menaçant : de gros nuages noirs arrivent. — Que veut dire « menaçant » ? | hint=Regarde les nuages : que va-t-il se passer ? | il annonce l’orage | il est tout bleu | il est clair
+— | ask=Le boulanger se lève à l’aube, quand le jour se lève à peine. — Que veut dire « l’aube » ? | hint=Le jour se lève à peine. | le tout début du jour | le milieu de la nuit | midi
 -- seul
 — | ask=Le maçon monte le mur avec des briques et du ciment. — Que veut dire « ciment » ? | une pâte qui colle les briques | de la peinture pour les murs | du sable fin
 — | ask=Mamie raccommode la chaussette trouée avec du fil et une aiguille. — Que veut dire « raccommode » ? | elle la répare en cousant | elle la jette | elle la lave avec du savon
@@ -140,7 +140,7 @@
 — | ask=Il fait sombre dans le grenier : on n’y voit presque rien. — Que veut dire « sombre » ? | il n’y a pas beaucoup de lumière | il fait très chaud sous le toit | c’est grand
 -- corrige
 — | ask=Ma petite sœur est espiègle : elle cache mes chaussons pour rire. — Que veut dire « espiègle » ? | coquine, farceuse | toujours très sage | triste
-— | ask=Lucas chuchote un secret à l’oreille de son ami. — Que veut dire « secret » ? | une chose qu’on ne dit à personne | une chanson | une blague qui fait rire la classe
+— | ask=Lucas chuchote un secret à l’oreille de son ami. — Que veut dire « secret » ? | une chose qu’il ne faut pas répéter | une chanson | une blague qui fait rire la classe
 — | ask=Zoé a égaré son écharpe : elle la cherche partout. — Que veut dire « égaré » ? | elle l’a perdue | elle l’a lavée | elle l’a donnée
 — | ask=Le vieil arbre est creux : une chouette y a fait son nid. — Que veut dire « creux » ? | vide à l’intérieur | plein de feuilles vertes | très jeune
 — | ask=Le chat s’étire au soleil, puis il se pelotonne sur le coussin. — Que veut dire « se pelotonne » ? | il se met en boule | il saute sur la table | il se lave

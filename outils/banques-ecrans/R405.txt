@@ -91,7 +91,7 @@ Cher Ugo, je ___ rapporterai un caillou du volcan. | fill=v | ask=Quel mot convi
 Cher Monsieur, avez-vous reçu ___ colis ? | fill=v | ask=Quel mot convient, si le colis est à ce monsieur ? | votre | ton | mon
 Ma chère Rose, ___ lettres me font toujours rire. | fill=v | ask=Quel mot convient, si Rose a écrit ces lettres ? | tes | vos | leurs
 Mesdames, ___ pains au lait sont les meilleurs du quartier. | fill=v | ask=Quel mot convient pour parler à ces dames ? | vos | tes | ses
-x: Cher Loïs, prête-moi <ton> atlas avant lundi. | ask=Clique sur le mot qui montre que l’on tutoie Loïs. | hint=À qui est l’atlas ? | n=1
+x: Cher Loïs, j’ai retrouvé <ton> atlas sous mon lit. | ask=Clique sur le mot qui montre que l’on tutoie Loïs. | hint=À qui est l’atlas ? | n=1
 x: Madame, le musée <vous> attend dimanche. | ask=Clique sur le mot qui montre que l’on vouvoie cette dame. | hint=Qui est attendu ? | n=1
 x: Mon frère et <toi>, ma chère Anouk, formez une bonne équipe. | ask=Clique sur le mot qui montre que l’on tutoie Anouk. | hint=Quel mot désigne Anouk ? | n=1
 — | ask=À qui dit-on « vous » alors qu’on le connaît très bien ? | à un groupe d’amis | à son seul frère | à son chat

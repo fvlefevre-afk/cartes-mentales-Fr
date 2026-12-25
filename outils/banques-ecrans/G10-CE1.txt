@@ -81,7 +81,7 @@ Rose ___ du piano cet après-midi. | hint=« Rose » : un seul. | joue | jouent
 Lucas ___ la cuisine chaque semaine. | hint=« Lucas » : un seul. | nettoie | nettoient
 Lina ___ le vélo le lundi. | hint=« Lina » : un seul. | répare | réparent
 -- seul
-Tom ___ une histoire chaque semaine. | lit | lisent
+Tom ___ une histoire chaque semaine. | écoute | écoutent
 La fillette ___ ses affaires à midi. | range | rangent
 Lina ___ du piano samedi matin. | joue | jouent
 Emma ___ le ballon tous les jours. | attrape | attrapent
@@ -91,9 +91,9 @@ Ma tante ___ le ballon ce week-end. | attrape | attrapent
 Jade ___ du pain cet après-midi. | achète | achètent
 Mes parents ___ le bébé samedi matin. | gardent | garde
 Ma sœur ___ des fleurs chaque semaine. | plante | plantent
-Tom ___ un gâteau samedi matin. | fait | font
+Tom ___ un gâteau samedi matin. | mange | mangent
 Le boulanger ___ de la musique cet après-midi. | écoute | écoutent
-La fillette ___ une cabane chaque semaine. | construit | construisent
+La fillette ___ une cabane chaque semaine. | décore | décorent
 Mes sœurs ___ un dessin le soir. | colorient | colorie
 Mes cousins ___ du piano le soir. | jouent | joue
 Mes amis ___ du pain dimanche. | achètent | achète

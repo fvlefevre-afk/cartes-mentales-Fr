@@ -8,7 +8,7 @@
 — | ask=Quel mot est de la famille de « froid » ? | hint=froid… et on parle du froid. | refroidir | froisser | fromage
 -- seul
 — | ask=Quel mot est de la famille de « jardin » ? | jardinier | jarre | jars
-— | ask=Quel mot est de la famille de « sel » ? | salière | selle | salade
+— | ask=Quel mot est de la famille de « sel » ? | salière | selle | salon
 — | ask=Quel mot est de la famille de « nage » ? | nageoire | neige | nuage
 — | ask=Quel mot est de la famille de « long » ? | longueur | loup | lion
 — | ask=Quel mot est de la famille de « dormir » ? | dortoir | dorer | doré
@@ -18,7 +18,7 @@
 — | ask=Quel mot est de la famille de « grand » ? | grandir | graine | grange
 — | ask=Quel mot est de la famille de « vent » ? | ventilateur | vendre | ventre
 — | ask=Quel mot est de la famille de « rouge » ? | rougir | rouler | route
-— | ask=Quel mot est de la famille de « lune » ? | lunaire | lunettes | lutin
+— | ask=Quel mot est de la famille de « lune » ? | lunaire | lutte | lutin
 — | ask=Quel mot est de la famille de « école » ? | écolier | écorce | écureuil
 — | ask=Quel mot est de la famille de « montagne » ? | montagnard | moustache | mouton
 — | ask=Quel mot est de la famille de « chat » ? | chaton | château | chapeau
@@ -33,14 +33,14 @@
 — | ask=Quel mot est de la famille de « dos » ? | dossier | dose | dodo
 — | ask=Quel mot est de la famille de « sable » ? | sablier | sabot | salade
 — | ask=Quel mot est de la famille de « ferme » ? | fermier | fer | ferraille
-— | ask=Quel mot est de la famille de « cheval » ? | chevalier | cheveu | chevalet
+— | ask=Quel mot est de la famille de « cheval » ? | chevalier | cheveu | chèvre
 == Je fabrique des mots | ch | ask=Quel mot est fabriqué avec ce mot ? | hint=J’ajoute un morceau devant ou derrière.
 -- aide
 fleur | hint=J’ajoute -iste derrière. | fleuriste | flûte | flamme
 jour | hint=J’ajoute -nal derrière. | journal | joue | jouet
 poisson | hint=J’ajoute -nier derrière. | poissonnier | poison | poireau
 monter | hint=J’ajoute dé- devant. | démonter | montre | mouton
-chaud | hint=J’ajoute ré- devant. | réchauffer | chameau | chaussure
+chaud | hint=J’ajoute ré- devant et -er derrière. | réchauffer | chameau | chaussure
 plume | hint=J’ajoute -er derrière. | plumer | pluie | plus
 -- seul
 nuage | nuageux | nager | nuque
@@ -53,9 +53,9 @@ ferme | fermier | fer | fesse
 gros | grossir | grotte | groseille
 couper | découper | couple | coupole
 coiffer | coiffeur | coffre | coin
-lire | relire | lit | lilas
+lire | relire | lion | lilas
 bras | brassard | brave | brouette
-pomme | pommier | pompier | pommade
+pomme | pommier | pompier | pompe
 peur | peureux | peuple | pneu
 neige | enneigé | nièce | nez
 fruit | fruitier | frire | frite
@@ -103,17 +103,17 @@ boire | buvable | bouder | bouée
 — | ask=« fleur » est… | hint=On ne peut pas le couper. | un mot simple | un mot dérivé | un mot composé
 — | ask=« maison » est… | hint=On ne peut pas le couper. | un mot simple | un mot dérivé | un mot composé
 — | ask=« lentement » est… | hint=lent + -ment | un mot dérivé | un mot simple | un mot composé
-— | ask=« chanter » est… | hint=On ne peut pas le couper. | un mot simple | un mot dérivé | un mot composé
+— | ask=« arbre » est… | hint=On ne peut pas le couper. | un mot simple | un mot dérivé | un mot composé
 — | ask=« chou-fleur » est… | hint=chou + fleur | un mot composé | un mot simple | un mot dérivé
-— | ask=« déchirer » est… | hint=dé- + chirer | un mot dérivé | un mot simple | un mot composé
+— | ask=« démonter » est… | hint=dé- + monter | un mot dérivé | un mot simple | un mot composé
 == L’intrus | x | ask=Clique sur l’intrus. | hint=Il ressemble, mais il ne parle pas de la même chose.
 -- aide
-mer · marin · <mardi> · marée | hint=Mardi est un jour : il ne parle pas de la mer.
-fleur · fleuriste · <flûte> · fleurir | hint=Une flûte n’a rien à voir avec les fleurs.
-dent · dentiste · <danse> · dentifrice | hint=La danse ne parle pas des dents.
-lait · laitier · <laid> · laitage | hint=Laid veut dire « pas beau ».
-jour · journée · <jouet> · journal | hint=Un jouet ne parle pas du jour.
-neige · neiger · <nièce> · enneigé | hint=Une nièce ne parle pas de la neige.
+mer · marin · <mardi> · marée | hint=Quel mot ne parle pas de la mer ?
+fleur · fleuriste · <flûte> · fleurir | hint=Quel mot ne parle pas des fleurs ?
+dent · dentiste · <danse> · dentifrice | hint=Quel mot ne parle pas des dents ?
+lait · laitier · <laid> · laitage | hint=Quel mot ne parle pas du lait ?
+jour · journée · <jouet> · journal | hint=Quel mot ne parle pas du jour ?
+neige · neiger · <nièce> · enneigé | hint=Quel mot ne parle pas de la neige ?
 -- seul
 fruit · fruitier · <frite> · fruité
 froid · refroidir · <fromage> · froidement
@@ -131,7 +131,7 @@ roue · rouler · <rouge> · roulette
 grand · grandir · <grange> · agrandir
 vent · ventilateur · <ventre> · venteux
 ferme · fermier · <fer> · fermière
-lune · lunaire · <lunettes> · alunir
+lune · lunaire · <lutin> · alunir
 rouge · rougir · <route> · rougeur
 pomme · pommier · <pompier> · pommeraie
 mont · montagne · <montre> · montagnard

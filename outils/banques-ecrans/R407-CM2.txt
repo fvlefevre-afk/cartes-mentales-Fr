@@ -96,7 +96,7 @@ Le vent se tait. | 4 syllabes | 3 syllabes | 5 syllabes
 Le vieux moulin raconte un long voyage. | 10 syllabes | 8 syllabes | 12 syllabes
 Un tramway glisse au loin. | ask=Quel vers a le même nombre de syllabes ? | Un tambour lui répond. | Un tambour joue. | Un tambour lui répond toujours dans le lointain.
 J’entends chanter la mer. | 6 syllabes | 5 syllabes | 7 syllabes
-La rue dort. | ask=Quel vers a le même nombre de syllabes ? | Le vent joue. | Le vent souffle sur un journal. | Rien.
+Le bois dort. | ask=Quel vers a le même nombre de syllabes ? | Le vent joue. | Le vent souffle sur un journal. | Rien.
 Un poisson rouge a mis son chapeau du dimanche. | 12 syllabes | 10 syllabes | 14 syllabes
 Le matin sourit. | 5 syllabes | 4 syllabes | 6 syllabes
 Sur le balcon, un pigeon danse. | ask=Quel vers a le même nombre de syllabes ? | Dans la cuisine, un robot chante. | Un robot chante. | Dans la grande cuisine jaune, un robot chante une chanson.

@@ -65,7 +65,7 @@ un i___meuble | m | n
 i___mense | m | n
 l’i___mobilité | m | n
 -- corrige
-immobile | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un o. | C’est un mot long.
+immobile | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un b. | C’est un mot long.
 commencer | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un c. | C’est un verbe.
 emménager | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un n. | C’est un verbe.
 comment | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un t. | C’est une question.

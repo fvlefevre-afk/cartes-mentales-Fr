@@ -2,7 +2,7 @@
 -- aide
 une bagnole | hint=On le dit entre copains. | familier | courant | soutenu
 une voiture | hint=On le dit avec tout le monde. | courant | familier | soutenu
-un véhicule | hint=On le lit dans un texte officiel. | soutenu | familier | courant
+dérober | hint=On le lit dans les contes : dérober un trésor. | soutenu | familier | courant
 un bouquin | hint=On le dit entre copains. | familier | courant | soutenu
 un livre | hint=On le dit avec tout le monde. | courant | familier | soutenu
 un ouvrage | hint=On le lit dans un texte soigné. | soutenu | courant | familier
@@ -58,7 +58,7 @@ Il pionce dans son lit. | dort | pioche | pince
 Elle se marre. | rit | mare | marche
 Ce prof explique bien. | professeur | profiteur | profil
 Mon boulot est fatigant. | travail | boule | bouleau
-J’ai paumé mes clés. | perdu | paume | pommé
+J’ai paumé mes clés. | perdu | paume | pomme
 Le toubib me soigne. | médecin | tambour | tube
 C’est vachement bien. | très | vache | vachette
 Je range ma piaule. | chambre | piano | pie
@@ -122,18 +122,18 @@ la peur | l’effroi | la trouille | la frousse
 un enfant | un bambin | un gamin | un môme
 regarder | contempler | mater | zieuter
 parler | discourir | causer | papoter
-une voiture | un véhicule | une bagnole | une caisse
-l’argent | la fortune | le fric | les sous
+voler un bijou | dérober | piquer | chiper
+les chaussures | les souliers | les godasses | les pompes
 se fâcher | s’irriter | râler | rouspéter
-fatigué | épuisé | crevé | naze
+fatigué | las | crevé | naze
 un ami | un compagnon | un pote | un copain
 vite | promptement | en vitesse | à fond
 aider | secourir | filer un coup de main | dépanner
 travailler | œuvrer | bosser | trimer
 rire | s’esclaffer | rigoler | se marrer
-tomber | chuter | se casser la figure | dégringoler
-partir | s’éloigner | se tirer | filer
-un repas | un festin | une bouffe | un casse-croûte
+se tromper | se méprendre | se planter | se gourer
+partir | prendre congé | se tirer | filer
+se dépêcher | se hâter | se grouiller | se magner
 une erreur | une méprise | une boulette | une gaffe
 -- corrige
 une maison → une demeure | ask=Pourquoi « demeure » ? | C’est un mot soutenu, recherché. | C’est un mot familier. | C’est un mot inventé.

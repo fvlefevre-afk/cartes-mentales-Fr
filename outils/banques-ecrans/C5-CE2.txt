@@ -34,7 +34,7 @@ La semaine dernière, vous ___ au cinéma. | êtes allés | sommes allés | sont
 Tout à l’heure, je ___ de l’école. | suis revenu | es revenu | sommes revenu
 Dimanche, nous ___ chez mamie. | sommes allés | êtes allés | est allés
 Mardi, ma petite cousine ___. | est née | es née | sont née
-== Les verbes avec être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Les verbes de mouvement se conjuguent avec être.
+== Les verbes avec être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Avec être : aller, venir, arriver, partir, entrer, sortir, monter, descendre, tomber, rester, naître…
 -- aide
 Samedi, Marc ___ resté à la maison. | hint=rester : un verbe avec être. | est | a
 Ce matin, nous ___ venus à vélo. | hint=venir : un verbe de mouvement, avec être. | sommes | avons

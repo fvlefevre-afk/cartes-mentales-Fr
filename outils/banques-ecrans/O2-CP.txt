@@ -4,7 +4,7 @@ un chat gra___ | hint=Je dis « grasse » : j’entends le s. | s | t | d
 un chien obéissan___ | hint=Je dis « obéissante » : j’entends le t. | t | d | s
 un repas parfai___ | hint=Je dis « parfaite » : j’entends le t. | t | d | s
 un vent froi___ | hint=Je dis « froide » : j’entends le d. | d | t | s
-un mur blan___ | hint=Je dis « blanche » : j’entends le c. | c | t | d
+un mur blan___ | hint=Je dis « blanche » : je vois le c. | c | t | d
 un sac lour___ | hint=Je dis « lourde » : j’entends le d. | d | t | s
 -- seul
 un singe savan___ | t | d | s
@@ -63,7 +63,7 @@ le plom___ | b | t | d
 le do___ | s | t | d
 le froi___ | d | t | s
 le nor___ | d | t | s
-un cha___ | t | d | s
+un cha___ | t | d | p
 -- corrige
 un goût | fill= | ask=Pourquoi « goût » finit-il par un t ? | Parce qu’on dit « goûter ». | Parce qu’on entend le t dans « goût ». | Parce que les mots finissent toujours par un t.
 un drap | fill= | ask=Pourquoi « drap » finit-il par un p ? | Parce qu’on dit « le drapeau ». | Parce qu’on entend le p dans « drap ». | Parce que les mots finissent toujours par un p.
@@ -74,12 +74,12 @@ le bord | fill= | ask=Pourquoi « bord » finit-il par un d ? | Parce qu’on di
 
 == Je prouve | ch | hint=Je dis le mot qui fait entendre la lettre.
 -- aide
-un vent froid | fill= | ask=Pourquoi « froid » finit-il par un d ? | hint=Je dis « froide » : j’entends le d. | Parce qu’on dit « froide ». | Parce qu’on entend le d dans « froid ». | Parce qu’on dit « très froid ».
-un singe savant | fill= | ask=Pourquoi « savant » finit-il par un t ? | hint=Je dis « savante » : j’entends le t. | Parce qu’on dit « savante ». | Parce qu’on entend le t dans « savant ». | Parce qu’on dit « très savant ».
-un sanglot | fill= | ask=Pourquoi « sanglot » finit-il par un t ? | hint=Je dis « sangloter » : j’entends le t. | Parce qu’on dit « sangloter ». | Parce qu’on dit « sanglots ». | Parce qu’on dit « glouton ».
-un pull épais | fill= | ask=Pourquoi « épais » finit-il par un s ? | hint=Je dis « épaisse » : j’entends le s. | Parce qu’on dit « épaisse ». | Parce qu’on dit « épais ». | Parce qu’on dit « caisse ».
-un bébé charmant | fill= | ask=Pourquoi « charmant » finit-il par un t ? | hint=Je dis « charmante » : j’entends le t. | Parce qu’on dit « charmante ». | Parce qu’on entend le t dans « charmant ». | Parce qu’on dit « très charmant ».
-un sac lourd | fill= | ask=Pourquoi « lourd » finit-il par un d ? | hint=Je dis « lourde » : j’entends le d. | Parce qu’on dit « lourde ». | Parce qu’on entend le d dans « lourd ». | Parce qu’on dit « très lourd ».
+un vent froid | fill= | ask=Pourquoi « froid » finit-il par un d ? | hint=Je cherche « froid » au féminin. | Parce qu’on dit « froide ». | Parce qu’on entend le d dans « froid ». | Parce qu’on dit « très froid ».
+un singe savant | fill= | ask=Pourquoi « savant » finit-il par un t ? | hint=Je cherche « savant » au féminin. | Parce qu’on dit « savante ». | Parce qu’on entend le t dans « savant ». | Parce qu’on dit « très savant ».
+un sanglot | fill= | ask=Pourquoi « sanglot » finit-il par un t ? | hint=Je cherche le verbe de la famille. | Parce qu’on dit « sangloter ». | Parce qu’on dit « sanglots ». | Parce qu’on dit « glouton ».
+un pull épais | fill= | ask=Pourquoi « épais » finit-il par un s ? | hint=Je cherche « épais » au féminin. | Parce qu’on dit « épaisse ». | Parce qu’on dit « épais ». | Parce qu’on dit « caisse ».
+un bébé charmant | fill= | ask=Pourquoi « charmant » finit-il par un t ? | hint=Je cherche « charmant » au féminin. | Parce qu’on dit « charmante ». | Parce qu’on entend le t dans « charmant ». | Parce qu’on dit « très charmant ».
+un sac lourd | fill= | ask=Pourquoi « lourd » finit-il par un d ? | hint=Je cherche « lourd » au féminin. | Parce qu’on dit « lourde ». | Parce qu’on entend le d dans « lourd ». | Parce qu’on dit « très lourd ».
 -- seul
 un chien obéissant | fill= | ask=Pourquoi « obéissant » finit-il par un t ? | Parce qu’on dit « obéissante ». | Parce qu’on dit « obéissants ». | Parce qu’on dit « santé ».
 un coup | fill= | ask=Pourquoi « coup » finit-il par un p ? | Parce qu’on dit « couper ». | Parce qu’on entend le p dans « coup ». | Parce qu’on dit « des coups ».

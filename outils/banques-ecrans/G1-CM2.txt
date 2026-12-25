@@ -364,16 +364,16 @@ Où (habitent)-[ils] ?
 Quand (part)-[il] ?
 Que (veux)-[tu] ?
 Comment (s’appelle) [ton chien] ?
-« J’ai gagné ! » (s’écrie) [Lina].
+« Victoire ! » (s’écrie) [Lina].
 « Attention ! » (crie) [le moniteur].
 -- seul
-« Où es-tu ? » (demande) [Maman].
-« Je suis là », (répond) [mon frère].
+« Pourquoi ? » (demande) [Maman].
+« D’accord », (répond) [mon frère].
 Pourquoi (pleures)-[tu] ?
 Où (sont) [mes chaussures] ?
 Que (mangent) [les écureuils] ?
 « Bravo ! » (applaudit) [le public].
-« Entrez ! » (lance) [le directeur].
+« Par ici ! » (lance) [le directeur].
 Quand (arrive) [le bus] ?
 « Merci beaucoup », (murmure) [la vieille dame].
 Combien (coûte) [ce livre] ?
@@ -382,26 +382,26 @@ Combien (coûte) [ce livre] ?
 « Encore ! » (réclame) [le bébé].
 Où (vont) [les hirondelles] en hiver ?
 Que (cherches)-[tu] ?
-« Il pleut », (constate) [Papi].
+« Encore la pluie », (constate) [Papi].
 Quand (rentrent)-[elles] ?
 « Au secours ! » (hurle) [le naufragé].
 D’où (viennent) [ces bruits] ?
 « À demain ! » (lancent) [les enfants].
 -- corrige
 Comment (vont) [tes parents] ?
-« C’est fini », (annonce) [l’arbitre].
+« Fin du match », (annonce) [l’arbitre].
 Que (racontent) [les journaux] ?
-« Viens vite ! » (appelle) [ma sœur].
+« Ohé, Tom ! » (appelle) [ma sœur].
 Où (dorment) [les chauves-souris] ?
 « Quelle belle journée ! » (soupire) [Mamie].
 == « c’est… qui » avec le sujet inversé | ch | ask=Quel est le sujet ?
 -- aide
-Sur le mur grimpe un lézard. | hint=Je dis : c’est un lézard qui grimpe. | un lézard | le mur | grimpe
-Dans le pré galopent des poulains. | hint=Je dis : c’est des poulains qui galopent. | des poulains | le pré | galopent
-Au bout du quai brille un phare. | hint=Je dis : c’est un phare qui brille. | un phare | le quai | brille
-Dans la boîte dorment des chatons. | hint=Je dis : c’est des chatons qui dorment. | des chatons | la boîte | dorment
-Sous la pluie avancent les soldats. | hint=Je dis : c’est les soldats qui avancent. | les soldats | la pluie | avancent
-Que veulent tes amis ? | hint=Je dis : c’est tes amis qui veulent. | tes amis | que | veulent
+Sur le mur grimpe un lézard. | hint=Je dis : c’est… qui grimpe. | un lézard | le mur | grimpe
+Dans le pré galopent des poulains. | hint=Je dis : c’est… qui galopent. | des poulains | le pré | galopent
+Au bout du quai brille un phare. | hint=Je dis : c’est… qui brille. | un phare | le quai | brille
+Dans la boîte dorment des chatons. | hint=Je dis : c’est… qui dorment. | des chatons | la boîte | dorment
+Sous la pluie avancent les soldats. | hint=Je dis : c’est… qui avancent. | les soldats | la pluie | avancent
+Que veulent tes amis ? | hint=Je dis : c’est… qui veulent. | tes amis | que | veulent
 -- seul
 Où travaille ta mère ? | ta mère | où | travaille
 Dans le ciel passe un avion. | un avion | le ciel | passe
@@ -424,9 +424,9 @@ Sous l’arbre se reposent les promeneurs. | les promeneurs | l’arbre | se rep
 Que regardent les enfants ? | les enfants | que | regardent
 Sur le toit tourne la girouette. | la girouette | le toit | tourne
 -- corrige
-Dans le port arrivent les bateaux. | hint=Je dis : c’est les bateaux qui arrivent. | les bateaux | le port | arrivent
-« Bonne nuit », chuchote Papa. | hint=Je dis : c’est Papa qui chuchote. | Papa | bonne nuit | chuchote
-Où partent tes cousins ? | hint=Je dis : c’est tes cousins qui partent. | tes cousins | où | partent
-Au fond de la classe rit un élève. | hint=Je dis : c’est un élève qui rit. | un élève | la classe | rit
-Dans le jardin picorent des moineaux. | hint=Je dis : c’est des moineaux qui picorent. | des moineaux | le jardin | picorent
-Quand rentre ton frère ? | hint=Je dis : c’est ton frère qui rentre. | ton frère | quand | rentre
+Dans le port arrivent les bateaux. | hint=Je dis : c’est… qui arrivent. | les bateaux | le port | arrivent
+« Bonne nuit », chuchote Papa. | hint=Je dis : c’est… qui chuchote. | Papa | bonne nuit | chuchote
+Où partent tes cousins ? | hint=Je dis : c’est… qui partent. | tes cousins | où | partent
+Au fond de la classe rit un élève. | hint=Je dis : c’est… qui rit. | un élève | la classe | rit
+Dans le jardin picorent des moineaux. | hint=Je dis : c’est… qui picorent. | des moineaux | le jardin | picorent
+Quand rentre ton frère ? | hint=Je dis : c’est… qui rentre. | ton frère | quand | rentre

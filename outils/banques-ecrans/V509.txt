@@ -5,7 +5,7 @@ Pour ne pas réveiller le bébé, je ___. | hint=Parler tout bas. | chuchote | h
 Le chat ___ la souris, caché derrière le buisson. | hint=Il la surveille sans être vu. | guette | ignore | contemple
 Furieux, il ___ la porte. | hint=Fermer avec violence. | claque | entrouvre | caresse
 L’enfant ___ de joie en ouvrant son cadeau. | hint=Il saute sur place. | trépigne | somnole | grelotte
-Le coureur ___ la ligne d’arrivée. | hint=Il passe la ligne en premier. | franchit | recule | évite
+Le coureur ___ la ligne d’arrivée. | hint=Il passe la ligne. | franchit | recule | évite
 -- seul
 Sous la pluie glacée, les enfants ___. | grelottent | transpirent | bronzent
 Le loup ___ à la lune. | hurle | murmure | chuchote
@@ -21,7 +21,7 @@ Les spectateurs ___ les acrobates. | applaudissent | grondent | ignorent
 Le cuisinier ___ la sauce. | goûte | dévore | engloutit
 L’orateur ___ son discours devant la foule. | prononce | chuchote | griffonne
 Le chien affamé ___ sa pâtée. | engloutit | grignote | goûte
-La souris ___ un morceau de fromage. | grignote | engloutit | dévore
+La souris ___ le fromage, miette par miette. | grignote | engloutit | dévore
 Le vent ___ les feuilles mortes. | emporte | colle | plante
 L’élève ___ vite quelques notes. | griffonne | sculpte | peint
 Le directeur ___ les élèves bavards. | réprimande | félicite | récompense
@@ -31,8 +31,8 @@ Le soleil ___ à l’horizon. | se lève | s’endort | s’assoit
 Le loup hurle. | ask=Pourquoi « hurle » ? | fill= | hint=C’est le cri du loup. | Il crie fort, longuement. | Il parle tout bas. | Il chante doucement.
 Le serpent rampe. | ask=Pourquoi « rampe » ? | fill= | hint=Il n’a pas de pattes. | Il avance en glissant sur le ventre. | Il saute très haut. | Il court vite.
 Le chien engloutit sa pâtée. | ask=Que veut dire « engloutir » ? | fill= | hint=Il a très faim. | avaler vite et beaucoup | manger un tout petit peu | goûter
-La souris grignote. | ask=Que veut dire « grignoter » ? | fill= | hint=Elle mange par petits morceaux. | manger par petits morceaux | avaler d’un coup | boire
-Il trébuche. | ask=Que veut dire « trébucher » ? | fill= | hint=Il perd l’équilibre. | perdre l’équilibre en butant | sauter | courir vite
+La souris grignote. | ask=Que veut dire « grignoter » ? | fill= | hint=Elle a une toute petite bouche. | manger par petits morceaux | avaler d’un coup | boire
+Il trébuche. | ask=Que veut dire « trébucher » ? | fill= | hint=Son pied a heurté une pierre. | perdre l’équilibre en butant | sauter | courir vite
 Le touriste contemple le paysage. | ask=Que veut dire « contempler » ? | fill= | hint=Il regarde longtemps. | regarder longuement, avec admiration | regarder vite | cacher
 == Le synonyme qui convient | ch | ask=Quel synonyme peut remplacer le mot en gras dans cette phrase ? | hint=Un synonyme a presque le même sens : je vérifie qu’il va avec la phrase.
 -- aide
@@ -41,18 +41,18 @@ Mon voisin est *bon* avec les animaux. | hint=On parle d’une personne. | genti
 Ta réponse est *bonne*. | hint=On parle d’un résultat. | juste | délicieuse | gentille
 La valise est *lourde*. | hint=On parle du poids. | pesante | ennuyeuse | orageuse
 Il fait un temps *lourd*. | hint=On parle de la météo. | orageux | pesant | ennuyeux
-Ce film est *lourd*. | hint=On parle d’un film qui ne plaît pas. | ennuyeux | pesant | orageux
+Ce film est *lourd*. | hint=On parle d’un film qui ne plaît pas. | ennuyeux | massif | orageux
 -- seul
 La mer est *calme*. | paisible | sage | lent
-L’élève est *calme* en classe. | sage | paisible | plat
+L’élève est *calme* en classe. | sage | tiède | plat
 Ce chemin est *dur* à monter. | difficile | solide | sévère
 Ce bois est *dur*. | solide | difficile | sévère
 Le juge est *dur*. | sévère | solide | difficile
 Le vent est *fort*. | violent | musclé | doué
-Cet haltérophile est *fort*. | musclé | violent | doué
+Cet haltérophile est *fort*. | musclé | violent | épicé
 Elle est *forte* en maths. | douée | violente | musclée
 Cette eau est *claire*. | limpide | évidente | lumineuse
-Ton explication est *claire*. | évidente | limpide | lumineuse
+Ton explication est *claire*. | compréhensible | ensoleillée | blanche
 La pièce est *claire*. | lumineuse | limpide | évidente
 Il a une *grande* maison. | vaste | célèbre | haut
 C’est un *grand* savant. | célèbre | vaste | haut
@@ -62,7 +62,7 @@ Ce *vieux* livre est abîmé. | ancien | âgé | dépassé
 Mon voisin est *vieux*. | âgé | ancien | usé
 Il a *trouvé* la solution. | découvert | rencontré | ramassé
 J’ai *trouvé* un ami au parc. | rencontré | découvert | ramassé
-Il a *trouvé* un caillou. | ramassé | rencontré | découvert
+Il a *trouvé* un caillou. | ramassé | rencontré | inventé
 -- corrige
 Ce gâteau est délicieux. | ask=Quel mot « délicieux » remplace-t-il ? | bon | gentil | juste
 La mer est paisible. | ask=Pourquoi pas « sage » ? | « sage » se dit d’une personne, pas de la mer. | « sage » est un nom. | « sage » veut dire « agitée ».
@@ -72,12 +72,12 @@ La soupe est brûlante. | ask=Pourquoi pas « douillette » ? | « douillet » s
 Mon voisin est âgé. | ask=Pourquoi pas « ancien » ? | On dit « âgé » pour une personne. | « ancien » est un verbe. | « ancien » veut dire « jeune ».
 == Les mots d’un même univers | ch | ask=Quel mot n’appartient pas à cet univers ? | hint=Je cherche l’intrus : le mot qui ne parle pas du même sujet.
 -- aide
-La justice : un juge · un avocat · un tribunal · un pinceau | hint=Le pinceau sert à peindre. | un pinceau | un juge | un tribunal
-L’espace : une planète · une fusée · un astronaute · une truelle | hint=La truelle est l’outil du maçon. | une truelle | une fusée | une planète
-Le corps : le poumon · le cœur · le foie · le volant | hint=Le volant est dans la voiture. | le volant | le cœur | le foie
-La musique : un violon · une partition · un orchestre · un marteau | hint=Le marteau est un outil. | un marteau | un violon | une partition
-Le théâtre : une scène · un acteur · un rideau · une fourchette | hint=La fourchette sert à manger. | une fourchette | un acteur | une scène
-La météo : un orage · une averse · une éclaircie · un trottoir | hint=Le trottoir est dans la rue. | un trottoir | un orage | une averse
+La justice : un juge · un avocat · un tribunal · un pinceau | hint=Je pense à ce qu’on voit au tribunal. | un pinceau | un juge | un tribunal
+L’espace : une planète · une fusée · un astronaute · une truelle | hint=Je pense à ce qu’on voit loin de la Terre. | une truelle | une fusée | une planète
+Le corps : le poumon · le cœur · le foie · le volant | hint=Je pense à ce qui est dans mon corps. | le volant | le cœur | le foie
+La musique : un violon · une partition · un orchestre · un marteau | hint=Je pense à un concert. | un marteau | un violon | une partition
+Le théâtre : une scène · un acteur · un rideau · une fourchette | hint=Je pense à un spectacle. | une fourchette | un acteur | une scène
+La météo : un orage · une averse · une éclaircie · un trottoir | hint=Je pense au temps qu’il fait. | un trottoir | un orage | une averse
 -- seul
 La ferme : une étable · un tracteur · une moissonneuse · un périscope | un périscope | une étable | un tracteur
 La mer : une marée · un récif · une écume · une clairière | une clairière | une marée | un récif
@@ -112,11 +112,11 @@ Le pompier est très ___ : il n’a peur de rien. | hint=Qui n’a pas peur. | c
 Cette eau est si ___ que l’on voit le fond. | hint=Très claire. | limpide | trouble | boueuse
 Après la course, il est ___ : il ne peut plus bouger. | hint=Très fatigué. | épuisé | reposé | joyeux
 Le château est ___ : personne n’y habite plus. | hint=Laissé à l’abandon. | délabré | neuf | habité
-Elle reste ___ devant le tableau, sans un mot. | hint=Muette d’admiration. | ébahie | indifférente | bavarde
+Elle reste ___ devant ce beau tableau, la bouche ouverte. | hint=Muette d’admiration. | ébahie | indifférente | bavarde
 Le vent ___ fait claquer les volets. | hint=Très fort. | violent | léger | doux
 -- seul
 Ce chiot est ___ : il ne tient pas en place. | turbulent | calme | endormi
-Un ___ silence règne dans la forêt. | profond | bruyant | léger
+Un ___ silence règne dans la forêt. | profond | bruyant | bavard
 Le géant est ___ : il dépasse les arbres. | immense | minuscule | fragile
 La fourmi est ___ à côté de l’éléphant. | minuscule | immense | énorme
 Il est ___ : il partage toujours ses bonbons. | généreux | avare | jaloux

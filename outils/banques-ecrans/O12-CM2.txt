@@ -93,7 +93,7 @@ Il dessine habile___. | ment | ement | ément
 Il saute agile___. | ment | ement | ément
 Le chien suit fidèle___ son maître. | ment | ement | ément
 Il a utile___ aidé sa sœur. | ment | ement | ément
-Il range pratique___ ses jouets. | ment | ement | ément
+Il a pratique___ fini son dessin. | ment | ement | ément
 Il se défend brave___. | ment | ement | ément
 Elle s’habille sobre___. | ment | ement | ément
 Il attache solide___ la corde. | ment | ement | ément
@@ -117,7 +117,7 @@ brill___ | hint=L’adjectif « brillant » finit par -ant. | amment | emment | 
 -- seul
 appar___ | emment | amment | ement
 puiss___ | amment | emment | ament
-oblig___ | amment | emment | ament
+oblige___ | amment | emment | ament
 innoc___ | emment | amment | ement
 ard___ | emment | amment | ement
 prud___ | emment | amment | ement
@@ -127,7 +127,7 @@ suffis___ | amment | emment | ament
 nonchal___ | amment | emment | ament
 bruy___ | amment | emment | ament
 fréqu___ | emment | amment | ement
-négli___ | emment | amment | ement
+néglig___ | emment | amment | ement
 viol___ | emment | amment | ement
 consci___ | emment | amment | ement
 incess___ | amment | emment | ament
@@ -146,8 +146,8 @@ pesamment | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjecti
 -- aide
 profond___ | hint=Une exception : profondément. | ément | ment | ement
 immens___ | hint=Une exception : immensément. | ément | ment | ement
-gai___ | hint=Une exception : gaiement. | ement | ment | ément
-assid___ | hint=Une exception : assidûment. | ûment | ument | uement
+gai___ | hint=Une exception : gaiement. | ement | ûment | ément
+assid___ | hint=Une exception : assidûment. | ûment | ûement | uement
 intens___ | hint=Une exception : intensément. | ément | ment | ement
 aveugl___ | hint=Une exception : aveuglément. | ément | ment | ement
 -- seul
@@ -162,27 +162,27 @@ Il entend confus___ des voix. | ément | ment | ement
 Il l’a fait conform___ aux consignes. | ément | ment | ement
 Il comprend obscur___ la leçon. | ément | ment | ement
 Il est commod___ installé. | ément | ment | ement
-Elle chante gai___. | ement | ment | ément
-Les enfants jouent gai___. | ement | ment | ément
-Il travaille assid___. | ûment | ument | uement
-Le formulaire est d___ rempli. | ûment | ument | uement
-Il parle cr___. | ûment | ument | uement
-Le chat mange goul___. | ûment | ument | uement
+Elle chante gai___. | ement | ûment | ément
+Les enfants jouent gai___. | ement | ûment | ément
+Il travaille assid___. | ûment | ûement | uement
+Le formulaire est d___ rempli. | ûment | ûement | uement
+Il parle cr___. | ûment | ûement | uement
+Le chat mange goul___. | ûment | ûement | uement
 Il marche fière___. | ment | ement | ément
 Elle chante joli___. | ment | ement | ément
 Il range propre___. | ment | ement | ément
 -- corrige
 profondément | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
 intensément | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
-gaiement | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
-tristement | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
+confusément | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
+tristement | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
 joliment | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
 fièrement | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
 == Je prouve | ch | hint=Je cherche l’adjectif.
 -- aide
 sérieusement | hint=Sérieux, sérieuse + -ment. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
 joliment | hint=Joli finit par i. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
-calmement | hint=Calme finit par e. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
+calmement | hint=Calme finit par e. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
 profondément | hint=Profond donne -ément. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
 légèrement | hint=Léger, légère + -ment. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
 aisément | hint=Aisé finit par é. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
@@ -197,20 +197,20 @@ hardiment | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit 
 résolument | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
 infiniment | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
 spontanément | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
-tristement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
-sagement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
-largement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
-tendrement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
-rarement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
+tristement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
+sagement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
+largement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
+tendrement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
+rarement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
 intensément | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
-gaiement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
+confusément | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
 immensément | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
 assidûment | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
 aveuglément | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
 -- corrige
 courageusement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
 éperdument | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
-librement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
+librement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
 commodément | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
 activement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
-honnêtement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
+honnêtement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.

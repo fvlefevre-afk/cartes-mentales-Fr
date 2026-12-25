@@ -40,7 +40,7 @@
 — | ask=Quel mot appartient au champ lexical du sport ? | hint=Pense à tout ce qui va avec ce thème. | ballon | fermier | tableau
 — | ask=Quel mot appartient au champ lexical de la forêt ? | hint=Pense à tout ce qui va avec ce thème. | champignon | équipe | bonnet
 — | ask=Quel mot appartient au champ lexical du sport ? | hint=Pense à tout ce qui va avec ce thème. | arbitre | louche | crabe
-— | ask=Quel mot appartient au champ lexical de la cuisine ? | hint=Pense à tout ce qui va avec ce thème. | four | élève | mousse
+— | ask=Quel mot appartient au champ lexical de la cuisine ? | hint=Pense à tout ce qui va avec ce thème. | four | élève | sifflet
 — | ask=Quel mot appartient au champ lexical du cirque ? | hint=Pense à tout ce qui va avec ce thème. | chapiteau | équipe | élève
 -- seul
 — | ask=Quel mot appartient au champ lexical de l’école ? | cahier | courir | écureuil
@@ -68,7 +68,7 @@
 — | ask=Quel mot n’appartient pas au champ lexical de la forêt ? | hint=Un mot parle d’autre chose. | patinoire | mousse | feuillage
 — | ask=Quel mot appartient au champ lexical de l’hiver ? | hint=Pense à tout ce qui va avec ce thème. | flocon | fermier | courir
 — | ask=Quel mot appartient au champ lexical de l’école ? | hint=Pense à tout ce qui va avec ce thème. | récréation | bonnet | mousse
-— | ask=Quel mot appartient au champ lexical de la cuisine ? | hint=Pense à tout ce qui va avec ce thème. | casserole | glaçon | tableau
+— | ask=Quel mot appartient au champ lexical de la cuisine ? | hint=Pense à tout ce qui va avec ce thème. | casserole | trapèze | tableau
 — | ask=« tableau, élève, cantine, leçon » : quel champ lexical ? | hint=Ces mots parlent tous de la même chose. | l’école | l’hiver | la mer
 == Le bon synonyme pour la phrase | ch | hint=Je regarde la phrase.
 -- aide
@@ -92,7 +92,7 @@ une rue animée | ask=Ici, « animée » veut dire… | pleine de monde | vivant
 un dessin animé | ask=Ici, « animé » veut dire… | qui bouge | plein de monde | joyeux
 monter un escalier | ask=Ici, « monter » veut dire… | gravir | assembler | porter en haut
 monter une tente | ask=Ici, « monter » veut dire… | installer | gravir | soulever
-prendre le bus | ask=Ici, « prendre » veut dire… | utiliser | attraper | voler
+prendre le bus | ask=Ici, « prendre » veut dire… | utiliser | saisir | voler
 prendre froid | ask=Ici, « prendre froid » veut dire… | tomber malade | attraper le froid avec la main | geler
 une note haute | ask=Ici, « haute » veut dire… | aiguë | grande | élevée en mètres
 un mur haut | ask=Ici, « haut » veut dire… | élevé | aigu | bruyant
@@ -152,7 +152,7 @@ un enfant sage | ask=Ici, « sage » veut dire… | obéissant | savant | lent
 — | ask=Le contraire de « boucher » : | hint=dé- : le contraire. | déboucher | reboucher | boucherie
 -- seul
 — | ask=Le contraire de « juste » : | injuste | justice | ajuster
-— | ask=Le contraire de « monter » : | démonter | remonter | montagne
+— | ask=Le contraire de « monter » (une tente) : | démonter | remonter | montagne
 — | ask=Le contraire de « honnête » : | malhonnête | honnêteté | honnêtement
 — | ask=Le contraire de « prudent » : | imprudent | prudence | prudemment
 — | ask=Le contraire de « ranger » : | déranger | rangement | arranger
@@ -176,7 +176,7 @@ un enfant sage | ask=Ici, « sage » veut dire… | obéissant | savant | lent
 — | ask=Le contraire de « ordre » : | désordre | ordinateur | ordonner
 — | ask=Le contraire de « lisible » : | illisible | lisiblement | lire
 — | ask=Le contraire de « gonfler » : | dégonfler | regonfler | gonflable
-— | ask=Le contraire de « traiter » : | maltraiter | traitement | traiteur
+— | ask=Le contraire de « geler » : | dégeler | gelée | congeler
 — | ask=Le contraire de « attentif » : | inattentif | attention | attentivement
 == La même classe de mots | ch | hint=Le contraire est de la même classe : verbe, nom ou adjectif.
 -- aide

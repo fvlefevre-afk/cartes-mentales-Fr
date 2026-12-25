@@ -47,7 +47,7 @@ un cham___ | p | t | s
 lon___ | g | t | d
 un tapi___ | s | t | x
 le galo___ | p | t | s
-le tro___ | t | p | s
+le tro___ | t | d | s
 un cam___ | p | t | s
 peti___ | t | d | s
 un dra___ | p | t | d
@@ -55,12 +55,12 @@ le san___ | g | t | d
 un toi___ | t | d | s
 gri___ | s | t | x
 un bon___ | d | t | s
-le ri___ | z | s | t
+le ri___ | z | d | t
 épai___ | s | t | x
 le dépar___ | t | d | s
 le bor___ | d | t | s
 le pla___ | t | s | d
-le cha___ | t | s | d
+le cha___ | t | p | d
 le sau___ | t | d | s
 le froi___ | d | t | s
 -- corrige
@@ -140,5 +140,5 @@ un chanteur | ask=Quelle est la fin ajoutée ? | fill= | hint=chant + eur. | -eu
 une fillette | ask=Pourquoi deux t ? | fill= | hint=fille + ette. | La fin -ette s’écrit avec deux t. | On double toujours après fille. | Il y a deux filles.
 la beauté | ask=Pourquoi « eau » ? | fill= | hint=beau + té. | On garde l’écriture de « beau ». | « o » s’écrit toujours eau. | C’est un mot irrégulier.
 un jardinier | ask=Quelle est la fin ajoutée ? | fill= | hint=jardin + ier. | -ier | -nier | -er
-lentement | ask=Quel est l’adjectif de base ? | fill= | hint=lente + ment. | lente | lent | lentement
+lentement | ask=Quel est l’adjectif de base ? | fill= | hint=« lente » est son féminin. | lent | lenteur | lentement
 un nageur | ask=Quel est le verbe de base ? | fill= | hint=nag(er) + eur. | nager | nage | nageur
