@@ -90,7 +90,7 @@ des tortues ___ | méchantes | méchante | méchant
 des ___ baleines | jolies | jolie | joli
 des ___ trousses | jolies | jolie | joli
 des cochons ___ | noirs | noir | noire
-des chevaux ___ | noirs | noir | noire
+des lapins ___ | noirs | noir | noire
 des vaches ___ | méchantes | méchante | méchant
 des souris ___ | grises | grise | gris
 des ___ trousses | vieilles | vieille | vieux

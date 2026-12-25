@@ -20,7 +20,7 @@ des récitals | récital | récitals | réciter
 une amie loyale | loyal | loyale | loyales
 Ils acquirent une maison. | acquérir | acquirent | acquis
 mettre la puce à l’oreille | puce | mettre | la
-des coraux | corail | coraux | corallien
+des coraux | corail | coraux | chorale
 une pièce publique | public | publique | publiques
 Il mourut au combat. | mourir | mourut | mort
 avoir un chat dans la gorge | chat | avoir | dans
@@ -62,7 +62,7 @@ adv. | adverbe | adjectif | adverse
 interj. | interjection | interrogation | interdit
 p. p. | participe passé | petit pain | première personne
 abrév. | abréviation | abri | abreuvoir
-etym. | étymologie : origine du mot | étiquette : papier collé sur un objet | étendue
+étym. | étymologie : origine du mot | étiquette : papier collé sur un objet | étendue
 -- corrige
 « bouquin, n. m. fam. Livre. » | ask=Que nous apprend « fam. » ? | Le mot est familier : on l’emploie entre proches. | Le mot est très ancien. | Le mot est savant : on l’emploie dans les sciences.
 « courroux, n. m. litt. Colère. » | ask=Que nous apprend « litt. » ? | Le mot est littéraire : on le lit dans les livres. | Le mot est familier. | Le mot est anglais : il vient d’un autre pays.

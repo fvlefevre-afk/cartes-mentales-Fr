@@ -62,7 +62,7 @@ function lettresFausses(x){
   return ''; }
 /* mots sans famille qui aide, ou dont la famille montre une autre lettre (jus, juteux) */
 const MUETTE_SANS={};
-'corps temps toujours jamais dehors dedans souvent beaucoup trop velours jus printemps longtemps puits poids pois fois mois alors ailleurs moins plus sous dessous dessus vers très après près tabac cauchemar quand autant avant devant pendant maintenant comment dont tant volontiers parfois autrefois quelquefois sans gars remords hareng'.split(' ').forEach(m=>MUETTE_SANS[m]=1);
+'sirop corps temps toujours jamais dehors dedans souvent beaucoup trop velours jus printemps longtemps puits poids pois fois mois alors ailleurs moins plus sous dessous dessus vers très après près tabac cauchemar quand autant avant devant pendant maintenant comment dont tant volontiers parfois autrefois quelquefois sans gars remords hareng'.split(' ').forEach(m=>MUETTE_SANS[m]=1);
 /* réponses mal écrites des exercices : on ne les cite jamais */
 const MAL=new Set(MAL_TXT.split(' '));
 /* « Pourquoi j'écris… ? » : la raison choisie est comparée à la lettre qui suit vraiment */
@@ -129,4 +129,7 @@ function orthographe(x){
   if(/dit le contraire/.test(ask)) return bas(r).endsWith(bas(w))?`${W}, c’est la même action. On cherche le contraire.`:/^r/.test(w)?`${W} veut dire « encore une fois ».`:`${W} n’est pas le contraire.`;
   if(/veut dire « petit »|mot va bien/.test(ask)&&/ette/.test(r)) return bas(w).endsWith('ette')?'Cette chose-là est un autre objet.':`${W} ne dit pas que c’est petit.`;
   if(/mot est caché/.test(ask)) return bas(P||cite(ask)).includes(bas(w))?'':`${W} n’est pas dans le mot : regarde bien les lettres.`;
-  return seLit(x); }
+  { const z=seLit(x); if(z) return z; }
+  if(/n’entends? pas|lettre muette manque|^Que faut-il écrire à la fin/.test(ask)&&/___/.test(p)) return 'Ce mot est à mémoriser : cette lettre n’est pas la bonne.';
+  if(/^Que faut-il écrire|quelle lettre manque/i.test(ask)&&/___/.test(p)) return petit(x)?'Dis le mot avec ces lettres : ce n’est pas le bon mot.':'Lis le mot avec ces lettres : on ne reconnaît pas le bon mot.';
+  return ''; }

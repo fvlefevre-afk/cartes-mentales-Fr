@@ -327,7 +327,7 @@ Le prince est parti. → La princesse est ___ . | partie | parti | parties
 Les routes sont ___. | hint=Les routes : féminin pluriel. | glissantes | glissante | glissants
 Mon grand-père paraît ___. | hint=Mon grand-père : masculin singulier. | fatigué | fatiguée | fatigués
 Les petites chattes semblent ___. | hint=Les petites chattes : féminin pluriel. | affamées | affamée | affamés
-Ces vieux arbres restent ___. | hint=Ces vieux arbres : masculin pluriel. | solides | solide | solidité
+Ces vieux arbres restent ___. | hint=Ces vieux arbres : masculin pluriel. | solides | solide | solidement
 La grande salle devient ___. | hint=La grande salle : féminin singulier. | silencieuse | silencieux | silencieuses
 Les nouveaux élèves sont ___. | hint=Les nouveaux élèves : masculin pluriel. | timides | timide | timidité
 -- seul
@@ -353,7 +353,7 @@ Les eaux du lac sont ___. | calmes | calme | calmé
 Le gros chien reste ___. | immobile | immobiles | immobilité
 -- corrige
 Les feuilles mortes sont ___. | hint=Les feuilles : féminin pluriel. | sèches | sèche | secs
-Mes chaussures neuves semblent ___. | hint=Mes chaussures : féminin pluriel. | confortables | confortable | confort
+Mes chaussures neuves semblent ___. | hint=Mes chaussures : féminin pluriel. | confortables | confortable | confortablement
 Le vieux pont paraît ___. | hint=Le vieux pont : masculin singulier. | dangereux | dangereuse | dangereuses
 Les grandes vagues deviennent ___. | hint=Les grandes vagues : féminin pluriel. | violentes | violente | violents
 La jeune reine reste ___. | hint=La jeune reine : féminin singulier. | sage | sages | sagesse

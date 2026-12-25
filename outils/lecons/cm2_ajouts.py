@@ -376,8 +376,8 @@ lecon('C5', ['Avec être, le participe s’accorde avec le sujet, même quand le
 # =============================================================== ORTHOGRAPHE
 # 11/11/2026 (idée 203 du tableau de bord) : plus d'ajout du CM2 dans O1 (em-, im-), O3 (-tion), O4 (ch, cc), O5 (-guer) ni O6 (-eil, -ail) ; seule O2 garde ses familles moins évidentes.
 lecon('O2', ['Des familles moins faciles : accro<b>c</b> → accrocher, respe<b>ct</b> → respecter, fusi<b>l</b> → fusiller.'],
- E('famille', 'mots', 'Des familles moins faciles', 'boy', 'Je cherche bien : un mot de la famille fait entendre la lettre.',
-   [('un accro%c% → accro|c|her', 'Dans « accrocher », j’entends c.'),
+ E('famille', 'mots', 'Des familles moins faciles', 'boy', 'Je cherche bien : un mot de la famille montre la lettre muette.',
+   [('un accro%c% → accro|c|her', 'Dans « accrocher », il y a un c.'),
     ('le respe%ct% → respe|ct|er', 'Deux lettres muettes !'),
     ('un fusi%l% → fusi|ll|er', '')],
    Q('un tapi___', ['s', 't', 'x'], 'Pense à « tapisser ».', 'Quelle lettre muette faut-il écrire ?', fill=H),

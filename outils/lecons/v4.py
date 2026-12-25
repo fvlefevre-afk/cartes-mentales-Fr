@@ -19,7 +19,7 @@ boxes = [
   <div class="exl" style="font-size:21px;line-height:1.6">{B("chant")} · {B("chant")}er · {B("chant")}eur<br><span class="barre">champ</span> {A} l’intrus</div>
   <div class="exl" style="font-size:21px;line-height:1.6;margin-top:8px">{B("lait")} · {B("lait")}ier · <span class="barre">laid</span></div>'''),
  dict(id='ortho', col='violet', geom=(18, 568, 560, 350), title='La famille m’aide à écrire', style='padding-top:52px', avatar=('boy', 445, 610), html=f'''
-  <p class="txt" style="padding-right:110px">J’entends la lettre muette dans un mot de la famille.</p>
+  <p class="txt" style="padding-right:110px">Un mot de la famille me montre la lettre muette.</p>
   <div class="exl" style="font-size:23px;line-height:1.7;margin-right:110px">un lai{P("t")} {A} une lai{P("t")}ière<br>un galo{P("p")} {A} galo{P("p")}er<br>bavar{P("d")} {A} bavar{P("d")}er</div>'''),
  dict(id='reb', col='rouge', geom=(612, 568, 770, 350), title='Préfixes et suffixes', style='padding-top:52px', html=f'''
   <p class="txt" style="font-size:22px">Dans une famille, je retrouve les préfixes et les suffixes que je connais.</p>
@@ -56,12 +56,12 @@ ecrans = [
    Q('lait · laitier · laitage · laid', ['laid', 'laitier', 'laitage'], 'Lequel ne parle pas du lait ?', 'Quel est l’intrus ?'),
    [Q('mer · marin · marine · mère', ['mère', 'marin', 'marine'], 'Lequel ne parle pas de la mer ?', 'Quel est l’intrus ?'),
     Q('fleur · fleuriste · fleurir · flûte', ['flûte', 'fleuriste', 'fleurir'], 'Lequel ne parle pas des fleurs ?', 'Quel est l’intrus ?')]),
- E('ortho', 'ampoule', 'La famille m’aide à écrire', 'boy', 'J’entends la lettre muette dans un mot de la famille.',
-   [('un lai%t% → une lai%t%ière', 'J’entends le t dans laitière : lait s’écrit avec un t.'),
-    ('un galo%p% → galo%p%er', 'J’entends le p dans galoper.'),
-    ('bavar%d% → bavar%d%er', 'J’entends le d dans bavarder.')],
+ E('ortho', 'ampoule', 'La famille m’aide à écrire', 'boy', 'Un mot de la famille me montre la lettre muette.',
+   [('un lai%t% → une lai%t%ière', 'Il y a un t dans « laitière » : lait s’écrit avec un t.'),
+    ('un galo%p% → galo%p%er', 'Il y a un p dans « galoper ».'),
+    ('bavar%d% → bavar%d%er', 'Il y a un d dans « bavarder ».')],
    Q('', ['tapisser', 'taper', 'tapir'], 'Je cherche un mot de la famille de « tapis ».', '« tapis » finit par s, car on dit…'),
-   [Q('', ['sportif', 'sporte', 'spore'], 'Je cherche un mot de la famille de « sport ».', '« sport » finit par t, car on dit…'),
+   [Q('', ['sportif', 'soupe', 'spore'], 'Je cherche un mot de la famille de « sport ».', '« sport » finit par t, car on dit…'),
     Q('un gran___ arbre', ['d', 't', 's'], 'Pense à « grande ».', 'Quelle lettre muette ?', fill='circ'),
     Q('un cham___ de blé', ['p', 't', 'd'], 'Pense à « champêtre ».', 'Quelle lettre muette ?', fill='circ')]),
  E('reb', 'ciseaux', 'Des morceaux que je connais', 'girl', 'Dans une famille, je retrouve les préfixes et les suffixes.',

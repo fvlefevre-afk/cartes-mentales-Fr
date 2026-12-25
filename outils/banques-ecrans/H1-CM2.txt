@@ -218,12 +218,12 @@ Ce soir, les étoiles du ciel ___ brillantes. | sont | est | ont
 -- aide
 Où ___ tes chaussures ? | hint=Je prouve : « étaient ». | sont | ont
 Combien de frères ___ ton ami ? | hint=Je prouve : « avait ». | a | est
-Que ___ les enfants dans leur sac ? | hint=Je prouve : « avaient ». | ont | sont
+Qu’___ les enfants dans leur sac ? | hint=Je prouve : « avaient ». | ont | sont
 Comme ___ belle, cette robe ! | hint=Je prouve : « était ». | est | a
 Quel âge ___ ta grand-mère ? | hint=Je prouve : « avait ». | a | est
 Où ___ mon cahier ? | hint=Je prouve : « était ». | est | a
 -- seul
-Que ___-tu dans la main ? | as | es
+Qu’___-tu dans la main ? | as | es
 Pourquoi ___-tu en retard ? | es | as
 Combien d’élèves ___ ta classe ? | a | est
 Comme ___ gentils, tes voisins ! | sont | ont
@@ -233,7 +233,7 @@ Combien de pattes ___ une araignée ? | a | est
 Comme ___ grands, ces arbres ! | sont | ont
 Quelle couleur ___ ton vélo ? | a | est
 Où ___-tu ? | es | as
-Que ___ ton chien dans la gueule ? | a | est
+Qu’___ ton chien dans la gueule ? | a | est
 Comme ___ drôle, ce clown ! | est | a
 Combien de roues ___ un tricycle ? | a | est
 Où ___ partis tes parents ? | sont | ont
@@ -241,7 +241,7 @@ Quel goût ___ ce gâteau ? | a | est
 Comme ___ froide, l’eau de la mer ! | est | a
 Combien de chambres ___ ta maison ? | a | est
 Où ___ rangées les assiettes ? | sont | ont
-Que ___-tu reçu pour Noël ? | as | es
+Qu’___-tu reçu pour Noël ? | as | es
 Comme ___ fiers, ces chevaux ! | sont | ont
 -- corrige
 Quelle forme ___ ce cerf-volant ? | hint=Je prouve : « avait ». | a | est

@@ -5,9 +5,10 @@ Rayer ou supprimer une ligne une fois la décision prise.
 
 ## Formes mal orthographiées parmi les réponses proposées (25/12/2026)
 
-- [ ] **Environ 600 formes mal écrites sont encore proposées comme réponses fausses** (« nagons », « facilment », « gâtau », « lontemps », « animals »…), contre la règle « jamais d'écriture fausse montrée aux élèves ». Écrans : C1, C306, C406-CM2, G4 (adverbes en -ment), G5, G7-CM2,
-  O305-CE2, O404-CE2, O405, O406-CE2, O505-CM2, V408, V508-CM2. Liste : `outils/pourquoi/mal-ecrites.txt`. Piste : trou de quelques lettres (« na___ons » : ge / g), vraies formes du verbe, ou mot entier à écrire de mémoire. Déjà corrigé : C2-CE1 et C4-CE1 (« rangeons », « rangeais », dont deux réponses JUSTES mal écrites).
-- [ ] C406-CM2 montre des signes de prononciation, et des indices d'orthographe disent « j'entends » à partir du CE2 ; V3-CP compte « poulet » faux dans la famille de « poule ».
+- [x] **Les quelque 600 formes mal écrites proposées comme réponses fausses** : remplacées le 25/12/2026 (accord de l'enseignante) par de vraies formes, des trous de lettres (« na___ons » : ge / g), des mots de la famille ou des questions de règle ; signes de prononciation (C406-CM2), indices « j'entends » de l'orthographe du CE2 au CM2 et « poulet » (V3-CP) corrigés aussi.
+- [x] **« La lettre muette » à la place de « la lettre qu'on n'entend pas »** : fait le 25/12/2026 dans toutes les cartes d'orthographe du CE2 au CM2 (écrans, exercices, images O2, O305-CE2, O406-CE2) ; « il y a un t dans « chaton » » à la place de « j'entends ».
+- [ ] **Relire le sens des questions des cartes de français (25/12/2026)** : l'écran « La famille m'aide à écrire » (V4) avait des bonnes réponses comptées fausses (« grandeur » pour « grand ») et des exemples faux (« tabac → tabatière »), invisibles aux contrôles automatiques. Proposé : relire toutes les cartes, vocabulaire et orthographe d'abord, à la recherche de deux bonnes réponses ou d'une explication fausse.
+- [x] **Vocabulaire V4 (CE2 à CM2), écran « La famille m’aide à écrire »** : « Un mot de la famille me montre la lettre muette » (fait le 25/12/2026, avec la carte dessinée).
 
 ## Cartes d'écriture (23/12/2026)
 

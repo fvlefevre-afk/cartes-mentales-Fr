@@ -41,6 +41,7 @@ function choisir(x){
   if(F==='V') return vocabulaire(x);
   if(MAL.has(bas(x.w).replace(/^\S+ /,''))&&F!=='O'&&F!=='C') return ecriture(x);
   if(F==='H') return homophone(x)||verbe(x)||accord(x);
+  if(F==='O'){ const z=memoire(x); if(z) return z; }   /* mots à mémoriser : regles-92 */
   if(F==='O') return orthographe(x)||determinant(x)||(MAL.has(bas(x.w))||x.w.length>2&&/___/.test(x.p)&&/[a-zà-ÿœ]___/i.test(x.p)?ecriture(x):'');
   if(F==='C') return conjugaison(x)||verbe(x)||(/négation|encadre/i.test(x.titre+x.ask)?grammaire(x):'')||(apresAvoir(x.p)||apresEtre(x.p)?accord(x):formeInconnue(x))||pronomC(x);
   const vb=/^G5|^G10/.test(x.id)||/(^|[\s,’])(je|tu|il|elle|on|nous|vous|ils|elles) ___/i.test(net(x.p))||FINV.test(x.w)&&FINV.test(x.r), sR=x.w===x.r+'s'||x.r===x.w+'s';

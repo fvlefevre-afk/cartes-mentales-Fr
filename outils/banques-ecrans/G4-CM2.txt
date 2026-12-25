@@ -277,7 +277,7 @@ Pardon pour cet ___ ! | fill=circ | hint=Après « cet », c’est un nom. | oub
 Mon frère ___ toujours ses clés. | fill=v | hint=Avec le sujet « mon frère », c’est un verbe. | oublie | oubli
 La ___ en forêt est longue. | fill=circ | hint=Après « la », c’est un nom. | marche | marchent
 Les randonneurs ___ en forêt. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | marchent | marche
-Le ___ du chien me réveille. | fill=circ | hint=Après « le », c’est un nom. | aboiement | aboie
+L’___ du chien me réveille. | fill=circ | hint=Après « l’ », c’est un nom. | aboiement | aboie
 Mon grand-père ___ ses tomates. | fill=v | hint=Avec le sujet « mon grand-père », c’est un verbe. | arrose | arrosoir
 -- corrige
 Le bébé ___ dans son berceau. | fill=v | hint=Avec le sujet « le bébé », c’est un verbe. | sommeille | sommeil
@@ -502,42 +502,42 @@ ch: Ce sac est trop lourd. | ask=Quel mot est l’adverbe ? | hint=Il précise l
 ch: Ma sœur dessine souvent. | ask=Quel mot est l’adverbe ? | souvent | dessine | sœur
 ch: Les élèves écoutent attentivement. | ask=Quel mot est l’adverbe ? | attentivement | écoutent | élèves
 ch: Le soleil brille aujourd’hui. | ask=Quel mot est l’adverbe ? | aujourd’hui | soleil | brille
-== Des adverbes en -ment | ch | ask=Je forme l’adverbe : | fill=circ | hint=J’ajoute -ment à l’adjectif au féminin.
+== Des adverbes en -ment | ch | ask=Que faut-il écrire pour former l’adverbe ? | fill=circ | hint=J’ajoute -ment à l’adjectif au féminin.
 -- aide
-sage → ___ | hint=« sage » finit déjà par e : j’ajoute -ment. | sagement | sages | sagesse
-heureux → heureu___ment | hint=Au féminin, « heureux » devient « heureuse » ; puis l’adverbe est « heureusement ». | se | x
-fier → fi___ment | hint=Au féminin, « fier » devient « fière » ; puis l’adverbe est « fièrement ». | ère | er
-sérieux → sérieu___ment | hint=Au féminin, « sérieux » devient « sérieuse » ; puis l’adverbe est « sérieusement ». | se | x
-léger → lég___ment | hint=Au féminin, « léger » devient « légère » ; puis l’adverbe est « légèrement ». | ère | er
-calme → ___ | hint=« calme » finit déjà par e : j’ajoute -ment. | calmement | calmes | calmer
+sage → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=« sage » finit déjà par e : il ne change pas au féminin. | sage | sages | sagesse
+heureux → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « heureux » devient « heureuse ». | heureuse | heureux | heureuses
+Le lion marche fi___ment. (fier) | hint=Au féminin, « fier » devient « fière ». | ère | er
+sérieux → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « sérieux » devient « sérieuse » ; puis j’ajoute -ment. | sérieusement | sérieuse | sérieux
+La plume tombe lég___ment. (léger) | hint=Au féminin, « léger » devient « légère ». | ère | er | ére
+calme → ___ | ask=Je forme l’adverbe : | hint=« calme » finit déjà par e : j’ajoute -ment. | calmement | calmes | calmer
 -- seul
-facile → ___ | facilement | faciles | facilité
-courageux → courageu___ment | se | x
-long → lon___ment | hint=Au féminin, « long » devient « longue » ; puis l’adverbe est « longuement ». | gue | g
-fort → for___ment | te | t
-triste → ___ | tristement | tristes | tristesse
-attentif → attenti___ment | hint=Au féminin, « attentif » devient « attentive » ; puis l’adverbe est « attentivement ». | ve | f
-dangereux → dangereu___ment | se | x
-franc → fran___ment | hint=Au féminin, « franc » devient « franche » ; puis l’adverbe est « franchement ». | che | c
-naturel → nature___ment | hint=Au féminin, « naturel » devient « naturelle » ; puis l’adverbe est « naturellement ». | lle | l
-complet → compl___ment | hint=Au féminin, « complet » devient « complète » ; puis l’adverbe est « complètement ». | ète | et
-silencieux → silencieu___ment | se | x
-vif → vi___ment | hint=Au féminin, « vif » devient « vive » ; puis l’adverbe est « vivement ». | ve | f
-sec → s___ment | hint=Au féminin, « sec » devient « sèche » ; puis l’adverbe est « sèchement ». | èche | ec
-nerveux → nerveu___ment | se | x
-brusque → ___ | brusquement | brusques | brusquer
-seul → seu___ment | le | l
-cruel → crue___ment | hint=Au féminin, « cruel » devient « cruelle » ; puis l’adverbe est « cruellement ». | lle | l
-premier → premi___ment | hint=Au féminin, « premier » devient « première » ; puis l’adverbe est « premièrement ». | ère | er
-vrai → ___ | hint=Après une voyelle, j’ajoute -ment directement au masculin : vraiment. | vraiment | vraie | vérité
-poli → ___ | hint=Après une voyelle, j’ajoute -ment directement au masculin : poliment. | poliment | polie | politesse
+facile → ___ | ask=Je forme l’adverbe : | hint=« facile » finit déjà par e : j’ajoute -ment. | facilement | faciles | facilité
+Le pompier agit courageu___ment. (courageux) | hint=Au féminin, « courageux » devient « courageuse ». | se | x | s
+long → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « long » devient « longue ». | longue | long | longueur
+Le vent souffle fort___. (fort) | hint=Au féminin, « fort » devient « forte ». | ement | ment
+Sam me regarde ___. (triste) | ask=Quel adverbe faut-il écrire ? | hint=« triste » finit déjà par e : j’ajoute -ment. | tristement | triste | tristesse
+attentif → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « attentif » devient « attentive ». | attentive | attentif | attention
+Cet homme conduit dangereu___ment. (dangereux) | hint=Au féminin, « dangereux » devient « dangereuse ». | se | x
+franc → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « franc » devient « franche ». | franche | franc | franchise
+naturel → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « naturel » devient « naturelle » ; puis j’ajoute -ment. | naturellement | naturelle | naturels
+J’ai compl___ment oublié ce livre. (complet) | hint=Au féminin, « complet » devient « complète ». | ète | et | éte
+Le chat avance ___. (silencieux) | ask=Quel adverbe faut-il écrire ? | hint=Au féminin, « silencieux » devient « silencieuse » ; puis j’ajoute -ment. | silencieusement | silencieuse | silence
+Lina répond vi___ment. (vif) | hint=Au féminin, « vif » devient « vive ». | ve | f
+sec → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « sec » devient « sèche ». | sèche | sec | sécher
+nerveux → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « nerveux » devient « nerveuse » ; puis j’ajoute -ment. | nerveusement | nerveuse | nerveux
+Le bus freine brusque___. (brusque) | hint=« brusque » finit déjà par e. | ment | ement
+seul → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « seul » devient « seule ». | seule | seul | seuls
+— | ask=Comment est formé l’adverbe « cruellement » ? | fill= | hint=Au féminin, « cruel » devient « cruelle ». | cruelle + ment | cruel + ment | cruauté + ment
+Premi___ment, je me lave les mains. (premier) | hint=Au féminin, « premier » devient « première ». | ère | er | ére
+vrai → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=« vrai » finit par une voyelle : je garde le masculin. | vrai | vraie | vérité
+Nina salue poli___ la directrice. (poli) | hint=« poli » finit par une voyelle : je garde le masculin. | ment | ement
 -- corrige
-tendre → ___ | tendrement | tendres | tendresse
-affreux → ___ | hint=Au féminin, « affreux » devient « affreuse » ; puis l’adverbe est « affreusement ». | affreusement | affreuse | affreux
-discret → ___ | hint=Au féminin, « discret » devient « discrète » ; puis l’adverbe est « discrètement ». | discrètement | discrète | discret
-large → ___ | largement | larges | largeur
-amical → ___ | hint=Au féminin, « amical » devient « amicale » ; puis l’adverbe est « amicalement ». | amicalement | amicale | amical
-généreux → ___ | hint=Au féminin, « généreux » devient « généreuse » ; puis l’adverbe est « généreusement ». | généreusement | généreuse | généreux
+tendre → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=« tendre » finit déjà par e : il ne change pas au féminin. | tendre | tendres | tendresse
+affreux → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « affreux » devient « affreuse » ; puis j’ajoute -ment. | affreusement | affreuse | affreux
+discret → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « discret » devient « discrète ». | discrète | discret | discrétion
+Nous avons ___ le temps. (large) | ask=Quel adverbe faut-il écrire ? | hint=« large » finit déjà par e : j’ajoute -ment. | largement | large | largeur
+— | ask=Comment est formé l’adverbe « amicalement » ? | fill= | hint=Au féminin, « amical » devient « amicale ». | amicale + ment | amical + ment | amitié + ment
+Léo prête ses jouets ___. (généreux) | ask=Quel adverbe faut-il écrire ? | hint=Au féminin, « généreux » devient « généreuse » ; puis j’ajoute -ment. | généreusement | généreuse | générosité
 == Les mots qui relient | ch | fill=circ
 -- aide
 Je prends mon manteau ___ il fait froid. | hint=Il donne la cause. | car | mais | ou
