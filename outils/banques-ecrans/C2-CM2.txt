@@ -108,32 +108,32 @@ Mercredi, je ___ mes amis au parc. | retrouverai | retrouveras | retrouveront
 L’an prochain, ma cousine ___ à Paris. | déménagera | déménageras | déménagerai
 == 2e groupe et le e muet | ch | ask=Complète avec le verbe au futur. | fill=t | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont.
 -- aide
-Demain, je ___ ma voisine. | hint=« remercier », puis la terminaison de « je ». | remercierai | remercieras | remercieront
-Bientôt, nous ___ notre dessert. | hint=« choisir », puis la terminaison de « nous ». | choisirons | choisirez | choisiront
-Ce soir, tu ___ ton linge. | hint=« plier », puis la terminaison de « tu ». | plieras | pliera | plierai
+Demain, je remerc___ai ma voisine. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Pense à l’infinitif « remercier ». | ier | ir
+Bientôt, nous chois___ons notre dessert. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Pense à l’infinitif « choisir ». | ir | ier
+Ce soir, tu pl___as ton linge. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Pense à l’infinitif « plier ». | ier | ir
 Cet été, les tournesols ___ dans le champ. | hint=Remplace « les tournesols » par « ils ». | fleuriront | fleurira | fleurirez
 Tout à l’heure, vous ___ la leçon. | hint=« copier », puis la terminaison de « vous ». | copierez | copieront | copierons
 Dimanche, mon frère ___ sur la piste bleue. | hint=Remplace « mon frère » par « il ». | skiera | skieras | skierai
 -- seul
-Demain, je ___ mes crayons. | trierai | trieras | trieront
-Bientôt, tu ___ cet exercice. | réussiras | réussira | réussirai
-Ce soir, nous ___ nos réponses. | vérifierons | vérifierez | vérifieront
-Après le spectacle, les spectateurs ___ très fort. | applaudiront | applaudira | applaudirez
-Lundi, vous ___ les cahiers. | distribuerez | distribueront | distribuerons
+Demain, je tr___ai mes crayons. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ier | ir
+Bientôt, tu réuss___as cet exercice. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ir | ier
+Ce soir, nous vérif___ons nos réponses. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ier | ir
+Après le spectacle, les spectateurs applaud___ont très fort. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ir | ier
+Lundi, vous distrib___ez les cahiers. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | uer | ur
 Avec ces croquettes, le chiot ___ vite. | grossira | grossiras | grossirai
-Demain, tu ___ ta carte du monde. | colorieras | coloriera | colorierai
-Tout à l’heure, je ___ la directrice. | saluerai | salueras | salueront
+Demain, tu color___as ta carte du monde. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ier | ir
+Tout à l’heure, je sal___ai la directrice. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | uer | ur
 Demain, les enfants ___ à la question. | réfléchiront | réfléchira | réfléchirez
-Cet hiver, nous ___ les oiseaux du jardin. | nourrirons | nourrirez | nourriront
+Cet hiver, nous nourr___ons les oiseaux du jardin. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ir | ier
 Samedi, tu ___ ta gourde d’eau fraîche. | rempliras | remplira | remplirai
-L’an prochain, vous ___ l’anglais. | étudierez | étudieront | étudierons
+L’an prochain, vous étud___ez l’anglais. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ier | ir
 Mardi, le maître ___ les élèves bavards. | punira | puniras | punirai
-Bientôt, les pommes ___ au soleil. | mûriront | mûrira | mûrirez
-Demain, je ___ mes lacets tout seul. | nouerai | noueras | noueront
-Demain, nous ___ notre potager. | agrandirons | agrandirez | agrandiront
+Bientôt, les pommes mûr___ont au soleil. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ir | ier
+Demain, je n___ai mes lacets tout seul. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ouer | our
+Demain, nous agrand___ons notre potager. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ir | ier
 Dans une semaine, ta blessure ___. | guérira | guériras | guérirai
-Plus tard, tu ___ cette histoire. | oublieras | oubliera | oublierai
-Samedi, au match, les supporters ___ de joie. | crieront | criera | crierez
+Plus tard, tu oubl___as cette histoire. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ier | ir
+Samedi, au match, les supporters cr___ont de joie. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je pense à l’infinitif : avec un e ou sans e ? | ier | ir
 Dans un instant, l’avion ___. | atterrira | atterriras | atterrirai
 -- corrige
 Demain, tu ___ à la maîtresse. | obéiras | obéira | obéirai
@@ -288,33 +288,33 @@ Samedi, mes parents ___ oui. | diront | dira | direz
 L’an prochain, mon frère ___ à jouer de la guitare. | apprendra | apprendras | apprendrai
 == Les radicaux qui changent | ch | ask=Complète avec le verbe au futur. | fill=t | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont.
 -- aide
-Demain, je ___ mon chien. | hint=Radical promèner- : quelle fin avec « je » ? | promènerai | promèneras | promèneront
-Ce soir, tu ___ ta chambre. | hint=Radical nettoier- : quelle fin avec « tu » ? | nettoieras | nettoiera | nettoierai
-Bientôt, nous ___ les vieux papiers. | hint=Radical jetter- : pense à « nous chanterons ». | jetterons | jetterez | jetteront
+Demain, je prom___nerai mon chien. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Regarde la lettre après le n : un e muet. | è | e
+Ce soir, tu netto___eras ta chambre. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Que devient le y devant un e muet ? | i | y
+Bientôt, nous je___erons les vieux papiers. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Combien de t devant un e muet ? | tt | t
 Dans une minute, vous ___ sur le bouton. | hint=Radical appuier- : pense à « vous chanterez ». | appuierez | appuieront | appuierons
 Cet hiver, l’eau du lac ___. | hint=« l’eau du lac », c’est « elle ». | gèlera | gèleras | gèlerai
 Ce soir, les chiens du voisin ___. | hint=« les chiens du voisin », c’est « ils ». | aboieront | aboiera | aboierez
 -- seul
-Demain, tu ___ tes bottes. | enlèveras | enlèvera | enlèverai
+Demain, tu enl___veras tes bottes. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | è | e
 Samedi, papa nous ___ au zoo. | emmènera | emmèneras | emmènerai
-Tout à l’heure, nous ___ la farine. | pèserons | pèserez | pèseront
-Ce soir, tu ___ ta grand-mère au téléphone. | rappelleras | rappellera | rappellerai
-Demain, la maîtresse ___ les nouveaux mots. | épellera | épelleras | épellerai
-Ce week-end, vous ___ des radis. | sèmerez | sèmeront | sèmerons
-Bientôt, le jardinier ___ ses outils. | nettoiera | nettoieras | nettoierai
-Après la classe, les élèves ___ les papiers à la poubelle. | jetteront | jettera | jetterez
+Tout à l’heure, nous p___serons la farine. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | è | e
+Ce soir, tu rappe___eras ta grand-mère au téléphone. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | ll | l
+Demain, la maîtresse épe___era les nouveaux mots. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | ll | l
+Ce week-end, vous s___merez des radis. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | è | e
+Bientôt, le jardinier netto___era ses outils. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | i | y
+Après la classe, les élèves je___eront les papiers à la poubelle. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | tt | t
 Ce soir, je ___ mon livre. | feuilletterai | feuilletteras | feuilletteront
-Pour peindre, vous ___ de gros pinceaux. | emploierez | emploieront | emploierons
-Bientôt, tu ___ ton nouveau voisin. | tutoieras | tutoiera | tutoierai
+Pour peindre, vous emplo___erez de gros pinceaux. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | i | y
+Bientôt, tu tuto___eras ton nouveau voisin. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | i | y
 Mercredi, mes parents ___ mes cousins au cinéma. | emmèneront | emmènera | emmènerez
-Bientôt, le bébé ___ la tête tout seul. | soulèvera | soulèveras | soulèverai
-Demain, nous ___ un gâteau à l’école. | amènerons | amènerez | amèneront
+Bientôt, le bébé soul___vera la tête tout seul. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | è | e
+Demain, nous am___nerons un gâteau à l’école. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | è | e
 Samedi, je ___ mon équipe à la victoire. | mènerai | mèneras | mèneront
-Tout à l’heure, vous ___ les pinceaux. | nettoierez | nettoieront | nettoierons
+Tout à l’heure, vous netto___erez les pinceaux. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | i | y
 Ce soir, le chien ___ si quelqu’un sonne. | aboiera | aboieras | aboierai
 Demain, tu ___ sur l’interrupteur. | appuieras | appuiera | appuierai
-Après le spectacle, nous ___ les artistes. | rappellerons | rappellerez | rappelleront
-Cet hiver, les flaques ___. | gèleront | gèlera | gèlerez
+Après le spectacle, nous rappe___erons les artistes. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | ll | l
+Cet hiver, les flaques g___leront. | ask=Complète avec les bonnes lettres. | fill=hl | hint=Devant un e muet, le radical change. | è | e
 -- corrige
 Demain, nous ___ la table. | nettoierons | nettoierez | nettoieront
 Ce soir, tu ___ ton petit frère au parc. | promèneras | promènera | promènerai

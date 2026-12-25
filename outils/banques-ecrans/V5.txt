@@ -111,32 +111,32 @@ un enfant sage | ask=Ici, « sage » veut dire… | obéissant | savant | lent
 
 == Un préfixe pour le contraire | ch | hint=Je pense au préfixe : in-, im-, dé-, mal-.
 -- aide
-— | ask=Le contraire de « poli » : | hint=« poli » commence par p : quel préfixe ? | impoli | politesse | poliment
-— | ask=Le contraire de « utile » : | hint=Pense à « invisible » : quel préfixe ? | inutile | utilisé | utilité
+___poli | ask=Quel préfixe donne le contraire de « poli » ? | fill=hl | hint=« poli » commence par p : quel préfixe ? | im | in | mal
+___utile | ask=Quel préfixe donne le contraire de « utile » ? | fill=hl | hint=Pense à « invisible » : quel préfixe ? | in | im | dé
 — | ask=Le contraire de « plier » : | hint=Plier une feuille, puis la… | déplier | replier | pliage
-— | ask=Le contraire de « adroit » : | hint=Pense à « malhonnête » : quel préfixe ? | maladroit | adresse | droitier
-— | ask=Le contraire de « patient » : | hint=Regarde la première lettre de « patient ». | impatient | patience | patiemment
+___adroit | ask=Quel préfixe donne le contraire de « adroit » ? | fill=hl | hint=Pense à « malhonnête » : quel préfixe ? | mal | in | dé
+___patient | ask=Quel préfixe donne le contraire de « patient » ? | fill=hl | hint=Regarde la première lettre de « patient ». | im | in | dé
 — | ask=Le contraire de « boucher » : | hint=Boucher un trou, puis le… | déboucher | reboucher | boucherie
 -- seul
-— | ask=Le contraire de « juste » : | injuste | justice | ajuster
+___juste | ask=Quel préfixe donne le contraire de « juste » ? | fill=hl | in | im | mal
 — | ask=Le contraire de « monter » (une tente) : | démonter | remonter | montagne
 — | ask=Le contraire de « honnête » : | malhonnête | honnêteté | honnêtement
-— | ask=Le contraire de « prudent » : | imprudent | prudence | prudemment
+___prudent | ask=Quel préfixe donne le contraire de « prudent » ? | fill=hl | im | in | mal
 — | ask=Le contraire de « ranger » : | déranger | rangement | arranger
-— | ask=Le contraire de « capable » : | incapable | capacité | capitaine
+___capable | ask=Quel préfixe donne le contraire de « capable » ? | fill=hl | in | im | dé
 — | ask=Le contraire de « brancher » : | débrancher | rebrancher | branche
-— | ask=Le contraire de « mobile » : | immobile | mobilier | automobile
+___mobile | ask=Quel préfixe donne le contraire de « mobile » ? | fill=hl | im | in | dé
 — | ask=Le contraire de « couvrir » : | découvrir | recouvrir | couverture
-— | ask=Le contraire de « complet » : | incomplet | compléter | complètement
+___complet | ask=Quel préfixe donne le contraire de « complet » ? | fill=hl | in | im | dé
 — | ask=Le contraire de « habiller » : | déshabiller | rhabiller | habillement
-— | ask=Le contraire de « croyable » : | incroyable | croyance | croire
+___croyable | ask=Quel préfixe donne le contraire de « croyable » ? | fill=hl | in | im | dé
 — | ask=Le contraire de « nouer » : | dénouer | renouer | nœud
-— | ask=Le contraire de « content » : | mécontent | contenu | contenir
-— | ask=Le contraire de « parfait » : | imparfait | parfaitement | perfection
+___content | ask=Quel préfixe donne le contraire de « content » ? | fill=hl | mé | dé | im
+___parfait | ask=Quel préfixe donne le contraire de « parfait » ? | fill=hl | im | in | mal
 — | ask=Le contraire de « chausser » : | déchausser | chaussure | rechausser
-— | ask=Le contraire de « égal » : | inégal | égalité | également
+___égal | ask=Quel préfixe donne le contraire de « égal » ? | fill=hl | in | im | dé
 — | ask=Le contraire de « accrocher » : | décrocher | raccrocher | crochet
-— | ask=Le contraire de « mortel » : | immortel | mortellement | mortalité
+___mortel | ask=Quel préfixe donne le contraire de « mortel » ? | fill=hl | im | in | dé
 — | ask=Le contraire de « charger » : | décharger | recharger | chargement
 -- corrige
 — | ask=Le contraire de « exact » : | inexact | exactement | exactitude
