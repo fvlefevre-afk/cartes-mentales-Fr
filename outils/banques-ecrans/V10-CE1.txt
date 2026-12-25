@@ -14,7 +14,7 @@
 — | ask=Intrus de la famille de « vent » : éventail, ventilateur, venteux, ventre | ventre | éventail | ventilateur
 — | ask=Intrus de la famille de « dur » : durcir, dune, dureté, durement | dune | durement | dureté
 — | ask=Intrus de la famille de « neige » : enneigé, nez, neiger, bonhomme de neige | nez | neiger | enneigé
-— | ask=Intrus de la famille de « patin » : patiner, patineur, pâtes, patinoire | pâtes | patiner | patinoire
+— | ask=Intrus de la famille de « patin » : patiner, patineur, patience, patinoire | patience | patiner | patinoire
 — | ask=Intrus de la famille de « jour » : journalier, aujourd’hui, journal, jouet | jouet | aujourd’hui | journal
 — | ask=Intrus de la famille de « froid » : froidement, fromage, froideur, refroidir | fromage | froidement | refroidir
 — | ask=Intrus de la famille de « vol » : voler, volcan, envol, survoler | volcan | voler | survoler
@@ -42,7 +42,7 @@
 — | ask=Quel mot ressemble à « fruit » mais n’a pas le même sens ? | hint=Les deux autres mots parlent des fruits. | frite | fructueux | fruitier
 — | ask=Quel mot ressemble à « vol » mais n’a pas le même sens ? | hint=Les deux autres mots parlent de ce qui vole. | volcan | envol | s’envoler
 — | ask=Quel mot ressemble à « grand » mais n’a pas le même sens ? | hint=Les deux autres mots parlent de ce qui est grand. | graine | agrandir | grandir
-— | ask=Quel mot ressemble à « patin » mais n’a pas le même sens ? | hint=Les deux autres mots parlent du patin. | pâtes | patinage | patiner
+— | ask=Quel mot ressemble à « patin » mais n’a pas le même sens ? | hint=Les deux autres mots parlent du patin. | patience | patinage | patiner
 -- seul
 — | ask=Quel mot ressemble à « lait » mais n’a pas le même sens ? | laid | allaiter | laiterie
 — | ask=Quel mot ressemble à « long » mais n’a pas le même sens ? | loup | rallonge | allonger
@@ -75,7 +75,7 @@
 == Je complète | ch | hint=Je cherche le morceau qui revient et je vérifie le sens.
 -- aide
 — | ask=Un mot de la même famille que « porte » : lequel ? | hint=C’est une grande porte. | portail | porc | portrait
-— | ask=Un mot de la même famille que « patin » : lequel ? | hint=On le fait avec des patins. | patiner | patate | pâtes
+— | ask=Un mot de la même famille que « patin » : lequel ? | hint=On le fait avec des patins. | patiner | patate | patience
 — | ask=Un mot de la même famille que « doux » : lequel ? | hint=Rendre plus doux. | adoucir | douze | douche
 — | ask=Un mot de la même famille que « mer » : lequel ? | hint=Se poser sur la mer. | amerrir | merle | mère
 — | ask=Un mot de la même famille que « rouge » : lequel ? | hint=Devenir rouge. | rougir | route | roue
@@ -133,7 +133,7 @@
 — | ask=Intrus de la famille de « coiffer » : recoiffer, coiffeur, coiffure, coin | coin | recoiffer | coiffeur
 — | ask=Intrus de la famille de « pluie » : parapluie, plumier, pluvieux, pleuvoir | plumier | pleuvoir | pluvieux
 — | ask=Intrus de la famille de « fleur » : fleuri, fleuriste, flèche, fleurir | flèche | fleurir | fleuriste
-— | ask=Intrus de la famille de « patin » : patiner, pâtes, patineur, patinoire | pâtes | patiner | patineur
+— | ask=Intrus de la famille de « patin » : patiner, patience, patineur, patinoire | patience | patiner | patineur
 — | ask=Intrus de la famille de « dur » : dune, durement, endurcir, durcir | dune | durement | durcir
 — | ask=Intrus de la famille de « fruit » : frite, fruitier, fructueux, fruité | frite | fruité | fructueux
 — | ask=Intrus de la famille de « lent » : lentille, lentement, lenteur, ralentir | lentille | lentement | lenteur

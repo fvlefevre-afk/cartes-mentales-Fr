@@ -1,11 +1,11 @@
 == se : devant un verbe | ch | ask=Complète avec le bon mot. | fill=circ | hint=Se est devant un verbe conjugué.
 -- aide
-Le bébé ___ réveille. | hint=Devant le verbe « réveille » : se. | se | s’est | ce
-Paul ___ brosse les dents. | hint=Devant le verbe « brosse » : se. | se | s’est | ce
-Je caresse ___ chat. | hint=Devant le nom « chat » : ce. | ce | se | s’est
-Les feuilles ___ détachent. | hint=Devant le verbe « détachent » : se. | se | s’est | ce
-Hier, Nina ___ maquillée. | hint=« maquillée » est un participe passé : s’est. | s’est | se | ce
-Le soleil ___ couche. | hint=Devant le verbe « couche » : se. | se | s’est | ce
+Le bébé ___ réveille. | hint=« réveille » : conjugué ou participe passé ? | se | s’est | ce
+Paul ___ brosse les dents. | hint=« brosse » : que fait Paul maintenant ? | se | s’est | ce
+Je caresse ___ chat. | hint=« chat » : est-ce un nom ou un verbe ? | ce | se | s’est
+Les feuilles ___ détachent. | hint=« détachent » : est-ce un verbe conjugué ? | se | s’est | ce
+Hier, Nina ___ maquillée. | hint=« maquillée » : conjugué ou participe passé ? | s’est | se | ce
+Le soleil ___ couche. | hint=« couche » : nom ou verbe ici ? | se | s’est | ce
 -- seul
 Mon oncle ___ rase. | se | s’est | ce
 Les élèves ___ mettent en rang. | se | s’est | ce
@@ -36,12 +36,12 @@ Le feu ___ éteint ce matin. | hint=« éteint » est un participe passé : s’
 Mon frère ___ couche tard. | se | s’est | ce
 == je me, tu te, il se | ch | ask=Complète avec le pronom de la même personne que le sujet. | fill=circ | hint=je me, tu te, il se, elle se, ils se.
 -- aide
-Je ___ brosse les dents. | hint=Avec je : me. | me | te | se
-Tu ___ peignes. | hint=Avec tu : te. | te | se | me
-Ils ___ dépêchent. | hint=Avec ils : se. | se | me | te
-Je ___ repose un peu. | hint=Avec je : me. | me | te | se
-Elle ___ promène. | hint=Avec elle : se. | se | me | te
-Tu ___ couches tôt. | hint=Avec tu : te. | te | se | me
+Je ___ brosse les dents. | hint=Quel pronom va avec « je » ? | me | te | se
+Tu ___ peignes. | hint=Quel pronom va avec « tu » ? | te | se | me
+Ils ___ dépêchent. | hint=Le pronom est-il le même avec « il » et « ils » ? | se | me | te
+Je ___ repose un peu. | hint=Le sujet est « Je » : cherche son pronom. | me | te | se
+Elle ___ promène. | hint=Quel pronom va avec « elle » ? | se | me | te
+Tu ___ couches tôt. | hint=Le sujet est « Tu » : cherche son pronom. | te | se | me
 -- seul
 Je ___ réveille. | me | te | se
 Tu ___ trompes. | te | se | me
@@ -72,12 +72,12 @@ Tu ___ réveilles. | te | se | me
 Elle ___ coupe les ongles. | se | me | te
 == s’est : au passé composé | ch | ask=Complète avec le bon mot. | fill=circ | hint=Au passé composé : s’est.
 -- aide
-Ce matin, Paul ___ rasé. | hint=« rasé » est un participe passé : s’est. | s’est | se | c’est
-La chatte ___ couchée. | hint=« couchée » est un participe passé : s’est. | s’est | se | c’est
-Chaque soir, mon oncle ___ repose. | hint=« repose » est un verbe conjugué : se. | se | s’est | c’est
-Nina ___ réveillée tard. | hint=« réveillée » est un participe passé : s’est. | s’est | se | c’est
-Viens voir, ___ un hérisson ! | hint=Je peux dire : cela est un hérisson. J’écris c’est. | c’est | s’est | se
-Le vase ___ brisé. | hint=« brisé » est un participe passé : s’est. | s’est | se | c’est
+Ce matin, Paul ___ rasé. | hint=« rasé » : conjugué ou participe passé ? | s’est | se | c’est
+La chatte ___ couchée. | hint=Regarde la fin de « couchée ». | s’est | se | c’est
+Chaque soir, mon oncle ___ repose. | hint=« repose » : conjugué ou participe passé ? | se | s’est | c’est
+Nina ___ réveillée tard. | hint=« réveillée » : est-ce un verbe conjugué ? | s’est | se | c’est
+Viens voir, ___ un hérisson ! | hint=Essaie « cela est un hérisson ». | c’est | s’est | se
+Le vase ___ brisé. | hint=Regarde la fin de « brisé ». | s’est | se | c’est
 -- seul
 Le chien ___ gratté. | s’est | se | c’est
 Les canards ___ suivent sur l’étang. | hint=« suivent » est un verbe conjugué : se. | se | s’est | c’est
@@ -108,12 +108,12 @@ Attention, ___ très lourd ! | hint=Je peux dire : cela est très lourd. J’éc
 Mamie ___ assise. | s’est | se | c’est
 == se ou s’est ? | ch | ask=Complète avec le bon mot. | fill=circ | hint=Un verbe conjugué ? se. Un participe passé ? s’est.
 -- aide
-Maintenant, Paul ___ rase. | hint=« rase » est conjugué : se. | se | s’est | ce
-Ce matin, Paul ___ rasé. | hint=« rasé » est un participe passé : s’est. | s’est | se | c’est
-Chaque soir, Nina ___ couche tôt. | hint=« couche » est conjugué : se. | se | s’est | ce
-La veille, Nina ___ couchée tard. | hint=« couchée » est un participe passé : s’est. | s’est | se | c’est
-En ce moment, le chat ___ gratte. | hint=« gratte » est conjugué : se. | se | s’est | ce
-Tout à l’heure, le chat ___ gratté. | hint=« gratté » est un participe passé : s’est. | s’est | se | c’est
+Maintenant, Paul ___ rase. | hint=« rase » : conjugué ou participe passé ? | se | s’est | ce
+Ce matin, Paul ___ rasé. | hint=Regarde la fin de « rasé ». | s’est | se | c’est
+Chaque soir, Nina ___ couche tôt. | hint=« couche » : conjugué ou participe passé ? | se | s’est | ce
+La veille, Nina ___ couchée tard. | hint=« couchée » : est-ce un verbe conjugué ? | s’est | se | c’est
+En ce moment, le chat ___ gratte. | hint=« gratte » : conjugué ou participe passé ? | se | s’est | ce
+Tout à l’heure, le chat ___ gratté. | hint=Regarde la fin de « gratté ». | s’est | se | c’est
 -- seul
 Le bébé ___ réveille. | se | s’est | ce
 Le bébé ___ réveillé. | s’est | se | c’est
@@ -147,7 +147,7 @@ Le roi ___ penché. | s’est | se | c’est
 Le voleur ___ va en courant. | hint=Je prouve : « je m’en vais ». | s’en | se
 Mon grand-père ___ réjouit. | hint=Je prouve : « je m’en réjouis ». | s’en | s’est
 Elle ___ occupe tous les jours. | hint=Je prouve : « je m’en occupe ». | s’en | se
-Le bateau ___ éloigne du port. | hint=Il s’éloigne : pas de « en » ici. | s’ | s’en
+Le bateau ___ éloigne du port. | hint=« du port » est déjà dit : faut-il « en » ? | s’ | s’en
 Les oiseaux ___ vont vers le sud. | hint=Je prouve : « je m’en vais ». | s’en | se
 Il ___ moque complètement. | hint=Je prouve : « je m’en moque ». | s’en | s’est
 -- seul
@@ -180,12 +180,12 @@ Le soldat ___ va en guerre. | hint=Je prouve : « je m’en vais ». | s’en | 
 Le garçon ___ cache derrière l’arbre. | hint=Il se cache : pas de « en » ici. | se | s’en
 == L’accord avec s’est | ch | ask=Complète avec le bon participe passé. | hint=Le participe s’accorde avec le sujet.
 -- aide
-Nina s’est ___. | fill=v | hint=« Nina » : féminin singulier → -ée. | réveillée | réveillé | réveillés
-Le bébé s’est ___. | fill=v | hint=« Le bébé » : masculin singulier → -é. | calmé | calmée | calmés
-Mes cousines se sont ___. | fill=v | hint=« Mes cousines » : féminin pluriel → -ées. | reposées | reposé | reposée
-Les garçons se sont ___. | fill=v | hint=« Les garçons » : masculin pluriel → -és. | dépêchés | dépêché | dépêchée
-Ma grand-mère s’est ___. | fill=v | hint=« Ma grand-mère » : féminin singulier → -ée. | coiffée | coiffé | coiffés
-Mon oncle s’est ___. | fill=v | hint=« Mon oncle » : masculin singulier → -é. | rasé | rasée | rasés
+Nina s’est ___. | fill=v | hint=« Nina » : une fille, une seule. | réveillée | réveillé | réveillés
+Le bébé s’est ___. | fill=v | hint=« Le bébé » : quel genre, quel nombre ? | calmé | calmée | calmés
+Mes cousines se sont ___. | fill=v | hint=« Mes cousines » : quel genre, quel nombre ? | reposées | reposé | reposée
+Les garçons se sont ___. | fill=v | hint=« Les garçons » : un seul ou plusieurs ? | dépêchés | dépêché | dépêchée
+Ma grand-mère s’est ___. | fill=v | hint=Remplace « Ma grand-mère » par « elle ». | coiffée | coiffé | coiffés
+Mon oncle s’est ___. | fill=v | hint=Remplace « Mon oncle » par « il ». | rasé | rasée | rasés
 -- seul
 La princesse s’est ___. | fill=v | réveillée | réveillé | réveillés
 Le chat s’est ___. | fill=v | gratté | grattée | grattés
@@ -216,12 +216,12 @@ La reine s’est ___. | fill=v | reposée | reposé | reposés
 Papi s’est ___. | fill=v | rhabillé | rhabillée | rhabillés
 == Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Je vérifie chaque mot.
 -- aide
-Elle ___ coupée. | hint=« coupée » est un participe passé : s’est. | s’est | c’est
-___ ma place. | hint=Je peux dire : cela est ma place. | C’est | S’est
-Les filles ___ assises. | hint=Au pluriel : se sont. | se sont | s’est
-Je me ___ dépêché. | hint=Avec je : me suis. | suis | est
-Il ___ mouche. | hint=« mouche » est conjugué : se. | se | s’est | ce
-Le garçon ___ assis. | hint=Un seul garçon : s’est. | s’est | se sont
+Elle ___ coupée. | hint=« coupée » : verbe conjugué ou participe passé ? | s’est | c’est
+___ ma place. | hint=Essaie « cela est ma place ». | C’est | S’est
+Les filles ___ assises. | hint=« Les filles » : une seule ou plusieurs ? | se sont | s’est
+Je me ___ dépêché. | hint=Conjugue être avec « je ». | suis | est
+Il ___ mouche. | hint=« mouche » : verbe conjugué ou participe passé ? | se | s’est | ce
+Le garçon ___ assis. | hint=Combien de garçons sont assis ? | s’est | se sont
 -- seul
 Il ___ blessé. | s’est | c’est
 ___ un bon film. | C’est | S’est

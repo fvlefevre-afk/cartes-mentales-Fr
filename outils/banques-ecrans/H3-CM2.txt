@@ -1,11 +1,11 @@
 == ce, cet, cette | ch | ask=Complète avec le bon mot. | fill=circ | hint=ce : masculin ; cet : masculin devant une voyelle ou un h muet ; cette : féminin.
 -- aide
-___ gâteau est délicieux. | hint=« un gâteau » : masculin → ce. | Ce | Cet | Cette
-___ école est neuve. | hint=« une école » : féminin → cette. | Cette | Cet | Ce
-___ éléphant est énorme. | hint=« un éléphant » : masculin, et « é » au début → cet. | Cet | Ce | Cette
-___ robe te va bien. | hint=« une robe » : féminin → cette. | Cette | Ce | Cet
-___ hôtel a une piscine. | hint=« un hôtel » : masculin, avec un h muet (l’hôtel) → cet. | Cet | Ce | Cette
-___ cahier est à moi. | hint=« un cahier » : masculin → ce. | Ce | Cet | Cette
+___ gâteau est délicieux. | hint=« gâteau » : dis-tu « un » ou « une » ? | Ce | Cet | Cette
+___ école est neuve. | hint=« école » : masculin ou féminin ? | Cette | Cet | Ce
+___ éléphant est énorme. | hint=« éléphant » : par quelle lettre commence-t-il ? | Cet | Ce | Cette
+___ robe te va bien. | hint=Dis-tu « un robe » ou « une robe » ? | Cette | Ce | Cet
+___ hôtel a une piscine. | hint=On dit « l’hôtel » : le h est muet. | Cet | Ce | Cette
+___ cahier est à moi. | hint=« un cahier » : commence-t-il par une voyelle ? | Ce | Cet | Cette
 -- seul
 ___ chanson me plaît. | Cette | Ce | Cet
 J’aime ___ tableau. | ce | cet | cette
@@ -36,12 +36,12 @@ ___ hélicoptère vole bas. | Cet | Ce | Cette
 ___ train est en retard. | Ce | Cet | Cette
 == ces : au pluriel | ch | ask=Complète avec le bon mot. | fill=circ | hint=Devant un nom au pluriel : ces.
 -- aide
-Range ___ jouets. | hint=Plusieurs jouets : ces. | ces | ce | cet
-___ pommes sont mûres. | hint=Plusieurs pommes : ces. | Ces | Cette | Ce
-___ camion est rouge. | hint=Un seul camion : ce. | Ce | Ces | Cette
-___ élèves sont sages. | hint=Plusieurs élèves : ces. | Ces | Cet | Cette
-J’aime ___ robe. | hint=Une seule robe, « une robe » : cette. | cette | ces | ce
-___ chaussures sont neuves. | hint=Plusieurs chaussures : ces. | Ces | Cette | Ce
+Range ___ jouets. | hint=Combien de jouets ? Regarde la fin du nom. | ces | ce | cet
+___ pommes sont mûres. | hint=Une pomme ou plusieurs ? | Ces | Cette | Ce
+___ camion est rouge. | hint=Combien de camions ? Regarde « est ». | Ce | Ces | Cette
+___ élèves sont sages. | hint=« élèves » : singulier ou pluriel ? | Ces | Cet | Cette
+J’aime ___ robe. | hint=« robe » : combien, et quel genre ? | cette | ces | ce
+___ chaussures sont neuves. | hint=Regarde le verbe : « sont ». | Ces | Cette | Ce
 -- seul
 ___ gâteaux sont délicieux. | Ces | Ce | Cet
 Je lave ___ tasse. | hint=Une seule tasse, « une tasse » : cette. | cette | ces | ce
@@ -72,12 +72,12 @@ ___ éléphant est très vieux. | hint=Un seul éléphant, « un » devant une v
 Lave ___ verres. | ces | ce | cet
 == Je change le nombre | ch | ask=Complète avec le bon mot. | fill=circ | hint=Je passe du singulier au pluriel (ou l’inverse) pour vérifier.
 -- aide
-___ chat dort. Ces chats dorment. | hint=Au pluriel « ces chats », au singulier « ce chat ». | Ce | Cet | Ces
-Cette robe est jolie. ___ robes sont jolies. | hint=Plusieurs robes : ces. | Ces | Cette | Ce
-___ enfant rit. Ces enfants rient. | hint=« un enfant » commence par une voyelle : cet. | Cet | Ce | Ces
-Ce livre est lourd. ___ livres sont lourds. | hint=Plusieurs livres : ces. | Ces | Ce | Cet
-___ pomme est rouge. Ces pommes sont rouges. | hint=« une pomme » : cette. | Cette | Ce | Ces
-Cet animal est rapide. ___ animaux sont rapides. | hint=Plusieurs animaux : ces. | Ces | Cet | Ce
+___ chat dort. Ces chats dorment. | hint=Combien de chats ? Regarde « dort ». | Ce | Cet | Ces
+Cette robe est jolie. ___ robes sont jolies. | hint=La deuxième phrase parle de plusieurs robes. | Ces | Cette | Ce
+___ enfant rit. Ces enfants rient. | hint=« enfant » : regarde sa première lettre. | Cet | Ce | Ces
+Ce livre est lourd. ___ livres sont lourds. | hint=Regarde la fin de « livres ». | Ces | Ce | Cet
+___ pomme est rouge. Ces pommes sont rouges. | hint=« pomme » : masculin ou féminin ? | Cette | Ce | Ces
+Cet animal est rapide. ___ animaux sont rapides. | hint=« animaux » : un seul ou plusieurs ? | Ces | Cet | Ce
 -- seul
 ___ garçon court. Ces garçons courent. | Ce | Cet | Ces
 Cette fille lit. ___ filles lisent. | Ces | Cette | Ce
@@ -108,12 +108,12 @@ ___ plante pousse. Ces plantes poussent. | Cette | Ce | Ces
 Ces élèves rient. ___ élève rit. | Cet | Ces | Ce
 == à : le petit mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=À est un petit mot qui ne change jamais.
 -- aide
-Nous partons ___ la mer. | hint=Pour dire où : « à la mer ». | à | ce | ces
-Le film commence ___ huit heures. | hint=Pour dire quand : « à huit heures ». | à | ce | ces
-Je mange ___ yaourt. | hint=Devant le nom « yaourt », un seul : ce. | ce | à | ces
-Mon oncle habite ___ Lyon. | hint=Pour dire où : « à Lyon ». | à | ce | ces
-Tu colles ___ images. | hint=Devant le nom « images », au pluriel : ces. | ces | à | ce
-Il rentre ___ la maison. | hint=Pour dire où : « à la maison ». | à | ce | ces
+Nous partons ___ la mer. | hint=La mer, c’est le lieu où nous allons. | à | ce | ces
+Le film commence ___ huit heures. | hint=Le film commence quand ? | à | ce | ces
+Je mange ___ yaourt. | hint=Je mange quoi ? Un seul ou plusieurs ? | ce | à | ces
+Mon oncle habite ___ Lyon. | hint=Il habite quelque part : que dit le trou ? | à | ce | ces
+Tu colles ___ images. | hint=Tu colles quoi ? Une seule ou plusieurs ? | ces | à | ce
+Il rentre ___ la maison. | hint=Il rentre quelque part : que dit le trou ? | à | ce | ces
 -- seul
 Nous dînons ___ sept heures. | à | ce | ces
 Elle caresse ___ chien. | hint=Devant le nom « chien », un seul : ce. | ce | à | ces
@@ -144,12 +144,12 @@ Elle épluche ___ carottes. | hint=Devant le nom « carottes », au pluriel : ce
 Ils jouent ___ chat perché. | à | ce | ces
 == à ne change jamais | ch | ask=Complète avec le bon mot. | fill=circ | hint=À ne change jamais.
 -- aide
-Mon frère écrit ___ son ami. | hint=Avec « il » : à. | à | ce | ces
-Mes frères écrivent ___ leur ami. | hint=Avec « ils », toujours à. | à | ce | ces
-Nous allons ___ cinéma. | hint=à + le = au : « au cinéma ». | au | à | ce
-Tu parles ___ ta sœur. | hint=Avec « tu », toujours à. | à | ce | ces
-Les filles sautent ___ la corde. | hint=Avec « elles », toujours à. | à | ce | ces
-Ils pensent ___ goûter. | hint=à + le = au : « au goûter ». | au | à | ce
+Mon frère écrit ___ son ami. | hint=Peux-tu dire « ce » devant « son ami » ? | à | ce | ces
+Mes frères écrivent ___ leur ami. | hint=Ce petit mot change-t-il avec « ils » ? | à | ce | ces
+Nous allons ___ cinéma. | hint=« à + le » : en quel mot cela se change-t-il ? | au | à | ce
+Tu parles ___ ta sœur. | hint=« ta sœur » a déjà son déterminant. | à | ce | ces
+Les filles sautent ___ la corde. | hint=« la corde » a déjà son déterminant. | à | ce | ces
+Ils pensent ___ goûter. | hint=« le goûter » : que devient « à + le » ? | au | à | ce
 -- seul
 Je pense ___ toi. | à | ce | ces
 Nous pensons ___ toi. | à | ce | ces
@@ -180,12 +180,12 @@ Les élèves obéissent ___ la maîtresse. | à | ce | ces
 Tu parles ___ ton chien. | à | ce | ces
 == sans : le contraire de avec | ch | ask=Complète. | fill=circ
 -- aide
-Il est sorti ___ son bonnet. | hint=Je prouve : je peux dire le contraire avec « avec ». | sans | à
-Je bois mon chocolat ___ crème. | hint=Je prouve : je peux dire le contraire avec « avec ». | sans | à
-Elle est partie ___ son goûter. | hint=Je prouve : je peux dire le contraire avec « avec ». | sans | à
-Nous allons ___ la piscine. | hint=Je ne peux pas dire le contraire avec « avec » : c’est « à ». | à | sans
-Nous avons fini ___ aide. | hint=Je prouve : je peux dire le contraire avec « avec ». | sans | à
-Je pense ___ toi. | hint=Je ne peux pas dire le contraire avec « avec » : c’est « à ». | à | sans
+Il est sorti ___ son bonnet. | hint=Essaie le contraire : « avec son bonnet ». | sans | à
+Je bois mon chocolat ___ crème. | hint=Essaie le contraire : « avec de la crème ». | sans | à
+Elle est partie ___ son goûter. | hint=A-t-elle son goûter ? Essaie « avec ». | sans | à
+Nous allons ___ la piscine. | hint=Nous allons quelque part : « avec » va-t-il ici ? | à | sans
+Nous avons fini ___ aide. | hint=Quelqu’un a-t-il aidé ? Essaie « avec ». | sans | à
+Je pense ___ toi. | hint=« Je pense avec toi » : est-ce le même sens ? | à | sans
 -- seul
 Tom marche ___ chaussures sur la plage. | sans | à
 Le train démarre ___ huit heures. | à | sans
@@ -216,12 +216,12 @@ Le magasin ouvre ___ neuf heures. | hint=Je ne peux pas dire le contraire avec �
 Le chat est rentré ___ sa souris. | hint=Je prouve : je peux dire le contraire avec « avec ». | sans | à
 == Je choisis le bon mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=ce, cet, cette : devant un nom ; ces : devant un nom au pluriel ; à : le petit mot qui ne change pas.
 -- aide
-___ soir, nous dînons à la maison. | hint=« un soir » : ce. | Ce | Ces | À
-Je donne ___ bonbons à ma sœur. | hint=Plusieurs bonbons : ces. | ces | ce | à
-Nous partons ___ la mer cet été. | hint=Le petit mot qui ne change pas : à. | à | ce | ces
-___ semaine, nous avons piscine. | hint=« une semaine » : cette. | Cette | Ces | À
-J’offre ___ dessin à papa. | hint=« un dessin » : ce. | ce | ces | à
-Elle parle ___ ses amies. | hint=Le petit mot qui ne change pas : à. | à | ces | ce
+___ soir, nous dînons à la maison. | hint=« soir » : un seul ou plusieurs ? | Ce | Ces | À
+Je donne ___ bonbons à ma sœur. | hint=Combien de bonbons ? Regarde la fin du nom. | ces | ce | à
+Nous partons ___ la mer cet été. | hint=« la mer » a déjà son déterminant. | à | ce | ces
+___ semaine, nous avons piscine. | hint=« semaine » : masculin ou féminin ? | Cette | Ces | À
+J’offre ___ dessin à papa. | hint=J’offre quoi ? Un seul ou plusieurs ? | ce | ces | à
+Elle parle ___ ses amies. | hint=« amies » a déjà un déterminant : « ses ». | à | ces | ce
 -- seul
 ___ chaussures sont à moi. | Ces | Ce | À
 Je prête ma gomme ___ Lucas. | à | ce | ces
@@ -252,12 +252,12 @@ Tu parles ___ ton frère. | à | ce | ces
 ___ fleurs sentent bon. | Ces | Cette | À
 == Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Je vérifie chaque mot.
 -- aide
-___ ours est énorme. | hint=« ours » commence par une voyelle : cet. | Cet | Ce | Cette
-___ île est déserte. | hint=« une île » : féminin → cette. | Cette | Ce | Cet
-___ hôpital est neuf. | hint=« un hôpital » : masculin, avec un h muet (l’hôpital) → cet. | Cet | Ce | Cette
-Ces ___ sont mûrs. | hint=Après ces : un nom au pluriel. | fruits | fruit
-___ bientôt ! | hint=En début de phrase, À s’écrit avec son accent. | À | A
-___ armoire est lourde. | hint=« une armoire » : féminin → cette. | Cette | Ce | Cet
+___ ours est énorme. | hint=« un ours » : regarde la première lettre. | Cet | Ce | Cette
+___ île est déserte. | hint=« île » : dis-tu « un » ou « une » ? | Cette | Ce | Cet
+___ hôpital est neuf. | hint=On dit « l’hôpital » : le h est muet. | Cet | Ce | Cette
+Ces ___ sont mûrs. | hint=« Ces » : un seul fruit ou plusieurs ? | fruits | fruit
+___ bientôt ! | hint=La majuscule garde-t-elle son accent ? | À | A
+___ armoire est lourde. | hint=« armoire » : masculin ou féminin ? | Cette | Ce | Cet
 -- seul
 ___ oiseau siffle. | Cet | Ce | Cette
 ___ idée est géniale. | Cette | Ce | Cet

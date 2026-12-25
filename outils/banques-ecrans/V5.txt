@@ -1,6 +1,6 @@
 == Même sens : les synonymes | ch | hint=Un synonyme garde le même sens.
 -- aide
-— | ask=Un synonyme de « joli » : | hint=Joli et ce mot veulent dire la même chose. | beau | laid | petit
+— | ask=Un synonyme de « joli » : | hint=Un joli dessin, c’est aussi un… dessin. | beau | laid | petit
 — | ask=Un synonyme de « rapide » : | hint=Qui va vite. | vif | lent | lourd
 — | ask=Un synonyme de « maison » : | hint=Un endroit où l’on habite. | habitation | jardin | route
 — | ask=Un synonyme de « regarder » : | hint=Je me sers de mes yeux. | observer | écouter | sentir
@@ -111,12 +111,12 @@ un enfant sage | ask=Ici, « sage » veut dire… | obéissant | savant | lent
 
 == Un préfixe pour le contraire | ch | hint=Je pense au préfixe : in-, im-, dé-, mal-.
 -- aide
-— | ask=Le contraire de « poli » : | hint=im- devant p. | impoli | politesse | poliment
-— | ask=Le contraire de « utile » : | hint=in- : pas. | inutile | utilisé | utilité
-— | ask=Le contraire de « plier » : | hint=dé- : le contraire. | déplier | replier | pliage
-— | ask=Le contraire de « adroit » : | hint=mal- : pas. | maladroit | adresse | droitier
-— | ask=Le contraire de « patient » : | hint=im- devant p. | impatient | patience | patiemment
-— | ask=Le contraire de « boucher » : | hint=dé- : le contraire. | déboucher | reboucher | boucherie
+— | ask=Le contraire de « poli » : | hint=« poli » commence par p : quel préfixe ? | impoli | politesse | poliment
+— | ask=Le contraire de « utile » : | hint=Pense à « invisible » : quel préfixe ? | inutile | utilisé | utilité
+— | ask=Le contraire de « plier » : | hint=Plier une feuille, puis la… | déplier | replier | pliage
+— | ask=Le contraire de « adroit » : | hint=Pense à « malhonnête » : quel préfixe ? | maladroit | adresse | droitier
+— | ask=Le contraire de « patient » : | hint=Regarde la première lettre de « patient ». | impatient | patience | patiemment
+— | ask=Le contraire de « boucher » : | hint=Boucher un trou, puis le… | déboucher | reboucher | boucherie
 -- seul
 — | ask=Le contraire de « juste » : | injuste | justice | ajuster
 — | ask=Le contraire de « monter » (une tente) : | démonter | remonter | montagne
@@ -148,12 +148,12 @@ un enfant sage | ask=Ici, « sage » veut dire… | obéissant | savant | lent
 
 == La même classe de mots | ch | hint=Le contraire est de la même classe : verbe, nom ou adjectif.
 -- aide
-— | ask=Le contraire du verbe « ouvrir » : | hint=Un verbe ↔ un verbe. | fermer | fermé | la fermeture
-— | ask=Le contraire du nom « le jour » : | hint=Un nom ↔ un nom. | la nuit | nocturne | noircir
-— | ask=Le contraire de l’adjectif « rapide » : | hint=Un adjectif ↔ un adjectif. | lent | lentement | la lenteur
-— | ask=Le contraire du verbe « gagner » : | hint=Un verbe ↔ un verbe. | perdre | perdu | la défaite
-— | ask=Le contraire du nom « la paix » : | hint=Un nom ↔ un nom. | la guerre | guerrier | combattre
-— | ask=Le contraire de l’adjectif « lourd » : | hint=Un adjectif ↔ un adjectif. | léger | légèrement | la légèreté
+— | ask=Le contraire du verbe « ouvrir » : | hint=Cherche un verbe à l’infinitif. | fermer | fermé | la fermeture
+— | ask=Le contraire du nom « le jour » : | hint=Cherche un nom : on peut dire « la… ». | la nuit | nocturne | noircir
+— | ask=Le contraire de l’adjectif « rapide » : | hint=« une tortue… » : cherche un adjectif. | lent | lentement | la lenteur
+— | ask=Le contraire du verbe « gagner » : | hint=L’un va gagner, l’autre va… | perdre | perdu | la défaite
+— | ask=Le contraire du nom « la paix » : | hint=Cherche un nom : on peut dire « la… ». | la guerre | guerrier | combattre
+— | ask=Le contraire de l’adjectif « lourd » : | hint=« un sac… » : cherche un adjectif. | léger | légèrement | la légèreté
 -- seul
 — | ask=Le contraire du verbe « entrer » : | sortir | sorti | la sortie
 — | ask=Le contraire du verbe « allumer » : | éteindre | éteint | l’extinction

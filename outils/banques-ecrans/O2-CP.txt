@@ -1,11 +1,11 @@
 == Au féminin | ch | ask=Quelle lettre muette à la fin ? | fill=hl | hint=Je dis le mot au féminin, ou un mot de la même famille.
 -- aide
-un chat gra___ | hint=Je dis « grasse » : j’entends le s. | s | t | d
-un chien obéissan___ | hint=Je dis « obéissante » : j’entends le t. | t | d | s
-un repas parfai___ | hint=Je dis « parfaite » : j’entends le t. | t | d | s
-un vent froi___ | hint=Je dis « froide » : j’entends le d. | d | t | s
-un mur blan___ | hint=Je dis « blanche » : je vois le c. | c | t | d
-un sac lour___ | hint=Je dis « lourde » : j’entends le d. | d | t | s
+un chat gra___ | hint=Dis : une chatte grasse. | s | t | d
+un chien obéissan___ | hint=Dis : une chienne obéissante. | t | d | s
+un repas parfai___ | hint=Dis : une fête parfaite. | t | d | s
+un vent froi___ | hint=Dis : une eau froide. | d | t | s
+un mur blan___ | hint=Dans « blanche », quelle lettre avant h ? | c | t | d
+un sac lour___ | hint=Dis : une valise lourde. | d | t | s
 -- seul
 un singe savan___ | t | d | s
 un ciel gri___ | s | t | d
@@ -37,12 +37,12 @@ un ballon rond | fill= | ask=Pourquoi « rond » finit-il par un d ? | Parce qu�
 
 == Dans la famille | ch | ask=Quelle lettre muette à la fin ? | fill=hl | hint=Je dis le mot au féminin, ou un mot de la même famille.
 -- aide
-le transpor___ | hint=Je dis « transporter » : j’entends le t. | t | d | s
-un enfan___ | hint=Je dis « enfantin » : j’entends le t. | t | d | s
-un bon___ | hint=Je dis « bondir » : j’entends le d. | d | t | s
-un cou___ | hint=Je dis « couper » : j’entends le p. | p | t | d
-un sau___ | hint=Je dis « sauter » : j’entends le t. | t | d | s
-le spor___ | hint=Je dis « sportif » : j’entends le t. | t | d | s
+le transpor___ | hint=Dis « transporter » lentement. | t | d | s
+un enfan___ | hint=Dis « enfantin » lentement. | t | d | s
+un bon___ | hint=Que fait le lapin ? Il bondit. | d | t | s
+un cou___ | hint=Avec un couteau, je peux couper. | p | t | d
+un sau___ | hint=À la corde, je peux sauter. | t | d | s
+le spor___ | hint=Tom fait du sport : il est sportif. | t | d | s
 -- seul
 un ta___ | s | t | d
 un tapi___ | s | t | d
@@ -53,14 +53,14 @@ un sanglo___ | t | d | s
 un frui___ | t | d | s
 un po___ | t | d | s
 un renar___ | d | t | s
-un ban___ | c | t | d
+un regar___ | d | t | s
 un ron___ | d | t | s
 une den___ | t | d | s
 le chan___ | t | d | s
 un trico___ | t | d | s
 le tro___ | t | d | s
 le plom___ | b | t | d
-le do___ | s | t | d
+le repo___ | s | t | d
 le froi___ | d | t | s
 le nor___ | d | t | s
 un cha___ | t | d | p
@@ -103,7 +103,7 @@ un mur blanc | fill= | ask=Pourquoi « blanc » finit-il par un c ? | Parce qu�
 un bond | fill= | ask=Pourquoi « bond » finit-il par un d ? | Parce qu’on dit « bondir ». | Parce qu’on entend le d dans « bond ». | Parce qu’on dit « des bonds ».
 -- corrige
 un gros chat | fill= | ask=Pourquoi « gros » finit-il par un s ? | Parce qu’on dit « grosse ». | Parce qu’on entend le s dans « gros ». | Parce qu’on dit « très gros ».
-un banc | fill= | ask=Pourquoi « banc » finit-il par un c ? | Parce qu’on dit « la banquette ». | Parce qu’on entend le c dans « banc ». | Parce qu’on dit « des bancs ».
+le début | fill= | ask=Pourquoi « début » finit-il par un t ? | Parce qu’on dit « débuter ». | Parce qu’on entend le t dans « début ». | Parce qu’on dit « des débuts ».
 un renard | fill= | ask=Pourquoi « renard » finit-il par un d ? | Parce qu’on dit « le renardeau ». | Parce qu’on dit « renards ». | Parce qu’on dit « regarder ».
 un pot | fill= | ask=Pourquoi « pot » finit-il par un t ? | Parce qu’on dit « le potier ». | Parce qu’on entend le t dans « pot ». | Parce qu’on dit « des pots ».
 un plat chaud | fill= | ask=Pourquoi « chaud » finit-il par un d ? | Parce qu’on dit « chaude ». | Parce qu’on entend le d dans « chaud ». | Parce qu’on dit « très chaud ».
@@ -111,12 +111,12 @@ un monstre laid | fill= | ask=Pourquoi « laid » finit-il par un d ? | Parce qu
 
 == Je m’entraîne encore | ch | ask=Quelle lettre muette à la fin ? | fill=hl | hint=Je dis le mot au féminin, ou un mot de la même famille.
 -- aide
-Je dis « chanter » : le chan___ | hint=Je dis « chanter » : j’entends le t. | t | d | s
-Je dis « froide » : le froi___ | hint=Je dis « froide » : j’entends le d. | d | t | s
-Je dis « la marchande » : un marchan___ | hint=Je dis « la marchande » : j’entends le d. | d | t | s
-Je dis « amusante » : un clown amusan___ | hint=Je dis « amusante » : j’entends le t. | t | d | s
-Je dis « mauvaise » : il est mauvai___ | hint=Je dis « mauvaise » : j’entends le s. | s | t | d
-Je dis « tricoter » : un trico___ | hint=Je dis « tricoter » : j’entends le t. | t | d | s
+Je dis « chanter » : le chan___ | hint=Dis lentement : chan-ter. | t | d | s
+Je dis « froide » : le froi___ | hint=Dis lentement : froi-de. | d | t | s
+Je dis « la marchande » : un marchan___ | hint=Dis : une marchande. | d | t | s
+Je dis « amusante » : un clown amusan___ | hint=Écoute la fin de « amusante ». | t | d | s
+Je dis « mauvaise » : il est mauvai___ | hint=Dans « mauvaise », quelle lettre avant e ? | s | t | d
+Je dis « tricoter » : un trico___ | hint=Dis lentement : tri-co-ter. | t | d | s
 -- seul
 Je dis « le dentiste » : une den___ | t | d | s
 Je dis « ronde » : un nez ron___ | d | t | s
@@ -137,7 +137,7 @@ Je dis « anglaise » : un oncle anglai___ | s | t | d
 Je dis « trotter » : le tro___ | t | d | s
 Je dis « méchante » : un loup méchan___ | t | d | s
 Je dis « nordique » : le nor___ | d | t | s
-Je dis « le dossier » : le do___ | s | t | d
+Je dis « sauter » : un sau___ | t | d | s
 -- corrige
 un enfant bavard | fill= | ask=Pourquoi « bavard » finit-il par un d ? | Parce qu’on dit « bavarde ». | Parce qu’on entend le d dans « bavard ». | Parce que les mots finissent toujours par un d.
 un mur haut | fill= | ask=Pourquoi « haut » finit-il par un t ? | Parce qu’on dit « haute ». | Parce qu’on entend le t dans « haut ». | Parce que les mots finissent toujours par un t.

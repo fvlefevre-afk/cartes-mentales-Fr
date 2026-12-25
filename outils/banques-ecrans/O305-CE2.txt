@@ -1,32 +1,32 @@
 == La lettre muette | ch | ask=Quelle lettre muette manque ? | hint=Ces mots ne suivent pas de règle : je les apprends un par un. | fill=hl
 -- aide
-se___t | hint=sept : un p muet, avant le t. | p | t | s
-un doi___t | hint=doigt : un g muet, avant le t. | g | d | s
-le tem___s | hint=temps : un p muet, puis un s muet. | p | t | n
-un pie___ | hint=pied : un d à la fin. | d | t | s
-la nui___ | hint=nuit : un t à la fin. | t | d | s
-le fil___ | ask=Quelle lettre manque ? | hint=fils : un s à la fin, comme dans « vis ». | s | t | x
+se___t | hint=Dans 7, une lettre se cache avant le t. | p | t | s
+un doi___t | hint=Une lettre se cache entre i et t. | g | d | s
+le tem___s | hint=Pense au milieu de « printemps ». | p | t | n
+un pie___ | hint=Même lettre muette que dans « nid ». | d | t | s
+la nui___ | hint=Pense à la fin de « minuit ». | t | d | s
+le fil___ | ask=Quelle lettre manque ? | hint=Il rime avec « vis ». | s | t | x
 -- seul
 le do___ | s | t | x
 gro___ | s | t | x
 le bra___ | s | t | x
 tar___ | d | t | s
-un doi___t | g | d | c
-le tem___s | p | b | t
-se___t | p | t | s
-un pie___ | d | t | s
-la nui___ | t | d | s
-le fil___ | ask=Quelle lettre manque ? | s | x | t
+le printem___s | p | b | t
+souven___ | t | d | s
+une foi___ | s | t | x
+un ni___ | d | t | s
+avan___ | t | d | s
+C’est tro___ lourd. | p | t | s
 toujour___ | s | t | x
 longtem___s | p | b | t
 beaucou___ | p | t | s
 pourtan___ | t | d | s
 vraimen___ | t | d | s
-mon pie___ gauche | d | t | s
-ce soir, il est tar___ | d | t | s
-un bra___ musclé | s | t | x
-il fait nui___ | t | d | s
-le do___ du chat | s | t | x
+jamai___ | s | t | x
+pendan___ | t | d | s
+dan___ | s | t | x
+moin___ | s | t | x
+une souri___ | s | t | x
 -- corrige
 sept | ask=Quelle lettre est muette, au milieu ? | fill= | hint=s-e-p-t. | p | s | t
 un doigt | ask=Quelle lettre est muette, avant le t ? | fill= | hint=d-o-i-g-t. | g | d | i
@@ -36,33 +36,33 @@ gros | ask=Quelle lettre est muette, à la fin ? | fill= | hint=g-r-o-s. | s | o
 le fils | ask=Quelle lettre se lit à la fin ? | fill= | hint=Le l est muet : « fils » rime avec « vis ». | s | l | aucune
 == Les mots avec œ | ch | ask=Que faut-il écrire ? | hint=Dans ces mots, o et e sont collés : œ. Je les apprends un par un. | fill=hl
 -- aide
-le c___r | hint=cœur : œu. | œu | eu | ou
-ma s___r | hint=sœur : œu. | œu | eu | ou
-un ___uf | hint=œuf : œ. | œ | e | o
-un ___il | hint=œil : œ. | œ | e | oe
-un b___uf | hint=bœuf : œ. | œ | e | o
-un v___u | hint=vœu : œ. | œ | e | ou
+le c___r | hint=Au milieu, deux lettres sont collées. | œu | eu | ou
+ma s___r | hint=Il s’écrit comme « cœur ». | œu | eu | ou
+un ___uf | hint=Regarde le début de « œil ». | œ | e | o
+un ___il | hint=Il commence comme « œuf ». | œ | e | oe
+un b___uf | hint=Cache le b : quel mot reste-t-il ? | œ | e | o
+un v___u | hint=Pense au milieu de « nœud ». | œ | e | ou
 -- seul
-le c___ur | œ | e | o
-ma s___ur | œ | e | o
-un ___uf | œ | o | e
-un ___il | œ | o | e
-un b___uf | œ | o | e
-ton v___u le plus cher | œ | o | e
-le c___ | œur | eur | oeur
-ma s___ | œur | eur | our
-un ___f à la coque | œu | eu | ou
-un clin d’___il | œ | e | o
-un b___ | œuf | euf | ouf
-un v___ | œu | eu | ou
-des ___ufs | œ | e | o
-mon c___ur | œ | e | o
-ta s___ur | œ | e | o
-un ___il ouvert | œ | e | o
-le b___uf | œ | e | o
-un v___u | œ | o | e
-le c___ur | œ | o | e
-sa s___ur | œ | o | e
+un n___d à mon lacet | œu | eu | ou
+une ___vre d’art | œu | eu | ou
+le c___r du melon | œu | eu | ou
+un coup d’___il | œ | e | o
+un b___f dans le pré | œu | eu | ou
+mes deux s___rs | œu | eu | ou
+une boîte d’___fs | œu | eu | ou
+mes meilleurs v___x | œu | eu | ou
+Maman casse deux ___ dans la farine. | ask=Quel mot va dans la phrase ? | œufs | bœufs | nœuds
+Le marin défait le ___ de la corde. | ask=Quel mot va dans la phrase ? | nœud | vœu | œuf
+Ce tableau est une ___ célèbre. | ask=Quel mot va dans la phrase ? | œuvre | sœur | œil
+— | fill= | ask=Quel mot veut dire « la fille de mes parents » ? | sœur | cœur | vœu
+— | fill= | ask=Quel mot est le nom d’un animal ? | bœuf | œuf | cœur
+— | fill= | ask=Qu’est-ce que la poule pond ? | un œuf | un bœuf | un œil
+— | fill= | ask=Quel mot est une partie du visage ? | œil | œuf | nœud
+— | fill= | ask=Quel mot veut dire « un souhait » ? | vœu | nœud | cœur
+— | fill= | ask=Qu’est-ce qui bat dans ma poitrine ? | mon cœur | ma sœur | mon œil
+— | fill= | ask=Quel est le pluriel de « un œil » ? | des yeux | des œufs | des vœux
+— | fill= | ask=Dans quel mot o et e sont-ils collés ? | nœud | jeu | feu
+— | fill= | ask=Que fait-on avec une corde ? | un nœud | un vœu | un œuf
 -- corrige
 le cœur | ask=Quelles lettres sont collées ? | fill= | hint=c-œ-u-r. | o et e | e et u | o et u
 ma sœur | ask=Combien de lettres dans « sœur » ? | fill= | hint=s, œ, u, r. | 4 | 3 | 5
@@ -72,9 +72,9 @@ un bœuf | ask=Quelles lettres se lisent ensemble, au milieu ? | fill= | hint=b-
 un vœu | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=v-œu. | œu | eu | ou
 == Je les écris de mémoire | ch | ask=Que faut-il écrire ? | fill=hl | hint=Je regarde le mot dans ma tête : ces mots ne suivent pas de règle.
 -- aide
-une f___me | hint=La lettre e se lit « a », puis il y a deux m. | em | am | a
-m___sieur | hint=Le début se lit « me », mais il s’écrit comme dans « mon ami ». | on | e | es
-___jours | hint=Les lettres se lisent ensemble, comme dans « loup » : rien de plus. | tou | tout | tous
+une f___me | hint=On lit « a », mais on n’écrit pas un a. | em | am | a
+m___sieur | hint=Autrefois, on disait « mon sieur ». | on | e | es
+___jours | hint=Le début rime avec « loup » : trois lettres. | tou | tout | tous
 b___coup | hint=Ce mot commence comme « beau ». | eau | au | o
 long___ | hint=Je pense aux heures qui passent. | temps | tant | tend
 pres___ | hint=Je pense au petit mot « que ». | que | ke | qu

@@ -1,11 +1,11 @@
 == Je cherche l’infinitif | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je trouve le sujet : la fin du verbe change.
 -- aide
-Chaque soir, nous ___ (jouer) au ballon. | fill=v | hint=Avec « nous » : -ons. | jouons | jouez | jouent
-En ce moment, vous ___ (regarder) un dessin animé. | fill=v | hint=Avec « vous » : -ez. | regardez | regardons | regardent
-Le mercredi, mes amis ___ (couper) le pain. | fill=v | hint=« mes amis », c’est « ils » : -ent. | coupent | coupe | coupons
-Le dimanche, je ___ (ramasser) les feuilles. | fill=v | hint=Avec « je » : -e. | ramasse | ramasses | ramassent
-Aujourd’hui, tu ___ (caresser) le chien. | fill=v | hint=Avec « tu » : -es. | caresses | caresse | caressez
-En ce moment, le petit garçon ___ (marcher) dans la forêt. | fill=v | hint=« le petit garçon », c’est « il » : -e. | marche | marchons | marchent
+Chaque soir, nous ___ (jouer) au ballon. | fill=v | hint=Pense à « nous chantons ». | jouons | jouez | jouent
+En ce moment, vous ___ (regarder) un dessin animé. | fill=v | hint=Pense à « vous chantez ». | regardez | regardons | regardent
+Le mercredi, mes amis ___ (couper) le pain. | fill=v | hint=« mes amis », c’est « ils ». | coupent | coupe | coupons
+Le dimanche, je ___ (ramasser) les feuilles. | fill=v | hint=Pense à « je chante ». | ramasse | ramasses | ramassent
+Aujourd’hui, tu ___ (caresser) le chien. | fill=v | hint=Pense à « tu chantes ». | caresses | caresse | caressez
+En ce moment, le petit garçon ___ (marcher) dans la forêt. | fill=v | hint=« le petit garçon », c’est « il ». | marche | marchons | marchent
 -- seul
 Le dimanche, nous ___ (cuisiner) une soupe. | fill=v | cuisinons | cuisinez | cuisinent
 Ce matin, vous ___ (donner) du pain aux canards. | fill=v | donnez | donnons | donnent
@@ -37,12 +37,12 @@ En ce moment, vous ___ (préparer) le goûter. | fill=v | préparez | préparons
 
 == La terminaison | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je trouve le sujet : la fin du verbe change.
 -- aide
-Le mercredi, je ___ (ranger) le placard. | fill=v | hint=Avec « je » : -e. | range | ranges | rangent
-En ce moment, Noé ___ (sauter) dans les flaques. | fill=v | hint=« Noé », c’est « il » : -e. | saute | sautons | sautent
-Le mercredi, nous ___ (inviter) des amis. | fill=v | hint=Avec « nous » : -ons. | invitons | invitez | invitent
-Tous les jours, vous ___ (marcher) dans la forêt. | fill=v | hint=Avec « vous » : -ez. | marchez | marchons | marchent
-Le mercredi, les élèves ___ (aider) le jardinier. | fill=v | hint=« les élèves », c’est « ils » : -ent. | aident | aide | aidons
-Tous les jours, je ___ (parler) à la voisine. | fill=v | hint=Avec « je » : -e. | parle | parles | parlent
+Le mercredi, je ___ (ranger) le placard. | fill=v | hint=Pense à « je chante ». | range | ranges | rangent
+En ce moment, Noé ___ (sauter) dans les flaques. | fill=v | hint=« Noé », c’est « il ». | saute | sautons | sautent
+Le mercredi, nous ___ (inviter) des amis. | fill=v | hint=Pense à « nous chantons ». | invitons | invitez | invitent
+Tous les jours, vous ___ (marcher) dans la forêt. | fill=v | hint=Pense à « vous chantez ». | marchez | marchons | marchent
+Le mercredi, les élèves ___ (aider) le jardinier. | fill=v | hint=« les élèves », c’est « ils ». | aident | aide | aidons
+Tous les jours, je ___ (parler) à la voisine. | fill=v | hint=Le sujet est « je » : quelle terminaison ? | parle | parles | parlent
 -- seul
 Le dimanche, tu ___ (cuisiner) une soupe. | fill=v | cuisines | cuisine | cuisinez
 Le dimanche, Mamie ___ (jouer) au ballon. | fill=v | joue | jouons | jouent
@@ -76,9 +76,9 @@ Le mercredi, tu ___ (garder) le bébé. | fill=v | gardes | garde | gardez
 -- aide
 Le mercredi, nous ___ (être) en retard. | fill=v | hint=Le sujet est « nous » : je récite le verbe être. | sommes | êtes | sont
 Chaque soir, vous ___ (avoir) soif. | fill=v | hint=Le sujet est « vous » : je récite le verbe avoir. | avez | avons | ont
-Ce matin, les élèves ___ (être) dans la cour. | fill=v | hint=« les élèves », c’est « ils » : je récite le verbe être. | sont | est | sommes
+Ce matin, les élèves ___ (être) dans la cour. | fill=v | hint=« les élèves », c’est « ils ». | sont | est | sommes
 Le mercredi, tu ___ (être) dans le jardin. | fill=v | hint=Le sujet est « tu » : je récite le verbe être. | es | est | êtes
-En ce moment, mon voisin ___ (avoir) sommeil. | fill=v | hint=« mon voisin », c’est « il » : je récite le verbe avoir. | a | avons | ont
+En ce moment, mon voisin ___ (avoir) sommeil. | fill=v | hint=« mon voisin », c’est « il ». | a | avons | ont
 Ce matin, nous ___ (être) chez mamie. | fill=v | hint=Le sujet est « nous » : je récite le verbe être. | sommes | êtes | sont
 -- seul
 Aujourd’hui, vous ___ (avoir) un poisson rouge. | fill=v | avez | avons | ont
@@ -111,12 +111,12 @@ Maintenant, Paul ___ (avoir) un chat noir. | fill=v | a | avons | ont
 
 == Je m’entraîne encore | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je trouve le sujet : la fin du verbe change.
 -- aide
-Tous les jours, Emma ___ (danser) dans le salon. | fill=v | hint=« Emma », c’est « elle » : -e. | danse | dansons | dansent
-Ce matin, nous ___ (donner) du pain aux canards. | fill=v | hint=Avec « nous » : -ons. | donnons | donnez | donnent
-En ce moment, vous ___ (découper) des étoiles. | fill=v | hint=Avec « vous » : -ez. | découpez | découpons | découpent
-Chaque soir, mes amis ___ (garder) le bébé. | fill=v | hint=« mes amis », c’est « ils » : -ent. | gardent | garde | gardons
-En ce moment, tu ___ (ranger) le placard. | fill=v | hint=Avec « tu » : -es. | ranges | range | rangez
-Ce matin, Hugo ___ (trouver) un trésor. | fill=v | hint=« Hugo », c’est « il » : -e. | trouve | trouvons | trouvent
+Tous les jours, Emma ___ (danser) dans le salon. | fill=v | hint=« Emma », c’est « elle ». | danse | dansons | dansent
+Ce matin, nous ___ (donner) du pain aux canards. | fill=v | hint=Pense à « nous chantons ». | donnons | donnez | donnent
+En ce moment, vous ___ (découper) des étoiles. | fill=v | hint=Pense à « vous chantez ». | découpez | découpons | découpent
+Chaque soir, mes amis ___ (garder) le bébé. | fill=v | hint=« mes amis », c’est « ils ». | gardent | garde | gardons
+En ce moment, tu ___ (ranger) le placard. | fill=v | hint=Pense à « tu chantes ». | ranges | range | rangez
+Ce matin, Hugo ___ (trouver) un trésor. | fill=v | hint=« Hugo », c’est « il ». | trouve | trouvons | trouvent
 -- seul
 Tous les jours, vous ___ (pousser) le chariot. | fill=v | poussez | poussons | poussent
 Le dimanche, ils ___ (caresser) le chien. | fill=v | caressent | caresse | caressons

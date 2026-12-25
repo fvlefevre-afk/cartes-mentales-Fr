@@ -2,10 +2,10 @@
 -- aide
 Les oiseaux ___ dans l’arbre. | hint=Les oiseaux : plusieurs, comme « ils ». | chantent | chante | chantes
 Ma sœur ___ un dessin. | hint=Ma sœur : une seule, comme « elle ». | colorie | colorient | colories
-Tu ___ la fenêtre. | hint=Avec « tu », le verbe finit par -es. | fermes | ferme | ferment
-Nous ___ nos chaussures. | hint=Avec « nous », le verbe finit par -ons. | cherchons | cherchez | cherchent
+Tu ___ la fenêtre. | hint=Pense à « tu chantes ». | fermes | ferme | ferment
+Nous ___ nos chaussures. | hint=Le sujet est « nous » : quelle terminaison ? | cherchons | cherchez | cherchent
 Le boulanger ___ le pain. | hint=Le boulanger : un seul, comme « il ». | découpe | découpent | découpes
-Vous ___ la musique. | hint=Avec « vous », le verbe finit par -ez. | écoutez | écoutons | écoutent
+Vous ___ la musique. | hint=Le sujet est « vous » : quelle terminaison ? | écoutez | écoutons | écoutent
 -- seul
 Les chevaux ___ dans le pré. | hint=Les chevaux : plusieurs, comme « ils ». | galopent | galope | galopes
 Mon oncle ___ la voiture. | hint=Mon oncle : un seul, comme « il ». | lave | lavent | laves
@@ -36,12 +36,12 @@ Vous ___ vos devoirs. | hint=Avec « vous », le verbe finit par -ez. | terminez
 Les vaches ___ de l’herbe. | hint=Les vaches : plusieurs, comme « elles ». | mangent | mange | manges
 == Les terminaisons à connaître | ch | fill=v
 -- aide
-Nous ___ la porte. | hint=Avec « nous » : -ons. | poussons | poussez | poussent
-Vous ___ une chanson. | hint=Avec « vous » : -ez. | chantez | chantons | chantent
-Ils ___ le train. | hint=Avec « ils » : -ent. | attrapent | attrape | attrapez
-Tu ___ ton goûter. | hint=Avec « tu » : -s. | apportes | apporte | apportent
-Elles ___ dans la piscine. | hint=Avec « elles » : -ent. | plongent | plonge | plongez
-Je ___ mon sac. | hint=Avec « je » : -e. | prépare | prépares | préparent
+Nous ___ la porte. | hint=Le sujet est « nous » : quelle terminaison ? | poussons | poussez | poussent
+Vous ___ une chanson. | hint=Pense à « vous dansez ». | chantez | chantons | chantent
+Ils ___ le train. | hint=« ils » : un seul ou plusieurs ? | attrapent | attrape | attrapez
+Tu ___ ton goûter. | hint=« tu » : quelle lettre à la fin ? | apportes | apporte | apportent
+Elles ___ dans la piscine. | hint=« elles » : une seule ou plusieurs ? | plongent | plonge | plongez
+Je ___ mon sac. | hint=Pense à « je chante ». | prépare | prépares | préparent
 -- seul
 Vous ___ la radio. | hint=Avec « vous » : -ez. | allumez | allumons | allument
 Nous ___ des fleurs. | hint=Avec « nous » : -ons. | cueillons | cueillez | cueillent
@@ -108,12 +108,12 @@ Mes cousines ___ des crêpes. | hint=Je remplace « Mes cousines » par « elles
 Le train ___ en gare. | hint=Je remplace « Le train » par « il ». | entre | entrent | entres
 == Ma méthode en 4 étapes | ch | fill=v
 -- aide
-Les joueurs de l’équipe ___ fort. | hint=Le sujet : je remplace « les joueurs » par « ils ». | crient | crie
-Le frère de mes amis ___ au foot. | hint=Le sujet : je remplace « le frère » par « il ». | joue | jouent
-Toi et moi ___ un puzzle. | hint=Je remplace « Toi et moi » par « nous ». | faisons | faites | font
+Les joueurs de l’équipe ___ fort. | hint=Remplace « les joueurs » par « ils ». | crient | crie
+Le frère de mes amis ___ au foot. | hint=Remplace « le frère » par « il ». | joue | jouent
+Toi et moi ___ un puzzle. | hint=Remplace « Toi et moi » par « nous ». | faisons | faites | font
 Mes cousins nous ___ une carte. | hint=Le sujet est « mes cousins », pas « nous ». | envoient | envoie
-La directrice de l’école ___ les parents. | hint=Le sujet : je remplace « la directrice » par « elle ». | reçoit | reçoivent
-Nina et Samir ___ le bus. | hint=Je remplace « Nina et Samir » par « ils ». | attendent | attend
+La directrice de l’école ___ les parents. | hint=Remplace « la directrice » par « elle ». | reçoit | reçoivent
+Nina et Samir ___ le bus. | hint=Remplace « Nina et Samir » par « ils ». | attendent | attend
 -- seul
 Les fleurs de ma grand-mère ___ bon. | hint=Le sujet : je remplace « les fleurs » par « elles ». | sentent | sent
 Le gardien du zoo ___ les lions. | hint=Le sujet : je remplace « le gardien » par « il ». | soigne | soignent
@@ -144,12 +144,12 @@ Les arbres de la forêt ___ très hauts. | hint=Le sujet : je remplace « les ar
 Le loup des contes ___ peur. | hint=Le sujet : je remplace « le loup » par « il ». | fait | font
 == Je vérifie ma phrase | ch | ask=Complète la phrase. | fill=hl
 -- aide
-Les amis de mon frère ___ au cinéma. | hint=Je remplace le sujet par « ils ». | vont | va | allez
-Ma cousine et moi ___ un gâteau. | hint=Je remplace « Ma cousine et moi » par « nous ». | préparons | préparent | prépare
+Les amis de mon frère ___ au cinéma. | hint=Remplace « Les amis de mon frère » par « ils ». | vont | va | allez
+Ma cousine et moi ___ un gâteau. | hint=Remplace « Ma cousine et moi » par « nous ». | préparons | préparent | prépare
 Le chien de nos amis ___ dans le jardin. | hint=Le sujet est « le chien » : je dis « il ». | court | courent | cours
-Tu ___ tes devoirs. | hint=Avec « tu » : -s. | fais | fait | font
-Mes sœurs les ___ . | hint=Le sujet est « mes sœurs », pas « les » : je dis « elles ». | appellent | appelle | appelles
-Vous ___ une chanson. | hint=Avec « vous » : -ez. | chantez | chantons | chantent
+Tu ___ tes devoirs. | hint=« tu » : quelle lettre à la fin ? | fais | fait | font
+Mes sœurs les ___ . | hint=Le sujet est « mes sœurs », pas « les ». | appellent | appelle | appelles
+Vous ___ une chanson. | hint=Pense à « vous dansez ». | chantez | chantons | chantent
 -- seul
 Les élèves de CE2 ___ à la piscine. | hint=Je remplace le sujet par « ils ». | vont | va | allons
 La maman des canetons ___ sur l’étang. | hint=Le sujet est « la maman » : je dis « elle ». | nage | nagent | nages

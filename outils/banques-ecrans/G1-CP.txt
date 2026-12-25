@@ -1,11 +1,11 @@
 == La majuscule | ch | ask=Où est la majuscule ? | hint=La majuscule est la grande lettre, au début.
 -- aide
-Le chien court vite. | hint=La grande lettre au début : L. | L | c | h
-Maman lit une histoire. | hint=La grande lettre au début : M. | M | n | l
-Tom joue dans la cour. | hint=La grande lettre au début : T. | T | m | j
-La poule pond un œuf. | hint=La grande lettre au début : L. | L | p | o
-Le bébé rit. | hint=La grande lettre au début : L. | L | b | é
-Lucas saute dans la flaque. | hint=La grande lettre au début : L. | L | c | a
+Le chien court vite. | hint=Regarde le tout premier mot. | L | c | h
+Maman lit une histoire. | hint=Regarde la première lettre de la phrase. | M | n | l
+Tom joue dans la cour. | hint=Cherche une grande lettre. | T | m | j
+La poule pond un œuf. | hint=Regarde le mot avant « poule ». | L | p | o
+Le bébé rit. | hint=Où commence la phrase ? | L | b | é
+Lucas saute dans la flaque. | hint=Regarde le début du prénom. | L | c | a
 -- seul
 Le soleil brille. | L | s | o
 Nina boit du lait. | N | a | b
@@ -37,12 +37,12 @@ La tortue avance doucement. | L | t | o
 
 == Le point | ch | ask=Quel signe à la fin ? | hint=La phrase raconte : un point. | fill=v
 -- aide
-Emma colle une image ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
-Il pleut sur la ville ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
-Le singe grimpe à l’arbre ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
-Ma sœur porte une robe ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
-Le bateau est sur l’eau ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
-Adam lance la balle ___ | hint=La phrase raconte quelque chose : un point. | . | ? | !
+Emma colle une image ___ | hint=Est-ce que je pose une question ? | . | ? | !
+Il pleut sur la ville ___ | hint=Je raconte ou je demande ? | . | ? | !
+Le singe grimpe à l’arbre ___ | hint=Je dis ce que fait le singe. | . | ? | !
+Ma sœur porte une robe ___ | hint=Est-ce que j’attends une réponse ? | . | ? | !
+Le bateau est sur l’eau ___ | hint=Ma voix descend à la fin. | . | ? | !
+Adam lance la balle ___ | hint=Faut-il répondre à cette phrase ? | . | ? | !
 -- seul
 La grenouille saute dans l’eau ___ | . | ? | !
 Où est ma balle ___ | hint=C’est une question : un point d’interrogation. | ? | . | !
@@ -74,12 +74,12 @@ La princesse danse | fill= | un point | un point d’interrogation | une virgule
 
 == Des mots qui disent quelque chose | ch | ask=Laquelle est une phrase ? | hint=Une phrase dit qui fait quoi.
 -- aide
-— | hint=Cherche : qui fait quoi ? | Lucas saute dans la flaque. | un gros ballon rouge et bleu
-— | hint=Cherche : qui fait quoi ? | Le soleil brille. | la petite maison en bois
-— | hint=Cherche : qui fait quoi ? | Nina boit du lait. | un chien noir et blanc
-— | hint=Cherche : qui fait quoi ? | Le lapin a de grandes oreilles. | une belle fleur dans le jardin
-— | hint=Cherche : qui fait quoi ? | Papi coupe le pain. | le vélo bleu de mon frère
-— | hint=Cherche : qui fait quoi ? | La vache donne du lait. | une très grande tour
+— | hint=Que fait le ballon ? | Lucas saute dans la flaque. | un gros ballon rouge et bleu
+— | hint=La petite maison fait quoi ? | Le soleil brille. | la petite maison en bois
+— | hint=Cherche qui fait quelque chose. | Nina boit du lait. | un chien noir et blanc
+— | hint=Que dit-on de la fleur ? | Le lapin a de grandes oreilles. | une belle fleur dans le jardin
+— | hint=Que fait papi ? Que fait le vélo ? | Papi coupe le pain. | le vélo bleu de mon frère
+— | hint=Laquelle raconte quelque chose ? | La vache donne du lait. | une très grande tour
 -- seul
 — | Le train part à midi. | le bon pain chaud du matin
 — | Inès dessine une fleur. | un ours brun et son petit
@@ -111,12 +111,12 @@ La princesse danse | fill= | un point | un point d’interrogation | une virgule
 
 == Les trois choses d’une phrase | ch | ask=Laquelle est une phrase ? | hint=Une phrase a une majuscule, un point et du sens.
 -- aide
-— | hint=Une majuscule, un point, et les mots dans le bon ordre. | Le docteur soigne Tom. | tom le soigne docteur
-— | hint=Une majuscule, un point, et les mots dans le bon ordre. | La petite fille pleure. | la petite pleure fille
-— | hint=Une majuscule, un point, et les mots dans le bon ordre. | Mon oncle conduit un camion. | oncle un conduit mon camion
-— | hint=Une majuscule, un point, et les mots dans le bon ordre. | Le pirate cherche un trésor. | pirate le trésor cherche un
-— | hint=Une majuscule, un point, et les mots dans le bon ordre. | L’âne porte un sac. | l’âne sac un porte
-— | hint=Une majuscule, un point, et les mots dans le bon ordre. | Le crocodile ouvre la bouche. | ouvre le crocodile la bouche
+— | hint=Lis tout haut. Laquelle comprends-tu ? | Le docteur soigne Tom. | tom le soigne docteur
+— | hint=Cherche la grande lettre au début. | La petite fille pleure. | la petite pleure fille
+— | hint=Cherche le point à la fin. | Mon oncle conduit un camion. | oncle un conduit mon camion
+— | hint=Quels mots sont dans le bon ordre ? | Le pirate cherche un trésor. | pirate le trésor cherche un
+— | hint=Regarde le début et la fin. | L’âne porte un sac. | l’âne sac un porte
+— | hint=Laquelle a une majuscule ? | Le crocodile ouvre la bouche. | ouvre le crocodile la bouche
 -- seul
 — | La princesse danse. | princesse danse la
 — | Le chaton boit du lait. | chaton le boit du lait
@@ -148,12 +148,12 @@ La lune est ronde | ask=Que manque-t-il à cette phrase ? | le point | la majusc
 
 == Je remets en ordre | mo | hint=Le mot avec la majuscule d’abord, le mot avec le point à la fin.
 -- aide
-Papa lit un livre.
-Léa mange une pomme.
-Le bébé rit fort.
-Tom joue au ballon.
-La poule picore.
-Mamie fait un gâteau.
+Papa lit un livre. | hint=Que fait papa ?
+Léa mange une pomme. | hint=Que fait Léa ?
+Le bébé rit fort. | hint=Que fait le bébé ?
+Tom joue au ballon. | hint=Où va le mot avec le point ?
+La poule picore. | hint=Que fait la poule ?
+Mamie fait un gâteau. | hint=Mamie fait quoi ?
 -- seul
 Le lapin court vite.
 Nina boit du lait.

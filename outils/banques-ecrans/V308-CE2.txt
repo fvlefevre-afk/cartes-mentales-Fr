@@ -1,11 +1,11 @@
 == L’ordre alphabétique | ch | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Je compare la première lettre ; si elle est pareille, la deuxième, puis la troisième.
 -- aide
-lapin · loup · lion | hint=la, li, lo : a vient avant i et o. | lapin | lion | loup
-chèvre · chat · cheval | hint=cha, chè, che : a vient avant e. | chat | cheval | chèvre
-bateau · balle · banane | hint=bal, ban, bat : l, n, t. | balle | banane | bateau
-pomme · poire · porte | hint=poi, pom, por : i, m, r. | poire | pomme | porte
-mardi · marche · marbre | hint=marb, marc, mard : b, c, d. | marbre | marche | mardi
-tigre · table · tortue | hint=ta, ti, to. | table | tigre | tortue
+lapin · loup · lion | hint=Après l : a, o, i. Laquelle vient d’abord ? | lapin | lion | loup
+chèvre · chat · cheval | hint=Après « ch » : è, a, e. Laquelle vient d’abord ? | chat | cheval | chèvre
+bateau · balle · banane | hint=Après « ba » : t, l, n. Laquelle vient d’abord ? | balle | banane | bateau
+pomme · poire · porte | hint=Après « po » : m, i, r. Laquelle vient d’abord ? | poire | pomme | porte
+mardi · marche · marbre | hint=Après « mar » : d, c, b. Laquelle vient d’abord ? | marbre | marche | mardi
+tigre · table · tortue | hint=Après t : i, a, o. Laquelle vient d’abord ? | table | tigre | tortue
 -- seul
 sable · salade · sac | sable | sac | salade
 fleur · flûte · flamme | flamme | fleur | flûte
@@ -36,12 +36,12 @@ poule · poulet → poule | ask=Pourquoi « poule » d’abord ? | Les cinq prem
 piano · pie · pied → piano | ask=Quelle lettre décide ? | la troisième | la première | la deuxième
 == Les mots repères | ch | ask=Ce mot est-il sur cette page ? | hint=Les mots repères en haut de la page sont le premier et le dernier mot de la page : mon mot doit être entre les deux.
 -- aide
-lapin (repères : lampe – lavabo) | hint=lam, lap, lav : p est entre m et v. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
-cerise (repères : chaise – chien) | hint=ce vient avant ch. | Non, il est avant cette page. | Oui, il est sur cette page. | Non, il est après cette page.
-tomate (repères : tigre – toile) | hint=tom vient après toi. | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
-banane (repères : balai – barque) | hint=bal, ban, bar : n est entre l et r. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
-girafe (repères : gâteau – gilet) | hint=gir vient après gil. | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
-mouton (repères : moto – mouvement) | hint=mot vient avant mou ; mout vient avant mouv. | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+lapin (repères : lampe – lavabo) | hint=Compare « lap » avec « lam » et « lav ». | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+cerise (repères : chaise – chien) | hint=Compare « ce » avec « ch ». | Non, il est avant cette page. | Oui, il est sur cette page. | Non, il est après cette page.
+tomate (repères : tigre – toile) | hint=Compare « tom » avec « toi ». | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+banane (repères : balai – barque) | hint=Compare « ban » avec « bal » et « bar ». | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
+girafe (repères : gâteau – gilet) | hint=Compare « gir » avec « gil ». | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
+mouton (repères : moto – mouvement) | hint=Compare « mout » avec « mot » et « mouv ». | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
 -- seul
 renard (repères : règle – repas) | Oui, il est sur cette page. | Non, il est avant cette page. | Non, il est après cette page.
 fusée (repères : fromage – fruit) | Non, il est après cette page. | Oui, il est sur cette page. | Non, il est avant cette page.
@@ -72,12 +72,12 @@ girafe (gâteau – gilet) → après | ask=Pourquoi ? | gir vient après gil : 
 vache (valise – vapeur) → avant | ask=Pourquoi ? | vac vient avant val : c est avant l. | vache est un animal. | vache a cinq lettres, une de moins que valise.
 == Je lis l’article | ch | hint=L’article donne le mot, sa nature (n. = nom, v. = verbe, adj. = adjectif), son genre (m. ou f.), puis son sens et un exemple.
 -- aide
-hérisson, n. m. Petit animal couvert de piquants. | ask=Quelle est la nature du mot ? | hint=n. m. | un nom masculin | un verbe | un adjectif
-grimper, v. Monter en s’aidant des mains et des pieds. | ask=Quelle est la nature du mot ? | hint=v. | un verbe | un nom | un adjectif
-gourmand, adj. Qui aime manger de bonnes choses. | ask=Quelle est la nature du mot ? | hint=adj. | un adjectif | un nom | un verbe
-falaise, n. f. Grand rocher à pic au bord de la mer. | ask=Que veut dire ce mot ? | hint=Je lis la définition. | un grand rocher au bord de la mer | une plage de sable | un bateau
-luge, n. f. Petit traîneau pour glisser sur la neige. | ask=Quel est le genre du mot ? | hint=n. f. | féminin | masculin
-chuchoter, v. Parler tout bas. | ask=Que veut dire ce mot ? | hint=Je lis la définition. | parler tout bas | crier fort | chanter
+hérisson, n. m. Petit animal couvert de piquants. | ask=Quelle est la nature du mot ? | hint=« n. » : la nature. « m. » : le genre. | un nom masculin | un verbe | un adjectif
+grimper, v. Monter en s’aidant des mains et des pieds. | ask=Quelle est la nature du mot ? | hint=Quelle nature commence par « v » ? | un verbe | un nom | un adjectif
+gourmand, adj. Qui aime manger de bonnes choses. | ask=Quelle est la nature du mot ? | hint=Quelle nature commence par « adj » ? | un adjectif | un nom | un verbe
+falaise, n. f. Grand rocher à pic au bord de la mer. | ask=Que veut dire ce mot ? | hint=Lis ce qui est écrit après « n. f. ». | un grand rocher au bord de la mer | une plage de sable | un bateau
+luge, n. f. Petit traîneau pour glisser sur la neige. | ask=Quel est le genre du mot ? | hint=Regarde la lettre après « n. ». | féminin | masculin
+chuchoter, v. Parler tout bas. | ask=Que veut dire ce mot ? | hint=Lis ce qui est écrit après « v. ». | parler tout bas | crier fort | chanter
 -- seul
 écureuil, n. m. Petit animal roux qui vit dans les arbres. | ask=Quelle est la nature du mot ? | un nom masculin | un verbe | un adjectif
 bondir, v. Faire un saut. | ask=Quelle est la nature du mot ? | un verbe | un nom | un adjectif

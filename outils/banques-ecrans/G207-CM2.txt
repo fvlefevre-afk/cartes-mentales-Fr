@@ -1,11 +1,11 @@
 == Je trouve les verbes conjugués | x | ask=Clique sur tous les verbes conjugués. | hint=Un verbe conjugué change avec le temps (hier, demain) et avec la personne.
 -- aide
-Le chat <miaule> et le chien <aboie>. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
-Les élèves <écoutent> pendant que la maîtresse <lit>. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
-Le soleil <brille> mais il <fait> froid. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
-Mon frère <range> sa chambre. | hint=Il y a un seul verbe conjugué. Dis la phrase avec « hier » : qu’est-ce qui change ?
-Je <prends> mon parapluie car il <pleut>. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
-Quand la cloche <sonne>, les enfants <rentrent>. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
+Le chat <miaule> et le chien <aboie>. | hint=Que fait le chat ? Que fait le chien ?
+Les élèves <écoutent> pendant que la maîtresse <lit>. | hint=Que font les élèves ? Et la maîtresse ?
+Le soleil <brille> mais il <fait> froid. | hint=Dis-la avec « hier » : quels mots changent ?
+Mon frère <range> sa chambre. | hint=Que fait mon frère ? Un seul verbe.
+Je <prends> mon parapluie car il <pleut>. | hint=Cherche un verbe avant « car », un autre après.
+Quand la cloche <sonne>, les enfants <rentrent>. | hint=Que fait la cloche ? Que font les enfants ?
 -- seul
 Le boulanger <pétrit> la pâte et il la <fait> cuire.
 Nous <partirons> quand tu <seras> prête.
@@ -36,12 +36,12 @@ ch: Nous chantons et vous dansez. | ask=Quels sont les verbes conjugués ? | cha
 ch: La porte grince quand on l’ouvre. | ask=Quels sont les verbes conjugués ? | grince, ouvre | grince seulement | porte, grince
 == Simple ou complexe ? | ch | ask=Cette phrase est… | hint=Je compte les verbes conjugués : un seul, la phrase est simple ; deux ou plus, elle est complexe.
 -- aide
-Le bateau quitte le port. | hint=Un seul verbe conjugué : quitte. | simple | complexe
-Le bateau quitte le port et les mouettes le suivent. | hint=Deux verbes conjugués : quitte, suivent. | complexe | simple
-Mon cousin habite près de la mer. | hint=Un seul verbe conjugué : habite. | simple | complexe
-J’allume la lampe parce qu’il fait sombre. | hint=Deux verbes conjugués : allume, fait. | complexe | simple
-Ce matin, sous la pluie, les écoliers attendent le car. | hint=Une phrase longue peut être simple : un seul verbe conjugué, attendent. | simple | complexe
-Il rit. Elle pleure. | ask=Ces deux phrases sont… | hint=Chaque phrase a un seul verbe conjugué. | deux phrases simples | une phrase complexe
+Le bateau quitte le port. | hint=Dis-la avec « hier » : que devient « quitte » ? | simple | complexe
+Le bateau quitte le port et les mouettes le suivent. | hint=Que fait le bateau ? Que font les mouettes ? | complexe | simple
+Mon cousin habite près de la mer. | hint=Que fait mon cousin ? Y a-t-il un autre verbe ? | simple | complexe
+J’allume la lampe parce qu’il fait sombre. | hint=Y a-t-il un verbe avant et après « parce qu’ » ? | complexe | simple
+Ce matin, sous la pluie, les écoliers attendent le car. | hint=Ne regarde pas la longueur : compte les verbes. | simple | complexe
+Il rit. Elle pleure. | ask=Ces deux phrases sont… | hint=Compte les points : combien de phrases ? | deux phrases simples | une phrase complexe
 -- seul
 Les pompiers éteignent l’incendie. | simple | complexe
 Les pompiers arrivent et ils éteignent l’incendie. | complexe | simple
@@ -72,12 +72,12 @@ Mon frère aime nager. → simple | ask=Pourquoi ? | « nager » est à l’infi
 Le soleil se couche, la nuit arrive. → complexe | ask=Pourquoi ? | Il y a deux verbes conjugués : couche, arrive. | Il y a une virgule. | Il y a deux noms.
 == L’infinitif ne compte pas | ch | ask=Cette phrase est… | hint=Un verbe à l’infinitif (en -er, -ir, -re, -oir) n’est pas conjugué : je ne le compte pas.
 -- aide
-Nous allons visiter le musée. | hint=« allons » est conjugué, « visiter » est à l’infinitif : un seul verbe conjugué. | simple | complexe
-Le petit garçon apprend à nager. | hint=« apprend » est conjugué, « nager » ne l’est pas. | simple | complexe
-Elle aime lire et elle dessine souvent. | hint=« aime » et « dessine » sont conjugués : deux. | complexe | simple
-Je dois finir mes devoirs. | hint=« dois » est conjugué, « finir » est à l’infinitif. | simple | complexe
-Tu commences à comprendre. | hint=« commences » est conjugué, « comprendre » ne l’est pas. | simple | complexe
-Il veut sortir mais il pleut. | hint=« veut » et « pleut » sont conjugués : deux. | complexe | simple
+Nous allons visiter le musée. | hint=« visiter » est-il conjugué ? | simple | complexe
+Le petit garçon apprend à nager. | hint=« nager » est-il conjugué ? | simple | complexe
+Elle aime lire et elle dessine souvent. | hint=« lire » est-il conjugué ? Et les deux autres ? | complexe | simple
+Je dois finir mes devoirs. | hint=Dis-la avec « hier » : quel verbe change ? | simple | complexe
+Tu commences à comprendre. | hint=« comprendre » change-t-il avec « nous » ? | simple | complexe
+Il veut sortir mais il pleut. | hint=« sortir » est-il conjugué ? Et les deux autres ? | complexe | simple
 -- seul
 Mes amis vont jouer au football. | simple | complexe
 Le chien adore courir dans les champs. | simple | complexe
@@ -108,12 +108,12 @@ Elle veut sortir car le soleil brille. → complexe | ask=Pourquoi ? | « veut �
 On peut commencer. → simple | ask=Pourquoi ? | « commencer » est à l’infinitif : un seul verbe conjugué, peut. | La phrase est courte. | Il n’y a pas de nom.
 == Les propositions | ch | ask=Combien de propositions dans cette phrase ? | hint=Autant de verbes conjugués, autant de propositions.
 -- aide
-Le coq chante. | hint=« chante » est le seul verbe conjugué. | 1 | 2 | 3
-Le coq chante et la ferme se réveille. | hint=Je compte les verbes conjugués : chante, réveille. | 2 | 1 | 3
-Je me lève, je m’habille et je descends. | hint=Je compte les verbes conjugués : lève, habille, descends. | 3 | 2 | 1
-Les enfants veulent jouer dehors. | hint=« jouer » est à l’infinitif : je ne le compte pas. | 1 | 2 | 3
-Quand tu arriveras, nous mangerons. | hint=Je compte les verbes conjugués : arriveras, mangerons. | 2 | 1 | 3
-Le garçon que tu vois est mon voisin. | hint=Je compte les verbes conjugués : vois, est. | 2 | 1 | 3
+Le coq chante. | hint=Combien y a-t-il de verbes conjugués ? | 1 | 2 | 3
+Le coq chante et la ferme se réveille. | hint=Que fait le coq ? Que fait la ferme ? | 2 | 1 | 3
+Je me lève, je m’habille et je descends. | hint=Compte tout ce que « je » fait. | 3 | 2 | 1
+Les enfants veulent jouer dehors. | hint=« jouer » est-il conjugué ? | 1 | 2 | 3
+Quand tu arriveras, nous mangerons. | hint=Que feras-tu ? Que ferons-nous ? | 2 | 1 | 3
+Le garçon que tu vois est mon voisin. | hint=Cherche le verbe de « tu », puis l’autre verbe. | 2 | 1 | 3
 -- seul
 Le chat guette la souris. | 1 | 2 | 3
 Le chat guette et la souris s’enfuit. | 2 | 1 | 3

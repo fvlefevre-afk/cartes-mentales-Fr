@@ -1,11 +1,11 @@
 == Avoir + participe | ch | ask=Quelle forme du verbe ? | fill=v | hint=J’écris avoir au présent, puis le participe passé.
 -- aide
-Hier, vous ___ (sauter) dans les flaques. | fill=v | hint=Avec « vous » : « avez sauté ». | avez sauté | avons sauté | ont sauté
-Samedi, elles ___ (ramasser) les feuilles. | fill=v | hint=Avec « elles » : « ont ramassé ». | ont ramassé | a ramassé | avons ramassé
-Samedi, nous ___ (peigner) la poupée. | fill=v | hint=Avec « nous » : « avons peigné ». | avons peigné | avez peigné | ont peigné
-Hier, tu ___ (fabriquer) un cerf-volant. | fill=v | hint=Avec « tu » : « as fabriqué ». | as fabriqué | a fabriqué | avez fabriqué
-Ce matin, Noé ___ (dessiner) un bateau. | fill=v | hint=« Noé », c’est « il » : « a dessiné ». | a dessiné | avons dessiné | ont dessiné
-Hier, nous ___ (rouler) à vélo. | fill=v | hint=Avec « nous » : « avons roulé ». | avons roulé | avez roulé | ont roulé
+Hier, vous ___ (sauter) dans les flaques. | fill=v | hint=Conjugue « avoir » avec « vous ». | avez sauté | avons sauté | ont sauté
+Samedi, elles ___ (ramasser) les feuilles. | fill=v | hint=« elles » : une seule ou plusieurs ? | ont ramassé | a ramassé | avons ramassé
+Samedi, nous ___ (peigner) la poupée. | fill=v | hint=Conjugue « avoir » avec « nous ». | avons peigné | avez peigné | ont peigné
+Hier, tu ___ (fabriquer) un cerf-volant. | fill=v | hint=Conjugue « avoir » avec « tu ». | as fabriqué | a fabriqué | avez fabriqué
+Ce matin, Noé ___ (dessiner) un bateau. | fill=v | hint=« Noé », c’est « il ». | a dessiné | avons dessiné | ont dessiné
+Hier, nous ___ (rouler) à vélo. | fill=v | hint=Récite « avoir » jusqu’à « nous ». | avons roulé | avez roulé | ont roulé
 -- seul
 Samedi, vous ___ (préparer) le goûter. | fill=v | avez préparé | avons préparé | ont préparé
 La semaine dernière, elles ___ (visiter) le musée. | fill=v | ont visité | a visité | avons visité
@@ -37,12 +37,12 @@ La semaine dernière, nos grands-parents ___ (arroser) les tomates. | fill=v | o
 
 == Le participe en -é | ch | ask=Quelle fin pour le verbe ? | fill=v | hint=Après avoir, le verbe en -er finit par -é.
 -- aide
-Tout à l’heure, nous avons ___ (préparer) le goûter. | fill=v | hint=Avec « nous » : préparé, avec é. | préparé | préparer | préparez
-Tout à l’heure, tu as ___ (aider) le jardinier. | fill=v | hint=Avec « tu » : aidé, avec é. | aidé | aider | aidez
-Tout à l’heure, mon oncle a ___ (arroser) les tomates. | fill=v | hint=« mon oncle », c’est « il » : arrosé, avec é. | arrosé | arroser | arrosez
-Dimanche dernier, nous avons ___ (trouver) un trésor. | fill=v | hint=Avec « nous » : trouvé, avec é. | trouvé | trouver | trouvez
-Hier, les filles ont ___ (couper) le pain. | fill=v | hint=« les filles », c’est « elles » : coupé, avec é. | coupé | couper | coupez
-Hier, nous avons ___ (visiter) le musée. | fill=v | hint=Avec « nous » : visité, avec é. | visité | visiter | visitez
+Tout à l’heure, nous avons ___ (préparer) le goûter. | fill=v | hint=Regarde « avons », juste devant. | préparé | préparer | préparez
+Tout à l’heure, tu as ___ (aider) le jardinier. | fill=v | hint=Après « as », quelle fin pour « aider » ? | aidé | aider | aidez
+Tout à l’heure, mon oncle a ___ (arroser) les tomates. | fill=v | hint=Regarde « a », juste devant. | arrosé | arroser | arrosez
+Dimanche dernier, nous avons ___ (trouver) un trésor. | fill=v | hint=Pense à « j’ai chanté ». | trouvé | trouver | trouvez
+Hier, les filles ont ___ (couper) le pain. | fill=v | hint=Regarde « ont », juste devant. | coupé | couper | coupez
+Hier, nous avons ___ (visiter) le musée. | fill=v | hint=Pense à « nous avons chanté ». | visité | visiter | visitez
 -- seul
 Ce matin, tu as ___ (ranger) le placard. | fill=v | rangé | ranger | rangez
 Hier, Hugo a ___ (brosser) le cheval. | fill=v | brossé | brosser | brossez
@@ -74,12 +74,12 @@ La semaine dernière, nous avons ___ (décorer) le sapin. | fill=v | décoré | 
 
 == Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir au passé composé : avec avoir, puis été ou eu.
 -- aide
-Lundi dernier, nous ___ (être) en classe. | fill=v | hint=Avec « nous » : « avons été ». | avons été | avez été | ont été
-Dimanche dernier, vous ___ (avoir) faim. | fill=v | hint=Avec « vous » : « avez eu ». | avez eu | avons eu | ont eu
-Ce matin, mes cousins ___ (être) en classe. | fill=v | hint=« mes cousins », c’est « ils » : « ont été ». | ont été | a été | avons été
-Hier, tu ___ (être) en vacances. | fill=v | hint=Avec « tu » : « as été ». | as été | a été | avez été
-Ce matin, le facteur ___ (avoir) un poisson rouge. | fill=v | hint=« le facteur », c’est « il » : « a eu ». | a eu | avons eu | ont eu
-La semaine dernière, nous ___ (être) tristes. | fill=v | hint=Avec « nous » : « avons été ». | avons été | avez été | ont été
+Lundi dernier, nous ___ (être) en classe. | fill=v | hint=Conjugue « avoir » avec « nous ». | avons été | avez été | ont été
+Dimanche dernier, vous ___ (avoir) faim. | fill=v | hint=Conjugue « avoir » avec « vous ». | avez eu | avons eu | ont eu
+Ce matin, mes cousins ___ (être) en classe. | fill=v | hint=« mes cousins », c’est « ils ». | ont été | a été | avons été
+Hier, tu ___ (être) en vacances. | fill=v | hint=Conjugue « avoir » avec « tu ». | as été | a été | avez été
+Ce matin, le facteur ___ (avoir) un poisson rouge. | fill=v | hint=« le facteur », c’est « il ». | a eu | avons eu | ont eu
+La semaine dernière, nous ___ (être) tristes. | fill=v | hint=Récite « avoir » jusqu’à « nous ». | avons été | avez été | ont été
 -- seul
 Ce matin, vous ___ (avoir) peur de l’orage. | fill=v | avez eu | avons eu | ont eu
 Hier, mes amis ___ (être) à la piscine. | fill=v | ont été | a été | avons été
@@ -111,12 +111,12 @@ Hier, nous ___ (être) à la piscine. | fill=v | avons été | avez été | ont 
 
 == Je m’entraîne encore | ch | ask=Quelle forme du verbe ? | fill=v | hint=J’écris avoir au présent, puis le participe passé.
 -- aide
-Ce matin, mes cousins ___ (monter) une tente. | fill=v | hint=« mes cousins », c’est « ils » : « ont monté ». | ont monté | a monté | avons monté
-Ce matin, nous ___ (ramasser) les feuilles. | fill=v | hint=Avec « nous » : « avons ramassé ». | avons ramassé | avez ramassé | ont ramassé
-Ce matin, tu ___ (siffler) un air joyeux. | fill=v | hint=Avec « tu » : « as sifflé ». | as sifflé | a sifflé | avez sifflé
-Hier, le petit garçon ___ (dessiner) un bateau. | fill=v | hint=« le petit garçon », c’est « il » : « a dessiné ». | a dessiné | avons dessiné | ont dessiné
-Ce matin, nous ___ (sauter) dans les flaques. | fill=v | hint=Avec « nous » : « avons sauté ». | avons sauté | avez sauté | ont sauté
-Hier, ils ___ (tirer) la corde. | fill=v | hint=Avec « ils » : « ont tiré ». | ont tiré | a tiré | avons tiré
+Ce matin, mes cousins ___ (monter) une tente. | fill=v | hint=« mes cousins », c’est « ils ». | ont monté | a monté | avons monté
+Ce matin, nous ___ (ramasser) les feuilles. | fill=v | hint=Conjugue « avoir » avec « nous ». | avons ramassé | avez ramassé | ont ramassé
+Ce matin, tu ___ (siffler) un air joyeux. | fill=v | hint=Conjugue « avoir » avec « tu ». | as sifflé | a sifflé | avez sifflé
+Hier, le petit garçon ___ (dessiner) un bateau. | fill=v | hint=« le petit garçon », c’est « il ». | a dessiné | avons dessiné | ont dessiné
+Ce matin, nous ___ (sauter) dans les flaques. | fill=v | hint=Récite « avoir » jusqu’à « nous ». | avons sauté | avez sauté | ont sauté
+Hier, ils ___ (tirer) la corde. | fill=v | hint=« ils » : un seul ou plusieurs ? | ont tiré | a tiré | avons tiré
 -- seul
 La semaine dernière, tu ___ (tourner) la page. | fill=v | as tourné | a tourné | avez tourné
 Hier, la maîtresse ___ (gonfler) les ballons. | fill=v | a gonflé | avons gonflé | ont gonflé

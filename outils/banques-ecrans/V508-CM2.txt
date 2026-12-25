@@ -1,9 +1,9 @@
 == Le mot à chercher | ch | ask=Sous quel mot vais-je chercher ? | hint=Verbe : l’infinitif. Nom : le singulier. Adjectif : le masculin singulier. Expression : le mot principal.
 -- aide
-Ils eurent peur. | hint=« eurent » : passé simple d’un verbe. | avoir | eurent | être
+Ils eurent peur. | hint=« eurent » : le verbe être ou le verbe avoir ? | avoir | eurent | être
 des vitraux | hint=Un nom au pluriel en -aux. | vitrail | vitraux | vitre
 une réponse brève | hint=L’adjectif au masculin. | bref | brève | brèves
-Nous fûmes surpris. | hint=« fûmes » : passé simple d’un verbe. | être | fûmes | fumer
+Nous fûmes surpris. | hint=« fûmes » : le verbe être ou le verbe avoir ? | être | fûmes | fumer
 prendre la mouche | hint=L’expression est rangée au nom principal. | mouche | prendre | la
 des aïeux | hint=Un nom au pluriel irrégulier. | aïeul | aïeux | aïeule
 -- seul
@@ -72,12 +72,12 @@ abrév. | abréviation | abri | abreuvoir
 « vite, adv. » | ask=Que nous apprend « adv. » ? | C’est un adverbe : il ne change pas. | C’est un adjectif : il s’accorde avec le nom. | C’est un verbe.
 == L’origine du mot | ch | hint=Entre parenthèses, le dictionnaire donne l’étymologie : la langue d’où vient le mot et son sens d’origine.
 -- aide
-hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=De quelle langue vient ce mot ? | hint=Je lis juste après la parenthèse. | du grec | du latin | de l’anglais
-hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=Que veut dire « hippos » ? | hint=Je lis les guillemets. | cheval | course | grand
-aquarium, n. m. (du latin aqua, « eau »). | ask=Que veut dire « aqua » ? | hint=Je lis les guillemets. | eau | poisson | verre
-football, n. m. (mot anglais, de foot, « pied », et ball, « ballon »). | ask=De quelle langue vient ce mot ? | hint=Je lis juste après la parenthèse. | de l’anglais | du latin | du grec
-géographie, n. f. (du grec gê, « terre », et graphein, « écrire »). | ask=Que veut dire « gê » ? | hint=Je lis les guillemets. | terre | écrire | dessin
-pizza, n. f. (mot italien). | ask=De quelle langue vient ce mot ? | hint=Je lis juste après la parenthèse. | de l’italien | de l’anglais | du latin
+hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=De quelle langue vient ce mot ? | hint=Lis juste après « (du ». | du grec | du latin | de l’anglais
+hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=Que veut dire « hippos » ? | hint=Lis entre les guillemets, après « hippos ». | cheval | course | grand
+aquarium, n. m. (du latin aqua, « eau »). | ask=Que veut dire « aqua » ? | hint=Lis entre les guillemets, après « aqua ». | eau | poisson | verre
+football, n. m. (mot anglais, de foot, « pied », et ball, « ballon »). | ask=De quelle langue vient ce mot ? | hint=Lis juste après « (mot ». | de l’anglais | du latin | du grec
+géographie, n. f. (du grec gê, « terre », et graphein, « écrire »). | ask=Que veut dire « gê » ? | hint=Lis entre les guillemets, après « gê ». | terre | écrire | dessin
+pizza, n. f. (mot italien). | ask=De quelle langue vient ce mot ? | hint=Lis les mots entre parenthèses. | de l’italien | de l’anglais | du latin
 -- seul
 téléphone, n. m. (du grec têle, « loin », et phônê, « voix »). | ask=Que veut dire « têle » ? | loin | voix | appareil
 téléphone, n. m. (du grec têle, « loin », et phônê, « voix »). | ask=Que veut dire « phônê » ? | voix | loin | fil

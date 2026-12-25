@@ -74,12 +74,12 @@
 
 == Je change le mot | ch | hint=re- : de nouveau ; dé- : le contraire.
 -- aide
-— | ask=Faire de nouveau : quel mot ? | hint=re- : de nouveau. | refaire | défaire | faire
-— | ask=Le contraire de « boucher » | hint=dé- : le contraire. | déboucher | reboucher | boucher
-— | ask=Jouer de nouveau : quel mot ? | hint=re- : de nouveau. | rejouer | déjouer | jouer
-— | ask=Le contraire de « monter » une tente | hint=dé- : le contraire. | démonter | remonter | montrer
-— | ask=Le contraire de « plier » | hint=dé- : le contraire. | déplier | replier | placer
-— | ask=Lire de nouveau : quel mot ? | hint=re- : de nouveau. | relire | délire | lier
+— | ask=Faire de nouveau : quel mot ? | hint=re- ou dé- devant « faire » ? | refaire | défaire | faire
+— | ask=Le contraire de « boucher » | hint=re- ou dé- devant « boucher » ? | déboucher | reboucher | boucher
+— | ask=Jouer de nouveau : quel mot ? | hint=Quel début veut dire « de nouveau » ? | rejouer | déjouer | jouer
+— | ask=Le contraire de « monter » une tente | hint=Quel début dit le contraire ? | démonter | remonter | montrer
+— | ask=Le contraire de « plier » | hint=re- ou dé- devant « plier » ? | déplier | replier | placer
+— | ask=Lire de nouveau : quel mot ? | hint=re- ou dé- devant « lire » ? | relire | délire | lier
 -- seul
 — | ask=Le contraire de « coiffer » | décoiffer | recoiffer | coiffeur
 — | ask=Voir de nouveau : quel mot ? | revoir | devoir | savoir

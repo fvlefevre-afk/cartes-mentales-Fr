@@ -36,7 +36,7 @@ Tu suis bien la leçon ? → comprends | ask=Pourquoi ce sens ? | On ne marche p
 Elle prend froid. → attrape | ask=Pourquoi ce sens ? | Elle attrape un rhume. | Elle prend un train. | Elle prend un objet.
 == Un mot pour deux phrases | ch | ask=Quel mot va dans les deux phrases ? | fill=hl | hint=Le même mot, avec deux sens différents.
 -- aide
-Le ___ de la montagne. · Le … de ma chemise. | hint=Le passage étroit ; le haut du vêtement autour du cou. | col | sommet | bord
+Le ___ de la montagne. · Le … de ma chemise. | hint=Un passage étroit ; autour du cou. | col | sommet | bord
 La ___ de la porte. · La … du problème. | hint=Elle ouvre la serrure ; elle donne la solution. | clé | poignée | réponse
 Le ___ de la table. · J’ai mal au …. | hint=Le bas qui soutient ; la partie du corps. | pied | bord | ventre
 La ___ du stylo. · Il a bonne …. | hint=Le bâton d’encre ou de couleur ; l’air du visage. | mine | pointe | tête
@@ -75,7 +75,7 @@ la souris (de l’ordinateur, l’animal) | ask=Pourquoi l’objet s’appelle-t
 Je bois un *verre* d’eau. · Il remplit un *verre* de jus. | hint=Le récipient pour boire, dans les deux. | Oui, le même sens. | Non, deux sens.
 J’ouvre la *porte*. · Il *porte* un sac. | hint=Une ouverture ; un verbe. | Non, deux sens. | Oui, le même sens.
 Le *bouton* de ma veste. · Le *bouton* de rose. | hint=Ce qui ferme ; une fleur pas ouverte. | Non, deux sens. | Oui, le même sens.
-J’ai un *bouton* sur le nez. · Le *bouton* de rose. | hint=Une petite boule sur la peau ; une fleur pas encore ouverte. | Non, deux sens. | Oui, le même sens.
+J’ai un *bouton* sur le nez. · Le *bouton* de rose. | hint=Sur la peau ; sur un rosier. | Non, deux sens. | Oui, le même sens.
 La *glace* de la mare fond. · La *glace* du lac est épaisse. | hint=L’eau gelée, dans les deux. | Oui, le même sens. | Non, deux sens.
 Le *cours* de piano. · Le *cours* de la Loire. | hint=Une leçon ; le trajet d’un fleuve. | Non, deux sens. | Oui, le même sens.
 -- seul

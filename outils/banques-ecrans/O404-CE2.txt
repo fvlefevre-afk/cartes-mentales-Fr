@@ -1,11 +1,11 @@
 == La lettre qui manque | ch | ask=Quelle lettre manque ? | hint=Je lis le mot lentement, morceau par morceau : quelle lettre manque ? | fill=hl
 -- aide
-un en___ant | hint=Ici, on lit « f ». | f | v | p
-une pl___nte | hint=a et n se lisent ensemble : « an », comme dans « grand ». | a | o | e
-le ma___in | hint=Ici, on lit « t ». | t | d | p
-une ca___otte | hint=Ici, on lit « r ». | r | l | v
-un ti___oir | hint=Ici, on lit « r ». | r | l | t
-le tra___ail | hint=Ici, on lit « v ». | v | f | b
+un en___ant | hint=C’est un garçon ou une fille. | f | v | p
+une pl___nte | hint=Pense à « grand ». | a | o | e
+le ma___in | hint=C’est le début de la journée. | t | d | p
+une ca___otte | hint=C’est un légume orange. | r | l | v
+un ti___oir | hint=Il s’ouvre et se ferme dans la commode. | r | l | t
+le tra___ail | hint=Pense au verbe « travailler ». | v | f | b
 -- seul
 un la___in | p | b | d
 la cham___re | b | p | d
@@ -36,12 +36,12 @@ le matin | ask=Quelle lettre se lit « t » ? | fill= | hint=ma-tin. | t | m | n
 le travail | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=tra-vail. | ail | eil | ille
 == Les lettres qui vont ensemble | ch | ask=Que faut-il écrire ? | hint=Quelles lettres se lisent ensemble ici ? Je pense aux mots de la série. | fill=hl
 -- aide
-un bat___ | hint=À la fin, eau se lit « o », comme dans « château ». | eau | au | o
-la m___son | hint=ai se lit « è », comme dans « maison ». | ai | è | ei
-le sol___ | hint=Un nom masculin : -eil, comme dans « réveil ». | eil | eille | ail
-la n___ge | hint=ei se lit « è », comme dans « reine ». | ei | ai | è
-j___ne | hint=au se lit « o », comme dans « chaud ». | au | eau | o
-le ch___ | hint=am se lit « an » : m devant p. | amp | anp | emp
+un bat___ | hint=Pense à la fin de « château ». | eau | au | o
+la m___son | hint=Pense à « une saison ». | ai | è | ei
+le sol___ | hint=Un nom masculin, comme « le réveil ». | eil | eille | ail
+la n___ge | hint=Pense à « une reine ». | ei | ai | è
+j___ne | hint=Pense à « chaud ». | au | eau | o
+le ch___ | hint=Devant p, écris-tu m ou n ? | amp | anp | emp
 -- seul
 un ois___ | eau | au | o
 ch___d | au | eau | o
@@ -72,7 +72,7 @@ un chien | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=ch
 le tiroir | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=ti-roir. | oir | our | eur
 == La bonne écriture | ch | ask=Que faut-il écrire ? | fill=hl | hint=Je regarde le mot dans ma tête, je pense à la série de la semaine.
 -- aide
-le jar___ | hint=Les lettres in se lisent ensemble, comme dans « matin ». | din | dain | dein
+le jar___ | hint=Pense à la fin de « matin ». | din | dain | dein
 une gal___ | hint=La même fin que « baguette ». | ette | ète | aite
 le coul___ | hint=La même fin que « miroir ». | oir | oire | ouar
 le gât___ | hint=La même fin que « bateau ». | eau | au | o

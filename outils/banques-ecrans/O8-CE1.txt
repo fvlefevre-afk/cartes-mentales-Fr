@@ -1,11 +1,11 @@
 == s ou ss ? | ch | ask=Complète : s ou ss ? | fill=hl | hint=Entre deux voyelles : s fait « z », ss fait « s ».
 -- aide
-une voi___ine | hint=Entre deux voyelles, un seul s fait « z ». | s | ss
-une blou___e | hint=Entre deux voyelles, un seul s fait « z ». | s | ss
-une ca___ette | hint=Pour « s » entre deux voyelles, j’écris ss. | ss | s
-un pré___ent | hint=Entre deux voyelles, un seul s fait « z ». | s | ss
-une cou___ine | hint=Entre deux voyelles, un seul s fait « z ». | s | ss
-un ba___in | hint=Pour « s » entre deux voyelles, j’écris ss. | ss | s
+une voi___ine | hint=Dis le mot : « z » ou « s » ? | s | ss
+une blou___e | hint=Je la porte. Écoute : « z » ou « s » ? | s | ss
+une ca___ette | hint=Quel son entre les deux voyelles ? | ss | s
+un pré___ent | hint=Dis le mot : « z » ou « s » ? | s | ss
+une cou___ine | hint=La fille de mon oncle. Dis le mot. | s | ss
+un ba___in | hint=J’y nage. Écoute : « z » ou « s » ? | ss | s
 -- seul
 la vite___e | ss | s
 pa___er | ss | s
@@ -37,12 +37,12 @@ la cuisine | fill= | ask=Pourquoi j’écris s dans ce mot ? | J’entends « z 
 
 == c ou ç ? | ch | ask=Complète : c ou ç ? | fill=hl | hint=Devant a, o, u, pour « s », j’écris ç.
 -- aide
-un ma___on | hint=Après, il y a un o : sans cédille, on lirait « k ». | ç | c
-la poli___e | hint=Après, il y a un e : le c fait déjà « s ». | c | ç
-re___u | hint=Après, il y a un u : sans cédille, on lirait « k ». | ç | c
-nous effa___ons | hint=Après, il y a un o : sans cédille, on lirait « k ». | ç | c
-un ___il | hint=Après, il y a un i : le c fait déjà « s ». | c | ç
-une ___itrouille | hint=Après, il y a un i : le c fait déjà « s ». | c | ç
+un ma___on | hint=Regarde la lettre après le trou. | ç | c
+la poli___e | hint=Devant e, c fait-il déjà « s » ? | c | ç
+re___u | hint=Devant u, c fait « k ». | ç | c
+nous effa___ons | hint=Le trou est devant quelle voyelle ? | ç | c
+un ___il | hint=Devant i, c fait-il déjà « s » ? | c | ç
+une ___itrouille | hint=Regarde la lettre après le trou : i. | c | ç
 -- seul
 un lima___on | ç | c
 le ___erveau | c | ç
@@ -74,12 +74,12 @@ nous plaçons | fill= | ask=Pourquoi j’écris ç dans ce mot ? | Après, il y 
 
 == « s » ou « k » ? | ch | hint=Je regarde la lettre qui suit le c.
 -- aide
-un ancien | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un i : il fait « s ». | « s » : sss | « k » : k
-merci | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un i : il fait « s ». | « s » : sss | « k » : k
-douce | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un e : il fait « s ». | « s » : sss | « k » : k
-une glace | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un e : il fait « s ». | « s » : sss | « k » : k
-une cigogne | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un i : il fait « s ». | « s » : sss | « k » : k
-un exercice | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a un i : il fait « s ». | « s » : sss | « k » : k
+un ancien | fill= | ask=Dans ce mot, le c se lit… | hint=Regarde la lettre après le c. | « s » : sss | « k » : k
+merci | fill= | ask=Dans ce mot, le c se lit… | hint=Dans « merci », regarde après le c. | « s » : sss | « k » : k
+douce | fill= | ask=Dans ce mot, le c se lit… | hint=Quelle voyelle vient après le c ? | « s » : sss | « k » : k
+une glace | fill= | ask=Dans ce mot, le c se lit… | hint=Dans « glace », regarde après le c. | « s » : sss | « k » : k
+une cigogne | fill= | ask=Dans ce mot, le c se lit… | hint=Le c est devant quelle voyelle ? | « s » : sss | « k » : k
+un exercice | fill= | ask=Dans ce mot, le c se lit… | hint=Regarde après chaque c du mot. | « s » : sss | « k » : k
 -- seul
 une puce | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 un médecin | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
@@ -111,12 +111,12 @@ la colle | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
 
 == Je m’entraîne encore | ch | ask=Complète : s ou ss ? | fill=hl | hint=Entre deux voyelles : s fait « z », ss fait « s ».
 -- aide
-des ci___eaux | hint=Entre deux voyelles, un seul s fait « z ». | s | ss
-une ardoi___e | hint=Entre deux voyelles, un seul s fait « z ». | s | ss
-une adre___e | hint=Pour « s » entre deux voyelles, j’écris ss. | ss | s
-un chau___on | hint=Pour « s » entre deux voyelles, j’écris ss. | ss | s
-lai___er | hint=Pour « s » entre deux voyelles, j’écris ss. | ss | s
-une pri___on | hint=Entre deux voyelles, un seul s fait « z ». | s | ss
+des ci___eaux | hint=Dis le mot : « z » ou « s » ? | s | ss
+une ardoi___e | hint=J’écris dessus. Écoute : « z » ou « s » ? | s | ss
+une adre___e | hint=Quel son entre les deux e ? | ss | s
+un chau___on | hint=Dis le mot : « z » ou « s » ? | ss | s
+lai___er | hint=Pense à « une laisse » : combien de s ? | ss | s
+une pri___on | hint=Pense à « un prisonnier » : combien de s ? | s | ss
 -- seul
 gli___er | ss | s
 une pau___e | s | ss

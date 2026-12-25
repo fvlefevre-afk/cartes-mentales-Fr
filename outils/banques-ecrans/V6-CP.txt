@@ -74,12 +74,12 @@ Léa regarde une image. | pour de vrai | une façon de parler
 
 == Un mot, deux sens | ch | hint=Je lis toute la phrase : elle m’aide.
 -- aide
-La poule a deux ailes. | ask=Que veut dire « ailes » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | sur un animal | sur un avion
-Nina parle une autre langue. | ask=Que veut dire « langue » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | ce que l’on parle | dans la bouche
-Il y a une pile de livres. | ask=Que veut dire « pile » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | un tas | pour faire marcher un objet
-Le peigne a perdu une dent. | ask=Que veut dire « dent » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | sur un peigne | dans la bouche
-Le tableau est au musée. | ask=Que veut dire « tableau » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | une peinture | pour écrire en classe
-La tour du château est haute. | ask=Que veut dire « tour » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | un grand bâtiment | quand on joue
+La poule a deux ailes. | ask=Que veut dire « ailes » ici ? | hint=Qui a ces ailes ? | sur un animal | sur un avion
+Nina parle une autre langue. | ask=Que veut dire « langue » ici ? | hint=Que fait Nina ? | ce que l’on parle | dans la bouche
+Il y a une pile de livres. | ask=Que veut dire « pile » ici ? | hint=Les livres sont l’un sur l’autre. | un tas | pour faire marcher un objet
+Le peigne a perdu une dent. | ask=Que veut dire « dent » ici ? | hint=Qui a perdu cette dent ? | sur un peigne | dans la bouche
+Le tableau est au musée. | ask=Que veut dire « tableau » ici ? | hint=Que va-t-on voir au musée ? | une peinture | pour écrire en classe
+La tour du château est haute. | ask=Que veut dire « tour » ici ? | hint=Où est cette tour ? | un grand bâtiment | quand on joue
 -- seul
 La vitre est en verre. | ask=Que veut dire « verre » ici ? | la matière | pour boire
 Je dessine sur une feuille. | ask=Que veut dire « feuille » ici ? | en papier | sur la plante

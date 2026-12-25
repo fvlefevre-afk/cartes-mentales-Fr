@@ -1,11 +1,11 @@
 == Le verbe avoir | ch | fill=v
 -- aide
-Ma tante ___ une voiture bleue. | hint=Je remplace « Ma tante » par « elle » : elle a. | a | as | ont
-Tu ___ les yeux verts. | hint=Avec « tu » : tu as. | as | a | ai
-Mes cousins ___ une piscine. | hint=Je remplace « Mes cousins » par « ils » : ils ont. | ont | a | as
-Le boulanger ___ beaucoup de travail. | hint=Je remplace « Le boulanger » par « il » : il a. | a | as | ont
-Elles ___ des tresses. | hint=Avec « elles » : elles ont. | ont | a | as
-Tu ___ ton maillot de bain ? | hint=Avec « tu » : tu as. | as | a | ont
+Ma tante ___ une voiture bleue. | hint=Remplace « Ma tante » par « elle ». | a | as | ont
+Tu ___ les yeux verts. | hint=Quelle lettre finit souvent un verbe avec « tu » ? | as | a | ai
+Mes cousins ___ une piscine. | hint=Remplace « Mes cousins » par « ils ». | ont | a | as
+Le boulanger ___ beaucoup de travail. | hint=Remplace « Le boulanger » par « il ». | a | as | ont
+Elles ___ des tresses. | hint=« Elles » : une seule fille ou plusieurs ? | ont | a | as
+Tu ___ ton maillot de bain ? | hint=Conjugue avoir : j’ai, tu… | as | a | ont
 -- seul
 Notre école ___ un grand préau. | a | as | ont
 Les girafes ___ un long cou. | ont | a | as
@@ -37,12 +37,12 @@ Tu ___ soif. | as | a | ont
 
 == Le verbe être | ch | fill=v
 -- aide
-Ma mère ___ infirmière. | hint=Je remplace « Ma mère » par « elle » : elle est. | est | es | sont
-Tu ___ en avance. | hint=Avec « tu » : tu es. | es | est | suis
-Je ___ prête. | hint=Avec « je » : je suis. | suis | es | est
-Les fraises ___ mûres. | hint=Je remplace « Les fraises » par « elles » : elles sont. | sont | est | es
-Le ciel ___ tout bleu. | hint=Je remplace « Le ciel » par « il » : il est. | est | es | sont
-Mes chaussures ___ sales. | hint=Je remplace « Mes chaussures » par « elles » : elles sont. | sont | est | es
+Ma mère ___ infirmière. | hint=Remplace « Ma mère » par « elle ». | est | es | sont
+Tu ___ en avance. | hint=Conjugue être : je suis, tu… | es | est | suis
+Je ___ prête. | hint=Conjugue être avec « je ». | suis | es | est
+Les fraises ___ mûres. | hint=Remplace « Les fraises » par « elles ». | sont | est | es
+Le ciel ___ tout bleu. | hint=Remplace « Le ciel » par « il ». | est | es | sont
+Mes chaussures ___ sales. | hint=Une chaussure ou plusieurs ? | sont | est | es
 -- seul
 Le gâteau ___ délicieux. | est | es | sont
 Tu ___ mon meilleur ami. | es | est | suis
@@ -74,12 +74,12 @@ Elle ___ contente. | est | es | sont
 
 == Je vérifie avec « hier » | ch | ask=Avec « hier », je complète : | fill=hl | hint=Hier : le mot change, c’est bien le verbe.
 -- aide
-Mon père a un rhume. / Hier, mon père ___ un rhume. | hint=avoir : il a → il avait. | avait | était
-Nous sommes au parc. / Hier, nous ___ au parc. | hint=être : nous sommes → nous étions. | étions | avions
-Tu as un pansement. / Hier, tu ___ un pansement. | hint=avoir : tu as → tu avais. | avais | étais
-Les rues sont vides. / Hier, les rues ___ vides. | hint=être : elles sont → elles étaient. | étaient | avaient
-Ma sœur est à la piscine. / Hier, ma sœur ___ à la piscine. | hint=être : elle est → elle était. | était | avait
-Vous avez un contrôle. / Hier, vous ___ un contrôle. | hint=avoir : vous avez → vous aviez. | aviez | étiez
+Mon père a un rhume. / Hier, mon père ___ un rhume. | hint=« a un rhume » : est-ce avoir ou être ? | avait | était
+Nous sommes au parc. / Hier, nous ___ au parc. | hint=« sommes » : de quel verbe vient-il ? | étions | avions
+Tu as un pansement. / Hier, tu ___ un pansement. | hint=« as » : de quel verbe vient-il ? | avais | étais
+Les rues sont vides. / Hier, les rues ___ vides. | hint=« sont vides » : est-ce avoir ou être ? | étaient | avaient
+Ma sœur est à la piscine. / Hier, ma sœur ___ à la piscine. | hint=Dans « est à la piscine », quel est le verbe ? | était | avait
+Vous avez un contrôle. / Hier, vous ___ un contrôle. | hint=« avez » : de quel verbe vient-il ? | aviez | étiez
 -- seul
 Le chien a soif. / Hier, le chien ___ soif. | avait | était
 Mes amis sont chez moi. / Hier, mes amis ___ chez moi. | étaient | avaient
@@ -111,12 +111,12 @@ Vous avez un match. / Hier, vous ___ un match. | fill=t | aviez | étiez
 
 == Je change le sujet | ch | fill=v
 -- aide
-Mon ami est malin. Mes amis ___ malins. | hint=Je remplace « Mes amis » par « ils » : ils sont. | sont | est | ont
-La fille a un ballon. Les filles ___ un ballon. | hint=Je remplace « Les filles » par « elles » : elles ont. | ont | a | sont
-Il est assis. Ils ___ assis. | hint=Avec « ils » : ils sont. | sont | est | ont
-Elle a froid. Elles ___ froid. | hint=Avec « elles » : elles ont. | ont | a | sont
-Le chien est sale. Les chiens ___ sales. | hint=Je remplace « Les chiens » par « ils » : ils sont. | sont | est | ont
-Mon cousin a un jardin. Mes cousins ___ un jardin. | hint=Je remplace « Mes cousins » par « ils » : ils ont. | ont | a | sont
+Mon ami est malin. Mes amis ___ malins. | hint=Remplace « Mes amis » par « ils ». | sont | est | ont
+La fille a un ballon. Les filles ___ un ballon. | hint=« a un ballon » : c’est avoir. Et au pluriel ? | ont | a | sont
+Il est assis. Ils ___ assis. | hint=« est assis » : c’est être. Et avec « ils » ? | sont | est | ont
+Elle a froid. Elles ___ froid. | hint=« a froid » : c’est avoir. Et avec « elles » ? | ont | a | sont
+Le chien est sale. Les chiens ___ sales. | hint=Remplace « Les chiens » par « ils ». | sont | est | ont
+Mon cousin a un jardin. Mes cousins ___ un jardin. | hint=Garde le verbe avoir. Le sujet est « ils ». | ont | a | sont
 -- seul
 La fleur est fanée. Les fleurs ___ fanées. | sont | est | ont
 L’élève a un cahier. Les élèves ___ un cahier. | ont | a | sont
@@ -148,12 +148,12 @@ Le clown a un nez rouge. Les clowns ___ un nez rouge. | ont | a | sont
 
 == Le sujet, puis le sens | ch | fill=v
 -- aide
-Ma tante ___ un jardin. | hint=Le sens : elle possède un jardin, c’est avoir. | a | est
-Tu ___ en colère. | hint=Le sens : comment tu es, c’est être. | es | as
-Les élèves ___ des cahiers neufs. | hint=Le sens : ils possèdent des cahiers, c’est avoir. | ont | sont
-Le ciel ___ nuageux. | hint=Le sens : comment il est, c’est être. | est | a
-Nous ___ une maison. | hint=Le sens : nous possédons une maison, c’est avoir. | avons | sommes
-Vous ___ en vacances. | hint=Le sens : où vous êtes, c’est être. | êtes | avez
+Ma tante ___ un jardin. | hint=Le jardin est-il à elle ? | a | est
+Tu ___ en colère. | hint=« en colère » : un état ou un objet ? | es | as
+Les élèves ___ des cahiers neufs. | hint=Les cahiers neufs sont-ils à eux ? | ont | sont
+Le ciel ___ nuageux. | hint=« nuageux » : un état ou un objet ? | est | a
+Nous ___ une maison. | hint=Possédons-nous la maison ? | avons | sommes
+Vous ___ en vacances. | hint=« en vacances » : possède-t-on quelque chose ? | êtes | avez
 -- seul
 Mon frère ___ une console. | a | est
 Les fleurs ___ fanées. | sont | ont
@@ -185,12 +185,12 @@ Le chat ___ noir. | est | a
 
 == Le sujet se cache | ch | fill=v
 -- aide
-Le cartable de ma sœur ___ lourd. | hint=Le sujet est « le cartable » : il est. | est | sont | a
-Les feuilles de cet arbre ___ jaunes. | hint=Le sujet est « les feuilles » : elles sont. | sont | est | ont
-Inès et Paul ___ un lapin. | hint=« Inès et Paul » : je dis « ils », ils ont. | ont | a | sont
-La maison de mes grands-parents ___ un grand jardin. | hint=Le sujet est « la maison » : elle a. | a | ont | est
-Ma sœur et moi ___ jumelles. | hint=« Ma sœur et moi » : je dis « nous », nous sommes. | sommes | sont | est
-Les jouets du bébé ___ par terre. | hint=Le sujet est « les jouets » : ils sont. | sont | est | ont
+Le cartable de ma sœur ___ lourd. | hint=Une chose est lourde : est-ce la sœur ? | est | sont | a
+Les feuilles de cet arbre ___ jaunes. | hint=Qu’est-ce qui est jaune : arbre ou feuilles ? | sont | est | ont
+Inès et Paul ___ un lapin. | hint=Remplace « Inès et Paul » par un seul pronom. | ont | a | sont
+La maison de mes grands-parents ___ un grand jardin. | hint=Cherche le sujet : une maison, une seule. | a | ont | est
+Ma sœur et moi ___ jumelles. | hint=Remplace « Ma sœur et moi » par un pronom. | sommes | sont | est
+Les jouets du bébé ___ par terre. | hint=Qu’est-ce qui est par terre ? Un ou plusieurs ? | sont | est | ont
 -- seul
 Le chien de mes cousins ___ très grand. | est | sont | a
 Les fenêtres de la classe ___ ouvertes. | sont | est | ont
@@ -222,12 +222,12 @@ Ce soir, les étoiles du ciel ___ brillantes. | sont | est | ont
 
 == Je retiens | ch | fill=v
 -- aide
-Ma tante ___ un jardin. Il est plein de fleurs. | hint=Elle possède un jardin : c’est avoir. | a | est
-Les élèves ___ fatigués. Ils ont beaucoup de devoirs. | hint=Comment sont-ils ? Fatigués : c’est être. | sont | ont
-Tu ___ un chien. Il est très joueur. | hint=Tu possèdes un chien : c’est avoir. | as | es
-Je ___ prêt. Mon sac est fermé. | hint=Comment suis-je ? Prêt : c’est être. | suis | ai
-Mes parents ___ une voiture. Elle est neuve. | hint=Ils possèdent une voiture : c’est avoir. | ont | sont
-Le ciel ___ gris. Nous avons nos parapluies. | hint=Comment est le ciel ? Gris : c’est être. | est | a
+Ma tante ___ un jardin. Il est plein de fleurs. | hint=Le jardin est-il à elle ? | a | est
+Les élèves ___ fatigués. Ils ont beaucoup de devoirs. | hint=« fatigués » : un état ou un objet ? | sont | ont
+Tu ___ un chien. Il est très joueur. | hint=Le chien est-il à toi ? | as | es
+Je ___ prêt. Mon sac est fermé. | hint=« prêt » : un état ou un objet ? | suis | ai
+Mes parents ___ une voiture. Elle est neuve. | hint=La voiture est-elle à eux ? | ont | sont
+Le ciel ___ gris. Nous avons nos parapluies. | hint=« gris » : un état ou un objet ? | est | a
 -- seul
 Mon cousin ___ un hamster. Il est tout petit. | a | est
 Les fleurs ___ belles. Elles ont un parfum doux. | sont | ont

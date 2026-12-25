@@ -1,11 +1,11 @@
 == Masculin : -é | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Je regarde le petit mot devant.
 -- aide
-le pr___ | hint=Le nom est masculin : le pré. | é | ée | er
-un canap___ | hint=Le nom est masculin : un canapé. | é | ée | er
-le défil___ | hint=Le nom est masculin : le défilé. | é | ée | er
-un carr___ | hint=Le nom est masculin : un carré. | é | ée | er
-un béb___ | hint=Le nom est masculin : un bébé. | é | ée | er
-le th___ | hint=Le nom est masculin : le thé. | é | ée | er
+le pr___ | hint=« le » : nom masculin ou féminin ? | é | ée | er
+un canap___ | hint=Regarde le petit mot : « un ». | é | ée | er
+le défil___ | hint=Regarde « le » : quel est le genre du nom ? | é | ée | er
+un carr___ | hint=Dis-tu « un » ou « une » ? Quel genre ? | é | ée | er
+un béb___ | hint=Le nom est-il masculin ou féminin ? | é | ée | er
+le th___ | hint=Regarde le petit mot : « le ». | é | ée | er
 -- seul
 le côt___ | é | ée | er
 un degr___ | é | ée | er
@@ -36,12 +36,12 @@ un gué | fill= | ask=Pourquoi ce nom finit-il par -é ? | C’est un nom mascul
 un scellé | fill= | ask=Pourquoi ce nom finit-il par -é ? | C’est un nom masculin : -é. | C’est un nom féminin : -ée. | C’est une qualité ou un état : -té.
 == Féminin : -ée | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Je regarde le petit mot devant.
 -- aide
-une f___ | hint=Le nom est féminin : une fée. | ée | é | er
-une all___ | hint=Le nom est féminin : une allée. | ée | é | er
-la chemin___ | hint=Le nom est féminin : la cheminée. | ée | é | er
-une poup___ | hint=Le nom est féminin : une poupée. | ée | é | er
-la pur___ | hint=Le nom est féminin : la purée. | ée | é | er
-une soir___ | hint=Le nom est féminin : une soirée. | ée | é | er
+une f___ | hint=« une » : nom masculin ou féminin ? | ée | é | er
+une all___ | hint=Regarde le petit mot : « une ». | ée | é | er
+la chemin___ | hint=« la » : nom masculin ou féminin ? | ée | é | er
+une poup___ | hint=Le nom est-il masculin ou féminin ? | ée | é | er
+la pur___ | hint=Regarde le petit mot : « la ». | ée | é | er
+une soir___ | hint=« un soir », mais « une… » : quel genre ? | ée | é | er
 -- seul
 une arm___ | ée | é | er
 la matin___ | ée | é | er
@@ -72,12 +72,12 @@ une tournée | fill= | ask=Pourquoi ce nom finit-il par -ée ? | C’est un nom 
 une giroflée | fill= | ask=Pourquoi ce nom finit-il par -ée ? | C’est un nom féminin : -ée. | C’est un nom masculin : -é. | C’est une qualité ou un état : -té.
 == Une qualité : -té | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Qualité ou état : -té.
 -- aide
-la bon___ | hint=C’est une qualité : la bonté. | té | tée | tié
-la fier___ | hint=C’est un sentiment : la fierté. | té | tée | tié
-la gaie___ | hint=C’est un état : la gaieté. | té | tée | tié
-la propre___ | hint=C’est un état : la propreté. | té | tée | tié
-la générosi___ | hint=C’est une qualité : la générosité. | té | tée | tié
-la curiosi___ | hint=C’est une qualité : la curiosité. | té | tée | tié
+la bon___ | hint=Être bon : qualité ou contenu ? | té | tée | tié
+la fier___ | hint=Être fier : est-ce un contenu ? | té | tée | tié
+la gaie___ | hint=Être gai : état ou contenu ? | té | tée | tié
+la propre___ | hint=Être propre : état ou contenu ? | té | tée | tié
+la générosi___ | hint=Être généreux : qualité ou action ? | té | tée | tié
+la curiosi___ | hint=Être curieux : est-ce une qualité ? | té | tée | tié
 -- seul
 l’honnête___ | té | tée | tié
 la timidi___ | té | tée | tié
@@ -108,12 +108,12 @@ la lâcheté | fill= | ask=Pourquoi ce nom finit-il par -té ? | C’est une qua
 l’habileté | fill= | ask=Pourquoi ce nom finit-il par -té ? | C’est une qualité ou un état : -té. | C’est un contenu ou une action : -tée. | C’est un nom féminin : -ée.
 == Sauf : -tée | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Contenu ou action : -tée. Qualité : -té.
 -- aide
-une assiet___ de soupe | hint=Le contenu d’une assiette : -tée. | tée | té | tié
-une brouet___ de sable | hint=Le contenu d’une brouette : -tée. | tée | té | tié
-une pelle___ de terre | hint=Le contenu d’une pelle : -tée. | tée | té | tié
-Le chien mange sa pâ___. | hint=La nourriture du chien : une pâtée. | tée | té | tié
-On marche sur la je___ du port. | hint=Ce qu’on a jeté dans la mer : la jetée. | tée | té | tié
-Le bébé prend sa té___. | hint=L’action de téter : la tétée. | tée | té | tié
+une assiet___ de soupe | hint=De la soupe dans l’assiette : qualité ou contenu ? | tée | té | tié
+une brouet___ de sable | hint=Le sable remplit la brouette : est-ce un contenu ? | tée | té | tié
+une pelle___ de terre | hint=De la terre dans la pelle : qualité ou contenu ? | tée | té | tié
+Le chien mange sa pâ___. | hint=Pense à « la pâte », un nom féminin. | tée | té | tié
+On marche sur la je___ du port. | hint=Il vient du verbe « jeter ». | tée | té | tié
+Le bébé prend sa té___. | hint=Téter : est-ce une action ou une qualité ? | tée | té | tié
 -- seul
 une charre___ de foin | tée | té | tié
 Il a passé une nui___ à l’hôtel. | tée | té | tié
@@ -144,12 +144,12 @@ la pure___ de l’air | té | tée | tié
 — | fill= | ask=Pourquoi « la fragilité » finit-il par -té ? | C’est une qualité ou un état : -té. | C’est un contenu ou une action : -tée. | C’est un nom féminin : -ée.
 == Trois noms : -tié | ch | ask=Complète avec la bonne fin. | fill=hl | hint=-tié, -té ou -tée ?
 -- aide
-Je te donne la moi___ de ma pomme. | hint=Je mémorise : -tié. | tié | té | tée
-Notre ami___ est solide. | hint=Je mémorise : -tié. | tié | té | tée
-Le loup n’a aucune pi___. | hint=Je mémorise : -tié. | tié | té | tée
-La moi___ de la classe est partie. | hint=Je mémorise : -tié. | tié | té | tée
-Elle a eu pi___ du petit chat. | hint=Je mémorise : -tié. | tié | té | tée
-Ils se serrent la main avec ami___. | hint=Je mémorise : -tié. | tié | té | tée
+Je te donne la moi___ de ma pomme. | hint=Un demi : est-ce une qualité ou un état ? | tié | té | tée
+Notre ami___ est solide. | hint=Pense à « un ami » : un mot à mémoriser. | tié | té | tée
+Le loup n’a aucune pi___. | hint=Le loup n’est pas touché : mot à mémoriser. | tié | té | tée
+La moi___ de la classe est partie. | hint=Une part sur deux : est-ce une qualité ? | tié | té | tée
+Elle a eu pi___ du petit chat. | hint=C’est un des trois noms à mémoriser. | tié | té | tée
+Ils se serrent la main avec ami___. | hint=Est-ce un nom en -té ou une exception ? | tié | té | tée
 -- seul
 La bouteille est à moi___ vide. | tié | té | tée
 Une belle ami___ est née. | tié | té | tée
@@ -180,12 +180,12 @@ La je___ est longue. | tée | té | tié
 — | fill= | ask=Pourquoi « la timidité » finit-il par -té ? | C’est une qualité ou un état : -té. | C’est un contenu ou une action : -tée. | C’est un nom féminin : -ée.
 == Les exceptions en -tée | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Contenu ou action : -tée. Qualité : -té.
 -- aide
-la por___ musicale | hint=Une portée : -tée, avec e. | tée | té | tié
-la curiosi___ | hint=Une qualité : -té. | té | tée | tié
-la clar___ | hint=Une qualité : -té. | té | tée | tié
-une po___ de légumes | hint=Le contenu d’un pot : une potée. | tée | té | tié
-un pâ___ de campagne | hint=Un nom masculin : -té. | té | tée | tié
-la san___ | hint=Un état : -té. | té | tée | tié
+la por___ musicale | hint=Les cinq lignes « portent » les notes. | tée | té | tié
+la curiosi___ | hint=Être curieux : qualité ou contenu ? | té | tée | tié
+la clar___ | hint=Être clair : qualité ou contenu ? | té | tée | tié
+une po___ de légumes | hint=Des légumes dans un pot : qualité ou contenu ? | tée | té | tié
+un pâ___ de campagne | hint=« un » : nom masculin ou féminin ? | té | tée | tié
+la san___ | hint=Être bien portant : état ou contenu ? | té | tée | tié
 -- seul
 la remon___ du ski | tée | té | tié
 l’ami___ | tié | té | tée
@@ -216,12 +216,12 @@ la pâ___ du chat | tée | té | tié
 — | fill= | ask=Pourquoi « la solidité » finit-il par -té ? | C’est une qualité ou un état : -té. | C’est un contenu ou une action : -tée. | C’est un nom féminin : -ée.
 == Je prouve | ch | hint=Je regarde le petit mot devant.
 -- aide
-un canapé | hint=Je regarde le petit mot : un. | ask=Pourquoi ce nom finit-il par -é ? | C’est un nom masculin : -é. | C’est un nom féminin : -ée. | C’est une qualité ou un état : -té.
-une fée | hint=Je regarde le petit mot : une. | ask=Pourquoi ce nom finit-il par -ée ? | C’est un nom féminin : -ée. | C’est un nom masculin : -é. | C’est une qualité ou un état : -té.
-la bonté | hint=Être bon : une qualité. | ask=Pourquoi ce nom finit-il par -té ? | C’est une qualité ou un état : -té. | C’est un contenu ou une action : -tée. | C’est un nom féminin : -ée.
-une assiettée | hint=Ce que contient une assiette. | ask=Pourquoi ce nom finit-il par -tée ? | C’est un contenu ou une action : -tée. | C’est une qualité ou un état : -té. | C’est un nom masculin : -é.
-un carré | hint=Je regarde le petit mot : un. | ask=Pourquoi ce nom finit-il par -é ? | C’est un nom masculin : -é. | C’est un nom féminin : -ée. | C’est une qualité ou un état : -té.
-une poupée | hint=Je regarde le petit mot : une. | ask=Pourquoi ce nom finit-il par -ée ? | C’est un nom féminin : -ée. | C’est un nom masculin : -é. | C’est une qualité ou un état : -té.
+un canapé | hint=Regarde le petit mot « un ». | ask=Pourquoi ce nom finit-il par -é ? | C’est un nom masculin : -é. | C’est un nom féminin : -ée. | C’est une qualité ou un état : -té.
+une fée | hint=Regarde le petit mot « une ». | ask=Pourquoi ce nom finit-il par -ée ? | C’est un nom féminin : -ée. | C’est un nom masculin : -é. | C’est une qualité ou un état : -té.
+la bonté | hint=De quel adjectif vient « bonté » ? | ask=Pourquoi ce nom finit-il par -té ? | C’est une qualité ou un état : -té. | C’est un contenu ou une action : -tée. | C’est un nom féminin : -ée.
+une assiettée | hint=Que trouve-t-on dans une assiettée ? | ask=Pourquoi ce nom finit-il par -tée ? | C’est un contenu ou une action : -tée. | C’est une qualité ou un état : -té. | C’est un nom masculin : -é.
+un carré | hint=Dis-tu « un » ou « une » ? Quel genre ? | ask=Pourquoi ce nom finit-il par -é ? | C’est un nom masculin : -é. | C’est un nom féminin : -ée. | C’est une qualité ou un état : -té.
+une poupée | hint=« une poupée » : quel est le genre du nom ? | ask=Pourquoi ce nom finit-il par -ée ? | C’est un nom féminin : -ée. | C’est un nom masculin : -é. | C’est une qualité ou un état : -té.
 -- seul
 le thé | ask=Pourquoi ce nom finit-il par -é ? | C’est un nom masculin : -é. | C’est un nom féminin : -ée. | C’est une qualité ou un état : -té.
 un degré | ask=Pourquoi ce nom finit-il par -é ? | C’est un nom masculin : -é. | C’est un nom féminin : -ée. | C’est une qualité ou un état : -té.

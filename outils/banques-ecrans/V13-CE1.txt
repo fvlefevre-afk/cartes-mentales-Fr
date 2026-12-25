@@ -37,12 +37,12 @@
 
 == Sens propre | ch | hint=Je me demande si l’image est vraie.
 -- aide
-— | ask=Sens propre ou sens figuré ? La fusée part vers la lune. | hint=Les mots disent exactement ce qui se passe. | sens propre | sens figuré
-— | ask=Sens propre ou sens figuré ? Le vélo roule sur la route. | hint=Les mots disent exactement ce qui se passe. | sens propre | sens figuré
-— | ask=Sens propre ou sens figuré ? Tom a la tête dans les nuages. | hint=C’est une image : ce n’est pas pour de vrai. | sens figuré | sens propre
-— | ask=Sens propre ou sens figuré ? Le maître a une voix de velours. | hint=C’est une image : ce n’est pas pour de vrai. | sens figuré | sens propre
-— | ask=Sens propre ou sens figuré ? Nous grimpons sur la montagne. | hint=Les mots disent exactement ce qui se passe. | sens propre | sens figuré
-— | ask=Sens propre ou sens figuré ? Le ciel est en colère ce soir. | hint=C’est une image : ce n’est pas pour de vrai. | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? La fusée part vers la lune. | hint=Une fusée peut-elle partir vers la lune ? | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Le vélo roule sur la route. | hint=Un vélo roule-t-il pour de vrai ? | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Tom a la tête dans les nuages. | hint=Sa tête touche-t-elle vraiment les nuages ? | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Le maître a une voix de velours. | hint=Une voix peut-elle être en velours ? | sens figuré | sens propre
+— | ask=Sens propre ou sens figuré ? Nous grimpons sur la montagne. | hint=Peut-on vraiment grimper sur une montagne ? | sens propre | sens figuré
+— | ask=Sens propre ou sens figuré ? Le ciel est en colère ce soir. | hint=Le ciel peut-il vraiment se fâcher ? | sens figuré | sens propre
 -- seul
 — | ask=Sens propre ou sens figuré ? Le chat joue avec une corde. | sens propre | sens figuré
 — | ask=Sens propre ou sens figuré ? Je caresse le cou de mon poney. | sens propre | sens figuré
@@ -74,12 +74,12 @@
 
 == Sens figuré | ch | hint=Je me demande si l’image est vraie.
 -- aide
-— | ask=Le vieux château a une histoire riche. — Que veut dire « riche » ici ? | hint=C’est une image. Il s’y est passé beaucoup d’événements. | pleine de choses | avec beaucoup d’argent | très chère
-— | ask=Cette idée a germé dans sa tête. — Que veut dire « germé » ici ? | hint=C’est une image. Au début, l’idée était toute petite. | elle est née peu à peu | elle a poussé comme une graine | elle a disparu
-— | ask=La foule gronde devant le stade. — Que veut dire « gronde » ici ? | hint=C’est une image. Les gens ne sont pas contents. | elle fait un bruit sourd de colère | elle punit | elle chante
-— | ask=Un torrent de larmes coule sur ses joues. — Que veut dire « torrent » ici ? | hint=C’est une image. Il pleure beaucoup. | une grande quantité | une rivière de montagne | une goutte
-— | ask=Une vague de froid arrive sur la France. — Que veut dire « vague » ici ? | hint=C’est une image. D’un seul coup, il fait froid partout. | une grande quantité qui arrive d’un coup | une vague de la mer | un nuage
-— | ask=La lune veille sur la ville. — Que veut dire « veille » ici ? | hint=C’est une image. On dirait qu’elle regarde les maisons. | elle semble surveiller | elle ne dort pas | elle se lève
+— | ask=Le vieux château a une histoire riche. — Que veut dire « riche » ici ? | hint=Il s’y est passé beaucoup d’événements. | pleine de choses | avec beaucoup d’argent | très chère
+— | ask=Cette idée a germé dans sa tête. — Que veut dire « germé » ici ? | hint=Au début, l’idée était toute petite. | elle est née peu à peu | elle a poussé comme une graine | elle a disparu
+— | ask=La foule gronde devant le stade. — Que veut dire « gronde » ici ? | hint=Les gens ne sont pas contents. | elle fait un bruit sourd de colère | elle punit | elle chante
+— | ask=Un torrent de larmes coule sur ses joues. — Que veut dire « torrent » ici ? | hint=Pleure-t-il un peu ou beaucoup ? | une grande quantité | une rivière de montagne | une goutte
+— | ask=Une vague de froid arrive sur la France. — Que veut dire « vague » ici ? | hint=D’un seul coup, il fait froid partout. | une grande quantité qui arrive d’un coup | une vague de la mer | un nuage
+— | ask=La lune veille sur la ville. — Que veut dire « veille » ici ? | hint=On dirait qu’elle regarde les maisons. | elle semble surveiller | elle ne dort pas | elle se lève
 -- seul
 — | ask=Lucas dévore son livre. — Que veut dire « dévore » ici ? | il le lit avec passion | il le mange | il le déchire
 — | ask=Les mots lui manquent. — Que veut dire « manquent » ici ? | il ne trouve pas quoi dire | il a perdu ses livres | il oublie son nom

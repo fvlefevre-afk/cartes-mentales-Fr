@@ -144,12 +144,12 @@ La chèvre broute au pied de la montagne. | ask=Ici, « au pied » veut dire… 
 Le menuisier a une scie aux dents pointues. | ask=Ici, « dents » veut dire… | des pointes de la scie | des dents de la bouche
 == La polysémie | ch
 -- aide
-Le chapeau du champignon est rouge. | ask=Ici, « chapeau » veut dire… | hint=Lis toute la phrase. | le haut du champignon | ce qu’on met sur la tête
-Les ailes du moulin tournent. | ask=Ici, « ailes » veut dire… | hint=Lis toute la phrase. | les grandes pales | les ailes d’un oiseau
-Le pied de la lampe est en bois. | ask=Ici, « pied » veut dire… | hint=Lis toute la phrase. | le bas qui soutient | la partie du corps
-Nous campons au pied de la montagne. | ask=Ici, « pied » veut dire… | hint=Lis toute la phrase. | le bas | la partie du corps
-Elle a une bonne oreille pour la musique. | ask=Ici, « oreille » veut dire… | hint=Lis toute la phrase. | la capacité à bien entendre | la partie du corps
-Le bras du fauteuil est usé. | ask=Ici, « bras » veut dire… | hint=Lis toute la phrase. | la partie où l’on pose le bras | la partie du corps
+Le chapeau du champignon est rouge. | ask=Ici, « chapeau » veut dire… | hint=De quelle partie du champignon parle-t-on ? | le haut du champignon | ce qu’on met sur la tête
+Les ailes du moulin tournent. | ask=Ici, « ailes » veut dire… | hint=Que fait tourner le vent ? | les grandes pales | les ailes d’un oiseau
+Le pied de la lampe est en bois. | ask=Ici, « pied » veut dire… | hint=Sur quoi la lampe est-elle posée ? | le bas qui soutient | la partie du corps
+Nous campons au pied de la montagne. | ask=Ici, « pied » veut dire… | hint=Une montagne a-t-elle des orteils ? | le bas | la partie du corps
+Elle a une bonne oreille pour la musique. | ask=Ici, « oreille » veut dire… | hint=Que fait-on avec ses oreilles ? | la capacité à bien entendre | la partie du corps
+Le bras du fauteuil est usé. | ask=Ici, « bras » veut dire… | hint=Où t’appuies-tu dans un fauteuil ? | la partie où l’on pose le bras | la partie du corps
 -- seul
 Le bras de la rivière est étroit. | ask=Ici, « bras » veut dire… | une partie de la rivière | la partie du corps
 La bouche du métro est fermée. | ask=Ici, « bouche » veut dire… | l’entrée | la partie du corps
@@ -216,12 +216,12 @@ Nous allons à la plage en ___. | mai | mais | mes
 Mon frère a ___ le vase en jouant. | cassé | casser | cassez
 == Homonyme ou synonyme ? | ch | ask=Ces deux mots sont… | hint=Même son ? Même sens ?
 -- aide
-pin · pain | hint=Même son, sens différent. | des homonymes | des synonymes | des contraires
-rapide · vif | hint=Sons différents, même sens. | des synonymes | des homonymes | des contraires
-ouvrir · fermer | hint=Sens opposé. | des contraires | des homonymes | des synonymes
-sel · selle | hint=Même son, sens différent. | des homonymes | des synonymes | des contraires
-beau · joli | hint=Sons différents, même sens. | des synonymes | des homonymes | des contraires
-lent · rapide | hint=Sens opposé. | des contraires | des homonymes | des synonymes
+pin · pain | hint=« pin » est un arbre. Et « pain » ? | des homonymes | des synonymes | des contraires
+rapide · vif | hint=Un coureur rapide est-il vif ? | des synonymes | des homonymes | des contraires
+ouvrir · fermer | hint=Peut-on ouvrir et fermer en même temps ? | des contraires | des homonymes | des synonymes
+sel · selle | hint=Le sel se mange. Et la selle ? | des homonymes | des synonymes | des contraires
+beau · joli | hint=Un beau dessin est-il joli ? | des synonymes | des homonymes | des contraires
+lent · rapide | hint=Une tortue lente est-elle rapide ? | des contraires | des homonymes | des synonymes
 -- seul
 cou · coup | des homonymes | des synonymes | des contraires
 champ · chant | des homonymes | des synonymes | des contraires
@@ -252,12 +252,12 @@ lourd · léger | des contraires | des homonymes | des synonymes
 jeune · vieux | des contraires | des homonymes | des synonymes
 == Homonymes ou polysémie ? | ch
 -- aide
-le sel de la mer · une selle de cheval | ask=Ce sont… | hint=Deux mots différents, même son. | deux homonymes | un mot polysémique
-la carte du monde · la carte à jouer | ask=« carte » est… | hint=Un seul mot qui a plusieurs sens. | un mot polysémique | deux homonymes
-un pain · un pin | ask=Ce sont… | hint=Deux mots différents, même son. | deux homonymes | un mot polysémique
-la queue du chat · la queue au cinéma | ask=« queue » est… | hint=Un seul mot qui a plusieurs sens. | un mot polysémique | deux homonymes
-un cou · un coup | ask=Ce sont… | hint=Deux mots différents, même son. | deux homonymes | un mot polysémique
-le pied de la table · mon pied | ask=« pied » est… | hint=Un seul mot qui a plusieurs sens. | un mot polysémique | deux homonymes
+le sel de la mer · une selle de cheval | ask=Ce sont… | hint=« sel » et « selle » : un seul mot ou deux ? | deux homonymes | un mot polysémique
+la carte du monde · la carte à jouer | ask=« carte » est… | hint=« carte » : a-t-il changé d’écriture ? | un mot polysémique | deux homonymes
+un pain · un pin | ask=Ce sont… | hint=« pain » et « pin » : un seul mot ou deux ? | deux homonymes | un mot polysémique
+la queue du chat · la queue au cinéma | ask=« queue » est… | hint=« queue » : a-t-il changé d’écriture ? | un mot polysémique | deux homonymes
+un cou · un coup | ask=Ce sont… | hint=« cou » et « coup » : un seul mot ou deux ? | deux homonymes | un mot polysémique
+le pied de la table · mon pied | ask=« pied » est… | hint=« pied » : est-ce le même mot les deux fois ? | un mot polysémique | deux homonymes
 -- seul
 un mètre · un maître | ask=Ce sont… | deux homonymes | un mot polysémique
 la feuille de l’arbre · la feuille de papier | ask=« feuille » est… | un mot polysémique | deux homonymes

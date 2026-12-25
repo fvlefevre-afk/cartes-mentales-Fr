@@ -1,11 +1,11 @@
 == Familier, courant ou soutenu ? | ch | ask=Ce mot est… | hint=Familier : entre copains. Courant : à l’école, avec tout le monde. Soutenu : dans les livres, dans les discours.
 -- aide
-une bagnole | hint=On le dit entre copains. | familier | courant | soutenu
-une voiture | hint=On le dit avec tout le monde. | courant | familier | soutenu
-dérober | hint=On le lit dans les contes : dérober un trésor. | soutenu | familier | courant
-un bouquin | hint=On le dit entre copains. | familier | courant | soutenu
-un livre | hint=On le dit avec tout le monde. | courant | familier | soutenu
-un ouvrage | hint=On le lit dans un texte soigné. | soutenu | courant | familier
+une bagnole | hint=Dirais-tu « une bagnole » à la directrice ? | familier | courant | soutenu
+une voiture | hint=À qui peux-tu dire « une voiture » ? | courant | familier | soutenu
+dérober | hint=Où lit-on « dérober un trésor » ? | soutenu | familier | courant
+un bouquin | hint=Dirais-tu « un bouquin » dans un exposé ? | familier | courant | soutenu
+un livre | hint=À qui peux-tu dire « un livre » ? | courant | familier | soutenu
+un ouvrage | hint=Dit-on « un ouvrage » dans la cour ? | soutenu | courant | familier
 -- seul
 un copain | familier | courant | soutenu
 un ami | courant | familier | soutenu
@@ -109,11 +109,11 @@ Je dis merci à la boulangère. → Merci, Madame, au revoir. | ask=Pourquoi ce 
 == Je trouve le mot soutenu | ch | ask=Quel mot soutenu veut dire la même chose ? | hint=Le mot soutenu est plus recherché : on le trouve dans les livres et les discours.
 -- aide
 une maison | hint=On la lit dans les contes : une belle… | une demeure | une baraque | une cabane
-avoir peur | hint=Un mot plus recherché pour « avoir peur ». | craindre | flipper | trembler de rire
+avoir peur | hint=« flipper » se dit entre copains. | craindre | flipper | trembler de rire
 un cheval | hint=Dans les contes de chevaliers. | un destrier | un canasson | un poney
-cacher | hint=Un mot plus recherché pour « cacher ». | dissimuler | planquer | cogner
-s’en aller | hint=Un mot plus recherché pour « partir ». | se retirer | se casser | filer
-s’habiller | hint=Un mot plus recherché pour « s’habiller ». | se vêtir | se fringuer | se saper
+cacher | hint=« planquer » se dit entre copains. | dissimuler | planquer | cogner
+s’en aller | hint=« se casser » se dit entre copains. | se retirer | se casser | filer
+s’habiller | hint=« se fringuer » se dit entre copains. | se vêtir | se fringuer | se saper
 -- seul
 manger | se restaurer | bouffer | grignoter
 dormir | sommeiller | pioncer | roupiller

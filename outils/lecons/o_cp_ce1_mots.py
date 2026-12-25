@@ -136,8 +136,8 @@ MUET_ADJ = [("un chat gri{s}", "grise"), ("un pull ver{t}", "verte"), ("un sac l
  ("un fromage frai{s}", "fraîche"), ("un drap blan{c}", "blanche"), ("un clown content", None), ("un pont étroit", None), ("un cri stri{d}ent", None), ("un vélo neu{f}", None)]
 MUET_ADJ = [(a, b) for a, b in MUET_ADJ if b]
 MUET_NOM = [("le lai{t}", "le laitier"), ("une den{t}", "le dentiste"), ("le spor{t}", "sportif"), ("le bor{d}", "border"), ("le chan{t}", "chanter"), ("un sau{t}", "sauter"),
- ("le galo{p}", "galoper"), ("un trico{t}", "tricoter"), ("le ri{z}", "la rizière"), ("un po{t}", "le potier"), ("le cho{c}olat", None), ("le ven{t}", "venteux"), ("le do{s}", "le dossier"),
- ("un tapi{s}", "tapisser"), ("un raba{t}", None), ("un ban{c}", "la banquette"), ("le retar{d}", "retarder"), ("le regar{d}", "regarder"), ("un bon{d}", "bondir"), ("le plom{b}", "le plombier"),
+ ("le galo{p}", "galoper"), ("un trico{t}", "tricoter"), ("le ri{z}", "la rizière"), ("un po{t}", "le potier"), ("le cho{c}olat", None), ("le ven{t}", "venteux"), ("le repo{s}", "se reposer"),
+ ("un tapi{s}", "tapisser"), ("un raba{t}", None), ("un cam{p}", "camper"), ("le retar{d}", "retarder"), ("le regar{d}", "regarder"), ("un bon{d}", "bondir"), ("le plom{b}", "le plombier"),
  ("un sanglo{t}", "sangloter"), ("le tro{t}", "trotter"), ("un ta{s}", "tasser"), ("un toi{t}", "la toiture"), ("un frui{t}", "fruitier"), ("le galo{p} du cheval", None), ("un mo{t}", None),
  ("un cha{t}", "la chatte"), ("un ra{t}", "le raton"), ("un éclai{r}", None), ("un ron{d}", "arrondir"), ("le respec{t}", None),
  ("un bavar{d}", None), ("un goû{t}", "goûter"), ("un clou", None), ("un bou{t}", None), ("un débu{t}", "débuter"), ("un concer{t}", None), ("un parfu{m}", None), ("un poin{g}", None),

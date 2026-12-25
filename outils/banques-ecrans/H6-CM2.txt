@@ -1,11 +1,11 @@
 == son : à lui, à elle | ch | ask=Complète avec le bon mot. | fill=circ | hint=Une seule chose à lui ou à elle : son.
 -- aide
-Paul mange ___ goûter. | hint=Un goûter, à lui : son. | son | ses | mes
-Nina cherche ___ manteau. | hint=Un manteau, à elle : son. | son | ses | mes
-Le chat lèche ___ pattes. | hint=Plusieurs pattes, au chat : ses. | ses | son | mes
-Hugo appelle ___ frère. | hint=Un frère, à lui : son. | son | ses | mes
-Je range ___ poupées. | hint=Plusieurs poupées, à moi : mes. | mes | son | ses
-Le roi s’assoit sur ___ trône. | hint=Un trône, au roi : son. | son | ses | mes
+Paul mange ___ goûter. | hint=Combien de goûters ? À qui ? | son | ses | mes
+Nina cherche ___ manteau. | hint=Un manteau ou plusieurs ? | son | ses | mes
+Le chat lèche ___ pattes. | hint=Combien de pattes ? Regarde la fin du nom. | ses | son | mes
+Hugo appelle ___ frère. | hint=Un frère ou plusieurs ? À qui ? | son | ses | mes
+Je range ___ poupées. | hint=« Je » : les poupées sont à qui ? | mes | son | ses
+Le roi s’assoit sur ___ trône. | hint=Le roi a-t-il un ou plusieurs trônes ? | son | ses | mes
 -- seul
 Inès dessine ___ portrait. | son | ses | mes
 Le bébé jette ___ jouets. | hint=Plusieurs jouets, à lui : ses. | ses | son | mes
@@ -36,12 +36,12 @@ Je brosse ___ chevaux. | hint=Plusieurs chevaux, à moi : mes. | mes | son | ses
 Le peintre lave ___ pinceau. | son | ses | mes
 == ses : plusieurs choses | ch | ask=Complète : c’est à celui qui fait l’action. | fill=circ | hint=Plusieurs choses à lui ou à elle : ses.
 -- aide
-Paul lace ___ chaussures. | hint=Plusieurs chaussures, à lui : ses. | ses | son | mes
-Nina lave ___ mains. | hint=Deux mains, à elle : ses. | ses | son | mes
-Le lapin mange ___ repas. | hint=Un seul repas, au lapin : son. | son | ses | mes
-Hugo invite ___ cousins. | hint=Plusieurs cousins, à lui : ses. | ses | son | mes
-J’arrose ___ salades. | hint=Plusieurs salades, à moi : mes. | mes | ses | son
-Le chat sort ___ griffes. | hint=Des griffes, au chat : ses. | ses | son | mes
+Paul lace ___ chaussures. | hint=Combien de chaussures lace-t-il ? | ses | son | mes
+Nina lave ___ mains. | hint=Lave-t-elle une main ou les deux ? | ses | son | mes
+Le lapin mange ___ repas. | hint=« repas » finit toujours par s : combien ici ? | son | ses | mes
+Hugo invite ___ cousins. | hint=Un cousin ou plusieurs ? | ses | son | mes
+J’arrose ___ salades. | hint=« J’ » : les salades sont à qui ? | mes | ses | son
+Le chat sort ___ griffes. | hint=Le chat a-t-il une ou plusieurs griffes ? | ses | son | mes
 -- seul
 Inès brosse ___ cheveux. | ses | son | mes
 Le bébé réclame ___ lait. | hint=Un seul lait, au bébé : son. | son | ses | mes
@@ -72,12 +72,12 @@ Je plie ___ serviettes. | hint=Plusieurs serviettes, à moi : mes. | mes | ses |
 Le peintre lave ___ pinceaux. | ses | son | mes
 == mes : à moi | ch | ask=Complète : c’est à celui qui fait l’action. | fill=circ | hint=Plusieurs choses à moi : mes.
 -- aide
-Je lace ___ chaussures. | hint=Plusieurs chaussures, à moi : mes. | mes | son | ses
-Léo lave ___ genoux. | hint=Deux genoux, à lui : ses. | ses | mes | son
-J’appelle ___ copains. | hint=Plusieurs copains, à moi : mes. | mes | son | ses
-Je mets ___ lunettes. | hint=Des lunettes, à moi : mes. | mes | son | ses
-Elle brosse ___ blouson. | hint=Un seul blouson, à elle : son. | son | mes | ses
-J’enfile ___ chaussettes. | hint=Des chaussettes, à moi : mes. | mes | son | ses
+Je lace ___ chaussures. | hint=« Je » : les chaussures sont à qui ? | mes | son | ses
+Léo lave ___ genoux. | hint=Les genoux sont à Léo : combien ? | ses | mes | son
+J’appelle ___ copains. | hint=Les copains de qui ? Combien ? | mes | son | ses
+Je mets ___ lunettes. | hint=Les lunettes de qui ? | mes | son | ses
+Elle brosse ___ blouson. | hint=Combien de blousons ? À qui ? | son | mes | ses
+J’enfile ___ chaussettes. | hint=Qui parle ? À qui sont les chaussettes ? | mes | son | ses
 -- seul
 Je cherche ___ clés. | mes | son | ses
 Tom vide ___ tiroirs. | hint=Plusieurs tiroirs, à lui : ses. | ses | mes | son
@@ -108,12 +108,12 @@ Elle prête ___ ballon. | hint=Un seul ballon, à elle : son. | son | mes | ses
 Je retrouve ___ copines. | mes | son | ses
 == Un ou plusieurs ? | ch | ask=Complète avec le bon mot. | fill=circ | hint=Un seul : mon, ton, son, notre, leur ; plusieurs : mes, tes, ses, nos, leurs.
 -- aide
-Tu cherches ___ chaussons. | hint=Plusieurs chaussons à toi : tes. | tes | ton | ta
-Nous lavons ___ voiture. | hint=Une seule voiture à nous : notre. | notre | nos | nous
-Ils promènent ___ chiens. | hint=Plusieurs chiens à eux : leurs. | leurs | leur | son
-Nous rangeons ___ jouets. | hint=Plusieurs jouets à nous : nos. | nos | notre | nous
-Ils réparent ___ toit. | hint=Un seul toit à eux : leur. | leur | leurs | les
-Tu manges ___ soupe. | hint=Une seule soupe à toi : ta. | ta | tes | ton
+Tu cherches ___ chaussons. | hint=Combien de chaussons ? Regarde la fin du nom. | tes | ton | ta
+Nous lavons ___ voiture. | hint=Combien de voitures avons-nous ? | notre | nos | nous
+Ils promènent ___ chiens. | hint=Combien de chiens ont-ils ? | leurs | leur | son
+Nous rangeons ___ jouets. | hint=« jouets » : un seul ou plusieurs ? | nos | notre | nous
+Ils réparent ___ toit. | hint=Combien de toits ? Regarde la fin du nom. | leur | leurs | les
+Tu manges ___ soupe. | hint=« soupe » : masculin ou féminin ? | ta | tes | ton
 -- seul
 Tu ouvres ___ cadeaux. | tes | ton | ta
 Nous attendons ___ maîtresse. | notre | nos | nous
@@ -144,12 +144,12 @@ Ils aiment ___ jardin. | leur | leurs | les
 Tu finis ___ assiette. | ton | tes | ta
 == À qui ? Combien ? | ch | ask=Complète : c’est à celui qui fait l’action. | fill=circ | hint=À qui ? Combien ? À lui ou à elle : son, ses ; à moi : mes.
 -- aide
-Moi, je cherche ___ chaussons. | hint=À moi, plusieurs : mes. | mes | son | ses
-Paul cherche ___ ballon. | hint=À lui, un seul : son. | son | ses | mes
-Nina cherche ___ lunettes. | hint=À elle, plusieurs : ses. | ses | son | mes
-Moi, j’arrose ___ tomates. | hint=À moi, plusieurs : mes. | mes | son | ses
-Le loup montre ___ dents. | hint=Au loup, plusieurs : ses. | ses | son | mes
-Hugo boit ___ chocolat. | hint=À lui, un seul : son. | son | ses | mes
+Moi, je cherche ___ chaussons. | hint=« Moi, je » : et combien de chaussons ? | mes | son | ses
+Paul cherche ___ ballon. | hint=Combien de ballons Paul cherche-t-il ? | son | ses | mes
+Nina cherche ___ lunettes. | hint=Les lunettes de Nina : regarde la fin du nom. | ses | son | mes
+Moi, j’arrose ___ tomates. | hint=À qui sont les tomates ? Regarde « Moi ». | mes | son | ses
+Le loup montre ___ dents. | hint=À qui sont les dents ? Combien ? | ses | son | mes
+Hugo boit ___ chocolat. | hint=« chocolat » : singulier ou pluriel ? | son | ses | mes
 -- seul
 Je mets ___ bottes. | mes | son | ses
 Il cherche ___ portefeuille. | son | ses | mes
@@ -180,12 +180,12 @@ Le maître ouvre ___ classeur. | son | ses | mes
 Zoé vide ___ poches. | ses | son | mes
 == quel s’accorde | ch | ask=Complète. | fill=circ
 -- aide
-___ jolie maison ! | hint=maison : féminin singulier. | Quelle | Quel | Quelles
-___ livres as-tu lus ? | hint=livres : masculin pluriel. | Quels | Quel | Quelles
-___ heure est-il ? | hint=heure : féminin singulier. | Quelle | Quel | Quels
-___ temps fait-il ? | hint=temps : masculin singulier. | Quel | Quelle | Quels
-___ vives couleurs ! | hint=couleurs : féminin pluriel. | Quelles | Quels | Quelle
-___ sport pratiques-tu ? | hint=sport : masculin singulier. | Quel | Quelle | Quels
+___ jolie maison ! | hint=« maison » : masculin ou féminin ? | Quelle | Quel | Quelles
+___ livres as-tu lus ? | hint=« livres » : dis-tu « un » ou « une » ? Combien ? | Quels | Quel | Quelles
+___ heure est-il ? | hint=« heure » : dis-tu « un » ou « une » ? | Quelle | Quel | Quels
+___ temps fait-il ? | hint=« temps » finit par s même au singulier. | Quel | Quelle | Quels
+___ vives couleurs ! | hint=Cherche le nom : « couleurs ». Quel genre ? | Quelles | Quels | Quelle
+___ sport pratiques-tu ? | hint=« sport » : masculin ou féminin ? | Quel | Quelle | Quels
 -- seul
 ___ chaussures vas-tu mettre ? | Quelles | Quels | Quelle
 ___ bonne idée ! | Quelle | Quel | Quelles
@@ -216,12 +216,12 @@ ___ dessert veux-tu ? | hint=dessert : masculin singulier. | Quel | Quelle | Que
 ___ vacances ! | hint=vacances : féminin pluriel. | Quelles | Quels | Quelle
 == Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Je vérifie chaque mot.
 -- aide
-Elle raconte ___ histoire. | hint=« une histoire » commence par une voyelle : son. | son | sa | ses
-Il lève ___ épaules. | hint=Deux épaules : ses. | ses | son | sa
-Je lave ___ assiette. | hint=« une assiette » commence par une voyelle : mon. | mon | ma | mes
-Il nettoie ___ oreille. | hint=« une oreille » commence par une voyelle : son. | son | sa | ses
-J’ai fini ___ exercices. | hint=Plusieurs exercices à moi : mes. | mes | mon | ma
-Elle dit ___ adresse. | hint=« une adresse » commence par une voyelle : son. | son | sa | ses
+Elle raconte ___ histoire. | hint=« histoire » : le h est muet, puis une voyelle. | son | sa | ses
+Il lève ___ épaules. | hint=Combien d’épaules lève-t-il ? | ses | son | sa
+Je lave ___ assiette. | hint=« assiette » : regarde la première lettre. | mon | ma | mes
+Il nettoie ___ oreille. | hint=« oreille » est féminin, mais commence par o. | son | sa | ses
+J’ai fini ___ exercices. | hint=Combien d’exercices ai-je finis ? | mes | mon | ma
+Elle dit ___ adresse. | hint=« adresse » : voyelle ou consonne au début ? | son | sa | ses
 -- seul
 Elle mange ___ orange. | son | sa | ses
 Il dessine ___ étoile. | son | sa | ses

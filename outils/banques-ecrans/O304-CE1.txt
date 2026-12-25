@@ -1,11 +1,11 @@
 == J’écris chaque son | ch | ask=Quelle lettre manque ? | hint=Je dis le mot lentement, son par son. | fill=hl
 -- aide
-un ar___re | hint=J’entends « b ». Il a des feuilles. | b | d | p
-la ri___ière | hint=J’entends « v ». L’eau coule. | v | f | b
-une pa___e | hint=J’entends « j » : devant e, j’écris g. C’est dans un livre. | g | v | r
-un doc___eur | hint=J’entends « t ». Il soigne. | t | d | p
-le jar___in | hint=J’entends « d ». Il y pousse des fleurs. | d | t | b
-la ca___te | hint=J’entends « r ». Elle montre la route. | r | l | n
+un ar___re | hint=Il a des feuilles. Dis le mot lentement. | b | d | p
+la ri___ière | hint=L’eau y coule. Dis le mot lentement. | v | f | b
+une pa___e | hint=Elle est dans un livre. Dis le mot. | g | v | r
+un doc___eur | hint=Il soigne les malades. Dis le mot. | t | d | p
+le jar___in | hint=Il y pousse des fleurs. Dis le mot. | d | t | b
+la ca___te | hint=Elle montre la route. Dis le mot. | r | l | n
 -- seul
 la vi___le | l | r | n
 un vil___age | l | r | n
@@ -37,12 +37,12 @@ une rivière | ask=Quel signe y a-t-il sur le premier e ? | fill= | hint=J’ent
 
 == Les sons à deux ou trois lettres | ch | ask=Que faut-il écrire ? | hint=Je dis le mot et j’écoute le son qui manque. | fill=hl
 -- aide
-le s___r | hint=J’entends « oi », comme dans « roi ». La nuit arrive. | oi | ou | on
-une fl___r | hint=J’entends « eu », comme dans « peur ». Elle sent bon. | eu | ou | oi
-un j___r | hint=J’entends « ou », comme dans « loup ». Il y en a sept dans la semaine. | ou | eu | oi
-un lap___ | hint=J’entends « in », comme dans « main ». C’est un animal. | in | on | an
-une mais___ | hint=J’entends « on », comme dans « pont ». J’y habite. | on | in | an
-un vol___r | hint=J’entends « eu », comme dans « peur ». La police le cherche. | eu | ou | oi
+le s___r | hint=La nuit arrive. Pense à « roi ». | oi | ou | on
+une fl___r | hint=Elle sent bon. Pense à « peur ». | eu | ou | oi
+un j___r | hint=Il y en a sept par semaine. Pense à « loup ». | ou | eu | oi
+un lap___ | hint=C’est un animal. Pense à « matin ». | in | on | an
+une mais___ | hint=J’y habite. Pense à « pont ». | on | in | an
+un vol___r | hint=La police le cherche. Pense à « peur ». | eu | ou | oi
 -- seul
 le r___ du château | oi | ou | eu
 la coul___r | eu | ou | oi

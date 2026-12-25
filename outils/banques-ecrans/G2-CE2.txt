@@ -1,11 +1,11 @@
 == Elle raconte, elle informe | ty
 -- aide
-Ce matin, ma sœur a préparé un gâteau pour toute la famille. | déclarative
-Les dauphins vivent dans la mer. | déclarative
-Notre école se trouve à côté de la mairie. | déclarative
-ch: — | ask=Quelle phrase est déclarative ? | hint=Elle raconte ou elle informe. | Les élèves de CE2 visitent le musée de la ville. | À quelle heure ta sœur rentre-t-elle de l’école ? | Écoute bien les consignes avant de commencer l’exercice.
-Le facteur passe tous les jours à dix heures. | déclarative
-ch: — | ask=Quelle phrase est déclarative ? | hint=Elle raconte ou elle informe. | Mon oncle travaille dans une boulangerie. | Où travaille ton oncle ? | Va voir ton oncle à la boulangerie.
+Ce matin, ma sœur a préparé un gâteau pour toute la famille. | hint=Regarde le point à la fin. | déclarative
+Les dauphins vivent dans la mer. | hint=Cette phrase t’apprend-elle quelque chose ? | déclarative
+Notre école se trouve à côté de la mairie. | hint=Demande-t-on où est l’école, ou le dit-on ? | déclarative
+ch: — | ask=Quelle phrase est déclarative ? | hint=Écarte la question, puis l’ordre. | Les élèves de CE2 visitent le musée de la ville. | À quelle heure ta sœur rentre-t-elle de l’école ? | Écoute bien les consignes avant de commencer l’exercice.
+Le facteur passe tous les jours à dix heures. | hint=Te demande-t-on de faire quelque chose ? | déclarative
+ch: — | ask=Quelle phrase est déclarative ? | hint=Laquelle t’apprend quelque chose sur l’oncle ? | Mon oncle travaille dans une boulangerie. | Où travaille ton oncle ? | Va voir ton oncle à la boulangerie.
 -- seul
 Le train de Lyon arrive à quinze heures. | déclarative
 Les hérissons dorment tout l’hiver. | déclarative
@@ -36,12 +36,12 @@ Combien coûte ce livre ? | interrogative
 Ma voisine élève des moutons. | déclarative
 == Majuscule et point | ch | ask=Complète avec le bon signe. | hint=Une majuscule au début et un point à la fin. | fill=hl
 -- aide
-Ce matin, ma sœur a préparé un gâteau___ | . | ? | !
-Mon grand-père cultive des tomates dans son jardin___ | . | ? | !
-___es oiseaux construisent leur nid au printemps. | ask=Complète avec la bonne lettre. | hint=Une phrase commence par une majuscule. | L | l
-Le soleil se couche derrière la colline___ | . | ? | !
-___otre classe part en sortie demain. | ask=Complète avec la bonne lettre. | hint=Une phrase commence par une majuscule. | N | n
-Les enfants du quartier font du vélo___ | . | ? | !
+Ce matin, ma sœur a préparé un gâteau___ | hint=Pose-t-on une question sur le gâteau ? | . | ? | !
+Mon grand-père cultive des tomates dans son jardin___ | hint=Lis à voix haute : ta voix descend-elle ? | . | ? | !
+___es oiseaux construisent leur nid au printemps. | ask=Complète avec la bonne lettre. | hint=Où est placé ce mot dans la phrase ? | L | l
+Le soleil se couche derrière la colline___ | hint=La phrase décrit-elle ou demande-t-elle ? | . | ? | !
+___otre classe part en sortie demain. | ask=Complète avec la bonne lettre. | hint=C’est le premier mot de la phrase. | N | n
+Les enfants du quartier font du vélo___ | hint=Te pose-t-on une question sur les enfants ? | . | ? | !
 -- seul
 Pendant les vacances, nous irons chez nos cousins___ | . | ? | !
 Le train de Lyon arrive à quinze heures___ | . | ? | !
@@ -72,12 +72,12 @@ Le soleil brille. Les oiseaux chantent. | ask=Combien de phrases y a-t-il ? | hi
 Le bébé joue. Papa prépare le repas. Maman lit. | ask=Combien de phrases y a-t-il ? | hint=Une phrase commence par une majuscule et finit par un point. | fill= | 3 | 2 | 1
 == Je reconnais une déclarative | ty | hint=Elle raconte : déclarative. Une question : interrogative. Un ordre : impérative.
 -- aide
-Mon grand-père cultive des tomates dans son jardin. | déclarative
-Tes cousins viennent-ils chez nous pendant les vacances ? | interrogative
-Apporte ton cahier de textes demain matin. | impérative
-Les hirondelles partent en Afrique à l’automne. | déclarative
-ch: — | ask=Quelle phrase est déclarative ? | hint=Elle raconte ou elle informe. | La boulangère vend du pain frais tous les matins. | Pourquoi les oiseaux migrent-ils en automne ? | Fermez vos cahiers avant de sortir.
-Pourquoi la mer est-elle salée ? | interrogative
+Mon grand-père cultive des tomates dans son jardin. | hint=Demande-t-on quelque chose à grand-père ? | déclarative
+Tes cousins viennent-ils chez nous pendant les vacances ? | hint=Regarde le point à la fin. | interrogative
+Apporte ton cahier de textes demain matin. | hint=Qui apporte ? Le sujet est-il écrit ? | impérative
+Les hirondelles partent en Afrique à l’automne. | hint=Attend-on une réponse ou une action ? | déclarative
+ch: — | ask=Quelle phrase est déclarative ? | hint=Laquelle ne demande rien à personne ? | La boulangère vend du pain frais tous les matins. | Pourquoi les oiseaux migrent-ils en automne ? | Fermez vos cahiers avant de sortir.
+Pourquoi la mer est-elle salée ? | hint=Regarde le premier mot. | interrogative
 -- seul
 Pendant les vacances, nous irons chez nos cousins. | déclarative
 ch: — | ask=Quelle phrase est déclarative ? | hint=Elle raconte ou elle informe. | Le train de Lyon arrive à quinze heures. | Tes amis viennent-ils chez nous ? | Apporte ton cahier demain matin.
@@ -109,11 +109,11 @@ Le maître lit une poésie à la classe. | déclarative
 == Les guillemets du dialogue | x | ask=Clique sur les paroles. | hint=Les paroles sont entre guillemets.
 -- aide
 Papa appelle : <« Le dîner est prêt ! »> | hint=Ce que dit Papa est entre guillemets.
-ch: Le maître annonce ___ « Rangez vos affaires. » | fill=hl | ask=Complète avec le bon signe. | hint=Avant les paroles : deux-points. | : | . | ?
+ch: Le maître annonce ___ « Rangez vos affaires. » | fill=hl | ask=Complète avec le bon signe. | hint=Qu’écrit-on juste avant les paroles ? | : | . | ?
 Ma sœur chuchote : <« Le bébé dort. »> | hint=Ce qu’elle chuchote est entre guillemets.
-ch: Le boulanger répond ___ « Il reste trois baguettes. » | fill=hl | ask=Complète avec le bon signe. | hint=Deux-points, puis guillemets. | : | , | .
+ch: Le boulanger répond ___ « Il reste trois baguettes. » | fill=hl | ask=Complète avec le bon signe. | hint=Le boulanger va parler : que met-on avant ? | : | , | .
 Nina s’écrie : <« J’ai gagné ! »> | hint=Ses paroles commencent après « et finissent avant ».
-ch: Le pompier explique : ___ Ne touchez pas au feu. » | fill=hl | ask=Complète avec le bon signe. | hint=Les paroles s’ouvrent avec un guillemet. | « | » | :
+ch: Le pompier explique : ___ Ne touchez pas au feu. » | fill=hl | ask=Complète avec le bon signe. | hint=Les paroles commencent-elles ou finissent-elles ? | « | » | :
 -- seul
 Mamie propose : <« Veux-tu une crêpe ? »>
 Le chauffeur du car annonce : <« Nous arrivons. »>
@@ -144,12 +144,12 @@ ch: Le guide répète : « Restez près de moi. » | ask=Quels mots sont entre g
 ch: Le vendeur annonce : « Le magasin ferme. » | ask=Quel signe annonce les paroles ? | hint=Il est juste avant le premier guillemet. | les deux-points | le point | le point d’exclamation
 == Les mots qui questionnent | ch | ask=Quel mot interrogatif complète la question ? Réponse : « {x} » | hint=Regarde la réponse : un lieu, un moment, une personne, une manière, une cause, une quantité ? | fill=pr
 -- aide
-___ les élèves partent-ils en classe de neige ? | x=En février. | Quand | Où | Comment
-___ a gagné le concours de dessin ? | x=Ma voisine. | Qui | Quand | Pourquoi
-___ de billes ton frère possède-t-il ? | x=Une trentaine. | Combien | Où | Qui
-___ vas-tu fêter ton anniversaire ? | x=Chez mes grands-parents. | Où | Qui | Pourquoi
-___ ris-tu ? | x=Parce que ton histoire est drôle. | Pourquoi | Comment | Où
-___ fabrique-t-on le pain ? | x=Avec de la farine, de l’eau et du sel. | Comment | Quand | Qui
+___ les élèves partent-ils en classe de neige ? | x=En février. | hint=« En février » : lieu, moment ou manière ? | Quand | Où | Comment
+___ a gagné le concours de dessin ? | x=Ma voisine. | hint=« Ma voisine » : personne, moment ou cause ? | Qui | Quand | Pourquoi
+___ de billes ton frère possède-t-il ? | x=Une trentaine. | hint=« Une trentaine » : un lieu ou un nombre ? | Combien | Où | Qui
+___ vas-tu fêter ton anniversaire ? | x=Chez mes grands-parents. | hint=« Chez » : un lieu, une personne, une cause ? | Où | Qui | Pourquoi
+___ ris-tu ? | x=Parce que ton histoire est drôle. | hint=La réponse commence par « parce que ». | Pourquoi | Comment | Où
+___ fabrique-t-on le pain ? | x=Avec de la farine, de l’eau et du sel. | hint=La réponse dit-elle le moment ou la manière ? | Comment | Quand | Qui
 -- seul
 ___ part le car pour la piscine ? | x=À huit heures. | Quand | Combien | Qui
 ___ se trouve la bibliothèque ? | x=Derrière la mairie. | Où | Quand | Comment
@@ -180,12 +180,12 @@ ___ le bébé pleure-t-il ? | x=Parce qu’il a faim. | Pourquoi | Combien | Où
 ___ fais-tu pour siffler ? | x=Je mets deux doigts dans la bouche. | Comment | Quand | Qui
 == La phrase interrogative | ch | ask=Complète avec le bon signe. | hint=C’est une question : un point d’interrogation. | fill=hl
 -- aide
-Est-ce que ton frère aime les épinards ___ | ? | . | !
-Où as-tu rangé tes chaussures ___ | ? | . | !
-ch: Quand part le train pour Paris | fill= | ask=Quel point faut-il à la fin ? | hint=Quand… : c’est une question. | ? | . | !
-ty: Est-ce que la piscine est ouverte ? | interrogative | hint=« Est-ce que » et un point d’interrogation : une question.
-Est-ce que vous avez fini vos exercices ___ | hint=« Est-ce que » annonce une question. | ? | . | !
-ty: Pourquoi le ciel est-il bleu ? | interrogative | hint=Pourquoi… ? : une question.
+Est-ce que ton frère aime les épinards ___ | hint=Lis le tout début de la phrase. | ? | . | !
+Où as-tu rangé tes chaussures ___ | hint=Attend-on une réponse sur les chaussures ? | ? | . | !
+ch: Quand part le train pour Paris | fill= | ask=Quel point faut-il à la fin ? | hint=Quel mot commence la phrase ? | ? | . | !
+ty: Est-ce que la piscine est ouverte ? | interrogative | hint=Regarde le point à la fin.
+Est-ce que vous avez fini vos exercices ___ | hint=Peux-tu répondre par oui ou par non ? | ? | . | !
+ty: Pourquoi le ciel est-il bleu ? | interrogative | hint=À quoi sert le mot « pourquoi » ?
 -- seul
 Est-ce que les chats aiment l’eau ___ | ? | . | !
 Combien de frères as-tu ___ | ? | . | !
@@ -216,12 +216,12 @@ ch: — | fill= | ask=Quelle phrase est interrogative ? | hint=Elle pose une que
 ty: Ferme la porte du garage. | impérative
 == Un ordre, un conseil | ty | hint=C’est un ordre ou un conseil, sans sujet écrit.
 -- aide
-Lisez le texte à voix basse puis répondez aux questions. | impérative
+Lisez le texte à voix basse puis répondez aux questions. | hint=Cherche le sujet de « lisez ». | impérative
 ch: — | ask=Quelle phrase est impérative ? | hint=Cherche la phrase sans sujet écrit. | Prends ton manteau, il fait très froid dehors. | Mon grand-père cultive des tomates dans son jardin. | À quelle heure ta sœur rentre-t-elle de l’école ?
-x: <Mets> ton bonnet avant de sortir. | ask=Clique sur le verbe de cette phrase impérative. | hint=Le verbe est au début, sans sujet.
+x: <Mets> ton bonnet avant de sortir. | ask=Clique sur le verbe de cette phrase impérative. | hint=Quel mot dit quoi faire avec le bonnet ?
 Tu prends le bus avec ta sœur. | déclarative | hint=Y a-t-il un sujet écrit ?
-Apporte ton cahier de textes demain matin, s’il te plaît. | impérative
-Buvez de l’eau pendant la course. | impérative
+Apporte ton cahier de textes demain matin, s’il te plaît. | hint=Te demande-t-on de faire quelque chose ? | impérative
+Buvez de l’eau pendant la course. | hint=Est-ce qu’on raconte ou qu’on conseille ? | impérative
 -- seul
 Lisez la consigne deux fois. | impérative
 Mangeons des fruits au goûter. | impérative
@@ -252,12 +252,12 @@ ch: — | ask=Quelle phrase est impérative ? | hint=Cherche la phrase sans suje
 Tu finis ton assiette ? | interrogative | hint=Y a-t-il un sujet écrit ? Un point d’interrogation ?
 == Tu, nous, vous | ordre
 -- aide
-___ toutes les fenêtres avant de partir. | tu | Vérifie | Vérifiez | Vérifions
-___ les crayons dans la trousse. | nous | Rangeons | Rangez | Range
-___ attentivement la consigne. | vous | Écoutez | Écoutons | Écoute
-___ ton écharpe, il fait froid. | tu | Prends | Prenez | Prenons
-___ tous la chanson de Noël. | nous | Chantons | Chantez | Chante
-___ vos mains avant le repas. | vous | Lavez | Lavons | Lave
+___ toutes les fenêtres avant de partir. | hint=Tu parles à une seule personne. | tu | Vérifie | Vérifiez | Vérifions
+___ les crayons dans la trousse. | hint=Commence par « nous », puis efface-le. | nous | Rangeons | Rangez | Range
+___ attentivement la consigne. | hint=Quelle terminaison va avec « vous » ? | vous | Écoutez | Écoutons | Écoute
+___ ton écharpe, il fait froid. | hint=Que dirais-tu à un seul ami ? | tu | Prends | Prenez | Prenons
+___ tous la chanson de Noël. | hint=Tu chantes aussi, avec les autres. | nous | Chantons | Chantez | Chante
+___ vos mains avant le repas. | hint=Tu parles à plusieurs personnes. | vous | Lavez | Lavons | Lave
 -- seul
 ___ le texte à voix haute. | tu | Lis | Lisez | Lisons
 ___ vite, le bus arrive ! | nous | Courons | Courez | Cours
@@ -288,12 +288,12 @@ ___ la musique tous les deux. | nous | Écoutons | Écoutez | Écoute
 ___ vos cahiers de dessin. | vous | Sortez | Sortons | Sors
 == Je transforme en ordre | ch | ask=Je donne l’ordre : je complète. | hint=Pas de sujet écrit : le verbe commence la phrase. | fill=hl
 -- aide
-Tu prends tes affaires de sport. / ___ tes affaires de sport. | Prends | Tu prends
-Vous prenez vos cahiers de mathématiques. / ___ vos cahiers de mathématiques. | Prenez | Vous prenez
-Tu écoutes bien la consigne. / ___ bien la consigne. | Écoute | Tu écoutes
-Nous partons à neuf heures. / ___ à neuf heures. | Partons | Nous partons
-Tu manges ta pomme. / ___ ta pomme. | Mange | Tu manges
-Vous lavez le pinceau. / ___ le pinceau. | Lavez | Vous lavez
+Tu prends tes affaires de sport. / ___ tes affaires de sport. | hint=Quel petit mot enlèves-tu ? | Prends | Tu prends
+Vous prenez vos cahiers de mathématiques. / ___ vos cahiers de mathématiques. | hint=Dans un ordre, écrit-on « vous » ? | Prenez | Vous prenez
+Tu écoutes bien la consigne. / ___ bien la consigne. | hint=Commence directement par l’action. | Écoute | Tu écoutes
+Nous partons à neuf heures. / ___ à neuf heures. | hint=Cherche le sujet et barre-le. | Partons | Nous partons
+Tu manges ta pomme. / ___ ta pomme. | hint=Que dirais-tu à ton petit frère ? | Mange | Tu manges
+Vous lavez le pinceau. / ___ le pinceau. | hint=Par quelle sorte de mot commence un ordre ? | Lavez | Vous lavez
 -- seul
 Tu finis ton dessin. / ___ ton dessin. | Finis | Tu finis
 Nous chantons plus fort. / ___ plus fort. | Chantons | Nous chantons
@@ -324,12 +324,12 @@ Tu lis la suite. / ___ la suite. | fill=v | Lis | Tu lis
 Vous allumez la lampe. / ___ la lampe. | fill=v | Allumez | Vous allumez
 == Elle affirme | forme | hint=Y a-t-il ne… pas autour du verbe ?
 -- aide
-Mon frère mange des épinards. | affirmative
-Les élèves ne jouent pas dans la cour. | négative
+Mon frère mange des épinards. | hint=Y a-t-il « ne » devant « mange » ? | affirmative
+Les élèves ne jouent pas dans la cour. | hint=Regarde autour du verbe « jouent ». | négative
 ch: — | ask=Quelle phrase est négative ? | hint=Cherche les deux mots qui encadrent le verbe. | Elle n’écoute pas la radio le soir. | Le chat monte sur la table. | Tu ouvres la fenêtre en hiver.
-Nous partons en vacances demain. | affirmative
-Je ne connais pas cette chanson. | négative
-ch: — | ask=Quelle phrase est affirmative ? | hint=Pas de négation autour du verbe. | Le bébé boit son biberon. | Le bébé ne boit pas son biberon. | Le bébé ne boit jamais de lait.
+Nous partons en vacances demain. | hint=Regarde avant et après « partons ». | affirmative
+Je ne connais pas cette chanson. | hint=Quels mots entourent « connais » ? | négative
+ch: — | ask=Quelle phrase est affirmative ? | hint=Compare les mots autour de « boit ». | Le bébé boit son biberon. | Le bébé ne boit pas son biberon. | Le bébé ne boit jamais de lait.
 -- seul
 Nous n’allons pas à la piscine. | négative
 Ma sœur joue du piano. | affirmative
@@ -360,12 +360,12 @@ Tu ne manges jamais de poisson. | négative
 Le soleil brille sur la plage. | affirmative
 == Affirmative ou négative ? | forme
 -- aide
-Le chien n’aboie pas la nuit. | négative
-enc: Elle n’écoute pas la radio le soir. | le verbe « écoute » | le sujet « Elle »
+Le chien n’aboie pas la nuit. | hint=Le chien aboie-t-il la nuit ? | négative
+enc: Elle n’écoute pas la radio le soir. | hint=Quel mot est entre « n’ » et « pas » ? | le verbe « écoute » | le sujet « Elle »
 ch: — | ask=Quelle phrase est négative ? | hint=Cherche les deux mots qui encadrent le verbe. | Nous n’allons pas au cinéma. | Nous allons au cinéma. | Nous allons souvent au cinéma.
-enc: Le chat ne monte pas sur la table. | le verbe « monte » | le sujet « Le chat »
-Mes cousins arrivent ce soir. | affirmative
-Tu ne bois pas assez d’eau. | négative
+enc: Le chat ne monte pas sur la table. | hint=Où sont « ne » et « pas » ? | le verbe « monte » | le sujet « Le chat »
+Mes cousins arrivent ce soir. | hint=Vont-ils venir ce soir, oui ou non ? | affirmative
+Tu ne bois pas assez d’eau. | hint=Regarde les petits mots autour de « bois ». | négative
 -- seul
 Le bus ne s’arrête pas ici. | négative
 Ma mère lit le journal. | affirmative
@@ -396,12 +396,12 @@ Ma voisine chante très bien. | affirmative
 enc: Tu n’ouvres pas la fenêtre. | le verbe « ouvres » | le sujet « Tu »
 == La négation encadre le verbe | x | ask=Clique sur les deux mots de la négation. | hint=Ils sont autour du verbe. | n=2
 -- aide
-Mon petit frère <ne> (veut) <plus> manger de soupe.
-Les voisins <ne> (partent) <jamais> en vacances en été.
-enc: Nous n’allons pas à la piscine. | le verbe « allons » | le sujet « Nous »
-Je <n’>(ai) <rien> entendu pendant la nuit.
-Le bébé <ne> (dort) <pas> encore.
-enc: Il ne pleut jamais dans ce désert. | le verbe « pleut » | le complément « dans ce désert »
+Mon petit frère <ne> (veut) <plus> manger de soupe. | hint=Regarde autour du verbe « veut ».
+Les voisins <ne> (partent) <jamais> en vacances en été. | hint=Partent-ils parfois ? Quels mots le disent ?
+enc: Nous n’allons pas à la piscine. | hint=Quel mot est entre « n’ » et « pas » ? | le verbe « allons » | le sujet « Nous »
+Je <n’>(ai) <rien> entendu pendant la nuit. | hint=Quels mots entourent « ai » ?
+Le bébé <ne> (dort) <pas> encore. | hint=Le bébé dort-il ? Quels mots le disent ?
+enc: Il ne pleut jamais dans ce désert. | hint=Cherche ce qui est entre « ne » et « jamais ». | le verbe « pleut » | le complément « dans ce désert »
 -- seul
 Ma sœur <ne> (mange) <jamais> de viande.
 Nous <ne> (voyons) <personne> dans la rue.
@@ -432,12 +432,12 @@ enc: Tu ne crois rien. | le verbe « crois » | le sujet « Tu »
 enc: Mon oncle n’écrit jamais de lettres. | le verbe « écrit » | le complément « de lettres »
 == Les mots de la négation | ch | ask=Quel mot de la négation complète la phrase ? ({x}) | hint=Pense à ce que la phrase veut dire. | fill=neg
 -- aide
-Depuis hier, mon frère ne boit ___ de soda. | x=Il en buvait avant, c’est terminé. | plus | pas | personne
-Ce garçon ne dit ___ la vérité. | x=À aucun moment. | jamais | plus | personne
-Dans la cave, il n’y a ___ d’intéressant. | x=Aucune chose. | rien | pas | jamais
-Au parc, il n’y avait ___ ce matin. | x=Aucune personne. | personne | jamais | rien
-Mon chat ne sort ___ quand il pleut. | x=À aucun moment. | jamais | rien | personne
-Je ne connais ___ dans cette ville. | x=Aucune personne. | personne | plus | rien
+Depuis hier, mon frère ne boit ___ de soda. | x=Il en buvait avant, c’est terminé. | hint=Il buvait du soda avant. Et maintenant ? | plus | pas | personne
+Ce garçon ne dit ___ la vérité. | x=À aucun moment. | hint=Dit-il parfois la vérité ? | jamais | plus | personne
+Dans la cave, il n’y a ___ d’intéressant. | x=Aucune chose. | hint=Que trouve-t-on dans la cave ? | rien | pas | jamais
+Au parc, il n’y avait ___ ce matin. | x=Aucune personne. | hint=Y avait-il des gens dans le parc ? | personne | jamais | rien
+Mon chat ne sort ___ quand il pleut. | x=À aucun moment. | hint=Sort-il parfois sous la pluie ? | jamais | rien | personne
+Je ne connais ___ dans cette ville. | x=Aucune personne. | hint=Parle-t-on d’une chose ou de gens ? | personne | plus | rien
 -- seul
 Le magasin n’ouvre ___ depuis la tempête. | x=Il ouvrait avant, c’est terminé. | plus | personne | rien
 Je n’ai ___ vu dans le noir. | x=Aucune chose. | rien | personne | plus
@@ -468,12 +468,12 @@ Mes parents ne crient ___. | x=À aucun moment. | jamais | rien | personne
 Ce bateau ne navigue ___ : il est trop vieux. | x=Il naviguait avant, c’est terminé. | plus | rien | personne
 == Elle exprime une émotion | ty | ask=Quel est son type ? | hint=Le point d’exclamation s’ajoute à un autre type de phrase.
 -- aide
-Quel beau cadeau ma tante m’a offert ! | déclarative
-Fais attention en traversant la rue ! | impérative
-Mon équipe a gagné la coupe ! | déclarative
-Viens vite voir l’arc-en-ciel ! | impérative
-Le gâteau est brûlé ! | déclarative
-Arrêtez de crier ! | impérative
+Quel beau cadeau ma tante m’a offert ! | hint=Donne-t-on un ordre à la tante ? | déclarative
+Fais attention en traversant la rue ! | hint=Cherche le sujet de « fais ». | impérative
+Mon équipe a gagné la coupe ! | hint=Qui a gagné ? Le sujet est-il écrit ? | déclarative
+Viens vite voir l’arc-en-ciel ! | hint=Te demande-t-on de faire quelque chose ? | impérative
+Le gâteau est brûlé ! | hint=Que dit-on du gâteau ? Est-ce un ordre ? | déclarative
+Arrêtez de crier ! | hint=Voit-on « vous » devant le verbe ? | impérative
 -- seul
 Il y a une araignée dans mon lit ! | déclarative
 Dépêche-toi, le bus part ! | impérative
@@ -504,12 +504,12 @@ Le bébé a dit son premier mot ! | déclarative
 Arrête de bouger ! | impérative
 == Le point d’exclamation | ch | ask=Quelle phrase exprime une émotion ? | hint=Cherche le point d’exclamation.
 -- aide
-— | Comme ce film est drôle ! | Ce film est drôle. | Ce film est-il drôle ?
-Que ces fleurs sentent bon___ | ask=Complète avec le bon signe. | hint=Que, quel, comme… annoncent souvent une exclamation. | fill=hl | ! | . | ?
-— | Bravo, vous avez réussi le défi ! | Vous avez réussi le défi. | Avez-vous réussi le défi ?
-Quelle chance nous avons___ | ask=Complète avec le bon signe. | hint=Que, quel, comme… annoncent souvent une exclamation. | fill=hl | ! | . | ?
-— | Comme tu as grandi ! | Tu as grandi. | As-tu grandi ?
-Quel courage tu as eu___ | ask=Complète avec le bon signe. | hint=Que, quel, comme… annoncent souvent une exclamation. | fill=hl | ! | . | ?
+— | hint=Regarde le signe à la fin de chaque phrase. | Comme ce film est drôle ! | Ce film est drôle. | Ce film est-il drôle ?
+Que ces fleurs sentent bon___ | ask=Complète avec le bon signe. | hint=« Que… » : est-ce une vraie question ? | fill=hl | ! | . | ?
+— | hint=Laquelle dirais-tu pour féliciter un ami ? | Bravo, vous avez réussi le défi ! | Vous avez réussi le défi. | Avez-vous réussi le défi ?
+Quelle chance nous avons___ | ask=Complète avec le bon signe. | hint=Dis-la avec joie : quel signe va avec ? | fill=hl | ! | . | ?
+— | hint=Laquelle montre que l’on est étonné ? | Comme tu as grandi ! | Tu as grandi. | As-tu grandi ?
+Quel courage tu as eu___ | ask=Complète avec le bon signe. | hint=Veut-on savoir, ou montrer qu’on admire ? | fill=hl | ! | . | ?
 -- seul
 — | Que cette montagne est haute ! | Cette montagne est haute. | Cette montagne est-elle haute ?
 Comme il est gentil___ | ask=Complète avec le bon signe. | hint=Que, quel, comme… annoncent souvent une exclamation. | fill=hl | ! | . | ?
@@ -540,12 +540,12 @@ Comme la journée passe vite___ | ask=Complète avec le bon signe. | hint=Que, q
 — | Comme ce chat est doux ! | Ce chat est doux. | Ce chat est-il doux ?
 == Je reconnais l’émotion | ch | ask=Quelle émotion montre cette phrase ? | hint=Lis la phrase avec la voix : que ressent la personne ?
 -- aide
-Youpi, nous allons au cirque ! | la joie | la peur | la colère
-Aïe, je me suis coupé le doigt ! | la douleur | la joie | la surprise
-Oh non, il y a un serpent sous la table ! | la peur | la joie | l’admiration
-Ça suffit, arrête de me pousser ! | la colère | la joie | la surprise
-Ça alors, tu as coupé tes cheveux ! | la surprise | la douleur | la colère
-Que ce paysage est magnifique ! | l’admiration | la peur | la colère
+Youpi, nous allons au cirque ! | hint=Quand dis-tu « Youpi » ? | la joie | la peur | la colère
+Aïe, je me suis coupé le doigt ! | hint=Quand cries-tu « Aïe » ? | la douleur | la joie | la surprise
+Oh non, il y a un serpent sous la table ! | hint=Imagine un serpent sous ta table. | la peur | la joie | l’admiration
+Ça suffit, arrête de me pousser ! | hint=Comment dis-tu « Ça suffit » ? | la colère | la joie | la surprise
+Ça alors, tu as coupé tes cheveux ! | hint=S’attendait-on à cette coupe de cheveux ? | la surprise | la douleur | la colère
+Que ce paysage est magnifique ! | hint=« Magnifique » : beau ou laid ? | l’admiration | la peur | la colère
 -- seul
 Génial, mon cousin vient dormir à la maison ! | la joie | la peur | la douleur
 Aïe, une guêpe m’a piqué ! | la douleur | la joie | l’admiration

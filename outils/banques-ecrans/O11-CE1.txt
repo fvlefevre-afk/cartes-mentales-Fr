@@ -37,12 +37,12 @@ un ramasseur | ask=Que veut dire ce mot ? | fill= | hint=Je cherche le verbe dan
 
 == Je cherche le verbe | ch | ask=De quel verbe vient ce mot ? | hint=Je cache -eur et je cherche le verbe.
 -- aide
-un joueur | hint=Que fait un joueur ? Il joue. | jouer | jeter | sauter
-un coiffeur | hint=Que fait un coiffeur ? Il coiffe. | coiffer | coller | couper
-un voleur | hint=Que fait un voleur ? Il vole. | voler | vouloir | vendre
-un danseur | hint=Que fait un danseur ? Il danse. | danser | dessiner | dîner
-un pêcheur | hint=Que fait un pêcheur ? Il pêche. | pêcher | pousser | peser
-un coureur | hint=Que fait un coureur ? Il court. | courir | couvrir | couper
+un joueur | hint=Que fait un joueur ? | jouer | jeter | sauter
+un coiffeur | hint=Que fait un coiffeur avec tes cheveux ? | coiffer | coller | couper
+un voleur | hint=Cache -eur dans « voleur ». | voler | vouloir | vendre
+un danseur | hint=Que fait un danseur ? | danser | dessiner | dîner
+un pêcheur | hint=Cache -eur dans « pêcheur ». | pêcher | pousser | peser
+un coureur | hint=Que fait un coureur ? | courir | couvrir | couper
 -- seul
 un chasseur | chasser | chanter | chercher
 un vendeur | vendre | venir | voler
@@ -111,12 +111,12 @@ un renard roux | ask=Dans « renard », re- veut-il dire « de nouveau » ? | fi
 
 == J’écris comme dans le verbe | ch | ask=Complète : je pense au verbe. | hint=Je garde les lettres du verbe. | fill=hl
 -- aide
-coiffer → un coi___eur | hint=coiffer : deux f. | ff | f
-chasser → un cha___eur | hint=chasser : deux s. | ss | s
-pêcher → un p___cheur | hint=pêcher : ê. | ê | è | é
-patiner → un pati___eur | hint=patiner : un seul n. | n | nn
-danser → un d___seur | hint=danser : an. | an | en
-camper → un ca___peur | hint=camper : m devant p. | m | n
+coiffer → un coi___eur | hint=Combien de f dans « coiffer » ? | ff | f
+chasser → un cha___eur | hint=Combien de s dans « chasser » ? | ss | s
+pêcher → un p___cheur | hint=Regarde l’accent de « pêcher ». | ê | è | é
+patiner → un pati___eur | hint=Combien de n dans « patiner » ? | n | nn
+danser → un d___seur | hint=Recopie le début de « danser ». | an | en
+camper → un ca___peur | hint=Regarde la lettre avant le p de « camper ». | m | n
 -- seul
 un r___veur | ê | è | é
 un plon___eur | g | ge | j

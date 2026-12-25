@@ -1,11 +1,11 @@
 == Au féminin | ch | ask=Quelle lettre muette à la fin ? | fill=hl | hint=Je dis le mot au féminin, ou un mot de la même famille.
 -- aide
-il est peti___ | hint=Je dis « petite » : j’entends le t. | t | d | s
-il est gran___ | hint=Je dis « grande » : j’entends le d. | d | t | s
-un escargot len___ | hint=Je dis « lente » : j’entends le t. | t | d | s
-un enfant bavar___ | hint=Je dis « bavarde » : j’entends le d. | d | t | s
-un clown amusan___ | hint=Je dis « amusante » : j’entends le t. | t | d | s
-un pull épai___ | hint=Je dis « épaisse » : j’entends le s. | s | t | d
+il est peti___ | hint=Dis : « Elle est… » | t | d | s
+il est gran___ | hint=Dis-le au féminin : « Elle est… » | d | t | s
+un escargot len___ | hint=Dis : « une tortue… » | t | d | s
+un enfant bavar___ | hint=Dis : « une fille… » | d | t | s
+un clown amusan___ | hint=Dis : « une histoire… » | t | d | s
+un pull épai___ | hint=Dis : « une veste… » | s | t | d
 -- seul
 un chien gourman___ | d | t | s
 un ami absen___ | t | d | s
@@ -37,12 +37,12 @@ un chemin court | fill= | ask=Pourquoi « court » finit-il par un t ? | Parce q
 
 == Dans la famille | ch | ask=Quelle lettre muette à la fin ? | fill=hl | hint=Je dis le mot au féminin, ou un mot de la même famille.
 -- aide
-un ban___ | hint=Je dis « la banquette » : j’entends le c. | c | t | d
-un débu___ | hint=Je dis « débuter » : j’entends le t. | t | d | s
-un sanglo___ | hint=Je dis « sangloter » : j’entends le t. | t | d | s
-un bon___ | hint=Je dis « bondir » : j’entends le d. | d | t | s
-le spor___ | hint=Je dis « sportif » : j’entends le t. | t | d | s
-un po___ | hint=Je dis « le potier » : j’entends le t. | t | d | s
+un cam___ | hint=Pense au verbe « camper ». | p | t | d
+un débu___ | hint=Pense au verbe « débuter ». | t | d | s
+un sanglo___ | hint=Pense au verbe « sangloter ». | t | d | s
+un bon___ | hint=Pense au verbe « bondir ». | d | t | s
+le spor___ | hint=Pense à « un sportif ». | t | d | s
+un po___ | hint=Il travaille l’argile : c’est un… | t | d | s
 -- seul
 un tapi___ | s | t | d
 le retar___ | d | t | s
@@ -68,7 +68,7 @@ le plom___ | b | t | d
 le lait | fill= | ask=Pourquoi « lait » finit-il par un t ? | Parce qu’on dit « le laitier ». | Parce qu’on entend le t dans « lait ». | Parce que les mots finissent toujours par un t.
 un tricot | fill= | ask=Pourquoi « tricot » finit-il par un t ? | Parce qu’on dit « tricoter ». | Parce qu’on entend le t dans « tricot ». | Parce que les mots finissent toujours par un t.
 le vent | fill= | ask=Pourquoi « vent » finit-il par un t ? | Parce qu’on dit « venteux ». | Parce qu’on entend le t dans « vent ». | Parce que les mots finissent toujours par un t.
-le dos | fill= | ask=Pourquoi « dos » finit-il par un s ? | Parce qu’on dit « le dossier ». | Parce qu’on entend le s dans « dos ». | Parce que les mots finissent toujours par un s.
+le repos | fill= | ask=Pourquoi « repos » finit-il par un s ? | Parce qu’on dit « se reposer ». | Parce qu’on entend le s dans « repos ». | Parce que les mots finissent toujours par un s.
 le bord | fill= | ask=Pourquoi « bord » finit-il par un d ? | Parce qu’on dit « border ». | Parce qu’on entend le d dans « bord ». | Parce que les mots finissent toujours par un d.
 un fruit | fill= | ask=Pourquoi « fruit » finit-il par un t ? | Parce qu’on dit « fruitier ». | Parce qu’on entend le t dans « fruit ». | Parce que les mots finissent toujours par un t.
 
@@ -82,7 +82,7 @@ un coup | fill= | ask=Pourquoi « coup » finit-il par un p ? | hint=Je cherche 
 il est grand | fill= | ask=Pourquoi « grand » finit-il par un d ? | hint=Je dis au féminin : elle est… | Parce qu’on dit « grande ». | Parce qu’on entend le d dans « grand ». | Parce qu’on dit « très grand ».
 -- seul
 un mur haut | fill= | ask=Pourquoi « haut » finit-il par un t ? | Parce qu’on dit « haute ». | Parce qu’on entend le t dans « haut ». | Parce qu’on dit « très haut ».
-un banc | fill= | ask=Pourquoi « banc » finit-il par un c ? | Parce qu’on dit « la banquette ». | Parce qu’on dit « bancs ». | Parce qu’on dit « bouquet ».
+un camp | fill= | ask=Pourquoi « camp » finit-il par un p ? | Parce qu’on dit « camper ». | Parce qu’on dit « le champ ». | Parce qu’on entend le p dans « camp ».
 un pot | fill= | ask=Pourquoi « pot » finit-il par un t ? | Parce qu’on dit « le potier ». | Parce qu’on entend le t dans « pot ». | Parce qu’on dit « des pots ».
 un garçon blond | fill= | ask=Pourquoi « blond » finit-il par un d ? | Parce qu’on dit « blonde ». | Parce qu’on entend le d dans « blond ». | Parce qu’on dit « très blond ».
 il est petit | fill= | ask=Pourquoi « petit » finit-il par un t ? | Parce qu’on dit « petite ». | Parce qu’on entend le t dans « petit ». | Parce qu’on dit « très petit ».
@@ -111,12 +111,12 @@ un écrit | fill= | ask=Pourquoi « écrit » finit-il par un t ? | Parce qu’o
 
 == Je m’entraîne encore | ch | ask=Quelle lettre muette à la fin ? | fill=hl | hint=Je dis le mot au féminin, ou un mot de la même famille.
 -- aide
-Je dis « gourmande » : un loup gourman___ | hint=Je dis « gourmande » : j’entends le d. | d | t | s
-Je dis « arrondir » : un ron___ | hint=Je dis « arrondir » : j’entends le d. | d | t | s
-Je dis « chaude » : un plat chau___ | hint=Je dis « chaude » : j’entends le d. | d | t | s
-Je dis « tricoter » : un trico___ | hint=Je dis « tricoter » : j’entends le t. | t | d | s
-Je dis « la toiture » : un toi___ | hint=Je dis « la toiture » : j’entends le t. | t | d | s
-Je dis « la chatte » : un cha___ | hint=Je dis « la chatte » : j’entends le t. | t | d | s
+Je dis « gourmande » : un loup gourman___ | hint=Écoute la fin de « gourmande ». | d | t | s
+Je dis « arrondir » : un ron___ | hint=Regarde la lettre avant -ir dans « arrondir ». | d | t | s
+Je dis « chaude » : un plat chau___ | hint=Écoute la fin de « chaude ». | d | t | s
+Je dis « tricoter » : un trico___ | hint=Regarde la lettre avant -er dans « tricoter ». | t | d | s
+Je dis « la toiture » : un toi___ | hint=Quelle lettre après « toi » dans « toiture » ? | t | d | s
+Je dis « la chatte » : un cha___ | hint=Écoute la fin de « chatte ». | t | d | s
 -- seul
 Je dis « ronde » : un ballon ron___ | d | t | s
 Je dis « basse » : un mur ba___ | s | t | d

@@ -1,11 +1,11 @@
 == Le passé simple | ch
 -- aide
 — | ask=« il marcha » est au… | hint=Je regarde la terminaison : -a. | le passé simple | l’imparfait | le présent
-— | ask=« il marchait » est à quel temps ? | hint=Je regarde la terminaison. | l’imparfait | le passé simple | le futur
+— | ask=« il marchait » est à quel temps ? | hint=La terminaison est -ait. | l’imparfait | le passé simple | le futur
 — | ask=« ils grandirent » est au… | hint=Je regarde la terminaison : -irent. | le passé simple | l’imparfait | le présent
-— | ask=« ils grandissaient » est à quel temps ? | hint=Je regarde la terminaison. | l’imparfait | le présent | le futur
+— | ask=« ils grandissaient » est à quel temps ? | hint=La terminaison est -aient. | l’imparfait | le présent | le futur
 — | ask=« elle prit » est au… | hint=Je regarde la terminaison : -it. | le passé simple | l’imparfait | le présent
-— | ask=« elle prend » est à quel temps ? | hint=Je regarde la terminaison. | le présent | le futur | l’imparfait
+— | ask=« elle prend » est à quel temps ? | hint=Essaie avec « en ce moment ». | le présent | le futur | l’imparfait
 -- seul
 — | ask=« ils vinrent » est au… | le passé simple | l’imparfait | le présent
 — | ask=« ils viendront » est à quel temps ? | le futur | le passé simple | l’imparfait
@@ -36,12 +36,12 @@
 — | ask=« ils seront » est à quel temps ? | hint=Je regarde la terminaison. | le futur | l’imparfait | le présent
 == 2e groupe : -is, -it | ch | fill=v
 -- aide
-Soudain, le chevalier ___ son épée. | ask=Complète avec « brandir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | brandit | brandirent | brandissait
-Alors, les gardes ___ au général. | ask=Complète avec « obéir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | obéirent | obéit | obéissaient
-Tout à coup, la princesse ___ de honte. | ask=Complète avec « rougir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | rougit | rougirent | rougissait
-Un jour, les loups ___ des bois. | ask=Complète avec « surgir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | surgirent | surgit | surgissaient
-Aussitôt, le géant ___ de colère. | ask=Complète avec « rugir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | rugit | rugirent | rugissait
-Ce matin-là, les fleurs ___ au soleil. | ask=Complète avec « fleurir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | fleurirent | fleurit | fleurissaient
+Soudain, le chevalier ___ son épée. | ask=Complète avec « brandir » au passé simple. | hint=Remplace « le chevalier » par « il ». | brandit | brandirent | brandissait
+Alors, les gardes ___ au général. | ask=Complète avec « obéir » au passé simple. | hint=« les gardes » : un seul ou plusieurs ? | obéirent | obéit | obéissaient
+Tout à coup, la princesse ___ de honte. | ask=Complète avec « rougir » au passé simple. | hint=Remplace « la princesse » par « elle ». | rougit | rougirent | rougissait
+Un jour, les loups ___ des bois. | ask=Complète avec « surgir » au passé simple. | hint=Remplace « les loups » par « ils ». | surgirent | surgit | surgissaient
+Aussitôt, le géant ___ de colère. | ask=Complète avec « rugir » au passé simple. | hint=Qui est en colère ? Un seul ou plusieurs ? | rugit | rugirent | rugissait
+Ce matin-là, les fleurs ___ au soleil. | ask=Complète avec « fleurir » au passé simple. | hint=Remplace « les fleurs » par « elles ». | fleurirent | fleurit | fleurissaient
 -- seul
 Enfin, l’arbitre ___ le match. | ask=Complète avec « finir » au passé simple. | finit | finirent | finissait
 Le lendemain, les enfants ___ de joie. | ask=Complète avec « bondir » au passé simple. | bondirent | bondit | bondissaient
@@ -72,12 +72,12 @@ Enfin, le bûcheron ___ son travail. | ask=Complète avec « finir » au passé 
 Le lendemain, les chevaux ___ la rivière. | ask=Complète avec « franchir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | franchirent | franchit | franchissaient
 == Des verbes en i | ch | fill=v
 -- aide
-Soudain, le magicien ___ un tour. | ask=Complète avec « faire » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | fit | firent | faisait
-Alors, les enfants ___ merci. | ask=Complète avec « dire » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | dirent | dit | disaient
-Tout à coup, le loup ___ un lapin. | ask=Complète avec « voir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vit | virent | voyait
-Un jour, les voyageurs ___ le train. | ask=Complète avec « prendre » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | prirent | prit | prenaient
-Aussitôt, la fée ___ un vœu. | ask=Complète avec « faire » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | fit | firent | faisait
-Ce soir-là, le roi ___ : « Silence ! » | ask=Complète avec « dire » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | dit | dirent | disait
+Soudain, le magicien ___ un tour. | ask=Complète avec « faire » au passé simple. | hint=Remplace « le magicien » par « il ». | fit | firent | faisait
+Alors, les enfants ___ merci. | ask=Complète avec « dire » au passé simple. | hint=Remplace « les enfants » par « ils ». | dirent | dit | disaient
+Tout à coup, le loup ___ un lapin. | ask=Complète avec « voir » au passé simple. | hint=« le loup » : un seul ou plusieurs ? | vit | virent | voyait
+Un jour, les voyageurs ___ le train. | ask=Complète avec « prendre » au passé simple. | hint=« les voyageurs » : un seul ou plusieurs ? | prirent | prit | prenaient
+Aussitôt, la fée ___ un vœu. | ask=Complète avec « faire » au passé simple. | hint=Remplace « la fée » par « elle ». | fit | firent | faisait
+Ce soir-là, le roi ___ : « Silence ! » | ask=Complète avec « dire » au passé simple. | hint=Qui parle ? Un seul ou plusieurs ? | dit | dirent | disait
 -- seul
 Enfin, les marins ___ une île. | ask=Complète avec « voir » au passé simple. | virent | vit | voyaient
 Le lendemain, le chevalier ___ son bouclier. | ask=Complète avec « prendre » au passé simple. | prit | prirent | prenait
@@ -108,12 +108,12 @@ Enfin, les alpinistes ___ la corde. | ask=Complète avec « prendre » au passé
 Le lendemain, la chouette ___ un lapin. | ask=Complète avec « voir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vit | virent | voyait
 == Des verbes en u, en in | ch | fill=v
 -- aide
-Enfin, le chevalier ___ entrer. | ask=Complète avec « pouvoir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | put | purent | pouvait
-Alors, les enfants ___ jouer dehors. | ask=Complète avec « vouloir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | voulurent | voulut | voulaient
-Tout à coup, la fée ___ au château. | ask=Complète avec « venir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vint | vinrent | venait
-Un jour, les soldats ___ repartir. | ask=Complète avec « pouvoir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | purent | put | pouvaient
-Aussitôt, le roi ___ un nouveau carrosse. | ask=Complète avec « vouloir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | voulut | voulurent | voulait
-Ce soir-là, les oiseaux ___ au nid. | ask=Complète avec « revenir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | revinrent | revint | revenaient
+Enfin, le chevalier ___ entrer. | ask=Complète avec « pouvoir » au passé simple. | hint=Remplace « le chevalier » par « il ». | put | purent | pouvait
+Alors, les enfants ___ jouer dehors. | ask=Complète avec « vouloir » au passé simple. | hint=Remplace « les enfants » par « ils ». | voulurent | voulut | voulaient
+Tout à coup, la fée ___ au château. | ask=Complète avec « venir » au passé simple. | hint=« la fée » : une seule ou plusieurs ? | vint | vinrent | venait
+Un jour, les soldats ___ repartir. | ask=Complète avec « pouvoir » au passé simple. | hint=« les soldats » : un seul ou plusieurs ? | purent | put | pouvaient
+Aussitôt, le roi ___ un nouveau carrosse. | ask=Complète avec « vouloir » au passé simple. | hint=Remplace « le roi » par « il ». | voulut | voulurent | voulait
+Ce soir-là, les oiseaux ___ au nid. | ask=Complète avec « revenir » au passé simple. | hint=Remplace « les oiseaux » par « ils ». | revinrent | revint | revenaient
 -- seul
 Enfin, la princesse ___ s’échapper. | ask=Complète avec « pouvoir » au passé simple. | put | purent | pouvait
 Le lendemain, les pirates ___ le trésor. | ask=Complète avec « vouloir » au passé simple. | voulurent | voulut | voulaient
@@ -144,12 +144,12 @@ Enfin, le capitaine ___ dormir. | ask=Complète avec « pouvoir » au passé sim
 Le lendemain, la neige ___ en décembre. | ask=Complète avec « venir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vint | vinrent | venait
 == Les pièges | ch | fill=v
 -- aide
-Soudain, les voyageurs ___ à Paris. | ask=Complète avec « aller » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | allèrent | alla | allaient
-Alors, le roi ___ à la chasse. | ask=Complète avec « aller » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | alla | allèrent | allait
-Tout à coup, la fée ___ une chanson. | ask=Complète avec « chanter » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | chanta | chantèrent | chantait
-Un jour, les chevaliers ___ leur mission. | ask=Complète avec « finir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | finirent | finit | finissaient
-Aussitôt, le pêcheur ___ sa ligne. | ask=Complète avec « prendre » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | prit | prirent | prenait
-Ce soir-là, les enfants ___ au parc. | ask=Complète avec « aller » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | allèrent | alla | allaient
+Soudain, les voyageurs ___ à Paris. | ask=Complète avec « aller » au passé simple. | hint=Remplace « les voyageurs » par « ils ». | allèrent | alla | allaient
+Alors, le roi ___ à la chasse. | ask=Complète avec « aller » au passé simple. | hint=« aller » se finit comme « il chanta ». | alla | allèrent | allait
+Tout à coup, la fée ___ une chanson. | ask=Complète avec « chanter » au passé simple. | hint=Remplace « la fée » par « elle ». | chanta | chantèrent | chantait
+Un jour, les chevaliers ___ leur mission. | ask=Complète avec « finir » au passé simple. | hint=Pense à « ils grandirent ». | finirent | finit | finissaient
+Aussitôt, le pêcheur ___ sa ligne. | ask=Complète avec « prendre » au passé simple. | hint=« le pêcheur » : un seul ou plusieurs ? | prit | prirent | prenait
+Ce soir-là, les enfants ___ au parc. | ask=Complète avec « aller » au passé simple. | hint=Pense à « ils chantèrent ». | allèrent | alla | allaient
 -- seul
 Enfin, le géant ___ la montagne. | ask=Complète avec « gravir » au passé simple. | gravit | gravirent | gravissait
 Le lendemain, les loups ___ dans la forêt. | ask=Complète avec « hurler » au passé simple. | hurlèrent | hurla | hurlaient

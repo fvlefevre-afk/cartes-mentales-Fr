@@ -1,11 +1,11 @@
 == Autrefois | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je pars de « nous », j’enlève -ons, j’ajoute la terminaison.
 -- aide
-Quand il pleuvait, les voisins ___ (cuisiner) une soupe. | fill=v | hint=« les voisins », c’est « ils » : -aient. | cuisinaient | cuisinait | cuisinions
-Quand il pleuvait, je ___ (peigner) la poupée. | fill=v | hint=Avec « je » : -ais. | peignais | peignaient | peignions
-Pendant les vacances de l’an dernier, tu ___ (ranger) le placard. | fill=v | hint=Avec « tu » : -ais. | rangeais | rangeait | rangiez
-L’an passé, chaque mercredi, Mamie ___ (goûter) la tarte. | fill=v | hint=« Mamie », c’est « elle » : -ait. | goûtait | goûtions | goûtaient
-Pendant les vacances de l’an dernier, nous ___ (marcher) dans la forêt. | fill=v | hint=Avec « nous » : -ions. | marchions | marchiez | marchaient
-Pendant les vacances de l’an dernier, vous ___ (arroser) les tomates. | fill=v | hint=Avec « vous » : -iez. | arrosiez | arrosions | arrosaient
+Quand il pleuvait, les voisins ___ (cuisiner) une soupe. | fill=v | hint=« les voisins », c’est « ils ». | cuisinaient | cuisinait | cuisinions
+Quand il pleuvait, je ___ (peigner) la poupée. | fill=v | hint=Pense à « je chantais ». | peignais | peignaient | peignions
+Pendant les vacances de l’an dernier, tu ___ (ranger) le placard. | fill=v | hint=Pense à « tu chantais ». | rangeais | rangeait | rangiez
+L’an passé, chaque mercredi, Mamie ___ (goûter) la tarte. | fill=v | hint=« Mamie », c’est « elle ». | goûtait | goûtions | goûtaient
+Pendant les vacances de l’an dernier, nous ___ (marcher) dans la forêt. | fill=v | hint=Pense à « nous chantions ». | marchions | marchiez | marchaient
+Pendant les vacances de l’an dernier, vous ___ (arroser) les tomates. | fill=v | hint=Pense à « vous chantiez ». | arrosiez | arrosions | arrosaient
 -- seul
 Quand il pleuvait, les voisins ___ (gonfler) les ballons. | fill=v | gonflaient | gonflait | gonflions
 L’an dernier, chaque soir, je ___ (caresser) le chien. | fill=v | caressais | caressaient | caressions
@@ -37,12 +37,12 @@ L’an dernier, chaque soir, je ___ (ramasser) les feuilles. | fill=v | ramassai
 
 == La terminaison | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je pars de « nous », j’enlève -ons, j’ajoute la terminaison.
 -- aide
-Quand il pleuvait, mes cousins ___ (ramasser) les feuilles. | fill=v | hint=« mes cousins », c’est « ils » : -aient. | ramassaient | ramassait | ramassions
-Avant, tous les jours, je ___ (goûter) la tarte. | fill=v | hint=Avec « je » : -ais. | goûtais | goûtaient | goûtions
-L’an dernier, chaque soir, tu ___ (fermer) les volets. | fill=v | hint=Avec « tu » : -ais. | fermais | fermait | fermiez
-Avant, tous les jours, ma tante ___ (porter) un gros sac. | fill=v | hint=« ma tante », c’est « elle » : -ait. | portait | portions | portaient
-L’an passé, chaque mercredi, nous ___ (pousser) le chariot. | fill=v | hint=Avec « nous » : -ions. | poussions | poussiez | poussaient
-Il y a longtemps, le dimanche, vous ___ (laver) la voiture. | fill=v | hint=Avec « vous » : -iez. | laviez | lavions | lavaient
+Quand il pleuvait, mes cousins ___ (ramasser) les feuilles. | fill=v | hint=« mes cousins », c’est « ils ». | ramassaient | ramassait | ramassions
+Avant, tous les jours, je ___ (goûter) la tarte. | fill=v | hint=Pense à « je chantais ». | goûtais | goûtaient | goûtions
+L’an dernier, chaque soir, tu ___ (fermer) les volets. | fill=v | hint=Pense à « tu chantais ». | fermais | fermait | fermiez
+Avant, tous les jours, ma tante ___ (porter) un gros sac. | fill=v | hint=« ma tante », c’est « elle ». | portait | portions | portaient
+L’an passé, chaque mercredi, nous ___ (pousser) le chariot. | fill=v | hint=Pense à « nous chantions ». | poussions | poussiez | poussaient
+Il y a longtemps, le dimanche, vous ___ (laver) la voiture. | fill=v | hint=Pense à « vous chantiez ». | laviez | lavions | lavaient
 -- seul
 Quand il pleuvait, les filles ___ (peigner) la poupée. | fill=v | peignaient | peignait | peignions
 L’an passé, chaque mercredi, mon voisin ___ (écouter) la radio. | fill=v | écoutait | écoutions | écoutaient
@@ -74,12 +74,12 @@ Quand il pleuvait, Zoé ___ (couper) le pain. | fill=v | coupait | coupions | co
 
 == Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir à l’imparfait : je les connais par cœur.
 -- aide
-Pendant les vacances de l’an dernier, Inès ___ (être) au cinéma. | fill=v | hint=« Inès », c’est « elle » : « était ». | était | étions | étaient
-L’an passé, nous ___ (avoir) un vélo rouge. | fill=v | hint=Avec « nous » : « avions ». | avions | aviez | avaient
-Il y a longtemps, le dimanche, vous ___ (être) à la piscine. | fill=v | hint=Avec « vous » : « étiez ». | étiez | étions | étaient
-Avant, tous les jours, les voisins ___ (avoir) de la chance. | fill=v | hint=« les voisins », c’est « ils » : « avaient ». | avaient | avait | avions
-Quand il pleuvait, le maître ___ (être) dans la cour. | fill=v | hint=« le maître », c’est « il » : « était ». | était | étions | étaient
-Avant, nous ___ (avoir) une cabane. | fill=v | hint=Avec « nous » : « avions ». | avions | aviez | avaient
+Pendant les vacances de l’an dernier, Inès ___ (être) au cinéma. | fill=v | hint=« Inès », c’est « elle ». | était | étions | étaient
+L’an passé, nous ___ (avoir) un vélo rouge. | fill=v | hint=Récite « avoir » à l’imparfait jusqu’à « nous ». | avions | aviez | avaient
+Il y a longtemps, le dimanche, vous ___ (être) à la piscine. | fill=v | hint=Récite « être » à l’imparfait jusqu’à « vous ». | étiez | étions | étaient
+Avant, tous les jours, les voisins ___ (avoir) de la chance. | fill=v | hint=« les voisins », c’est « ils ». | avaient | avait | avions
+Quand il pleuvait, le maître ___ (être) dans la cour. | fill=v | hint=« le maître », c’est « il ». | était | étions | étaient
+Avant, nous ___ (avoir) une cabane. | fill=v | hint=Pense à « nous chantions » : même terminaison. | avions | aviez | avaient
 -- seul
 Il y a longtemps, le dimanche, vous ___ (être) malades. | fill=v | étiez | étions | étaient
 L’an passé, chaque mercredi, les voisins ___ (avoir) froid. | fill=v | avaient | avait | avions
@@ -111,12 +111,12 @@ Quand il pleuvait, le pompier ___ (être) chez mamie. | fill=v | était | étion
 
 == Je m’entraîne encore | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je pars de « nous », j’enlève -ons, j’ajoute la terminaison.
 -- aide
-L’an dernier, chaque soir, tu ___ (parler) à la voisine. | fill=v | hint=Avec « tu » : -ais. | parlais | parlait | parliez
-Il y a longtemps, le dimanche, Emma ___ (découper) des étoiles. | fill=v | hint=« Emma », c’est « elle » : -ait. | découpait | découpions | découpaient
-Avant, tous les jours, nous ___ (cacher) un cadeau. | fill=v | hint=Avec « nous » : -ions. | cachions | cachiez | cachaient
-Quand il pleuvait, vous ___ (gonfler) les ballons. | fill=v | hint=Avec « vous » : -iez. | gonfliez | gonflions | gonflaient
-Quand il pleuvait, les enfants ___ (couper) le pain. | fill=v | hint=« les enfants », c’est « ils » : -aient. | coupaient | coupait | coupions
-Il y a longtemps, le dimanche, je ___ (marcher) dans la forêt. | fill=v | hint=Avec « je » : -ais. | marchais | marchaient | marchions
+L’an dernier, chaque soir, tu ___ (parler) à la voisine. | fill=v | hint=Pense à « tu chantais ». | parlais | parlait | parliez
+Il y a longtemps, le dimanche, Emma ___ (découper) des étoiles. | fill=v | hint=« Emma », c’est « elle ». | découpait | découpions | découpaient
+Avant, tous les jours, nous ___ (cacher) un cadeau. | fill=v | hint=Pense à « nous chantions ». | cachions | cachiez | cachaient
+Quand il pleuvait, vous ___ (gonfler) les ballons. | fill=v | hint=Pense à « vous chantiez ». | gonfliez | gonflions | gonflaient
+Quand il pleuvait, les enfants ___ (couper) le pain. | fill=v | hint=« les enfants », c’est « ils ». | coupaient | coupait | coupions
+Il y a longtemps, le dimanche, je ___ (marcher) dans la forêt. | fill=v | hint=Pense à « je chantais ». | marchais | marchaient | marchions
 -- seul
 Il y a longtemps, le dimanche, tu ___ (planter) des fleurs. | fill=v | plantais | plantait | plantiez
 L’an dernier, chaque soir, Sami ___ (chercher) le chat. | fill=v | cherchait | cherchions | cherchaient

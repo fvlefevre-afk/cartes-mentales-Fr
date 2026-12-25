@@ -1,11 +1,11 @@
 == Je trouve l’infinitif | ch | ask=Quel est l’infinitif du verbe ? | hint=L’infinitif est le nom du verbe : je dis « il faut… ».
 -- aide
-Nous dansons. | danser | dansons | dansez
-Ils font du vélo. | faire | font | fait
-Tu prendras le bus. | prendre | prendras | prends
-Je jouais dehors. | jouer | jouais | joue
-Elle a mangé. | manger | mangé | mange
-Vous venez. | venir | venez | vient
+Nous dansons. | hint=Dis « il faut… » à la place de « nous ». | danser | dansons | dansez
+Ils font du vélo. | hint=Complète : « Il faut… du vélo. » | faire | font | fait
+Tu prendras le bus. | hint=Complète : « Il faut… le bus. » | prendre | prendras | prends
+Je jouais dehors. | hint=Complète : « Il faut… dehors. » | jouer | jouais | joue
+Elle a mangé. | hint=Dis « elle va… » à la place de « elle a ». | manger | mangé | mange
+Vous venez. | hint=Dis « il faut… » à la place de « vous ». | venir | venez | vient
 -- seul
 Nous allons au marché. | aller | allons | va
 Il dit bonjour. | dire | dit | dis
@@ -36,12 +36,12 @@ Je peux sortir. → pouvoir | ask=Quel est l’infinitif de « peux » ? Pourquo
 Vous direz la vérité. → dire | ask=Pourquoi ? | On dit « il faut dire ». | C’est la forme conjuguée. | « direz » est l’infinitif.
 == Radical et terminaison | ch | ask=Comment le verbe est-il coupé ? | hint=Le radical vient de l’infinitif ; la terminaison change avec la personne et le temps.
 -- aide
-nous chantons | hint=L’infinitif est « chanter » : le radical est devant -er. | chant + ons | chan + tons | chanto + ns
-vous jouiez | hint=L’infinitif est « jouer » : le radical est devant -er. | jou + iez | joui + ez | jo + uiez
-ils dansent | hint=L’infinitif est « danser » : le radical est devant -er. | dans + ent | danse + nt | dan + sent
-tu marchais | hint=L’infinitif est « marcher » : le radical est devant -er. | march + ais | marcha + is | mar + chais
-je parle | hint=L’infinitif est « parler » : le radical est devant -er. | parl + e | par + le | pa + rle
-elle regardait | hint=L’infinitif est « regarder » : le radical est devant -er. | regard + ait | regarda + it | regar + dait
+nous chantons | hint=Enlève -er à « chanter » : voici le radical. | chant + ons | chan + tons | chanto + ns
+vous jouiez | hint=L’infinitif est « jouer » : coupe devant -er. | jou + iez | joui + ez | jo + uiez
+ils dansent | hint=Compare « ils dansent » et « danser ». | dans + ent | danse + nt | dan + sent
+tu marchais | hint=Le radical de « marcher » est devant -er. | march + ais | marcha + is | mar + chais
+je parle | hint=Compare « je parle » et « parler ». | parl + e | par + le | pa + rle
+elle regardait | hint=Enlève -er à « regarder ». | regard + ait | regarda + it | regar + dait
 -- seul
 nous cherchons | cherch + ons | cher + chons | cherc + hons
 vous lavez | lav + ez | la + vez | lave + z
@@ -108,12 +108,12 @@ Vous marcherez. → futur | ask=Pourquoi ? | La terminaison -rez est celle du fu
 Elle regardait. → imparfait | ask=Pourquoi ? | La terminaison -ait est celle de l’imparfait. | La terminaison -ra est celle de l’imparfait. | La terminaison -e est celle de l’imparfait.
 == Le groupe du verbe | ch | ask=À quel groupe appartient ce verbe ? | hint=1er groupe : infinitif en -er (sauf aller). 3e groupe : verbes irréguliers.
 -- aide
-chanter | hint=L’infinitif finit par -er, et ce n’est pas aller. | 1er groupe | 3e groupe
-prendre | hint=L’infinitif ne finit pas par -er. | 3e groupe | 1er groupe
-aller | hint=aller finit par -er, mais il est irrégulier : je vais, nous allons. | 3e groupe | 1er groupe
-jouer | hint=L’infinitif finit par -er, et ce n’est pas aller. | 1er groupe | 3e groupe
-venir | hint=L’infinitif ne finit pas par -er. | 3e groupe | 1er groupe
-parler | hint=L’infinitif finit par -er, et ce n’est pas aller. | 1er groupe | 3e groupe
+chanter | hint=Regarde les deux dernières lettres. | 1er groupe | 3e groupe
+prendre | hint=« prendre » finit-il par -er ? | 3e groupe | 1er groupe
+aller | hint=Dis « je vais, nous allons » : est-il régulier ? | 3e groupe | 1er groupe
+jouer | hint=Se conjugue-t-il comme « danser » ? | 1er groupe | 3e groupe
+venir | hint=Regarde la fin de « venir ». | 3e groupe | 1er groupe
+parler | hint=« parler » finit-il par -er ? | 1er groupe | 3e groupe
 -- seul
 danser | 1er groupe | 3e groupe
 nous faisons → faire | 3e groupe | 1er groupe

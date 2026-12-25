@@ -1,11 +1,11 @@
 == être + participe passé | ch | ask=Complète avec le passé composé. | fill=v | hint=Au passé composé : l’auxiliaire au présent + le participe passé.
 -- aide
-Ce matin, nous ___ à l’école à pied. | hint=Avec « nous » : nous sommes. | sommes venus | êtes venus | est venus
-Samedi, ma tante ___ chez nous. | hint=Avec « elle » : elle est. | est venue | es venue | sont venue
-La semaine dernière, les élèves ___ au musée. | hint=Avec « ils » : ils sont. | sont allés | est allés | êtes allés
-Pendant les vacances, tu ___ à la mer. | hint=Avec « tu » : tu es. | es allé | est allé | êtes allé
-Tout à l’heure, le chat ___ du placard. | hint=Avec « il » : il est. | est sorti | es sorti | sont sorti
-Dimanche, vous ___ au sommet de la colline. | hint=Avec « vous » : vous êtes. | êtes montés | sommes montés | sont montés
+Ce matin, nous ___ à l’école à pied. | hint=Conjugue « être » au présent avec « nous ». | sommes venus | êtes venus | est venus
+Samedi, ma tante ___ chez nous. | hint=Remplace « ma tante » par « elle ». | est venue | es venue | sont venue
+La semaine dernière, les élèves ___ au musée. | hint=Remplace « les élèves » par « ils ». | sont allés | est allés | êtes allés
+Pendant les vacances, tu ___ à la mer. | hint=Conjugue « être » au présent avec « tu ». | es allé | est allé | êtes allé
+Tout à l’heure, le chat ___ du placard. | hint=Remplace « le chat » par « il ». | est sorti | es sorti | sont sorti
+Dimanche, vous ___ au sommet de la colline. | hint=Conjugue « être » au présent avec « vous ». | êtes montés | sommes montés | sont montés
 -- seul
 Ce midi, je ___ à la cantine. | suis allé | es allé | sommes allé
 L’an dernier, mes cousins ___ en Bretagne. | sont allés | est allés | êtes allés
@@ -36,12 +36,12 @@ Dimanche, nous ___ chez mamie. | sommes allés | êtes allés | est allés
 Mardi, ma petite cousine ___. | est née | es née | sont née
 == Les verbes avec être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Avec être : aller, venir, arriver, partir, entrer, sortir, monter, descendre, tomber, rester, naître…
 -- aide
-Samedi, Marc ___ resté à la maison. | hint=rester : un verbe avec être. | est | a
-Ce matin, nous ___ venus à vélo. | hint=venir : un verbe de mouvement, avec être. | sommes | avons
-Ce matin, nous ___ mangé des crêpes. | hint=manger : avec avoir. | avons | sommes
-Dimanche, les enfants ___ allés au zoo. | hint=aller : un verbe de mouvement, avec être. | sont | ont
-Lundi, tu ___ chanté une chanson. | hint=chanter : avec avoir. | as | es
-Tout à l’heure, le ballon ___ tombé dans l’eau. | hint=tomber : avec être. | est | a
+Samedi, Marc ___ resté à la maison. | hint=« rester » se conjugue comme « aller ». | est | a
+Ce matin, nous ___ venus à vélo. | hint=« venir » : est-ce un déplacement ? | sommes | avons
+Ce matin, nous ___ mangé des crêpes. | hint=« manger » : est-ce un déplacement ? | avons | sommes
+Dimanche, les enfants ___ allés au zoo. | hint=« aller » : est-ce un déplacement ? | sont | ont
+Lundi, tu ___ chanté une chanson. | hint=« chanter » : est-ce un déplacement ? | as | es
+Tout à l’heure, le ballon ___ tombé dans l’eau. | hint=Pense à « je suis tombé ». | est | a
 -- seul
 Ce midi, je ___ rentré en courant. | suis | ai
 Samedi, vous ___ entrés dans le magasin. | êtes | avez
@@ -72,12 +72,12 @@ Ce midi, vous ___ mangé à la cantine. | avez | êtes
 Tout à l’heure, le voleur ___ entré par la fenêtre. | est | a
 == L’auxiliaire être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=L’auxiliaire être se conjugue au présent.
 -- aide
-Ce matin, je ___ allé à la boulangerie. | hint=Avec « je » : je suis. | suis | es | sommes
-Samedi, tu ___ venu me voir. | hint=Avec « tu » : tu es. | es | est | êtes
-Dimanche, mon frère ___ resté au lit. | hint=Mon frère = il : il est. | est | es | sont
-Mardi, nous ___ montés sur la tour. | hint=Avec « nous » : nous sommes. | sommes | êtes | est
-Ce midi, vous ___ rentrés à pied. | hint=Avec « vous » : vous êtes. | êtes | sommes | sont
-Lundi, mes amis ___ partis en classe verte. | hint=Mes amis = ils : ils sont. | sont | est | êtes
+Ce matin, je ___ allé à la boulangerie. | hint=Récite le début du verbe être. | suis | es | sommes
+Samedi, tu ___ venu me voir. | hint=« être » avec « tu » : quelle lettre à la fin ? | es | est | êtes
+Dimanche, mon frère ___ resté au lit. | hint=Remplace « mon frère » par « il ». | est | es | sont
+Mardi, nous ___ montés sur la tour. | hint=Récite « être » jusqu’à « nous ». | sommes | êtes | est
+Ce midi, vous ___ rentrés à pied. | hint=Récite « être » jusqu’à « vous ». | êtes | sommes | sont
+Lundi, mes amis ___ partis en classe verte. | hint=Remplace « mes amis » par « ils ». | sont | est | êtes
 -- seul
 Ce matin, nous ___ arrivés à l’heure. | sommes | êtes | est
 Samedi, je ___ tombé dans la boue. | suis | es | sommes

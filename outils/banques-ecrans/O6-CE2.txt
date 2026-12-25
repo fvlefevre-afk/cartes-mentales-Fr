@@ -1,11 +1,11 @@
 == ill après une voyelle | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une méda___e | hint=Après a, une voyelle : ill. | ill | il | y
-une boute___e | hint=Après e, une voyelle : ill. | ill | il | y
-une grenou___e | hint=Après ou : ill. | ill | il | y
-un ca___ou | hint=Après a, une voyelle : ill. | ill | il | y
-une ore___e | hint=Après e, une voyelle : ill. | ill | il | y
-le feu___age | hint=Après eu : ill. | ill | il | y
+une méda___e | hint=Avant le trou : voyelle ou consonne ? | ill | il | y
+une boute___e | hint=Le trou est-il à la fin du mot ? | ill | il | y
+une grenou___e | hint=Regarde les lettres avant et après le trou. | ill | il | y
+un ca___ou | hint=Le trou est entre a et ou. | ill | il | y
+une ore___e | hint=Avant le trou : e. Après le trou : e. | ill | il | y
+le feu___age | hint=Pense à « une feuille ». | ill | il | y
 -- seul
 une bata___e | ill | il | y
 la ta___e | ill | il | y
@@ -36,12 +36,12 @@ se débrouiller | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une
 une maille | fill= | ask=Pourquoi j’écris ill dans ce mot ? | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il. | Le y vaut deux i : il est entre deux voyelles.
 == À la fin : il | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-le trava___ | hint=Nom masculin : il. | il | ille | y
-un déta___ | hint=Nom masculin : il. | il | ille | y
-le porta___ | hint=Nom masculin : il. | il | ille | y
-le somme___ | hint=Nom masculin : il. | il | ille | y
-un fauteu___ | hint=Nom masculin : il. | il | ille | y
-une ferra___ | hint=Nom féminin : ille. | ille | il | y
+le trava___ | hint=« le » : nom masculin ou féminin ? | il | ille | y
+un déta___ | hint=Le nom est-il masculin ou féminin ? | il | ille | y
+le porta___ | hint=Le trou est à la fin : regarde « le ». | il | ille | y
+le somme___ | hint=Le petit mot « le » : quel genre ? | il | ille | y
+un fauteu___ | hint=Dis-tu « un » ou « une » ? Quel genre ? | il | ille | y
+une ferra___ | hint=« une » : nom masculin ou féminin ? | ille | il | y
 -- seul
 le béta___ | il | ille | y
 un ra___ | il | ille | y
@@ -72,12 +72,12 @@ un portail | fill= | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d
 un réveil | fill= | ask=Pourquoi j’écris il dans ce mot ? | C’est la fin d’un nom masculin : il. | Après une consonne : ille. | Le y vaut deux i : il est entre deux voyelles.
 == ille | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une chen___ | hint=Après une consonne : ille. | ille | il | y
-une coqu___ | hint=Après une consonne : ille. | ille | il | y
-une chev___ | hint=Après une consonne : ille. | ille | il | y
-une jonqu___ | hint=Après une consonne : ille. | ille | il | y
-une myrt___ | hint=Après une consonne : ille. | ille | il | y
-une past___ | hint=Après une consonne : ille. | ille | il | y
+une chen___ | hint=Avant le trou : voyelle ou consonne ? | ille | il | y
+une coqu___ | hint=Avant le trou, « qu » : est-ce une consonne ? | ille | il | y
+une chev___ | hint=Quelle lettre vient avant le trou ? | ille | il | y
+une jonqu___ | hint=Pense à « une coquille ». | ille | il | y
+une myrt___ | hint=Avant le trou, il y a un t. | ille | il | y
+une past___ | hint=« une » : quelle fin au féminin ? | ille | il | y
 -- seul
 une brind___ | ille | il | y
 le ver se tort___ | ille | il | y
@@ -108,12 +108,12 @@ un gorille | fill= | ask=Pourquoi j’écris ille dans ce mot ? | Après une con
 elle s’habille | fill= | ask=Pourquoi j’écris ille dans ce mot ? | Après une consonne : ille. | Après une voyelle, au milieu du mot : ill. | C’est la fin d’un nom masculin : il.
 == oi | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une arm___re | hint=Après, il y a une consonne : oi. | oi | oy | ill
-une p___re | hint=Après, il y a une consonne : oi. | oi | oy | ill
-le s___r | hint=Après, il y a une consonne : oi. | oi | oy | ill
-un mouch___r | hint=Après, il y a une consonne : oi. | oi | oy | ill
-une hist___re | hint=Après, il y a une consonne : oi. | oi | oy | ill
-une vict___re | hint=Après, il y a une consonne : oi. | oi | oy | ill
+une arm___re | hint=Après le trou : voyelle ou consonne ? | oi | oy | ill
+une p___re | hint=Regarde la lettre après le trou. | oi | oy | ill
+le s___r | hint=Le trou est devant un r. | oi | oy | ill
+un mouch___r | hint=Quelle est la dernière lettre du mot ? | oi | oy | ill
+une hist___re | hint=Après le trou : voyelle ou consonne ? | oi | oy | ill
+une vict___re | hint=Le trou est devant « re ». | oi | oy | ill
 -- seul
 un bou___on chaud | hint=Après ou, une voyelle : ill. | ill | oi | oy
 un mir___r | oi | oy | ill

@@ -36,33 +36,33 @@ aujourd’hui | ask=Quel signe y a-t-il dans ce mot ? | fill= | hint=aujourd’h
 peut-être | ask=Quels signes y a-t-il dans ce mot ? | fill= | hint=peut-être. | un trait d’union et un accent circonflexe | une apostrophe | un accent aigu
 == Les mots avec œ | ch | ask=Que faut-il écrire ? | fill=hl | hint=o et e sont collés : œ. Je les apprends un par un.
 -- aide
-un n___d | hint=nœud : œu, et un d muet. | œu | eu | ou
-une ___vre | hint=œuvre : œu. | œu | eu | ou
-le c___r | hint=cœur : œu. | œu | eu | ou
-un b___f | hint=bœuf : œu. | œu | eu | ou
-ma s___r | hint=sœur : œu. | œu | eu | ou
-un ___il | hint=œil : œ. | œ | e | oe
+un n___d | hint=Pense au milieu de « vœu ». | œu | eu | ou
+une ___vre | hint=Il commence comme « œuf ». | œu | eu | ou
+le c___r | hint=Au milieu, deux lettres sont collées. | œu | eu | ou
+un b___f | hint=Cache le b : quel mot reste-t-il ? | œu | eu | ou
+ma s___r | hint=Il s’écrit comme « cœur ». | œu | eu | ou
+un ___il | hint=Il commence comme « œuf ». | œ | e | oe
 -- seul
-un nœu___ | d | t | s
-une ___vre d’art | œu | eu | ou
-le c___r | œu | eu | ou
-un b___f | œu | eu | ou
-ma s___r | œu | eu | ou
-un ___uf | œ | e | o
-un v___u | œ | e | o
-un ___il | œ | e | o
-des ___ufs | œ | e | o
-un n___ud | œ | e | o
-une ___uvre | œ | e | o
-le c___ | œur | eur | our
-la s___ | œur | eur | our
-un b___ | œuf | euf | ouf
-un v___ | œu | eu | ou
-un n___ | œud | eud | oeu
-une boîte d’___fs | œu | eu | ou
-mon c___ur | œ | e | o
-ta s___ur | œ | e | o
-un ___il ouvert | œ | e | o
+un nœu___ papillon | d | t | s
+un chef-d’___vre | œu | eu | ou
+un hors-d’___vre | œu | eu | ou
+ma belle-s___r | œu | eu | ou
+mes meilleurs v___x | œu | eu | ou
+un jaune d’___f | œu | eu | ou
+un ___illet rouge | œ | e | o
+apprendre par c___r | œu | eu | ou
+une côte de b___f | œu | eu | ou
+une man___vre difficile | œu | eu | ou
+Le marin fait un ___ solide. | ask=Quel mot va dans la phrase ? | nœud | vœu | œuf
+Elle a bon ___ : elle aide tout le monde. | ask=Quel mot va dans la phrase ? | cœur | sœur | œil
+Paul bat des ___ pour l’omelette. | ask=Quel mot va dans la phrase ? | œufs | yeux | nœuds
+Le ___ est plus lourd que le mouton. | ask=Quel mot va dans la phrase ? | bœuf | œuf | nœud
+Il m’a fait un clin d’___. | ask=Quel mot va dans la phrase ? | œil | œuf | œuvre
+Ma ___ et mon frère se ressemblent. | ask=Quel mot va dans la phrase ? | sœur | cœur | œuvre
+— | fill= | ask=Quel mot veut dire « un souhait » ? | vœu | nœud | œuvre
+— | fill= | ask=Quel mot est de la même famille que « nœud » ? | nouer | neuf | nuage
+— | fill= | ask=Quel mot veut dire « le travail d’un artiste » ? | œuvre | œuf | manœuvre
+— | fill= | ask=Dans quel mot o et e sont-ils collés ? | bœuf | neuf | veuf
 -- corrige
 un nœud | ask=Quelle lettre est muette ? | fill= | hint=nœu-d : le d est muet, je le mémorise. | d | n | u
 une œuvre | ask=Combien de lettres ? | fill= | hint=œ, u, v, r, e. | 5 | 6 | 4

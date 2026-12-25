@@ -1,11 +1,11 @@
 == Une action terminée | ch | ask=Complète avec le passé composé. | fill=v | hint=Au passé composé : l’auxiliaire au présent + le participe passé.
 -- aide
-Ce matin, tu ___ ta chambre. | hint=Avec « tu » : tu as rangé. | as rangé | a rangé | avez rangé
-Hier soir, mes parents ___ un gâteau. | hint=Avec « ils » : ils ont acheté. | ont acheté | a acheté | avons acheté
-La semaine dernière, nous ___ le musée. | hint=Avec « nous » : nous avons visité. | avons visité | avez visité | ont visité
-Samedi, vous ___ vos amis. | hint=Avec « vous » : vous avez invité. | avez invité | avons invité | ont invité
-Hier, ma sœur ___ son exposé. | hint=Avec « elle » : elle a présenté. | a présenté | as présenté | ont présenté
-Pendant les vacances, mon oncle ___ une cabane. | hint=Avec « il » : il a bâti. | a bâti | as bâti | ont bâti
+Ce matin, tu ___ ta chambre. | hint=Conjugue « avoir » au présent avec « tu ». | as rangé | a rangé | avez rangé
+Hier soir, mes parents ___ un gâteau. | hint=Remplace « mes parents » par « ils ». | ont acheté | a acheté | avons acheté
+La semaine dernière, nous ___ le musée. | hint=Conjugue « avoir » au présent avec « nous ». | avons visité | avez visité | ont visité
+Samedi, vous ___ vos amis. | hint=Conjugue « avoir » au présent avec « vous ». | avez invité | avons invité | ont invité
+Hier, ma sœur ___ son exposé. | hint=Remplace « ma sœur » par « elle ». | a présenté | as présenté | ont présenté
+Pendant les vacances, mon oncle ___ une cabane. | hint=Remplace « mon oncle » par « il ». | a bâti | as bâti | ont bâti
 -- seul
 Hier, le facteur ___ un colis. | a apporté | as apporté | ont apporté
 Ce matin, tu ___ ton bus. | as raté | a raté | avez raté
@@ -36,12 +36,12 @@ Hier soir, les voisins ___ très tard. | ont dansé | a dansé | avons dansé
 La semaine dernière, la directrice ___ les parents. | a réuni | as réuni | ont réuni
 == Quel temps ? | ch | ask=Quel est le temps de cette phrase ? | hint=Je regarde les mots qui disent quand et la forme du verbe.
 -- aide
-Hier, mon frère a rangé sa chambre. | hint=« a rangé » : avoir au présent + participe passé. | le passé composé | le présent | le futur
-Demain, nous visiterons le château. | hint=« Demain » et la terminaison -rons. | le futur | le passé composé | l’imparfait
-En ce moment, tu dessines un cheval. | hint=« En ce moment » : c’est maintenant. | le présent | le futur | l’imparfait
-Avant, mes parents habitaient à Lyon. | hint=« Avant » et la terminaison -aient. | l’imparfait | le passé composé | le présent
-Ce matin, vous avez fini vos exercices. | hint=« avez fini » : avoir au présent + participe passé. | le passé composé | l’imparfait | le futur
-La semaine prochaine, ma tante viendra. | hint=« La semaine prochaine » et la terminaison -ra. | le futur | le présent | le passé composé
+Hier, mon frère a rangé sa chambre. | hint=Combien de mots a le verbe « a rangé » ? | le passé composé | le présent | le futur
+Demain, nous visiterons le château. | hint=Quand ? Regarde le premier mot. | le futur | le passé composé | l’imparfait
+En ce moment, tu dessines un cheval. | hint=« En ce moment » : est-ce déjà fini ? | le présent | le futur | l’imparfait
+Avant, mes parents habitaient à Lyon. | hint=Regarde la fin de « habitaient ». | l’imparfait | le passé composé | le présent
+Ce matin, vous avez fini vos exercices. | hint=Combien de mots a le verbe « avez fini » ? | le passé composé | l’imparfait | le futur
+La semaine prochaine, ma tante viendra. | hint=Est-ce que ma tante est déjà venue ? | le futur | le présent | le passé composé
 -- seul
 Hier soir, nous avons regardé les étoiles. | le passé composé | l’imparfait | le futur
 Quand j’étais petit, je dessinais beaucoup. | l’imparfait | le passé composé | le présent
@@ -72,12 +72,12 @@ Lundi dernier, vous avez visité un musée. | le passé composé | le présent |
 Quand il était petit, mon frère avait peur du noir. | l’imparfait | le passé composé | le futur
 == L’auxiliaire avoir | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=L’auxiliaire se conjugue au présent.
 -- aide
-Hier, tu ___ perdu ton gant. | hint=Avec « tu » : as. | as | a | ont
-Ce matin, nous ___ rangé la classe. | hint=Avec « nous » : avons. | avons | avez | ont
-Samedi, mes cousins ___ dîné chez nous. | hint=Mes cousins = ils → ont. | ont | a | avez
-Hier soir, vous ___ regardé un film. | hint=Avec « vous » : avez. | avez | avons | ont
-Lundi, la maîtresse ___ distribué les livres. | hint=La maîtresse = elle → a. | a | as | ont
-Ce midi, mes amies ___ partagé leur goûter. | hint=Mes amies = elles → ont. | ont | a | avons
+Hier, tu ___ perdu ton gant. | hint=« avoir » avec « tu » : quelle lettre à la fin ? | as | a | ont
+Ce matin, nous ___ rangé la classe. | hint=Récite « avoir » jusqu’à « nous ». | avons | avez | ont
+Samedi, mes cousins ___ dîné chez nous. | hint=Remplace « mes cousins » par « ils ». | ont | a | avez
+Hier soir, vous ___ regardé un film. | hint=Récite « avoir » jusqu’à « vous ». | avez | avons | ont
+Lundi, la maîtresse ___ distribué les livres. | hint=Remplace « la maîtresse » par « elle ». | a | as | ont
+Ce midi, mes amies ___ partagé leur goûter. | hint=Remplace « mes amies » par « elles ». | ont | a | avons
 -- seul
 Hier, mon père ___ réparé la porte. | a | as | ont
 Ce matin, tu ___ oublié ta trousse. | as | a | avez
@@ -108,12 +108,12 @@ Lundi, le maître ___ expliqué la leçon. | a | as | ont
 Ce midi, mes copains ___ mangé à la cantine. | ont | a | avons
 == Le participe passé | ch | ask=Complète avec le participe passé. | fill=t | hint=Avec avoir, le participe passé ne s’accorde pas avec le sujet.
 -- aide
-Hier, nous avons ___ la rivière. | hint=traverser (1er groupe) : -é. | traversé | traverser | traversent
-Ce matin, tu as ___ ton dessert. | hint=choisir (2e groupe) : -i. | choisi | choisir | choisissent
-Samedi, mes parents ont ___ la cuisine. | hint=nettoyer (1er groupe) : -é. | nettoyé | nettoyer | nettoient
-Hier soir, j’ai ___ mon assiette. | hint=remplir (2e groupe) : -i. | rempli | remplir | remplissent
-Lundi, vous avez ___ à la maîtresse. | hint=obéir (2e groupe) : -i. | obéi | obéir | obéissent
-La semaine dernière, ma sœur a ___ une lettre. | hint=envoyer (1er groupe) : -é. | envoyé | envoyer | envoient
+Hier, nous avons ___ la rivière. | hint=« traverser » est du 1er groupe. | traversé | traverser | traversent
+Ce matin, tu as ___ ton dessert. | hint=« choisir » : pense à « j’ai fini ». | choisi | choisir | choisissent
+Samedi, mes parents ont ___ la cuisine. | hint=Après « ont », il faut le participe passé. | nettoyé | nettoyer | nettoient
+Hier soir, j’ai ___ mon assiette. | hint=« remplir » : pense à « j’ai fini ». | rempli | remplir | remplissent
+Lundi, vous avez ___ à la maîtresse. | hint=« obéir » est du 2e groupe. | obéi | obéir | obéissent
+La semaine dernière, ma sœur a ___ une lettre. | hint=« envoyer » est du 1er groupe. | envoyé | envoyer | envoient
 -- seul
 Hier, les spectateurs ont ___ les artistes. | applaudi | applaudir | applaudissent
 Ce matin, j’ai ___ mes lacets. | noué | nouer | nouent
@@ -144,12 +144,12 @@ Hier soir, vous avez ___ très vite. | réagi | réagir | réagissent
 Pendant les vacances, ma peau a ___ au soleil. | bruni | brunir | brunissent
 == Le COD placé avant | ch | ask=Complète. | fill=v
 -- aide
-Ces cerises, je les ai ___. | hint=« les » remplace « ces cerises » : féminin pluriel. | goûtées | goûté | goûtés
-J’ai ___ trois livres. | hint=Le COD est après le verbe : pas d’accord. | lu | lus | lue
-Ta chemise ? Je l’ai ___. | hint=« l’ » remplace « ta chemise » : féminin singulier. | repassée | repassé | repassées
-Mes devoirs, je les ai ___. | hint=« les » remplace « mes devoirs » : masculin pluriel. | finis | fini | finies
-Nous avons ___ la maison. | hint=Le COD est après le verbe : pas d’accord. | rangé | rangée | rangés
-La porte ? Tu l’as ___. | hint=« l’ » remplace « la porte » : féminin singulier. | fermée | fermé | fermées
+Ces cerises, je les ai ___. | hint=« les » remplace « ces cerises ». | goûtées | goûté | goûtés
+J’ai ___ trois livres. | hint=« trois livres » : avant ou après le verbe ? | lu | lus | lue
+Ta chemise ? Je l’ai ___. | hint=« l’ » remplace « ta chemise ». | repassée | repassé | repassées
+Mes devoirs, je les ai ___. | hint=« les » remplace « mes devoirs ». | finis | fini | finies
+Nous avons ___ la maison. | hint=« la maison » : avant ou après le verbe ? | rangé | rangée | rangés
+La porte ? Tu l’as ___. | hint=« l’ » remplace « la porte ». | fermée | fermé | fermées
 -- seul
 Ces photos, Papa les a ___. | prises | pris | prise
 Elle a ___ des chansons. | chanté | chantées | chantés
@@ -180,12 +180,12 @@ Vous avez ___ la leçon. | hint=Le COD est après le verbe : pas d’accord. | c
 La leçon ? Vous l’avez ___. | hint=« l’ » remplace « la leçon » : féminin singulier. | comprise | compris | comprises
 == À la forme négative | ch | ask=Dans cette phrase, la négation encadre… | hint=La négation encadre l’auxiliaire.
 -- aide
-Hier, tu n’as pas rangé ta chambre. | hint=« n’ » est juste avant « as », « pas » juste après. | l’auxiliaire « as » | le participe passé « rangé »
-Ce matin, nous n’avons pas raté le bus. | hint=« n’ » est juste avant « avons », « pas » juste après. | l’auxiliaire « avons » | le participe passé « raté »
-Mon frère n’a jamais visité Paris. | hint=Ne… jamais encadre aussi l’auxiliaire : « n’a jamais ». | l’auxiliaire « a » | le participe passé « visité »
-Vous n’avez pas oublié vos cahiers. | hint=« n’ » est juste avant « avez », « pas » juste après. | l’auxiliaire « avez » | le participe passé « oublié »
-Depuis lundi, le chien n’a plus aboyé. | hint=Ne… plus encadre aussi l’auxiliaire : « n’a plus ». | l’auxiliaire « a » | le participe passé « aboyé »
-Hier soir, je n’ai pas réussi l’exercice. | hint=« n’ » est juste avant « ai », « pas » juste après. | l’auxiliaire « ai » | le participe passé « réussi »
+Hier, tu n’as pas rangé ta chambre. | hint=Quel mot est entre « n’ » et « pas » ? | l’auxiliaire « as » | le participe passé « rangé »
+Ce matin, nous n’avons pas raté le bus. | hint=« pas » est-il avant ou après « raté » ? | l’auxiliaire « avons » | le participe passé « raté »
+Mon frère n’a jamais visité Paris. | hint=Quel mot est entre « n’ » et « jamais » ? | l’auxiliaire « a » | le participe passé « visité »
+Vous n’avez pas oublié vos cahiers. | hint=Lis les mots de « n’ » à « pas ». | l’auxiliaire « avez » | le participe passé « oublié »
+Depuis lundi, le chien n’a plus aboyé. | hint=Quel mot est entre « n’ » et « plus » ? | l’auxiliaire « a » | le participe passé « aboyé »
+Hier soir, je n’ai pas réussi l’exercice. | hint=« pas » est-il avant ou après « réussi » ? | l’auxiliaire « ai » | le participe passé « réussi »
 -- seul
 Samedi, les joueurs n’ont pas gagné le match. | l’auxiliaire « ont » | le participe passé « gagné »
 Ce matin, tu n’as pas mangé ton pain. | l’auxiliaire « as » | le participe passé « mangé »
@@ -216,12 +216,12 @@ Vous n’avez plus appelé depuis lundi. | l’auxiliaire « avez » | le partic
 Les filles n’ont pas voulu sortir. | l’auxiliaire « ont » | le participe passé « voulu »
 == é ou er ? | ch | ask=Complète avec le bon mot. | fill=t | hint=Après l’auxiliaire avoir : le participe passé. Je vérifie avec « vendu ».
 -- aide
-Hier, tu as ___ le bus. | hint=Après « as », je peux dire « tu as vendu » : -é. | raté | rater | ratez
-Ce matin, nous avons ___ nos chaussures. | hint=Je peux dire « nous avons vendu » : -é. | lacé | lacer | lacez
-Je vais ___ mes devoirs. | hint=Après « vais », je dis « je vais vendre » : -er. | terminer | terminé | terminez
-Samedi, mes parents ont ___ la voiture. | hint=Je peux dire « ils ont vendu » : -é. | garé | garer | garez
-Tu dois ___ ta chambre. | hint=Après « dois », je dis « tu dois vendre » : -er. | ranger | rangé | rangez
-Hier soir, ma sœur a ___ une histoire. | hint=Je peux dire « elle a vendu » : -é. | raconté | raconter | racontez
+Hier, tu as ___ le bus. | hint=Essaie « vendu » ou « vendre » après « as ». | raté | rater | ratez
+Ce matin, nous avons ___ nos chaussures. | hint=Essaie « vendu » ou « vendre » après « avons ». | lacé | lacer | lacez
+Je vais ___ mes devoirs. | hint=Essaie « vendu » ou « vendre » après « vais ». | terminer | terminé | terminez
+Samedi, mes parents ont ___ la voiture. | hint=Essaie « vendu » ou « vendre » après « ont ». | garé | garer | garez
+Tu dois ___ ta chambre. | hint=Essaie « vendu » ou « vendre » après « dois ». | ranger | rangé | rangez
+Hier soir, ma sœur a ___ une histoire. | hint=Essaie « vendu » ou « vendre » après « a ». | raconté | raconter | racontez
 -- seul
 Ce matin, j’ai ___ mon frère. | réveillé | réveiller | réveillez
 Il faut ___ les plantes. | hint=Je dis « il faut vendre » : -er. | arroser | arrosé | arrosez

@@ -1,11 +1,11 @@
 == Le féminin + -ment | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Le féminin de l’adjectif + -ment.
 -- aide
-fier → fière___ | hint=Le féminin « fière » + -ment. | ment | ement | ément
-léger → légère___ | hint=Le féminin « légère » + -ment. | ment | ement | ément
-sérieux → sérieuse___ | hint=Le féminin « sérieuse » + -ment. | ment | ement | ément
-franc → franche___ | hint=Le féminin « franche » + -ment. | ment | ement | ément
-cruel → cruelle___ | hint=Le féminin « cruelle » + -ment. | ment | ement | ément
-actif → active___ | hint=Le féminin « active » + -ment. | ment | ement | ément
+fier → fière___ | hint=« fière » finit déjà par e. | ment | ement | ément
+léger → légère___ | hint=Lis « légère » : le e est-il déjà là ? | ment | ement | ément
+sérieux → sérieuse___ | hint=« sérieuse » est déjà au féminin. | ment | ement | ément
+franc → franche___ | hint=Regarde la dernière lettre de « franche ». | ment | ement | ément
+cruel → cruelle___ | hint=« cruelle » : faut-il encore un e ? | ment | ement | ément
+actif → active___ | hint=Regarde la dernière lettre de « active ». | ment | ement | ément
 -- seul
 vif → vive___ | ment | ement | ément
 joyeux → joyeuse___ | ment | ement | ément
@@ -111,12 +111,12 @@ splendidement | fill= | ask=De quel adjectif vient cet adverbe ? | splendide | s
 
 == Les exceptions | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Une exception ou la règle ?
 -- aide
-profond___ | hint=Une exception : profondément. | ément | ment | ement
-immens___ | hint=Une exception : immensément. | ément | ment | ement
-gai___ | hint=Une exception : gaiement. | ement | ûment | ément
-assid___ | hint=Une exception : assidûment. | ûment | ûement | uement
-intens___ | hint=Une exception : intensément. | ément | ment | ement
-aveugl___ | hint=Une exception : aveuglément. | ément | ment | ement
+profond___ | hint=Exception : « profonde » + -ment ne va pas. | ément | ment | ement
+immens___ | hint=C’est une exception : le e change. | ément | ment | ement
+gai___ | hint=Pense au féminin : « gaie ». | ement | ûment | ément
+assid___ | hint=Dans « assidue », un accent remplace le e. | ûment | ûement | uement
+intens___ | hint=Suit-il la règle du féminin ? Non. | ément | ment | ement
+aveugl___ | hint=Le e de « aveugle » change : une exception. | ément | ment | ement
 -- seul
 Il dort profond___. | ément | ment | ement
 Il le regarde aveugl___. | ément | ment | ement
@@ -148,12 +148,12 @@ fièrement | fill= | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le fémini
 
 == Je prouve | ch | hint=Je cherche l’adjectif.
 -- aide
-sérieusement | hint=Sérieux, sérieuse + -ment. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
-joliment | hint=Joli finit par i. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
-calmement | hint=Calme finit par e. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
-profondément | hint=Profond donne -ément. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
-légèrement | hint=Léger, légère + -ment. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
-aisément | hint=Aisé finit par é. | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
+sérieusement | hint=Enlève -ment : que reste-t-il ? | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
+joliment | hint=Regarde la dernière lettre de « joli ». | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
+calmement | hint=Enlève -ment : quel adjectif vois-tu ? | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit déjà par e : + -ment. | L’adjectif finit par i ou par u : + -ment. | C’est une exception : je la retiens.
+profondément | hint=« profonde » + -ment : est-ce ce mot ? | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | C’est une exception : je la retiens. | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment.
+légèrement | hint=« légère » : masculin ou féminin ? | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
+aisément | hint=Enlève -ment : par quoi finit l’adjectif ? | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | L’adjectif finit par une voyelle : + -ment. | Le féminin de l’adjectif + -ment. | C’est une exception : je la retiens.
 -- seul
 fièrement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.
 franchement | ask=Pourquoi cet adverbe s’écrit-il ainsi ? | Le féminin de l’adjectif + -ment. | L’adjectif finit par une voyelle : + -ment. | C’est une exception : je la retiens.

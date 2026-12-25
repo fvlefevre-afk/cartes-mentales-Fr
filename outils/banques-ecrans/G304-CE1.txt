@@ -1,11 +1,11 @@
 == Groupe nominal ou pas ? | ch | ask=Lequel est un groupe nominal ? | hint=Je cherche un déterminant et un nom.
 -- aide
-— | hint=« mon » est un déterminant, « cahier » est un nom. | mon cahier | il écrit | très bien
-— | hint=« les » est un déterminant, « oiseaux » est un nom. | les oiseaux | ils volent | dehors
-— | hint=« une » est un déterminant, « pomme » est un nom. | une pomme | je mange | souvent
-— | hint=« ta » est un déterminant, « sœur » est un nom. | ta sœur | elle danse | avec
-— | hint=« des » est un déterminant, « nuages » est un nom. | des nuages | il pleut | demain
-— | hint=« la » est un déterminant, « plage » est un nom. | la plage | nous nageons | loin
+— | hint=Cherche le nom d’une chose de l’école. | mon cahier | il écrit | très bien
+— | hint=Cherche le nom d’un animal. | les oiseaux | ils volent | dehors
+— | hint=Cherche le nom d’un fruit. | une pomme | je mange | souvent
+— | hint=Cherche le nom d’une personne. | ta sœur | elle danse | avec
+— | hint=Cherche le nom d’une chose dans le ciel. | des nuages | il pleut | demain
+— | hint=Cherche le nom d’un lieu. | la plage | nous nageons | loin
 -- seul
 — | un camion | il roule | vite
 — | ma trousse | tu ranges | dedans
@@ -115,8 +115,8 @@ Le train arrive vite. | hint=« Le » est un déterminant. | Le train | arrive |
 Une abeille vole ici. | hint=« Une » est un déterminant. | Une abeille | vole | ici
 Je range ma chambre. | hint=« ma » est un déterminant. | ma chambre | Je | range
 Tu regardes les étoiles. | hint=« les » est un déterminant. | les étoiles | Tu | regardes
-Mon grand frère travaille. | hint=« Mon » est un déterminant ; il y a aussi un adjectif. | Mon grand frère | travaille
-Elle porte une robe verte. | hint=« une » est un déterminant ; il y a aussi un adjectif. | une robe verte | Elle | porte
+Mon grand frère travaille. | hint=Qui travaille ? Prends tous les mots. | Mon grand frère | travaille
+Elle porte une robe verte. | hint=Qu’est-ce qu’elle porte ? Prends tous les mots. | une robe verte | Elle | porte
 -- seul
 Les canards nagent bien. | Les canards | nagent | bien
 Il répare son vélo. | son vélo | Il | répare

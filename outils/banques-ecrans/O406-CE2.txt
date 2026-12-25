@@ -1,11 +1,11 @@
 == Je trouve le mot de base | ch | ask=De quel mot vient ce mot ? | hint=J’enlève le début ou la fin ajoutés : il reste le mot de base, qui garde son écriture.
 -- aide
-la beauté | hint=beau + té. | beau | bateau | botte
-un chanteur | hint=chant + eur. | chant | champ | chat
-une fillette | hint=fille + ette. | fille | fil | file
-refaire | hint=re + faire. | faire | fer | fée
-un jardinier | hint=jardin + ier. | jardin | jardiner | jarre
-la gentillesse | hint=gentil + esse. | gentil | genou | gens
+la beauté | hint=Enlève -té à la fin. | beau | bateau | botte
+un chanteur | hint=Enlève -eur à la fin. | chant | champ | chat
+une fillette | hint=Enlève -ette à la fin. | fille | fil | file
+refaire | hint=Enlève re- au début. | faire | fer | fée
+un jardinier | hint=Où travaille-t-il ? Enlève -ier. | jardin | jardiner | jarre
+la gentillesse | hint=Enlève -esse à la fin. | gentil | genou | gens
 -- seul
 la grandeur | grand | grain | grange
 un nageur | nager | neige | nez
@@ -36,12 +36,12 @@ refaire | ask=Quel est le mot de base ? | fill= | hint=re + faire. | faire | ref
 la saleté | ask=Quel est le mot de base ? | fill= | hint=sale + té. | sale | salle | saleté
 == La lettre muette de la fin | ch | ask=Quelle lettre muette faut-il écrire ? | hint=Je cherche un mot de la même famille : la lettre muette s’y prononce. | fill=hl
 -- aide
-un chan___ | hint=Le t se lit dans « chanter ». | t | d | s
-gran___ | hint=Le d se lit dans « grande ». | d | t | s
-un ran___ | hint=Le g se lit dans « ranger ». | g | c | d
-le lai___ | hint=Le t se lit dans « laitier ». | t | d | s
-un brui___ | hint=Le t se lit dans « bruiter ». | t | d | s
-blan___ | hint=blanche : au masculin, il reste le c. | c | d | t
+un chan___ | hint=Pense au verbe « chanter ». | t | d | s
+gran___ | hint=Dis-le au féminin : « une… maison ». | d | t | s
+un ran___ | hint=Pense au verbe « ranger ». | g | c | d
+le lai___ | hint=Pense à « un laitier ». | t | d | s
+un brui___ | hint=Pense à « bruiter » : quelle lettre avant -er ? | t | d | s
+blan___ | hint=Pense à « blanche », sans la fin -he. | c | d | t
 -- seul
 un cham___ | p | t | s
 lon___ | g | t | d
@@ -72,12 +72,12 @@ long | ask=Quel mot de la même famille m’aide ? | fill= | hint=On prononce le
 un tapis | ask=Quel mot de la même famille m’aide ? | fill= | hint=On prononce le s dans ce mot. | tapisser | taper | tableau
 == Le début ajouté | ch | ask=Que faut-il écrire ? | fill=hl | hint=Je reconnais le début ajouté (re-, dé-, dés-) et je garde l’écriture du mot de base.
 -- aide
-faire encore : ___ | hint=« Encore une fois », c’est re-. | refaire | défaire | faire
-le contraire de « coller » : déco___er | hint=Je garde les lettres de « coller ». | ll | l
-tourner encore : ___ | hint=« Encore une fois », c’est re-. Je garde « tourner », sans rien changer. | retourner | détourner | tourner
-le contraire de l’ordre : le ___ordre | hint=Devant une voyelle, on écrit un s en plus. | dés | dé | des
-plier encore : ___ | hint=« Encore une fois », c’est re-. | replier | déplier | plier
-le contraire de « monter » : ___monter | hint=Le mot de base commence par une consonne. | dé | dés | re
+faire encore : ___ | hint=Quel début veut dire « encore » ? | refaire | défaire | faire
+le contraire de « coller » : déco___er | hint=Combien de l dans « coller » ? | ll | l
+tourner encore : ___ | hint=dé- ou re- : lequel veut dire « encore » ? | retourner | détourner | tourner
+le contraire de l’ordre : le ___ordre | hint=« ordre » commence par une voyelle. | dés | dé | des
+plier encore : ___ | hint=Attention : dé- dit le contraire. | replier | déplier | plier
+le contraire de « monter » : ___monter | hint=« monter » : voyelle ou consonne au début ? | dé | dés | re
 -- seul
 dire encore : ___ | redire | prédire | dire
 le contraire de « faire » : ___ | défaire | refaire | faire
@@ -108,12 +108,12 @@ désobéir | ask=Quel est le début ajouté ? | fill= | hint=dés + obéir. | d�
 redire | ask=Que veut dire re- ici ? | fill= | hint=redire : dire encore. | de nouveau | le contraire | avant
 == La fin ajoutée | ch | ask=Que faut-il écrire ? | fill=hl | hint=Je garde l’écriture du mot de base, puis j’ajoute la fin : -eur, -ette, -ier, -té, -ment.
 -- aide
-Il chante : c’est un ch___teur. | hint=Je garde les lettres de « chant ». | an | en | am
+Il chante : c’est un ch___teur. | hint=Regarde les lettres de « chante ». | an | en | am
 une petite fille : une fill___ | hint=La même fin que « maisonnette ». | ette | ète | aite
-Il s’occupe du jardin : c’est le ___. | hint=jardin + ier. | jardinier | jardinière | jardinage
-Elle est belle, il est beau : la b___té | hint=Je garde les lettres de « beau ». | eau | au | o
-lente : l___tement | hint=Je garde les lettres de « lente ». | en | an | em
-Il danse : c’est un dan___eur. | hint=Je garde les lettres de « danse ». | s | c | ss
+Il s’occupe du jardin : c’est le ___. | hint=« Il » : un homme ou une femme ? | jardinier | jardinière | jardinage
+Elle est belle, il est beau : la b___té | hint=Regarde les lettres de « beau ». | eau | au | o
+lente : l___tement | hint=Regarde les lettres de « lente ». | en | an | em
+Il danse : c’est un dan___eur. | hint=Regarde la lettre avant le e de « danse ». | s | c | ss
 -- seul
 Il nage : c’est un na___eur. | g | j | gu
 une petite maison : une maiso___ette | nn | n

@@ -1,11 +1,11 @@
 == Familier | ch | hint=Je choisis selon la personne à qui je parle.
 -- aide
-— | ask=Quel mot est du langage familier ? dormir, roupiller, sommeiller | hint=Je cherche le mot qu’on dit avec les copains. | roupiller | dormir | sommeiller
-— | ask=Quel mot est du langage familier ? rigoler, rire, s’esclaffer | hint=Je cherche le mot qu’on dit avec les copains. | rigoler | rire | s’esclaffer
-— | ask=Quel mot est du langage familier ? bosser, travailler, œuvrer | hint=Je cherche le mot qu’on dit avec les copains. | bosser | travailler | œuvrer
-— | ask=Quel mot est du langage familier ? dingue, fou, insensé | hint=Je cherche le mot qu’on dit avec les copains. | dingue | fou | insensé
-— | ask=Tu parles à un copain dans la cour. Que dis-tu ? | hint=Avec un copain, je peux parler familier. | T’as vu ma nouvelle bécane ? | Avez-vous remarqué ma nouvelle bicyclette ?
-— | ask=Tu racontes ton week-end à ton meilleur ami. Que dis-tu ? | hint=Avec un copain, je peux parler familier. | C’était trop bien, on s’est marrés ! | Ce fut un moment fort agréable.
+— | ask=Quel mot est du langage familier ? dormir, roupiller, sommeiller | hint=« sommeiller » se lit plutôt dans les livres. | roupiller | dormir | sommeiller
+— | ask=Quel mot est du langage familier ? rigoler, rire, s’esclaffer | hint=Que dirais-tu à un copain après une blague ? | rigoler | rire | s’esclaffer
+— | ask=Quel mot est du langage familier ? bosser, travailler, œuvrer | hint=« œuvrer » se lit plutôt dans les livres. | bosser | travailler | œuvrer
+— | ask=Quel mot est du langage familier ? dingue, fou, insensé | hint=Quel mot éviterais-tu avec la maîtresse ? | dingue | fou | insensé
+— | ask=Tu parles à un copain dans la cour. Que dis-tu ? | hint=Avec un copain, parles-tu comme en classe ? | T’as vu ma nouvelle bécane ? | Avez-vous remarqué ma nouvelle bicyclette ?
+— | ask=Tu racontes ton week-end à ton meilleur ami. Que dis-tu ? | hint=Ton ami te connaît bien : que peux-tu dire ? | C’était trop bien, on s’est marrés ! | Ce fut un moment fort agréable.
 -- seul
 — | ask=Quel mot est du langage familier ? casser la croûte, manger, se restaurer | casser la croûte | manger | se restaurer
 — | ask=Quel mot est du langage familier ? dérober, piquer, voler | piquer | voler | dérober
@@ -37,12 +37,12 @@
 
 == Courant | ch | hint=Je choisis selon la personne à qui je parle.
 -- aide
-— | ask=Quel mot est du langage courant ? rigoler, rire, s’esclaffer | hint=Je cherche le mot qu’on dit à tout le monde, en classe. | rire | rigoler | s’esclaffer
-— | ask=Quel mot est du langage courant ? se fringuer, s’habiller, se parer | hint=Je cherche le mot qu’on dit à tout le monde, en classe. | s’habiller | se fringuer | se parer
-— | ask=Quel mot est du langage courant ? se divertir, se marrer, s’amuser | hint=Je cherche le mot qu’on dit à tout le monde, en classe. | s’amuser | se marrer | se divertir
-— | ask=Quel mot est du langage courant ? bosser, travailler, œuvrer | hint=Je cherche le mot qu’on dit à tout le monde, en classe. | travailler | bosser | œuvrer
-— | ask=Tu écris un mot à la maîtresse. Quelle phrase convient ? | hint=Avec un adulte, je parle en langage courant. | Madame, j’ai oublié mon cahier à la maison. | J’ai paumé mon cahier, m’dame.
-— | ask=Tu demandes ton chemin à une dame dans la rue. Que dis-tu ? | hint=Avec un adulte, je parle en langage courant. | Bonjour madame, où est la gare, s’il vous plaît ? | Hé, c’est où la gare ?
+— | ask=Quel mot est du langage courant ? rigoler, rire, s’esclaffer | hint=« rigoler » se dit entre copains. | rire | rigoler | s’esclaffer
+— | ask=Quel mot est du langage courant ? se fringuer, s’habiller, se parer | hint=« se fringuer » se dit entre copains. | s’habiller | se fringuer | se parer
+— | ask=Quel mot est du langage courant ? se divertir, se marrer, s’amuser | hint=« se divertir » se lit plutôt dans les livres. | s’amuser | se marrer | se divertir
+— | ask=Quel mot est du langage courant ? bosser, travailler, œuvrer | hint=Quel mot la maîtresse dit-elle en classe ? | travailler | bosser | œuvrer
+— | ask=Tu écris un mot à la maîtresse. Quelle phrase convient ? | hint=La maîtresse est-elle une copine ? | Madame, j’ai oublié mon cahier à la maison. | J’ai paumé mon cahier, m’dame.
+— | ask=Tu demandes ton chemin à une dame dans la rue. Que dis-tu ? | hint=Connais-tu cette dame ? | Bonjour madame, où est la gare, s’il vous plaît ? | Hé, c’est où la gare ?
 -- seul
 — | ask=Quel mot est du langage courant ? le bahut, le collège, l’établissement scolaire | le collège | le bahut | l’établissement scolaire
 — | ask=Quel mot est du langage courant ? un flic, un gardien de la paix, un policier | un policier | un flic | un gardien de la paix
@@ -74,12 +74,12 @@
 
 == Soutenu | ch | hint=Je choisis selon la personne à qui je parle.
 -- aide
-— | ask=Quel mot est du langage soutenu ? dingue, fou, insensé | hint=Je cherche un mot très soigné, qu’on lit dans les contes. | insensé | dingue | fou
-— | ask=Quel mot est du langage soutenu ? disgracieux, laid, moche | hint=C’est un mot très soigné, qu’on lit dans les contes. | disgracieux | moche | laid
-— | ask=Quel mot est du langage soutenu ? des chaussures, des godasses, des souliers | hint=Je cherche un mot très soigné, qu’on lit dans les contes. | des souliers | des godasses | des chaussures
-— | ask=Quel mot est du langage soutenu ? crevé, fatigué, las | hint=C’est un mot très soigné, qu’on lit dans les contes. | las | crevé | fatigué
-— | ask=Dans un conte, le roi parle à sa cour. Que dit-il ? | hint=Dans un conte ou un discours, le langage est soutenu. | Je vous prie de bien vouloir vous asseoir. | Allez, asseyez-vous, quoi !
-— | ask=Le directeur fait un discours à la fête de l’école. Que dit-il ? | hint=Dans un conte ou un discours, le langage est soutenu. | Je suis très honoré de vous accueillir ce soir. | Salut tout le monde, ça roule ?
+— | ask=Quel mot est du langage soutenu ? dingue, fou, insensé | hint=« dingue » se dit entre copains. | insensé | dingue | fou
+— | ask=Quel mot est du langage soutenu ? disgracieux, laid, moche | hint=« moche » se dit entre copains. | disgracieux | moche | laid
+— | ask=Quel mot est du langage soutenu ? des chaussures, des godasses, des souliers | hint=« des chaussures » se dit tous les jours. | des souliers | des godasses | des chaussures
+— | ask=Quel mot est du langage soutenu ? crevé, fatigué, las | hint=« crevé » se dit entre copains. | las | crevé | fatigué
+— | ask=Dans un conte, le roi parle à sa cour. Que dit-il ? | hint=Un roi parle-t-il comme dans la cour d’école ? | Je vous prie de bien vouloir vous asseoir. | Allez, asseyez-vous, quoi !
+— | ask=Le directeur fait un discours à la fête de l’école. Que dit-il ? | hint=Tous l’écoutent : parle-t-il comme un copain ? | Je suis très honoré de vous accueillir ce soir. | Salut tout le monde, ça roule ?
 -- seul
 — | ask=Quel mot est du langage soutenu ? craintif, peureux, trouillard | craintif | trouillard | peureux
 — | ask=Quel mot est du langage soutenu ? rigoler, rire, s’esclaffer | s’esclaffer | rigoler | rire
@@ -111,12 +111,12 @@
 
 == Je m’entraîne encore | ch | hint=Je choisis selon la personne à qui je parle.
 -- aide
-— | ask=Quel mot est du langage familier ? chialer, pleurer, sangloter | hint=Je cherche le mot qu’on dit avec les copains. | chialer | pleurer | sangloter
-— | ask=Quel mot est du langage familier ? se divertir, se marrer, s’amuser | hint=Je cherche le mot qu’on dit avec les copains. | se marrer | s’amuser | se divertir
-— | ask=Quel mot est du langage courant ? un canasson, un cheval, un destrier | hint=Je cherche le mot qu’on dit à tout le monde, en classe. | un cheval | un canasson | un destrier
-— | ask=Quel mot est du langage soutenu ? une baraque, une demeure, une maison | hint=Je cherche un mot très soigné, qu’on lit dans les contes. | une demeure | une baraque | une maison
-— | ask=Quel mot est du langage courant ? divertissant, drôle, marrant | hint=Je cherche le mot qu’on dit à tout le monde, en classe. | drôle | marrant | divertissant
-— | ask=Quel mot est du langage soutenu ? dérober, piquer, voler | hint=Je cherche un mot très soigné, qu’on lit dans les contes. | dérober | piquer | voler
+— | ask=Quel mot est du langage familier ? chialer, pleurer, sangloter | hint=Quel mot éviterais-tu avec la maîtresse ? | chialer | pleurer | sangloter
+— | ask=Quel mot est du langage familier ? se divertir, se marrer, s’amuser | hint=« se divertir » se lit plutôt dans les livres. | se marrer | s’amuser | se divertir
+— | ask=Quel mot est du langage courant ? un canasson, un cheval, un destrier | hint=« un canasson » se dit entre copains. | un cheval | un canasson | un destrier
+— | ask=Quel mot est du langage soutenu ? une baraque, une demeure, une maison | hint=« une maison » se dit tous les jours. | une demeure | une baraque | une maison
+— | ask=Quel mot est du langage courant ? divertissant, drôle, marrant | hint=« marrant » se dit entre copains. | drôle | marrant | divertissant
+— | ask=Quel mot est du langage soutenu ? dérober, piquer, voler | hint=« piquer » se dit entre copains. | dérober | piquer | voler
 -- seul
 — | ask=Quel mot est du langage courant ? crevé, fatigué, las | fatigué | crevé | las
 — | ask=Quel mot est du langage courant ? certes, ouais, oui | oui | ouais | certes

@@ -129,7 +129,7 @@ CARTES = {
           ('b', 'attention', 'Les verbes en -cer et en -ger', 'boy', 'Devant a et o, je garde le son.',
            ['nous … (bercer)', ('nous *berçons*', 'Devant o : ç.')]),
           ('c', 'attention', 'Les verbes en -eler et en -eter', 'girl', 'Devant un e muet, la lettre double ou prend un accent.',
-           ['je … (ficeler)', ('je *ficelle*', 'Devant un e muet : ll.')]),
+           ['je … (rappeler)', ('je *rappelle*', 'Devant un e muet : ll.')]),
           ('c', 'attention', 'Les verbes en -yer', 'boy', 'Devant un e muet, y devient i.',
            ['il … (broyer)', ('il *broie*', 'Devant un e muet : i.')])]),
  'C6-CM2': dict(belt='Violette', titre='Les verbes irréguliers à tous les temps', sous='faire, aller, dire, venir, pouvoir, voir, vouloir, prendre', nuage='Les verbes<br>irréguliers', tn=34,

@@ -237,6 +237,14 @@ C’est un nom masculin. | C’est un verbe. | On dit « le soleil » : c’est 
 p et s | t et s | La lettre t se lit : elle n’est pas muette.
 Le e se lit « a » : c’est irrégulier. | Le m ne s’écrit qu’une fois. | Regarde le mot : il y a deux m côte à côte.
 ## O405 > Les mots avec œ
+vœu | nœud | Un nœud se fait avec un lacet ou une corde.
+vœu | œuvre | Une œuvre est le travail d’un artiste.
+nouer | neuf | « neuf » veut dire « tout nouveau » : rien à voir avec un nœud.
+nouer | nuage | Un nuage est dans le ciel. Que fait-on avec un lacet ?
+œuvre | œuf | Un œuf est pondu par une poule.
+œuvre | manœuvre | Une manœuvre est un mouvement, par exemple pour garer une voiture.
+bœuf | neuf | Regarde bien : dans « neuf », il n’y a pas de o.
+bœuf | veuf | Regarde bien : dans « veuf », il n’y a pas de o.
 ## O405 > Les mots à ne pas rater
 temps | tant | Regarde les lettres du mot : tu n’y vois pas « tant ».
 temps | tante | Regarde les lettres du mot : tu n’y vois pas « tante ».
@@ -287,11 +295,23 @@ La fin -ette s’écrit avec deux t. | Il y a deux filles. | On dit « une fille
 La fin -ette s’écrit avec deux t. | On double toujours après fille. | Ce n’est pas le mot « fille » qui l’explique. Regarde la fin ajoutée.
 On garde l’écriture de « beau ». | C’est un mot irrégulier. | Il suit bien une règle : cherche l’adjectif caché dedans.
 ## O505-CM2 > Les mots irréguliers
+Il ne change pas : des corps. | J’ajoute un x. | Le mot finit déjà par s : je n’ajoute rien.
+Il ne change pas : des corps. | J’enlève le s. | Au pluriel, on n’enlève jamais de lettre muette.
 g et n | n et e | Regarde « montagne » : ces deux lettres n’y sont pas lues ensemble.
 g et n | i et g | Regarde « montagne » : tu n’y trouves pas de i.
 un accent circonflexe | un accent aigu | L’accent aigu monte, comme dans « bébé ». Regarde bien sa forme.
 un accent circonflexe | un accent grave | L’accent grave descend, comme dans « mère ». Regarde bien sa forme.
 ## O505-CM2 > Les mots avec œ
+choriste | cœur | Le cœur s’écrit sans h : c’est l’organe qui bat.
+choriste | chou | Un chou est un légume. Qui chante dans un chœur ?
+nouer | neuf | « neuf » veut dire « tout nouveau » : rien à voir avec un nœud.
+nouer | nuage | Un nuage est dans le ciel. Que fait-on avec un lacet ?
+une colère gardée longtemps | une grande joie | C’est le contraire : la rancœur est un sentiment triste.
+une colère gardée longtemps | une maladie du cœur | Ici, « cœur » parle des sentiments, pas de l’organe.
+qui dégoûte | qui donne du courage | C’est « encourageant ». Pense à « avoir mal au cœur ».
+qui dégoûte | qui fait battre le cœur | Pense à « avoir mal au cœur » : on a envie de vomir.
+un plat servi en entrée | un tableau raté | Le mot parle du repas, pas de peinture.
+un plat servi en entrée | un outil d’artiste | Le mot parle du repas, pas du travail d’un artiste.
 un groupe de chanteurs | l’organe qui bat | L’organe s’écrit sans h : c’est un autre mot, qui se lit pareil.
 un groupe de chanteurs | un gâteau | Un gâteau se mange. Pense à l’adjectif « choral ».
 ## O505-CM2 > Les mots invariables
@@ -835,3 +855,33 @@ caillou | caillouteux | « caillouteux » est un adjectif. On cherche un nom.
 bocal | bocage | « bocage » est un paysage de haies : il ne parle pas de la même chose.
 récital | réciter | « réciter » est un verbe. On cherche un nom.
 corail | chorale | « chorale » est un groupe de chanteurs : il ne parle pas de la même chose.
+## O305-CE2 > Les mots avec œ
+sœur | cœur | Le cœur bat dans la poitrine. Ici, on cherche une personne.
+sœur | vœu | Un vœu est un souhait. Ici, on cherche une personne.
+bœuf | œuf | Un œuf est pondu par une poule : ce n’est pas un animal.
+bœuf | cœur | Le cœur est une partie du corps, pas un animal.
+un œuf | un bœuf | Un bœuf est un gros animal de la ferme.
+un œuf | un œil | L’œil sert à voir.
+œil | œuf | Un œuf se mange : il n’est pas sur ton visage.
+œil | nœud | Un nœud se fait avec un lacet ou une corde.
+vœu | nœud | Un nœud se fait avec un lacet ou une corde.
+vœu | cœur | Le cœur bat dans la poitrine.
+mon cœur | ma sœur | Ma sœur est une personne de la famille.
+mon cœur | mon œil | L’œil est sur le visage : il sert à voir.
+des yeux | des œufs | C’est le pluriel de « un œuf ».
+des yeux | des vœux | C’est le pluriel de « un vœu ».
+nœud | jeu | Regarde bien : dans « jeu », il n’y a pas de o.
+nœud | feu | Regarde bien : dans « feu », il n’y a pas de o.
+un nœud | un vœu | Un vœu est un souhait : on le dit ou on l’écrit.
+un nœud | un œuf | Un œuf est pondu par une poule.
+## O7-CE2 > è avant s
+près | après | « après » veut dire « plus tard » ou « à la suite ».
+près | très | « très » veut dire « beaucoup » : très grand, très froid.
+après | auprès | « auprès de » veut dire « tout près de ».
+après | exprès | « exprès » veut dire « en le voulant ».
+exprès | très | « très » veut dire « beaucoup » : très grand, très froid.
+exprès | après | « après » est le contraire de « avant ».
+cyprès | procès | Un procès a lieu devant un juge.
+cyprès | excès | Un excès est une trop grande quantité.
+excès | abcès | Un abcès est une boule de pus, à la dent par exemple.
+excès | procès | Un procès a lieu devant un juge.

@@ -381,7 +381,7 @@ lecon('O2', ['Des familles moins faciles : accro<b>c</b> → accrocher, respe<b>
     ('le respe%ct% → respe|ct|er', 'Deux lettres muettes !'),
     ('un fusi%l% → fusi|ll|er', '')],
    Q('un tapi___', ['s', 't', 'x'], 'Pense à « tapisser ».', 'Quelle lettre muette faut-il écrire ?', fill=H),
-   [Q('un ban___', ['c', 't', 's'], 'Pense à « banquette ».', 'Quelle lettre muette faut-il écrire ?', fill=H),
+   [Q('un regar___', ['d', 't', 's'], 'Que fais-tu avec tes yeux ?', 'Quelle lettre muette faut-il écrire ?', fill=H),
     Q('un clima___', ['t', 's', 'x'], 'Pense à « climatique ».', 'Quelle lettre muette faut-il écrire ?', fill=H)]))
 
 # O8 à O12 (11/11/2026, idée 203 du tableau de bord) : ce que le CM2 apprend en plus de la leçon du CM1

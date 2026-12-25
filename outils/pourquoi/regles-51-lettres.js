@@ -18,9 +18,9 @@ pied|ed|é|Ce mot n’a pas d’accent : il finit par une lettre muette.
 gros|s|*|Le féminin est « grosse » : on n’y trouve pas de {w}.
 gros|os|o|Il manque la lettre muette de la fin. Pense au féminin « grosse ».
 gros|os|ot|Le féminin est « grosse » : on n’y trouve pas de t.
-dos|s|*|Pense à « dossier », de la même famille : on n’y trouve pas de {w}.
-dos|os|o|Il manque la lettre muette de la fin. Pense à « dossier ».
-dos|os|ot|Pense à « dossier », de la même famille : on n’y trouve pas de t.
+dos|s|*|Pense à « dossard », de la même famille : on n’y trouve pas de {w}.
+dos|os|o|Il manque la lettre muette de la fin. Pense à « dossard ».
+dos|os|ot|Pense à « dossard », de la même famille : on n’y trouve pas de t.
 bras|s|*|Pense à « brassard », de la même famille : on n’y trouve pas de {w}.
 bras|as|a|Il manque la lettre muette de la fin. Pense à « brassard ».
 bras|as|at|Pense à « brassard », de la même famille : on n’y trouve pas de t.

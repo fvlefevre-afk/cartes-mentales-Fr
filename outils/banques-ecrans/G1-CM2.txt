@@ -1,11 +1,11 @@
 == Un sujet + un verbe | sv
 -- aide
-Ce matin, [mon voisin] (répare) le toit de sa maison.
-[Le facteur] (dépose) une lettre dans la boîte.
-[Ma petite sœur] (dessine) un cheval sur son cahier.
-Le samedi, [nous] (allons) à la piscine.
-[Les pompiers] (éteignent) le feu dans la forêt.
-[Le vent] (secoue) les branches du cerisier.
+json: {"p": "Ce matin, [mon voisin] (répare) le toit de sa maison.", "tasks": [{"click": "s", "hint": "Qui travaille sur le toit ?"}, {"click": "v", "hint": "Dis « Hier, mon voisin… » : quel mot change ?"}]}
+json: {"p": "[Le facteur] (dépose) une lettre dans la boîte.", "tasks": [{"click": "s", "hint": "Qui apporte une lettre ?"}, {"click": "v", "hint": "Que fait le facteur ?"}]}
+json: {"p": "[Ma petite sœur] (dessine) un cheval sur son cahier.", "tasks": [{"click": "s", "hint": "Qui a un cahier ?"}, {"click": "v", "hint": "Que fait ma petite sœur ?"}]}
+json: {"p": "Le samedi, [nous] (allons) à la piscine.", "tasks": [{"click": "s", "hint": "Qui se baigne le samedi ?"}, {"click": "v", "hint": "Dis « Hier, nous… » : quel mot change ?"}]}
+json: {"p": "[Les pompiers] (éteignent) le feu dans la forêt.", "tasks": [{"click": "s", "hint": "Qui travaille dans la forêt ?"}, {"click": "v", "hint": "Que font les pompiers ?"}]}
+json: {"p": "[Le vent] (secoue) les branches du cerisier.", "tasks": [{"click": "s", "hint": "Qu’est-ce qui agite le cerisier ?"}, {"click": "v", "hint": "Dis « Hier, le vent… » : quel mot change ?"}]}
 -- seul
 [Les enfants du quartier] (jouent) au ballon dans la cour.
 Après la pluie, [le jardinier] (arrose) les rosiers du parc.
@@ -36,12 +36,12 @@ Ce soir, [ma tante] (téléphone) à ses amis.
 Dans la forêt, [le bûcheron] (coupe) un vieux chêne.
 == Ce que fait le sujet | v
 -- aide
-Tous les matins, les enfants du village (attendent) le car devant la boulangerie.
-Le petit garçon (lance) des cailloux dans la rivière.
-Les écureuils (cachent) des noisettes sous les feuilles.
-Ma voisine (promène) son chien dans le parc.
-Le pilote (pose) l’avion sur la piste.
-Les élèves de la classe (plantent) des tulipes.
+json: {"p": "Tous les matins, les enfants du village (attendent) le car devant la boulangerie.", "tasks": [{"click": "v", "hint": "Que font les enfants devant la boulangerie ?"}]}
+json: {"p": "Le petit garçon (lance) des cailloux dans la rivière.", "tasks": [{"click": "v", "hint": "Que fait-il avec les cailloux ?"}]}
+json: {"p": "Les écureuils (cachent) des noisettes sous les feuilles.", "tasks": [{"click": "v", "hint": "Dis « Demain, les écureuils… » : quel mot change ?"}]}
+json: {"p": "Ma voisine (promène) son chien dans le parc.", "tasks": [{"click": "v", "hint": "Que fait ma voisine ?"}]}
+json: {"p": "Le pilote (pose) l’avion sur la piste.", "tasks": [{"click": "v", "hint": "Quel mot dit l’action du pilote ?"}]}
+json: {"p": "Les élèves de la classe (plantent) des tulipes.", "tasks": [{"click": "v", "hint": "Que font-ils avec les tulipes ?"}]}
 -- seul
 Mon oncle (répare) la vieille bicyclette dans son garage.
 Les musiciens de l’orchestre (accordent) leurs instruments avant le concert.
@@ -72,12 +72,12 @@ Les oiseaux (picorent) des graines sur le balcon.
 Le facteur (distribue) le courrier à vélo.
 == Je change le moment | v
 -- aide
-Hier soir, mes cousins (sont arrivés) très tard à la maison.
-Demain, nous (partirons) à la montagne.
-Autrefois, les enfants (écrivaient) avec une plume.
-Aujourd’hui, le soleil (brille) sur la plage.
-La semaine dernière, Tom (a gagné) la course.
-L’été prochain, mes parents (achèteront) une tente.
+json: {"p": "Hier soir, mes cousins (sont arrivés) très tard à la maison.", "tasks": [{"click": "v", "hint": "Commence par « Demain » : qu’est-ce qui change ?"}]}
+json: {"p": "Demain, nous (partirons) à la montagne.", "tasks": [{"click": "v", "hint": "Dis « Hier, nous… » : qu’est-ce qui change ?"}]}
+json: {"p": "Autrefois, les enfants (écrivaient) avec une plume.", "tasks": [{"click": "v", "hint": "Commence par « Aujourd’hui » : quel mot change ?"}]}
+json: {"p": "Aujourd’hui, le soleil (brille) sur la plage.", "tasks": [{"click": "v", "hint": "Dis « Hier, le soleil… » : quel mot change ?"}]}
+json: {"p": "La semaine dernière, Tom (a gagné) la course.", "tasks": [{"click": "v", "hint": "Qu’a fait Tom ? Le verbe est en deux mots."}]}
+json: {"p": "L’été prochain, mes parents (achèteront) une tente.", "tasks": [{"click": "v", "hint": "Que feront mes parents ?"}]}
 -- seul
 Demain matin, les ouvriers (termineront) le toit de l’école.
 Autrefois, les paysans (travaillaient) la terre avec des chevaux.
@@ -108,12 +108,12 @@ La nuit dernière, l’orage (a réveillé) toute la maison.
 Dans un mois, nous (déménagerons) à Lille.
 == Pas toujours une action | sv
 -- aide
-[Le vieux portail] (reste) ouvert depuis hier.
-[Mon chien] (est) très gourmand.
-[Ces pommes] (semblent) bien mûres.
-[La rivière] (devient) dangereuse après l’orage.
-[Ma grand-mère] (paraît) fatiguée ce soir.
-[Les volets de la maison] (sont) bleus.
+json: {"p": "[Le vieux portail] (reste) ouvert depuis hier.", "tasks": [{"click": "s", "hint": "De quoi parle-t-on ?"}, {"click": "v", "hint": "Quel mot peux-tu remplacer par « est » ?"}]}
+json: {"p": "[Mon chien] (est) très gourmand.", "tasks": [{"click": "s", "hint": "De qui parle-t-on ?"}, {"click": "v", "hint": "Dis « Avant, mon chien… » : quel mot change ?"}]}
+json: {"p": "[Ces pommes] (semblent) bien mûres.", "tasks": [{"click": "s", "hint": "Qu’est-ce qui est mûr ?"}, {"click": "v", "hint": "Quel mot peux-tu remplacer par « sont » ?"}]}
+json: {"p": "[La rivière] (devient) dangereuse après l’orage.", "tasks": [{"click": "s", "hint": "Qu’est-ce qui est dangereux ?"}, {"click": "v", "hint": "Dis « Hier, la rivière… » : quel mot change ?"}]}
+json: {"p": "[Ma grand-mère] (paraît) fatiguée ce soir.", "tasks": [{"click": "s", "hint": "Qui est fatigué ?"}, {"click": "v", "hint": "Quel mot peux-tu remplacer par « est » ?"}]}
+json: {"p": "[Les volets de la maison] (sont) bleus.", "tasks": [{"click": "s", "hint": "Qu’est-ce qui est bleu ?"}, {"click": "v", "hint": "Dis « Avant, les volets… » : quel mot change ?"}]}
 -- seul
 Depuis ce matin, [mes voisins] (semblent) très inquiets.
 [La soupe de ma grand-mère] (devient) trop salée.
@@ -144,12 +144,12 @@ Le lundi, [le musée] (reste) fermé.
 [Mon cartable] (est) très lourd.
 == Qui est-ce qui… ? | sv
 -- aide
-[Les voisins de ma grand-mère] (cultivent) de beaux légumes.
-[Le chien de mon oncle] (creuse) un trou dans le jardin.
-[Les élèves de la classe verte] (rentrent) vendredi.
-[La sœur de mon meilleur ami] (joue) du violon.
-[Le gros nuage noir] (cache) le soleil.
-[Les joueurs de l’équipe de foot] (s’entraînent) le mercredi.
+json: {"p": "[Les voisins de ma grand-mère] (cultivent) de beaux légumes.", "tasks": [{"click": "s", "hint": "Qui a de beaux légumes ?"}, {"click": "v", "hint": "Que font les voisins ?"}]}
+json: {"p": "[Le chien de mon oncle] (creuse) un trou dans le jardin.", "tasks": [{"click": "s", "hint": "Quel animal fait un trou ?"}, {"click": "v", "hint": "Dis « Hier, le chien… » : quel mot change ?"}]}
+json: {"p": "[Les élèves de la classe verte] (rentrent) vendredi.", "tasks": [{"click": "s", "hint": "Qui revient vendredi ?"}, {"click": "v", "hint": "Que font les élèves vendredi ?"}]}
+json: {"p": "[La sœur de mon meilleur ami] (joue) du violon.", "tasks": [{"click": "s", "hint": "Qui a un violon ?"}, {"click": "v", "hint": "Dis « Demain, elle… » : quel mot change ?"}]}
+json: {"p": "[Le gros nuage noir] (cache) le soleil.", "tasks": [{"click": "s", "hint": "Qu’est-ce qui est devant le soleil ?"}, {"click": "v", "hint": "Que fait le nuage ?"}]}
+json: {"p": "[Les joueurs de l’équipe de foot] (s’entraînent) le mercredi.", "tasks": [{"click": "s", "hint": "Qui va au terrain le mercredi ?"}, {"click": "v", "hint": "Que font les joueurs ?"}]}
 -- seul
 Chaque matin, [le gardien du vieux château] (ouvre) la lourde porte.
 Samedi soir, [toutes les élèves de la chorale] (chantent) devant leurs parents.
@@ -180,12 +180,12 @@ Très tôt, [le bruit des voitures] (réveille) le bébé.
 [Les maîtresses de l’école] (organisent) une kermesse.
 == J’encadre avec « c’est… qui » | cq
 -- aide
-Ce soir, mon frère aîné prépare le repas pour toute la famille. | mon frère aîné | Ce soir | le repas
-Le matin, la boulangère vend des croissants. | la boulangère | Le matin | des croissants
-Dans le jardin, mon grand-père plante des salades. | mon grand-père | le jardin | des salades
-Chaque été, nos voisins louent une maison au bord de la mer. | nos voisins | Chaque été | une maison
-À la récréation, Nina et Samir échangent des cartes. | Nina et Samir | des cartes | la récréation
-Ce week-end, ma tante repeint sa cuisine. | ma tante | sa cuisine | Ce week-end
+ch: Ce soir, mon frère aîné prépare le repas pour toute la famille. | ask=Quel est le sujet ? | hint=Complète : « C’est … qui prépare ». | mon frère aîné | Ce soir | le repas
+ch: Le matin, la boulangère vend des croissants. | ask=Quel est le sujet ? | hint=Qui vend ? Vérifie avec « c’est… qui ». | la boulangère | Le matin | des croissants
+ch: Dans le jardin, mon grand-père plante des salades. | ask=Quel est le sujet ? | hint=Qui travaille dans le jardin ? | mon grand-père | le jardin | des salades
+ch: Chaque été, nos voisins louent une maison au bord de la mer. | ask=Quel est le sujet ? | hint=Qui loue ? Vérifie avec « c’est… qui ». | nos voisins | Chaque été | une maison
+ch: À la récréation, Nina et Samir échangent des cartes. | ask=Quel est le sujet ? | hint=Qui a des cartes ? | Nina et Samir | des cartes | la récréation
+ch: Ce week-end, ma tante repeint sa cuisine. | ask=Quel est le sujet ? | hint=Qui a un pinceau à la main ? | ma tante | sa cuisine | Ce week-end
 -- seul
 Dans la cour, les enfants de CM2 comptent leurs billes. | les enfants de CM2 | la cour | leurs billes
 Chaque lundi, la maîtresse distribue les cahiers corrigés. | la maîtresse | les cahiers corrigés | Chaque lundi
@@ -216,12 +216,12 @@ Ce midi, Maya et Léo mangent à la cantine. | Maya et Léo | à la cantine | Ce
 Dans le ciel, un avion dessine une ligne blanche. | un avion | une ligne blanche | le ciel
 == La phrase la plus courte | sv
 -- aide
-Ce matin, [le boulanger] (sort) les baguettes du four pour les clients.
-Tous les soirs, [ma sœur] (joue) de la flûte dans sa chambre.
-Au bord du lac, [les pêcheurs] (attendent) en silence.
-Pendant la récréation, [les élèves] (courent) dans la cour.
-Le mercredi, [mon cousin] (nage) à la piscine de la ville.
-Dans le grenier, [une souris] (grignote) un vieux carton.
+json: {"p": "Ce matin, [le boulanger] (sort) les baguettes du four pour les clients.", "tasks": [{"click": "s", "hint": "Qui travaille près du four ?"}, {"click": "v", "hint": "Que fait le boulanger ?"}]}
+json: {"p": "Tous les soirs, [ma sœur] (joue) de la flûte dans sa chambre.", "tasks": [{"click": "s", "hint": "Qui a une flûte ?"}, {"click": "v", "hint": "Dis « Hier, ma sœur… » : quel mot change ?"}]}
+json: {"p": "Au bord du lac, [les pêcheurs] (attendent) en silence.", "tasks": [{"click": "s", "hint": "Enlève le lieu : de qui parle-t-on ?"}, {"click": "v", "hint": "Que font les pêcheurs ?"}]}
+json: {"p": "Pendant la récréation, [les élèves] (courent) dans la cour.", "tasks": [{"click": "s", "hint": "Enlève le moment : de qui parle-t-on ?"}, {"click": "v", "hint": "Que font les élèves ?"}]}
+json: {"p": "Le mercredi, [mon cousin] (nage) à la piscine de la ville.", "tasks": [{"click": "s", "hint": "Qui va à la piscine ?"}, {"click": "v", "hint": "Dis « Demain, mon cousin… » : quel mot change ?"}]}
+json: {"p": "Dans le grenier, [une souris] (grignote) un vieux carton.", "tasks": [{"click": "s", "hint": "Quel animal est dans le grenier ?"}, {"click": "v", "hint": "Que fait la souris avec le carton ?"}]}
 -- seul
 [Les enfants] (cueillent) des fraises dans le jardin avec leur grand-mère.
 Le dimanche, [mon père] (prépare) des crêpes pour toute la famille.
@@ -252,12 +252,12 @@ Chaque été, [mes cousins] (viennent) chez nous.
 Après le goûter, [mon frère] (fait) ses devoirs dans sa chambre.
 == Je remplace le sujet | pr
 -- aide
-[Les voisins de ma tante] (partent) demain. | ils | Plusieurs personnes, on ne sait pas si ce sont des femmes : ils.
-[La boulangère du village] (ouvre) sa boutique. | elle | Une seule personne, féminin : elle.
-[Le petit garçon] (pleure) dans les bras de sa mère. | il | Un seul garçon : il.
-[Mes deux sœurs] (partagent) la même chambre. | elles | Deux filles : elles.
-[Le vent du nord] (souffle) très fort. | il | Le vent : un seul, masculin : il.
-[Les poules de la ferme] (picorent) des graines. | elles | Les poules : plusieurs, féminin : elles.
+json: {"p": "[Les voisins de ma tante] (partent) demain.", "tasks": [{"click": "s", "hint": "Qui s’en va demain ?"}, {"choose": ["il", "elle", "ils", "elles"], "ok": 2, "hint": "« Voisins » : masculin ou féminin ? Combien ?", "ask": "Je remplace le sujet par :"}]}
+json: {"p": "[La boulangère du village] (ouvre) sa boutique.", "tasks": [{"click": "s", "hint": "À qui est la boutique ?"}, {"choose": ["il", "elle", "ils", "elles"], "ok": 1, "hint": "« La boulangère » : masculin ou féminin ?", "ask": "Je remplace le sujet par :"}]}
+json: {"p": "[Le petit garçon] (pleure) dans les bras de sa mère.", "tasks": [{"click": "s", "hint": "Qui est dans les bras de sa mère ?"}, {"choose": ["il", "elle", "ils", "elles"], "ok": 0, "hint": "« Le garçon » : singulier ou pluriel ?", "ask": "Je remplace le sujet par :"}]}
+json: {"p": "[Mes deux sœurs] (partagent) la même chambre.", "tasks": [{"click": "s", "hint": "Qui dort dans la même chambre ?"}, {"choose": ["il", "elle", "ils", "elles"], "ok": 3, "hint": "« Sœurs » : masculin ou féminin ? Combien ?", "ask": "Je remplace le sujet par :"}]}
+json: {"p": "[Le vent du nord] (souffle) très fort.", "tasks": [{"click": "s", "hint": "Qu’est-ce qui vient du nord ?"}, {"choose": ["il", "elle", "ils", "elles"], "ok": 0, "hint": "« Vent » : masculin ou féminin ?", "ask": "Je remplace le sujet par :"}]}
+json: {"p": "[Les poules de la ferme] (picorent) des graines.", "tasks": [{"click": "s", "hint": "Quels animaux mangent ?"}, {"choose": ["il", "elle", "ils", "elles"], "ok": 3, "hint": "« Poules » : masculin ou féminin ? Combien ?", "ask": "Je remplace le sujet par :"}]}
 -- seul
 Le samedi, [ma cousine et sa meilleure amie] (jouent) au tennis. | elles | Deux filles : elles.
 Tout l’après-midi, [le chien du boulanger] (dort) devant la porte. | il | Un seul animal, masculin : il.
@@ -288,12 +288,12 @@ En hiver, [la neige] (recouvre) les montagnes. | elle | La neige, féminin : ell
 [Les pommes du panier] (sont) rouges. | elles | Les pommes : plusieurs, féminin : elles.
 == Plusieurs noms, un seul sujet | sv
 -- aide
-[Mon père et ma tante] (préparent) le repas de fête.
-[Tom et Nina] (font) une cabane dans le jardin.
-[Le chien et le chat] (se disputent) une balle.
-[Ma sœur et mon cousin] (partent) en colonie.
-[Les filles et les garçons] (chantent) ensemble.
-[La pluie et le vent] (secouent) les volets.
+json: {"p": "[Mon père et ma tante] (préparent) le repas de fête.", "tasks": [{"click": "s", "hint": "Combien de personnes cuisinent ?"}, {"click": "v", "hint": "Que font-ils pour la fête ?"}]}
+json: {"p": "[Tom et Nina] (font) une cabane dans le jardin.", "tasks": [{"click": "s", "hint": "Tom est-il seul ?"}, {"click": "v", "hint": "Dis « Hier, ils… » : quel mot change ?"}]}
+json: {"p": "[Le chien et le chat] (se disputent) une balle.", "tasks": [{"click": "s", "hint": "Qui veut la balle ? Trouve les deux noms."}, {"click": "v", "hint": "Que font les deux animaux ?"}]}
+json: {"p": "[Ma sœur et mon cousin] (partent) en colonie.", "tasks": [{"click": "s", "hint": "Qui va en colonie ? Trouve les deux noms."}, {"click": "v", "hint": "Dis « Hier, ils… » : quel mot change ?"}]}
+json: {"p": "[Les filles et les garçons] (chantent) ensemble.", "tasks": [{"click": "s", "hint": "Qui sont les enfants ?"}, {"click": "v", "hint": "Que font les enfants ?"}]}
+json: {"p": "[La pluie et le vent] (secouent) les volets.", "tasks": [{"click": "s", "hint": "Qu’est-ce qui agite les volets ?"}, {"click": "v", "hint": "Que font la pluie et le vent ?"}]}
 -- seul
 Toute la journée, [les chats et le chien de la voisine] (dorment) au soleil.
 Ce soir, [Tom et sa sœur] (regardent) un film.
@@ -324,12 +324,12 @@ Ce soir, [papa et maman] (rentrent) tard.
 À toute allure, [le chat et la souris] (courent) dans la maison.
 == Le sujet après le verbe | sv
 -- aide
-Dans le ciel (brillent) [les étoiles].
-Sur le toit (dort) [un gros chat roux].
-Au fond du jardin (pousse) [un vieux pommier].
-Dans la rivière (nagent) [des truites].
-Sous le pont (passe) [une péniche].
-Au milieu de la place (se dresse) [une fontaine].
+json: {"p": "Dans le ciel (brillent) [les étoiles].", "tasks": [{"click": "s", "hint": "Que voit-on dans le ciel ?"}, {"click": "v", "hint": "Que font les étoiles ?"}]}
+json: {"p": "Sur le toit (dort) [un gros chat roux].", "tasks": [{"click": "s", "hint": "Quel animal est sur le toit ?"}, {"click": "v", "hint": "Que fait le chat ?"}]}
+json: {"p": "Au fond du jardin (pousse) [un vieux pommier].", "tasks": [{"click": "s", "hint": "Quel arbre est au fond du jardin ?"}, {"click": "v", "hint": "Dis « Hier, le pommier… » : quel mot change ?"}]}
+json: {"p": "Dans la rivière (nagent) [des truites].", "tasks": [{"click": "s", "hint": "Regarde la fin de la phrase."}, {"click": "v", "hint": "Que font les truites ?"}]}
+json: {"p": "Sous le pont (passe) [une péniche].", "tasks": [{"click": "s", "hint": "Qu’y a-t-il sous le pont ?"}, {"click": "v", "hint": "Que fait la péniche ?"}]}
+json: {"p": "Au milieu de la place (se dresse) [une fontaine].", "tasks": [{"click": "s", "hint": "Que voit-on au milieu de la place ?"}, {"click": "v", "hint": "Commence par « Une fontaine… »."}]}
 -- seul
 Dans la vitrine (brillent) [des bijoux].
 Sur la plage (courent) [des enfants].
@@ -360,12 +360,12 @@ Sur le chemin (marchent) [des randonneurs].
 Près du feu (se réchauffent) [les campeurs].
 == Dans une question, après des paroles | sv
 -- aide
-Où (habitent)-[ils] ?
-Quand (part)-[il] ?
-Que (veux)-[tu] ?
-Comment (s’appelle) [ton chien] ?
-« Victoire ! » (s’écrie) [Lina].
-« Attention ! » (crie) [le moniteur].
+json: {"p": "Où (habitent)-[ils] ?", "tasks": [{"click": "s", "hint": "Regarde après le tiret."}, {"click": "v", "hint": "Remets dans l’ordre : « Ils… où ? »"}]}
+json: {"p": "Quand (part)-[il] ?", "tasks": [{"click": "s", "hint": "De qui parle-t-on ? Cherche un pronom."}, {"click": "v", "hint": "Dis « Hier, il… » : quel mot change ?"}]}
+json: {"p": "Que (veux)-[tu] ?", "tasks": [{"click": "s", "hint": "À qui parle-t-on ?"}, {"click": "v", "hint": "Remets dans l’ordre : « Tu… quoi ? »"}]}
+json: {"p": "Comment (s’appelle) [ton chien] ?", "tasks": [{"click": "s", "hint": "De quel animal parle-t-on ?"}, {"click": "v", "hint": "Remets dans l’ordre : « Ton chien… »"}]}
+json: {"p": "« Victoire ! » (s’écrie) [Lina].", "tasks": [{"click": "s", "hint": "Qui dit « Victoire ! » ?"}, {"click": "v", "hint": "Que fait Lina ?"}]}
+json: {"p": "« Attention ! » (crie) [le moniteur].", "tasks": [{"click": "s", "hint": "Qui prévient du danger ?"}, {"click": "v", "hint": "Que fait le moniteur ?"}]}
 -- seul
 « Pourquoi ? » (demande) [Maman].
 « D’accord », (répond) [mon frère].

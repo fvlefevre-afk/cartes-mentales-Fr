@@ -1,11 +1,11 @@
 == Les noms | ch | ask=Lequel est un nom ? | hint=Je mets « un » ou « une » devant : si ça marche, c’est un nom.
 -- aide
-— | hint=On dit : un lapin. | lapin | boit | le
-— | hint=On dit : un vélo. | vélo | saute | la
-— | hint=On dit : une poule. | poule | choisit | un
-— | hint=On dit : un gâteau. | gâteau | gagne | une
-— | hint=On dit : une table. | table | finit | les
-— | hint=On dit : un cahier. | cahier | crie | des
+— | hint=Quel mot est un animal ? | lapin | boit | le
+— | hint=Quel mot est une chose qui roule ? | vélo | saute | la
+— | hint=Cherche un animal de la ferme. | poule | choisit | un
+— | hint=Cherche une chose qui se mange. | gâteau | gagne | une
+— | hint=Cherche un meuble. | table | finit | les
+— | hint=Cherche une chose de l’école. | cahier | crie | des
 -- seul
 — | soleil | pleure | mon
 — | train | siffle | ma
@@ -37,12 +37,12 @@
 
 == Les verbes | ch | ask=Lequel est un verbe ? | hint=Le verbe dit ce que l’on fait.
 -- aide
-— | hint=« Il chante » : c’est ce qu’il fait. | chante | cahier | une
-— | hint=« Il rit » : c’est ce qu’il fait. | rit | robe | les
-— | hint=« Il pleure » : c’est ce qu’il fait. | pleure | arbre | des
-— | hint=« Il boit » : c’est ce qu’il fait. | boit | école | mon
-— | hint=« Il roule » : c’est ce qu’il fait. | roule | camion | ma
-— | hint=« Il grimpe » : c’est ce qu’il fait. | grimpe | ballon | le
+— | hint=Dis « il » avec chaque mot. | chante | cahier | une
+— | hint=Que fait-on avec un clown ? | rit | robe | les
+— | hint=Que fait un bébé triste ? | pleure | arbre | des
+— | hint=Que fait-on avec un verre ? | boit | école | mon
+— | hint=Que fait une voiture ? | roule | camion | ma
+— | hint=Que fait le singe dans l’arbre ? | grimpe | ballon | le
 -- seul
 — | dessine | bonnet | la
 — | siffle | pain | un
@@ -74,12 +74,12 @@
 
 == Les petits mots | ch | ask=Lequel est un petit mot ? | hint=le, la, un, une, les, des : petits mots devant le nom.
 -- aide
-— | hint=« le » se met devant un nom. | le | vélo | pleure
-— | hint=« la » se met devant un nom. | la | soleil | grimpe
-— | hint=« un » se met devant un nom. | un | arbre | saute
-— | hint=« une » se met devant un nom. | une | oiseau | cherche
-— | hint=« les » se met devant un nom. | les | poisson | sourit
-— | hint=« des » se met devant un nom. | des | pain | miaule
+— | hint=Essaie chaque mot devant « chat ». | le | vélo | pleure
+— | hint=Essaie chaque mot devant « lune ». | la | soleil | grimpe
+— | hint=Essaie chaque mot devant « sac ». | un | arbre | saute
+— | hint=Essaie chaque mot devant « fleur ». | une | oiseau | cherche
+— | hint=Essaie chaque mot devant « chats ». | les | poisson | sourit
+— | hint=Essaie chaque mot devant « billes ». | des | pain | miaule
 -- seul
 — | mon | main | prend
 — | ma | table | finit
@@ -111,12 +111,12 @@
 
 == Je range dans la bonne boîte | ch | ask={x} : nom, verbe ou petit mot ?
 -- aide
-— | x=train | hint=On peut dire : un train. | nom | verbe | petit mot
-— | x=arrive | hint=C’est ce que l’on fait : il arrive. | verbe | nom | petit mot
-— | x=des | hint=Il se met devant un nom. | petit mot | nom | verbe
-— | x=bateau | hint=On peut dire : un bateau. | nom | verbe | petit mot
-— | x=cherche | hint=C’est ce que l’on fait : il cherche. | verbe | nom | petit mot
-— | x=mon | hint=Il se met devant un nom. | petit mot | nom | verbe
+— | x=train | hint=Peut-on dire « un » devant ? | nom | verbe | petit mot
+— | x=arrive | hint=Peut-on dire « il » devant ? | verbe | nom | petit mot
+— | x=des | hint=Essaie devant « billes ». | petit mot | nom | verbe
+— | x=bateau | hint=Essaie « un », puis « il » devant. | nom | verbe | petit mot
+— | x=cherche | hint=Essaie « il » devant. | verbe | nom | petit mot
+— | x=mon | hint=Essaie devant « vélo ». | petit mot | nom | verbe
 -- seul
 — | x=arbre | nom | verbe | petit mot
 — | x=choisit | verbe | nom | petit mot

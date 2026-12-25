@@ -1,11 +1,11 @@
 == Avec les copains | ch | hint=À qui est-ce que je parle ?
 -- aide
-— | ask=Quel mot dit-on avec les copains : la peur ou la trouille ? | hint=Je cherche le mot qu’on évite en classe. | la trouille | la peur
-— | ask=Quel mot dit-on avec les copains : une bagnole ou une voiture ? | hint=Je cherche le mot qu’on évite en classe. | une bagnole | une voiture
-— | ask=Quel mot dit-on avec les copains : un bouquin ou un livre ? | hint=Je cherche le mot qu’on évite en classe. | un bouquin | un livre
-— | ask=Quel mot dit-on avec les copains : un enfant ou un gamin ? | hint=Je cherche le mot qu’on évite en classe. | un gamin | un enfant
-— | ask=Quel mot dit-on avec les copains : embêter ou enquiquiner ? | hint=Je cherche le mot qu’on évite en classe. | enquiquiner | embêter
-— | ask=Quel mot dit-on avec les copains : le boulot ou le travail ? | hint=Je cherche le mot qu’on évite en classe. | le boulot | le travail
+— | ask=Quel mot dit-on avec les copains : la peur ou la trouille ? | hint=Quel mot éviterais-tu avec la maîtresse ? | la trouille | la peur
+— | ask=Quel mot dit-on avec les copains : une bagnole ou une voiture ? | hint=Quel mot dirais-tu pour rire ? | une bagnole | une voiture
+— | ask=Quel mot dit-on avec les copains : un bouquin ou un livre ? | hint=Quel mot n’écris-tu pas en classe ? | un bouquin | un livre
+— | ask=Quel mot dit-on avec les copains : un enfant ou un gamin ? | hint=Quel mot ne lis-tu pas en classe ? | un gamin | un enfant
+— | ask=Quel mot dit-on avec les copains : embêter ou enquiquiner ? | hint=Quel mot est fait pour la récréation ? | enquiquiner | embêter
+— | ask=Quel mot dit-on avec les copains : le boulot ou le travail ? | hint=Quel mot dis-tu seulement aux copains ? | le boulot | le travail
 -- seul
 — | ask=Quel mot dit-on avec les copains : des chaussures ou des godasses ? | des godasses | des chaussures
 — | ask=Quel mot dit-on avec les copains : la caboche ou la tête ? | la caboche | la tête
@@ -37,12 +37,12 @@
 
 == En classe | ch | hint=À qui est-ce que je parle ?
 -- aide
-— | ask=En classe, tu dis : un cabot ou un chien ? | hint=Je cherche le mot que tout le monde emploie. | un chien | un cabot
-— | ask=En classe, tu dis : la bouche ou le bec ? | hint=Je cherche le mot que tout le monde emploie. | la bouche | le bec
-— | ask=En classe, tu dis : regarder ou zieuter ? | hint=Je cherche le mot que tout le monde emploie. | regarder | zieuter
-— | ask=En classe, tu dis : les guibolles ou les jambes ? | hint=Je cherche le mot que tout le monde emploie. | les jambes | les guibolles
-— | ask=En classe, tu dis : c’est trop cool ou c’est très bien ? | hint=Je cherche le mot que tout le monde emploie. | c’est très bien | c’est trop cool
-— | ask=En classe, tu dis : une bécane ou une moto ? | hint=Je cherche le mot que tout le monde emploie. | une moto | une bécane
+— | ask=En classe, tu dis : un cabot ou un chien ? | hint=Quel mot dit la maîtresse ? | un chien | un cabot
+— | ask=En classe, tu dis : la bouche ou le bec ? | hint=Qui a un bec : toi ou l’oiseau ? | la bouche | le bec
+— | ask=En classe, tu dis : regarder ou zieuter ? | hint=Quel mot peux-tu dire à tous ? | regarder | zieuter
+— | ask=En classe, tu dis : les guibolles ou les jambes ? | hint=Quel mot dit le docteur ? | les jambes | les guibolles
+— | ask=En classe, tu dis : c’est trop cool ou c’est très bien ? | hint=Parles-tu à un copain ? | c’est très bien | c’est trop cool
+— | ask=En classe, tu dis : une bécane ou une moto ? | hint=Quel mot écris-tu dans ton cahier ? | une moto | une bécane
 -- seul
 — | ask=En classe, tu dis : partir ou se tirer ? | partir | se tirer
 — | ask=En classe, tu dis : la bouille ou le visage ? | le visage | la bouille
@@ -74,12 +74,12 @@
 
 == Je choisis selon la personne | ch | ask=Que dis-tu ? | hint=À qui est-ce que je parle ?
 -- aide
-Tu parles d’un livre, en classe. | hint=Je pense à la personne à qui je parle. | J’ai aimé ce livre. | Ce bouquin est trop cool.
-Tu arrives en retard, en classe. | hint=Je pense à la personne à qui je parle. | Pardon, je suis en retard. | Oups, j’ai traîné.
-Tu dis au revoir à un copain. | hint=Je pense à la personne à qui je parle. | Salut, à demain ! | Je vous salue, monsieur.
-Tu demandes un stylo en classe. | hint=Je pense à la personne à qui je parle. | Tu me prêtes un stylo, s’il te plaît ? | File ton stylo.
-Tu montres ton dessin à la maîtresse. | hint=Je pense à la personne à qui je parle. | Voici mon dessin. | Mate un peu ça.
-Tu veux passer devant une dame. | hint=Je pense à la personne à qui je parle. | Pardon, madame, je peux passer ? | Pousse-toi !
+Tu parles d’un livre, en classe. | hint=La maîtresse t’écoute. | J’ai aimé ce livre. | Ce bouquin est trop cool.
+Tu arrives en retard, en classe. | hint=La classe a commencé : sois poli. | Pardon, je suis en retard. | Oups, j’ai traîné.
+Tu dis au revoir à un copain. | hint=C’est un copain, pas un adulte. | Salut, à demain ! | Je vous salue, monsieur.
+Tu demandes un stylo en classe. | hint=Quel petit mot rend la demande polie ? | Tu me prêtes un stylo, s’il te plaît ? | File ton stylo.
+Tu montres ton dessin à la maîtresse. | hint=La maîtresse est une adulte. | Voici mon dessin. | Mate un peu ça.
+Tu veux passer devant une dame. | hint=Tu ne connais pas cette dame. | Pardon, madame, je peux passer ? | Pousse-toi !
 -- seul
 Tu parles au médecin. | J’ai mal au ventre. | J’ai mal au bidon.
 Tu pars de l’école, le soir. | Au revoir, maîtresse. | Allez, je me tire.

@@ -1,10 +1,10 @@
 == L’accent aigu | ch | hint=aigu : é ; grave : è ; circonflexe : ê.
 -- aide
-répondre | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il monte vers la droite. | l’accent aigu | l’accent grave | l’accent circonflexe
-le cinéma | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il monte vers la droite. | l’accent aigu | l’accent grave | l’accent circonflexe
-une église | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il monte vers la droite. | l’accent aigu | l’accent grave | l’accent circonflexe
+répondre | fill= | ask=Quel accent sur le e de ce mot ? | hint=Monte-t-il ou descend-il vers la droite ? | l’accent aigu | l’accent grave | l’accent circonflexe
+le cinéma | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il est comme sur « bébé ». | l’accent aigu | l’accent grave | l’accent circonflexe
+une église | fill= | ask=Quel accent sur le e de ce mot ? | hint=Regarde le premier e : l’accent monte. | l’accent aigu | l’accent grave | l’accent circonflexe
 un numéro | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il monte vers la droite. | l’accent aigu | l’accent grave | l’accent circonflexe
-le thé | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il monte vers la droite. | l’accent aigu | l’accent grave | l’accent circonflexe
+le thé | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il est comme sur « école ». | l’accent aigu | l’accent grave | l’accent circonflexe
 une règle | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il descend vers la droite. | l’accent grave | l’accent aigu | l’accent circonflexe
 -- seul
 un étage | fill= | ask=Quel accent sur le e de ce mot ? | l’accent aigu | l’accent grave | l’accent circonflexe
@@ -38,11 +38,11 @@ une bêche | fill= | ask=Quel accent sur le e de ce mot ? | l’accent circonfle
 == L’accent grave | ch | hint=aigu : é ; grave : è ; circonflexe : ê.
 -- aide
 prêter | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il ressemble à un petit chapeau. | l’accent circonflexe | l’accent aigu | l’accent grave
-préparer | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il monte vers la droite. | l’accent aigu | l’accent grave | l’accent circonflexe
-un pêcheur | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il ressemble à un petit chapeau. | l’accent circonflexe | l’accent aigu | l’accent grave
-un musée | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il monte vers la droite. | l’accent aigu | l’accent grave | l’accent circonflexe
+préparer | fill= | ask=Quel accent sur le e de ce mot ? | hint=Monte-t-il ou descend-il vers la droite ? | l’accent aigu | l’accent grave | l’accent circonflexe
+un pêcheur | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il est comme sur « fête ». | l’accent circonflexe | l’accent aigu | l’accent grave
+un musée | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il est comme sur « bébé ». | l’accent aigu | l’accent grave | l’accent circonflexe
 une panthère | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il descend vers la droite. | l’accent grave | l’accent aigu | l’accent circonflexe
-un poème | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il descend vers la droite. | l’accent grave | l’accent aigu | l’accent circonflexe
+un poème | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il est comme sur « mère ». | l’accent grave | l’accent aigu | l’accent circonflexe
 -- seul
 le frère | fill= | ask=Quel accent sur le e de ce mot ? | l’accent grave | l’accent aigu | l’accent circonflexe
 derrière | fill= | ask=Quel accent sur le e de ce mot ? | l’accent grave | l’accent aigu | l’accent circonflexe
@@ -74,12 +74,12 @@ une forêt | fill= | ask=Quel accent sur le e de ce mot ? | l’accent circonfle
 
 == L’accent circonflexe | ch | hint=aigu : é ; grave : è ; circonflexe : ê.
 -- aide
-très | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il descend vers la droite. | l’accent grave | l’accent aigu | l’accent circonflexe
+très | fill= | ask=Quel accent sur le e de ce mot ? | hint=Monte-t-il ou descend-il vers la droite ? | l’accent grave | l’accent aigu | l’accent circonflexe
 une enquête | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il ressemble à un petit chapeau. | l’accent circonflexe | l’accent aigu | l’accent grave
 la purée | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il monte vers la droite. | l’accent aigu | l’accent grave | l’accent circonflexe
-rêver | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il ressemble à un petit chapeau. | l’accent circonflexe | l’accent aigu | l’accent grave
-un hêtre | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il ressemble à un petit chapeau. | l’accent circonflexe | l’accent aigu | l’accent grave
-un arrêt | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il ressemble à un petit chapeau. | l’accent circonflexe | l’accent aigu | l’accent grave
+rêver | fill= | ask=Quel accent sur le e de ce mot ? | hint=Il est comme sur « fête ». | l’accent circonflexe | l’accent aigu | l’accent grave
+un hêtre | fill= | ask=Quel accent sur le e de ce mot ? | hint=Est-ce un trait ou un petit chapeau ? | l’accent circonflexe | l’accent aigu | l’accent grave
+un arrêt | fill= | ask=Quel accent sur le e de ce mot ? | hint=Regarde le e avant le t. | l’accent circonflexe | l’accent aigu | l’accent grave
 -- seul
 un prêtre | fill= | ask=Quel accent sur le e de ce mot ? | l’accent circonflexe | l’accent aigu | l’accent grave
 un ancêtre | fill= | ask=Quel accent sur le e de ce mot ? | l’accent circonflexe | l’accent aigu | l’accent grave
@@ -111,12 +111,12 @@ la première | fill= | ask=Quel accent sur le e de ce mot ? | l’accent grave |
 
 == Je m’entraîne encore | ch | hint=é se lit « é » ; è et ê se lisent « è ».
 -- aide
-la marée | fill= | ask=Le e qui a un accent se lit… | hint=Regarde l’accent : é, è ou ê ? | « é » comme é | « è » comme è
-gêner | fill= | ask=Le e qui a un accent se lit… | hint=Regarde l’accent : é, è ou ê ? | « è » comme è | « é » comme é
-être | fill= | ask=Le e qui a un accent se lit… | hint=Regarde l’accent : é, è ou ê ? | « è » comme è | « é » comme é
-répondre | fill= | ask=Le e qui a un accent se lit… | hint=Regarde l’accent : é, è ou ê ? | « é » comme é | « è » comme è
-le père | fill= | ask=Le e qui a un accent se lit… | hint=Regarde l’accent : é, è ou ê ? | « è » comme è | « é » comme é
-une étoile | fill= | ask=Le e qui a un accent se lit… | hint=Regarde l’accent : é, è ou ê ? | « é » comme é | « è » comme è
+la marée | fill= | ask=Le e qui a un accent se lit… | hint=Pense à « bébé ». | « é » comme é | « è » comme è
+gêner | fill= | ask=Le e qui a un accent se lit… | hint=Pense à « la fête ». | « è » comme è | « é » comme é
+être | fill= | ask=Le e qui a un accent se lit… | hint=Dis le premier e de « être ». | « è » comme è | « é » comme é
+répondre | fill= | ask=Le e qui a un accent se lit… | hint=Dis le début de « répondre ». | « é » comme é | « è » comme è
+le père | fill= | ask=Le e qui a un accent se lit… | hint=Pense à « la mère ». | « è » comme è | « é » comme é
+une étoile | fill= | ask=Le e qui a un accent se lit… | hint=Pense à « école ». | « é » comme é | « è » comme è
 -- seul
 près | fill= | ask=Le e qui a un accent se lit… | « è » comme è | « é » comme é
 un étage | fill= | ask=Le e qui a un accent se lit… | « é » comme é | « è » comme è

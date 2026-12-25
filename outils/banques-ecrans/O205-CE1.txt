@@ -1,11 +1,11 @@
 == Où, quand ou combien ? | ch | ask=Ce mot dit-il où, quand ou combien ? | hint=Je pose la question : où ? quand ? combien ?
 -- aide
-ici | hint=Où es-tu ? Je suis ici. | où | quand | combien
-hier | hint=Quand es-tu venu ? Hier. | quand | où | combien
-trop | hint=Il y en a combien ? Il y en a trop. | combien | où | quand
-loin | hint=Où est la mer ? Elle est loin. | où | quand | combien
-bientôt | hint=Quand pars-tu ? Je pars bientôt. | quand | où | combien
-assez | hint=Tu en as combien ? J’en ai assez. | combien | où | quand
+ici | hint=Essaie : « Je suis ici. » | où | quand | combien
+hier | hint=Essaie : « Il est venu hier. » | quand | où | combien
+trop | hint=Essaie : « Il y en a trop. » | combien | où | quand
+loin | hint=Essaie : « La mer est loin. » | où | quand | combien
+bientôt | hint=Essaie : « Je pars bientôt. » | quand | où | combien
+assez | hint=Essaie : « J’en ai assez. » | combien | où | quand
 -- seul
 près | où | quand | combien
 toujours | quand | où | combien
@@ -37,12 +37,12 @@ Il reste peu de pain. | ask=Quel mot dit combien ? | hint=Il en reste combien ? 
 
 == Invariable ou pas ? | ch | ask=Ce mot peut-il changer ? | hint=J’essaie avec « un » et « des », ou avec « je » et « nous ».
 -- aide
-jamais | hint=Je ne peux pas dire « un » ou « des » devant. | Non : il est invariable. | Oui : il peut changer.
-ballon | hint=un ballon, des ballons : j’ajoute un s. | Oui : il peut changer. | Non : il est invariable.
-dehors | hint=Il s’écrit toujours pareil. | Non : il est invariable. | Oui : il peut changer.
-petit | hint=petit, petite, petits : il change. | Oui : il peut changer. | Non : il est invariable.
-souvent | hint=Il s’écrit toujours pareil. | Non : il est invariable. | Oui : il peut changer.
-je joue | hint=je joue, nous jouons : le verbe change. | Oui : il peut changer. | Non : il est invariable.
+jamais | hint=Peux-tu dire « un » ou « des » devant ? | Non : il est invariable. | Oui : il peut changer.
+ballon | hint=Dis « un ballon », puis « des… ». | Oui : il peut changer. | Non : il est invariable.
+dehors | hint=« dehors » : peux-tu mettre « des » devant ? | Non : il est invariable. | Oui : il peut changer.
+petit | hint=Dis « un petit chat », puis « une… ». | Oui : il peut changer. | Non : il est invariable.
+souvent | hint=Peux-tu mettre « un » devant « souvent » ? | Non : il est invariable. | Oui : il peut changer.
+je joue | hint=Dis-le avec « nous ». | Oui : il peut changer. | Non : il est invariable.
 -- seul
 près | Non : il est invariable. | Oui : il peut changer.
 fleur | Oui : il peut changer. | Non : il est invariable.
@@ -111,12 +111,12 @@ J’ai cherché mes clés ___ : dans chaque pièce. | partout | jamais | tôt
 
 == La fin du mot | ch | ask=Que faut-il écrire à la fin ? | hint=Je pense aux mots qui lui ressemblent. | fill=hl
 -- aide
-toujour___ | hint=Comme « jamais » : un s muet. | s | t | x
-devan___ | hint=Comme « avant » : un t muet. | t | s | d
+toujour___ | hint=Pense à la fin de « jamais ». | s | t | x
+devan___ | hint=Pense à la fin de « avant ». | t | s | d
 bient___ | hint=Je pense à « tôt ». | ôt | eau | aut
-dehor___ | hint=Comme « alors » : un s muet. | s | t | d
-souven___ | hint=Comme « comment » : un t muet. | t | s | d
-beaucou___ | hint=Comme « trop » : un p muet. | p | t | s
+dehor___ | hint=Pense à la fin de « alors ». | s | t | d
+souven___ | hint=Pense à la fin de « comment ». | t | s | d
+beaucou___ | hint=Pense à la fin de « trop ». | p | t | s
 -- seul
 jamai___ | s | t | x
 dedan___ | s | t | d

@@ -1,11 +1,11 @@
 == Je trouve l’infinitif | ch | ask=Quel est l’infinitif du verbe ? | hint=L’infinitif est le nom du verbe : je dis « il faut… ». Les verbes du 1er groupe finissent par -er.
 -- aide
-Nous dansons. | hint=Il faut danser. | danser | dansons | danse
-Tu joues. | hint=Il faut jouer. | jouer | joues | joue
-Ils marchent. | hint=Il faut marcher. | marcher | marchent | marche
-Je dessine. | hint=Il faut dessiner. | dessiner | dessine | dessines
-Vous chantez. | hint=Il faut chanter. | chanter | chantez | chante
-Elle saute. | hint=Il faut sauter. | sauter | saute | sautent
+Nous dansons. | hint=Dis « il faut… » à la place de « nous ». | danser | dansons | danse
+Tu joues. | hint=Quelle forme finit par -er ? | jouer | joues | joue
+Ils marchent. | hint=Dis « il faut… » à la place de « ils ». | marcher | marchent | marche
+Je dessine. | hint=Complète : « Il faut… un chat. » | dessiner | dessine | dessines
+Vous chantez. | hint=Complète : « Il faut… une chanson. » | chanter | chantez | chante
+Elle saute. | hint=Dis « il faut… » à la place de « elle ». | sauter | saute | sautent
 -- seul
 Nous mangeons. | manger | mangeons | mange
 Tu ranges ta chambre. | ranger | ranges | range
@@ -36,12 +36,12 @@ Vous parlez. → parler | ask=Pourquoi ? | On dit « il faut parler ». | C’es
 Elle danse. → danser | ask=Pourquoi ? | On dit « il faut danser ». | C’est la forme conjuguée. | « danser » finit par -e.
 == Je trouve le radical | ch | ask=Quel est le radical du verbe ? | hint=J’enlève -er à l’infinitif : il reste le radical. Il ne change pas.
 -- aide
-Nous chantons. | hint=chanter – er = chant. | chant | chantons | chan
-Tu joues. | hint=jouer – er = jou. | jou | joue | joues
-Ils marchent. | hint=marcher – er = march. | march | marche | marchent
-Je danse. | hint=danser – er = dans. | dans | danse | dan
-Vous parlez. | hint=parler – er = parl. | parl | parle | parlez
-Elle saute. | hint=sauter – er = saut. | saut | saute | sau
+Nous chantons. | hint=Enlève -er à « chanter ». | chant | chantons | chan
+Tu joues. | hint=L’infinitif est « jouer » : enlève la fin. | jou | joue | joues
+Ils marchent. | hint=Compare « marchent » et « marcher ». | march | marche | marchent
+Je danse. | hint=L’infinitif est « danser » : enlève la fin. | dans | danse | dan
+Vous parlez. | hint=Enlève -er à « parler ». | parl | parle | parlez
+Elle saute. | hint=Compare « saute » et « sauter ». | saut | saute | sau
 -- seul
 Nous regardons. | regard | regardons | regarde
 Tu cherches. | cherch | cherche | cherches
@@ -72,12 +72,12 @@ Vous dansez. → dans | ask=Pourquoi ? | danser sans -er, c’est dans. | dans e
 Elle parle. → parl | ask=Pourquoi ? | parler sans -er, c’est parl. | parl est la terminaison. | parl est l’infinitif.
 == Je trouve la terminaison | ch | ask=Quelle est la terminaison du verbe ? | hint=La terminaison est à la fin du verbe : elle change avec la personne. je -e, tu -es, il -e, nous -ons, vous -ez, ils -ent.
 -- aide
-Tu joues. | hint=Avec tu : -es. | -es | -s | -oues
-Nous chantons. | hint=Avec nous : -ons. | -ons | -s | -tons
-Ils marchent. | hint=Avec ils : -ent. | -ent | -nt | -chent
-Vous dansez. | hint=Avec vous : -ez. | -ez | -z | -sez
-Je saute. | hint=Avec je : -e. | -e | -te | -es
-Elle parle. | hint=Avec elle : -e. | -e | -le | -ent
+Tu joues. | hint=Le radical est « jou » : que reste-t-il ? | -es | -s | -oues
+Nous chantons. | hint=Enlève le radical « chant ». | -ons | -s | -tons
+Ils marchent. | hint=Compare « marchent » et « marcher ». | -ent | -nt | -chent
+Vous dansez. | hint=Compare « dansez » et « danser ». | -ez | -z | -sez
+Je saute. | hint=Le radical est « saut » : que reste-t-il ? | -e | -te | -es
+Elle parle. | hint=Enlève le radical « parl ». | -e | -le | -ent
 -- seul
 Tu regardes. | -es | -s | -des
 Nous cherchons. | -ons | -s | -chons
@@ -108,12 +108,12 @@ Je parle. → -e | ask=Pourquoi ? | Avec je, la terminaison est -e. | Avec je, l
 Elle saute. → -e | ask=Pourquoi ? | Avec elle, la terminaison est -e. | Avec elle, la terminaison est -ent. | Avec elle, la terminaison est -ez.
 == Conjugué ou à l’infinitif ? | ch | hint=Le verbe conjugué change avec la personne. L’infinitif ne change pas : il finit par -er.
 -- aide
-Il faut ranger. | ask=« ranger » est… | hint=ranger finit par -er : c’est l’infinitif. | à l’infinitif | conjugué
-Nous rangeons. | ask=« rangeons » est… | hint=rangeons va avec nous : il est conjugué. | conjugué | à l’infinitif
-Tu aimes chanter. | ask=« chanter » est… | hint=chanter finit par -er : c’est l’infinitif. | à l’infinitif | conjugué
-Tu aimes chanter. | ask=« aimes » est… | hint=aimes va avec tu : il est conjugué. | conjugué | à l’infinitif
-Je vais jouer. | ask=« jouer » est… | hint=jouer finit par -er : c’est l’infinitif. | à l’infinitif | conjugué
-Ils jouent. | ask=« jouent » est… | hint=jouent va avec ils : il est conjugué. | conjugué | à l’infinitif
+Il faut ranger. | ask=« ranger » est… | hint=Regarde les mots devant : « il faut ». | à l’infinitif | conjugué
+Nous rangeons. | ask=« rangeons » est… | hint=Avec « tu », est-ce que « rangeons » change ? | conjugué | à l’infinitif
+Tu aimes chanter. | ask=« chanter » est… | hint=Regarde la fin de « chanter ». | à l’infinitif | conjugué
+Tu aimes chanter. | ask=« aimes » est… | hint=Avec « nous », est-ce que « aimes » change ? | conjugué | à l’infinitif
+Je vais jouer. | ask=« jouer » est… | hint=Regarde la fin de « jouer ». | à l’infinitif | conjugué
+Ils jouent. | ask=« jouent » est… | hint=Qui joue ? Regarde le mot devant. | conjugué | à l’infinitif
 -- seul
 Il faut manger. | ask=« manger » est… | à l’infinitif | conjugué
 Vous mangez. | ask=« mangez » est… | conjugué | à l’infinitif
