@@ -4,7 +4,7 @@
 import datetime, os, sys, collections
 from playwright.sync_api import sync_playwright
 f = 'file://' + os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'index.html'))
-ids = sys.argv[1:] or ['C1-CP', 'V2-CP', 'O1-CP', 'C2-CE1', 'G3-CE1', 'O6-CE1', 'G3-CE2', 'C3-CE2', 'O4-CE2', 'H1', 'G3', 'C405', 'V406', 'O6', 'H5-CM2', 'C5-CM2', 'G5-CM2']
+ids = sys.argv[1:] or ['C1-CP', 'V2-CP', 'O1-CP', 'C2-CE1', 'G304-CE1', 'O6-CE1', 'G3-CE2', 'C3-CE2', 'O4-CE2', 'H1', 'G3', 'C4', 'V406', 'O6', 'H5-CM2', 'C5-CM2', 'G5-CM2']
 FAUX = r"""()=>{ const s=CartesExo.derniere,c=s.cur(),box=document.querySelector('.atoi'),k=c.a&&c.a.tasks&&c.a.tasks[0]; let sorte='', bon='';
   const p0=CartesExo.pourquoi.pour; let m=null; CartesExo.pourquoi.pour=o=>m=p0(o);
   if(c.t==='o'){ sorte='ordre'; for(let i=0;i<40;i++){ const L=[...document.querySelectorAll('.mot:not(.used)')]; if(!L.length) break; L.sort((a,b)=>+b.dataset.n-+a.dataset.n)[0].click(); } bon=c.cible; }

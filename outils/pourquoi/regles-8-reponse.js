@@ -51,8 +51,9 @@ function pronomC(x){ const PP={je:1,'j’':1,tu:2,il:3,elle:3,on:3,nous:4,vous:5
   return `${q(v)} ne va pas avec ${q(w)}. ${petit(x)?'Regarde la fin du verbe.':'Regarde la terminaison du verbe.'}`; }
 /* dernier contrôle : jamais la bonne réponse, jamais trop long */
 const LONG={CP:75,CE1:95,CE2:140,CM1:150,CM2:150}, ech=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-const donne=(m,r)=>{ const c=bas(m), z=bas(r).replace(/[.!?]$/,''); return z.length>=5?new RegExp('(^|[^a-zà-ÿœ])'+ech(z)+'($|[^a-zà-ÿœ])').test(c):c.includes('« '+z+' »')||/^-/.test(z)&&c.includes(z); };
+const donne=(m,r)=>{ const c=bas(m), z=bas(r).replace(/[.!?]$/,''); return z.length>=5?new RegExp('(^|[^a-zà-ÿœ])'+ech(z)+'($|[^a-zà-ÿœ])').test(c):c.includes('« '+z+' »')||/^-/.test(z)&&new RegExp(ech(z)+'($|[^a-zà-ÿœ])').test(c); };
 function raison(x){
   if(!x.r||!x.w||x.w===x.r) return ''; x={...x,p:x.p||'',ask:x.ask||'',titre:x.titre||'',fam:x.id[0]};
   if(x.fam==='R') return ''; const bon=m=>m&&m.length<=LONG[x.niv]&&!donne(m,x.r); const m=(choisir(x)||'').trim(); if(bon(m)) return m;
-  const c=COMPLEMENTS[x.fam], z=c?(c(x)||'').trim():''; return bon(z)?z:''; }
+  const c=COMPLEMENTS[x.fam], z=c?(c(x)||'').trim():''; if(bon(z)) return z;
+  const d=(derniersTrous(x)||'').trim(); return bon(d)?d:''; }

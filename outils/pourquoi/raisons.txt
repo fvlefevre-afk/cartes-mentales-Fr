@@ -398,3 +398,269 @@ docteur | regarde | Compare la fin de « regarde » et de « joueur » : elle es
 
 ## O404-CE2 > La lettre qui manque
 ail | ouil | Regarde la fin du mot : tu n’y trouves pas de o.
+## V6-CP > Pour de vrai ou façon de parler ?
+une façon de parler | pour de vrai | Un poil ne pousse pas dans la main ! | poil dans la main
+une façon de parler | pour de vrai | Une pie est un oiseau. Son frère n’est pas un oiseau ! | vraie pie
+une façon de parler | pour de vrai | Personne n’a la tête si haut dans le ciel ! | la tête dans les nuages
+une façon de parler | pour de vrai | Mamie n’est pas une fée ! | doigts de fée
+une façon de parler | pour de vrai | Des yeux ne sont pas plus gros qu’un ventre ! | plus gros que le ventre
+une façon de parler | pour de vrai | On ne peut pas avaler sa langue ! | avalé sa langue
+une façon de parler | pour de vrai | Un chat ne tient pas dans une gorge ! | un chat dans la gorge
+## C2-CM2 > Marque de temps, marque de personne
+vous rangiez | vous rangerez | Le r avant la fin est la marque du futur.
+## C3-CM2 > Le passé simple du 1er groupe
+s’envola | s’envolait | La fin -ait est celle de l’imparfait.
+s’envola | s’envolera | Le r avant la fin est la marque du futur.
+## C306 > La marque de personne
+-ez | -z | Il manque une lettre : avec « vous », cette marque a deux lettres.
+## C6-CM2 > Au futur et à l’imparfait
+Au futur, faire a le radical fer-. | ferons est au présent. | Au présent, on dit « nous faisons ». Ici, l’action est à venir.
+À l’imparfait, on part de « nous venons ». | venions est au futur. | Au futur, on dit « nous viendrons ». Ici, l’action est passée.
+Au futur, pouvoir a le radical pourr-. | pourront est au présent. | Au présent, on dit « ils peuvent ». Ici, l’action est à venir.
+À l’imparfait, on part de « nous faisons ». | faisais est au futur. | Au futur, on dit « je ferai ». Ici, l’action est passée.
+## Les guillemets du dialogue
+: | ? | Ce signe finit une question. Ici, il faut annoncer les paroles.
+: | ! | Ce signe finit une exclamation. Ici, il faut annoncer les paroles.
+« | » | Ce signe ferme les paroles. Ici, elles commencent.
+» | « | Ce signe ouvre les paroles. Ici, elles finissent.
+» | : | Ce signe annonce les paroles. Ici, elles finissent.
+J’arrive tout de suite. | Papa répond | Ces mots disent qui parle. Cherche ce que Papa dit.
+J’arrive tout de suite. | tout de suite | Papa dit plus de mots que cela : regarde tout ce qui est entre les guillemets.
+Je prends le bus à huit heures. | Lina explique | Ces mots disent qui parle. Cherche ce que Lina dit.
+Je prends le bus à huit heures. | le bus | Lina dit plus de mots que cela : regarde tout ce qui est entre les guillemets.
+Restez près de moi. | Le guide répète | Ces mots sont avant les guillemets. Ils disent qui parle.
+Restez près de moi. | près de moi | Il manque des mots : regarde où les guillemets s’ouvrent.
+les deux-points | le point | Ce signe finit la phrase. Regarde juste après « annonce ».
+les deux-points | le point d’exclamation | Tu ne vois pas ce signe dans la phrase. Regarde juste après « annonce ».
+## Un ordre, un conseil
+Mets tes bottes, il y a de la boue. | Tu as mis tes bottes. | Cette phrase raconte ce qui est déjà fait. Elle ne donne pas de conseil.
+Mets tes bottes, il y a de la boue. | As-tu mis tes bottes ? | Cette phrase pose une question. Elle ne donne pas de conseil.
+## Je reconnais l’émotion
+la tristesse | la joie | Un ami qui part, ce n’est pas une bonne nouvelle.
+la tristesse | l’admiration | On admire ce qu’on trouve très beau ou très fort. Ici, un ami s’en va.
+## Trois façons de poser une question
+Est-ce que ton frère joue au football le mercredi ? | Ton frère joue-t-il au football le mercredi ? | Ici, le pronom « il » est placé après le verbe. C’est une autre façon.
+Est-ce que ton frère joue au football le mercredi ? | Ton frère joue au football le mercredi ? | Ici, seule la voix monte : aucun mot n’est ajouté.
+Est-ce que Nina vient avec nous ? | Nina vient-elle avec nous ? | Ici, le pronom « elle » est placé après le verbe. C’est une autre façon.
+Est-ce que Nina vient avec nous ? | Nina vient avec nous ? | Ici, seule la voix monte : aucun mot n’est ajouté.
+Tu aimes la montagne ? | Aimes-tu la montagne ? | Ici, le pronom « tu » est placé après le verbe : ce n’est pas seulement la voix.
+Tu aimes la montagne ? | Est-ce que tu aimes la montagne ? | Ici, on a ajouté « est-ce que » : ce n’est pas seulement la voix.
+## G204-CP > Un seul ou plusieurs
+mes | gants | On peut dire « un gant ». Regarde le petit mot devant.
+une | tasse | « Tasse » dit la chose. Regarde le petit mot devant.
+## G204-CP > Masculin ou féminin
+ma règle | mon cahier | On dit « un cahier » : c’est masculin.
+## G207-CM2 > Simple ou complexe ?
+deux phrases simples | une phrase complexe | Regarde le point au milieu : chaque phrase a son seul verbe conjugué.
+## Le nom
+enfants | parc | Le parc est le lieu. Il ne lance rien.
+enfants | ballon | Le ballon est ce qu’on lance. Il ne fait pas l’action.
+## Je trouve la classe d’un mot
+un nom | un déterminant | Le déterminant, c’est « un », placé devant. « renard » désigne un animal.
+## Des adverbes en -ment
+vraiment | vérité | « vérité » est un nom. Un adverbe de cette famille finit par -ment.
+gue | g | Tu as gardé l’adjectif au masculin. Mets-le d’abord au féminin.
+## G406 > Je remplace le complément
+devant le verbe | après le verbe | Avant le remplacement, le complément était là. Regarde où est « le » maintenant.
+devant le verbe | à la fin de la phrase | Le dernier mot est maintenant « rends ». Regarde où est « le ».
+## G406 > Je remplace les deux groupes
+« le conte » : masculin, un seul | « le maître » : masculin, un seul | « le maître » est le sujet : il est remplacé par « il ».
+« les filles » : féminin, plusieurs | « la chanson » : féminin | « la chanson » est le complément : il est remplacé par « la ».
+« les mouches » : plusieurs | « le chat » : un seul | « le chat » est le sujet : il est remplacé par « il ».
+devant le verbe | après le verbe | Avant le remplacement, le complément était là. Regarde où est « la » maintenant.
+devant le verbe | au début de la phrase | Au début, il y a « Ils » : c’est le pronom sujet.
+## Complément d’objet ou circonstanciel ?
+la nuit | des insectes | « des insectes » dit ce que le hérisson mange : c’est le complément d’objet.
+Dans la cour | son bonnet | « son bonnet » dit ce que Samir cherche : c’est le complément d’objet.
+## G7-CM2 > L’attribut dans la chaîne
+immobile | immobilité | « immobilité » est un nom. L’attribut dit ici comment est le chien : il faut un adjectif.
+sage | sagesse | « sagesse » est un nom. L’attribut dit ici comment est la reine : il faut un adjectif.
+## V14-CE1 > Courant
+Madame, j’ai oublié mon cahier à la maison. | J’ai paumé mon cahier, m’dame. | « paumé » se dit entre copains, pas à la maîtresse.
+Monsieur, nous aimerions visiter le musée. | Coucou, on veut aller au musée. | « Coucou » se dit à un copain, pas à un directeur.
+Aujourd’hui, je vais vous parler des loups. | Bon ben, les loups, voilà quoi. | « Bon ben » et « voilà quoi » se disent entre copains, pas dans un exposé.
+## V14-CE1 > Soutenu
+Mon cher ami, je me réjouis de votre visite. | Salut mon pote, trop content que tu viennes. | « Salut mon pote » se dit entre copains. Un marquis n’écrit pas ainsi.
+## V2-CE2 > Je vérifie dans le dictionnaire
+nom masculin | nombre de mètres | Le dictionnaire ne mesure rien : il dit quelle sorte de mot c’est.
+nom masculin | nouveau mois | Cela ne parle pas du calendrier : cela dit quelle sorte de mot c’est.
+nom féminin | nom de fleur | On trouve « n. f. » après « table » aussi, et ce n’est pas une fleur.
+nom féminin | nombre de fois | Le dictionnaire ne compte rien ici : il dit quelle sorte de mot c’est.
+les repères en haut des pages | toutes les images | Peu de mots ont une image, et les regarder toutes serait long.
+les repères en haut des pages | la dernière page | La dernière page ne montre que les mots en z.
+si le mot est masculin ou féminin | si le mot est long | Il suffit de regarder le mot pour savoir s’il est long. Pense à « m. » et « f. ».
+si le mot est masculin ou féminin | si le mot est facile | Le dictionnaire ne dit pas si un mot est facile. Pense à « m. » et « f. ».
+## V2-CM2 > Le dictionnaire
+terrain planté d’arbres fruitiers | n. m. | Cette abréviation dit la nature et le genre du mot, pas son sens.
+terrain planté d’arbres fruitiers | verger | C’est le mot expliqué, pas son explication.
+nom féminin | nom de famille | Un nom de famille n’est pas dans ce dictionnaire. Pense au genre du mot.
+nom féminin | nombre fini | Cela ne parle pas de nombres, mais de la nature et du genre du mot.
+nom masculin pluriel | nom de métier | « pl. » ne peut pas vouloir dire « métier ». Pense au nombre.
+nom masculin pluriel | nombre de pages | Cela ne parle pas du livre, mais du mot : sa nature, son genre, son nombre.
+ranger | rangions | C’est une forme conjuguée. Le dictionnaire donne le verbe à l’infinitif.
+ranger | rang | « rang » est un nom : ce n’est pas le verbe de la phrase.
+beau | belles | Ce mot est au féminin pluriel. Le dictionnaire donne le masculin singulier.
+beau | belle | Ce mot est au féminin. Le dictionnaire donne le masculin singulier.
+peindre | peignent | C’est une forme conjuguée. Le dictionnaire donne le verbe à l’infinitif.
+peindre | peigne | Un peigne sert à se coiffer. Ici, on cherche un verbe.
+## V204-CP > Encore une fois
+plus d’une fois | une seule fois | « Relit » commence par re- : il a déjà lu ce livre.
+encore une fois | le contraire | Le contraire se dit avec dé-. Ici, elle joue bien !
+## V204-CP > Encore ou le contraire ?
+non | oui | Décoller, c’est enlever ce qui est collé. | décolle
+non | oui | Démonter, c’est défaire. Papa range la tente. | démonte
+oui | non | Regonfler, c’est mettre encore de l’air. | regonfle
+## V3-CM2 > Des racines latines et grecques
+un animal qui mange de la viande | un animal qui vit la nuit | « -vore » ne parle pas de la nuit : ce morceau veut dire « manger ».
+un animal qui mange de la viande | une voiture rapide | « -vore » veut dire « manger » : une voiture ne mange pas.
+un appareil qui mesure le temps | un appareil qui mesure la chaleur | « -mètre » dit bien « mesurer », mais « chrono- » ne veut pas dire « chaleur ».
+un appareil qui mesure le temps | un vieux livre | « -mètre » veut dire « mesurer » : un livre ne mesure rien.
+un portrait de soi-même | un portrait d’une voiture | Dans ce mot, « auto- » ne veut pas dire « voiture », mais « soi-même ».
+un portrait de soi-même | un portrait très ancien | « auto- » ne dit pas l’âge du portrait. Pense à « autonome ».
+une figure à plusieurs angles | une figure ronde | « -gone » veut dire « angle » : une figure ronde n’en a pas.
+une figure à plusieurs angles | une figure à un seul côté | « poly- » veut dire « plusieurs », pas « un seul ».
+un avion qui se pose sur l’eau | un avion très rapide | « hydr- » ne parle pas de vitesse. Pense à « hydrater ».
+un avion qui se pose sur l’eau | un avion sans pilote | « hydr- » ne parle pas du pilote. Pense à « hydrater ».
+un appareil qui mesure la chaleur | un appareil qui mesure le temps | « -mètre » dit bien « mesurer », mais « thermo- » ne veut pas dire « temps ».
+un appareil qui mesure la chaleur | un appareil qui mesure la vitesse | « -mètre » dit bien « mesurer », mais « thermo- » ne veut pas dire « vitesse ».
+## V3-CM2 > Je classe par sens
+le contraire | qu’on peut | C’est le sens du suffixe -ible, mais il y a aussi un préfixe qui change tout.
+## V3-CP > Nom et verbe
+sourire | souffler | Souffler, c’est faire du vent avec la bouche.
+sourire | sortir | Sortir, c’est aller dehors.
+## V306-CE2 > Le lien entre les deux sens
+C’est le vrai cou de l’animal : sens propre. | C’est une image pour dire « le haut » : sens figuré. | Une girafe a vraiment un cou : ce n’est pas une image.
+C’est le vrai cou de l’animal : sens propre. | La girafe porte une écharpe. | La phrase ne parle pas d’écharpe. Pense à l’animal.
+## V307-CE2 > Je trouve le mot soutenu
+dans les livres et les discours | entre copains | Entre copains, on dit plutôt « avoir peur ».
+dans les livres et les discours | sur les affiches de foot | Une affiche emploie des mots de tous les jours. Ce verbe est plus rare.
+dans les récits de chevaliers | dans les SMS | Dans un message, on écrit « cheval ». Ce mot est ancien.
+dans les récits de chevaliers | dans la cour de récréation | Dans la cour, on dit « cheval ». Ce mot est ancien.
+## V308-CE2 > Je lis l’article
+après la nature, dans la définition | dans le mot lui-même | Le mot dit seulement comment il s’écrit. Son sens est expliqué plus loin.
+après la nature, dans la définition | en haut de la page | En haut de la page, il y a les mots repères, pas le sens.
+le mot | la définition | La définition vient plus loin, après « n. f. ».
+le mot | l’exemple | L’exemple vient à la fin. Regarde tout au début.
+## V406 > Un mot pour deux phrases
+C’est un mot polysémique : deux sens différents. | C’est le même objet. | Le col d’une montagne est un passage : ce n’est pas un morceau de chemise.
+C’est un mot polysémique : deux sens différents. | Les deux phrases parlent de vêtements. | Une montagne n’est pas un vêtement.
+Il est petit, avec un fil comme une queue. | Il mange du fromage. | Un objet ne mange pas. Cherche à quoi il ressemble.
+Il est petit, avec un fil comme une queue. | Il court vite. | Un objet ne court pas. Cherche à quoi il ressemble.
+## V408 > Les abréviations
+un mot de même sens | un mot de sens contraire | Cela, c’est un antonyme.
+un mot de même sens | un mot étranger | Un synonyme est bien un mot français. Pense à « content » et « joyeux ».
+un mot de sens opposé | un mot de même sens | Cela, c’est un synonyme.
+un mot de sens opposé | un mot familier | Un mot familier se marque « fam. ». Pense à « grand » et « petit ».
+entre copains | dans une lettre officielle | Dans une lettre officielle, on choisit ses mots avec soin.
+entre copains | dans un discours | Dans un discours, on choisit ses mots avec soin.
+un sens qui fait une image | le sens premier | Le sens premier, c’est le sens propre.
+un sens qui fait une image | un mot étranger | On parle ici du sens d’un mot, pas de sa langue.
+## V408 > Je lis l’article
+l’éclat du soleil | un éclat de verre | C’est un exemple du sens 1 : un petit morceau.
+l’éclat du soleil | une lumière vive | C’est la définition du sens 2, pas l’exemple.
+féminin | masculin | « m. » voudrait dire cela. Regarde la lettre après « n. ».
+la lueur d’une bougie | faible lumière | C’est la définition. L’exemple vient après « Ex. ».
+la lueur d’une bougie | n. f. | Ces lettres disent la nature et le genre. L’exemple vient après « Ex. ».
+la pluie ruisselle sur la vitre | couler en filets | C’est la définition. L’exemple vient après « Ex. ».
+la pluie ruisselle sur la vitre | v. | Cette lettre dit la nature du mot. L’exemple vient après « Ex. ».
+le masculin et le féminin | le singulier et le pluriel | Au pluriel, il y aurait un s. Regarde la lettre ajoutée.
+le masculin et le féminin | deux sens | Les sens sont séparés par des numéros. Ici, le mot change de fin.
+Le dictionnaire donne le masculin et le féminin. | Ce sont deux mots différents. | On dit « un feu vif » et « une lumière vive » : c’est le même adjectif.
+Le dictionnaire donne le masculin et le féminin. | C’est une faute. | Un dictionnaire est relu avec soin. Compare « un feu vif » et « une lumière vive ».
+à séparer les différents sens | à compter les lettres | « éclat » a cinq lettres, et les numéros s’arrêtent à 2.
+à séparer les différents sens | à donner la page | Le numéro de la page est en bas ou en haut, pas dans l’article.
+dans « n. f. » | dans le sens 1 | Le sens 1 explique ce que veut dire le mot, pas s’il est masculin ou féminin.
+dans « n. f. » | dans le sens 2 | Le sens 2 explique ce que veut dire le mot, pas s’il est masculin ou féminin.
+## V409-CE2 > Le mot précis
+« construit » dit exactement ce que fait le maçon. | « fait » est mal écrit. | « fait » est bien écrit, mais il ne dit pas grand-chose.
+« construit » dit exactement ce que fait le maçon. | « construit » est plus court. | Compte les lettres : c’est « fait » le plus court.
+enfile | manteau | « manteau » est un nom : c’est un vêtement.
+enfile | mon | « mon » est un petit mot devant le nom, pas un verbe.
+fait | mange | Un peintre ne mange pas son tableau !
+fait | dort | « Le peintre dort un tableau » ne se dit pas.
+## V409-CE2 > Les mots d’un même univers
+Il fait respecter les règles du jeu. | Il marque des buts. | Ce sont les joueurs qui marquent des buts.
+Il fait respecter les règles du jeu. | Il vend des billets. | Il est sur le terrain avec un sifflet, pas à l’entrée du stade.
+## V409-CE2 > Le mot juste dans la phrase
+L’ancre du bateau s’écrit avec a. | C’est un verbe. | On dit « l’ancre » : c’est un nom, pas un verbe.
+## V508-CM2 > Le mot à chercher
+avoir | être | On ne dit pas « ils étaient peur ». Mets la phrase au présent.
+bref | brève | Ce mot est au féminin. Le dictionnaire donne le masculin singulier.
+bref | brèves | Ce mot est au féminin pluriel. Le dictionnaire donne le masculin singulier.
+être | fumer | Le verbe fumer ferait « nous fumâmes ». Mets la phrase au présent.
+naître | nager | Le verbe nager ferait « ils nagèrent ». Ici, on parle d’une naissance.
+mourir | mort | « mort » est un nom ou un adjectif. Le verbe se cherche à l’infinitif.
+« eurent » est le verbe avoir au passé simple. | « eurent » vient de « eu ». | « eu » est une autre forme du même verbe. Cherche l’infinitif et le temps.
+L’expression est rangée sous son mot principal. | On cherche toujours le verbe. | Pas toujours : ici, on ne cherche pas à « prendre ».
+L’expression est rangée sous son mot principal. | On cherche l’article. | L’article est « la » : on ne cherche pas l’expression à ce mot.
+## V508-CM2 > L’origine du mot
+par l’espagnol | par l’anglais | Relis la parenthèse : cette langue n’y est pas.
+par l’espagnol | par le grec | Relis la parenthèse : cette langue n’y est pas.
+Elle vit dans l’eau et sur terre. | Elle est verte. | La couleur n’a rien à voir avec « des deux côtés » et « vie ».
+Elle vit dans l’eau et sur terre. | Elle saute. | Un lapin saute aussi. Pense à « des deux côtés » et « vie ».
+un lieu pour les courses de chevaux | un zoo | Dans un zoo, on ne fait pas de course. Relis la parenthèse.
+un lieu pour les courses de chevaux | un musée | Rien, dans la parenthèse, ne parle d’objets à regarder.
+aquatique | acacia | L’acacia est un arbre : ce mot ne parle pas d’eau.
+aquatique | acrobate | Un acrobate fait des tours : ce mot ne parle pas d’eau.
+télescope | tellement | « tellement » veut dire « beaucoup » : rien à voir avec « loin ».
+télescope | tête | La tête est une partie du corps : rien à voir avec « loin ».
+de très petites choses | des étoiles lointaines | Pour cela, on prend un télescope. Relis la parenthèse.
+de très petites choses | des montagnes | Une montagne se voit sans appareil. Relis la parenthèse.
+de la Terre et des pays | des nombres | Ce sont les mathématiques. Relis la parenthèse.
+de la Terre et des pays | de la musique | La parenthèse ne parle pas de sons.
+les êtres vivants | les roches | Une roche n’est pas vivante. Relis la parenthèse.
+les êtres vivants | les nombres | Ce sont les mathématiques. Relis la parenthèse.
+## V509 > Le synonyme qui convient
+bon | gentil | « gentil » se dit d’une personne, pas d’un gâteau.
+bon | juste | « juste » se dit d’un calcul ou d’une personne, pas d’un gâteau.
+## V509 > Les mots d’un même univers
+On étale le ciment. | On vole dans l’espace. | Une truelle est un petit outil : c’est l’intrus de cette liste.
+On étale le ciment. | On observe les étoiles. | Une truelle est un petit outil : c’est l’intrus de cette liste.
+au bord de la mer | en haut d’une montagne | « port » est l’intrus : il ne va pas avec la montagne.
+au bord de la mer | dans une forêt | Un port accueille des bateaux : il n’y en a pas entre les arbres.
+dans les mers froides | dans le désert | « iceberg » est l’intrus. Il fondrait au soleil !
+dans les mers froides | en ville | Un iceberg est un énorme bloc de glace qui flotte.
+la maison des abeilles | un wagon | « ruche » est l’intrus : elle ne va pas avec la gare.
+la maison des abeilles | un quai | « ruche » est l’intrus : elle ne va pas avec la gare.
+## V609-CM2 > De quel domaine ?
+100 | 10 | Dix ans, c’est une décennie.
+100 | 1 000 | Mille ans, c’est un millénaire.
+un animal qui allaite ses petits | un animal qui pond | Pondre, c’est ce que font les oiseaux. Pense à la vache ou au chat.
+un animal qui allaite ses petits | un poisson | Un poisson ne donne pas de lait. Pense à la vache ou au chat.
+une peinture sur un mur | une sculpture | Une sculpture est taillée ou modelée. Une fresque est plate.
+une peinture sur un mur | un dessin au crayon | Une fresque se fait avec de la couleur, en très grand.
+le résultat d’une division | le résultat d’une addition | Le résultat d’une addition s’appelle une somme.
+le résultat d’une division | un angle | Un angle est en géométrie. Un quotient se trouve en calculant.
+une trace d’être vivant ancien dans la roche | une pierre précieuse | Un fossile n’est pas un bijou : pense aux dinosaures.
+une trace d’être vivant ancien dans la roche | un outil | Personne n’a fabriqué un fossile : pense aux dinosaures.
+## V609-CM2 > Le terme précis
+l’endroit où il naît | l’endroit où il se jette | Cela, c’est l’embouchure : la fin du fleuve.
+l’endroit où il naît | sa rive | La rive est le bord du fleuve, tout le long.
+de la viande | des plantes | Celui qui mange des plantes est un herbivore.
+de la viande | de tout | Celui qui mange de tout est un omnivore.
+le résultat d’une multiplication | le résultat d’une addition | Regarde le signe : ce n’est pas un +.
+le résultat d’une multiplication | un objet vendu | C’est un autre sens de « produit ». Ici, on est en mathématiques.
+10 | 100 | Cent ans, c’est un siècle.
+10 | 1 000 | Mille ans, c’est un millénaire.
+une terre presque entourée d’eau | une île | « presqu’ » veut dire « presque » : ce n’en est pas tout à fait une.
+une terre presque entourée d’eau | un lac | Un lac est de l’eau. Ici, on parle d’une terre.
+un jour | une année | Une année, c’est le tour du Soleil. Ici, la Terre tourne sur elle-même.
+un jour | un mois | Un mois, c’est à peu près le tour de la Lune autour de la Terre.
+## V609-CM2 > Je définis le mot
+les Antilles | le Sahara | Le Sahara est un désert : il n’y a pas d’îles.
+les Antilles | les Alpes | Les Alpes sont des montagnes, pas des îles.
+le chat | l’escargot | L’escargot a une coquille, mais pas d’os.
+le chat | le ver de terre | Le ver de terre est tout mou : il n’a pas d’os.
+un roi ou une reine | un président élu par le peuple | Un président élu dirige une république.
+un roi ou une reine | un maire | Un maire dirige une commune, pas un pays.
+le triangle | le cercle | Le cercle n’a pas de côté droit.
+le triangle | l’ovale | L’ovale n’a pas de côté droit.
+Mozart | Molière | Molière a écrit des pièces de théâtre.
+Mozart | Monet | Monet a peint des tableaux.
+l’invention de l’écriture | l’invention de la roue | La roue est importante, mais relis la définition après la flèche.
+l’invention de l’écriture | la découverte de l’Amérique | C’est beaucoup plus tard. Relis la définition après la flèche.
+## La même classe de mots
+plein | le plein | Avec « le » devant, cela devient un nom. On cherche un adjectif.
+## C2-CE1 > La terminaison
+cherche | cherchons | « cherchons » va avec « nous ». Lucas est tout seul. | Lucas
+cherche | cherchent | « cherchent » va avec « ils » ou « elles ». Lucas est tout seul. | Lucas
