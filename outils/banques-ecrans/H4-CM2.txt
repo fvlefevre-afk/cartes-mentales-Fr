@@ -2,109 +2,109 @@
 -- aide
 J’ai un chien ___ un chat. | hint=J’ai les deux : et ajoute. | et | ou | mais
 Nina ___ Hugo sont amis. | hint=Nina, plus Hugo : et. | et | ou | mais
-Il ouvre la porte ___ il entre. | hint=Il fait une chose, puis une autre : et. | et | ou | mais
+Tu veux du lait ___ du jus ? | hint=Je choisis l’un ou l’autre : ou. | ou | et | mais
 Je mets mon bonnet ___ mes gants. | hint=Je mets les deux : et. | et | ou | mais
-Le ciel est bleu ___ le soleil brille. | hint=Deux idées qui s’ajoutent : et. | et | ou | mais
+Il a sonné, ___ personne n’a ouvert. | hint=On attendait que quelqu’un ouvre : mais. | mais | et | ou
 Maman achète des pommes ___ des poires. | hint=Elle achète les deux : et. | et | ou | mais
 -- seul
 Le lion ___ le tigre sont des félins. | et | ou | mais
-Je lis le mot ___ je l’écris. | et | ou | mais
+Tu préfères le vert ___ le jaune ? | hint=Je choisis l’un ou l’autre : ou. | ou | et | mais
 Il mange une crêpe ___ boit un jus. | et | ou | mais
 Mon frère ___ ma sœur font un puzzle. | et | ou | mais
-Le chat miaule ___ ronronne. | et | ou | mais
+Je voudrais sortir, ___ il pleut trop. | hint=La pluie s’oppose à mon envie : mais. | mais | et | ou
 Nous avons des crayons ___ des feutres. | et | ou | mais
-Elle chante ___ elle danse. | et | ou | mais
+Est-ce une fille ___ un garçon ? | hint=C’est l’un ou l’autre : ou. | ou | et | mais
 J’aime le chocolat ___ la vanille. | et | ou | mais
-La maîtresse sourit ___ nous félicite. | et | ou | mais
+Il a bien visé, ___ il a manqué la cible. | hint=Bien visé… et pourtant manqué : mais. | mais | et | ou
 Il monte sur son vélo ___ il pédale. | et | ou | mais
 Les poules ___ les canards sont dans la cour. | et | ou | mais
-Je me lave les mains ___ je passe à table. | et | ou | mais
+Tu rentres à midi ___ à deux heures ? | hint=C’est l’un ou l’autre : ou. | ou | et | mais
 Paul ___ Inès vont au parc. | et | ou | mais
-Il a de la fièvre ___ il tousse. | et | ou | mais
+Le chiot est petit, ___ il aboie très fort. | hint=Petit… et pourtant bruyant : mais. | mais | et | ou
 Le bébé rit ___ applaudit. | et | ou | mais
 J’ai une gomme ___ une règle. | et | ou | mais
-Le chien court ___ saute. | et | ou | mais
+Est-ce que tu dors ___ tu lis ? | hint=C’est l’un ou l’autre : ou. | ou | et | mais
 Je ferme les yeux ___ je m’endors. | et | ou | mais
-Il y a des tulipes ___ des roses. | et | ou | mais
+J’ai mis mon réveil, ___ il n’a pas sonné. | hint=On attendait qu’il sonne : mais. | mais | et | ou
 Nous rangeons ___ nous balayons. | et | ou | mais
 -- corrige
 Lisa ___ Malo font un gâteau. | et | ou | mais
-Je prends une fourchette ___ un couteau. | et | ou | mais
+Ce fruit est-il mûr ___ vert ? | hint=C’est l’un ou l’autre : ou. | ou | et | mais
 Il sort ___ il ferme la porte. | et | ou | mais
 Le renard ___ le loup vivent dans la forêt. | et | ou | mais
-Elle lave ___ essuie la vaisselle. | et | ou | mais
+J’ai frotté, ___ la tache est restée. | hint=On attendait qu’elle parte : mais. | mais | et | ou
 J’ai faim ___ soif. | et | ou | mais
 == ou : je choisis | ch | ask=Complète avec le bon mot. | fill=circ | hint=Ou propose un choix : je peux dire « ou bien ».
 -- aide
 Tu préfères la mer ___ la montagne ? | hint=Je choisis l’une ou l’autre : ou bien. | ou | et | mais
-On joue aux cartes ___ aux dés ? | hint=Un choix : ou bien. | ou | et | mais
+Pour écrire, il faut une feuille ___ un stylo. | hint=Il faut les deux : et. | et | ou | mais
 Tu viens à pied ___ en vélo ? | hint=Un choix : ou bien. | ou | et | mais
 Je mettrai une jupe ___ un pantalon. | hint=Je choisirai : ou bien. | ou | et | mais
-Ce chat est gris ___ noir ? | hint=Une question : l’un ou l’autre. | ou | et | mais
+Il a beaucoup mangé, ___ il a encore faim. | hint=Beaucoup mangé… et pourtant faim : mais. | mais | ou | et
 Tu dessines un chat ___ un chien ? | hint=Un choix : ou bien. | ou | et | mais
 -- seul
 Tu prends une pomme ___ une banane ? | ou | et | mais
-On va au cinéma ___ à la piscine ? | ou | et | mais
+Le jour ___ la nuit se suivent. | hint=Les deux ensemble : et. | et | ou | mais
 Il viendra lundi ___ mardi, je ne sais pas. | ou | et | mais
 C’est vrai ___ faux ? | ou | et | mais
 Tu es né le matin ___ le soir ? | ou | et | mais
-On part ce matin ___ ce soir ? | ou | et | mais
+Il court vite, ___ il arrive dernier. | hint=Vite… et pourtant dernier : mais. | mais | ou | et
 Je lirai un conte ___ une bande dessinée. | ou | et | mais
-Tu bois de l’eau ___ du sirop ? | ou | et | mais
+J’ai deux animaux : un lapin ___ un hamster. | hint=J’ai les deux : et. | et | ou | mais
 Ce sera rouge ___ vert ? | ou | et | mais
-Il est à la maison ___ à l’école ? | ou | et | mais
+La valise est grande, ___ elle est légère. | hint=Grande… et pourtant légère : mais. | mais | ou | et
 Tu préfères les fraises ___ les cerises ? | ou | et | mais
 On mange des pâtes ___ du riz ? | ou | et | mais
-Je prendrai le car ___ le train. | ou | et | mais
+Lina ___ Sam se tiennent par la main. | hint=Les deux ensemble : et. | et | ou | mais
 Est-ce un garçon ___ une fille ? | ou | et | mais
-Tu joues dehors ___ dedans ? | ou | et | mais
+Je l’ai invité, ___ il n’est pas venu. | hint=On attendait qu’il vienne : mais. | mais | ou | et
 Il faut gagner ___ perdre. | ou | et | mais
-Tu dors en haut ___ en bas ? | ou | et | mais
+Deux ___ deux font quatre. | hint=J’ajoute : et. | et | ou | mais
 Elle choisira le violon ___ la flûte. | ou | et | mais
-On se voit samedi ___ dimanche ? | ou | et | mais
+Le chat a sauté, ___ l’oiseau s’est envolé à temps. | hint=Le chat a sauté… et pourtant il l’a raté : mais. | mais | ou | et
 Tu as dix ___ onze ans ? | ou | et | mais
 -- corrige
 Tu préfères la soupe ___ la salade ? | ou | et | mais
 On peint en bleu ___ en jaune ? | ou | et | mais
-Il est grand ___ petit ? | ou | et | mais
+J’ai deux mains : la gauche ___ la droite. | hint=J’ai les deux : et. | et | ou | mais
 Tu pars en avion ___ en bateau ? | ou | et | mais
-Nous irons au zoo ___ au musée : à toi de choisir. | ou | et | mais
+Ce livre est vieux, ___ il est en bon état. | hint=Vieux… et pourtant en bon état : mais. | mais | ou | et
 C’est un lapin ___ un lièvre ? | ou | et | mais
 == mais : je m’oppose | ch | ask=Complète avec le bon mot. | fill=circ | hint=Mais oppose deux idées.
 -- aide
 Il fait beau, ___ il y a du vent. | hint=Du beau temps… avec du vent : une opposition. | mais | et | ou
-Je suis fatigué, ___ je continue. | hint=On s’attendrait à ce que j’arrête : mais. | mais | et | ou
+Léo a deux amis : Tom ___ Nina. | hint=Il a les deux amis : et. | et | mais | ou
 Le chien est gros, ___ il est gentil. | hint=Gros… et pourtant gentil : mais. | mais | et | ou
 J’ai couru, ___ j’ai raté le bus. | hint=J’ai couru, et pourtant je l’ai raté : mais. | mais | et | ou
-Ce gâteau est joli, ___ il n’est pas bon. | hint=Joli… et pourtant pas bon : mais. | mais | et | ou
+Tu veux ce livre ___ l’autre ? | hint=Je choisis l’un ou l’autre : ou. | ou | mais | et
 Elle est petite, ___ très forte. | hint=Petite… et pourtant forte : mais. | mais | et | ou
 -- seul
 J’ai cherché, ___ je n’ai rien trouvé. | mais | et | ou
-Il est tard, ___ je n’ai pas sommeil. | mais | et | ou
+Le matin ___ le soir, je me brosse les dents. | hint=Les deux moments : et. | et | mais | ou
 Le film est long, ___ il est passionnant. | mais | et | ou
 Je voulais venir, ___ j’étais malade. | mais | et | ou
-La soupe est chaude, ___ pas brûlante. | mais | et | ou
+Tu arrives aujourd’hui ___ demain ? | hint=C’est l’un ou l’autre : ou. | ou | mais | et
 Le chat est vieux, ___ il joue encore. | mais | et | ou
-J’aime la mer, ___ l’eau est froide. | mais | et | ou
+Mon père ___ ma mère se sont mariés en juin. | hint=Les deux ensemble : et. | et | mais | ou
 Il a crié, ___ personne ne l’a entendu. | mais | et | ou
-C’est difficile, ___ j’y arriverai. | mais | et | ou
+C’est ton stylo ___ le mien ? | hint=C’est l’un ou l’autre : ou. | ou | mais | et
 Le magasin est ouvert, ___ il est vide. | mais | et | ou
 Ma sœur est jeune, ___ elle lit déjà. | mais | et | ou
-Il a neigé, ___ la neige n’a pas tenu. | mais | et | ou
+J’ai trois couleurs : du bleu, du vert ___ du rouge. | hint=J’ai les trois : et. | et | mais | ou
 Je n’aime pas les épinards, ___ je les mange. | mais | et | ou
-Le chemin est étroit, ___ on passe. | mais | et | ou
+Tu veux marcher ___ courir ? | hint=Je choisis l’un ou l’autre : ou. | ou | mais | et
 Il pleuvait, ___ nous avons joué dehors. | mais | et | ou
 Mon vélo est vieux, ___ il roule bien. | mais | et | ou
-J’ai appelé, ___ tu n’as pas répondu. | mais | et | ou
+Trois ___ quatre font sept. | hint=J’ajoute : et. | et | mais | ou
 Le lion rugit, ___ il ne fait pas peur. | mais | et | ou
-Elle a révisé, ___ elle a oublié. | mais | et | ou
+Ta réponse, c’est oui ___ non ? | hint=C’est l’un ou l’autre : ou. | ou | mais | et
 Le sac est lourd, ___ je le porte. | mais | et | ou
 -- corrige
 Il fait froid, ___ le soleil brille. | mais | et | ou
 Je suis âgé, ___ je suis rapide. | mais | et | ou
-Le bébé pleure, ___ il n’a pas faim. | mais | et | ou
+La poule ___ le coq vivent à la ferme. | hint=Les deux ensemble : et. | et | mais | ou
 Nous avons gagné, ___ de justesse. | mais | et | ou
-Le puzzle est dur, ___ je l’ai fini. | mais | et | ou
+On regarde un film ___ on fait un jeu ? | hint=Je choisis l’un ou l’autre : ou. | ou | mais | et
 Il est riche, ___ il n’est pas heureux. | mais | et | ou
 == Des mots qui ne changent jamais | ch | hint=Et, ou, mais relient : ils ne changent jamais.
 -- aide

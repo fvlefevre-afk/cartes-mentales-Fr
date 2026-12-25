@@ -1,38 +1,38 @@
 == on remplace des personnes | ch | ask=Complète avec le bon mot. | fill=circ | hint=On remplace des personnes.
 -- aide
 Le dimanche, ___ dîne chez mamie. | hint=Je peux dire « quelqu’un dîne » : on. | on | là | où
-À la cantine, ___ sert des frites le vendredi. | hint=Je peux dire « quelqu’un sert » : on. | on | là | où
+Ton écharpe est ___, sur le banc. | hint=Je peux dire « ici » : là. | là | on | où
 Dans la cour, ___ entend des cris. | hint=Je peux dire « quelqu’un entend » : on. | on | là | où
 Au marché, ___ trouve de bons fruits. | hint=Je peux dire « quelqu’un trouve » : on. | on | là | où
-Le matin, ___ se lave les dents. | hint=Je peux dire « quelqu’un se lave » : on. | on | là | où
+Je sais ___ dort le hérisson. | hint=On parle d’un lieu : où. | où | on | là
 En hiver, ___ met des gants. | hint=Je peux dire « quelqu’un met » : on. | on | là | où
 -- seul
 Pendant la récréation, ___ court partout. | on | là | où
-Au cinéma, ___ doit rester calme. | on | là | où
+Pose ton sac ___, contre le mur. | hint=Je peux dire « ici » : là. | là | on | où
 Ce soir, ___ fête l’anniversaire de papa. | on | là | où
-À la piscine, ___ porte un bonnet. | on | là | où
+Demande à papa ___ est le balai. | hint=On cherche un lieu : où. | où | on | là
 Dans notre village, ___ connaît tout le monde. | on | là | où
 Le mercredi, ___ fait des crêpes. | on | là | où
-En classe, ___ lève le doigt pour parler. | on | là | où
+La clé est ___, sous le pot de fleurs. | hint=Je peux dire « ici » : là. | là | on | où
 À la bibliothèque, ___ parle tout bas. | on | là | où
 Pendant les vacances, ___ se couche tard. | on | là | où
-Au restaurant, ___ commande une pizza. | on | là | où
+Voici le jardin ___ jouent les enfants. | hint=Un lieu : le jardin où ils jouent. | où | on | là
 Dans la forêt, ___ ramasse des champignons. | on | là | où
-Le samedi, ___ range la maison. | on | là | où
-Ce midi, ___ pique-nique au bord du lac. | on | là | où
+Installe-toi ___, au premier rang. | hint=Je peux dire « ici » : là. | là | on | où
+Personne ne sait ___ est le trésor. | hint=On cherche un lieu : où. | où | on | là
 À la plage, ___ construit des châteaux de sable. | on | là | où
 Au zoo, ___ observe les singes. | on | là | où
-En été, ___ boit beaucoup d’eau. | on | là | où
+Les gants sont ___, dans ma poche. | hint=Je peux dire « ici » : là. | là | on | où
 Chez le dentiste, ___ ouvre grand la bouche. | on | là | où
 Le lundi, ___ commence par la dictée. | on | là | où
-Dans le train, ___ regarde le paysage. | on | là | où
+J’ai oublié ___ j’ai rangé ma règle. | hint=On cherche un lieu : où. | où | on | là
 Au stade, ___ encourage les joueurs. | on | là | où
 -- corrige
 Au parc, ___ promène le chien. | on | là | où
-Le soir, ___ lit une histoire. | on | là | où
+Le chaton est ___, derrière le rideau. | hint=Je peux dire « ici » : là. | là | on | où
 À Noël, ___ décore le sapin. | on | là | où
 Dans le bus, ___ attend son arrêt. | on | là | où
-Au printemps, ___ plante des fleurs. | on | là | où
+Voici l’école ___ travaille maman. | hint=Un lieu : l’école où elle travaille. | où | on | là
 En automne, ___ ramasse les feuilles mortes. | on | là | où
 
 == on : le verbe au singulier | ch | fill=v | hint=Avec on, le verbe se conjugue comme avec il.
@@ -76,73 +76,73 @@ On ___ en vacances. | est | sont | sommes
 -- aide
 Mets tes bottes ___, devant la porte. | hint=Je peux dire « ici » : là. | là | on | où
 Le chat dort ___, sur le canapé. | hint=Je peux dire « ici » : là. | là | on | où
-Attends-moi ___, je reviens. | hint=Je peux dire « ici » : là. | là | on | où
+Le vendredi, ___ mange du poisson. | hint=Je peux dire « quelqu’un mange » : on. | on | là | où
 Ta trousse est ___, dans ton cartable. | hint=Je peux dire « ici » : là. | là | on | où
-Assieds-toi ___, à côté de moi. | hint=Je peux dire « ici » : là. | là | on | où
+Tu sais ___ est ma gourde ? | hint=On cherche un lieu : où. | où | là | on
 Range tes jouets ___, dans le coffre. | hint=Je peux dire « ici » : là. | là | on | où
 -- seul
 Le bus s’arrête ___, au coin de la rue. | là | on | où
-Mes lunettes sont ___, sur la table. | là | on | où
+À la fête, ___ danse toute la soirée. | hint=Je peux dire « quelqu’un danse » : on. | on | là | où
 Viens ___, tout près de moi. | là | on | où
 Le trésor est caché ___, sous l’arbre. | là | on | où
-Ma maison est ___, derrière l’église. | là | on | où
+Raconte-moi ___ tu as dormi. | hint=On cherche un lieu : où. | où | là | on
 Accroche ton manteau ___, au portemanteau. | là | on | où
-Le chien attend ___, devant la porte. | là | on | où
+Après le repas, ___ débarrasse la table. | hint=Je peux dire « quelqu’un débarrasse » : on. | on | là | où
 Mets la lettre ___, dans la boîte. | là | on | où
-Il y a un nid ___, en haut du sapin. | là | on | où
+Voici le lac ___ nagent les cygnes. | hint=Un lieu : le lac où ils nagent. | où | là | on
 Je t’attends ___, à la sortie de l’école. | là | on | où
 Les ciseaux sont ___, dans le tiroir. | là | on | où
-Range ton vélo ___, dans le garage. | là | on | où
+Dans l’avion, ___ attache sa ceinture. | hint=Je peux dire « quelqu’un attache » : on. | on | là | où
 Reste ___, ne bouge pas ! | là | on | où
-La boulangerie est ___, au bout de la rue. | là | on | où
+Le chien sait ___ est son os. | hint=On cherche un lieu : où. | où | là | on
 Le ballon est tombé ___, dans la piscine. | là | on | où
 Mon frère est ___, dans sa chambre. | là | on | où
-Écris ton nom ___, en haut de la feuille. | là | on | où
+Quand il pleut, ___ joue à l’intérieur. | hint=Je peux dire « quelqu’un joue » : on. | on | là | où
 Le chat se cache ___, sous le lit. | là | on | où
-Ta veste est ___, sur la chaise. | là | on | où
+J’aime le parc ___ poussent les cerisiers. | hint=Un lieu : le parc où ils poussent. | où | là | on
 Nous habitons ___, près de la gare. | là | on | où
 -- corrige
 Mets ton cahier ___, sur le bureau. | là | on | où
-Le parc est ___, derrière l’école. | là | on | où
+Le jeudi, ___ va à la piscine. | hint=Je peux dire « quelqu’un va » : on. | on | là | où
 Attends ___, je vais chercher mon sac. | là | on | où
 Mon cartable est ___, dans l’entrée. | là | on | où
-Le gâteau est ___, dans le four. | là | on | où
+Dis-moi ___ se trouve la mairie. | hint=On cherche un lieu : où. | où | là | on
 Assieds-toi ___, près de la fenêtre. | là | on | où
 
 == où : le lieu | ch | ask=Complète avec le bon mot. | fill=circ | hint=Où indique un lieu : « Où vas-tu ? », « Le parc où je joue. »
 -- aide
 ___ sont mes chaussons ? | hint=On demande un lieu : où. | Où | On | Là
-___ as-tu mis ta veste ? | hint=On demande un lieu : où. | Où | On | Là
+Ce soir, ___ mange des crêpes. | hint=Je peux dire « quelqu’un mange » : on. | on | où | là
 Je cherche ___ est la gare. | hint=On cherche un lieu : où. | où | on | là
 La ville ___ habite mon oncle est loin. | hint=Un lieu : la ville où il habite. | où | on | là
-___ allez-vous demain ? | hint=On demande un lieu : où. | Où | On | Là
+Mets ton casque ___, sur l’étagère. | hint=Je peux dire « ici » : là. | là | où | on
 Montre-moi ___ tu as mal. | hint=On cherche un lieu : où. | où | on | là
 -- seul
 ___ se cache le chat ? | Où | On | Là
-___ part ce train ? | Où | On | Là
+___ frappe à la porte. | hint=Je peux dire « quelqu’un frappe » : on. | On | Où | Là
 Je me demande ___ est passé mon stylo. | où | on | là
-La plage ___ nous allons est belle. | où | on | là
+Gare ta trottinette ___, contre le mur. | hint=Je peux dire « ici » : là. | là | où | on
 ___ as-tu trouvé ce coquillage ? | Où | On | Là
 Dis-moi ___ tu habites. | où | on | là
-La maison ___ je suis né est blanche. | où | on | là
+Au gymnase, ___ met des baskets. | hint=Je peux dire « quelqu’un met » : on. | on | où | là
 ___ est ton école ? | Où | On | Là
-Je ne sais pas ___ est mon cahier. | où | on | là
+Ton goûter est ___, dans le panier. | hint=Je peux dire « ici » : là. | là | où | on
 ___ vont les oiseaux en hiver ? | Où | On | Là
 La rue ___ nous habitons est calme. | où | on | là
-___ dort ton chien ? | Où | On | Là
+___ a volé mon goûter ! | hint=Je peux dire « quelqu’un a volé » : on. | On | Où | Là
 Explique-moi ___ se trouve la piscine. | où | on | là
-___ avez-vous rangé les ciseaux ? | Où | On | Là
+Attendez-moi ___, sous le préau. | hint=Je peux dire « ici » : là. | là | où | on
 Le pays ___ vit ma tante est l’Italie. | où | on | là
-___ est passée ma sœur ? | Où | On | Là
+Pour faire un gâteau, ___ casse des œufs. | hint=Je peux dire « quelqu’un casse » : on. | on | où | là
 Je te montre ___ je cache mes billes. | où | on | là
 ___ allons-nous ce week-end ? | Où | On | Là
-La forêt ___ nous marchons est immense. | où | on | là
+Le facteur est ___, devant la grille. | hint=Je peux dire « ici » : là. | là | où | on
 ___ as-tu acheté ce pain ? | Où | On | Là
 -- corrige
 ___ est la boulangerie ? | Où | On | Là
 Je ne sais pas ___ habite Julie. | où | on | là
-___ vas-tu cet été ? | Où | On | Là
-La salle ___ nous mangeons est bruyante. | où | on | là
+___ nous appelle dans la cour. | hint=Je peux dire « quelqu’un nous appelle » : on. | On | Où | Là
+Pose le vase ___, au milieu de la table. | hint=Je peux dire « ici » : là. | là | où | on
 ___ sont les toilettes ? | Où | On | Là
 Dis-moi ___ tu as caché le cadeau. | où | on | là
 

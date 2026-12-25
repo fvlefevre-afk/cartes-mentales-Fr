@@ -144,4 +144,4 @@
 — | ask=Intrus de la famille de « sucre » : sucré, sureau, sucrier, sucrerie | sureau | sucrerie | sucré
 — | ask=Intrus de la famille de « jardin » : jaune, jardiner, jardinier, jardinage | jaune | jardiner | jardinier
 — | ask=Intrus de la famille de « grand » : grandement, grandir, grappe, grandeur | grappe | grandement | grandir
-— | ask=Intrus de la famille de « fruit » : fructueux, fruité, frite, fruitier | frite | fruitier | fructueux
+— | ask=Intrus de la famille de « terre » : terrible, enterrer, terrier, terrestre | terrible | terrier | enterrer

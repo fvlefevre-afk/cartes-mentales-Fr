@@ -77,26 +77,26 @@ La nuit tombait sur la forêt. Emma était perdue. | ask=Pourquoi « Il était 
 Lison a donné du lait au dragon. Il ___ tout le bol. | hint=avaler au passé composé : avoir + avalé. | a avalé | avale | avalera
 Le dragon était petit. Ses ailes ___ dorées. | hint=être à l’imparfait, avec « ses ailes ». | étaient | sont | seront
 Tarek a reculé. La grenouille ___ près de lui. | hint=sauter au passé composé : avoir + sauté. | a sauté | saute | sautera
-Nous avons ouvert la grille. Alors nous ___ dans le parc. | hint=entrer au passé composé : être + entrés. | sommes entrés | entrons | entrerons
+Nous avons ouvert la grille. Alors nous ___ dans le parc. | hint=marcher au passé composé : avoir + marché. | avons marché | marchons | marcherons
 Hier, tu as trouvé la carte. Puis tu ___ le trésor. | hint=chercher au passé composé, avec « tu ». | as cherché | cherches | chercheras
 Rose n’osait pas entrer. Son cœur ___ très fort. | hint=cogner à l’imparfait. | cognait | cogne | cognera
 -- seul
 Le loup a enlevé son chapeau. Il ___ de longues oreilles roses. | avait | a | aura
-Le boulanger a descendu l’escalier. En bas, il ___ froid. | faisait | fait | fera
+Le boulanger a allumé sa lampe. En bas, l’escalier ___ tout noir. | était | est | sera
 La panthère a bâillé. Puis elle ___ la main de la directrice. | a léché | lèche | léchera
 Les pirates ont levé l’ancre. Le bateau ___ vers le sud. | a filé | file | filera
 La fumée a disparu. À la place, il y ___ un canard bleu. | avait | a | aura
 Clovis est arrivé au palmier. Il ___ de l’eau fraîche. | a trouvé | trouve | trouvera
-La girafe a baissé la tête. Dora ___ sur son cou. | est montée | monte | montera
+La girafe a baissé la tête. Dora ___ son cou. | a caressé | caresse | caressera
 Mon frère tremblait. Moi, je ___ les yeux. | fermais | ferme | fermerai
 Les enfants ont lancé une corde. Un voisin ___ la corde. | a attrapé | attrape | attrapera
 La porte était bloquée. Vous ___ de toutes vos forces. | avez poussé | poussez | pousserez
 Le poussin est sorti de l’œuf. Il ___ trois yeux. | avait | a | aura
 Le roi a goûté le gâteau. Il ___ de joie. | a crié | crie | criera
-Le train était arrêté. Les voyageurs ___ sur le quai. | attendaient | attendent | attendront
-J’ai soufflé sur la bougie. Alors une fée ___ dans la fumée. | est arrivée | arrive | arrivera
+Le train était arrêté. Les voyageurs ___ sur le quai. | chantaient | chantent | chanteront
+J’ai soufflé sur la bougie. Alors une fée ___ dans la fumée. | a dansé | danse | dansera
 La lune brillait. Des souris ___ sur le toit. | dansaient | dansent | danseront
-Nous étions fatigués, mais nous ___ jusqu’au bout. | avons marché | marchons | marcherons
+Nous étions fatigués, mais nous ___ jusqu’au bout. | avons lutté | luttons | lutterons
 Le taxi volant a démarré. Mes cheveux ___ dans le vent. | flottaient | flottent | flotteront
 Marcel a tourné la pierre. Un passage secret ___ derrière le mur. | était | est | sera
 Le clown pleurait. Une petite fille ___ une fleur au clown. | a donné | donne | donnera

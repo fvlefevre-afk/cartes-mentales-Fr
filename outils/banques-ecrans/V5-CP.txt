@@ -28,8 +28,8 @@
 — | ask=Quelle lettre vient juste après « l » dans l’alphabet ? | m | f | t
 — | ask=Quelle lettre vient juste après « t » dans l’alphabet ? | u | i | s
 -- corrige
-— | ask=Quelle lettre vient juste après « g » dans l’alphabet ? | h | z | a
-— | ask=Quelle lettre vient juste après « f » dans l’alphabet ? | g | h | b
+— | ask=Quelle lettre vient juste après « r » dans l’alphabet ? | s | z | a
+— | ask=Quelle lettre vient juste après « b » dans l’alphabet ? | c | h | m
 — | ask=Quelle lettre vient juste après « c » dans l’alphabet ? | d | l | o
 — | ask=Quel mot vient en premier dans le dictionnaire ? ours ou avion | avion | ours
 — | ask=Quel mot vient en premier dans le dictionnaire ? igloo ou ours | igloo | ours

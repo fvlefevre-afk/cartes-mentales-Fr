@@ -2,111 +2,111 @@
 -- aide
 Paul mange ___ goûter. | hint=Un goûter, à lui : son. | son | ses | mes
 Nina cherche ___ manteau. | hint=Un manteau, à elle : son. | son | ses | mes
-Le chat lèche ___ bol. | hint=Un bol, au chat : son. | son | ses | mes
+Le chat lèche ___ pattes. | hint=Plusieurs pattes, au chat : ses. | ses | son | mes
 Hugo appelle ___ frère. | hint=Un frère, à lui : son. | son | ses | mes
-Maman ouvre ___ parapluie. | hint=Un parapluie, à elle : son. | son | ses | mes
+Je range ___ poupées. | hint=Plusieurs poupées, à moi : mes. | mes | son | ses
 Le roi s’assoit sur ___ trône. | hint=Un trône, au roi : son. | son | ses | mes
 -- seul
 Inès dessine ___ portrait. | son | ses | mes
-Le bébé boit ___ biberon. | son | ses | mes
+Le bébé jette ___ jouets. | hint=Plusieurs jouets, à lui : ses. | ses | son | mes
 Lucas finit ___ dessin. | son | ses | mes
-Elle lave ___ pantalon. | son | ses | mes
+Je lave ___ pinceaux. | hint=Plusieurs pinceaux, à moi : mes. | mes | son | ses
 Mon père répare ___ ordinateur. | son | ses | mes
 Jade fête ___ anniversaire. | son | ses | mes
-Le facteur gare ___ camion. | son | ses | mes
+Le facteur distribue ___ lettres. | hint=Plusieurs lettres, à lui : ses. | ses | son | mes
 Il écrit ___ prénom. | son | ses | mes
-Le cheval mange ___ foin. | son | ses | mes
+Je mange ___ biscuits. | hint=Plusieurs biscuits, à moi : mes. | mes | son | ses
 Elle attache ___ manteau. | son | ses | mes
 Le pirate cache ___ trésor. | son | ses | mes
-Noé tient ___ cerf-volant. | son | ses | mes
+Noé lance ___ dés. | hint=Plusieurs dés, à lui : ses. | ses | son | mes
 Ma tante promène ___ caniche. | son | ses | mes
-Il ouvre ___ cadeau. | son | ses | mes
+J’ouvre ___ volets. | hint=Plusieurs volets, à moi : mes. | mes | son | ses
 Le boulanger cuit ___ pain. | son | ses | mes
 Elle cherche ___ stylo. | son | ses | mes
-L’oiseau construit ___ nid. | son | ses | mes
+L’oiseau protège ___ œufs. | hint=Plusieurs œufs, à lui : ses. | ses | son | mes
 Papi lit ___ journal. | son | ses | mes
-Le maître corrige ___ cahier. | son | ses | mes
+Je corrige ___ erreurs. | hint=Plusieurs erreurs, à moi : mes. | mes | son | ses
 Zoé arrose ___ jardin. | son | ses | mes
 -- corrige
 Le clown met ___ nez rouge. | son | ses | mes
-Emma serre ___ doudou. | son | ses | mes
+Emma serre ___ peluches. | hint=Plusieurs peluches, à elle : ses. | ses | son | mes
 Il mange ___ yaourt. | son | ses | mes
 Le castor ronge ___ bâton. | son | ses | mes
-Elle brosse ___ cheval. | son | ses | mes
+Je brosse ___ chevaux. | hint=Plusieurs chevaux, à moi : mes. | mes | son | ses
 Le peintre lave ___ pinceau. | son | ses | mes
 
 == ses : plusieurs choses | ch | ask=Complète : c’est à celui qui fait l’action. | fill=circ | hint=Plusieurs choses à lui ou à elle : ses.
 -- aide
 Paul lace ___ chaussures. | hint=Plusieurs chaussures, à lui : ses. | ses | son | mes
 Nina lave ___ mains. | hint=Deux mains, à elle : ses. | ses | son | mes
-Le lapin dresse ___ oreilles. | hint=Deux oreilles, au lapin : ses. | ses | son | mes
+Le lapin mange ___ repas. | hint=Un seul repas, au lapin : son. | son | ses | mes
 Hugo invite ___ cousins. | hint=Plusieurs cousins, à lui : ses. | ses | son | mes
-Maman arrose ___ plantes. | hint=Plusieurs plantes, à elle : ses. | ses | son | mes
+J’arrose ___ salades. | hint=Plusieurs salades, à moi : mes. | mes | ses | son
 Le chat sort ___ griffes. | hint=Des griffes, au chat : ses. | ses | son | mes
 -- seul
 Inès brosse ___ cheveux. | ses | son | mes
-Le bébé ferme ___ yeux. | ses | son | mes
+Le bébé réclame ___ lait. | hint=Un seul lait, au bébé : son. | son | ses | mes
 Lucas colorie ___ dessins. | ses | son | mes
-Elle retrousse ___ manches. | ses | son | mes
+Je trie ___ affaires. | hint=Plusieurs affaires, à moi : mes. | mes | ses | son
 Mon père cire ___ chaussures. | ses | son | mes
 Jade ouvre ___ cadeaux. | ses | son | mes
-Le fermier nourrit ___ poules. | ses | son | mes
+Le fermier répare ___ tracteur. | hint=Un seul tracteur, à lui : son. | son | ses | mes
 Il compte ___ billes. | ses | son | mes
-L’oiseau ouvre ___ ailes. | ses | son | mes
+Je bouge ___ doigts. | hint=Plusieurs doigts, à moi : mes. | mes | ses | son
 Elle met ___ lunettes. | ses | son | mes
 Le pirate compte ___ pièces d’or. | ses | son | mes
-Noé appelle ___ parents. | ses | son | mes
+Noé appelle ___ chien. | hint=Un seul chien, à lui : son. | son | ses | mes
 Il serre ___ poings. | ses | son | mes
-Le boulanger vend ___ croissants. | ses | son | mes
+Je vends ___ anciens jouets. | hint=Plusieurs jouets, à moi : mes. | mes | ses | son
 Elle cherche ___ clés. | ses | son | mes
 Le paon déploie ___ plumes. | ses | son | mes
-Papi taille ___ rosiers. | ses | son | mes
+Papi taille ___ crayon. | hint=Un seul crayon, à lui : son. | son | ses | mes
 Le maître rend ___ copies. | ses | son | mes
-Zoé enfile ___ bottes. | ses | son | mes
+J’enfile ___ gants. | hint=Plusieurs gants, à moi : mes. | mes | ses | son
 Ma tante écrit à ___ sœurs. | ses | son | mes
 -- corrige
 Le clown jongle avec ___ balles. | ses | son | mes
-Emma noue ___ lacets. | ses | son | mes
+Emma noue ___ foulard. | hint=Un seul foulard, à elle : son. | son | ses | mes
 Il mange ___ frites. | ses | son | mes
 Le chien enterre ___ os. | ses | son | mes
-Elle plie ___ vêtements. | ses | son | mes
+Je plie ___ serviettes. | hint=Plusieurs serviettes, à moi : mes. | mes | ses | son
 Le peintre lave ___ pinceaux. | ses | son | mes
 
 == mes : à moi | ch | ask=Complète : c’est à celui qui fait l’action. | fill=circ | hint=Plusieurs choses à moi : mes.
 -- aide
 Je lace ___ chaussures. | hint=Plusieurs chaussures, à moi : mes. | mes | son | ses
-Je lave ___ mains. | hint=Deux mains, à moi : mes. | mes | son | ses
+Léo lave ___ genoux. | hint=Deux genoux, à lui : ses. | ses | mes | son
 J’appelle ___ copains. | hint=Plusieurs copains, à moi : mes. | mes | son | ses
 Je mets ___ lunettes. | hint=Des lunettes, à moi : mes. | mes | son | ses
-Je brosse ___ dents. | hint=Des dents, à moi : mes. | mes | son | ses
+Elle brosse ___ blouson. | hint=Un seul blouson, à elle : son. | son | mes | ses
 J’enfile ___ chaussettes. | hint=Des chaussettes, à moi : mes. | mes | son | ses
 -- seul
 Je cherche ___ clés. | mes | son | ses
-J’ouvre ___ cadeaux. | mes | son | ses
+Tom vide ___ tiroirs. | hint=Plusieurs tiroirs, à lui : ses. | ses | mes | son
 Je colorie ___ dessins. | mes | son | ses
-J’invite ___ voisins. | mes | son | ses
+Mamie invite ___ voisin. | hint=Un seul voisin, à elle : son. | son | mes | ses
 Je compte ___ billes. | mes | son | ses
 Je ferme ___ yeux. | mes | son | ses
-Je plie ___ habits. | mes | son | ses
+Lina plie ___ pulls. | hint=Plusieurs pulls, à elle : ses. | ses | mes | son
 J’écris à ___ cousines. | mes | son | ses
-Je retrousse ___ manches. | mes | son | ses
+Il retrousse ___ pantalon. | hint=Un seul pantalon, à lui : son. | son | mes | ses
 Je coupe ___ ongles. | mes | son | ses
 J’attache ___ cheveux. | mes | son | ses
-Je montre ___ photos. | mes | son | ses
+Sam montre ___ timbres. | hint=Plusieurs timbres, à lui : ses. | ses | mes | son
 J’arrose ___ fleurs. | mes | son | ses
-Je mange ___ céréales. | mes | son | ses
+La vache lèche ___ veau. | hint=Un seul veau, à elle : son. | son | mes | ses
 Je serre ___ poings. | mes | son | ses
 Je nourris ___ poissons. | mes | son | ses
-Je finis ___ devoirs. | mes | son | ses
+Nina finit ___ exercices. | hint=Plusieurs exercices, à elle : ses. | ses | mes | son
 Je cire ___ bottes. | mes | son | ses
-J’embrasse ___ parents. | mes | son | ses
+Il embrasse ___ grand-père. | hint=Un seul grand-père, à lui : son. | son | mes | ses
 Je taille ___ feutres. | mes | son | ses
 -- corrige
 Je noue ___ lacets. | mes | son | ses
-J’essuie ___ pieds. | mes | son | ses
+Papa essuie ___ bottes. | hint=Plusieurs bottes, à lui : ses. | ses | mes | son
 Je mange ___ frites. | mes | son | ses
 Je trie ___ cartes. | mes | son | ses
-Je prête ___ jeux. | mes | son | ses
+Elle prête ___ ballon. | hint=Un seul ballon, à elle : son. | son | mes | ses
 Je retrouve ___ copines. | mes | son | ses
 
 == Un ou plusieurs ? | ch | ask=Complète avec le bon mot. | fill=circ | hint=Un seul : mon, ton, son, notre, leur ; plusieurs : mes, tes, ses, nos, leurs.

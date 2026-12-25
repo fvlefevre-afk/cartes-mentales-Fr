@@ -38,37 +38,37 @@ ___ train est en retard. | Ce | Cet | Cette
 -- aide
 Range ___ jouets. | hint=Plusieurs jouets : ces. | ces | ce | cet
 ___ pommes sont mûres. | hint=Plusieurs pommes : ces. | Ces | Cette | Ce
-J’aime ___ chansons. | hint=Plusieurs chansons : ces. | ces | cette | ce
+___ camion est rouge. | hint=Un seul camion : ce. | Ce | Ces | Cette
 ___ élèves sont sages. | hint=Plusieurs élèves : ces. | Ces | Cet | Cette
-Regarde ___ nuages. | hint=Plusieurs nuages : ces. | ces | ce | cet
+J’aime ___ robe. | hint=Une seule robe, « une robe » : cette. | cette | ces | ce
 ___ chaussures sont neuves. | hint=Plusieurs chaussures : ces. | Ces | Cette | Ce
 -- seul
 ___ gâteaux sont délicieux. | Ces | Ce | Cet
-Je lave ___ assiettes. | ces | cette | cet
-___ chats dorment au soleil. | Ces | Ce | Cet
+Je lave ___ tasse. | hint=Une seule tasse, « une tasse » : cette. | cette | ces | ce
+___ renard est rusé. | hint=Un seul renard : ce. | Ce | Ces | Cette
 Écoute ___ musiciens. | ces | ce | cet
 ___ maisons sont anciennes. | Ces | Cette | Ce
 Prends ___ crayons. | ces | ce | cet
-___ montagnes sont hautes. | Ces | Cette | Ce
-Je connais ___ garçons. | ces | ce | cet
+___ arbre est immense. | hint=Un seul arbre, « un » devant une voyelle : cet. | Cet | Ces | Cette
+Je connais ___ dame. | hint=Une seule dame, « une dame » : cette. | cette | ces | ce
 ___ étoiles brillent. | Ces | Cette | Cet
 Tu ranges ___ cahiers. | ces | ce | cet
 ___ bonbons sont acides. | Ces | Ce | Cet
-J’ai lu ___ livres. | ces | ce | cet
-___ animaux vivent en Afrique. | Ces | Cet | Ce
+J’ai lu ___ album. | hint=Un seul album, « un » devant une voyelle : cet. | cet | ces | cette
+___ cheval galope. | hint=Un seul cheval : ce. | Ce | Ces | Cette
 Mets ___ bottes. | ces | cette | ce
 ___ voitures roulent vite. | Ces | Cette | Ce
-Regarde ___ papillons ! | ces | ce | cet
+Regarde ___ écureuil ! | hint=Un seul écureuil, « un » devant une voyelle : cet. | cet | ces | cette
 ___ filles chantent bien. | Ces | Cette | Ce
-Ferme ___ fenêtres. | ces | cette | ce
+Ferme ___ tiroir. | hint=Un seul tiroir : ce. | ce | ces | cette
 ___ exercices sont faciles. | Ces | Cet | Ce
 J’adore ___ vacances. | ces | cette | ce
 -- corrige
 ___ lunettes sont cassées. | Ces | Cette | Ce
-Range ___ ballons. | ces | ce | cet
+Range ___ valise. | hint=Une seule valise, « une valise » : cette. | cette | ces | ce
 ___ insectes piquent. | Ces | Cet | Ce
 J’aime ___ couleurs. | ces | cette | ce
-___ crêpes sont bonnes. | Ces | Cette | Ce
+___ éléphant est très vieux. | hint=Un seul éléphant, « un » devant une voyelle : cet. | Cet | Ces | Cette
 Lave ___ verres. | ces | ce | cet
 == Je change le nombre | ch | ask=Complète avec le bon mot. | fill=circ | hint=Je passe du singulier au pluriel (ou l’inverse) pour vérifier.
 -- aide
@@ -110,37 +110,37 @@ Ces élèves rient. ___ élève rit. | Cet | Ces | Ce
 -- aide
 Nous partons ___ la mer. | hint=Pour dire où : « à la mer ». | à | ce | ces
 Le film commence ___ huit heures. | hint=Pour dire quand : « à huit heures ». | à | ce | ces
-J’écris une lettre ___ mon cousin. | hint=On écrit à quelqu’un. | à | ce | ces
+Je mange ___ yaourt. | hint=Devant le nom « yaourt », un seul : ce. | ce | à | ces
 Mon oncle habite ___ Lyon. | hint=Pour dire où : « à Lyon ». | à | ce | ces
-Je pense ___ mes vacances. | hint=On pense à quelque chose. | à | ce | ces
+Tu colles ___ images. | hint=Devant le nom « images », au pluriel : ces. | ces | à | ce
 Il rentre ___ la maison. | hint=Pour dire où : « à la maison ». | à | ce | ces
 -- seul
 Nous dînons ___ sept heures. | à | ce | ces
-Elle parle ___ sa voisine. | à | ce | ces
+Elle caresse ___ chien. | hint=Devant le nom « chien », un seul : ce. | ce | à | ces
 Mon père travaille ___ Marseille. | à | ce | ces
-Je rends le livre ___ la maîtresse. | à | ce | ces
+Je rends ___ livres. | hint=Devant le nom « livres », au pluriel : ces. | ces | à | ce
 Les élèves vont ___ la bibliothèque. | à | ce | ces
 Il a mal ___ la tête. | à | ce | ces
-On se retrouve ___ la gare. | à | ce | ces
+On répare ___ jouet. | hint=Devant le nom « jouet », un seul : ce. | ce | à | ces
 Je téléphone ___ ma grand-mère. | à | ce | ces
-Le magasin ferme ___ dix-neuf heures. | à | ce | ces
+Nous arrosons ___ fleurs. | hint=Devant le nom « fleurs », au pluriel : ces. | ces | à | ce
 Nous jouons ___ la marelle. | à | ce | ces
 Elle ressemble ___ sa mère. | à | ce | ces
-Je dis bonjour ___ la boulangère. | à | ce | ces
+J’enfile ___ manteau. | hint=Devant le nom « manteau », un seul : ce. | ce | à | ces
 Ils partent ___ la montagne. | à | ce | ces
-Le cours de judo est ___ cinq heures. | à | ce | ces
+Tu connais ___ enfants ? | hint=Devant le nom « enfants », au pluriel : ces. | ces | à | ce
 Tu as donné ta place ___ ton frère. | à | ce | ces
-Nous habitons ___ la campagne. | à | ce | ces
+Nous visitons ___ musée. | hint=Devant le nom « musée », un seul : ce. | ce | à | ces
 J’apprends ___ nager. | à | ce | ces
 Il est arrivé ___ l’heure. | à | ce | ces
-Je montre mon dessin ___ papa. | à | ce | ces
+Je colorie ___ dessins. | hint=Devant le nom « dessins », au pluriel : ces. | ces | à | ce
 Elle rentre ___ pied. | à | ce | ces
 -- corrige
 Il part ___ Nice. | à | ce | ces
-Je prête ma gomme ___ Léo. | à | ce | ces
+Je ferme ___ sac. | hint=Devant le nom « sac », un seul : ce. | ce | à | ces
 Le car arrive ___ neuf heures. | à | ce | ces
 Nous allons ___ la plage. | à | ce | ces
-Elle pense ___ son chien. | à | ce | ces
+Elle épluche ___ carottes. | hint=Devant le nom « carottes », au pluriel : ces. | ces | à | ce
 Ils jouent ___ chat perché. | à | ce | ces
 == à ne change jamais | ch | ask=Complète avec le bon mot. | fill=circ | hint=À ne change jamais.
 -- aide

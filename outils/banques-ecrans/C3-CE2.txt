@@ -20,15 +20,15 @@ L’hiver dernier, nous ___ en luge tous les jours. | glissions | glissiez | gli
 Avant, tu ___ ta sœur sans arrêt. | taquinais | taquinait | taquiniez
 Quand il était jeune, mon père ___ de voyager. | rêvait | rêvais | rêvions
 Au Moyen Âge, les paysans ___ les champs. | cultivaient | cultivait | cultiviez
-L’année dernière, vous ___ le bus. | preniez | prenions | prenaient
+L’année dernière, vous ___ les escaliers deux par deux. | montiez | montions | montaient
 Avant, mes voisins ___ des poules. | élevaient | élevait | éleviez
 Quand j’étais en maternelle, je ___ beaucoup. | dessinais | dessinait | dessinions
 Il y a longtemps, ma grand-mère ___ ses robes elle-même. | fabriquait | fabriquais | fabriquions
 L’été dernier, les cigales ___ toute la journée. | chantaient | chantait | chantiez
-Avant, nous ___ souvent nos cousins. | voyions | voyiez | voyaient
+Avant, nous ___ souvent nos cousins. | invitions | invitiez | invitaient
 Dans le temps, le facteur ___ à vélo. | passait | passais | passions
 -- corrige
-Avant, je ___ le bus pour aller à l’école. | prenais | prenait | prenions
+Avant, je ___ toujours le bus de huit heures. | ratais | ratait | rations
 Il y a longtemps, les rois ___ dans des châteaux. | habitaient | habitait | habitiez
 Quand tu étais bébé, tu ___ beaucoup. | pleurais | pleurait | pleuriez
 L’an dernier, nous ___ le judo. | pratiquions | pratiquiez | pratiquaient
@@ -36,7 +36,7 @@ L’an dernier, nous ___ le judo. | pratiquions | pratiquiez | pratiquaient
 Avant, ma tante ___ en Bretagne. | travaillait | travaillais | travaillions
 == Présent, futur ou imparfait ? | ch | ask=Complète avec le bon temps. | fill=t | hint=Je regarde les mots qui disent quand.
 -- aide
-Demain, nous ___ au cinéma. | hint=« Demain » : c’est le futur. | irons | allons | allions
+Demain, nous ___ un film. | hint=« Demain » : c’est le futur. | regarderons | regardons | regardions
 Avant, mon frère ___ peur des chiens. | hint=« Avant » : c’est l’imparfait. | avait | a | aura
 En ce moment, tu ___ ton cahier. | hint=« En ce moment » : c’est le présent. | ranges | rangeras | rangeais
 Il y a cent ans, les gens ___ à cheval. | hint=« Il y a cent ans » : c’est l’imparfait. | voyageaient | voyagent | voyageront
@@ -44,39 +44,39 @@ L’an prochain, vous ___ en CM1. | hint=« L’an prochain » : c’est le futu
 Maintenant, je ___ mes lacets tout seul. | hint=« Maintenant » : c’est le présent. | noue | nouerai | nouais
 -- seul
 Quand j’étais petite, je ___ des comptines. | chantais | chante | chanterai
-Bientôt, les hirondelles ___ du sud. | reviendront | reviennent | revenaient
+Bientôt, les hirondelles ___ dans le ciel. | voleront | volent | volaient
 En ce moment, le boulanger ___ le pain. | prépare | préparera | préparait
-L’été dernier, nous ___ à la mer. | allions | allons | irons
-Demain soir, vous ___ vos devoirs. | ferez | faites | faisiez
+L’été dernier, nous ___ au bord de la mer. | campions | campons | camperons
+Demain soir, vous ___ vos devoirs. | terminerez | terminez | terminiez
 En ce moment, mon père ___ à la maison. | travaille | travaillera | travaillait
 Au Moyen Âge, les chevaliers ___ des épées. | portaient | portent | porteront
 Plus tard, je ___ pilote. | serai | suis | étais
 En ce moment, ma sœur ___ de la musique. | écoute | écoutera | écoutait
 Quand il était jeune, mon grand-père ___ dans une ferme. | habitait | habite | habitera
-La semaine prochaine, tu ___ ta cousine. | verras | vois | voyais
-Avant, les gens ___ leur eau au puits. | prenaient | prennent | prendront
+La semaine prochaine, tu ___ ta cousine. | retrouveras | retrouves | retrouvais
+Avant, les gens ___ leur eau dans des seaux. | transportaient | transportent | transporteront
 Maintenant, nous ___ la réponse. | trouvons | trouverons | trouvions
 Dans une semaine, les élèves ___ en classe verte. | seront | sont | étaient
-L’hiver dernier, il ___ très froid. | faisait | fait | fera
+L’hiver dernier, le lac ___ gelé. | était | est | sera
 En ce moment, tu ___ ton chat. | caresses | caresseras | caressais
 Demain, vous ___ vos amis. | inviterez | invitez | invitiez
-Il y a longtemps, ma grand-mère ___ des lettres à sa sœur. | envoyait | envoie | enverra
-Maintenant, je ___ mon goûter. | prends | prendrai | prenais
-Dans deux jours, nous ___ nos grands-parents. | appellerons | appelons | appelions
+Il y a longtemps, ma grand-mère ___ des bougies le soir. | allumait | allume | allumera
+Maintenant, je ___ mon goûter. | mange | mangerai | mangeais
+Dans deux jours, nous ___ nos grands-parents. | inviterons | invitons | invitions
 -- corrige
 L’an dernier, tu ___ dans une autre école. | étais | es | seras
-Demain, ma mère ___ un gâteau. | fera | fait | faisait
+Demain, ma mère ___ un gâteau. | préparera | prépare | préparait
 En ce moment, les enfants ___ dans la cour. | crient | crieront | criaient
-Avant, nous ___ souvent au parc. | allions | allons | irons
+Avant, nous ___ souvent au parc. | jouions | jouons | jouerons
 Plus tard, vous ___ grands. | serez | êtes | étiez
 Il y a longtemps, les paysans ___ avec des chevaux. | labouraient | labourent | laboureront
 == Les terminaisons de l’imparfait | ch | ask=Complète avec le verbe à l’imparfait. | fill=t | hint=À l’imparfait : le radical de « nous », puis -ais, -ais, -ait, -ions, -iez, -aient.
 -- aide
-Avant, je ___ mon vélo tous les jours. | hint=Avec « je » : -ais. | prenais | prenait | prenions
+Avant, je ___ mon vélo tous les samedis. | hint=Avec « je » : -ais. | lavais | lavait | lavions
 Quand tu étais petit, tu ___ beaucoup. | hint=Avec « tu » : -ais. | dessinais | dessinait | dessiniez
 L’an dernier, la maîtresse ___ des histoires. | hint=Avec « elle » : -ait. | racontait | racontais | racontaient
 Pendant les vacances, nous ___ dans le lac. | hint=Avec « nous » : -ions. | nagions | nagiez | nageaient
-Avant, vous ___ à la piscine le samedi. | hint=Avec « vous » : -iez. | alliez | allions | allaient
+Avant, vous ___ à la piscine le samedi. | hint=Avec « vous » : -iez. | nagiez | nagions | nageaient
 Il y a longtemps, les enfants ___ leurs parents aux champs. | hint=Avec « ils » : -aient. | aidaient | aidait | aidiez
 -- seul
 Quand j’étais petit, je ___ des billes. | collectionnais | collectionnait | collectionnions
@@ -92,19 +92,19 @@ Avant, le train ___ dans notre village. | passait | passais | passions
 À cette époque, nous ___ dans une petite maison. | logions | logiez | logeaient
 Avant, vous ___ des chats. | aviez | avions | avaient
 Il y a longtemps, les marins ___ les étoiles. | observaient | observait | observiez
-L’hiver dernier, ma sœur ___ du ski. | faisait | faisais | faisions
+L’hiver dernier, ma sœur ___ sur la glace. | glissait | glissais | glissions
 Quand j’étais en CP, je ___ mon cartable tout seul. | portais | portait | portions
-Avant, tu ___ chez ta nourrice. | allais | allait | alliez
+Avant, tu ___ chez ta nourrice. | déjeunais | déjeunait | déjeuniez
 L’an dernier, nous ___ à la chorale. | participions | participiez | participaient
-À cette époque, vous ___ souvent vos cousins. | voyiez | voyions | voyaient
+À cette époque, vous ___ souvent vos voisins. | aidiez | aidions | aidaient
 Il y a longtemps, les enfants ___ dans les rues. | jouaient | jouait | jouiez
 Avant, mon chat ___ sur mon lit. | grimpait | grimpais | grimpions
 -- corrige
 Avant, j’___ en retard. | arrivais | arrivait | arrivions
 Quand tu étais petit, tu ___ les épinards. | détestais | détestait | détestiez
 L’an dernier, notre classe ___ un potager. | avait | avais | avaient
-Pendant les vacances, nous ___ des crêpes. | faisions | faisiez | faisaient
-Avant, vous ___ le métro. | preniez | prenions | prenaient
+Pendant les vacances, nous ___ des crêpes. | mangions | mangiez | mangeaient
+Avant, vous ___ le métro. | détestiez | détestions | détestaient
 Il y a longtemps, les bergers ___ leurs moutons. | gardaient | gardait | gardiez
 == être et avoir | ch | ask=Complète avec le verbe à l’imparfait. | fill=t | hint=À l’imparfait : le radical de « nous », puis -ais, -ais, -ait, -ions, -iez, -aient.
 -- aide

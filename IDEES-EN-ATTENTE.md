@@ -12,12 +12,14 @@ Rayer ou supprimer une ligne une fois la décision prise.
 
 ## Points vus en relisant les cartes de français, à trancher par l'enseignante (25/12/2026)
 
-- [ ] a) **Homophones (H2 à H6)** : des écrans où la bonne réponse est toujours la même (l'élève peut répondre sans réfléchir). Proposé : mélanger les deux homophones dans chaque série.
+- [x] a) **Homophones (H2 à H7)** : fait le 25/12/2026 (accord de l'enseignante). Les 17 écrans qui avaient presque toujours la même réponse mélangent maintenant les homophones (environ 12 exercices sur 32, chacun avec son indice).
 - [ ] b) **Indices « Avec aide » qui récitent la règle entière** (V3-CM2, V204-CP et d'autres) : laissés quand c'est la leçon.
-- [ ] c) **Au-dessus de la classe** : passé composé dans R403-CE1, passé simple au CM1 (R401, V408 « Ils prirent. »), imparfait dans O3-CP, verbes irréguliers dans l'imparfait et le futur du CE2 (C2, C3) alors que la leçon les renvoie à C7.
+- [x] c) **Au-dessus de la classe** : fait le 25/12/2026 (accord de l'enseignante) pour O3-CP (plus d'imparfait), R403-CE1 (passé composé avec avoir et verbes en -er seulement, comme C5-CE1), C2 et C3 au CE2 (être, avoir et verbes en -er).
+- [ ] c bis) **Passé simple au CM1** : à trancher (R401, V408 « Ils prirent. »).
 - [ ] d) **« des jolies boîtes » ou « de jolies boîtes »** (G3-CP, G7, G8-CE1) : la règle soignée est « de » devant l'adjectif.
 - [ ] e) **« demain » avec le présent** (C2, C3) : « Demain, je pars » se dit aussi ; l'exercice attend le futur.
-- [ ] f) **Même exercice posé deux fois** (C8, V5-CP « L'alphabet », V10-CE1 « fruit ») et 4e démonstration qui répète la première (plusieurs cartes CP et CE1).
+- [x] f) **Même exercice posé deux fois** (C8-CM2, V5-CP, V10-CE1) : fait le 25/12/2026.
+- [ ] f bis) **Démonstration ou petite liste répétée** : 4e démonstration qui répète la première (plusieurs cartes CP et CE1) ; listes fermées reposées d'une série à l'autre (abréviations de V408, mots avec œ d'O305, O405 et O505, « è avant s » d'O7-CE2).
 - [ ] g) **Mots discutables en niveaux de langue** (V14-CE1, V307-CE2) : « extrêmement », « bicyclette », « automobile », « la face », « splendide » donnés comme soutenus.
 - [ ] h) **Sens figuré discutable** (V306-CE2) : « rouge de colère », « vert de peur ».
 - [ ] i) **Détails d'orthographe** : O10 « trois noms seulement » en -œur (il y a aussi « rancœur ») ; O12 « assidûment » (sans accent depuis 1990) ; « gymnase » dans O4-CP (y pas dans la règle) ; « ficelle » dans C406 ; O2 « corps » / « corporel » ; O2-CP « banc » / « banquette ».

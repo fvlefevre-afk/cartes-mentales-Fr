@@ -119,7 +119,7 @@ une ___igogne | hint=Après, il y a un i : le c fait déjà « s ». | c | ç
 une le___on | hint=Après, il y a un o : sans cédille, on lirait « k ». | ç | c
 -- seul
 ___a va | ç | c
-il lan___ait | ç | c
+il est fran___ais | ç | c
 nous pla___ons | ç | c
 un gla___on | ç | c
 re___u | ç | c
@@ -134,8 +134,8 @@ un gar___on | ç | c
 i___i | c | ç
 une ___igale | c | ç
 une ra___ine | c | ç
-il avan___ait | ç | c
-elle commen___ait | ç | c
+nous rin___ons | ç | c
+nous commen___ons | ç | c
 la sau___e | c | ç
 le ___iel | c | ç
 -- corrige

@@ -2,9 +2,9 @@
 -- aide
 Le bébé ___ réveille. | hint=Devant le verbe « réveille » : se. | se | s’est | ce
 Paul ___ brosse les dents. | hint=Devant le verbe « brosse » : se. | se | s’est | ce
-La chatte ___ couche au soleil. | hint=Devant le verbe « couche » : se. | se | s’est | ce
+Je caresse ___ chat. | hint=Devant le nom « chat » : ce. | ce | se | s’est
 Les feuilles ___ détachent. | hint=Devant le verbe « détachent » : se. | se | s’est | ce
-Nina ___ peigne. | hint=Devant le verbe « peigne » : se. | se | s’est | ce
+Hier, Nina ___ maquillée. | hint=« maquillée » est un participe passé : s’est. | s’est | se | ce
 Le soleil ___ couche. | hint=Devant le verbe « couche » : se. | se | s’est | ce
 -- seul
 Mon oncle ___ rase. | se | s’est | ce
@@ -29,10 +29,10 @@ Mes copines ___ parlent tout bas. | se | s’est | ce
 Le verre ___ renversé sur la table. | hint=« renversé » est un participe passé : s’est. | s’est | se | ce
 -- corrige
 Le chat ___ lèche les pattes. | se | s’est | ce
-Ma voisine ___ dépêche. | se | s’est | ce
+Tu poses ___ carton. | hint=Devant le nom « carton » : ce. | ce | se | s’est
 Les fleurs ___ fanent. | se | s’est | ce
 Le maître ___ tourne vers nous. | se | s’est | ce
-Les oiseaux ___ baignent. | se | s’est | ce
+Le feu ___ éteint ce matin. | hint=« éteint » est un participe passé : s’est. | s’est | se | ce
 Mon frère ___ couche tard. | se | s’est | ce
 == je me, tu te, il se | ch | ask=Complète avec le pronom de la même personne que le sujet. | fill=circ | hint=je me, tu te, il se, elle se, ils se.
 -- aide
@@ -74,9 +74,9 @@ Elle ___ coupe les ongles. | se | me | te
 -- aide
 Ce matin, Paul ___ rasé. | hint=« rasé » est un participe passé : s’est. | s’est | se | c’est
 La chatte ___ couchée. | hint=« couchée » est un participe passé : s’est. | s’est | se | c’est
-Mon oncle ___ trompé. | hint=« trompé » est un participe passé : s’est. | s’est | se | c’est
+Chaque soir, mon oncle ___ repose. | hint=« repose » est un verbe conjugué : se. | se | s’est | c’est
 Nina ___ réveillée tard. | hint=« réveillée » est un participe passé : s’est. | s’est | se | c’est
-Le bébé ___ endormi. | hint=« endormi » est un participe passé : s’est. | s’est | se | c’est
+Viens voir, ___ un hérisson ! | hint=Je peux dire : cela est un hérisson. J’écris c’est. | c’est | s’est | se
 Le vase ___ brisé. | hint=« brisé » est un participe passé : s’est. | s’est | se | c’est
 -- seul
 Le chien ___ gratté. | s’est | se | c’est
@@ -101,10 +101,10 @@ La voiture ___ arrêtée. | s’est | se | c’est
 Je crois que ___ une chouette. | hint=Je peux dire : cela est une chouette. J’écris c’est. | c’est | s’est | se
 -- corrige
 Ma voisine ___ dépêchée. | s’est | se | c’est
-Le chat ___ couché. | s’est | se | c’est
+Le chat ___ cache souvent. | hint=« cache » est un verbe conjugué : se. | se | s’est | c’est
 Mon cousin ___ perdu. | s’est | se | c’est
 La fleur ___ fanée. | s’est | se | c’est
-Le garçon ___ sali. | s’est | se | c’est
+Attention, ___ très lourd ! | hint=Je peux dire : cela est très lourd. J’écris c’est. | c’est | s’est | se
 Mamie ___ assise. | s’est | se | c’est
 == se ou s’est ? | ch | ask=Complète avec le bon mot. | fill=circ | hint=Un verbe conjugué ? se. Un participe passé ? s’est.
 -- aide
