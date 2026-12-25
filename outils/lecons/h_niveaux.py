@@ -111,7 +111,7 @@ H['H4'] = {
  'mais : je m’oppose': (
   [f('Il fait beau, ___ il y a du vent.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.'), f('J’ai faim, ___ je n’ai rien à manger.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.'), f('Léa voulait venir, ___ elle était malade.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.'), f('Il pleut, ___ nous sortons quand même.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.')],
   [f('Je voulais finir mon livre, ___ la nuit tombait déjà.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.'), f('Ce garçon semble petit, ___ il court plus vite que tout le monde.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.'),
-   f('Nous avions de la patience, ___ l’attente fut longue.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.'), f('Elle a beaucoup travaillé, ___ elle n’a pas réussi.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.')]),
+   f('Nous avions de la patience, ___ l’attente a été longue.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.'), f('Elle a beaucoup travaillé, ___ elle n’a pas réussi.', 'mais', ['et', 'ou'], 'Mais oppose deux idées.')]),
  'Des mots qui ne changent jamais': (
   [C('', 'Quelle liste contient des conjonctions de coordination ?', 'mais, ou, et', ['petit, grand, joli', 'un, une, des'], 'Et, ou, mais relient.'), C('', 'Quel autre mot relie, comme et, ou, mais ?', 'car', ['table', 'dormir'], 'Il relie deux parties de phrase.'),
    C('', 'Quel mot relie, comme et, ou, mais ?', 'car', ['maison', 'courir'], 'Il relie deux parties de phrase.'), C('', 'Quel mot ne change jamais ?', 'mais', ['petit', 'chats'], 'Un mot invariable ne change jamais.')],
