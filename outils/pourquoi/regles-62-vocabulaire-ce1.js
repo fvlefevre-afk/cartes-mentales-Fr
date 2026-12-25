@@ -210,27 +210,40 @@ découdre | recoudre | « Recoudre », c’est coudre encore une fois.
 dégonfler | regonfler | « Regonfler », c’est gonfler encore une fois.
 démonter | remonter | « Remonter », c’est monter encore une fois.
 dénouer | renouer | « Renouer », c’est nouer encore une fois.
-* | imprudent | « Imprudent », c’est quand on ne fait pas attention au danger.
 * | malpropre | « Malpropre », c’est quand on est sale.
-* | impatient | « Impatient », c’est quand on n’aime pas attendre.
-* | inutile | « Inutile », c’est quand cela ne sert à rien.
-* | mécontent | « Mécontent », c’est quand on n’est pas content.
-* | impossible | « Impossible », c’est quand on ne peut pas le faire.
-* | illisible | « Illisible », c’est quand on n’arrive pas à lire.
-* | inattentif | « Inattentif », c’est quand on n’écoute pas bien.
-* | impoli | « Impoli », c’est quand on ne dit pas bonjour ni merci.
-* | injuste | « Injuste », c’est quand on n’est pas juste avec tout le monde.
-* | immobile | « Immobile », c’est quand on ne bouge pas.
-* | infini | « Infini », c’est quand il n’y a pas de fin.
-* | impair | « Impair », c’est pour les nombres comme 1, 3, 5, 7 et 9.
-* | inconfortable | « Inconfortable », c’est quand on n’est pas bien assis ou couché.
-* | inégal | « Inégal », c’est quand ce n’est pas pareil des deux côtés.
-* | incapable | « Incapable », c’est quand on n’arrive pas à faire une chose.
-* | désordre | « Désordre », c’est quand rien n’est rangé.
-* | inhabité | « Inhabité », c’est quand personne n’y habite.
-* | immangeable | « Immangeable », c’est quand on ne peut pas le manger.
-* | malhonnête | « Malhonnête », c’est quand on triche ou qu’on ment.
-* | désagréable | « Désagréable », c’est quand cela ne fait pas plaisir.
+* | agréablement | « Agréablement » dit comment on fait une chose. C’est la même famille !
+* | certainement | « Certainement » veut dire : bien sûr. C’est la même famille !
+* | certitude | Une certitude, c’est une chose dont on est sûr. C’est la même famille !
+* | complètement | « Complètement » veut dire : tout à fait. C’est la même famille !
+* | compléter | Compléter, c’est ajouter ce qui manque.
+* | confortablement | On s’assoit confortablement dans un bon fauteuil. C’est la même famille !
+* | confort | Le confort, c’est quand on est bien installé.
+* | connaissance | Une connaissance, c’est une chose que l’on sait.
+* | connaître | Connaître, c’est savoir qui est quelqu’un.
+* | contentement | Le contentement, c’est la joie. C’est la même famille !
+* | contenter | Contenter quelqu’un, c’est lui faire plaisir.
+* | discrètement | « Discrètement » veut dire : sans se faire voir. C’est la même famille !
+* | discrétion | Avoir de la discrétion, c’est ne pas se faire remarquer.
+* | bonheur | Le bonheur, c’est une grande joie.
+* | heureusement | « Heureusement » veut dire : par chance. C’est la même famille !
+* | honnêtement | « Honnêtement » veut dire : sans mentir. C’est la même famille !
+* | honnêteté | L’honnêteté, c’est ne pas mentir et ne pas voler.
+* | justement | « Justement » est de la même famille. Cherche un petit mot à mettre au début.
+* | justice | La justice, c’est quand tout le monde a les mêmes droits.
+* | lire | Lire, c’est ce que tu fais avec un livre. C’est la même famille !
+* | lisiblement | « Lisiblement » veut dire : bien écrit. C’est la même famille !
+* | mangeoire | La mangeoire, c’est là où mangent les animaux.
+* | manger | Manger, c’est ce que tu fais à la cantine.
+* | paire | Une paire, c’est deux choses qui vont ensemble : une paire de gants.
+* | pareil | Pareil, c’est quand il n’y a pas de différence.
+* | possibilité | Une possibilité, c’est une chose que l’on peut faire.
+* | pouvoir | Pouvoir, c’est être capable de faire.
+* | prudemment | « Prudemment » veut dire : en faisant attention. C’est la même famille !
+* | prudence | La prudence, c’est faire attention au danger.
+* | supporter | Supporter, c’est accepter une chose qui gêne.
+* | support | Un support, c’est ce qui tient un objet.
+* | également | « Également » veut dire : aussi.
+* | égalité | L’égalité, c’est quand tout le monde a la même part.
 ## V11-CE1
 navire | avion | Un avion vole dans le ciel. Il ne va pas sur l’eau.
 navire | train | Un train roule sur des rails. Il ne va pas sur l’eau.
@@ -515,4 +528,5 @@ très fatigué | un peu fâché | On est épuisé après un gros effort. On ne p
 pas large | pas long | Un chemin étroit peut être très long.
 pas large | pas propre | Un chemin étroit peut être propre ou sale.
 `);
-function vocabCarte(x){ const k=x.id+'|'+x.r+'|'+x.w, i=(VOCAB_ICI[k]||[]).find(z=>(x.p+' '+x.ask).includes(z[0])); return i?i[1]:VOCAB[k]||VOCAB[x.id+'|*|'+x.w]||''; }
+/* au CM1 et au CM2, une carte cherche d'abord ses propres raisons, puis celles communes aux deux (« ## V2-CM »), puis celles du CE2 : beaucoup d'exercices sont les mêmes */
+function vocabCarte(x){ const f=x.id.split('-')[0]; for(const id of x.niv==='CM1'||x.niv==='CM2'?[x.id,f+'-CM',f+'-CE2']:[x.id]){ const k=id+'|'+x.r+'|'+x.w, i=(VOCAB_ICI[k]||[]).find(z=>(x.p+' '+x.ask).includes(z[0])), m=i?i[1]:VOCAB[k]||VOCAB[id+'|*|'+x.w]; if(m) return m; } return ''; }
