@@ -8,7 +8,7 @@ import json, os, pathlib, re, subprocess, sys, tempfile
 R = pathlib.Path(__file__).resolve().parent.parent
 CODES = {
  'G1-CP': 'G1', 'G2-CP': 'G2', 'G4-CP': 'G3', 'G204-CP': 'G4', 'G3-CP': 'G8', 'G5-CP': 'G9',
- 'V1-CP': 'V1', 'V2-CP': 'V2', 'V3-CP': 'V3', 'V204-CP': 'V4', 'V4-CP': 'V5', 'V6-CP': 'V6-7', 'V5-CP': 'V8', 'V9-CP': 'V9',   # V6-CP : une carte pour deux compétences (sens figuré, niveaux de langue)
+ 'V1-CP': 'V1', 'V2-CP': 'V2', 'V3-CP': 'V3', 'V204-CP': 'V4', 'V4-CP': 'V5', 'V6-CP': 'V6', 'V207-CP': 'V7', 'V5-CP': 'V8', 'V9-CP': 'V9',
  'O1-CP': 'O1', 'O3-CP': 'O1', 'O4-CP': 'O1', 'O2-CP': 'O2', 'O5-CP': 'O3', 'O204-CP': 'O4', 'O206-CP': 'O6',
  'G6-CE1': 'G1', 'G7-CE1': 'G2', 'G9-CE1': 'G3', 'G304-CE1': 'G4', 'G11-CE1': 'G6', 'G8-CE1': 'G8', 'G10-CE1': 'G9',
  'V7-CE1': 'V1', 'V8-CE1': 'V2', 'V10-CE1': 'V3', 'V9-CE1': 'V4', 'V11-CE1': 'V5', 'V13-CE1': 'V6', 'V14-CE1': 'V7', 'V12-CE1': 'V8', 'V18-CE1': 'V9',

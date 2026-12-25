@@ -1,32 +1,32 @@
 == Le radical change | ch | ask=Quel est l’infinitif du verbe ? | hint=Le radical de certains verbes change selon la personne ou le temps : je cherche le verbe qui se cache derrière.
 -- aide
-ils boivent | hint=Il faut boire : je bois, nous buvons, ils boivent. | boire | boiver | buvoir
-nous pouvions | hint=Il faut pouvoir : je peux, nous pouvions. | pouvoir | pouvier | peuvoir
-tu iras | hint=Il faut aller : j’irai, tu iras. | aller | irer | ir
-elles tiennent | hint=Il faut tenir : je tiens, ils tiennent. | tenir | tiennir | tiendre
-je saurai | hint=Il faut savoir : je sais, je saurai. | savoir | saurer | saurir
-vous preniez | hint=Il faut prendre : je prends, vous preniez. | prendre | prenir | prener
+ils boivent | hint=Il faut boire : je bois, nous buvons, ils boivent. | boire | bouger | voir
+nous pouvions | hint=Il faut pouvoir : je peux, nous pouvions. | pouvoir | pousser | prévoir
+tu iras | hint=Il faut aller : j’irai, tu iras. | aller | irriter | avoir
+elles tiennent | hint=Il faut tenir : je tiens, ils tiennent. | tenir | venir | tendre
+je saurai | hint=Il faut savoir : je sais, je saurai. | savoir | saluer | avoir
+vous preniez | hint=Il faut prendre : je prends, vous preniez. | prendre | apprendre | rendre
 -- seul
-ils veulent | vouloir | veuler | veulir
-nous recevons | recevoir | recever | recevir
-je verrai | voir | verrer | verrir
-elles doivent | devoir | doiver | doivir
-tu viendras | venir | viendre | viendrer
-il fera | faire | ferer | fer
-nous buvions | boire | buver | buvoir
-ils peuvent | pouvoir | peuver | peuvir
-je tiendrai | tenir | tiendre | tiendrer
-vous disiez | dire | diser | disir
-elles écrivent | écrire | écriver | écrivir
-tu sauras | savoir | saurer | saurir
-il meurt | mourir | meurir | meurer
-nous connaissons | connaître | connaisser | connaissir
-ils prennent | prendre | prenner | prennir
-je courrai | courir | courrer | courre
-vous mettiez | mettre | metter | mettir
-elles vont | aller | voner | vondre
-tu reçois | recevoir | reçoiver | reçoir
-il devra | devoir | devrer | devrir
+ils veulent | vouloir | voler | valoir
+nous recevons | recevoir | renvoyer | revoir
+je verrai | voir | verser | boire
+elles doivent | devoir | deviner | boire
+tu viendras | venir | vendre | tenir
+il fera | faire | fermer | défaire
+nous buvions | boire | bouger | voir
+ils peuvent | pouvoir | pousser | prévoir
+je tiendrai | tenir | venir | tendre
+vous disiez | dire | disputer | lire
+elles écrivent | écrire | crier | décrire
+tu sauras | savoir | saluer | avoir
+il meurt | mourir | mouiller | courir
+nous connaissons | connaître | consoler | reconnaître
+ils prennent | prendre | apprendre | rendre
+je courrai | courir | couvrir | mourir
+vous mettiez | mettre | mentir | permettre
+elles vont | aller | irriter | avoir
+tu reçois | recevoir | renvoyer | revoir
+il devra | devoir | deviner | boire
 -- corrige
 ils doivent → devoir | ask=Pourquoi ? | Le radical change : je dois, nous devons, ils doivent. | L’infinitif vient de « ils ». | Le radical ne change jamais.
 nous buvons → boire | ask=Pourquoi ? | Le radical change : je bois, nous buvons. | Le radical ne change jamais. | On garde toujours le radical de nous.
