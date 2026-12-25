@@ -3,7 +3,7 @@ function voisines(p){ const P=net(p), i=P.indexOf('___'); if(i<0) return null; c
 const V=c=>!!c&&VOY.includes(c), DOUX=c=>!!c&&'eiyéèêëîï'.includes(c), DUR=c=>!!c&&'aouàâôûùœ'.includes(c);
 /* lettre qui suit le morceau cherché dans un mot entier (s'il n'y est qu'une fois) */
 function suite(p,g){ const m=bas(net(p).trim().split('→').pop().trim()).split(' ').filter(z=>z.includes(g)); if(m.length!==1||m[0].split(g).length!==2) return null; return m[0].split(g)[1][0]||''; }
-function muette(x,v){ const {w,r}=x, m=v.av+r; if(w.length>1||v.ap) return ''; if(/x|z/.test(r)||MUETTE_SANS[m]||/^(O305|O205)/.test(x.id)) return 'Ce mot est à mémoriser : cette lettre n’est pas la bonne.';
+function muette(x,v){ const {w,r}=x, m=v.av+r; if(w.length>1||v.ap) return ''; if(/x|z/.test(r)||MUETTE_SANS[m]||/^(O305|O205)/.test(x.id)) return `Ce mot est à mémoriser : il ne finit pas par un ${w}.`;
   return x.niv==='CP'?`Dis le mot au féminin, ou un mot de sa famille. Tu ne dis pas « ${w} ».`:petit(x)?`Dis le féminin ou un mot de la famille : la lettre ${w} ne s’y lit pas.`:`Cherche le féminin ou un mot de la même famille : la lettre ${w} ne s’y prononce pas.`; }
 function lettresFausses(x){
   const v=voisines(x.p); if(!v) return ''; const {w,r}=x, pt=petit(x), S='« '+v.s+' »', dans=(...L)=>L.includes(w)&&L.includes(r), CP=x.niv==='CP';
@@ -98,7 +98,8 @@ function raisonOrtho(x){
   return ''; }
 function orthographe(x){
   const {ask,w,r,p}=x, P=bas(net(p)).trim(), W=q(w);
-  if(/___/.test(p)){ const m=lettresFausses(x); if(m) return m; }
+  if(/___/.test(p)){ const bon=m=>m&&m.length<=LONG[x.niv]&&!donne(m,r), m=[trouConnu,lettresFausses,trouLettres].map(f=>f(x)).find(bon); if(m) return m; }
+  else { const m=questionsO(x)||raisonFausse(x); if(m) return m; }
   if(/le [gcs] se lit/.test(ask)){ const g=ask.match(/le ([gcs]) se lit/)[1], m=cite(ask)||P, z=bas(m).split(' ').filter(k=>k.includes(g)); if(z.length!==1||z[0].split(g).length!==2) return ''; const i=z[0].indexOf(g), a=z[0][i+1], b=z[0][i-1];
     if(g==='s') return i===0?'Le s est au début du mot.':V(a)&&V(b)?'Le s est seul entre deux voyelles.':'Le s n’est pas seul entre deux voyelles.'; return a?`Après le ${g}, il y a « ${a} ». Relis la règle.`:''; }
   if(/accent sur le e/.test(ask)) return {'l’accent aigu':'L’accent aigu monte, comme dans « bébé ».','l’accent grave':'L’accent grave descend, comme dans « mère ».','l’accent circonflexe':'L’accent circonflexe est un petit chapeau.'}[w]||'';
@@ -128,6 +129,4 @@ function orthographe(x){
   if(/dit le contraire/.test(ask)) return bas(r).endsWith(bas(w))?`${W}, c’est la même action. On cherche le contraire.`:/^r/.test(w)?`${W} veut dire « encore une fois ».`:`${W} n’est pas le contraire.`;
   if(/veut dire « petit »|mot va bien/.test(ask)&&/ette/.test(r)) return bas(w).endsWith('ette')?'Cette chose-là est un autre objet.':`${W} ne dit pas que c’est petit.`;
   if(/mot est caché/.test(ask)) return bas(P||cite(ask)).includes(bas(w))?'':`${W} n’est pas dans le mot : regarde bien les lettres.`;
-  if(/n’entends? pas|^Que faut-il écrire à la fin/.test(ask)&&/___/.test(p)) return 'Ce mot est à mémoriser : cette lettre n’est pas la bonne.';
-  if(/^Que faut-il écrire|quelle lettre manque/i.test(ask)&&/___/.test(p)) return petit(x)?'Dis le mot avec ces lettres : ce n’est pas le bon mot.':'Lis le mot avec ces lettres : on ne reconnaît pas le bon mot.';
-  return ''; }
+  return seLit(x); }

@@ -14,8 +14,8 @@ un gant | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un gobelet | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 une figure | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un galop | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
-un garage | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
-une gorgée | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+la gare | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+une gomme | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un légume | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 une gourde | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un magasin | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
@@ -30,7 +30,7 @@ le gel | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 -- corrige
 une goutte | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un gâteau | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
-la gorge | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+une virgule | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 regarder | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 une bougie | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 un étage | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue

@@ -31,7 +31,7 @@ arriver arrivaient=i6 arrivais=i12 arrivait=i3 arrive=p13 arrivent=p6 arriver=I 
 arroser arrosaient=i6 arrosait=i3 arrose=p13 arrosent=p6 arroser=I arrosera=f3 arroserai=f1 arroseras=f2 arroserez=f5 arroserons=f4 arroseront=f6 arroses=p2 arrosez=p5 arrosiez=i5 arrosions=i4 arrosons=p4 arrosé=P
 arrêter arrêté=P arrêtée=P arrêtés=P
 asseoir assirent=s6 assis=P,s12 assise=P assises=P
-attacher attache=p13 attachez=p5 attachons=p4
+attacher attache=p13 attaches=p2 attachent=p6 attacher=I attachez=p5 attachons=p4
 attendre attend=p3 attendent=p6 attendez=p5 attendons=p4 attends=p12 attendu=P attendues=P attendus=P
 atterrir atterrira=f3 atterrirai=f1 atterriras=f2 atterris=P,p12,s12 atterrissent=p6 atterrissez=p5 atterrit=p3,s3
 attraper attrapa=s3 attrapait=i3 attrape=p13 attrapent=p6 attraper=I attrapera=f3 attraperez=f5 attraperons=f4 attraperont=f6 attrapes=p2 attrapez=p5 attrapé=P
@@ -262,7 +262,7 @@ peser pesaient=i6 pesais=i12 pesait=i3 pesiez=i5 pesions=i4 pèse=p13 pèsent=p6
 piailler piaille=p13 piaillent=p6
 picorer picore=p13 picorent=p6 picores=p2 picorons=p4 picoré=P picorées=P picorés=P
 piloter pilotera=f3 piloterai=f1 piloteras=f2
-placer plaçaient=i6 plaçais=i12 plaçait=i3
+placer place=p13 places=p2 plaçons=p4 placez=p5 placent=p6 placer=I plaçaient=i6 plaçais=i12 plaçait=i3 placé=P
 planter plantaient=i6 plantais=i12 plantait=i3 plante=p13 plantent=p6 planter=I plantera=f3 planterez=f5 planterons=f4 planteront=f6 plantes=p2 plantez=p5 plantiez=i5 plantions=i4 plantons=p4 planté=P
 pleurer pleurais=i12 pleurait=i3 pleure=p13 pleurent=p6 pleurer=I pleures=p2 pleurez=p5 pleuriez=i5 pleurons=p4
 plier plie=p13 plient=p6 pliera=f3 plierai=f1 plieras=f2 plies=p2 pliez=p5 plions=p4
@@ -325,7 +325,7 @@ rhabiller rhabillé=P rhabillée=P rhabillés=P
 rire rient=p6 rions=p4 ris=P,p12,s12
 ronfler ronfle=p13 ronflent=p6 ronfles=p2
 roucouler roucoule=p13 roucoulent=p6
-rougir rougi=P rougir=I rougirais=c12 rougirent=s6 rougirions=c4 rougis=P,p12,s12 rougissais=i12 rougissait=i3 rougissent=p6 rougissions=i4 rougit=p3,s3
+rougir rougi=P rougir=I rougirais=c12 rougirent=s6 rougirions=c4 rougis=P,p12,s12 rougissais=i12 rougissait=i3 rougissent=p6 rougissions=i4 rougit=p3,s3 rougissons=p4 rougissez=p5
 rouler roulaient=i6 roulais=i12 roulait=i3 roule=p13 roulent=p6 rouler=I roulera=f3 roulerai=f1 rouleras=f2 roulerez=f5 rouleront=f6 roules=p2 roulez=p5 rouliez=i5 roulions=i4 roulons=p4 roulé=P
 rugir rugirent=s6 rugissait=i3 rugissent=p6 rugissons=p4 rugit=p3,s3
 réagir réagi=P réagir=I réagissent=p6
@@ -419,6 +419,8 @@ vérifier vérifiaient=i6 vérifiais=i12 vérifiait=i3 vérifie=p13 vérifierez=
 étoiler étoile=p13 étoiles=p2
 étudier étudiaient=i6 étudiais=i12 étudiait=i3 étudierez=f5 étudierons=f4 étudieront=f6 étudiez=p5 étudiiez=i5 étudiions=i4 étudions=p4
 être es=p2 est=p3 furent=s6 fus=s12 fut=s3 fûmes=s4 fûtes=s5 sera=f3 serai=f1 seras=f2 serez=f5 serons=f4 seront=f6 sommes=p4 sont=p6 suis=p1 étaient=i6 étais=i12 était=i3 étiez=i5 étions=i4 été=P êtes=p5 être=I
-creuser creuse=p13 creusent=p6 creusait=i3 creusé=P
+creuser creuse=p13 creuses=p2 creusent=p6 creusons=p4 creusez=p5 creuser=I creusait=i3 creusé=P
 souvenir souviens=p12 souvient=p3 souviennent=p6
 moquer moque=p13 moques=p2 moquent=p6 moquait=i3 moqué=P
+couvrir couvre=p13 couvres=p2 couvrent=p6 couvrons=p4 couvrez=p5 couvrir=I couvert=P
+envoler envole=p13 envolent=p6 envola=s3 envolait=i3 envolera=f3 envoler=I envolé=P

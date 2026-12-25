@@ -29,9 +29,10 @@ function raisonOrdre(L,C){
   if(/^[a-zà-ÿœ]/.test(L[0])&&/^[A-ZÀ-ÝŒ]/.test(C[0])) return 'La première étiquette a une majuscule. La tienne n’en a pas.'; const f=L[L.length-1];
   if(/[.!?…]$/.test(C[C.length-1])&&!/[.!?…]$/.test(f)) return 'La dernière étiquette a un point. La tienne n’en a pas.';
   if(L[0]===C[0]&&f===C[C.length-1]) return 'Le début et la fin sont justes. Regarde le milieu.'; return ''; }
-/* ---- raisons écrites à la main : « ## écran » (ou « ## code | écran »), puis « bonne réponse | réponse fausse | raison » ---- */
-const ECRITES={}; { let t=''; RAISONS_TXT.split('\n').forEach(l=>{ if(/^## /.test(l)) t=l.slice(3).trim(); else if(l.includes(' | ')){ const [r,w,m]=l.split(' | '); ECRITES[t+'|'+r+'|'+w]=m; } }); }
-const ecrite=x=>ECRITES[x.id+' > '+x.titre+'|'+x.r+'|'+x.w]||ECRITES[x.titre+'|'+x.r+'|'+x.w]||'';
+/* ---- raisons écrites à la main : « ## écran » (ou « ## code > écran »), puis « bonne réponse | réponse fausse | raison » ;
+   « … | raison | morceau de la phrase ou de la question » : seulement pour cet exercice-là ---- */
+const ECRITES={}, ICI={}; { let t=''; RAISONS_TXT.split('\n').forEach(l=>{ if(/^## /.test(l)) t=l.slice(3).trim(); else if(l.includes(' | ')){ const [r,w,m,ici]=l.split(' | '); ECRITES[t+'|'+r+'|'+w+(ici?'|'+ici:'')]=m; if(ici) (ICI[t+'|'+r+'|'+w]=ICI[t+'|'+r+'|'+w]||[]).push(ici); } }); }
+const ecrite=x=>{ for(const t of [x.id+' > '+x.titre,x.titre]){ const k=t+'|'+x.r+'|'+x.w, ici=(ICI[k]||[]).find(z=>(x.p+' '+x.ask).includes(z)); if(ici) return ECRITES[k+'|'+ici]; if(ECRITES[k]) return ECRITES[k]; } return ''; };
 /* ---- ordre des règles ---- */
 const FINV=/(?:ent|ons|ez|ai|as|ait|ais|aient|ont|ra|ras|t)$/;
 function choisir(x){

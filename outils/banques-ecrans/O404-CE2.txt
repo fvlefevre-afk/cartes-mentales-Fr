@@ -23,7 +23,7 @@ un châ___eau | t | d | p
 le cou___eau | t | d | p
 la fê___e | t | d | p
 le chau___ron | d | t | b
-un ga___eau | t | d | g
+un gâ___eau | t | d | g
 la por___e | t | d | p
 une ar___oire | m | n | p
 le dé___ail | t | d | p
@@ -56,7 +56,7 @@ le pl___ | ein | ain | in
 la f___ | aim | ain | im
 le mir___ | oir | oire | oar
 une hist___ | oire | oir | oare
-le som___ | eil | eille | ail
+le somm___ | eil | eille | ail
 le port___ | ail | aille | eil
 la ch___ssette | au | o | eau
 le mant___ | eau | au | o

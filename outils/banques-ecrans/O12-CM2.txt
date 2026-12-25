@@ -127,7 +127,7 @@ suffis___ | amment | emment | ament
 nonchal___ | amment | emment | ament
 bruy___ | amment | emment | ament
 fréqu___ | emment | amment | ement
-négli___ | emment | amment | ement
+néglig___ | emment | amment | ement
 viol___ | emment | amment | ement
 consci___ | emment | amment | ement
 incess___ | amment | emment | ament

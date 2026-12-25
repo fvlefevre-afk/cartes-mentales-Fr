@@ -83,12 +83,12 @@ un exercice | fill= | ask=Dans ce mot, le c se lit… | hint=Après le c, il y a
 -- seul
 une puce | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 un médecin | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
-une bicyclette | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
+une racine | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 ici | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 le centre | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 le cirque | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
 cent | fill= | ask=Dans ce mot, le c se lit… | « s » : sss | « k » : k
-un cochon | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
+un cube | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
 le coton | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
 un coq | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss
 un canard | fill= | ask=Dans ce mot, le c se lit… | « k » : k | « s » : sss

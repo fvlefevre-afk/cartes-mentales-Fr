@@ -85,7 +85,7 @@ une dague | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un
 — | ask=Dans « les gens », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
 — | ask=Dans « un gendarme », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
 — | ask=Dans « un géant », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
-— | ask=Dans « la géographie », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
+— | ask=Dans « la girafe », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
 — | ask=Dans « une image », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
 — | ask=Dans « le fromage », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
 — | ask=Dans « une éponge », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »

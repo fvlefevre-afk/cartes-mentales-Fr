@@ -220,3 +220,181 @@ a fait naître | a planté des graines | Le doute ne pousse pas dans la terre.
 a fait naître | a perdu | Le doute n’a pas disparu : au contraire, il est arrivé.
 m’a expliqué | a allumé ma lampe | C’est une expression : personne n’allume de lampe.
 m’a expliqué | a réparé | C’est une expression : la lanterne n’est pas cassée.
+
+## O305-CE2 > La lettre qu’on n’entend pas
+p et s | t et p | Regarde la fin du mot : la lettre t est au début, et elle se lit.
+## O305-CE2 > Le mot dans la phrase
+C’est un mot irrégulier : je le mémorise. | Le p s’entend. | Dis « sept » : cette lettre ne se lit pas.
+C’est un mot irrégulier : je le mémorise. | Tous les nombres ont un p. | Pense à « deux » ou « dix » : tu n’y vois pas de p.
+Le t ne s’entend pas, mais il est là. | Le t s’entend. | Dis « la nuit » : cette lettre ne se lit pas.
+Le t ne s’entend pas, mais il est là. | C’est un verbe. | On dit « la nuit » : c’est un nom, pas un verbe.
+## O305-CE2 > Je les écris de mémoire
+La lettre e se lit « a » : c’est irrégulier. | C’est un mot de la même famille que « fumer ». | « fumer » ne parle pas d’une personne : ce n’est pas la même famille.
+## O404-CE2 > La bonne écriture
+Devant b, on écrit m. | Devant b, on écrit n. | Regarde le mot : quelle lettre vois-tu devant le b ?
+Devant b, on écrit m. | On écrit toujours an. | Pas toujours : cela dépend de la lettre qui suit.
+## O404-CE2 > Le mot dans la phrase
+Les lettres ien se lisent ensemble : je le mémorise. | ien se lit « an ». | Dis « le chien » : tu ne lis pas « an ».
+Les lettres ien se lisent ensemble : je le mémorise. | On écrit toujours ein. | Regarde le mot : les lettres ne sont pas dans cet ordre.
+C’est un nom masculin. | C’est un verbe. | On dit « le soleil » : c’est un nom, pas un verbe.
+## O405 > Les lettres qui surprennent
+p et s | t et s | La lettre t se lit : elle n’est pas muette.
+Le c se lit « g » : c’est irrégulier. | Le d s’entend. | Dis « le second » : cette lettre ne se lit pas.
+Le e se lit « a » : c’est irrégulier. | Le m ne s’écrit qu’une fois. | Regarde le mot : il y a deux m côte à côte.
+## O405 > Les mots avec œ
+des yeux | des œufs | Ce mot est le pluriel de « œuf ».
+des yeux | des nœuds | Ce mot est le pluriel de « nœud ».
+x | u | Compare les deux mots : le u y est déjà au singulier.
+x | v | Compare les deux mots : le v y est déjà au singulier.
+## O405 > Les mots à ne pas rater
+temps | tant | Regarde les lettres du mot : tu n’y vois pas « tant ».
+temps | tante | Regarde les lettres du mot : tu n’y vois pas « tante ».
+-ant | -ent | Regarde bien la voyelle : ce n’est pas un e.
+-ant | -an | Il manque la dernière lettre du mot.
+## O405 > Le mot dans la phrase
+souvent | joue | « joue » est un verbe : il change avec le sujet.
+souvent | Je | « Je » est un pronom : il devient « tu », « il », « nous »…
+## O406-CE2 > Je trouve le mot de base
+Il vient de « beau » et garde son écriture. | Il vient de « bateau ». | « bateau » ne parle pas de la même chose : ce n’est pas la même famille.
+Il vient de « jardin ». | Il vient de « jarre ». | Une jarre est un grand vase : ce n’est pas la même famille.
+Il vient de « jardin ». | C’est un hasard. | Ce n’est pas un hasard : les deux mots parlent de la même chose.
+jardin | jardiner | « jardiner » est de la famille, mais il a déjà un morceau ajouté.
+chanson | chant | « chant » est de la famille, mais regarde bien : un mot plus long est caché dedans.
+ranger | rang | « rang » est de la famille, mais un rangement, c’est une action : cherche le verbe.
+ferme | fermé | « fermé » veut dire « pas ouvert » : ce n’est pas le même sens.
+faire | fer | Le fer est un métal : ce n’est pas la même famille.
+ferme | fer | Le fer est un métal : ce n’est pas la même famille.
+sale | salle | Une salle est une pièce : ce n’est pas la même famille.
+fille | fil | Un fil sert à coudre : ce n’est pas la même famille.
+fille | file | Une file, ce sont des gens l’un derrière l’autre : ce n’est pas la même famille.
+chant | champ | Un champ est un terrain : ce n’est pas la même famille.
+chanson | champ | Un champ est un terrain : ce n’est pas la même famille.
+pâte | patte | Une patte est une jambe d’animal : ce n’est pas la même famille.
+blanc | banc | Un banc sert à s’asseoir : ce n’est pas la même famille.
+## O406-CE2 > La lettre muette de la fin
+chanter | chanson | « chanson » est de la famille, mais la lettre muette du mot n’y est pas.
+## O406-CE2 > Le début ajouté
+Devant une voyelle, on écrit dés-. | dés- veut dire « deux ». | « désordre » ne veut pas dire « deux ordres » : dés- indique le contraire.
+Devant une voyelle, on écrit dés-. | On écrit toujours dés-. | Pas toujours : on écrit « défaire » et « déplier ».
+de nouveau | le contraire | Le contraire se dit avec un autre début, comme dans « défaire ».
+de nouveau | avant | Redire, ce n’est pas dire avant : on a déjà dit une fois.
+On garde l’écriture de « coller ». | Il y a deux syllabes. | Le nombre de syllabes n’explique pas la double consonne.
+On garde l’écriture de « coller ». | On double toujours après dé-. | Pas toujours : on écrit « déplier » et « défaire ».
+dés- | dé- | Le mot de départ est « obéir » : il reste une lettre avant lui.
+dés- | désob- | Le mot de départ est « obéir » : tu lui as pris deux lettres.
+re- | ref- | Le mot de départ est « faire » : tu lui as pris une lettre.
+re- | fai- | Ces lettres sont le début du mot de départ.
+tourner | retour | Enlève le début ajouté : « retour » l’a encore.
+tourner | tour | « tour » est de la famille, mais ici, on cherche le verbe.
+## O406-CE2 > La fin ajoutée
+nager | nage | « nage » est une forme conjuguée. Dis « il faut… ».
+nager | nageur | « nageur » nomme une personne : ce n’est pas un verbe.
+lente | lent | « lent » est au masculin. Regarde le mot : une lettre de plus reste avant la fin ajoutée.
+-eur | -ant | Ces lettres sont au milieu du mot, pas à la fin.
+-eur | -teur | Le mot de départ est « chant » : tu lui as pris une lettre.
+-ier | -er | Le mot de départ est « jardin » : il reste une lettre de plus après lui.
+-ier | -nier | Le mot de départ est « jardin » : tu lui as pris une lettre.
+La fin -ette s’écrit avec deux t. | Il y a deux filles. | On dit « une fillette » : il y en a une seule. Regarde la fin ajoutée.
+La fin -ette s’écrit avec deux t. | On double toujours après fille. | Ce n’est pas le mot « fille » qui l’explique. Regarde la fin ajoutée.
+On garde l’écriture de « beau ». | C’est un mot irrégulier. | Il suit bien une règle : cherche l’adjectif caché dedans.
+## O505-CM2 > Les mots irréguliers
+g et n | n et e | Regarde « montagne » : ces deux lettres n’y sont pas lues ensemble.
+g et n | i et g | Regarde « montagne » : tu n’y trouves pas de i.
+« oi » se lit « o » : c’est irrégulier. | Le g s’entend seul. | Dis le mot : le g se lit avec le n qui le suit.
+un accent circonflexe | un accent aigu | L’accent aigu monte, comme dans « bébé ». Regarde bien sa forme.
+un accent circonflexe | un accent grave | L’accent grave descend, comme dans « mère ». Regarde bien sa forme.
+Le mot de la même famille « porcelet » le fait entendre. | C’est une faute. | Le mot est bien écrit : cherche dans sa famille.
+## O505-CM2 > Les mots avec œ
+un groupe de chanteurs | l’organe qui bat | L’organe s’écrit sans h : c’est un autre mot, qui se lit pareil.
+un groupe de chanteurs | un gâteau | Un gâteau se mange. Pense à l’adjectif « choral ».
+## O505-CM2 > Les mots invariables
+Deux mots collés : quelque et fois. | Trois mots séparés. | Regarde bien : il n’y a pas d’espace dans ce mot.
+Deux mots collés : quelque et fois. | Un verbe et un nom. | Cherche les deux morceaux : aucun ne se conjugue.
+quand | parce que | « parce que » donne une cause. Ici, on parle du moment.
+quand | puisque | « puisque » donne une cause. Ici, on parle du moment.
+plus | moins | C’est le contraire : on en veut une plus grande quantité.
+plus | autant | « autant » dit la même quantité. Ici, la quantité grandit.
+à partir de maintenant | autrefois | « autrefois » parle du passé. Ici, on parle de la suite.
+à partir de maintenant | jamais | « jamais » dit non. Ici, on dit quand cela commence.
+Ce mot s’écrit toujours avec un s : je le mémorise. | C’est un pluriel. | Ce mot n’a pas de singulier ni de pluriel : il ne change jamais.
+Ce mot s’écrit toujours avec un s : je le mémorise. | C’est un verbe conjugué avec tu. | On ne dit pas « tu volontiers » : ce mot ne se conjugue pas.
+## O505-CM2 > Invariable ou pas ?
+Les adverbes sont invariables. | Il est déjà au pluriel. | Ce s n’est pas la marque du pluriel : le mot s’écrit toujours ainsi.
+Ce s fait partie du mot : il ne change pas. | Le s marque le féminin. | On dit « le poids » : c’est un nom masculin.
+Ce s fait partie du mot : il ne change pas. | C’est un pluriel. | On dit « un poids », au singulier, et le s est déjà là.
+Il relie deux idées qui s’opposent. | Il remplace un nom. | C’est le rôle d’un pronom, comme « il » ou « elle ».
+Il relie deux idées qui s’opposent. | Il dit combien. | « cependant » ne répond pas à la question « combien ? ».
+des poêles | des poêle | Il manque la marque du pluriel.
+des poêles | des poêlent | « -ent » est la marque du pluriel d’un verbe. Ici, c’est un nom.
+un groupe de plusieurs | un verbe | On dit « parmi nous », « parmi les arbres » : ce ne sont pas des verbes.
+un groupe de plusieurs | un seul nom | On ne dit pas « parmi un arbre » : un seul ne suffit pas.
+C’est un adjectif : il s’accorde. | C’est un adverbe. | Un adverbe ne change jamais. Or on dit « une grosse boîte ».
+C’est un adjectif : il s’accorde. | C’est un mot invariable. | Un mot invariable ne change jamais. Or on dit « une grosse boîte ».
+## O11-CE1 > Je cherche le verbe
+Non : on ne trouve pas de verbe. | Oui : le verbe « dormir ». | Celui qui dort est un dormeur, pas un docteur.
+Non : on ne trouve pas de verbe. | Oui : le verbe « donner ». | Celui qui donne est un donneur, pas un docteur.
+Non : une fleur est une plante. | Oui : c’est celui qui fleurit. | « Celui qui… » parle d’une personne. Ici, ce n’est pas une personne.
+Non : une fleur est une plante. | Oui : c’est un métier. | Personne ne fait le métier de fleur !
+## O11-CE1 > J’ajoute re-
+Non : un renard est un animal. | Oui : c’est un animal de nouveau. | Enlève re- : il ne reste pas un mot que tu connais. Ce n’est pas un morceau ajouté.
+Non : un renard est un animal. | Oui : il revient toujours. | « renard » ne dit pas une action. Rien n’est fait deux fois.
+## O204-CP > Un mot qui ressemble
+la première lettre | la dernière lettre | Les deux mots finissent pareil. Regarde le début.
+## O204-CP > Le mot dans la phrase
+en bas | en haut | « Sous la table », ce n’est pas au-dessus.
+rouge | moto | Une moto est un objet, pas une couleur.
+rouge | ami | Un ami est une personne, pas une couleur.
+livre | lis | Compte les lettres de « lis » : il y en a 3.
+livre | un | Compte les lettres de « un » : il y en a 2.
+## O205-CE1 > Invariable ou pas ?
+Ils sont invariables. | Ils sont au pluriel. | Le s de « jamais » n’est pas la marque du pluriel : il est toujours là.
+Ils sont invariables. | Ce sont des noms. | On ne dit pas « un souvent » : ce ne sont pas des noms.
+## O205-CE1 > Le mot dans la phrase
+près | dehors | « dehors » est le contraire de « dedans ».
+près | autour | « autour » veut dire « tout autour » : ce n’est pas le contraire de « loin ».
+dehors | derrière | « derrière » est le contraire de « devant ».
+dehors | ici | « ici » dit un lieu, mais ce n’est pas le contraire de « dedans ».
+jamais | souvent | « souvent » veut dire « beaucoup de fois ». Le contraire, c’est aucune fois.
+jamais | parfois | « parfois » veut dire « quelques fois ». Le contraire, c’est aucune fois.
+derrière | dedans | « dedans » est le contraire de « dehors ».
+derrière | près | « près » est le contraire de « loin ».
+peu | trop | « trop », c’est encore plus que « beaucoup ».
+peu | assez | « assez » veut dire « ce qu’il faut » : ce n’est pas une petite quantité.
+tôt | hier | « hier » dit un jour, pas le début de la journée.
+tôt | loin | « loin » parle d’un lieu, pas de l’heure.
+## O206-CP > J’ajoute re-
+r, e | d, i | Ces lettres viennent après. Regarde tout au début.
+r, e | d, é | Regarde le mot : tu n’y vois pas de é.
+Non : c’est un animal. | Oui : encore une fois. | Un requin ne dit pas une action. On ne fait rien encore une fois.
+## O206-CP > J’ajoute dé-
+Non : c’est un endroit plein de sable. | Oui : le contraire. | Ce mot ne dit pas le contraire d’un autre mot.
+## O206-CP > J’ajoute -ette
+fille | fil | Une fillette n’est pas un petit fil.
+e, t, t, e | o, c, h, e | Regarde la toute fin du mot : ces lettres sont au milieu.
+e, t, t, e | p, o, c, h | Ces lettres sont au début du mot. Regarde la fin.
+## O206-CP > Le petit mot caché
+plier | lier | Il manque la première lettre du petit mot.
+plier | pli | Il manque la fin du petit mot : c’est un verbe.
+## O3-CP > Le s
+« s » : sss | « z » : zzz | Regarde le milieu du mot : il y a deux s côte à côte.
+## O3-CP > Le c
+« s » : sss | « k » : k | Regarde le premier c : après lui, il y a i. Relis la règle. | un exercice
+## O8-CE1 > « s » ou « k » ?
+« s » : sss | « k » : k | Regarde le premier c : après lui, il y a i. Relis la règle. | un exercice
+## O304-CE1 > J’écris chaque son
+« j », comme dans « jour » | « g », comme dans « gare » | Dis « une page » : tu ne dis pas « gue ».
+## O304-CE1 > Les mots qui se ressemblent
+chaleur | couloir | Compare la fin des deux mots : « couloir » finit par -oir.
+chaleur | culotte | Compare la fin des deux mots : elle est différente.
+la première lettre | la dernière lettre | Les deux mots finissent pareil. Regarde le début.
+## O304-CE1 > Le mot dans la phrase
+couleur et fleur | fleur et jolie | Regarde la fin de « jolie » : ce n’est pas la même que « fleur ».
+facteur | ville | Une ville est un lieu, pas une personne.
+facteur | marche | « marche » dit ce qu’on fait : c’est le verbe.
+rivière | boire | Regarde les lettres de « boire » : rien n’est écrit au-dessus du e.
+rivière | vais | Regarde les lettres de « vais » : tu n’y vois pas d’accent.
+docteur | carte | Compare la fin de « carte » et de « joueur » : elle est différente.
+docteur | regarde | Compare la fin de « regarde » et de « joueur » : elle est différente.
+
+## O404-CE2 > La lettre qui manque
+ail | ouil | Regarde la fin du mot : tu n’y trouves pas de o.

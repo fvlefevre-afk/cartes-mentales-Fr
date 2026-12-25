@@ -36,8 +36,8 @@ gros | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=g-r-o-s. 
 le fils | ask=Quelle lettre s’entend à la fin ? | fill= | hint=Le l est muet : « fils » rime avec « vis ». | s | l | aucune
 == Les mots avec œ | ch | ask=Que faut-il écrire ? | hint=Dans ces mots, o et e sont collés : œ. Je les apprends un par un. | fill=hl
 -- aide
-le c___ur | hint=cœur : œu. | œu | eu | oeu
-ma s___ur | hint=sœur : œu. | œu | eu | ou
+le c___r | hint=cœur : œu. | œu | eu | oeu
+ma s___r | hint=sœur : œu. | œu | eu | ou
 un ___uf | hint=œuf : œ. | œ | e | o
 un ___il | hint=œil : œ. | œ | e | oe
 un b___uf | hint=bœuf : œ. | œ | e | o

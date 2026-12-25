@@ -23,7 +23,7 @@ un doigt | ask=Quelles lettres ne s’entendent pas ? | g et t | d et o | o et i
 le fils | ask=Quelle lettre s’entend à la fin ? | s | l | aucune
 monsieur | ask=Comment se lit « on » dans ce mot ? | comme « e » | comme « on » | comme « o »
 une poêle | ask=Quel accent y a-t-il ? | un accent circonflexe | un accent grave | un accent aigu
-le corps | ask=Quelle lettre ne s’entend pas, à la fin ? | s | r | p
+le corps | ask=Quelle lettre ne s’entend pas, à la fin ? | s | r | o
 le poignet | ask=Quelles lettres se lisent ensemble, comme dans « montagne » ? | g et n | n et e | i et g
 l’estomac | ask=Combien de syllabes ? | 3 | 2 | 4
 un oignon | ask=Combien de syllabes ? | 2 | 3 | 1
@@ -36,12 +36,12 @@ le poids | ask=Combien de lettres ne s’entendent pas ? | fill= | hint=« poids
 une poêle | ask=Quel accent porte le e ? | fill= | hint=poê-le. | un accent circonflexe | un accent aigu | un accent grave
 == Les mots avec œ | ch | ask=Que faut-il écrire ? | fill=hl | hint=o et e sont collés : œ. Je les apprends un par un.
 -- aide
-le ch___ur de l’église | hint=chœur : le ch se lit « k », puis œu. | œu | eu | ou
-une man___uvre | hint=manœuvre : œu. | œu | eu | ou
+le ch___r de l’église | hint=chœur : le ch se lit « k », puis œu. | œu | eu | ou
+une man___vre | hint=manœuvre : œu. | œu | eu | ou
 une odeur é___urante | hint=écœurant : c + œu. | cœ | qu | ceu
 la ranc___ur | hint=rancœur : c + œu. | œ | e | o
-un n___ud | hint=nœud : œu, puis un d muet. | œu | eu | ou
-une ___uvre | hint=œuvre : œu. | œu | eu | ou
+un n___d | hint=nœud : œu, puis un d muet. | œu | eu | ou
+une ___vre | hint=œuvre : œu. | œu | eu | ou
 -- seul
 le ch___ur | œ | e | o
 la man___uvre | œ | e | o

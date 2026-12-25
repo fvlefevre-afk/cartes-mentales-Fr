@@ -92,7 +92,7 @@ un escargot | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » 
 un gardien | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 regarder | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 la gauche | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
-la gorge | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+une virgule | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 le goût | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un galop | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 le gazon | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
@@ -105,7 +105,7 @@ un gobelet | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » :
 ranger | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 un gendarme | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 une page | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
-un garage | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+la gare | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 une cigale | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un gâteau | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 

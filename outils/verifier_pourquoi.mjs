@@ -5,7 +5,7 @@ import {readFileSync,writeFileSync,readdirSync} from 'fs';
 import {fileURLToPath} from 'url'; import {dirname,join} from 'path';
 const ici=dirname(fileURLToPath(import.meta.url)), opt=n=>(process.argv.find(a=>a.startsWith('--'+n+'='))||'').split('=')[1], D=join(ici,'pourquoi');
 const bloc='const MAL_TXT='+JSON.stringify(readFileSync(join(D,'mal-ecrites.txt'),'utf8').trim().split('\n').join(' '))+',FORMES_TXT='+JSON.stringify(readFileSync(join(D,'formes.txt'),'utf8').trim())+',RAISONS_TXT='+JSON.stringify(readFileSync(join(D,'raisons.txt'),'utf8').trim())+';\n'+readdirSync(D).filter(f=>/^regles-.*\.js$/.test(f)).sort().map(f=>readFileSync(join(D,f),'utf8')).join('\n');
-const M=new Function(bloc+'\nreturn {raison,raisonClic,ECRITES,FORMES,LONG};')();
+const M=new Function(bloc+'\nreturn {raison,raisonClic,ECRITES,ICI,FORMES,LONG};')();
 /* exercices : lus dans index.html */
 const html=readFileSync(join(ici,'..','index.html'),'utf8');
 const BQ=JSON.parse(html.split('\n').find(l=>l.startsWith('/*BANQUE-ECRANS*/')).replace(/^\/\*BANQUE-ECRANS\*\/const BANQUE_ECRANS=/,'').replace(/;(\/\*.*)?$/,''));
@@ -25,7 +25,7 @@ for(const [id,E] of Object.entries(BQ)){ const F=id[0]; if(F==='R'||!fams.includ
       for(const z of m.matchAll(/« ([^»]+) »/g)) for(const u of z[1].toLowerCase().split(/[^a-zà-ÿœ’-]+/)) if(MAL.has(u)) dire(id,titre,'forme mal écrite citée :',m);
       if(F==='H'){ const t=JUM[id.slice(0,2)]||[], s=m.replace('« '+String(w).toLowerCase()+' »','').replace('« '+w+' »',''); for(const z of s.matchAll(/« ([^»]+) »/g)) if(t.includes(z[1].toLowerCase())&&!net(x.p).toLowerCase().includes(z[1])) dire(id,titre,'mot jumeau cité :',m); } };
     if(k.choose){ const r=k.choose[k.ok]; if(M.raison({id,titre,niv,p:x.p,ask:k.ask,choose:k.choose,ok:k.ok,w:r,r,k})) dire(id,titre,'raison sur une réponse juste');
-      k.choose.forEach((w,n)=>{ if(n===k.ok) return; if(w===r) return; c.n++; for(const t of [titre,id+' > '+titre]) servies.add(t+'|'+r+'|'+w); const m=M.raison({id,titre,niv,p:x.p,ask:k.ask,choose:k.choose,ok:k.ok,w,r,k});
+      k.choose.forEach((w,n)=>{ if(n===k.ok) return; if(w===r) return; c.n++; for(const t of [titre,id+' > '+titre]) { const K=t+'|'+r+'|'+w, i=(M.ICI[K]||[]).find(z=>((x.p||'')+' '+(k.ask||'')).includes(z)); servies.add(i?K+'|'+i:K); } const m=M.raison({id,titre,niv,p:x.p,ask:k.ask,choose:k.choose,ok:k.ok,w,r,k});
         const cle=[titre,k.ask||'',x.p||'',r,w].join(' | '); if(!m){ sans.set(cle,(sans.get(cle)||new Set()).add(id)); return; }
         c.ok++; if(FAIBLE.test(m)) c.f++; teste(m,r,w); const s=m.toLowerCase(), z=r.toLowerCase().replace(/[.!?]$/,''); if(s.includes('« '+z+' »')||z.length>=6&&new RegExp('(^|[^a-zà-ÿœ])'+z.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-zà-ÿœ])').test(s)) dire(id,titre,'donne la bonne réponse',r,':',m);
         const g=id+'\t'+titre+'\t'+m.replace(/« [^»]+ »/g,'« … »'); if(!sortie.has(g)) sortie.set(g,[]); sortie.get(g).push(`${(k.ask||'').slice(0,90)} | ${x.p||''} | ${r} ✗ ${w} → ${m}`); }); }

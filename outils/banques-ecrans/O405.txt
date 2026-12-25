@@ -36,18 +36,18 @@ aujourd’hui | ask=Quel signe y a-t-il dans ce mot ? | fill= | hint=aujourd’h
 peut-être | ask=Quels signes y a-t-il dans ce mot ? | fill= | hint=peut-être. | un trait d’union et un accent circonflexe | une apostrophe | un accent aigu
 == Les mots avec œ | ch | ask=Que faut-il écrire ? | fill=hl | hint=o et e sont collés : œ. Je les apprends un par un.
 -- aide
-un n___ud | hint=nœud : œu, et un d muet. | œu | eu | ou
-une ___uvre | hint=œuvre : œu. | œu | eu | ou
-le c___ur | hint=cœur : œu. | œu | eu | oeu
-un b___uf | hint=bœuf : œu. | œu | eu | ou
-ma s___ur | hint=sœur : œu. | œu | eu | ou
+un n___d | hint=nœud : œu, et un d muet. | œu | eu | ou
+une ___vre | hint=œuvre : œu. | œu | eu | ou
+le c___r | hint=cœur : œu. | œu | eu | oeu
+un b___f | hint=bœuf : œu. | œu | eu | ou
+ma s___r | hint=sœur : œu. | œu | eu | ou
 un ___il | hint=œil : œ. | œ | e | oe
 -- seul
 un nœu___ | d | t | s
-une ___uvre d’art | œu | eu | ou
-le c___ur | œu | eu | ou
-un b___uf | œu | eu | ou
-ma s___ur | œu | eu | ou
+une ___vre d’art | œu | eu | ou
+le c___r | œu | eu | ou
+un b___f | œu | eu | ou
+ma s___r | œu | eu | ou
 un ___uf | œ | e | o
 un v___u | œ | e | o
 un ___il | œ | e | o
