@@ -121,7 +121,7 @@ des fleurs blanches | blanc | blanches | blanche
 Vous faites. | faire | faites | fait
 des travaux | travail | travaux | travailleur
 une chienne | chien | chienne | chiennes
-Ils prirent. | prendre | prirent | pris
+Ils prenaient. | prendre | prenaient | pris
 des journaux | journal | journaux | journaliste
 une histoire vraie | vrai | vraie | vraies
 Je voulais. | vouloir | voulais | veux

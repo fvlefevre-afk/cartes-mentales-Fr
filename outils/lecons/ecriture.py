@@ -20,15 +20,15 @@ CARTES = {
                + EX('Il y a une chose. → Une ombre ' + _e('glisse') + ' sur le mur.<br>Il va vers la porte. → Il ' + _e('se faufile') + ' vers la porte.<br>Il a peur. → Son cœur ' + _e('bat à toute vitesse') + '.', 28, 'margin-right:112px;text-align:left')),
           dict(id='e', col='rouge', geom=BR, title='Je relis', style='padding-top:46px', html=COCHES(('On sait qui, où et quand.', 'Il y a un problème.', 'Les actions se suivent.', 'Mon histoire a une fin.', 'Je reste au passé.', 'Mes phrases ont une majuscule et un point.')))],
   ecrans=[('a', 'liste', 'Où est-ce dans l’histoire ?', 'girl', 'Le début présente, le problème surprend, les actions se suivent, la fin règle tout.',
-           ['Une ombre glissa sur le mur du dortoir.', ('*Une ombre glissa* sur le mur du dortoir.', 'C’est inattendu : voilà le problème.')]),
+           ['Une ombre a glissé sur le mur du dortoir.', ('*Une ombre a glissé* sur le mur du dortoir.', 'C’est inattendu : voilà le problème.')]),
           ('b', 'loupe', 'Je plante le décor', 'boy', 'Pour décrire dans le passé, j’écris mes verbes à l’imparfait.',
            ['Le gardien … des clés.', ('Le gardien *agitait* des clés.', 'On décrit dans le passé : agiter à l’imparfait.')]),
           ('c', 'question', 'Les mots du temps', 'girl', 'Que fait la phrase : elle commence, elle continue, elle surprend, elle finit ?',
-           ['Le gardien bâillait. …, l’ombre s’arrêta.', ('Le gardien bâillait. *Soudain*, l’ombre s’arrêta.', 'C’est une surprise.')]),
+           ['Le gardien bâillait. …, l’ombre s’est arrêtée.', ('Le gardien bâillait. *Soudain*, l’ombre s’est arrêtée.', 'C’est une surprise.')]),
           ('d', 'remplacer', 'Le mot précis', 'boy', 'Le lecteur doit pouvoir voir la scène dans sa tête.',
            ['Le gardien a peur.', ('Le *cœur* du gardien *bat* à toute vitesse.', 'On montre la peur au lieu de la nommer.')]),
           ('e', 'coche', 'Je relis mon récit', 'girl', 'Qui, où, quand ? Un problème ? Dans l’ordre ? Une fin ? Toujours au passé ?',
-           ['Le gardien alluma sa torche. L’ombre grandit.', ('Le gardien alluma sa torche. L’ombre grandit. *Un petit hérisson apparut !*', 'Il manquait la fin.')])]),
+           ['Le gardien a allumé sa torche. L’ombre a grandi.', ('Le gardien a allumé sa torche. L’ombre a grandi. *Un petit hérisson est apparu !*', 'Il manquait la fin.')])]),
 }
 # consigne ou réponse propre à ces cartes : mots permis à la fois dans « Je regarde » et dans les exercices
 LIBRE = {'R401': {'soudain', 'd', 'abord', 'puis', 'enfin', 'problème', 'début', 'fin', 'personnage', 'récit', 'personne', 'histoire', 'ajouter', 'peur'}}
