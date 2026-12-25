@@ -34,35 +34,35 @@ tu iras → aller | ask=Pourquoi ? | Au futur, le radical de aller devient ir-. 
 je saurai → savoir | ask=Pourquoi ? | Au futur, le radical de savoir devient saur-. | Le radical ne change jamais. | saurai vient de sauter.
 elles tiennent → tenir | ask=Pourquoi ? | Le radical change : nous tenons, ils tiennent. | Le radical ne change jamais. | tiennent vient de tendre.
 il fera → faire | ask=Pourquoi ? | Au futur, le radical de faire devient fer-. | Le radical ne change jamais. | fera vient de fermer.
-== Les verbes en -cer et en -ger | ch | ask=Quelle forme est bien écrite ? | fill=v | hint=Devant a et o : c devient ç (nous lançons) ; g devient ge (nous mangeons).
+== Les verbes en -cer et en -ger | ch | ask=Complète le verbe. | fill=hl | hint=Devant a et o : c devient ç (nous lançons) ; g devient ge (nous mangeons). Devant e et i : rien ne change.
 -- aide
-Nous ___ des cailloux. (lancer, présent) | hint=Devant o, c devient ç. | lançons | lancons | lanceons
-Je ___ ma glace. (manger, imparfait) | hint=Devant a, g devient ge. | mangeais | mangais | mançais
-Tu ___ le chemin. (changer, imparfait) | hint=Devant a : ge. | changeais | changais | changes
-Nous ___ ensemble. (commencer, présent) | hint=Devant o : ç. | commençons | commencons | commenceons
-Ils ___ les verres. (placer, imparfait) | hint=Devant a : ç. | plaçaient | placaient | placeaient
-Nous ___ dans le lac. (nager, présent) | hint=Devant o : ge. | nageons | nagons | naçons
+Nous lan___ons des cailloux. | hint=Devant o, c devient ç. | ç | c | ss
+Je man___ais ma glace. | hint=Devant a, g devient ge. | ge | g | j
+Tu chan___ais de place. | hint=Devant a : ge. | ge | g | j
+Nous commen___ons ensemble. | hint=Devant o : ç. | ç | c | ss
+Ils pla___aient les verres. | hint=Devant a : ç. | ç | c | ss
+Nous ___ dans le lac. | ask=Complète avec « nager » au présent. | fill=v | hint=Au présent, avec nous : -ons. Devant o : ge. | nageons | nagions | nagez
 -- seul
-Nous ___ la table. (déplacer, présent) | déplaçons | déplacons | déplaceons
-Elle ___ un dessin. (effacer, imparfait) | effaçait | effacait | effaceait
-Nous ___ nos affaires. (ranger, présent) | rangeons | rangons | rançons
-Ils ___ une chanson. (partager, imparfait) | partageaient | partagaient | partagent
-Nous ___ la phrase. (prononcer, présent) | prononçons | prononcons | prononceons
-Tu ___ le camion. (charger, imparfait) | chargeais | chargais | charges
-Nous ___ un nouveau jeu. (commencer, imparfait) | commencions | commençions | commenceions
-Je ___ en voiture. (voyager, imparfait) | voyageais | voyagais | voyages
-Nous ___ la balle. (lancer, présent) | lançons | lancons | lanceons
-Vous ___ beaucoup. (bouger, présent) | bougez | bougeez | bouçez
-Il ___ la serrure. (forcer, imparfait) | forçait | forcait | forceait
-Nous ___ le chien. (protéger, présent) | protégeons | protégons | protéçons
-Elles ___ les cartes. (mélanger, imparfait) | mélangeaient | mélangaient | mélangent
-Nous ___ l’exercice. (corriger, présent) | corrigeons | corrigons | corriçons
-Tu ___ vite. (avancer, imparfait) | avançais | avancais | avanceais
-Nous ___ un mot. (remplacer, présent) | remplaçons | remplacons | remplaceons
-Je ___ souvent. (plonger, imparfait) | plongeais | plongais | plonçais
-Nous ___ l’orchestre. (diriger, présent) | dirigeons | dirigons | diriçons
-Il ___ la corde. (pincer, imparfait) | pinçait | pincait | pinceait
-Vous ___ vos devoirs. (corriger, imparfait) | corrigiez | corrigeiez | corriçiez
+Nous dépla___ons la table. | ç | c | ss
+Elle effa___ait un dessin. | ç | c | ss
+Nous ran___ons nos affaires. | ge | g | j
+Ils ___ un gâteau. | ask=Complète avec « partager » à l’imparfait. | fill=v | partageaient | partagent | partagions
+Nous pronon___ons la phrase. | ç | c | ss
+Tu char___ais le camion. | ge | g | j
+Nous ___ un nouveau jeu. | ask=Complète avec « commencer » à l’imparfait. | fill=v | commencions | commençons | commençaient
+Je voya___ais en voiture. | ge | g | j
+Nous ___ la balle. | ask=Complète avec « lancer » au présent. | fill=v | lançons | lancions | lancez
+Vous bou___ez beaucoup. | g | ge | j
+Il for___ait la serrure. | ç | c | ss
+Nous proté___ons le chien. | ge | g | j
+Elles ___ les cartes. | ask=Complète avec « mélanger » à l’imparfait. | fill=v | mélangeaient | mélangent | mélangions
+Nous corri___ons l’exercice. | ge | g | j
+Tu avan___ais vite. | ç | c | ss
+Nous ___ un mot. | ask=Complète avec « remplacer » au présent. | fill=v | remplaçons | remplacions | remplacez
+Je plon___ais souvent. | ge | g | j
+Nous ___ l’orchestre. | ask=Complète avec « diriger » au présent. | fill=v | dirigeons | dirigions | dirigez
+Il pin___ait la corde. | ç | c | ss
+Vous corri___iez vos devoirs. | g | ge | j
 -- corrige
 Nous lançons. → lançons | ask=Pourquoi la cédille ? | fill= | Devant o, le c prend une cédille pour garder le son [s]. | On met toujours une cédille à nous. | La cédille marque le présent.
 Je mangeais. → mangeais | ask=Pourquoi le e après le g ? | fill= | Devant a, on ajoute e pour garder le son [ʒ]. | On ajoute toujours e à l’imparfait. | Le e marque la personne.
@@ -70,35 +70,35 @@ Nous commencions. → commencions | ask=Pourquoi pas de cédille ? | fill= | Dev
 Vous rangez. → rangez | ask=Pourquoi pas de e après le g ? | fill= | Devant e, le g fait déjà le son [ʒ]. | On n’ajoute jamais de e avec vous. | Le e est seulement au futur.
 Il plaçait. → plaçait | ask=Pourquoi la cédille ? | fill= | Devant a, le c prend une cédille pour garder le son [s]. | On met toujours une cédille à l’imparfait. | La cédille marque la personne.
 Nous nageons. → nageons | ask=Pourquoi le e après le g ? | fill= | Devant o, on ajoute e pour garder le son [ʒ]. | On ajoute toujours e avec nous. | Le e marque le présent.
-== Les verbes en -eler et en -eter | ch | ask=Quelle forme est bien écrite ? | fill=v | hint=Devant un e muet : appeler, jeter → ll, tt (j’appelle, je jette) ; acheter, geler, peler → è (j’achète).
+== Les verbes en -eler et en -eter | ch | ask=Complète le verbe. | fill=hl | hint=Devant un e muet : appeler, jeter → ll, tt (j’appelle, je jette) ; acheter, geler, peler → è (j’achète).
 -- aide
-J’___ mon chien. (appeler, présent) | hint=appeler double le l : j’appelle. | appelle | appèle | apele
-Tu ___ un papier. (jeter, présent) | hint=jeter double le t : tu jettes. | jettes | jètes | jetes
-Elle ___ du pain. (acheter, présent) | hint=acheter prend un accent : elle achète. | achète | achette | achete
-Nous ___ le médecin. (appeler, présent) | hint=Devant -ons (pas de e muet) : un seul l. | appelons | appellons | appèlons
-Il ___ cette nuit. (geler, futur) | hint=geler prend un accent : il gèlera. | gèlera | gellera | gelera
-Vous ___ la balle. (jeter, présent) | hint=Devant -ez : un seul t. | jetez | jettez | jètez
+J’appe___e mon chien. | hint=appeler double le l devant un e muet. | ll | l
+Tu je___es un papier. | hint=jeter double le t devant un e muet. | tt | t
+Elle ach___te du pain. | hint=acheter prend un accent grave devant un e muet. | è | é | e
+Nous ___ le médecin. | ask=Complète avec « appeler » au présent. | fill=v | hint=Devant -ons (pas de e muet) : un seul l. | appelons | appelle | appellent
+Cette nuit, il g___lera. | hint=geler prend un accent grave devant un e muet. | è | é | e
+Vous je___ez la balle. | hint=Devant -ez (pas de e muet) : un seul t. | t | tt
 -- seul
-Ils ___ leurs amis. (appeler, présent) | appellent | appèlent | apelent
-Je ___ les déchets. (jeter, futur) | jetterai | jèterai | jeterai
-Nous ___ des pommes. (acheter, présent) | achetons | achettons | achètons
-Tu ___ une orange. (peler, présent) | pèles | pelles | peles
-Elle ___ son frère. (appeler, futur) | appellera | appèlera | apelera
-Vous ___ du lait. (acheter, présent) | achetez | achettez | achètez
-Ils ___ un coup d’œil. (jeter, présent) | jettent | jètent | jetent
-Je ___ une pomme. (peler, futur) | pèlerai | pellerai | pelerai
-L’eau ___ en hiver. (geler, présent) | gèle | gelle | gele
-Nous ___ nos parents. (appeler, présent) | appelons | appellons | appèlons
-Tu ___ un cadeau. (acheter, futur) | achèteras | achetteras | acheteras
-Il ___ la balle. (jeter, présent) | jette | jète | jete
-Elles ___ des carottes. (peler, présent) | pèlent | pellent | pelent
-Vous ___ demain. (appeler, futur) | appellerez | appèlerez | apelerez
-Nous ___ nos jouets. (jeter, présent) | jetons | jettons | jètons
-J’___ un livre. (acheter, présent) | achète | achette | achete
-Le lac ___ bientôt. (geler, futur) | gèlera | gellera | gelera
-Tu ___ ton chat. (appeler, présent) | appelles | appèles | apelles
-Ils ___ des fruits. (acheter, présent) | achètent | achettent | achetent
-Vous ___ les épluchures. (jeter, futur) | jetterez | jèterez | jeterez
+Ils appe___ent leurs amis. | ll | l
+Demain, nous je___erons les déchets. | tt | t
+Nous ach___tons des pommes. | e | è | é
+Tu p___les une orange. | è | é | e
+Elle ___ son frère. | ask=Complète avec « appeler » au futur. | fill=v | appellera | appelait | appelle
+Vous ach___tez du lait. | e | è | é
+Ils je___ent un coup d’œil. | tt | t
+Je ___ une pomme. | ask=Complète avec « peler » au futur. | fill=v | pèlerai | pelais | pèle
+L’eau g___le en hiver. | è | é | e
+Nous appe___ons nos parents. | l | ll
+Tu ___ un cadeau. | ask=Complète avec « acheter » au futur. | fill=v | achèteras | achetais | achètes
+Il je___e la balle. | tt | t
+Elles p___lent des carottes. | è | é | e
+Vous ___ demain. | ask=Complète avec « appeler » au futur. | fill=v | appellerez | appeliez | appelez
+Nous je___ons nos vieux jouets. | t | tt
+J’ach___te un livre. | è | é | e
+Le lac ___ bientôt. | ask=Complète avec « geler » au futur. | fill=v | gèlera | gelait | gèle
+Tu appe___es ton chat. | ll | l
+Ils ___ des fruits. | ask=Complète avec « acheter » au présent. | fill=v | achètent | achètes | achetons
+Vous ___ les épluchures. | ask=Complète avec « jeter » au futur. | fill=v | jetterez | jetiez | jetez
 -- corrige
 J’appelle. → appelle | ask=Pourquoi deux l ? | fill= | Devant un e muet, appeler double le l. | appeler prend toujours deux l. | On double le l avec je seulement.
 Nous appelons. → appelons | ask=Pourquoi un seul l ? | fill= | Devant -ons, il n’y a pas de e muet : un seul l. | On ne double jamais le l avec nous. | appeler prend toujours un seul l.
@@ -106,35 +106,35 @@ J’achète. → achète | ask=Pourquoi un accent ? | fill= | Devant un e muet, 
 Tu jettes. → jettes | ask=Pourquoi deux t ? | fill= | Devant un e muet, jeter double le t. | jeter prend toujours deux t. | On double le t avec tu seulement.
 Il gèlera. → gèlera | ask=Pourquoi un accent ? | fill= | Devant un e muet, geler prend un è. | geler prend toujours un accent. | L’accent marque le futur.
 Vous jetez. → jetez | ask=Pourquoi un seul t ? | fill= | Devant -ez, il n’y a pas de e muet : un seul t. | On ne double jamais le t avec vous. | jeter prend toujours un seul t.
-== Les verbes en -yer | ch | ask=Quelle forme est bien écrite ? | fill=v | hint=Devant un e muet, le y devient i : je nettoie. Devant -ons, -ez : le y reste (nous nettoyons).
+== Les verbes en -yer | ch | ask=Complète le verbe. | fill=hl | hint=Devant un e muet, le y devient i : je nettoie. Devant -ons, -ez : le y reste (nous nettoyons).
 -- aide
-Je ___ la table. (nettoyer, présent) | hint=Devant e muet : i. | nettoie | nettoye | nétoie
-Nous ___ une lettre. (envoyer, présent) | hint=Devant -ons : y. | envoyons | envoions | envoyions
-Tu ___ tes larmes. (essuyer, présent) | hint=Devant e muet : i. | essuies | essuyes | essuie
-Vous ___ le sol. (balayer, présent) | hint=Devant -ez : y. | balayez | balaiez | balayer
-Ils ___ de comprendre. (essayer, présent) | hint=Devant e muet : i (essayer accepte aussi y). | essaient | essaiyent | essayient
-Le chiot ___ à la plage. (aboyer, présent) | hint=Devant e muet : i. | aboie | aboye | aboit
+Je netto___e la table. | hint=Devant un e muet : i. | i | y
+Nous envo___ons une lettre. | hint=Devant -ons : y. | y | i
+Tu ___ tes larmes. | ask=Complète avec « essuyer » au présent. | fill=v | hint=Au présent, avec tu : -es. Devant un e muet : i. | essuies | essuyais | essuie
+Vous bala___ez le sol. | hint=Devant -ez : y. | y | i
+Ils ___ de comprendre. | ask=Complète avec « essayer » au présent. | fill=v | hint=Au présent, avec ils : -ent. Devant un e muet : i (essayer accepte aussi y). | essaient | essayaient | essaie
+Le chiot abo___e à la plage. | hint=Devant un e muet : i. | i | y
 -- seul
-Elle ___ la vaisselle. (nettoyer, présent) | nettoie | nettoye | nettoit
-Ils ___ un message. (envoyer, présent) | envoient | envoyent | envoie
-Nous ___ la poussière. (essuyer, présent) | essuyons | essuions | essuyions
-Je ___ la cour. (balayer, futur) | balaierai | balayrai | balairai
-Tu ___ ton linge. (nettoyer, futur) | nettoieras | nettoyeras | nettoyras
-Le chien ___ fort. (aboyer, présent) | aboie | aboye | aboit
-Vous ___ un colis. (envoyer, présent) | envoyez | envoiez | envoyiez
-Ils ___ leurs mains. (essuyer, présent) | essuient | essuyent | essuie
-Nous ___ la salle. (nettoyer, imparfait) | nettoyions | nettoions | nettoyons
-Elle ___ son cousin. (tutoyer, présent) | tutoie | tutoye | tutoit
-Tu ___ des cartes. (envoyer, présent) | envoies | envoyes | envoie
-Je ___ mes lunettes. (essuyer, présent) | essuie | essuye | essuis
-Vous ___ la terrasse. (nettoyer, présent) | nettoyez | nettoiez | nettoyer
-Les chiens ___ la nuit. (aboyer, présent) | aboient | aboyent | aboie
-Nous ___ les feuilles. (balayer, présent) | balayons | balaions | balayions
-Il ___ ses outils. (employer, présent) | emploie | employe | emploit
-Je ___ demain. (envoyer, futur) | enverrai | envoierai | envoyerai
-Tu ___ la vitre. (essuyer, futur) | essuieras | essuyeras | essuyras
-Ils ___ le garage. (nettoyer, présent) | nettoient | nettoyent | nettoie
-Vous ___ ce mot. (employer, imparfait) | employiez | emploiez | employez
+Elle netto___e la vaisselle. | i | y
+Ils ___ un message. | ask=Complète avec « envoyer » au présent. | fill=v | envoient | envoyaient | envoie
+Nous essu___ons la poussière. | y | i
+Je ___ la cour. | ask=Complète avec « balayer » au futur. | fill=v | balaierai | balayais | balaie
+Tu netto___eras ton linge. | i | y
+Le chien abo___e fort. | i | y
+Vous ___ un colis. | ask=Complète avec « envoyer » au présent. | fill=v | envoyez | envoyiez | envoient
+Ils essu___ent leurs mains. | i | y
+Nous ___ la salle. | ask=Complète avec « nettoyer » à l’imparfait. | fill=v | nettoyions | nettoyons | nettoyaient
+Elle tuto___e son cousin. | i | y
+Tu envo___es des cartes. | i | y
+J’___ mes lunettes. | ask=Complète avec « essuyer » au présent. | fill=v | essuie | essuies | essuyais
+Vous netto___ez la terrasse. | y | i
+Les chiens abo___ent la nuit. | i | y
+Nous ___ les feuilles. | ask=Complète avec « balayer » au présent. | fill=v | balayons | balayions | balaie
+Il ___ ses outils. | ask=Complète avec « employer » au présent. | fill=v | emploie | employait | emploient
+J’___ un paquet demain. | ask=Complète avec « envoyer » au futur. | fill=v | hint=envoyer au futur : le radical devient enverr-. | enverrai | envoyais | envoie
+Tu ___ la vitre. | ask=Complète avec « essuyer » au futur. | fill=v | essuieras | essuyais | essuies
+Ils netto___ent le garage. | i | y
+Vous ___ ce mot. | ask=Complète avec « employer » à l’imparfait. | fill=v | employiez | employez | emploient
 -- corrige
 Je nettoie. → nettoie | ask=Pourquoi un i ? | fill= | Devant un e muet, le y devient i. | Avec je, on écrit toujours i. | Le i marque le présent.
 Nous envoyons. → envoyons | ask=Pourquoi un y ? | fill= | Devant -ons, il n’y a pas de e muet : le y reste. | Avec nous, on écrit toujours i. | Le y marque l’imparfait.

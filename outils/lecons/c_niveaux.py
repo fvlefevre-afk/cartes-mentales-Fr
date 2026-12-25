@@ -116,7 +116,7 @@ def XPP(v, t, p, lvl, k, accord=True):  # participe passé
     s2 = avec_elision(s, af); sp = '' if s2 == 'j’' else ' '
     tx = (adv + ' ' + s2 + sp + af + ' ___ ' + compl).strip()
     if a == 'être':
-        mal = [pp(v, 'm', 1) if bon != pp(v, 'm', 1) else pp(v, 'f', 1), pp(v, 'f', 2)] ; mal = [x for x in dict.fromkeys(mal) if x != bon][:2]
+        mal = [pp(v, 'm', 1) if bon != pp(v, 'm', 1) else pp(v, 'f', 1), pp(v, 'f', 1 if p in (3, 4) and bon == pp(v, 'm', 2) else 2)] ; mal = [x for x in dict.fromkeys(mal) if x != bon][:2]
         if len(mal) < 2: mal.append(v)
         hint = 'Avec être, le participe passé s’accorde avec le sujet.'
     else:
