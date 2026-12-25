@@ -1,7 +1,8 @@
 /* Vocabulaire du CE1 (V8, V9, V11, V13, V18) : raisons écrites à la main, une par réponse fausse (25/12/2026, accord de l'enseignante), au lieu de « Relis la phrase ».
    « ## <carte> », puis « bonne réponse | réponse choisie | raison [| morceau de l'exercice, si la même paire sert plusieurs fois] » ; « * » = quelle que soit la bonne réponse.
    La raison s'appuie sur un mot de la phrase ou dit ce que veut dire le mot choisi ; 95 signes au plus ; jamais la bonne réponse. */
-const VOCAB_CE1={}, VOCAB_CE1_ICI={}; { let t=''; `
+const VOCAB={}, VOCAB_ICI={}; const vocabLire=T=>{ let t=''; T.trim().split('\n').forEach(l=>{ if(/^## /.test(l)){ t=l.slice(3); return; } const [r,w,m,ici]=l.split(' | '), k=t+'|'+r+'|'+w; if(ici) (VOCAB_ICI[k]=VOCAB_ICI[k]||[]).push([ici,m]); else VOCAB[k]=m; }); };
+vocabLire(`
 ## V8-CE1
 il n’y a pas beaucoup de lumière | c’est grand | La phrase ne parle pas de la taille. Elle dit qu’on n’y voit rien.
 il n’y a pas beaucoup de lumière | il fait très chaud sous le toit | La phrase ne parle pas de chaleur. Elle dit qu’on n’y voit rien.
@@ -513,5 +514,5 @@ très fatigué | très content | On est épuisé après un gros effort. On ne pa
 très fatigué | un peu fâché | On est épuisé après un gros effort. On ne parle pas de colère.
 pas large | pas long | Un chemin étroit peut être très long.
 pas large | pas propre | Un chemin étroit peut être propre ou sale.
-`.trim().split('\n').forEach(l=>{ if(/^## /.test(l)){ t=l.slice(3); return; } const [r,w,m,ici]=l.split(' | '), k=t+'|'+r+'|'+w; if(ici) (VOCAB_CE1_ICI[k]=VOCAB_CE1_ICI[k]||[]).push([ici,m]); else VOCAB_CE1[k]=m; }); }
-function vocabCE1(x){ const k=x.id+'|'+x.r+'|'+x.w, i=(VOCAB_CE1_ICI[k]||[]).find(z=>(x.p+' '+x.ask).includes(z[0])); return i?i[1]:VOCAB_CE1[k]||VOCAB_CE1[x.id+'|*|'+x.w]||''; }
+`);
+function vocabCarte(x){ const k=x.id+'|'+x.r+'|'+x.w, i=(VOCAB_ICI[k]||[]).find(z=>(x.p+' '+x.ask).includes(z[0])); return i?i[1]:VOCAB[k]||VOCAB[x.id+'|*|'+x.w]||''; }
