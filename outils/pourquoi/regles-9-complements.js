@@ -128,7 +128,7 @@ function complementsO(x){
     if(r==='e'&&/^[éèê]$/.test(w)&&v.ap.length===1&&!V(v.ap)) return 'Regarde après le e : une consonne termine le mot.';
     if(/je pense au verbe/.test(ask)) return 'Écris d’abord le verbe : garde les mêmes lettres.'; }
   if(titre==='Je mémorise'&&/^Pour écrire la fin/.test(ask)) return 'Ici, cette aide ne fait pas trouver la lettre.';
-  if(/ne s’entend pas|muette ont-ils/.test(ask)&&/^[a-zà-ÿ]$/.test(w)) return P.includes(w)?'Dis le mot lentement : cette lettre sert à le lire.':'Cette lettre n’est pas dans le mot.';
+  if(/ne s’entend pas|lettre est muette|muette ont-ils/.test(ask)&&/^[a-zà-ÿ]$/.test(w)) return P.includes(w)?'Dis le mot lentement : cette lettre sert à le lire.':'Cette lettre n’est pas dans le mot.';
   if(/se lit|font? le son/.test(ask)&&/^[a-zà-ÿœ]{1,4}$|^[a-z] et [a-z]$|^[a-z](, [a-z])+$/.test(w)){ const L=w.replace(/,? et |, /g,''), R=r.replace(/,? et |, /g,''); return !P.includes(L)?(L.length>1?'Ces lettres ne se suivent pas dans le mot.':'Cette lettre n’est pas dans le mot.'):R.includes(L)?'Il manque une lettre.':L.length>1?'Lis le mot lentement : ces lettres se lisent autrement.':'Lis le mot lentement : cette lettre se lit autrement.'; }
   if(/^Quel accent y a-t-il/.test(ask)) return {'un accent aigu':'L’accent aigu monte, comme dans « bébé ».','un accent grave':'L’accent grave descend, comme dans « mère ».','un accent circonflexe':'L’accent circonflexe est un petit chapeau.'}[w]||'';
   if(/lettres sont collées/.test(ask)) return 'Regarde bien le dessin des lettres collées.';

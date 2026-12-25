@@ -1,4 +1,4 @@
-== La lettre qu’on n’entend pas | ch | ask=Quelle lettre muette manque ? | hint=Ces mots ne suivent pas de règle : je les apprends un par un. | fill=hl
+== La lettre muette | ch | ask=Quelle lettre muette manque ? | hint=Ces mots ne suivent pas de règle : je les apprends un par un. | fill=hl
 -- aide
 se___t | hint=sept : un p muet, avant le t. | p | t | s
 un doi___t | hint=doigt : un g muet, avant le t. | g | d | s

@@ -6,7 +6,8 @@ Rayer ou supprimer une ligne une fois la décision prise.
 ## Formes mal orthographiées parmi les réponses proposées (25/12/2026)
 
 - [x] **Les quelque 600 formes mal écrites proposées comme réponses fausses** : remplacées le 25/12/2026 (accord de l'enseignante) par de vraies formes, des trous de lettres (« na___ons » : ge / g), des mots de la famille ou des questions de règle ; signes de prononciation (C406-CM2), indices « j'entends » de l'orthographe du CE2 au CM2 et « poulet » (V3-CP) corrigés aussi.
-- [ ] **« La lettre qu'on n'entend pas » (titre d'écran O305-CE2) et des images ou textes de cartes O2, O305-CE2, O406-CE2** disent encore « on n'entend pas » : à remplacer par « la lettre muette » si l'enseignante le veut (le titre sert de clé : changer partout à la fois).
+- [x] **« La lettre muette » à la place de « la lettre qu'on n'entend pas »** : fait le 25/12/2026 dans toutes les cartes d'orthographe du CE2 au CM2 (écrans, exercices, images O2, O305-CE2, O406-CE2) ; « il y a un t dans « chaton » » à la place de « j'entends ».
+- [ ] **Vocabulaire V4 (CE2 à CM2), écran « La famille m'aide à écrire »** : dit encore « J'entends la lettre muette dans un mot de la famille » ; à mettre comme en orthographe si l'enseignante le veut.
 
 ## Cartes d'écriture (23/12/2026)
 

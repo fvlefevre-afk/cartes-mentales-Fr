@@ -20,6 +20,7 @@ Site des leçons interactives (ceintures de français CM1) publié avec GitHub P
   `inserer.py`, `inserer_cm2.py`, `lecons/niveaux_lib.py` et `lecons/g2_enrichi.py` (une phrase qu'il ne sait pas traiter est signalée : l'ajouter dans `REGLES_FIXES`). Dans un nouvel exercice, écrire directement la forme « Complète ».
   **Orthographe comprise (25/12/2026, « il faut enlever les mots mal écrits restants »)** : un mot de la série se travaille par un trou de quelques lettres (« le lap___ : in / ain / ein », « Complète le mot de la phrase »), jamais en choisissant le mot entier
   parmi de fausses écritures ; un adverbe : « affreux → affreu___ment : se / x ». Dans « Je corrige », seulement de vrais mots. Contrôle : `python3 outils/formes_inventees.py` liste tout ce qui est inconnu du dictionnaire (réserves comprises).
+  **Lettre muette (25/12/2026)** : du CE2 au CM2, en orthographe, jamais « on n’entend pas » ni « j’entends » : « la lettre muette », « il y a un t dans « chaton » », « le mot finit par -eur ».
 - **Tableau de bord (15/11/2026, demande de l'enseignante)** : le tableau de bord (dépôt voisin `../ressources`, branche `branche-propre`) imprime les exercices de ces cartes
   sur papier (Fiches de travail › Français) d'après une COPIE d'`index.html`. Après toute modification d'`index.html` (leçon, exercice, `inserer.py`…), une fois le commit poussé, sans attendre
   qu'on le demande : dans `../ressources`, `git pull origin branche-propre`, `node outils/exporter-exos-cartes.mjs`, `node build.mjs`, `node test/exos-cartes.mjs`, puis commit et push de

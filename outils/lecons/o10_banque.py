@@ -10,7 +10,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from banque_o import Q, C, main
 EUR = ['eur', 'eure', 'œur']
-def N(p, mot): return Q(p, 'eur', ['eure', 'œur'], 'J’entends « eur » à la fin : %s, sans e.' % mot)
+def N(p, mot): return Q(p, 'eur', ['eure', 'œur'], 'Le mot finit par -eur : %s, sans e.' % mot)
 ECRAN_EUR = [N('la larg___', 'la largeur'), N('la longu___', 'la longueur'), N('la haut___', 'la hauteur'), N('la douc___', 'la douceur'),
              N('la lent___', 'la lenteur'), N('la grand___', 'la grandeur'), N('la fray___', 'la frayeur'), N('la sav___', 'la saveur'),
              N('la vap___', 'la vapeur'), N('une od___', 'une odeur'), N('la val___', 'la valeur'), N('un mot___', 'un moteur')]
