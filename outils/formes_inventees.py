@@ -32,6 +32,12 @@ REMPLACEMENTS = {
  ('venons', 'viennons', 'venont'): ['venons', 'venez', 'viennent'],
  ('veulent', 'voulent', 'veut'): ['veulent', 'veut', 'voulons'],
  ('prend', 'prent', 'prends'): ['prend', 'prends', 'prennent'],
+ # présent, 25/12/2026 (C1, C6, C206-CE2, C306)
+ ('lève', 'leve', 'lèves'): ['lève', 'lèves', 'levons'],
+ ('veux', 'veut', 'veus'): ['veux', 'veut', 'veulent'],
+ ('peux', 'peut', 'peus'): ['peux', 'peut', 'peuvent'],
+ ('grandissent', 'grandent', 'grandisent'): ['grandissent', 'grandit', 'grandissons'],
+ ('faire', 'font', 'fond'): ['faire', 'font', 'fait'],
  # futur simple (C2, C7)
  ('oublierai', 'oublirai', 'oublie'): ['oublierai', 'oublie', 'oublierons'],
  ('irai', 'allerai', 'vais'): ['irai', 'vais', 'iras'],
@@ -58,7 +64,19 @@ REMPLACEMENTS = {
  ('faisais', 'fesais', 'fairais'): ['faisais', 'fais', 'ferais'],
  ('allions', 'vions', 'irions'): ['allions', 'irions', 'allons'],
  ('prenait', 'prendait', 'prennait'): ['prenait', 'prend', 'prendra'],
+ ('rougissais', 'rougais', 'rougirais'): ['rougissais', 'rougissait', 'rougis'],
  # participe passé (C4, C7)
+ ('fait', 'faire', 'fait'): ['fait', 'faire', 'fais'],
+ ('dit', 'dire', 'dit'): ['dit', 'dire', 'dis'],
+ # passé composé entier (C4, C5, C7) : « a tombé », « avons parti » n'existent pas -> le bon auxiliaire à une autre personne
+ ('partirons', 'avons parti', 'partions'): ['partirons', 'sommes partis', 'partions'],
+ ('sommes allés', 'avons allé', 'allons'): ['sommes allés', 'êtes allés', 'allons'],
+ ('sommes restés', 'avons resté', 'restons'): ['sommes restés', 'êtes restés', 'restons'],
+ ('est arrivé', 'a arrivé', 'arrive'): ['est arrivé', 'es arrivé', 'arrive'],
+ ('est tombé', 'a tombé', 'tombe'): ['est tombé', 'es tombé', 'tombe'],
+ ('est allé', 'a allé', 'allait'): ['est allé', 'es allé', 'allait'],
+ ('est venue', 'a venu', 'venait'): ['est venue', 'es venue', 'venait'],
+ ('ai dit', 'suis dit', 'disais'): ['ai dit', 'as dit', 'disais'],
  ('rangé', 'rangi', 'ranger'): ['rangé', 'ranger', 'rangée'],
  ('choisi', 'choisé', 'choisir'): ['choisi', 'choisir', 'choisis'],
  ('remplir', 'remplier', 'remplire'): ['remplir', 'remplacer', 'rentrer'],

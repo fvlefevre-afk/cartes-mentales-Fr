@@ -72,33 +72,33 @@ il parlait → -t | ask=Pourquoi ? | Avec il, la marque de personne est -t ; -ai
 je regardais → -s | ask=Pourquoi ? | Avec je, la marque de personne est -s ; -ai- marque le temps. | -s est la marque de temps. | -s marque le futur.
 == Les verbes du 2e groupe | ch | ask=Quelle forme va dans la phrase ? | fill=v | hint=Les verbes du 2e groupe prennent -iss- avec nous, vous, ils au présent, et à toutes les personnes de l’imparfait.
 -- aide
-Nous ___ nos devoirs. (finir, présent) | hint=nous finissons. | finissons | finons | finisons
-Ils ___ en hiver. (grandir, présent) | hint=ils grandissent. | grandissent | grandent | grandisent
+Nous ___ nos devoirs. (finir, présent) | hint=nous finissons. | finissons | finissez | finissent
+Ils ___ en hiver. (grandir, présent) | hint=ils grandissent. | grandissent | grandit | grandissons
 Je ___ un livre. (choisir, présent) | hint=je choisis. | choisis | choisissent | choisit
-Tu ___ souvent. (rougir, imparfait) | hint=tu rougissais. | rougissais | rougais | rougirais
-Vous ___ le seau. (remplir, présent) | hint=vous remplissez. | remplissez | remplez | remplisez
-Elle ___ à sa mère. (obéir, imparfait) | hint=elle obéissait. | obéissait | obéait | obéirait
+Tu ___ souvent. (rougir, imparfait) | hint=tu rougissais. | rougissais | rougissait | rougis
+Vous ___ le seau. (remplir, présent) | hint=vous remplissez. | remplissez | remplissons | remplissent
+Elle ___ à sa mère. (obéir, imparfait) | hint=elle obéissait. | obéissait | obéissais | obéit
 -- seul
-Nous ___ une cabane. (bâtir, présent) | bâtissons | bâtons | bâtisons
-Ils ___ leurs mains. (salir, présent) | salissent | salent | salisent
+Nous ___ une cabane. (bâtir, présent) | bâtissons | bâtissez | bâtissent
+Ils ___ leurs mains. (salir, présent) | salissent | salit | salissons
 Tu ___ le premier. (finir, présent) | finis | finit | finissent
-Je ___ un dessert. (choisir, imparfait) | choisissais | choisais | choisirais
-Vous ___ vite. (grandir, présent) | grandissez | grandez | grandisez
+Je ___ un dessert. (choisir, imparfait) | choisissais | choisissait | choisis
+Vous ___ vite. (grandir, présent) | grandissez | grandissons | grandissent
 Il ___ la bouteille. (remplir, présent) | remplit | remplis | remplissent
-Elles ___ aux règles. (obéir, présent) | obéissent | obéent | obéisent
-Nous ___ de honte. (rougir, imparfait) | rougissions | rougions | rougirions
+Elles ___ aux règles. (obéir, présent) | obéissent | obéit | obéissons
+Nous ___ de honte. (rougir, imparfait) | rougissions | rougissiez | rougissons
 Je ___ mon travail. (finir, présent) | finis | finit | finissons
 Ils ___ une maison. (bâtir, imparfait) | bâtissaient | bâtaient | bâtiraient
 Tu ___ ta chemise. (salir, présent) | salis | salit | salissez
-Vous ___ un cadeau. (choisir, imparfait) | choisissiez | choisiez | choisiriez
-Elle ___ sa tasse. (remplir, imparfait) | remplissait | remplait | remplirait
-Nous ___ ensemble. (grandir, présent) | grandissons | grandons | grandisons
-Il ___ à l’heure. (finir, imparfait) | finissait | finait | finirait
+Vous ___ un cadeau. (choisir, imparfait) | choisissiez | choisissions | choisissez
+Elle ___ sa tasse. (remplir, imparfait) | remplissait | remplissais | remplit
+Nous ___ ensemble. (grandir, présent) | grandissons | grandissez | grandissent
+Il ___ à l’heure. (finir, imparfait) | finissait | finissais | finit
 Je ___ toujours. (obéir, présent) | obéis | obéit | obéissent
-Ils ___ le seau. (remplir, présent) | remplissent | remplent | remplisent
-Vous ___ facilement. (rougir, présent) | rougissez | rougez | rougisez
+Ils ___ le seau. (remplir, présent) | remplissent | remplit | remplissons
+Vous ___ facilement. (rougir, présent) | rougissez | rougissons | rougissent
 Tu ___ un ami. (choisir, présent) | choisis | choisit | choisissez
-Elles ___ tard. (finir, imparfait) | finissaient | finaient | finiraient
+Elles ___ tard. (finir, imparfait) | finissaient | finissait | finissent
 -- corrige
 Nous finissons. → finissons | ask=Pourquoi ? | fill= | finir est du 2e groupe : -iss- avec nous. | On ajoute -iss- à tous les verbes en -ir. | finir est du 3e groupe.
 Ils choisissent. → choisissent | ask=Pourquoi ? | fill= | choisir est du 2e groupe : -iss- avec ils. | -iss- marque le futur. | choisir est du 1er groupe.
