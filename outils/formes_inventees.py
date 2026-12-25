@@ -115,7 +115,7 @@ REMPLACEMENTS = {
  ('mangeable', 'mangeur', 'mangement'): ['mangeable', 'mangeur', 'mangeoire'],
  ('prudemment', 'prudence', 'prudentable'): ['prudemment', 'prudence', 'prudent'],
  # passé simple (C9)
- ('fit', 'faisa', 'faisit'): ['fit', 'fait', 'fut'],
+ ('fit', 'faisa', 'faisit'): ['fit', 'fait', 'firent'],
  ('prirent', 'prenèrent', 'prendirent'): ['prirent', 'prennent', 'prendront'],
  ('vit', 'voya', 'voyit'): ['vit', 'voit', 'verra'],
  ('voulut', 'voulit', 'voula'): ['voulut', 'veut', 'voudra'],
@@ -123,6 +123,7 @@ REMPLACEMENTS = {
  ('put', 'pouva', 'pouvit'): ['put', 'peut', 'pourra'],
  ('allèrent', 'allirent', 'allurent'): ['allèrent', 'vont', 'iront'],
  ('dirent', 'disèrent', 'durent'): ['dirent', 'disent', 'diront'],
+ ('dit', 'disa', 'dut'): ['dit', 'disait', 'dirent'],
 }
 # exercices « Quel GN est bien accordé ? » / « Quelle phrase est bien accordée ? » : on choisit parmi des écritures fausses -> un trou avec de vraies formes
 # clé : (question, bonne réponse) ; valeur : (phrase à trou, propositions)

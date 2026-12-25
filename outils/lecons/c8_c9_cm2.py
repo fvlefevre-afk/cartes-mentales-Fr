@@ -129,7 +129,7 @@ ecrans = [
     ('Chaque jour, il |finit| son travail.', 'Ici, c’est le présent.'),
     ('Soudain, il |finit| son travail et partit.', 'Ici, c’est le passé simple : la phrase m’aide.')],
    Q('Ils ___ au marché.', ['allèrent', 'allirent', 'allurent'], 'aller : comme le 1er groupe.', 'Complète avec « aller » au passé simple.', fill='v'),
-   [Q('Le roi ___ : « Silence ! »', ['dit', 'disa', 'dut'], 'dire → il dit.', 'Complète avec « dire » au passé simple.', fill='v'),
+   [Q('Le roi ___ : « Silence ! »', ['dit', 'disait', 'dirent'], 'dire → il dit.', 'Complète avec « dire » au passé simple.', fill='v'),
     Q('Ils ___ : « Bravo ! »', ['dirent', 'disèrent', 'durent'], 'dire → ils dirent.', 'Complète avec « dire » au passé simple.', fill='v')]),
 ]
 save('C9-CM2', {'id': 'C9-CM2', 'code': 'C9', 'niveau': 'CM2', 'f': 'C', 'ceinture': 'Noire', 'titre': 'Le passé simple', 'sous': '2e groupe et verbes irréguliers', 'lesson': True}, sections, ecrans, zones)

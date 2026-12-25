@@ -13,7 +13,7 @@
 — | ask=« il voulait » est à quel temps ? | l’imparfait | le passé simple | le futur
 — | ask=« ils dansèrent » est au… | le passé simple | l’imparfait | le présent
 — | ask=« ils dansent » est à quel temps ? | le présent | l’imparfait | le passé simple
-— | ask=« elle choisit » est au… | le passé simple | l’imparfait | le présent
+— | ask=« elle choisit » est au… | le passé simple | l’imparfait | le futur
 — | ask=« elle choisira » est à quel temps ? | le futur | l’imparfait | le passé simple
 — | ask=« ils dirent » est au… | le passé simple | l’imparfait | le présent
 — | ask=« ils disaient » est à quel temps ? | l’imparfait | le futur | le passé simple
@@ -21,7 +21,7 @@
 — | ask=« il peut » est à quel temps ? | le présent | le futur | l’imparfait
 — | ask=« elles chantèrent » est au… | le passé simple | l’imparfait | le présent
 — | ask=« elles chanteront » est à quel temps ? | le futur | le passé simple | l’imparfait
-— | ask=« il vit » est au… | le passé simple | l’imparfait | le présent
+— | ask=« il vit » est au… | le passé simple | l’imparfait | le futur
 — | ask=« il voyait » est à quel temps ? | l’imparfait | le passé simple | le présent
 — | ask=« ils firent » est au… | le passé simple | l’imparfait | le présent
 — | ask=« ils font » est à quel temps ? | le présent | le futur | l’imparfait
@@ -41,7 +41,7 @@ Alors, les gardes ___ au général. | ask=Complète avec « obéir » au passé 
 Tout à coup, la princesse ___ de honte. | ask=Complète avec « rougir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | rougit | rougirent | rougissait
 Un jour, les loups ___ des bois. | ask=Complète avec « surgir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | surgirent | surgit | surgissaient
 Aussitôt, le géant ___ de colère. | ask=Complète avec « rugir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | rugit | rugirent | rugissait
-Ce soir-là, les fleurs ___ au soleil. | ask=Complète avec « fleurir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | fleurirent | fleurit | fleurissaient
+Ce matin-là, les fleurs ___ au soleil. | ask=Complète avec « fleurir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | fleurirent | fleurit | fleurissaient
 -- seul
 Enfin, l’arbitre ___ le match. | ask=Complète avec « finir » au passé simple. | finit | finirent | finissait
 Le lendemain, les enfants ___ de joie. | ask=Complète avec « bondir » au passé simple. | bondirent | bondit | bondissaient
@@ -108,12 +108,12 @@ Enfin, les alpinistes ___ la corde. | ask=Complète avec « prendre » au passé
 Le lendemain, la chouette ___ un lapin. | ask=Complète avec « voir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vit | virent | voyait
 == Des verbes en u, en in | ch | fill=v
 -- aide
-Soudain, le chevalier ___ enfin entrer. | ask=Complète avec « pouvoir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | put | purent | pouvait
+Enfin, le chevalier ___ entrer. | ask=Complète avec « pouvoir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | put | purent | pouvait
 Alors, les enfants ___ jouer dehors. | ask=Complète avec « vouloir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | voulurent | voulut | voulaient
 Tout à coup, la fée ___ au château. | ask=Complète avec « venir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vint | vinrent | venait
 Un jour, les soldats ___ repartir. | ask=Complète avec « pouvoir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | purent | put | pouvaient
 Aussitôt, le roi ___ un nouveau carrosse. | ask=Complète avec « vouloir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | voulut | voulurent | voulait
-Ce soir-là, les oiseaux ___ au printemps. | ask=Complète avec « revenir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | revinrent | revint | revenaient
+Ce soir-là, les oiseaux ___ au nid. | ask=Complète avec « revenir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | revinrent | revint | revenaient
 -- seul
 Enfin, la princesse ___ s’échapper. | ask=Complète avec « pouvoir » au passé simple. | put | purent | pouvait
 Le lendemain, les pirates ___ le trésor. | ask=Complète avec « vouloir » au passé simple. | voulurent | voulut | voulaient
@@ -129,18 +129,18 @@ Soudain, le prince ___ épouser la bergère. | ask=Complète avec « vouloir » 
 Alors, les cigognes ___ au village. | ask=Complète avec « revenir » au passé simple. | revinrent | revint | revenaient
 Tout à coup, le voleur ___ s’enfuir. | ask=Complète avec « pouvoir » au passé simple. | put | purent | pouvait
 Un jour, les touristes ___ visiter le musée. | ask=Complète avec « vouloir » au passé simple. | voulurent | voulut | voulaient
-Aussitôt, le facteur ___ très tôt. | ask=Complète avec « venir » au passé simple. | vint | vinrent | venait
+Un matin, le facteur ___ très tôt. | ask=Complète avec « venir » au passé simple. | vint | vinrent | venait
 Ce soir-là, les pompiers ___ éteindre le feu. | ask=Complète avec « pouvoir » au passé simple. | purent | put | pouvaient
 Enfin, la reine ___ voir la mer. | ask=Complète avec « vouloir » au passé simple. | voulut | voulurent | voulait
 Le lendemain, les cousins ___ pour Noël. | ask=Complète avec « venir » au passé simple. | vinrent | vint | venaient
 Soudain, le berger ___ sauver son mouton. | ask=Complète avec « pouvoir » au passé simple. | put | purent | pouvait
 Alors, les enfants ___ un chiot. | ask=Complète avec « vouloir » au passé simple. | voulurent | voulut | voulaient
 -- corrige
-Tout à coup, le printemps ___ enfin. | ask=Complète avec « venir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vint | vinrent | venait
+Cette année-là, le printemps ___ très tôt. | ask=Complète avec « venir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vint | vinrent | venait
 Un jour, les grenouilles ___ sauter dans la mare. | ask=Complète avec « pouvoir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | purent | put | pouvaient
 Aussitôt, le petit garçon ___ grimper à l’arbre. | ask=Complète avec « vouloir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | voulut | voulurent | voulait
-Ce soir-là, les hirondelles ___ au printemps. | ask=Complète avec « revenir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | revinrent | revint | revenaient
-Enfin, le capitaine ___ enfin dormir. | ask=Complète avec « pouvoir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | put | purent | pouvait
+Ce soir-là, les hirondelles ___ sous le toit. | ask=Complète avec « revenir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | revinrent | revint | revenaient
+Enfin, le capitaine ___ dormir. | ask=Complète avec « pouvoir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | put | purent | pouvait
 Le lendemain, la neige ___ en décembre. | ask=Complète avec « venir » au passé simple. | hint=Je cherche le sujet, puis la terminaison du passé simple. | vint | vinrent | venait
 == Les pièges | ch | fill=v
 -- aide
