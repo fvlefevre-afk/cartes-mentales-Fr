@@ -2,6 +2,7 @@
 écriture fausse, la fille et le garçon comme guides). Les exercices sont tirés des banques écrites pour le tableau de bord (dépôt voisin `edl` : outils/v/banques_v_cp.py et banques_v_ce1.py).
 Usage : python3 outils/lecons/v_cp_ce1.py [V1-CP V7-CE1 …]   puis   python3 outils/inserer.py <ids>   (voir CLAUDE.md : cartes-html, integrer_images, classes_cp_ce1)."""
 import os, sys, re, random, itertools
+from demos_encore import ENCORE
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..')); sys.path.insert(0, D)
 sys.path.insert(0, os.path.join(D, '..', '..', '..', 'edl', 'outils', 'v'))
@@ -112,7 +113,7 @@ def faire(c):
     plans = [('a', noms['a'], q1[0:4]), ('b', noms['b'], q2[0:4]), ('c', noms['c'], [q1[4], q2[4], q1[5], q2[5]]), ('a', 'Je m’entraîne encore', (q1[6:8] + q2[6:8]) or q1[:2])]
     for k, titre, qs in plans:
         ex, t = exemples[k]
-        ecrans.append(E(k, PICTO[k] if titre != 'Je m’entraîne encore' else 'coche', titre, GUIDE[k], c['indice'], [(net(ex), net(t.capitalize() + '.'))], qs[0], qs[1:], cumul=True))
+        ecrans.append(E(k, PICTO[k] if titre != 'Je m’entraîne encore' else 'coche', titre, GUIDE[k], c['indice'], (ENCORE[lid] if titre == 'Je m’entraîne encore' and lid in ENCORE else [(net(ex), net(t.capitalize() + '.'))]), qs[0], qs[1:], cumul=True))
     if lid in IMAGES_ECOUTE: ecrans.append(ecran_images(*IMAGES_ECOUTE[lid]))
     sections = [{'id': k, 'nom': t, 'couleur': COUL[col]} for k, t, col, *_ in c['cadres']]
     save(lid, {'id': lid, 'f': 'V', 'lesson': True, 'niveau': niv, 'code': code, 'ceinture': c['belt'], 'titre': c['titre'], 'sous': c['sous']}, sections, ecrans, zones)

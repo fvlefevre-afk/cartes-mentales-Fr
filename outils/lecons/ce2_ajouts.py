@@ -144,13 +144,13 @@ lecon('V4', ['Une <b>famille de mots</b> : une partie commune et un même sens (
    [Q('', ['un nom', 'un verbe', 'un adjectif'], 'On peut dire « le lavage ».', 'Dans la famille de « laver », « lavage » est…')]))
 
 lecon('V5', ['Les <b>synonymes</b> (même sens) et les <b>contraires</b>.', 'Des mots de plus en plus forts : la crainte, la peur, l’épouvante.',
-             'Les <b>niveaux de langue</b> : une bagnole (familier), une voiture (courant), une automobile (soutenu).'], [3, 4, 5],
+             'Les <b>niveaux de langue</b> : un canasson (familier), un cheval (courant), un destrier (soutenu).'], [3, 4, 5],
  E('syn', 'liste', 'Du plus faible au plus fort', 'girl', 'Des mots proches peuvent être de plus en plus forts.',
    [('la crainte → la peur → l’épouvante', 'De plus en plus fort.'), ('tiède → chaud → brûlant', '')],
    Q('', ['brûlant', 'tiède', 'chaud'], 'Le plus fort.', 'Lequel est le plus chaud ?'),
    [Q('', ['hurler', 'parler', 'chuchoter'], 'Le plus fort.', 'Lequel est le plus fort ?')]),
  E('choix', 'bulle', 'Les niveaux de langue', 'boy', 'On ne parle pas pareil entre copains et dans un livre.',
-   [('une |bagnole|', 'familier : entre copains.'), ('une |voiture|', 'courant : tous les jours.'), ('une |automobile|', 'soutenu : dans les livres, les discours.')],
+   [('un |canasson|', 'familier : entre copains.'), ('un |cheval|', 'courant : tous les jours.'), ('un |destrier|', 'soutenu : dans les livres, les discours.')],
    Q('', ['courant', 'familier', 'soutenu'], 'On le dit tous les jours.', '« une chaussure » est du langage…'),
    [Q('', ['familier', 'courant', 'soutenu'], 'Entre copains.', '« un bouquin » est du langage…'),
     Q('', ['soutenu', 'courant', 'familier'], 'Dans un livre, un discours.', '« un ouvrage », pour un livre, est du langage…')]))

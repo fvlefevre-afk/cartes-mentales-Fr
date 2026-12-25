@@ -111,15 +111,15 @@ Je dis merci à la boulangère. → Merci, Madame, au revoir. | ask=Pourquoi ce 
 une maison | hint=On la lit dans les contes : une belle… | une demeure | une baraque | une cabane
 avoir peur | hint=Un mot plus recherché pour « avoir peur ». | craindre | flipper | trembler de rire
 un cheval | hint=Dans les contes de chevaliers. | un destrier | un canasson | un poney
-le visage | hint=Un mot plus recherché pour « visage ». | la face | la tronche | la bouille
+cacher | hint=Un mot plus recherché pour « cacher ». | dissimuler | planquer | cogner
 s’en aller | hint=Un mot plus recherché pour « partir ». | se retirer | se casser | filer
-beau | hint=Un mot plus recherché pour « très beau ». | splendide | chouette | sympa
+s’habiller | hint=Un mot plus recherché pour « s’habiller ». | se vêtir | se fringuer | se saper
 -- seul
 manger | se restaurer | bouffer | grignoter
 dormir | sommeiller | pioncer | roupiller
 un livre | un ouvrage | un bouquin | un cahier
 la peur | l’effroi | la trouille | la frousse
-un enfant | un bambin | un gamin | un môme
+laid | disgracieux | moche | craignos
 regarder | contempler | mater | zieuter
 parler | discourir | causer | papoter
 voler un bijou | dérober | piquer | chiper

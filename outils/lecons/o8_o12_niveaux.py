@@ -125,12 +125,12 @@ def O10(c):
          [FE10(c, 'une chant___', 'chanteur', 'chanteuse'), FE10(c, 'une vend___', 'vendeur', 'vendeuse'), FT10(c, 'une ac___', 'acteur', 'actrice'), FT10(c, 'une institu___', 'instituteur', 'institutrice')],
          [X10(c, 'Il est six h___.', 'eure', ['eur', 'œur'], 'l’heure'), X10(c, 'du b___ salé', 'eurre', ['eur', 'eure'], 'le beurre'),
           X10(c, 'une dem___ ancienne', 'eure', ['eur', 'œur'], 'la demeure'), X10(c, 'un l___ de pêche', 'eurre', ['eur', 'eure'], 'le leurre')],
-         [e10(c, 'un c___r rouge', 'œu', ['eu'], 'Un des trois noms en œur : le cœur.', 'cœur', AO), e10(c, 'une petite s___r', 'œu', ['eu'], 'Un des trois noms en œur : la sœur.', 'sœur', AO),
-          e10(c, 'un ch___r d’enfants', 'œu', ['eu'], 'Un des trois noms en œur : le chœur.', 'chœur', AO), C('Quel nom s’écrit avec œur ?', 'le cœur', 'la couleur', 'le skieur', 'Je mémorise : cœur, sœur, chœur.')],
+         [e10(c, 'un c___r rouge', 'œu', ['eu'], 'Un nom en œur à mémoriser : le cœur.', 'cœur', AO), e10(c, 'une petite s___r', 'œu', ['eu'], 'Un nom en œur à mémoriser : la sœur.', 'sœur', AO),
+          e10(c, 'un ch___r d’enfants', 'œu', ['eu'], 'Un nom en œur à mémoriser : le chœur.', 'chœur', AO), C('Quel nom s’écrit avec œur ?', 'le cœur', 'la couleur', 'le skieur', 'Je mémorise : cœur, sœur, chœur.')],
          [C('Pourquoi -eur dans « couleur » ?', 'Parce qu’un nom en « eur » s’écrit -eur, sans e.', 'Parce que c’est une exception.', 'Parce que le mot est court.', 'Pas une exception.'),
           C('Pourquoi -eur dans « skieur » ?', 'Parce que je pense au verbe « skier » : un nom en -eur.', 'Parce que c’est une exception.', 'Parce que le mot est long.', 'Pense à skier.'),
           C('Pourquoi -trice dans « actrice » ?', 'Parce que « acteur » finit par -teur : au féminin, -trice.', 'Parce que c’est une exception.', 'Parce que le mot est court.', 'Un acteur → une actrice.'),
-          C('Pourquoi œur dans « sœur » ?', 'Parce que c’est un des trois noms en œur.', 'Parce qu’un nom en « eur » s’écrit -eur, sans e.', 'Parce que le mot est court.', 'Je mémorise : cœur, sœur, chœur.')]]
+          C('Pourquoi œur dans « sœur » ?', 'Parce que c’est un nom en œur à mémoriser.', 'Parce qu’un nom en « eur » s’écrit -eur, sans e.', 'Parce que le mot est court.', 'Je mémorise : cœur, sœur, chœur.')]]
     return [
      [N10(c, 'La profond___ du lac nous impressionne.', 'la profondeur'), N10(c, 'Le ciel prend une belle pâl___ rose.', 'la pâleur'),
       N10(c, 'L’épaiss___ de ce mur est de vingt centimètres.', 'l’épaisseur'), N10(c, 'Quelle fraîch___ dans cette forêt !', 'la fraîcheur')],
@@ -140,8 +140,8 @@ def O10(c):
       FT10(c, 'La specta___ applaudit à la fin du film.', 'spectateur', 'spectatrice'), FT10(c, 'La présenta___ annonce le journal du soir.', 'présentateur', 'présentatrice')],
      [X10(c, 'Il est trois h___ de l’après-midi.', 'eure', ['eur', 'œur'], 'l’heure'), X10(c, 'Maman étale du b___ sur la tartine chaude.', 'eurre', ['eur', 'eure'], 'le beurre'),
       X10(c, 'Ce château est la dem___ du comte.', 'eure', ['eur', 'œur'], 'la demeure'), X10(c, 'Le pêcheur lance un l___ dans l’eau.', 'eurre', ['eur', 'eure'], 'le leurre')],
-     [e10(c, 'Mon c___r bat très vite après la course.', 'œu', ['eu'], 'Un des trois noms en œur : le cœur.', 'cœur', AO), e10(c, 'Ma grande s___r prépare le goûter.', 'œu', ['eu'], 'Un des trois noms en œur : la sœur.', 'sœur', AO),
-      e10(c, 'Le ch___r des enfants chante à l’école.', 'œu', ['eu'], 'Un des trois noms en œur : le chœur.', 'chœur', AO), C('Quel nom s’écrit avec œur ?', 'la sœur', 'la douceur', 'la chasseuse', 'Je mémorise : cœur, sœur, chœur.')],
+     [e10(c, 'Mon c___r bat très vite après la course.', 'œu', ['eu'], 'Un nom en œur à mémoriser : le cœur.', 'cœur', AO), e10(c, 'Ma grande s___r prépare le goûter.', 'œu', ['eu'], 'Un nom en œur à mémoriser : la sœur.', 'sœur', AO),
+      e10(c, 'Le ch___r des enfants chante à l’école.', 'œu', ['eu'], 'Un nom en œur à mémoriser : le chœur.', 'chœur', AO), C('Quel nom s’écrit avec œur ?', 'la sœur', 'la douceur', 'la chasseuse', 'Je mémorise : cœur, sœur, chœur.')],
      [C('Pourquoi -eur dans « profondeur » ?', 'Parce qu’un nom en « eur » s’écrit -eur, sans e.', 'Parce que c’est une exception.', 'Parce que le mot est court.', 'Pas une exception.'),
       C('Pourquoi -eur dans « marcheur » ?', 'Parce que je pense au verbe « marcher » : un nom en -eur.', 'Parce que c’est une exception.', 'Parce que le mot est long.', 'Pense à marcher.'),
       C('Pourquoi -trice dans « présentatrice » ?', 'Parce que « présentateur » finit par -teur : au féminin, -trice.', 'Parce que c’est une exception.', 'Parce que le mot est court.', 'Un présentateur → une présentatrice.'),

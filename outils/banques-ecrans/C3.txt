@@ -37,7 +37,7 @@ Avant, ma tante ___ en Bretagne. | travaillait | travaillais | travaillions
 
 == Présent, futur ou imparfait ? | ch | ask=Complète avec le bon temps. | fill=t | hint=Je regarde les mots qui disent quand.
 -- aide
-Demain, nous ___ au cinéma. | hint=« Demain » : c’est le futur. | irons | allons | allions
+Demain, nous ___ au cinéma. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | irons | allons | allions
 Avant, mon frère ___ peur des chiens. | hint=« Avant » : c’est l’imparfait. | avait | a | aura
 En ce moment, tu ___ ton cahier. | hint=« En ce moment » : c’est le présent. | ranges | rangeras | rangeais
 Il y a cent ans, les gens ___ à cheval. | hint=« Il y a cent ans » : c’est l’imparfait. | voyageaient | voyagent | voyageront
@@ -48,25 +48,25 @@ Quand j’étais petite, je ___ des comptines. | chantais | chante | chanterai
 Bientôt, les hirondelles ___ du sud. | reviendront | reviennent | revenaient
 En ce moment, le boulanger ___ le pain. | prépare | préparera | préparait
 L’été dernier, nous ___ à la mer. | allions | allons | irons
-Demain soir, vous ___ vos devoirs. | ferez | faites | faisiez
+Demain soir, vous ___ vos devoirs. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | ferez | faites | faisiez
 En ce moment, mon père ___ à la maison. | travaille | travaillera | travaillait
 Au Moyen Âge, les chevaliers ___ des épées. | portaient | portent | porteront
 Plus tard, je ___ pilote. | serai | suis | étais
 En ce moment, ma sœur ___ de la musique. | écoute | écoutera | écoutait
 Quand il était jeune, mon grand-père ___ dans une ferme. | habitait | habite | habitera
-La semaine prochaine, tu ___ ta cousine. | verras | vois | voyais
+La semaine prochaine, tu ___ ta cousine. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | verras | vois | voyais
 Avant, les gens ___ leur eau au puits. | prenaient | prennent | prendront
 Maintenant, nous ___ la réponse. | trouvons | trouverons | trouvions
 Dans une semaine, les élèves ___ en classe verte. | seront | sont | étaient
 L’hiver dernier, il ___ très froid. | faisait | fait | fera
 En ce moment, tu ___ ton chat. | nourris | nourriras | nourrissais
-Demain, vous ___ vos amis. | inviterez | invitez | invitiez
+Demain, vous ___ vos amis. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | inviterez | invitez | invitiez
 Il y a longtemps, ma grand-mère ___ des lettres à sa sœur. | envoyait | envoie | enverra
 Maintenant, je ___ mon goûter. | prends | prendrai | prenais
-Dans deux jours, nous ___ nos grands-parents. | appellerons | appelons | appelions
+Dans deux jours, nous ___ nos grands-parents. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | appellerons | appelons | appelions
 -- corrige
 L’an dernier, tu ___ dans une autre école. | étais | es | seras
-Demain, ma mère ___ un gâteau. | fera | fait | faisait
+Demain, ma mère ___ un gâteau. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | fera | fait | faisait
 En ce moment, les enfants ___ dans la cour. | crient | crieront | criaient
 Avant, nous ___ souvent au parc. | allions | allons | irons
 Plus tard, vous ___ grands. | serez | êtes | étiez

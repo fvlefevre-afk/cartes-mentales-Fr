@@ -123,7 +123,7 @@ lesson('O8', 'Marron', 'CM1', 'Les noms en -é, -ée, -té, -tié', 'je regarde 
    [Q('la mon___', ['tée', 'té', 'tié'], 'L’action de monter : la montée.', 'Complète avec la bonne fin.', fill=H),
     Q('la bon___', ['té', 'tée', 'tié'], 'C’est une qualité : la bonté.', 'Complète avec la bonne fin.', fill=H)]),
  E('tie', 'etiquette', 'Trois noms : -tié', 'boy', 'Trois noms s’écrivent -tié : je les mémorise.',
-   ['la moi%tié%', 'l’ami%tié%', ('la pi%tié%', 'Trois noms seulement : je les mémorise.')],
+   ['la moi%tié%', 'l’ami%tié%', ('la pi%tié%', 'Trois noms à retenir : je les mémorise.')],
    Q('la moi___', ['tié', 'té', 'tée'], 'Un des trois noms en -tié.', 'Complète avec la bonne fin.', fill=H),
    [Q('l’ami___', ['tié', 'té', 'tée'], 'Un des trois noms en -tié.', 'Complète avec la bonne fin.', fill=H),
     Q('la pi___', ['tié', 'té', 'tée'], 'Un des trois noms en -tié.', 'Complète avec la bonne fin.', fill=H)]),
@@ -202,7 +202,7 @@ lesson('O10', 'Or', 'CM1', 'Les noms en -eur', 'sans e', 'Les noms en -eur<br><s
    [Q('la dem___', ['eure', 'eur', 'œur'], 'Une exception.', 'Complète avec la bonne fin.', fill=H),
     Q('le b___', ['eurre', 'eur', 'eure'], 'Une exception.', 'Complète avec la bonne fin.', fill=H)]),
  E('coeur', 'etiquette', 'cœur, sœur, chœur', 'boy', 'Trois noms s’écrivent œur : je les mémorise.',
-   ['le c%œur%', 'la s%œur%', ('le ch%œur%', 'Trois noms seulement.')],
+   ['le c%œur%', 'la s%œur%', ('le ch%œur%', 'Trois noms à retenir.')],
    Q('le ___œur', ['c', 'qu', 'k'], 'Un nom à mémoriser.', 'Complète avec la bonne lettre.', fill=H),
    [Q('la s___r', ['œu', 'eu'], 'Un nom à mémoriser.', 'Complète avec les bonnes lettres.', fill=H),
     Q('le ch___r', ['œu', 'eu'], 'Un nom à mémoriser.', 'Complète avec les bonnes lettres.', fill=H)]),
@@ -210,7 +210,7 @@ lesson('O10', 'Or', 'CM1', 'Les noms en -eur', 'sans e', 'Les noms en -eur<br><s
    ['un chant%eur%', ('un chant%eur%', 'Je prouve : chanter → un chanteur, -eur sans e.'), ('l’h%eure%', 'Je prouve : c’est une exception, je la mémorise.')],
    Q('', ['Parce que la fin -eur s’écrit sans e.', 'Parce que le mot est court.', 'Parce que c’est un animal.'], 'Pense à chanter.', 'Pourquoi -eur dans « chanteur » ?'),
    [Q('', ['Parce que c’est une exception.', 'Parce que c’est un verbe.', 'Parce que le mot est long.'], 'Je mémorise.', 'Pourquoi un e dans « heure » ?'),
-    Q('', ['Parce que c’est un des trois noms en œur.', 'Parce que c’est un verbe.', 'Parce que le mot est court.'], 'Je mémorise.', 'Pourquoi œur dans « sœur » ?')]),
+    Q('', ['Parce que c’est un nom en œur à mémoriser.', 'Parce que c’est un verbe.', 'Parce que le mot est court.'], 'Je mémorise.', 'Pourquoi œur dans « sœur » ?')]),
 ])
 
 # ================================================================ O11 : -tion, -sion, -ssion

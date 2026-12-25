@@ -5,6 +5,7 @@ muette, O3 / O8 s et c, O4 / O9 g, O5 accents nommés / O10 accent ou pas). Mots
 Usage : python3 outils/lecons/o_cp_ce1.py [O1-CP O6-CE1 …]  puis  python3 outils/inserer.py <ids>, copier outils/sortie/<id>map.html dans cartes-html/<id>.html, python3 outils/integrer_images.py,
 python3 outils/classes_cp_ce1.py, python3 outils/banques_ecrans.py."""
 import os, sys, re, random
+from demos_encore import ENCORE
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..')); sys.path.insert(0, D)
 from mapgen import build, TL, TC, TR
@@ -229,7 +230,7 @@ def faire(c, banque=True):
     ecrans = []; txt = []
     for e in E_:
         k = e['sec']; exm, t = ex[k]; ent = e['entete']
-        demo = [(etoiles(exm), t[0].upper() + t[1:] + '.')]
+        demo = ENCORE.get(lid) if e['titre'] == 'Je m’entraîne encore' and lid in ENCORE else [(etoiles(exm), re.sub(r'<[^>]+>', '', t[0].upper() + t[1:]) + '.')]
         qs = [lecon_q(i, ent) for i in e['a'][:4]]
         ecrans.append(E(k, PICTO[k] if e['titre'] != 'Je m’entraîne encore' else 'coche', e['titre'], GUIDE[k], ent[2], demo, qs[0], qs[1:], cumul=True))
         h = "ch" + (f" | ask={ent[0]}" if ent[0] else "") + (f" | fill={ent[1]}" if ent[1] else "") + f" | hint={ent[2]}"

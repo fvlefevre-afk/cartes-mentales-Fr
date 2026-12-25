@@ -76,37 +76,37 @@ une boîte ___ | lourde | lourd | lourdes
 -- aide
 des ours ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | noirs | noir | noire
 des ballons ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | lourds | lourd | lourde
-des ___ ours | hint=des … : au pluriel, j’ajoute un s (ou un x). | beaux | beau | belle
-des ___ cartables | hint=« cartables » est masculin. Un adjectif qui finit déjà par s ne change pas. | gros | grosse | grosses
+les ___ ours | hint=les … : au pluriel, j’ajoute un s (ou un x). | beaux | beau | belle
+les ___ cartables | hint=« cartables » est masculin. Un adjectif qui finit déjà par s ne change pas. | gros | grosse | grosses
 des livres ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | bleus | bleu | bleue
 des tours ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | lourdes | lourde | lourd
 -- seul
-des ___ ballons | vieux | vieille | vieilles
-des ___ chiens | beaux | beau | belle
+les ___ ballons | vieux | vieille | vieilles
+les ___ chiens | beaux | beau | belle
 des crayons ___ | ronds | rond | ronde
-des ___ boîtes | jolies | jolie | joli
-des ___ tortues | belles | belle | beau
+les ___ boîtes | jolies | jolie | joli
+les ___ tortues | belles | belle | beau
 des tortues ___ | méchantes | méchante | méchant
-des ___ baleines | jolies | jolie | joli
-des ___ trousses | jolies | jolie | joli
+les ___ baleines | jolies | jolie | joli
+les ___ trousses | jolies | jolie | joli
 des cochons ___ | noirs | noir | noire
 des lapins ___ | noirs | noir | noire
 des vaches ___ | méchantes | méchante | méchant
 des souris ___ | grises | grise | gris
-des ___ trousses | vieilles | vieille | vieux
+les ___ trousses | vieilles | vieille | vieux
 des moutons ___ | gentils | gentil | gentille
 des vaches ___ | blanches | blanche | blanc
 des ours ___ | gentils | gentil | gentille
 des robes ___ | blanches | blanche | blanc
-des ___ cartables | vieux | vieille | vieilles
-des ___ tortues | vieilles | vieille | vieux
+les ___ cartables | vieux | vieille | vieilles
+les ___ tortues | vieilles | vieille | vieux
 des vélos ___ | verts | vert | verte
 -- corrige
 des robes ___ | bleues | bleue | bleu
-des ___ voitures | jolies | jolie | joli
+les ___ voitures | jolies | jolie | joli
 des jupes ___ | bleues | bleue | bleu
-des ___ crayons | beaux | beau | belle
-des ___ bonnets | vieux | vieille | vieilles
+les ___ crayons | beaux | beau | belle
+les ___ bonnets | vieux | vieille | vieilles
 des bateaux ___ | gris | grise | grises
 
 == Je devine | ch | ask=Qui suis-je ? | hint=L’adjectif m’aide : masculin ou féminin, un ou plusieurs ?

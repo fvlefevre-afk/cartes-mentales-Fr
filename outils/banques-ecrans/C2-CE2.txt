@@ -36,37 +36,37 @@ Samedi, vous ___ au football. | jouerez | joueront | jouerons
 Plus tard, ma cousine ___ des robes. | dessinera | dessineras | dessinerai
 == Présent ou futur ? | ch | ask=Complète avec le bon temps. | fill=t | hint=Je regarde les mots qui disent quand.
 -- aide
-Demain, ma mère ___ la voiture. | hint=« Demain » : c’est le futur. | lavera | lave
+Demain, ma mère ___ la voiture. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | lavera | lave
 En ce moment, les enfants ___ dans la cour. | hint=« En ce moment » : c’est le présent. | jouent | joueront
 L’an prochain, nous ___ en CM1. | hint=« L’an prochain » : c’est le futur. | serons | sommes
 Maintenant, tu ___ ton manteau. | hint=« Maintenant » : c’est le présent. | enlèves | enlèveras
-Dans une semaine, vous ___ vos cousins. | hint=« Dans une semaine » : c’est le futur. | retrouverez | retrouvez
+Dans une semaine, vous ___ vos cousins. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | retrouverez | retrouvez
 Chaque soir, je ___ une histoire à ma petite sœur. | hint=« Chaque soir » : cela arrive tous les jours, c’est le présent. | raconte | raconterai
 -- seul
 Tous les matins, le facteur ___ le courrier. | apporte | apportera
-La semaine prochaine, nous ___ une pièce de théâtre. | jouerons | jouons
+La semaine prochaine, nous ___ une pièce de théâtre. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | jouerons | jouons
 En ce moment, le vent ___ très fort. | souffle | soufflera
 Bientôt, les hirondelles ___ dans le ciel. | voleront | volent
 D’habitude, tu ___ à midi. | manges | mangeras
 Plus tard, mon frère ___ vétérinaire. | sera | est
 En ce moment, vous ___ une question. | posez | poserez
-Demain soir, je ___ mes valises. | préparerai | prépare
+Demain soir, je ___ mes valises. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | préparerai | prépare
 Chaque mercredi, ma grand-mère ___ des crêpes. | prépare | préparera
-L’été prochain, mes parents ___ un bateau. | loueront | louent
+L’été prochain, mes parents ___ un bateau. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | loueront | louent
 Actuellement, nous ___ les fractions. | étudions | étudierons
-Dans deux jours, tu ___ ton anniversaire. | fêteras | fêtes
+Dans deux jours, tu ___ ton anniversaire. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | fêteras | fêtes
 Le dimanche, mon oncle ___ dans le parc. | marche | marchera
-L’année prochaine, je ___ du piano. | jouerai | joue
+L’année prochaine, je ___ du piano. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | jouerai | joue
 Maintenant, le chien ___ sa balle. | rapporte | rapportera
 Tout à l’heure, vous ___ la réponse. | trouverez | trouvez
 En ce moment, ma sœur ___ au téléphone. | parle | parlera
-Lundi prochain, les élèves ___ un musée. | visiteront | visitent
+Lundi prochain, les élèves ___ un musée. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | visiteront | visitent
 Maintenant, je ___ en avance. | suis | serai
-Demain, tu ___ ta chambre. | rangeras | ranges
+Demain, tu ___ ta chambre. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | rangeras | ranges
 -- corrige
-Demain, nous ___ un pique-nique. | organiserons | organisons
+Demain, nous ___ un pique-nique. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | organiserons | organisons
 Chaque jour, le boulanger ___ du pain frais. | fabrique | fabriquera
-L’été prochain, vous ___ dans la mer. | nagerez | nagez
+L’été prochain, vous ___ dans la mer. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | nagerez | nagez
 En ce moment, je ___ mes chaussures. | cherche | chercherai
 Bientôt, les tulipes ___ dans le jardin. | pousseront | poussent
 Tous les soirs, tu ___ tes dents. | brosses | brosseras

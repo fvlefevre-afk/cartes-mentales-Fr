@@ -76,17 +76,17 @@
 -- aide
 une grande ___ | hint=« une » : féminin, une seule. | tour | arbre | bateaux
 un gros ___ | hint=« un » : masculin, un seul. | chien | poule | souris
-des jolies ___ | hint=« des » : plusieurs. | fleurs | fleur | ballon
+les jolies ___ | hint=« les » : plusieurs. | fleurs | fleur | ballon
 une grosse ___ | hint=« une » : féminin, une seule. | vache | cochon | lapins
 un grand ___ | hint=« un » : masculin, un seul. | arbre | maison | fleurs
-des gros ___ | hint=« des » : plusieurs. | camions | camion | tortue
+les gros ___ | hint=« les » : plusieurs. | camions | camion | tortue
 -- seul
 une jolie ___ | robe | bonnet | robes
 un joli ___ | dessin | image | dessins
-des grands ___ | arbres | arbre | table
+les grands ___ | arbres | arbre | table
 une belle ___ | étoile | soleil | étoiles
 un beau ___ | bateau | fusée | bateaux
-des belles ___ | fleurs | fleur | gâteau
+les belles ___ | fleurs | fleur | gâteau
 une ___ maman | gentille | gentil | gentils
 un ___ papi | gentil | gentille | gentilles
 une souris ___ | grise | gris | grises
@@ -98,14 +98,14 @@ une robe ___ | bleue | bleu | bleus
 des poules ___ | noires | noire | noir
 un gros ___ | lapin | tortue | lapins
 une grosse ___ | pomme | melon | pommes
-des ___ crayons | grands | grand | grande
+les ___ crayons | grands | grand | grande
 une ___ tasse | grande | grand | grands
 un ___ loup | gros | grosse | grosses
 -- corrige
-des ___ étoiles | jolies | joli | jolie
+les ___ étoiles | jolies | joli | jolie
 une table ___ | ronde | rond | ronds
 un ballon ___ | rond | ronde | rondes
-des ___ maisons | grandes | grand | grande
+les ___ maisons | grandes | grand | grande
 une ___ vache | grosse | gros | grosses
 un ___ gâteau | bon | bonne | bonnes
 

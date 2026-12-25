@@ -3,6 +3,7 @@ jamais une écriture fausse, la fille et le garçon comme guides). Les formes vi
 Verbes : être, avoir et seize verbes du 1er groupe très fréquents (les mêmes que les fiches du tableau de bord, banques_c_ce1.py).
 Usage : python3 outils/lecons/c_ce1.py [C2-CE1 …]   puis   python3 outils/inserer.py <ids>   (voir CLAUDE.md : cartes-html, integrer_images, classes_cp_ce1)."""
 import os, sys, re, random
+from demos_encore import ENCORE
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(D, '..')); sys.path.insert(0, D)
 sys.path.insert(0, os.path.join(D, '..', '..', '..', 'edl', 'outils', 'c'))
@@ -86,7 +87,7 @@ def faire(c):
     ecrans = []
     for k, titre, qs in plans:
         ex, t = exemples[k]
-        ecrans.append(E(k, PICTO[k] if titre != 'Je m’entraîne encore' else 'coche', titre, GUIDE[k], ind, [(ex, t.capitalize() + '.')], qs[0], qs[1:], cumul=True))
+        ecrans.append(E(k, PICTO[k] if titre != 'Je m’entraîne encore' else 'coche', titre, GUIDE[k], ind, (ENCORE[lid] if titre == 'Je m’entraîne encore' and lid in ENCORE else [(ex, t.capitalize() + '.')]), qs[0], qs[1:], cumul=True))
     sections = [{'id': k, 'nom': t, 'couleur': COUL[col]} for k, t, col, *_ in c['cadres']]
     save(lid, {'id': lid, 'f': 'C', 'lesson': True, 'niveau': niv, 'code': code, 'ceinture': c['belt'], 'titre': c['titre'], 'sous': c['sous']}, sections, ecrans, zones)
 

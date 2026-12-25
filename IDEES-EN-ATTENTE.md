@@ -16,14 +16,14 @@ Rayer ou supprimer une ligne une fois la décision prise.
 - [ ] b) **Indices « Avec aide » qui récitent la règle entière** (V3-CM2, V204-CP et d'autres) : laissés quand c'est la leçon.
 - [x] c) **Au-dessus de la classe** : fait le 25/12/2026 (accord de l'enseignante) pour O3-CP (plus d'imparfait), R403-CE1 (passé composé avec avoir et verbes en -er seulement, comme C5-CE1), C2 et C3 au CE2 (être, avoir et verbes en -er).
 - [x] c bis) **Passé simple au CM1** : fait le 25/12/2026 (accord de l'enseignante) : R401 (exercices et démonstrations) au passé composé, V408 « Ils prenaient. ».
-- [ ] d) **« des jolies boîtes » ou « de jolies boîtes »** (G3-CP, G7, G8-CE1) : la règle soignée est « de » devant l'adjectif.
-- [ ] e) **« demain » avec le présent** (C2, C3) : « Demain, je pars » se dit aussi ; l'exercice attend le futur.
+- [x] d) **« des jolies boîtes »** (G3-CP, G8-CE1) : **Fait le 25/12/2026** (accord de l’enseignante) : « les jolies boîtes » (la règle soignée est « de » devant l'adjectif, trop tôt au CP et au CE1).
+- [x] e) **« demain » avec le présent** (C2, C3) : **Fait le 25/12/2026** (accord de l’enseignante) : la consigne dit « Complète avec le verbe au futur » quand le présent se dirait aussi (demain, la semaine prochaine, dans deux jours…).
 - [x] f) **Même exercice posé deux fois** (C8-CM2, V5-CP, V10-CE1) : fait le 25/12/2026.
-- [ ] f bis) **Démonstration ou petite liste répétée** : 4e démonstration qui répète la première (plusieurs cartes CP et CE1) ; listes fermées reposées d'une série à l'autre (abréviations de V408, mots avec œ d'O305, O405 et O505, « è avant s » d'O7-CE2).
-- [ ] g) **Mots discutables en niveaux de langue** (V14-CE1, V307-CE2) : « extrêmement », « bicyclette », « automobile », « la face », « splendide » donnés comme soutenus.
+- [ ] f bis) **Petite liste répétée** (la 4e démonstration des cartes CP et CE1 a un nouvel exemple depuis le 25/12/2026 : `outils/lecons/demos_encore.py`) ; reste : listes fermées reposées d'une série à l'autre (abréviations de V408, mots avec œ d'O305, O405 et O505, « è avant s » d'O7-CE2).
+- [x] g) **Mots discutables en niveaux de langue** (V14-CE1, V307-CE2, V5-CE2) : **Fait le 25/12/2026** (accord de l’enseignante) : remplacés (un destrier, se vêtir, se méprendre, secourir, dissimuler…). Avant : « extrêmement », « bicyclette », « automobile », « la face », « splendide » donnés comme soutenus.
 - [ ] h) **Sens figuré discutable** (V306-CE2) : « rouge de colère », « vert de peur ».
-- [ ] i) **Détails d'orthographe** : O10 « trois noms seulement » en -œur (il y a aussi « rancœur ») ; O12 « assidûment » (sans accent depuis 1990) ; « gymnase » dans O4-CP (y pas dans la règle) ; « ficelle » dans C406 ; O2 « corps » / « corporel » ; O2-CP « banc » / « banquette ».
-- [ ] j) **Vocabulaire** : V5 « la froideur » comme contraire de la chaleur ; V7-CE1 « une fleuristerie » (rare) ; V4 « dos → dossier », « pain → panier » (lien peu visible) ; V1 « vêtement → chaussure » ; R407 (CM1) « En quoi se ressemblent-ils ? ».
+- [ ] i) **Détails d'orthographe** : (O10 en -œur : fait le 25/12/2026, « un nom en œur à mémoriser ») ; O12 « assidûment » (sans accent depuis 1990) ; « gymnase » dans O4-CP (y pas dans la règle) ; « ficelle » dans C406 ; O2 « corps » / « corporel » ; O2-CP « banc » / « banquette ».
+- [ ] j) **Vocabulaire** : (V5 « la froideur » et V7-CE1 « une fleuristerie » : faits le 25/12/2026) ; V4 « dos → dossier », « pain → panier » (lien peu visible) ; V1 « vêtement → chaussure » ; R407 (CM1) « En quoi se ressemblent-ils ? ».
 
 ## Cartes d'écriture (23/12/2026)
 

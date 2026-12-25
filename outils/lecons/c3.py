@@ -50,7 +50,7 @@ ecrans = [
     ('Demain, [Léa] danser§a§.', 'demain : futur'),
     ('Autrefois, [Léa] dans§ait§.', 'autrefois : imparfait')],
    Q('Autrefois, il ___ souvent.', ['neigeait', 'neige', 'neigera'], 'Autrefois : l’imparfait.', 'Complète avec le bon temps.', fill='t'),
-   [Q('Demain, nous ___ à vélo.', ['roulerons', 'roulions', 'roulons'], 'Demain : le futur.', 'Complète avec le bon temps.', fill='t'),
+   [Q('Demain, nous ___ à vélo.', ['roulerons', 'roulions', 'roulons'], 'Demain : le futur.', 'Complète avec le verbe au futur.', fill='t'),
     Q('En ce moment, tu ___ .', ['chantes', 'chantais', 'chanteras'], 'En ce moment : le présent.', 'Complète avec le bon temps.', fill='t')]),
  E('term', 'tableau', 'Les terminaisons de l’imparfait', 'boy', 'Les mêmes terminaisons pour tous les verbes.',
    ['[je] chant§ais§ · [tu] chant§ais§ · [il] chant§ait§',

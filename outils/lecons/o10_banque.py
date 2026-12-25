@@ -33,16 +33,16 @@ ECRAN_EXC = [Q('le l___', 'eurre', ['eur', 'eure'], 'Une exception : le leurre.'
              C('Quel nom s’écrit -eur, sans e ?', 'la largeur', 'l’heure', 'la demeure', 'L’heure et la demeure sont des exceptions.'),
              C('Quel nom s’écrit -eur, sans e ?', 'la douceur', 'le beurre', 'l’heure', 'Le beurre et l’heure sont des exceptions.')]
 QO = 'Quel nom s’écrit avec œur ?'
-ECRAN_COEUR = [Q('J’ai mal au c___r.', 'œu', ['eu'], 'Un des trois noms en œur : le cœur.', 'Complète avec les bonnes lettres.'),
-               Q('Ma s___r a huit ans.', 'œu', ['eu'], 'Un des trois noms en œur : la sœur.', 'Complète avec les bonnes lettres.'),
-               Q('Le ch___r chante à l’église.', 'œu', ['eu'], 'Un des trois noms en œur : le chœur.', 'Complète avec les bonnes lettres.'),
-               Q('Je connais ma poésie par c___r.', 'œu', ['eu'], 'Un des trois noms en œur : le cœur.', 'Complète avec les bonnes lettres.'),
-               Q('Mon frère et ma s___r jouent dehors.', 'œu', ['eu'], 'Un des trois noms en œur : la sœur.', 'Complète avec les bonnes lettres.'),
+ECRAN_COEUR = [Q('J’ai mal au c___r.', 'œu', ['eu'], 'Un nom en œur à mémoriser : le cœur.', 'Complète avec les bonnes lettres.'),
+               Q('Ma s___r a huit ans.', 'œu', ['eu'], 'Un nom en œur à mémoriser : la sœur.', 'Complète avec les bonnes lettres.'),
+               Q('Le ch___r chante à l’église.', 'œu', ['eu'], 'Un nom en œur à mémoriser : le chœur.', 'Complète avec les bonnes lettres.'),
+               Q('Je connais ma poésie par c___r.', 'œu', ['eu'], 'Un nom en œur à mémoriser : le cœur.', 'Complète avec les bonnes lettres.'),
+               Q('Mon frère et ma s___r jouent dehors.', 'œu', ['eu'], 'Un nom en œur à mémoriser : la sœur.', 'Complète avec les bonnes lettres.'),
                C(QO, 'la sœur', 'la peur', 'la fleur', 'Je mémorise : cœur, sœur, chœur.'), C(QO, 'le cœur', 'le moteur', 'le bonheur', 'Je mémorise : cœur, sœur, chœur.'),
                C(QO, 'le chœur', 'le chanteur', 'le malheur', 'Je mémorise : cœur, sœur, chœur.'),
                C('Combien de noms s’écrivent avec œur ?', 'trois : cœur, sœur, chœur', 'un seul : cœur', 'beaucoup', 'Je les mémorise.')]
 R_EUR = 'Parce qu’un nom en « eur » s’écrit -eur, sans e.'
-R_X, R_O, R_C, R_L = 'Parce que c’est une exception.', 'Parce que c’est un des trois noms en œur.', 'Parce que le mot est court.', 'Parce que le mot est long.'
+R_X, R_O, R_C, R_L = 'Parce que c’est une exception.', 'Parce que c’est un nom en œur à mémoriser.', 'Parce que le mot est court.', 'Parce que le mot est long.'
 def P(mot, fin, bon, a, b, hint): return C('Pourquoi %s dans « %s » ?' % (fin, mot), bon, a, b, hint)
 ECRAN_PROUVE = [P('largeur', '-eur', R_EUR, R_X, R_C, 'Pas une exception.'), P('douceur', '-eur', R_EUR, R_X, R_L, 'Pas une exception.'),
                 P('moteur', '-eur', R_EUR, R_O, R_C, 'Pas une exception.'),

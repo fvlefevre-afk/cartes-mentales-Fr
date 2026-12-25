@@ -28,7 +28,7 @@
 — | ask=Mot-étiquette : un cahier, un crayon, un taille-crayon, une gomme | les fournitures scolaires | les jouets | les métiers
 — | ask=Mot-étiquette : un marteau, une pince, un râteau, une pelle | les outils | les parties du corps | les magasins
 -- corrige
-— | ask=Mot-étiquette : une librairie, une épicerie, une fleuristerie, une boulangerie | les magasins | les poissons | les outils
+— | ask=Mot-étiquette : une librairie, une épicerie, une pâtisserie, une boulangerie | les magasins | les poissons | les outils
 — | ask=Mot-étiquette : le dos, la tête, le ventre, la jambe | les parties du corps | les pièces de la maison | les instruments de musique
 — | ask=Mot-étiquette : une bague, un bracelet, une gourmette, une montre | les bijoux | les outils | les boissons
 — | ask=Mot-étiquette : le jeudi, le vendredi, le mercredi, le mardi | les jours de la semaine | les couleurs | les desserts
@@ -42,7 +42,7 @@
 — | ask=Quel est l’intrus ? une pince, un tournevis, une pelle, un bracelet | hint=Les autres sont des outils. | un bracelet | une pince | un tournevis
 — | ask=Quel est l’intrus ? le sarrasin, l’orge, le riz, un tournesol | hint=Les autres sont des céréales. | un tournesol | le sarrasin | le riz
 — | ask=Quel est l’intrus ? une corde à sauter, un château, un ballon, des billes | hint=Les autres sont des jouets. | un château | une corde à sauter | des billes
-— | ask=Quel est l’intrus ? une pharmacie, une épicerie, le plomb, une fleuristerie | hint=Les autres sont des magasins. | le plomb | une épicerie | une pharmacie
+— | ask=Quel est l’intrus ? une pharmacie, une épicerie, le plomb, une pâtisserie | hint=Les autres sont des magasins. | le plomb | une épicerie | une pharmacie
 -- seul
 — | ask=Quel est l’intrus ? le violet, le noir, une tulipe, le blanc | une tulipe | le noir | le violet
 — | ask=Quel est l’intrus ? une vache, le fer, une chèvre, un mouton | le fer | un mouton | une chèvre
@@ -141,7 +141,7 @@
 -- corrige
 — | ask=Mot-étiquette : une trousse, une gomme, une règle, un crayon | les fournitures scolaires | les animaux sauvages | les fleurs
 — | ask=Mot-étiquette : une pelle, un marteau, une scie, une pince | les outils | les animaux de la ferme | les arbres
-— | ask=Mot-étiquette : une boucherie, une fleuristerie, une boulangerie, une poissonnerie | les magasins | les couleurs | les desserts
+— | ask=Mot-étiquette : une boucherie, une pâtisserie, une boulangerie, une poissonnerie | les magasins | les couleurs | les desserts
 — | ask=Mot-étiquette : le ventre, le pied, le dos, le bras | les parties du corps | les insectes | les céréales
 — | ask=Mot-étiquette : une montre, une bague, une broche, un collier | les bijoux | les fournitures scolaires | les métiers
 — | ask=Mot-étiquette : le mardi, le mercredi, le samedi, le lundi | les jours de la semaine | les bijoux | les arbres

@@ -50,7 +50,7 @@ ecrans = [
  E('form', 'liste', 'Présent ou futur ?', 'girl', 'Je regarde les mots qui disent quand.',
    [('Aujourd’hui, [Tom] mang§e§.', 'aujourd’hui : présent'),
     ('Demain, [Tom] manger§a§.', 'demain : futur')],
-   Q('Demain, Léa ___ un livre.', ['lira', 'lit'], 'Demain : le futur.', 'Complète avec le bon temps.', fill='t'),
+   Q('Demain, Léa ___ un livre.', ['lira', 'lit'], 'Demain : le futur.', 'Complète avec le verbe au futur.', fill='t'),
    [Q('En ce moment, il ___ .', ['dort', 'dormira'], 'En ce moment : le présent.', 'Complète avec le bon temps.', fill='t')]),
  E('term', 'tableau', 'Les terminaisons du futur', 'boy', 'Toujours un r avant la terminaison : c’est la marque du futur.',
    ['[je] chanter§ai§ · [tu] chanter§as§ · [il] chanter§a§',

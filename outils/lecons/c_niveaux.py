@@ -87,7 +87,8 @@ def XPS(v, t, p, lvl, k, other, ask=None):  # le bon temps : forme du temps voul
     adv = ADV[t][1 if cm else 0][k % 4]; compl = COMPL[v][1 if cm else 0]
     bon = forme(v, t, p, gen) 
     mal = [forme(v, o, p, gen) for o in other]
-    return C(phr(adv, s, bon, compl), ask or 'Complète avec le bon temps.', bon, mal, 'Je regarde les mots qui disent quand.', 't' if t in ('pr', 'fu', 'im') else 'v')
+    fut = t == 'fu' and 'pr' in other and not ask  # « Demain, je pars » se dit aussi : la consigne demande le futur
+    return C(phr(adv, s, bon, compl), ask or ('Complète avec le verbe au futur.' if fut else 'Complète avec le bon temps.'), bon, mal, 'Au futur : le r, puis la terminaison.' if fut else 'Je regarde les mots qui disent quand.', 't' if t in ('pr', 'fu', 'im') else 'v')
 def XQ(v, t, p, lvl, k, options):  # quel temps ?
     cm = lvl >= 3
     s, gen = sujet(p, lvl, k)
