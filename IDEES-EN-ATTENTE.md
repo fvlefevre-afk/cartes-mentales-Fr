@@ -24,6 +24,7 @@ Rayer ou supprimer une ligne une fois la décision prise.
 - [ ] h) **Sens figuré discutable** (V306-CE2) : « rouge de colère », « vert de peur ».
 - [ ] i) **Détails d'orthographe** : (O10 en -œur : fait le 25/12/2026, « un nom en œur à mémoriser ») ; O12 « assidûment » (sans accent depuis 1990) ; « gymnase » dans O4-CP (y pas dans la règle) ; « ficelle » dans C406 ; O2 « corps » / « corporel » ; O2-CP « banc » / « banquette ».
 - [ ] j) **Vocabulaire** : (V5 « la froideur » et V7-CE1 « une fleuristerie » : faits le 25/12/2026) ; V4 « dos → dossier », « pain → panier » (lien peu visible) ; V1 « vêtement → chaussure » ; R407 (CM1) « En quoi se ressemblent-ils ? ».
+- [ ] k) **« Relis la phrase » remplacé par une vraie explication** : fait au CE1 en vocabulaire le 25/12/2026 (V8, V9, V11, V13, V18 : `outils/pourquoi/regles-61` et `regles-62`) ; restent environ 2 550 messages : vocabulaire du CP, du CE2, du CM1 et du CM2, puis un peu d'orthographe et de grammaire.
 
 ## Cartes d'écriture (23/12/2026)
 
