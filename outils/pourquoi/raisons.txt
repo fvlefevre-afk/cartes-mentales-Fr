@@ -916,7 +916,7 @@ im | mal | mal- ne se met pas devant ce mot.
 mal | in | in- ne se met pas devant ce mot. Pense à « malpropre ».
 mal | im | im- s’écrit devant m, b ou p. Regarde la première lettre du mot.
 mal | dé | dé- veut dire « enlever » ou « défaire » : il se met surtout devant un verbe.
-dés | mal | mal- ne se met pas devant ce mot. Pense à une chambre mal rangée.
-dés | in | in- ne se met pas devant ce mot. Pense à une chambre mal rangée.
+dés | mal | mal- ne se met pas devant ce mot. Pense à « désagréable ».
+dés | in | in- ne se met pas devant ce mot. Pense à « désagréable ».
 il | in | Devant un l, le n devient l.
 il | im | im- s’écrit devant m, b ou p. Ici, le mot commence par l.
