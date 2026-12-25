@@ -1,11 +1,11 @@
 == Début du mot | ch | ask=Complète : consonne simple ou double ? | fill=hl | hint=Après a-, la consonne se double.
 -- aide
-a___orter | hint=Le mot commence par a-. | pp | p
-a___laudir | hint=Le mot commence par a-. | pp | p
-a___rocher | hint=Le mot commence par a-. | cc | c
-une a___iche | hint=Le mot commence par a-. | ff | f
-a___umer | hint=Le mot commence par a-. | ll | l
-a___oser | hint=Le mot commence par a-. | rr | r
+a___orter | hint=Regarde la première lettre du mot. | pp | p
+a___laudir | hint=Par quelle lettre commence le mot ? | pp | p
+a___rocher | hint=Le trou suit le a- du début. | cc | c
+une a___iche | hint=Que fait la consonne après a- ? | ff | f
+a___umer | hint=Le mot commence par a-. Et ensuite ? | ll | l
+a___oser | hint=La consonne après a- : une ou deux ? | rr | r
 -- seul
 a___rendre | pp | p
 a___rouver | pp | p
@@ -37,12 +37,12 @@ attirer | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commen
 
 == e-, o-, com- | ch | ask=Complète : consonne simple ou double ? | fill=hl | hint=e-, o-, com- : la consonne se double.
 -- aide
-e___acer | hint=Le mot commence par e-. | ff | f
-e___ayer | hint=Le mot commence par e-. | ss | s
-o___uper | hint=Le mot commence par o-. | cc | c
-co___encer | hint=Le mot commence par com-. | mm | m
-e___ener | hint=Le mot commence par e-. | mm | m
-une o___asion | hint=Le mot commence par o-. | cc | c
+e___acer | hint=Regarde la première lettre du mot. | ff | f
+e___ayer | hint=Que fait la consonne après e- ? | ss | s
+o___uper | hint=Par quelle lettre commence le mot ? | cc | c
+co___encer | hint=Le mot commence par com- : combien de m ? | mm | m
+e___ener | hint=Le mot commence par e-. Et ensuite ? | mm | m
+une o___asion | hint=Que fait la consonne après o- ? | cc | c
 -- seul
 un e___et | ff | f
 e___rayer | ff | f
@@ -74,12 +74,12 @@ essorer | fill= | ask=Pourquoi une consonne double dans ce mot ? | Le mot commen
 
 == Quelques exceptions | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Une exception : une seule consonne.
 -- aide
-a___aiser | p | pp
-un a___ome | t | tt
-une a___arme | l | ll
-une a___ande | m | mm
-un a___imal | n | nn
-un o___age | r | rr
+a___aiser | hint=Pense à « la paix » : mot à mémoriser. | p | pp
+un a___ome | hint=Tous les mots en a- doublent-ils ? Non. | t | tt
+une a___arme | hint=Ce mot suit-il la règle de a- ? | l | ll
+une a___ande | hint=Un fruit sec : c’est un mot à mémoriser. | m | mm
+un a___imal | hint=Pense à « un animateur ». | n | nn
+un o___age | hint=Éclairs et tonnerre : un mot à mémoriser. | r | rr
 -- seul
 a___euré | p | pp
 a___latir | p | pp
@@ -185,12 +185,12 @@ un collage | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot
 
 == Je prouve | ch | hint=Je regarde le début du mot ou sa famille.
 -- aide
-applaudir | hint=Il commence par a-. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
-commencer | hint=Il commence par com-. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
-une alarme | hint=Je mémorise ce mot. | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
-la sonnerie | hint=Je pense à sonner. | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
-effacer | hint=Il commence par e-. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
-attraper | hint=Il commence par a-. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+applaudir | hint=Regarde le début du mot. | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
+commencer | hint=Quelles sont les trois premières lettres ? | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+une alarme | hint=« alarme » suit-il la règle de a- ? | ask=Pourquoi une seule consonne dans ce mot ? | C’est une exception : une seule consonne. | Le mot commence par a- : la consonne se double. | Un mot de la même famille a la consonne doublée.
+la sonnerie | hint=Que fait une sonnerie ? | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+effacer | hint=Par quelle lettre commence « effacer » ? | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par e-, o- ou com- : la consonne se double. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
+attraper | hint=Regarde la première lettre de « attraper ». | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
 -- seul
 accrocher | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.
 allumer | ask=Pourquoi une consonne double dans ce mot ? | Le mot commence par a- : la consonne se double. | Le mot commence par e-, o- ou com- : la consonne se double. | C’est une exception : une seule consonne.

@@ -1,11 +1,11 @@
 == Plus que sujet + verbe | sv
 -- aide
-Ce soir, [mon oncle] (répare) la barrière au fond du jardin.
-Dans la forêt, [les bûcherons] (coupent) des arbres.
-Le dimanche, [ma grand-mère] (prépare) une tarte aux prunes.
-Hier, [nous] (avons visité) un château avec nos cousins.
-Sur la plage, [les enfants] (construisent) un château de sable.
-Pendant la récréation, [Nina] (prête) sa corde à sauter à son amie.
+json: {"p": "Ce soir, [mon oncle] (répare) la barrière au fond du jardin.", "tasks": [{"click": "s", "hint": "Qui travaille au fond du jardin ?"}, {"click": "v", "hint": "Dis « Hier, mon oncle… » : quel mot change ?"}]}
+json: {"p": "Dans la forêt, [les bûcherons] (coupent) des arbres.", "tasks": [{"click": "s", "hint": "Qui s’occupe des arbres ?"}, {"click": "v", "hint": "Que font les bûcherons ?"}]}
+json: {"p": "Le dimanche, [ma grand-mère] (prépare) une tarte aux prunes.", "tasks": [{"click": "s", "hint": "Qui s’occupe de la tarte ?"}, {"click": "v", "hint": "Dis « Demain, elle… » : quel mot change ?"}]}
+json: {"p": "Hier, [nous] (avons visité) un château avec nos cousins.", "tasks": [{"click": "s", "hint": "Qui est allé au château ?"}, {"click": "v", "hint": "Ici, le verbe a deux mots."}]}
+json: {"p": "Sur la plage, [les enfants] (construisent) un château de sable.", "tasks": [{"click": "s", "hint": "Qui joue sur la plage ?"}, {"click": "v", "hint": "Que font les enfants avec le sable ?"}]}
+json: {"p": "Pendant la récréation, [Nina] (prête) sa corde à sauter à son amie.", "tasks": [{"click": "s", "hint": "À qui est la corde à sauter ?"}, {"click": "v", "hint": "Dis « Demain, Nina… » : quel mot change ?"}]}
 -- seul
 Chaque été, [mes parents] (louent) une maison à la campagne.
 [Le marchand] (vend) des fruits et des légumes au marché.
@@ -36,12 +36,12 @@ Au cinéma, [nous] (avons vu) un dessin animé.
 Près de la fontaine, [deux pigeons] (picorent) des miettes.
 == Ce qui s’ajoute au sujet et au verbe | ch | ask=Quels groupes ne sont ni le sujet ni le verbe ? | hint=Je trouve d’abord le sujet et le verbe : ce qui reste, ce sont les compléments.
 -- aide
-Ce midi, Nina déguste une salade. | Ce midi, une salade | Nina, déguste | Nina, une salade
-Mon oncle repeint sa cuisine en été. | sa cuisine, en été | Mon oncle, repeint | Mon oncle, sa cuisine
-Au parc, les chiens courent après la balle. | Au parc, après la balle | les chiens, courent | les chiens, après la balle
-Samedi, Hugo nettoie son vélo. | Samedi, son vélo | Hugo, nettoie | Hugo, son vélo
-Le maître corrige les cahiers à son bureau. | les cahiers, à son bureau | Le maître, corrige | Le maître, les cahiers
-Dans le pré, les vaches broutent l’herbe. | Dans le pré, l’herbe | les vaches, broutent | les vaches, l’herbe
+Ce midi, Nina déguste une salade. | hint=Barre « Nina » et le verbe : que reste-t-il ? | Ce midi, une salade | Nina, déguste | Nina, une salade
+Mon oncle repeint sa cuisine en été. | hint=Que repeint-il ? Quand ? | sa cuisine, en été | Mon oncle, repeint | Mon oncle, sa cuisine
+Au parc, les chiens courent après la balle. | hint=Où courent-ils ? Après quoi ? | Au parc, après la balle | les chiens, courent | les chiens, après la balle
+Samedi, Hugo nettoie son vélo. | hint=Trouve d’abord qui fait l’action. | Samedi, son vélo | Hugo, nettoie | Hugo, son vélo
+Le maître corrige les cahiers à son bureau. | hint=Que corrige-t-il ? Où ? | les cahiers, à son bureau | Le maître, corrige | Le maître, les cahiers
+Dans le pré, les vaches broutent l’herbe. | hint=Barre « les vaches » et le verbe. | Dans le pré, l’herbe | les vaches, broutent | les vaches, l’herbe
 -- seul
 Le matin, maman boit un café. | Le matin, un café | maman, boit | maman, un café
 Ma voisine promène son chien au bord du lac. | son chien, au bord du lac | Ma voisine, promène | Ma voisine, son chien
@@ -72,12 +72,12 @@ Cet après-midi, nous peignons des masques. | Cet après-midi, des masques | nou
 Les oiseaux construisent leur nid au printemps. | leur nid, au printemps | Les oiseaux, construisent | Les oiseaux, leur nid
 == Groupe sujet, groupe verbal | ch
 -- aide
-Mon oncle répare la voiture. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | répare la voiture | Mon oncle | la voiture
-La fillette dessine un soleil. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | La fillette | dessine | un soleil
-Les pompiers éteignent le feu. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | éteignent le feu | Les pompiers | le feu
-Le boulanger prépare le pain. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | Le boulanger | prépare | le pain
-Ma grand-mère tricote une écharpe. | ask=Quel est le groupe verbal ? | hint=Le verbe et ce qui le suit. | tricote une écharpe | Ma grand-mère | une écharpe
-Les vaches broutent l’herbe. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | Les vaches | broutent | l’herbe
+Mon oncle répare la voiture. | ask=Quel est le groupe verbal ? | hint=Que dit-on de mon oncle ? | répare la voiture | Mon oncle | la voiture
+La fillette dessine un soleil. | ask=Quel est le groupe sujet ? | hint=Qui dessine ? | La fillette | dessine | un soleil
+Les pompiers éteignent le feu. | ask=Quel est le groupe verbal ? | hint=Que font les pompiers ? | éteignent le feu | Les pompiers | le feu
+Le boulanger prépare le pain. | ask=Quel est le groupe sujet ? | hint=Qui s’occupe du pain ? | Le boulanger | prépare | le pain
+Ma grand-mère tricote une écharpe. | ask=Quel est le groupe verbal ? | hint=Trouve le verbe, puis garde la suite. | tricote une écharpe | Ma grand-mère | une écharpe
+Les vaches broutent l’herbe. | ask=Quel est le groupe sujet ? | hint=De quels animaux parle-t-on ? | Les vaches | broutent | l’herbe
 -- seul
 Le facteur apporte une lettre. | ask=Quel est le groupe verbal ? | apporte une lettre | Le facteur | une lettre
 Mes cousins construisent une cabane. | ask=Quel est le groupe sujet ? | Mes cousins | construisent | une cabane
@@ -108,12 +108,12 @@ Les poules picorent des graines. | ask=Quel est le groupe verbal ? | hint=Le ver
 Le vent souffle très fort. | ask=Quel est le groupe sujet ? | hint=De qui parle-t-on ? | Le vent | souffle | très fort
 == Je déplace | ch | ask=Quelle phrase déplace bien le complément ? | hint=Le complément circonstanciel peut changer de place.
 -- aide
-Nina dessine dans sa chambre. | Dans sa chambre, Nina dessine. | Nina dans sa chambre dessine. | Dessine Nina dans sa chambre.
-Le bus arrive à huit heures. | À huit heures, le bus arrive. | Le bus à huit heures arrive. | Arrive le bus à huit heures.
-Nous dînons sur la terrasse. | Sur la terrasse, nous dînons. | Nous sur la terrasse dînons. | Dînons nous sur la terrasse.
-Papa lave la voiture le samedi. | Le samedi, papa lave la voiture. | Papa le samedi lave la voiture. | La voiture, papa lave le samedi.
-Les lapins mangent des carottes dans le clapier. | Dans le clapier, les lapins mangent des carottes. | Les lapins dans le clapier mangent des carottes. | Des carottes, les lapins mangent dans le clapier.
-Ma sœur fait du vélo après l’école. | Après l’école, ma sœur fait du vélo. | Ma sœur après l’école fait du vélo. | Du vélo, ma sœur fait après l’école.
+Nina dessine dans sa chambre. | hint=Où dessine-t-elle ? Mets ce groupe au début. | Dans sa chambre, Nina dessine. | Nina dans sa chambre dessine. | Dessine Nina dans sa chambre.
+Le bus arrive à huit heures. | hint=Quel groupe dit l’heure ? | À huit heures, le bus arrive. | Le bus à huit heures arrive. | Arrive le bus à huit heures.
+Nous dînons sur la terrasse. | hint=Cherche la virgule après le lieu. | Sur la terrasse, nous dînons. | Nous sur la terrasse dînons. | Dînons sur la terrasse nous.
+Papa lave la voiture le samedi. | hint=Garde « papa lave la voiture » dans l’ordre. | Le samedi, papa lave la voiture. | Papa le samedi lave la voiture. | La voiture, papa lave le samedi.
+Les lapins mangent des carottes dans le clapier. | hint=Quel groupe dit où sont les lapins ? | Dans le clapier, les lapins mangent des carottes. | Les lapins dans le clapier mangent des carottes. | Des carottes, les lapins mangent dans le clapier.
+Ma sœur fait du vélo après l’école. | hint=Quel groupe dit quand ? Cherche-le au début. | Après l’école, ma sœur fait du vélo. | Ma sœur après l’école fait du vélo. | Du vélo, ma sœur fait après l’école.
 -- seul
 Le chien dort sous la table. | Sous la table, le chien dort. | Le chien sous la table dort. | Dort le chien sous la table.
 Hugo joue du piano le mercredi. | Le mercredi, Hugo joue du piano. | Hugo le mercredi joue du piano. | Du piano, Hugo joue le mercredi.
@@ -144,12 +144,12 @@ Le marchand installe son stand au marché. | Au marché, le marchand installe so
 Ma cousine arrive lundi. | Lundi, ma cousine arrive. | Ma cousine lundi arrive. | Arrive ma cousine lundi.
 == Je supprime, j’ajoute | ch
 -- aide
-Papa lit le journal dans le salon. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | dans le salon | Papa | Papa lit le journal
-— | ask=Quelle phrase est enrichie ? | hint=On a ajouté des mots : elle est plus précise. | La grande maison blanche brille au soleil. | La maison brille.
-Hier, Tom a mangé une pomme. | ask=Quel mot peut-on supprimer ? | hint=La phrase doit garder son sens. | Hier | Tom | a mangé
-Le soir, ma sœur prend un bain. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | Le soir | ma sœur | prend
-— | ask=Quelle phrase est enrichie ? | hint=On a ajouté des mots : elle est plus précise. | Le jeune lapin gris saute très vite. | Le lapin saute.
-Les canards nagent sur l’étang. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | sur l’étang | Les canards | nagent
+Papa lit le journal dans le salon. | ask=Quel groupe peut-on supprimer ? | hint=Quel groupe dit où ? | dans le salon | Papa | Papa lit le journal
+— | ask=Quelle phrase est enrichie ? | hint=Compte les mots de chaque phrase. | La grande maison blanche brille au soleil. | La maison brille.
+Hier, Tom a mangé une pomme. | ask=Quel mot peut-on supprimer ? | hint=Qui a mangé ? Garde ce mot. | Hier | Tom | a mangé
+Le soir, ma sœur prend un bain. | ask=Quel groupe peut-on supprimer ? | hint=Quel groupe dit quand ? | Le soir | ma sœur | prend
+— | ask=Quelle phrase est enrichie ? | hint=Laquelle décrit le mieux le lapin ? | Le jeune lapin gris saute très vite. | Le lapin saute.
+Les canards nagent sur l’étang. | ask=Quel groupe peut-on supprimer ? | hint=Essaie d’enlever un groupe, puis relis. | sur l’étang | Les canards | nagent
 -- seul
 Mon cousin joue au foot avec ses amis. | ask=Quel groupe peut-on supprimer ? | avec ses amis | Mon cousin | Mon cousin joue
 Le dimanche, nous allons au marché. | ask=Quel groupe peut-on supprimer ? | Le dimanche | nous | nous allons au marché
@@ -180,12 +180,12 @@ Le soleil se couche derrière la colline. | ask=Quel groupe peut-on supprimer ? 
 En hiver, les ours dorment. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | En hiver | les ours | dorment
 == Je remplace | ch
 -- aide
-Le facteur passe. | ask=Je remplace le groupe sujet par un pronom : | hint=« le facteur » : masculin singulier. | Il passe. | Elle passe. | Ils passent.
-La voisine arrose. | ask=Je remplace le groupe sujet par un pronom : | hint=« la voisine » : féminin singulier. | Elle arrose. | Il arrose. | Elles arrosent.
-Les garçons courent. | ask=Je remplace le groupe sujet par un pronom : | hint=« les garçons » : masculin pluriel. | Ils courent. | Elles courent. | Il court.
-Les fleurs poussent. | ask=Je remplace le groupe sujet par un pronom : | hint=« les fleurs » : féminin pluriel. | Elles poussent. | Ils poussent. | Elle pousse.
-Mon oncle chante. | ask=Je remplace le groupe sujet par un pronom : | hint=« mon oncle » : masculin singulier. | Il chante. | Elle chante. | Ils chantent.
-Ma tante cuisine. | ask=Je remplace le groupe sujet par un pronom : | hint=« ma tante » : féminin singulier. | Elle cuisine. | Il cuisine. | Elles cuisinent.
+Le facteur passe. | ask=Je remplace le groupe sujet par un pronom : | hint=« Le facteur » : masculin ou féminin ? | Il passe. | Elle passe. | Ils passent.
+La voisine arrose. | ask=Je remplace le groupe sujet par un pronom : | hint=« La voisine » : masculin ou féminin ? | Elle arrose. | Il arrose. | Elles arrosent.
+Les garçons courent. | ask=Je remplace le groupe sujet par un pronom : | hint=« Les garçons » : un seul ou plusieurs ? | Ils courent. | Elles courent. | Il court.
+Les fleurs poussent. | ask=Je remplace le groupe sujet par un pronom : | hint=« Une fleur » : masculin ou féminin ? | Elles poussent. | Ils poussent. | Elle pousse.
+Mon oncle chante. | ask=Je remplace le groupe sujet par un pronom : | hint=De qui parle-t-on : un homme, une femme ? | Il chante. | Elle chante. | Ils chantent.
+Ma tante cuisine. | ask=Je remplace le groupe sujet par un pronom : | hint=« Ma tante » : une seule ou plusieurs ? | Elle cuisine. | Il cuisine. | Elles cuisinent.
 -- seul
 Le train arrive. | ask=Je remplace le groupe sujet par un pronom : | Il arrive. | Elle arrive. | Ils arrivent.
 La pluie tombe. | ask=Je remplace le groupe sujet par un pronom : | Elle tombe. | Il tombe. | Elles tombent.
@@ -216,12 +216,12 @@ Le loup hurle. | ask=Je remplace le groupe sujet par un pronom : | hint=« le lo
 Les pompiers sortent. | ask=Je remplace le groupe sujet par un pronom : | hint=« les pompiers » : masculin pluriel. | Ils sortent. | Elles sortent. | Il sort.
 == La virgule | ch | ask=Pourquoi y a-t-il une virgule ? | hint=En début de phrase, le complément circonstanciel est suivi d’une virgule.
 -- aide
-Ce soir, nous irons au cinéma. | Elle suit le complément « Ce soir ». | Elle sépare le sujet « nous » et le verbe « irons ». | Elle termine la phrase.
-Sur la plage, les enfants courent. | Elle sépare le complément « Sur la plage », placé au début. | Elle sépare le sujet « les enfants » et le verbe « courent ». | Elle termine la phrase.
-Pendant la nuit, il a neigé. | Elle sépare le complément « Pendant la nuit », placé au début. | Elle sépare le sujet « il » et le verbe « a neigé ». | Elle termine la phrase.
-Au marché, maman achète des fruits. | Elle suit le complément « Au marché ». | Elle sépare le sujet « maman » et le verbe « achète ». | Elle termine la phrase.
-Chaque dimanche, papi fait des crêpes. | Elle suit le complément « Chaque dimanche ». | Elle sépare le sujet « papi » et le verbe « fait ». | Elle termine la phrase.
-Dans la classe, les élèves lisent. | Elle sépare le complément « Dans la classe », placé au début. | Elle sépare le sujet « les élèves » et le verbe « lisent ». | Elle termine la phrase.
+Ce soir, nous irons au cinéma. | hint=Que disent les mots avant la virgule ? | Elle suit le complément « Ce soir ». | Elle sépare le sujet « nous » et le verbe « irons ». | Elle termine la phrase.
+Sur la plage, les enfants courent. | hint=Qu’y a-t-il juste avant la virgule ? | Elle sépare le complément « Sur la plage », placé au début. | Elle sépare le sujet « les enfants » et le verbe « courent ». | Elle termine la phrase.
+Pendant la nuit, il a neigé. | hint=« Il » est-il avant ou après la virgule ? | Elle sépare le complément « Pendant la nuit », placé au début. | Elle sépare le sujet « il » et le verbe « a neigé ». | Elle termine la phrase.
+Au marché, maman achète des fruits. | hint=Essaie de mettre « au marché » à la fin. | Elle suit le complément « Au marché ». | Elle sépare le sujet « maman » et le verbe « achète ». | Elle termine la phrase.
+Chaque dimanche, papi fait des crêpes. | hint=Quand papi fait-il des crêpes ? | Elle suit le complément « Chaque dimanche ». | Elle sépare le sujet « papi » et le verbe « fait ». | Elle termine la phrase.
+Dans la classe, les élèves lisent. | hint=La virgule est-elle au début ou à la fin ? | Elle sépare le complément « Dans la classe », placé au début. | Elle sépare le sujet « les élèves » et le verbe « lisent ». | Elle termine la phrase.
 -- seul
 L’été dernier, nous sommes allés à la mer. | Elle sépare le complément « L’été dernier », placé au début. | Elle sépare le sujet « nous » et le verbe « sommes allés ». | Elle termine la phrase.
 Après l’école, Hugo fait ses devoirs. | Elle suit le complément « Après l’école ». | Elle sépare le sujet « Hugo » et le verbe « fait ». | Elle termine la phrase.

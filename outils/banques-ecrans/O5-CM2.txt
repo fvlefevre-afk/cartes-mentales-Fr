@@ -1,11 +1,11 @@
 == J’écris g | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-un ___âteau | hint=Après, il y a un â : g. | g | gu | ge
-un ___orille | hint=Après, il y a un o : g. | g | gu | ge
-un lé___ume | hint=Après, il y a un u : g. | g | gu | ge
-le ___oûter | hint=Après, il y a un o : g. | g | gu | ge
-une ___outte | hint=Après, il y a un o : g. | g | gu | ge
-une ba___arre | hint=Après, il y a un a : g. | g | gu | ge
+un ___âteau | hint=Regarde la lettre après le trou. | g | gu | ge
+un ___orille | hint=Le trou est devant un o : faut-il un u ? | g | gu | ge
+un lé___ume | hint=Devant u, faut-il ajouter une lettre ? | g | gu | ge
+le ___oûter | hint=Quelle voyelle vient après le trou ? | g | gu | ge
+une ___outte | hint=Devant o, le g seul se lit-il « j » ? | g | gu | ge
+une ba___arre | hint=Le trou est devant un a. | g | gu | ge
 -- seul
 un ___amin | g | gu | ge
 une ___alette | g | gu | ge
@@ -36,12 +36,12 @@ une gamme | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après le g, il y 
 une rigole | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après le g, il y a un a, un o ou un u. | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ».
 == J’écris gu | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une ___êpe | hint=Après, il y a un ê : gu. | gu | g | ge
-un ___ide | hint=Après, il y a un i : gu. | gu | g | ge
-la lan___e | hint=Après, il y a un e : gu. | gu | g | ge
-une va___e | hint=Après, il y a un e : gu. | gu | g | ge
-le ___idon | hint=Après, il y a un i : gu. | gu | g | ge
-une fi___e | hint=Après, il y a un e : gu. | gu | g | ge
+une ___êpe | hint=Devant ê, le g seul se lirait « j ». | gu | g | ge
+un ___ide | hint=Regarde la lettre après le trou. | gu | g | ge
+la lan___e | hint=Le trou est devant un e : g suffit-il ? | gu | g | ge
+une va___e | hint=Quelle voyelle vient après le trou ? | gu | g | ge
+le ___idon | hint=Devant i, le g seul se lirait « j ». | gu | g | ge
+une fi___e | hint=Un fruit : avec g seul, on lirait « j ». | gu | g | ge
 -- seul
 la ___erre | gu | g | ge
 un ___ichet | gu | g | ge
@@ -72,12 +72,12 @@ une marguerite | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y
 une dague | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ». | Après, il y a un a ou un o : sans e, g se lirait « g ».
 == g se lit « j » | ch | hint=Devant e, i, y : « j ». Devant a, o, u ou une consonne : « g ».
 -- aide
-— | ask=Dans « gentil », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
-— | ask=Dans « une gourde », le g se lit… | hint=Devant a, o, u ou une consonne : g se lit « g ». | « g » comme dans « gâteau » | « j » comme dans « jardin »
-— | ask=Dans « une bougie », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
-— | ask=Dans « un tigre », le g se lit… | hint=Devant a, o, u ou une consonne : g se lit « g ». | « g » comme dans « gâteau » | « j » comme dans « jardin »
-— | ask=Dans « une page », le g se lit… | hint=Devant e, i, y : g se lit « j ». | « j » comme dans « jardin » | « g » comme dans « gâteau »
-— | ask=Dans « une glace », le g se lit… | hint=Devant a, o, u ou une consonne : g se lit « g ». | « g » comme dans « gâteau » | « j » comme dans « jardin »
+— | ask=Dans « gentil », le g se lit… | hint=Dans « gentil », regarde après le g. | « j » comme dans « jardin » | « g » comme dans « gâteau »
+— | ask=Dans « une gourde », le g se lit… | hint=Dans « gourde », regarde après le g. | « g » comme dans « gâteau » | « j » comme dans « jardin »
+— | ask=Dans « une bougie », le g se lit… | hint=Dans « bougie », regarde après le g. | « j » comme dans « jardin » | « g » comme dans « gâteau »
+— | ask=Dans « un tigre », le g se lit… | hint=Après le g de « tigre » : voyelle ou consonne ? | « g » comme dans « gâteau » | « j » comme dans « jardin »
+— | ask=Dans « une page », le g se lit… | hint=Dans « page », regarde après le g. | « j » comme dans « jardin » | « g » comme dans « gâteau »
+— | ask=Dans « une glace », le g se lit… | hint=Après le g de « glace » : voyelle ou consonne ? | « g » comme dans « gâteau » | « j » comme dans « jardin »
 -- seul
 — | ask=Dans « un gilet », le g se lit… | « j » comme dans « jardin » | « g » comme dans « gâteau »
 — | ask=Dans « les gens », le g se lit… | « j » comme dans « jardin » | « g » comme dans « gâteau »
@@ -108,12 +108,12 @@ une dague | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un
 — | ask=Dans « une gomme », le g se lit… | « g » comme dans « gâteau » | « j » comme dans « jardin »
 == J’écris ge | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-nous na___ons | hint=Après, il y a un o : ge. | ge | g | gu
-il ran___ait | hint=Après, il y a un a : ge. | ge | g | gu
-nous bou___ons | hint=Après, il y a un o : ge. | ge | g | gu
-un plon___on | hint=Après, il y a un o : ge. | ge | g | gu
-elle parta___ait | hint=Après, il y a un a : ge. | ge | g | gu
-une na___oire | hint=Après, il y a un o : ge. | ge | g | gu
+nous na___ons | hint=Regarde le début de la terminaison -ons. | ge | g | gu
+il ran___ait | hint=Devant a, le g seul se lit-il « j » ? | ge | g | gu
+nous bou___ons | hint=Le trou est devant un o : g suffit-il ? | ge | g | gu
+un plon___on | hint=Pense à « plonger » : ici, un o suit. | ge | g | gu
+elle parta___ait | hint=Regarde le début de la terminaison -ait. | ge | g | gu
+une na___oire | hint=Pense à « nager » : ici, un o suit. | ge | g | gu
 -- seul
 nous voya___ons | ge | g | gu
 il mélan___ait | ge | g | gu
@@ -144,12 +144,12 @@ nous partageons | fill= | ask=Pourquoi j’écris ge dans ce mot ? | Après, il 
 il voyageait | fill= | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un a ou un o : sans e, g se lirait « g ». | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ».
 == Je prouve | ch | hint=Je regarde les lettres autour.
 -- aide
-une guêpe | hint=Après gu, il y a un ê. | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ». | Après, il y a un a ou un o : sans e, g se lirait « g ».
-nous nageons | hint=Après ge, il y a un o. | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un a ou un o : sans e, g se lirait « g ». | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ».
-un légume | hint=Après le g, il y a un u. | ask=Pourquoi j’écris g dans ce mot ? | Après le g, il y a un a, un o ou un u. | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après, il y a un a ou un o : sans e, g se lirait « g ».
-un gilet | hint=Après le g, il y a un i. | ask=Pourquoi le g se lit « j » dans ce mot ? | Après le g, il y a un e, un i ou un y. | Après le g, il y a un a, un o ou un u. | Le g est à la fin du mot.
-une vague | hint=Après gu, il y a un e. | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ». | Après, il y a un a ou un o : sans e, g se lirait « g ».
-il rangeait | hint=Après ge, il y a un a. | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un a ou un o : sans e, g se lirait « g ». | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ».
+une guêpe | hint=Regarde la lettre après gu. | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ». | Après, il y a un a ou un o : sans e, g se lirait « g ».
+nous nageons | hint=Regarde le début de la terminaison -ons. | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un a ou un o : sans e, g se lirait « g ». | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ».
+un légume | hint=Dans « légume », regarde après le g. | ask=Pourquoi j’écris g dans ce mot ? | Après le g, il y a un a, un o ou un u. | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après, il y a un a ou un o : sans e, g se lirait « g ».
+un gilet | hint=Regarde la lettre après le g. | ask=Pourquoi le g se lit « j » dans ce mot ? | Après le g, il y a un e, un i ou un y. | Après le g, il y a un a, un o ou un u. | Le g est à la fin du mot.
+une vague | hint=Dans « vague », regarde après gu. | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ». | Après, il y a un a ou un o : sans e, g se lirait « g ».
+il rangeait | hint=Regarde le début de la terminaison -ait. | ask=Pourquoi j’écris ge dans ce mot ? | Après, il y a un a ou un o : sans e, g se lirait « g ». | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ».
 -- seul
 une gaufre | ask=Pourquoi j’écris g dans ce mot ? | Après le g, il y a un a, un o ou un u. | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ».
 un wagon | ask=Pourquoi j’écris g dans ce mot ? | Après le g, il y a un a, un o ou un u. | Après, il y a un e ou un i : sans u, g se lirait « j ». | Après le g, il y a une consonne : g se lit « g ».

@@ -1,11 +1,11 @@
 == Pour parler de demain | ch | ask=Complète avec le verbe au futur. | fill=t | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont.
 -- aide
-Demain, nous ___ nos grands-parents. | hint=Avec « nous » : -rons. | visiterons | visiterez | visiteront
-Ce soir, je ___ mes affaires. | hint=Avec « je » : -rai. | rangerai | rangeras | rangeront
-La semaine prochaine, tu ___ ton vélo. | hint=Avec « tu » : -ras. | répareras | réparera | réparerai
-Bientôt, les feuilles ___ des arbres. | hint=Avec « elles » : -ront. | tomberont | tombera | tomberez
-Après le repas, vous ___ la table. | hint=Avec « vous » : -rez. | débarrasserez | débarrasseront | débarrasserons
-Mercredi, mon père ___ un gâteau. | hint=Avec « il » : -ra. | préparera | prépareras | préparerai
+Demain, nous ___ nos grands-parents. | hint=Pense à « nous chanterons ». | visiterons | visiterez | visiteront
+Ce soir, je ___ mes affaires. | hint=Pense à « je chanterai ». | rangerai | rangeras | rangeront
+La semaine prochaine, tu ___ ton vélo. | hint=Pense à « tu chanteras ». | répareras | réparera | réparerai
+Bientôt, les feuilles ___ des arbres. | hint=Remplace « les feuilles » par « elles ». | tomberont | tombera | tomberez
+Après le repas, vous ___ la table. | hint=Pense à « vous chanterez ». | débarrasserez | débarrasseront | débarrasserons
+Mercredi, mon père ___ un gâteau. | hint=Remplace « mon père » par « il ». | préparera | prépareras | préparerai
 -- seul
 Demain, je ___ mon cartable. | porterai | porteras | porteront
 Dimanche, nous ___ nos cousins. | retrouverons | retrouverez | retrouveront
@@ -36,12 +36,12 @@ Samedi, vous ___ au football. | jouerez | joueront | jouerons
 Plus tard, ma cousine ___ des robes. | dessinera | dessineras | dessinerai
 == Présent ou futur ? | ch | ask=Complète avec le bon temps. | fill=t | hint=Je regarde les mots qui disent quand.
 -- aide
-Demain, ma mère ___ la voiture. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | lavera | lave
-En ce moment, les enfants ___ dans la cour. | hint=« En ce moment » : c’est le présent. | jouent | joueront
-L’an prochain, nous ___ en CM1. | hint=« L’an prochain » : c’est le futur. | serons | sommes
-Maintenant, tu ___ ton manteau. | hint=« Maintenant » : c’est le présent. | enlèves | enlèveras
-Dans une semaine, vous ___ vos cousins. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | retrouverez | retrouvez
-Chaque soir, je ___ une histoire à ma petite sœur. | hint=« Chaque soir » : cela arrive tous les jours, c’est le présent. | raconte | raconterai
+Demain, ma mère ___ la voiture. | ask=Complète avec le verbe au futur. | hint=Au futur, cherche le r avant la terminaison. | lavera | lave
+En ce moment, les enfants ___ dans la cour. | hint=« En ce moment » : est-ce maintenant ? | jouent | joueront
+L’an prochain, nous ___ en CM1. | hint=« L’an prochain » : est-ce déjà là ? | serons | sommes
+Maintenant, tu ___ ton manteau. | hint=Quand ? Regarde le premier mot. | enlèves | enlèveras
+Dans une semaine, vous ___ vos cousins. | ask=Complète avec le verbe au futur. | hint=Au futur, cherche le r avant -ez. | retrouverez | retrouvez
+Chaque soir, je ___ une histoire à ma petite sœur. | hint=« Chaque soir » : est-ce que cela arrive déjà ? | raconte | raconterai
 -- seul
 Tous les matins, le facteur ___ le courrier. | apporte | apportera
 La semaine prochaine, nous ___ une pièce de théâtre. | ask=Complète avec le verbe au futur. | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont. | jouerons | jouons
@@ -72,12 +72,12 @@ Bientôt, les tulipes ___ dans le jardin. | pousseront | poussent
 Tous les soirs, tu ___ tes dents. | brosses | brosseras
 == Les terminaisons du futur | ch | ask=Complète avec le verbe au futur. | fill=t | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont.
 -- aide
-Demain, je ___ mon livre. | hint=Avec « je » : -rai. | terminerai | termineras | termineront
-Ce soir, tu ___ la vaisselle. | hint=Avec « tu » : -ras. | laveras | lavera | laverai
-Dimanche, papa ___ le jardin. | hint=Avec « il » : -ra. | bêchera | bêcheras | bêcherai
-Bientôt, nous ___ notre classe. | hint=Avec « nous » : -rons. | décorerons | décorerez | décoreront
-La semaine prochaine, vous ___ une maquette. | hint=Avec « vous » : -rez. | fabriquerez | fabriqueront | fabriquerons
-Cet hiver, les oiseaux ___ vers le sud. | hint=Avec « ils » : -ront. | voleront | volera | volerez
+Demain, je ___ mon livre. | hint=Avec « je » : pas de s à la fin. | terminerai | termineras | termineront
+Ce soir, tu ___ la vaisselle. | hint=Pense à « tu chanteras ». | laveras | lavera | laverai
+Dimanche, papa ___ le jardin. | hint=Remplace « papa » par « il ». | bêchera | bêcheras | bêcherai
+Bientôt, nous ___ notre classe. | hint=Le sujet est « nous » : quelle terminaison ? | décorerons | décorerez | décoreront
+La semaine prochaine, vous ___ une maquette. | hint=Pense à « vous chanterez ». | fabriquerez | fabriqueront | fabriquerons
+Cet hiver, les oiseaux ___ vers le sud. | hint=Remplace « les oiseaux » par « ils ». | voleront | volera | volerez
 -- seul
 Demain, je ___ le chien des voisins. | garderai | garderas | garderont
 Ce soir, tu ___ ton pyjama. | enfileras | enfilera | enfilerai
@@ -108,12 +108,12 @@ Mercredi, je ___ mes amis au parc. | retrouverai | retrouveras | retrouveront
 L’an prochain, ma cousine ___ à Paris. | déménagera | déménageras | déménagerai
 == être et avoir | ch | ask=Complète avec le verbe au futur. | fill=t | hint=Au futur : le r, puis la terminaison -ai, -as, -a, -ons, -ez, -ont.
 -- aide
-Demain, tu ___ ton nouveau manteau. | hint=avoir avec « tu » : aur- + as. | auras | aura | aurai
-Ce soir, nous ___ fatigués. | hint=être avec « nous » : ser- + ons. | serons | serez | seront
-L’an prochain, mon frère ___ dix ans. | hint=avoir avec « il » : aur- + a. | aura | auras | auront
-Bientôt, vous ___ en vacances. | hint=être avec « vous » : ser- + ez. | serez | seront | serons
-Samedi, les magasins ___ fermés. | hint=être avec « ils » : ser- + ont. | seront | sera | serez
-Demain matin, je ___ prêt à partir. | hint=être avec « je » : ser- + ai. | serai | seras | seront
+Demain, tu ___ ton nouveau manteau. | hint=Radical aur- : quelle terminaison avec « tu » ? | auras | aura | aurai
+Ce soir, nous ___ fatigués. | hint=Radical ser- : quelle terminaison avec « nous » ? | serons | serez | seront
+L’an prochain, mon frère ___ dix ans. | hint=Remplace « mon frère » par « il ». | aura | auras | auront
+Bientôt, vous ___ en vacances. | hint=Radical ser- : quelle terminaison avec « vous » ? | serez | seront | serons
+Samedi, les magasins ___ fermés. | hint=Remplace « les magasins » par « ils ». | seront | sera | serez
+Demain matin, je ___ prêt à partir. | hint=Radical ser- : quelle terminaison avec « je » ? | serai | seras | seront
 -- seul
 Ce soir, tu ___ en pyjama. | seras | sera | serai
 Bientôt, nous ___ un nouveau maître. | aurons | aurez | auront

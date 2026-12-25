@@ -1,30 +1,30 @@
 == Propre ou figuré ? | ch | ask=Le mot en gras est-il employé au sens propre ou au sens figuré ? | hint=Sens propre : le sens premier, concret. Sens figuré : une image.
 -- aide
-Léo a un *cœur* d’or. | hint=Son cœur n’est pas en or : il est très gentil. | sens figuré | sens propre
-Le médecin écoute mon *cœur*. | hint=C’est l’organe qui bat. | sens propre | sens figuré
-Ce film est une *perle*. | hint=Ce n’est pas un bijou : il est très beau. | sens figuré | sens propre
-Le collier a une *perle* blanche. | hint=C’est le petit bijou rond. | sens propre | sens figuré
-Il a la *tête* dans les nuages. | hint=Sa tête n’est pas dans le ciel : il rêve. | sens figuré | sens propre
-Je me lave la *tête*. | hint=C’est la partie du corps. | sens propre | sens figuré
+Léo a un *cœur* d’or. | hint=Son cœur est-il vraiment en métal ? | sens figuré | sens propre
+Le médecin écoute mon *cœur*. | hint=De quel cœur s’occupe un médecin ? | sens propre | sens figuré
+Ce film est une *perle*. | hint=Peut-on porter ce film autour du cou ? | sens figuré | sens propre
+Le collier a une *perle* blanche. | hint=Peut-on toucher cette perle ? | sens propre | sens figuré
+Il a la *tête* dans les nuages. | hint=Sa tête est-elle vraiment dans le ciel ? | sens figuré | sens propre
+Je me lave la *tête*. | hint=Peut-on mettre du shampoing dessus ? | sens propre | sens figuré
 -- seul
 Le chat boit du *lait*. | sens propre | sens figuré
-Cette nouvelle est un *coup* de tonnerre. | sens figuré | sens propre
-J’entends un *coup* de tonnerre. | sens propre | sens figuré
+Cette nouvelle est un coup de *tonnerre*. | sens figuré | sens propre
+J’entends un coup de *tonnerre*. | sens propre | sens figuré
 Cet enfant est un *ange*. | sens figuré | sens propre
-Elle a une *mémoire* d’éléphant. | sens figuré | sens propre
+Elle a une mémoire d’*éléphant*. | sens figuré | sens propre
 L’*éléphant* barrit. | sens propre | sens figuré
-Il marche à *pas* de loup. | sens figuré | sens propre
+Il marche à pas de *loup*. | sens figuré | sens propre
 Le *loup* hurle dans la forêt. | sens propre | sens figuré
-Tu as une *faim* de loup. | sens figuré | sens propre
+Tu as une faim de *loup*. | sens figuré | sens propre
 Je *dévore* ce livre. | sens figuré | sens propre
 Le lion *dévore* la gazelle. | sens propre | sens figuré
-Il est *rouge* de colère. | sens figuré | sens propre
-Ma robe est *rouge*. | sens propre | sens figuré
-Ce problème est un *casse-tête*. | sens figuré | sens propre
-Elle a des *mains* d’artiste. | sens figuré | sens propre
+Mon voisin grogne tout le temps : c’est un *ours*. | sens figuré | sens propre
+L’*ours* pêche un saumon. | sens propre | sens figuré
+Cette valise est légère : c’est une *plume*. | sens figuré | sens propre
+Elle est habile : elle a des mains en *or*. | sens figuré | sens propre
 Je me lave les *mains*. | sens propre | sens figuré
-Mon père est *vert* de peur. | sens figuré | sens propre
-La pomme est *verte*. | sens propre | sens figuré
+Elle *fond* en larmes. | sens figuré | sens propre
+La neige *fond* au soleil. | sens propre | sens figuré
 Dans l’eau, ma sœur est un *poisson*. | sens figuré | sens propre
 Le *poisson* nage dans l’eau. | sens propre | sens figuré
 -- corrige
@@ -32,7 +32,7 @@ Léo a un cœur d’or. → sens figuré | ask=Pourquoi ? | Son cœur n’est pa
 Il a la tête dans les nuages. → sens figuré | ask=Pourquoi ? | Sa tête n’est pas dans le ciel : il rêve. | La tête est en haut du corps. | Les nuages sont dans le ciel.
 Le lion dévore la gazelle. → sens propre | ask=Pourquoi ? | Le lion mange vraiment la gazelle. | Le lion lit un livre. | C’est une image.
 Je dévore ce livre. → sens figuré | ask=Pourquoi ? | Je ne mange pas le livre : je le lis vite, avec plaisir. | Je mange le livre. | Le livre est petit.
-Il est rouge de colère. → sens figuré | ask=Pourquoi ? | Il n’est pas peint en rouge : il est très en colère. | Il est habillé en rouge. | Le rouge est une couleur.
+Elle fond en larmes. → sens figuré | ask=Pourquoi ? | Elle ne devient pas de l’eau : elle pleure beaucoup. | Elle a trop chaud au soleil. | Elle devient vraiment de l’eau.
 Le poisson nage dans l’eau. → sens propre | ask=Pourquoi ? | C’est un vrai poisson qui nage. | C’est une image. | Le poisson est un enfant.
 == Ce que veut dire l’expression | ch | ask=Que veut dire cette expression ? | hint=Je ne prends pas les mots au pied de la lettre : je cherche l’image.
 -- aide

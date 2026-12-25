@@ -1,11 +1,11 @@
 == L’ordre | ch | hint=Je regarde la première lettre, puis la deuxième.
 -- aide
-— | ask=Range dans l’ordre du dictionnaire : plage, puce, pomme | hint=Même première lettre : je regarde la deuxième (l, o, u). | plage, pomme, puce | pomme, puce, plage | puce, pomme, plage
-— | ask=Range dans l’ordre du dictionnaire : dune, dame, dinde | hint=Même première lettre : je regarde la deuxième (a, i, u). | dame, dinde, dune | dame, dune, dinde | dinde, dame, dune
-— | ask=Range dans l’ordre du dictionnaire : plage, prune, pirate | hint=Même première lettre : je regarde la deuxième (i, l, r). | pirate, plage, prune | plage, pirate, prune | plage, prune, pirate
-— | ask=Range dans l’ordre du dictionnaire : sac, sirop, soleil | hint=Même première lettre : je regarde la deuxième (a, i, o). | sac, sirop, soleil | sirop, sac, soleil | sirop, soleil, sac
-— | ask=Range dans l’ordre du dictionnaire : kangourou, kiwi, koala | hint=Même première lettre : je regarde la deuxième (a, i, o). | kangourou, kiwi, koala | kiwi, kangourou, koala | koala, kiwi, kangourou
-— | ask=Range dans l’ordre du dictionnaire : orage, oiseau, ours | hint=Même première lettre : je regarde la deuxième (i, r, u). | oiseau, orage, ours | oiseau, ours, orage | ours, orage, oiseau
+— | ask=Range dans l’ordre du dictionnaire : plage, puce, pomme | hint=Après p : l, u, o. Laquelle vient d’abord ? | plage, pomme, puce | pomme, puce, plage | puce, pomme, plage
+— | ask=Range dans l’ordre du dictionnaire : dune, dame, dinde | hint=Après d : u, a, i. Laquelle vient d’abord ? | dame, dinde, dune | dame, dune, dinde | dinde, dame, dune
+— | ask=Range dans l’ordre du dictionnaire : plage, prune, pirate | hint=Après p : l, r, i. Laquelle vient d’abord ? | pirate, plage, prune | plage, pirate, prune | plage, prune, pirate
+— | ask=Range dans l’ordre du dictionnaire : sac, sirop, soleil | hint=Compare les lettres après s : a, i, o. | sac, sirop, soleil | sirop, sac, soleil | sirop, soleil, sac
+— | ask=Range dans l’ordre du dictionnaire : kangourou, kiwi, koala | hint=Compare les lettres après k : a, i, o. | kangourou, kiwi, koala | kiwi, kangourou, koala | koala, kiwi, kangourou
+— | ask=Range dans l’ordre du dictionnaire : orage, oiseau, ours | hint=Après o : r, i, u. Laquelle vient d’abord ? | oiseau, orage, ours | oiseau, ours, orage | ours, orage, oiseau
 -- seul
 — | ask=Range dans l’ordre du dictionnaire : rue, rhume, robe | rhume, robe, rue | robe, rhume, rue | rhume, rue, robe
 — | ask=Range dans l’ordre du dictionnaire : bateau, bulle, blé | bateau, blé, bulle | blé, bulle, bateau | bulle, blé, bateau
@@ -39,9 +39,9 @@
 -- aide
 — | ask=Dans le dictionnaire, que veut dire « banquise » ? | hint=Exemple : L’ours blanc marche sur la banquise. | mer gelée près des pôles | plage de sable au bord de la mer | forêt de sapins
 — | ask=Dans le dictionnaire, que veut dire « prairie » ? | hint=Exemple : Les vaches broutent dans la prairie. | grand terrain couvert d’herbe | grande forêt | village entouré de champs et de bois
-— | ask=Dans le dictionnaire, que veut dire « étable » ? | hint=Exemple : Le soir, le fermier rentre ses vaches à l’étable. | bâtiment où vivent les vaches | cabane du berger | bâtiment où l’on range le tracteur
-— | ask=Dans le dictionnaire, que veut dire « caravane » ? | hint=Exemple : En vacances, nous dormons dans la caravane. | logement sur roues tiré par une voiture | grand camion qui livre des colis | petit train
-— | ask=Dans le dictionnaire, que veut dire « chaumière » ? | hint=Exemple : La grand-mère du conte vit dans une chaumière. | petite habitation au toit de paille | grand château entouré d’eau et de murs | immeuble en ville
+— | ask=Dans le dictionnaire, que veut dire « étable » ? | hint=Le soir, le fermier y rentre ses vaches. | bâtiment où vivent les vaches | cabane du berger | bâtiment où l’on range le tracteur
+— | ask=Dans le dictionnaire, que veut dire « caravane » ? | hint=En vacances, nous dormons dedans. | logement sur roues tiré par une voiture | grand camion qui livre des colis | petit train
+— | ask=Dans le dictionnaire, que veut dire « chaumière » ? | hint=La grand-mère du conte y vit. | petite habitation au toit de paille | grand château entouré d’eau et de murs | immeuble en ville
 — | ask=Dans le dictionnaire, que veut dire « quai » ? | hint=Exemple : J’attends le train sur le quai. | bord où s’arrêtent les bateaux ou les trains | toit de la gare qui protège de la pluie | ticket de bus
 -- seul
 — | ask=Dans le dictionnaire, que veut dire « saumon » ? | grand poisson | petit oiseau | insecte des bois
@@ -74,12 +74,12 @@
 
 == Je cherche | ch | hint=Mêmes premières lettres : je regarde la suivante.
 -- aide
-— | ask=Range dans l’ordre du dictionnaire : mouche, moule, mouton | hint=Je regarde la lettre suivante, une par une. | mouche, moule, mouton | moule, mouton, mouche | mouton, moule, mouche
-— | ask=Range dans l’ordre du dictionnaire : rose, roseau, rosier | hint=Je regarde la lettre suivante, une par une. | rose, roseau, rosier | rose, rosier, roseau | roseau, rose, rosier
-— | ask=Range dans l’ordre du dictionnaire : banc, bande, banane | hint=Je regarde la lettre suivante, une par une. | banane, banc, bande | banc, bande, banane | banane, bande, banc
-— | ask=Range dans l’ordre du dictionnaire : sable, sapin, salade | hint=Je regarde la lettre suivante, une par une. | sable, salade, sapin | salade, sable, sapin | sapin, salade, sable
-— | ask=Range dans l’ordre du dictionnaire : chat, château, chapeau | hint=Je regarde la lettre suivante, une par une. | chapeau, chat, château | château, chat, chapeau | chat, château, chapeau
-— | ask=Range dans l’ordre du dictionnaire : lune, lunettes, lundi | hint=Je regarde la lettre suivante, une par une. | lundi, lune, lunettes | lune, lunettes, lundi | lune, lundi, lunettes
+— | ask=Range dans l’ordre du dictionnaire : mouche, moule, mouton | hint=Après « mou » : c, l, t. Compare. | mouche, moule, mouton | moule, mouton, mouche | mouton, moule, mouche
+— | ask=Range dans l’ordre du dictionnaire : rose, roseau, rosier | hint=« rose » s’arrête : il passe avant « roseau ». | rose, roseau, rosier | rose, rosier, roseau | roseau, rose, rosier
+— | ask=Range dans l’ordre du dictionnaire : banc, bande, banane | hint=Après « ban » : c, d, a. Laquelle vient d’abord ? | banane, banc, bande | banc, bande, banane | banane, bande, banc
+— | ask=Range dans l’ordre du dictionnaire : sable, sapin, salade | hint=Après « sa » : b, p, l. Laquelle vient d’abord ? | sable, salade, sapin | salade, sable, sapin | sapin, salade, sable
+— | ask=Range dans l’ordre du dictionnaire : chat, château, chapeau | hint=Après « cha » : t, t, p. Laquelle vient d’abord ? | chapeau, chat, château | château, chat, chapeau | chat, château, chapeau
+— | ask=Range dans l’ordre du dictionnaire : lune, lunettes, lundi | hint=Après « lun » : e, e, d. Laquelle vient d’abord ? | lundi, lune, lunettes | lune, lunettes, lundi | lune, lundi, lunettes
 -- seul
 — | ask=Range dans l’ordre du dictionnaire : coq, cochon, col | cochon, col, coq | cochon, coq, col | col, cochon, coq
 — | ask=Range dans l’ordre du dictionnaire : mur, musique, mule | mule, mur, musique | mule, musique, mur | musique, mur, mule
@@ -111,12 +111,12 @@
 
 == Je m’entraîne encore | ch | hint=Je regarde la première lettre, puis la deuxième.
 -- aide
-— | ask=Range dans l’ordre du dictionnaire : lait, loup, lèvre | hint=Même première lettre : je regarde la deuxième (a, e, o). | lait, lèvre, loup | lèvre, loup, lait | loup, lèvre, lait
-— | ask=Range dans l’ordre du dictionnaire : image, insecte, ivoire | hint=Même première lettre : je regarde la deuxième (m, n, v). | image, insecte, ivoire | insecte, image, ivoire | insecte, ivoire, image
-— | ask=Range dans l’ordre du dictionnaire : vache, vélo, voiture | hint=Même première lettre : je regarde la deuxième (a, e, o). | vache, vélo, voiture | vélo, voiture, vache | voiture, vélo, vache
-— | ask=Range dans l’ordre du dictionnaire : tente, table, toit | hint=Même première lettre : je regarde la deuxième (a, e, o). | table, tente, toit | tente, toit, table | table, toit, tente
-— | ask=Range dans l’ordre du dictionnaire : dé, dos, dinde | hint=Même première lettre : je regarde la deuxième (e, i, o). | dé, dinde, dos | dé, dos, dinde | dinde, dos, dé
-— | ask=Range dans l’ordre du dictionnaire : école, épée, été | hint=Même première lettre : je regarde la deuxième (c, p, t). | école, épée, été | épée, été, école | épée, école, été
+— | ask=Range dans l’ordre du dictionnaire : lait, loup, lèvre | hint=Après l : a, o, e. Laquelle vient d’abord ? | lait, lèvre, loup | lèvre, loup, lait | loup, lèvre, lait
+— | ask=Range dans l’ordre du dictionnaire : image, insecte, ivoire | hint=Compare les lettres après i : m, n, v. | image, insecte, ivoire | insecte, image, ivoire | insecte, ivoire, image
+— | ask=Range dans l’ordre du dictionnaire : vache, vélo, voiture | hint=Compare les lettres après v : a, e, o. | vache, vélo, voiture | vélo, voiture, vache | voiture, vélo, vache
+— | ask=Range dans l’ordre du dictionnaire : tente, table, toit | hint=Après t : e, a, o. Laquelle vient d’abord ? | table, tente, toit | tente, toit, table | table, toit, tente
+— | ask=Range dans l’ordre du dictionnaire : dé, dos, dinde | hint=Après d : e, o, i. Laquelle vient d’abord ? | dé, dinde, dos | dé, dos, dinde | dinde, dos, dé
+— | ask=Range dans l’ordre du dictionnaire : école, épée, été | hint=Compare les lettres après é : c, p, t. | école, épée, été | épée, été, école | épée, école, été
 -- seul
 — | ask=Range dans l’ordre du dictionnaire : joue, jardin, jeu | jardin, jeu, joue | joue, jeu, jardin | jardin, joue, jeu
 — | ask=Range dans l’ordre du dictionnaire : chat, cadeau, clé | cadeau, chat, clé | chat, cadeau, clé | chat, clé, cadeau

@@ -1,11 +1,11 @@
 == J’écris c | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-un ___artable | hint=Après, il y a un a : c. | c | qu | k
-la ___olle | hint=Après, il y a un o : c. | c | qu | k
-une é___ole | hint=Après, il y a un o : c. | c | qu | k
-un ___ochon | hint=Après, il y a un o : c. | c | qu | k
-un ___amion | hint=Après, il y a un a : c. | c | qu | k
-la ___uisine | hint=Après, il y a un u : c. | c | qu | k
+un ___artable | hint=Regarde la lettre après le trou. | c | qu | k
+la ___olle | hint=Le trou est devant un o. | c | qu | k
+une é___ole | hint=Écrit-on souvent « qu » devant o ? | c | qu | k
+un ___ochon | hint=Quelle voyelle vient après le trou ? | c | qu | k
+un ___amion | hint=Le trou est devant un a. | c | qu | k
+la ___uisine | hint=Le trou est devant un u : « qu » va-t-il ? | c | qu | k
 -- seul
 un ___anard | c | qu | k
 une ___ouleur | c | qu | k
@@ -37,12 +37,12 @@ une capitale | fill= | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il
 
 == Devant une consonne | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une ___loche | hint=Après, il y a un l : c. | c | qu | k
-un ___rocodile | hint=Après, il y a un r : c. | c | qu | k
-une ___roûte | hint=Après, il y a un r : c. | c | qu | k
-un la___ | hint=C’est la fin du mot : c. | c | qu | k
-un ___ri | hint=Après, il y a un r : c. | c | qu | k
-un ___lown | hint=Après, il y a un l : c. | c | qu | k
+une ___loche | hint=Après le trou : voyelle ou consonne ? | c | qu | k
+un ___rocodile | hint=Regarde la lettre après le trou. | c | qu | k
+une ___roûte | hint=« qu » s’écrit-il devant un r ? | c | qu | k
+un la___ | hint=Le trou est à la fin du mot. | c | qu | k
+un ___ri | hint=Pense à « crier ». | c | qu | k
+un ___lown | hint=Après le trou, il y a un l. | c | qu | k
 -- seul
 la ___rème | c | qu | k
 une ___rêpe | c | qu | k
@@ -74,12 +74,12 @@ un éclair | fill= | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y
 
 == J’écris qu | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une é___ipe | hint=Après, il y a un i : qu. | qu | c | k
-la musi___e | hint=Après, il y a un e : qu. | qu | c | k
-un cir___e | hint=Après, il y a un e : qu. | qu | c | k
-un mousti___e | hint=Après, il y a un e : qu. | qu | c | k
-une ___iche | hint=Après, il y a un i : qu. | qu | c | k
-un re___in | hint=Après, il y a un i : qu. | qu | c | k
+une é___ipe | hint=Devant i, c se lirait « s ». | qu | c | k
+la musi___e | hint=Regarde la lettre après le trou. | qu | c | k
+un cir___e | hint=Le trou est devant un e : c va-t-il ? | qu | c | k
+un mousti___e | hint=Devant e, c se lirait « s ». | qu | c | k
+une ___iche | hint=Quelle voyelle vient après le trou ? | qu | c | k
+un re___in | hint=Le trou est devant un i : c va-t-il ? | qu | c | k
 -- seul
 une co___ille | qu | c | k
 une ra___ette | qu | c | k
@@ -111,12 +111,12 @@ une moquette | fill= | ask=Pourquoi j’écris qu dans ce mot ? | Après, il y a
 
 == Des mots à mémoriser | ch | ask=Complète avec les bonnes lettres. | fill=hl | hint=Je mémorise ces mots.
 -- aide
-___arante | qu | c | k
-___atorze | qu | c | k
-cin___ante | qu | c | k
-pour___oi | qu | c | k
-___elque chose | qu | c | k
-pres___e | qu | c | k
+___arante | hint=Pense à « quatre ». | qu | c | k
+___atorze | hint=Pense à « quatre » et à « quarante ». | qu | c | k
+cin___ante | hint=Pense à la dernière lettre de « cinq ». | qu | c | k
+pour___oi | hint=Pense à « qui » et à « que ». | qu | c | k
+___elque chose | hint=Pense à « Quel jour ? ». | qu | c | k
+pres___e | hint=Devant e, c se lirait « s ». | qu | c | k
 -- seul
 ___inze | qu | c | k
 ___el jour ? | qu | c | k
@@ -148,12 +148,12 @@ jusque | fill= | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréq
 
 == J’écris k | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je mémorise ces mots.
 -- aide
-un ___oala | k | c | qu
-un ___ayak | k | c | qu
-le ___araté | k | c | qu
-le ___etchup | k | c | qu
-un ___imono | k | c | qu
-un ___iosque | k | c | qu
+un ___oala | hint=Il vit en Australie : le mot vient de loin. | k | c | qu
+un ___ayak | hint=Regarde la dernière lettre du mot. | k | c | qu
+le ___araté | hint=Un sport japonais : le mot vient du Japon. | k | c | qu
+le ___etchup | hint=Le mot vient de l’anglais. | k | c | qu
+un ___imono | hint=Un vêtement japonais : le mot vient du Japon. | k | c | qu
+un ___iosque | hint=Un mot venu du turc, à mémoriser. | k | c | qu
 -- seul
 un ___épi | k | c | qu
 une ___ermesse | k | c | qu
@@ -185,12 +185,12 @@ un smoking | fill= | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’
 
 == Je prouve | ch | hint=Je regarde les lettres autour.
 -- aide
-une cuillère | hint=Après le c, il y a un u. | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un a, un o ou un u. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
-un cratère | hint=Après le c, il y a un r. | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a une consonne, ou c’est la fin du mot. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
-un requin | hint=Après qu, il y a un i. | ask=Pourquoi j’écris qu dans ce mot ? | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
+une cuillère | hint=Regarde la lettre après le c. | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un a, un o ou un u. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
+un cratère | hint=Dans « cratère », regarde après le c. | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a une consonne, ou c’est la fin du mot. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
+un requin | hint=Dans « requin », regarde après qu. | ask=Pourquoi j’écris qu dans ce mot ? | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u. | Le mot vient d’une autre langue : je l’ai mémorisé.
 un koala | hint=Ce mot vient d’Australie. | ask=Pourquoi j’écris k dans ce mot ? | Le mot vient d’une autre langue : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Après le c, il y a un a, un o ou un u.
 quarante | hint=Je connais bien ce mot. | ask=Pourquoi j’écris qu dans ce mot ? | C’est un mot fréquent : je l’ai mémorisé. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
-un bec | hint=Le c est la dernière lettre. | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a une consonne, ou c’est la fin du mot. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
+un bec | hint=Où est le c dans le mot ? | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a une consonne, ou c’est la fin du mot. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
 -- seul
 un capitaine | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un a, un o ou un u. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.
 une comète | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un a, un o ou un u. | Après, il y a un e ou un i : avec c, on lirait « s ». | Le mot vient d’une autre langue : je l’ai mémorisé.

@@ -72,12 +72,12 @@ Ils mangent les gâteaux. → Ils les mangent. | ask=Pourquoi « les » ? | fill
 Vous aidez la voisine. → Vous l’aidez. | ask=Pourquoi « l’ » ? | fill= | hint=Regarde la première lettre du verbe. | le verbe commence par une voyelle | la voisine est au pluriel | c’est un pronom sujet
 == Sujet ou complément ? | ch | hint=Je trouve le verbe, puis je me demande qui fait l’action : c’est le sujet. L’autre pronom est complément.
 -- aide
-Tu nous appelles. | ask=Dans cette phrase, « nous » est… | hint=Qui appelle ? Tu. « nous » ne fait pas l’action. | complément | sujet
-Nous te cherchons. | ask=Dans cette phrase, « nous » est… | hint=Qui cherche ? Nous. | sujet | complément
-Elle les invite. | ask=Dans cette phrase, « les » est… | hint=Qui invite ? Elle. « les » reçoit l’action. | complément | sujet
-Il me parle. | ask=Dans cette phrase, « il » est… | hint=Qui parle ? Il. | sujet | complément
-Vous la saluez. | ask=Dans cette phrase, « la » est… | hint=Qui salue ? Vous. « la » est saluée. | complément | sujet
-Je vous remercie. | ask=Dans cette phrase, « vous » est… | hint=Qui remercie ? Je. « vous » est remercié. | complément | sujet
+Tu nous appelles. | ask=Dans cette phrase, « nous » est… | hint=Qui est-ce qui appelle ? | complément | sujet
+Nous te cherchons. | ask=Dans cette phrase, « nous » est… | hint=Qui est-ce qui cherche ? | sujet | complément
+Elle les invite. | ask=Dans cette phrase, « les » est… | hint=Qui est-ce qui invite ? | complément | sujet
+Il me parle. | ask=Dans cette phrase, « il » est… | hint=Qui est-ce qui parle ? | sujet | complément
+Vous la saluez. | ask=Dans cette phrase, « la » est… | hint=Qui est-ce qui salue ? | complément | sujet
+Je vous remercie. | ask=Dans cette phrase, « vous » est… | hint=« remercie » s’accorde avec quel mot ? | complément | sujet
 -- seul
 Ils nous aident. | ask=Dans cette phrase, « nous » est… | complément | sujet
 Nous les accompagnons. | ask=Dans cette phrase, « nous » est… | sujet | complément
@@ -108,12 +108,12 @@ Tu les gardes. → « les » est complément. | ask=Pourquoi ? | hint=Qui garde 
 Je vous écoute. → « vous » est complément. | ask=Pourquoi ? | hint=Qui écoute ? | Le sujet est « je » : « vous » êtes écoutés. | « vous » est au pluriel. | Le verbe « écoute » s’accorde avec « vous ».
 == Je remplace les deux groupes | ch | ask=Quelle phrase remplace les deux groupes par des pronoms ? | hint=Je remplace d’abord le sujet, puis le complément, que je place devant le verbe.
 -- aide
-Ma sœur prépare le repas. | hint=Ma sœur → elle ; le repas → le. | Elle le prépare. | Elle la prépare. | Il le prépare.
-Les enfants regardent la mer. | hint=Les enfants → ils ; la mer → la. | Ils la regardent. | Ils le regardent. | Elles la regardent.
-Le boucher coupe les côtelettes. | hint=Le boucher → il ; les côtelettes → les. | Il les coupe. | Il la coupe. | Ils les coupent.
-Les fillettes ramassent le ballon. | hint=Les fillettes → elles ; le ballon → le. | Elles le ramassent. | Elles la ramassent. | Ils le ramassent.
-Mon père répare la lampe. | hint=Mon père → il ; la lampe → la. | Il la répare. | Il le répare. | Elle la répare.
-Les chats guettent les souris. | hint=Les chats → ils ; les souris → les. | Ils les guettent. | Ils la guettent. | Elles les guettent.
+Ma sœur prépare le repas. | hint=« Ma sœur » : il ou elle ? Puis « le repas ». | Elle le prépare. | Elle la prépare. | Il le prépare.
+Les enfants regardent la mer. | hint=« Les enfants » : ils ou elles ? Puis « la mer ». | Ils la regardent. | Ils le regardent. | Elles la regardent.
+Le boucher coupe les côtelettes. | hint=« les côtelettes » : une seule ou plusieurs ? | Il les coupe. | Il la coupe. | Ils les coupent.
+Les fillettes ramassent le ballon. | hint=« Les fillettes » : ils ou elles ? | Elles le ramassent. | Elles la ramassent. | Ils le ramassent.
+Mon père répare la lampe. | hint=« Mon père » : il ou elle ? Puis « la lampe ». | Il la répare. | Il le répare. | Elle la répare.
+Les chats guettent les souris. | hint=« les souris » : une seule ou plusieurs ? | Ils les guettent. | Ils la guettent. | Elles les guettent.
 -- seul
 Le facteur distribue le courrier. | Il le distribue. | Il la distribue. | Elle le distribue.
 La reine porte sa couronne. | Elle la porte. | Elle le porte. | Il la porte.

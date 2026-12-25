@@ -1,11 +1,11 @@
 == être + participe passé | ch | ask=Complète avec le passé composé. | fill=v | hint=Au passé composé : l’auxiliaire au présent + le participe passé.
 -- aide
-Ce matin, nous ___ à l’école à pied. | hint=Avec « nous » : nous sommes. | sommes venus | êtes venus | est venus
-Samedi, ma tante ___ chez nous. | hint=Avec « elle » : elle est. | est venue | es venue | sont venue
-La semaine dernière, les élèves ___ au musée. | hint=Avec « ils » : ils sont. | sont allés | est allés | êtes allés
-Pendant les vacances, tu ___ à la mer. | hint=Avec « tu » : tu es. | es allé | est allé | êtes allé
-Tout à l’heure, le chat ___ du placard. | hint=Avec « il » : il est. | est sorti | es sorti | sont sorti
-Dimanche, vous ___ au sommet de la colline. | hint=Avec « vous » : vous êtes. | êtes montés | sommes montés | sont montés
+Ce matin, nous ___ à l’école à pied. | hint=Conjugue « être » au présent avec « nous ». | sommes venus | êtes venus | est venus
+Samedi, ma tante ___ chez nous. | hint=Remplace « ma tante » par « elle ». | est venue | es venue | sont venue
+La semaine dernière, les élèves ___ au musée. | hint=Remplace « les élèves » par « ils ». | sont allés | est allés | êtes allés
+Pendant les vacances, tu ___ à la mer. | hint=Conjugue « être » au présent avec « tu ». | es allé | est allé | êtes allé
+Tout à l’heure, le chat ___ du placard. | hint=Remplace « le chat » par « il ». | est sorti | es sorti | sont sorti
+Dimanche, vous ___ au sommet de la colline. | hint=Conjugue « être » au présent avec « vous ». | êtes montés | sommes montés | sont montés
 -- seul
 Ce midi, je ___ à la cantine. | suis allé | es allé | sommes allé
 L’an dernier, mes cousins ___ en Bretagne. | sont allés | est allés | êtes allés
@@ -36,12 +36,12 @@ Dimanche, nous ___ chez mamie. | sommes allés | êtes allés | est allés
 Mardi, ma petite cousine ___. | est née | es née | sont née
 == Les verbes avec être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Avec être : aller, venir, arriver, partir, entrer, sortir, monter, descendre, tomber, rester, naître…
 -- aide
-Samedi, Marc ___ resté à la maison. | hint=rester : un verbe avec être. | est | a
-Ce matin, nous ___ venus à vélo. | hint=venir : un verbe de mouvement, avec être. | sommes | avons
-Ce matin, nous ___ mangé des crêpes. | hint=manger : avec avoir. | avons | sommes
-Dimanche, les enfants ___ allés au zoo. | hint=aller : un verbe de mouvement, avec être. | sont | ont
-Lundi, tu ___ chanté une chanson. | hint=chanter : avec avoir. | as | es
-Tout à l’heure, le ballon ___ tombé dans l’eau. | hint=tomber : avec être. | est | a
+Samedi, Marc ___ resté à la maison. | hint=« rester » se conjugue comme « aller ». | est | a
+Ce matin, nous ___ venus à vélo. | hint=« venir » : est-ce un déplacement ? | sommes | avons
+Ce matin, nous ___ mangé des crêpes. | hint=« manger » : est-ce un déplacement ? | avons | sommes
+Dimanche, les enfants ___ allés au zoo. | hint=« aller » : est-ce un déplacement ? | sont | ont
+Lundi, tu ___ chanté une chanson. | hint=« chanter » : est-ce un déplacement ? | as | es
+Tout à l’heure, le ballon ___ tombé dans l’eau. | hint=Pense à « je suis tombé ». | est | a
 -- seul
 Ce midi, je ___ rentré en courant. | suis | ai
 Samedi, vous ___ entrés dans le magasin. | êtes | avez
@@ -72,12 +72,12 @@ Ce midi, vous ___ mangé à la cantine. | avez | êtes
 Tout à l’heure, le voleur ___ entré par la fenêtre. | est | a
 == J’accorde avec le sujet | ch | ask=Complète avec le participe passé. | fill=t | hint=Avec être, le participe passé s’accorde avec le sujet.
 -- aide
-Ce matin, Zoé est ___ dans l’escalier. | hint=« Zoé » est féminin : -e. | tombée | tombé | tombés
-Samedi, mes frères sont ___ au stade. | hint=« mes frères » : masculin pluriel, -s. | allés | allé | allée
-Ce midi, les filles sont ___ de la cantine. | hint=« les filles » : féminin pluriel, -es. | sorties | sorti | sortie
-Dimanche, papa est ___ du travail. | hint=« papa » : masculin singulier, rien à ajouter. | rentré | rentrée | rentrés
-Mardi, ma grand-mère est ___ nous voir. | hint=« ma grand-mère » est féminin : -e. | venue | venu | venus
-Ce matin, les élèves sont ___ en classe. | hint=« les élèves » : masculin pluriel, -s. | entrés | entré | entrée
+Ce matin, Zoé est ___ dans l’escalier. | hint=« Zoé » : masculin ou féminin ? | tombée | tombé | tombés
+Samedi, mes frères sont ___ au stade. | hint=« mes frères » : un seul ou plusieurs ? | allés | allé | allée
+Ce midi, les filles sont ___ de la cantine. | hint=« les filles » : quel genre, quel nombre ? | sorties | sorti | sortie
+Dimanche, papa est ___ du travail. | hint=« papa » : quel genre, quel nombre ? | rentré | rentrée | rentrés
+Mardi, ma grand-mère est ___ nous voir. | hint=« ma grand-mère » : masculin ou féminin ? | venue | venu | venus
+Ce matin, les élèves sont ___ en classe. | hint=Qui est en classe ? Un seul ou plusieurs ? | entrés | entré | entrée
 -- seul
 Samedi, Clara est ___ à la plage. | allée | allé | allés
 Ce matin, les voitures sont ___ du garage. | sorties | sorti | sortie
@@ -108,12 +108,12 @@ Ce midi, la pluie est ___ très fort. | tombée | tombé | tombés
 Lundi, les filles sont ___ dans le car. | montées | monté | montée
 == Le sujet après le verbe | ch | ask=Complète. | fill=v
 -- aide
-Hier sont ___ mes grands-parents. | hint=Le sujet « mes grands-parents » est après le verbe : masculin pluriel. | venus | venu | venues
-Où est ___ ta cousine ? | hint=Le sujet « ta cousine » est après le verbe : féminin singulier. | cachée | caché | cachées
-Dans le ciel sont ___ des étoiles. | hint=Le sujet « des étoiles » est après le verbe : féminin pluriel. | apparues | apparu | apparus
-Quand est ___ ton frère ? | hint=Le sujet « ton frère » est après le verbe : masculin singulier. | rentré | rentrée | rentrés
-Ce matin sont ___ les invités. | hint=Le sujet « les invités » est après le verbe : masculin pluriel. | repartis | reparti | reparties
-À quelle heure est ___ la directrice ? | hint=Le sujet « la directrice » est après le verbe : féminin singulier. | partie | parti | parties
+Hier sont ___ mes grands-parents. | hint=Qui est venu ? Cherche après le verbe. | venus | venu | venues
+Où est ___ ta cousine ? | hint=Qui est-ce que l’on cherche ? Quel genre ? | cachée | caché | cachées
+Dans le ciel sont ___ des étoiles. | hint=Qu’est-ce qui est dans le ciel ? Quel genre ? | apparues | apparu | apparus
+Quand est ___ ton frère ? | hint=De qui parle-t-on ? Cherche à la fin. | rentré | rentrée | rentrés
+Ce matin sont ___ les invités. | hint=Qui est reparti ? Un seul ou plusieurs ? | repartis | reparti | reparties
+À quelle heure est ___ la directrice ? | hint=« la directrice » : quel genre, quel nombre ? | partie | parti | parties
 -- seul
 Par la fenêtre est ___ un oiseau. | entré | entrée | entrés
 Où sont ___ mes lunettes ? | tombées | tombé | tombés
@@ -144,12 +144,12 @@ Au bout de la rue sont ___ deux camions. | hint=Le sujet « deux camions » est 
 Quand est ___ ta maîtresse ? | hint=Le sujet « ta maîtresse » est après le verbe : féminin singulier. | partie | parti | parties
 == L’auxiliaire être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=L’auxiliaire être se conjugue au présent.
 -- aide
-Ce matin, je ___ allé à la boulangerie. | hint=Avec « je » : je suis. | suis | es | sommes
-Samedi, tu ___ venu me voir. | hint=Avec « tu » : tu es. | es | est | êtes
-Dimanche, mon frère ___ resté au lit. | hint=Mon frère = il : il est. | est | es | sont
-Mardi, nous ___ montés sur la tour. | hint=Avec « nous » : nous sommes. | sommes | êtes | est
-Ce midi, vous ___ rentrés à pied. | hint=Avec « vous » : vous êtes. | êtes | sommes | sont
-Lundi, mes amis ___ partis en classe verte. | hint=Mes amis = ils : ils sont. | sont | est | êtes
+Ce matin, je ___ allé à la boulangerie. | hint=Récite le début du verbe être. | suis | es | sommes
+Samedi, tu ___ venu me voir. | hint=« être » avec « tu » : quelle lettre à la fin ? | es | est | êtes
+Dimanche, mon frère ___ resté au lit. | hint=Remplace « mon frère » par « il ». | est | es | sont
+Mardi, nous ___ montés sur la tour. | hint=Récite « être » jusqu’à « nous ». | sommes | êtes | est
+Ce midi, vous ___ rentrés à pied. | hint=Récite « être » jusqu’à « vous ». | êtes | sommes | sont
+Lundi, mes amis ___ partis en classe verte. | hint=Remplace « mes amis » par « ils ». | sont | est | êtes
 -- seul
 Ce matin, nous ___ arrivés à l’heure. | sommes | êtes | est
 Samedi, je ___ tombé dans la boue. | suis | es | sommes
@@ -180,12 +180,12 @@ Mardi, vous ___ montés en haut de l’arbre. | êtes | sommes | sont
 Lundi, la neige ___ tombée sur la ville. | est | es | sont
 == être ou avoir ? | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Avec être, j’accorde ; avec avoir, pas d’accord avec le sujet.
 -- aide
-Ce matin, Maëlle ___ venue à vélo. | hint=venir : avec être. | est | a
-Ce matin, Maëlle ___ chanté à la chorale. | hint=chanter : avec avoir. | a | est
-Ce matin, Lisa s’est ___ dans le miroir. | fill=t | ask=Complète avec le participe passé. | hint=Avec se : être, j’accorde : Lisa → -e. | regardée | regardé | regardées
-Ce matin, Lisa s’est ___ très tôt. | fill=t | ask=Complète avec le participe passé. | hint=Les verbes avec se : avec être, j’accorde : Lisa → -e. | réveillée | réveillé | réveillés
-Samedi, les enfants ___ couru dans le parc. | hint=courir : avec avoir. | ont | sont
-Samedi, mes frères se sont ___ dans le jardin. | fill=t | ask=Complète avec le participe passé. | hint=Avec se : être, et j’accorde : mes frères → -s. | cachés | caché | cachées
+Ce matin, Maëlle ___ venue à vélo. | hint=« venir » : est-ce un déplacement ? | est | a
+Ce matin, Maëlle ___ chanté à la chorale. | hint=Pense à « j’ai dansé ». | a | est
+Ce matin, Lisa s’est ___ dans le miroir. | fill=t | ask=Complète avec le participe passé. | hint=Qui s’est regardé ? Accorde avec ce nom. | regardée | regardé | regardées
+Ce matin, Lisa s’est ___ très tôt. | fill=t | ask=Complète avec le participe passé. | hint=« Lisa » : masculin ou féminin ? | réveillée | réveillé | réveillés
+Samedi, les enfants ___ couru dans le parc. | hint=Pense à « j’ai couru ». | ont | sont
+Samedi, mes frères se sont ___ dans le jardin. | fill=t | ask=Complète avec le participe passé. | hint=« mes frères » : quel genre, quel nombre ? | cachés | caché | cachées
 -- seul
 Dimanche, ma tante ___ arrivée en train. | est | a
 Dimanche, ma tante ___ préparé un gâteau. | a | est

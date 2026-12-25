@@ -1,11 +1,11 @@
 == Masculin ou féminin | ch | ask={x} : masculin ou féminin ? | hint=un, le, mon : masculin ; une, la, ma : féminin.
 -- aide
-— | x=un gros ballon | hint=« un » : masculin. | masculin | féminin
-— | x=une jolie robe | hint=« une » : féminin. | féminin | masculin
-— | x=le vélo | hint=« le » : masculin. | masculin | féminin
-— | x=la table | hint=« la » : féminin. | féminin | masculin
-— | x=ma trousse | hint=« ma » : féminin. | féminin | masculin
-— | x=un camion | hint=« un » : masculin. | masculin | féminin
+— | x=un gros ballon | hint=Regarde le petit mot « un ». | masculin | féminin
+— | x=une jolie robe | hint=Regarde le petit mot « une ». | féminin | masculin
+— | x=le vélo | hint=On dit aussi « un vélo ». | masculin | féminin
+— | x=la table | hint=On dit aussi « une table ». | féminin | masculin
+— | x=ma trousse | hint=On dit aussi « la trousse ». | féminin | masculin
+— | x=un camion | hint=On dit aussi « le camion ». | masculin | féminin
 -- seul
 — | x=une poule | féminin | masculin
 — | x=le soleil | masculin | féminin
@@ -37,12 +37,12 @@
 
 == Un ou plusieurs | ch | ask={x} : un seul ou plusieurs ? | hint=des, les : plusieurs ; un, une, le, la : un seul.
 -- aide
-— | x=un ballon | hint=« un » : un seul. | un seul | plusieurs
-— | x=des fleurs | hint=« des » : plusieurs. | plusieurs | un seul
-— | x=une poule | hint=« une » : un seul. | un seul | plusieurs
-— | x=les enfants | hint=« les » : plusieurs. | plusieurs | un seul
-— | x=le cheval | hint=« le » : un seul. | un seul | plusieurs
-— | x=des étoiles | hint=« des » : plusieurs. | plusieurs | un seul
+— | x=un ballon | hint=Regarde le petit mot « un ». | un seul | plusieurs
+— | x=des fleurs | hint=Y a-t-il un s à la fin ? | plusieurs | un seul
+— | x=une poule | hint=Regarde le petit mot « une ». | un seul | plusieurs
+— | x=les enfants | hint=Regarde le petit mot « les ». | plusieurs | un seul
+— | x=le cheval | hint=Regarde le petit mot « le ». | un seul | plusieurs
+— | x=des étoiles | hint=Regarde la fin de « étoiles ». | plusieurs | un seul
 -- seul
 — | x=la voiture | un seul | plusieurs
 — | x=des bonbons | plusieurs | un seul
@@ -74,12 +74,12 @@
 
 == Tous les mots changent | ch | ask=Quel mot va dans le groupe ? | hint=Tous les mots du groupe vont ensemble. | fill=circ
 -- aide
-une grande ___ | hint=« une » : féminin, une seule. | tour | arbre | bateaux
-un gros ___ | hint=« un » : masculin, un seul. | chien | poule | souris
-les jolies ___ | hint=« les » : plusieurs. | fleurs | fleur | ballon
-une grosse ___ | hint=« une » : féminin, une seule. | vache | cochon | lapins
-un grand ___ | hint=« un » : masculin, un seul. | arbre | maison | fleurs
-les gros ___ | hint=« les » : plusieurs. | camions | camion | tortue
+une grande ___ | hint=Dis « une » avec chaque mot. | tour | arbre | bateaux
+un gros ___ | hint=Dis « un » avec chaque mot. | chien | poule | souris
+les jolies ___ | hint=« les » : une seule ou plusieurs ? | fleurs | fleur | ballon
+une grosse ___ | hint=Dis « une grosse » avec chaque mot. | vache | cochon | lapins
+un grand ___ | hint=Dis « un grand » avec chaque mot. | arbre | maison | fleurs
+les gros ___ | hint=« les » : un seul ou plusieurs ? | camions | camion | tortue
 -- seul
 une jolie ___ | robe | bonnet | robes
 un joli ___ | dessin | image | dessins
@@ -111,12 +111,12 @@ un ___ gâteau | bon | bonne | bonnes
 
 == Les trois petits mots | ch | hint=un, une : un seul ; des : plusieurs.
 -- aide
-— | ask=Où y a-t-il plusieurs lapins ? | hint=« des » : plusieurs. | des lapins | un lapin
-— | ask=Où y a-t-il une seule poule ? | hint=« une » : une seule. | une poule | des poules
-— | ask=Où y a-t-il plusieurs ballons ? | hint=« des » : plusieurs. | des ballons | un ballon
-— | ask=Où y a-t-il une seule fleur ? | hint=« une » : une seule. | une fleur | des fleurs
-— | ask=Où y a-t-il plusieurs chiens ? | hint=« des » : plusieurs. | des chiens | un chien
-— | ask=Où y a-t-il un seul vélo ? | hint=« un » : un seul. | un vélo | des vélos
+— | ask=Où y a-t-il plusieurs lapins ? | hint=Lis le petit mot devant « lapin ». | des lapins | un lapin
+— | ask=Où y a-t-il une seule poule ? | hint=Regarde la fin de « poule ». | une poule | des poules
+— | ask=Où y a-t-il plusieurs ballons ? | hint=Lis le petit mot devant « ballon ». | des ballons | un ballon
+— | ask=Où y a-t-il une seule fleur ? | hint=Regarde la fin de « fleur ». | une fleur | des fleurs
+— | ask=Où y a-t-il plusieurs chiens ? | hint=Regarde la fin de « chien ». | des chiens | un chien
+— | ask=Où y a-t-il un seul vélo ? | hint=Lis le petit mot devant « vélo ». | un vélo | des vélos
 -- seul
 — | ask=Où y a-t-il plusieurs étoiles ? | des étoiles | une étoile
 — | ask=Où y a-t-il un seul loup ? | un loup | des loups

@@ -37,12 +37,12 @@ un joli ___ | lapin | robe
 
 == Le féminin | ch | ask=Quel adjectif ? | hint=Au féminin : un e. | fill=circ
 -- aide
-une ___ poule | hint=« une poule » : au féminin, j’ajoute un e. | grosse | gros | grosses
-une ___ tour | hint=« une tour » : au féminin, j’ajoute un e. | grosse | gros | grosses
-une tortue ___ | hint=« une tortue » : au féminin, j’ajoute un e. | noire | noir | noires
-une ___ trousse | hint=« une trousse » : au féminin, j’ajoute un e. | grande | grand | grandes
-une vache ___ | hint=« une vache » : au féminin, j’ajoute un e. | brune | brun | brunes
-une souris ___ | hint=« une souris » : au féminin, j’ajoute un e. | méchante | méchant | méchantes
+une ___ poule | hint=« une poule » : masculin ou féminin ? | grosse | gros | grosses
+une ___ tour | hint=« une tour » : une seule, au féminin. | grosse | gros | grosses
+une tortue ___ | hint=Regarde « une » devant « tortue ». | noire | noir | noires
+une ___ trousse | hint=« une trousse » : masculin ou féminin ? | grande | grand | grandes
+une vache ___ | hint=Regarde « une » devant « vache ». | brune | brun | brunes
+une souris ___ | hint=« une souris » : une seule, au féminin. | méchante | méchant | méchantes
 -- seul
 une ___ robe | grande | grand | grandes
 une ___ maison | belle | beau | belles
@@ -74,12 +74,12 @@ une boîte ___ | lourde | lourd | lourdes
 
 == Le pluriel | ch | ask=Quel adjectif ? | hint=Au pluriel : un s (ou un x). | fill=circ
 -- aide
-des ours ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | noirs | noir | noire
-des ballons ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | lourds | lourd | lourde
-les ___ ours | hint=les … : au pluriel, j’ajoute un s (ou un x). | beaux | beau | belle
-les ___ cartables | hint=« cartables » est masculin. Un adjectif qui finit déjà par s ne change pas. | gros | grosse | grosses
-des livres ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | bleus | bleu | bleue
-des tours ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | lourdes | lourde | lourd
+des ours ___ | hint=« des ours » : un seul ou plusieurs ? | noirs | noir | noire
+des ballons ___ | hint=Combien de ballons ? Regarde « des ». | lourds | lourd | lourde
+les ___ ours | hint=« les ours » : un seul ou plusieurs ? | beaux | beau | belle
+les ___ cartables | hint=« les cartables » : masculin ou féminin ? | gros | grosse | grosses
+des livres ___ | hint=Combien de livres ? Regarde « des ». | bleus | bleu | bleue
+des tours ___ | hint=« des tours » : masculin ou féminin ? | lourdes | lourde | lourd
 -- seul
 les ___ ballons | vieux | vieille | vieilles
 les ___ chiens | beaux | beau | belle

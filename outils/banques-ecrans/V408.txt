@@ -51,18 +51,18 @@ ex. | exemple | exercice | extérieur
 inv. | invariable | inventé | invité
 n. m. pl. | nom masculin pluriel | nom moyen plein | nombre masculin
 prép. | préposition | préparation | prénom
-syn. | synonyme | syndicat | sympathique
-contr. | contraire | contrat | conte
-fam. | familier | fameux | farine
-v. | verbe | voyelle | virgule
-adj. | adjectif | adverbe | adresse
-n. f. | nom féminin | numéro final | nom fort
-fig. | sens figuré | figurant | figue
 pron. | pronom | prononciation | prénom
-ex. | exemple | expert | exact
-inv. | invariable | invisible | invité
-adv. | adverbe | avant | adulte
-pl. | pluriel | plateau | plaine
+sing. | singulier | singe | sincère
+art. | article | artiste | artichaut
+qqn | quelqu’un | quelquefois | quelque part
+qqch. | quelque chose | quelqu’un | quelquefois
+hom. | homonyme | homme | homard
+expr. | expression | express | exprès
+grenouille | ask=Quelle abréviation suit ce mot dans le dictionnaire ? | n. f. | n. m. | v.
+bondir | ask=Quelle abréviation suit ce mot dans le dictionnaire ? | v. | n. m. | adj.
+courageux | ask=Quelle abréviation suit ce mot dans le dictionnaire ? | adj. | adv. | n. f.
+lentement | ask=Quelle abréviation suit ce mot dans le dictionnaire ? | adv. | adj. | v.
+rapide | ask=Dans cet article, quelle abréviation annonce le mot « lent » ? | contr. | syn. | fig.
 -- corrige
 n. m. → nom masculin | ask=Où trouve-t-on cette abréviation ? | juste après le mot, au début de l’article | à la fin du livre | sur la couverture
 syn. → synonyme | ask=Qu’est-ce qu’un synonyme ? | un mot de même sens | un mot de sens contraire | un mot étranger

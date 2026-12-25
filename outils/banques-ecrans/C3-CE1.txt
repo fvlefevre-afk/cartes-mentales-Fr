@@ -1,11 +1,11 @@
 == L’infinitif d’abord | ch | ask=Quelle forme du verbe ? | fill=v | hint=J’écris l’infinitif, puis je finis avec -ai, -as, -a, -ons, -ez, -ont.
 -- aide
-Dans deux jours, vous ___ (chercher) le chat. | fill=v | hint=Avec « vous » : -rez. | chercherez | chercherons | chercheront
-Bientôt, mes cousins ___ (dessiner) un bateau. | fill=v | hint=« mes cousins », c’est « ils » : -ront. | dessineront | dessinera | dessinerons
-Plus tard, je ___ (donner) du pain aux canards. | fill=v | hint=Avec « je » : -rai. | donnerai | donneras | donneront
-Bientôt, tu ___ (fabriquer) un cerf-volant. | fill=v | hint=Avec « tu » : -ras. | fabriqueras | fabriquera | fabriquerez
-Bientôt, Rose ___ (inviter) des amis. | fill=v | hint=« Rose », c’est « elle » : -ra. | invitera | inviterons | inviteront
-Plus tard, nous ___ (souffler) les bougies. | fill=v | hint=Avec « nous » : -rons. | soufflerons | soufflerez | souffleront
+Dans deux jours, vous ___ (chercher) le chat. | fill=v | hint=Pense à « vous chanterez ». | chercherez | chercherons | chercheront
+Bientôt, mes cousins ___ (dessiner) un bateau. | fill=v | hint=« mes cousins », c’est « ils ». | dessineront | dessinera | dessinerons
+Plus tard, je ___ (donner) du pain aux canards. | fill=v | hint=Écris « donner », puis la fin de « je ». | donnerai | donneras | donneront
+Bientôt, tu ___ (fabriquer) un cerf-volant. | fill=v | hint=Pense à « tu chanteras ». | fabriqueras | fabriquera | fabriquerez
+Bientôt, Rose ___ (inviter) des amis. | fill=v | hint=« Rose », c’est « elle ». | invitera | inviterons | inviteront
+Plus tard, nous ___ (souffler) les bougies. | fill=v | hint=Pense à « nous chanterons ». | soufflerons | soufflerez | souffleront
 -- seul
 Bientôt, vous ___ (regarder) un dessin animé. | fill=v | regarderez | regarderons | regarderont
 Demain, nos grands-parents ___ (toucher) la neige. | fill=v | toucheront | touchera | toucherons
@@ -37,12 +37,12 @@ Plus tard, les enfants ___ (tourner) la page. | fill=v | tourneront | tournera |
 
 == La terminaison | ch | ask=Quelle forme du verbe ? | fill=v | hint=J’écris l’infinitif, puis je finis avec -ai, -as, -a, -ons, -ez, -ont.
 -- aide
-Plus tard, tu ___ (gonfler) les ballons. | fill=v | hint=Avec « tu » : -ras. | gonfleras | gonflera | gonflerez
-Samedi prochain, Papi ___ (marcher) dans la forêt. | fill=v | hint=« Papi », c’est « il » : -ra. | marchera | marcherons | marcheront
-Plus tard, nous ___ (apporter) des fleurs. | fill=v | hint=Avec « nous » : -rons. | apporterons | apporterez | apporteront
-Plus tard, vous ___ (arroser) les tomates. | fill=v | hint=Avec « vous » : -rez. | arroserez | arroserons | arroseront
-Demain, les élèves ___ (poser) une question. | fill=v | hint=« les élèves », c’est « ils » : -ront. | poseront | posera | poserons
-Samedi prochain, je ___ (sauter) dans les flaques. | fill=v | hint=Avec « je » : -rai. | sauterai | sauteras | sauteront
+Plus tard, tu ___ (gonfler) les ballons. | fill=v | hint=Pense à « tu chanteras ». | gonfleras | gonflera | gonflerez
+Samedi prochain, Papi ___ (marcher) dans la forêt. | fill=v | hint=« Papi », c’est « il ». | marchera | marcherons | marcheront
+Plus tard, nous ___ (apporter) des fleurs. | fill=v | hint=Pense à « nous chanterons ». | apporterons | apporterez | apporteront
+Plus tard, vous ___ (arroser) les tomates. | fill=v | hint=Pense à « vous chanterez ». | arroserez | arroserons | arroseront
+Demain, les élèves ___ (poser) une question. | fill=v | hint=« les élèves », c’est « ils ». | poseront | posera | poserons
+Samedi prochain, je ___ (sauter) dans les flaques. | fill=v | hint=Pense à « je chanterai ». | sauterai | sauteras | sauteront
 -- seul
 Dans deux jours, tu ___ (souffler) les bougies. | fill=v | souffleras | soufflera | soufflerez
 La semaine prochaine, la fillette ___ (laver) la voiture. | fill=v | lavera | laverons | laveront
@@ -74,12 +74,12 @@ Samedi prochain, vous ___ (monter) une tente. | fill=v | monterez | monterons | 
 
 == Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir au futur : je les connais par cœur.
 -- aide
-Demain, tu ___ (avoir) sommeil. | fill=v | hint=Le sujet est « tu » : je récite le verbe avoir au futur. | auras | aura | aurez
-Ce soir, ma sœur ___ (être) très sage. | fill=v | hint=« ma sœur », c’est « elle » : je récite le verbe être au futur. | sera | serons | seront
-Samedi prochain, nous ___ (avoir) un nouveau cartable. | fill=v | hint=Le sujet est « nous » : je récite le verbe avoir au futur. | aurons | aurez | auront
-Ce soir, vous ___ (être) au cinéma. | fill=v | hint=Le sujet est « vous » : je récite le verbe être au futur. | serez | serons | seront
-Bientôt, mes parents ___ (avoir) froid. | fill=v | hint=« mes parents », c’est « ils » : je récite le verbe avoir au futur. | auront | aura | aurons
-Demain, tu ___ (avoir) peur de l’orage. | fill=v | hint=Le sujet est « tu » : je récite le verbe avoir au futur. | auras | aura | aurez
+Demain, tu ___ (avoir) sommeil. | fill=v | hint=Je récite « avoir » au futur : j’aurai, tu… | auras | aura | aurez
+Ce soir, ma sœur ___ (être) très sage. | fill=v | hint=« ma sœur », c’est « elle ». | sera | serons | seront
+Samedi prochain, nous ___ (avoir) un nouveau cartable. | fill=v | hint=Je récite « avoir » au futur jusqu’à « nous ». | aurons | aurez | auront
+Ce soir, vous ___ (être) au cinéma. | fill=v | hint=Je récite « être » au futur jusqu’à « vous ». | serez | serons | seront
+Bientôt, mes parents ___ (avoir) froid. | fill=v | hint=« mes parents », c’est « ils ». | auront | aura | aurons
+Demain, tu ___ (avoir) peur de l’orage. | fill=v | hint=Au futur, avec « tu » : quelle lettre à la fin ? | auras | aura | aurez
 -- seul
 Dans deux jours, le petit garçon ___ (être) à la bibliothèque. | fill=v | sera | serons | seront
 Bientôt, nous ___ (avoir) un chat noir. | fill=v | aurons | aurez | auront
@@ -111,12 +111,12 @@ Ce soir, nous ___ (avoir) un poisson rouge. | fill=v | aurons | aurez | auront
 
 == Je m’entraîne encore | ch | ask=Quelle forme du verbe ? | fill=v | hint=J’écris l’infinitif, puis je finis avec -ai, -as, -a, -ons, -ez, -ont.
 -- aide
-La semaine prochaine, vous ___ (souffler) les bougies. | fill=v | hint=Avec « vous » : -rez. | soufflerez | soufflerons | souffleront
-La semaine prochaine, les voisins ___ (danser) dans le salon. | fill=v | hint=« les voisins », c’est « ils » : -ront. | danseront | dansera | danserons
-Demain, je ___ (préparer) le goûter. | fill=v | hint=Avec « je » : -rai. | préparerai | prépareras | prépareront
-Plus tard, le boulanger ___ (apporter) des fleurs. | fill=v | hint=« le boulanger », c’est « il » : -ra. | apportera | apporterons | apporteront
-Plus tard, nous ___ (écouter) la radio. | fill=v | hint=Avec « nous » : -rons. | écouterons | écouterez | écouteront
-La semaine prochaine, vous ___ (gonfler) les ballons. | fill=v | hint=Avec « vous » : -rez. | gonflerez | gonflerons | gonfleront
+La semaine prochaine, vous ___ (souffler) les bougies. | fill=v | hint=Pense à « vous chanterez ». | soufflerez | soufflerons | souffleront
+La semaine prochaine, les voisins ___ (danser) dans le salon. | fill=v | hint=« les voisins », c’est « ils ». | danseront | dansera | danserons
+Demain, je ___ (préparer) le goûter. | fill=v | hint=Pense à « je chanterai ». | préparerai | prépareras | prépareront
+Plus tard, le boulanger ___ (apporter) des fleurs. | fill=v | hint=« le boulanger », c’est « il ». | apportera | apporterons | apporteront
+Plus tard, nous ___ (écouter) la radio. | fill=v | hint=Pense à « nous chanterons ». | écouterons | écouterez | écouteront
+La semaine prochaine, vous ___ (gonfler) les ballons. | fill=v | hint=Le sujet est « vous » : quelle terminaison ? | gonflerez | gonflerons | gonfleront
 -- seul
 Samedi prochain, les filles ___ (jouer) au ballon. | fill=v | joueront | jouera | jouerons
 Dans deux jours, je ___ (peigner) la poupée. | fill=v | peignerai | peigneras | peigneront

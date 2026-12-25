@@ -31,38 +31,38 @@ un oignon | ask=Combien de syllabes ? | 2 | 3 | 1
 le porc | ask=Pourquoi un c ? | fill= | hint=Je pense à « porcelet ». | On prononce le c dans « porcelet ». | Le c se prononce à la fin de « porc ». | Tous les animaux ont un c.
 le plomb | ask=Pourquoi un b ? | fill= | hint=Je pense à « plombier ». | On prononce le b dans « plombier ». | Le b se prononce à la fin de « plomb ». | Tous les mots en -on ont un b.
 un oignon | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=« oignon » commence comme « olive ». | « oi » se lit « o » : c’est irrégulier. | « oi » se lit toujours « o ». | Le g se lit comme dans « gare ».
-le corps | ask=Quel mot de la même famille montre le p ? | fill= | hint=corp-. | corporel | correct | cornet
+le corps | ask=Comment s’écrit ce mot au pluriel ? | fill= | hint=Regarde déjà la fin du singulier. | Il ne change pas : des corps. | J’ajoute un x. | J’enlève le s.
 le poids | ask=Combien de lettres sont muettes ? | fill= | hint=« poids » rime avec « roi ». | 2 | 1 | 3
 une poêle | ask=Quel accent porte le e ? | fill= | hint=poê-le. | un accent circonflexe | un accent aigu | un accent grave
 == Les mots avec œ | ch | ask=Que faut-il écrire ? | fill=hl | hint=o et e sont collés : œ. Je les apprends un par un.
 -- aide
-le ch___r de l’église | hint=chœur : le ch se lit « k », puis œu. | œu | eu | ou
-une man___vre | hint=manœuvre : œu. | œu | eu | ou
-une odeur é___urante | hint=écœurant : c + œu. | cœ | qu | ceu
-la ranc___ur | hint=rancœur : c + œu. | œ | e | o
-un n___d | hint=nœud : œu, puis un d muet. | œu | eu | ou
-une ___vre | hint=œuvre : œu. | œu | eu | ou
+le ch___r de l’église | hint=C’est « cœur » avec un h en plus. | œu | eu | ou
+une man___vre | hint=Cherche « œuvre » dans ce mot. | œu | eu | ou
+une odeur é___urante | hint=Cherche « cœur » au milieu du mot. | cœ | qu | ceu
+la ranc___ur | hint=Il finit comme « cœur ». | œ | e | o
+un n___d | hint=Pense au milieu de « vœu ». | œu | eu | ou
+une ___vre | hint=Il commence comme « œuf ». | œu | eu | ou
 -- seul
-le ch___ur | œ | e | o
-la man___uvre | œ | e | o
-é___urant | cœ | ce | qu
-la ranc___ur | œ | e | o
-un n___ud | œ | e | o
-une ___uvre | œ | e | o
-le c___ur | œ | e | o
-la s___ur | œ | e | o
-un b___uf | œ | e | o
-un v___u | œ | e | o
-un ___il | œ | e | o
-un ___uf | œ | e | o
-le ___ur de l’église | chœ | chœu | chè
-la man___re | œuv | euv | ouv
-la ranc___ | œur | eur | our
-un n___ | œud | eud | oeu
-le ch___ | œur | eur | our
-des ___fs | œu | eu | ou
-un c___ | œur | eur | our
-une odeur é___rante | cœu | cheu | queu
+un enfant de ch___r | œu | eu | ou
+une fausse man___vre | œu | eu | ou
+Cette odeur m’é___ure. | cœ | ce | qu
+sans ranc___r | œu | eu | ou
+un n___d coulant | œu | eu | ou
+un chef-d’___vre | œu | eu | ou
+de bon c___r | œu | eu | ou
+à contrec___r | œu | eu | ou
+ma demi-s___r | œu | eu | ou
+l’___sophage | œ | e | o
+Les élèves chantent en ___. | ask=Quel mot va dans la phrase ? | chœur | cœur | nœud
+Après la course, mon ___ bat très fort. | ask=Quel mot va dans la phrase ? | cœur | chœur | vœu
+L’___ du peintre est au musée. | ask=Quel mot va dans la phrase ? | œuvre | œil | œuf
+Pour se garer, il fait une ___. | ask=Quel mot va dans la phrase ? | manœuvre | rancœur | sœur
+J’envoie mes ___ pour la nouvelle année. | ask=Quel mot va dans la phrase ? | vœux | yeux | nœuds
+— | fill= | ask=Quel mot est de la même famille que « chœur » ? | choriste | cœur | chou
+— | fill= | ask=Quel mot est de la même famille que « nœud » ? | nouer | neuf | nuage
+— | fill= | ask=Que veut dire « rancœur » ? | une colère gardée longtemps | une grande joie | une maladie du cœur
+— | fill= | ask=Que veut dire « écœurant » ? | qui dégoûte | qui donne du courage | qui fait battre le cœur
+— | fill= | ask=Que veut dire « un hors-d’œuvre » ? | un plat servi en entrée | un tableau raté | un outil d’artiste
 -- corrige
 le chœur | ask=Comment se lit « ch » dans ce mot ? | fill= | hint=« chœur » se lit comme « cœur ». | « k » | « ch » | « s »
 une manœuvre | ask=Quelles lettres sont collées ? | fill= | hint=man-œu-vre. | o et e | e et u | u et v
@@ -75,7 +75,7 @@ le chœur | ask=Que veut dire ce mot ? | fill= | hint=On y chante. | un groupe d
 lors___ | hint=Je pense au petit mot « que ». | que | ke | qu
 ___pendant | hint=Je pense à « ce livre ». | ce | se | sa
 volontier___ | hint=La même lettre muette que dans « toujours ». | s | t | x
-J’en veux ___. | hint=Un seul mot, sans apostrophe : il veut dire « plus ». | davantage | d’avantages | avantage
+J’en veux ___. | hint=Un seul mot, sans apostrophe : « plus ». | davantage | d’avantages | avantage
 néan___ | hint=Le contraire de « plus » se cache à la fin. | moins | moi | mois
 quelque___ | hint=Une fois, deux fois… | fois | foi | foie
 -- seul

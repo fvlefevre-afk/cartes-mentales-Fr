@@ -1,11 +1,11 @@
 == m devant b, p | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant b ou p, j’écris m ; sinon, j’écris n.
 -- aide
-une o___bre | hint=Après, il y a un b : j’écris m. | m | n
-co___plet | hint=Après, il y a un p : j’écris m. | m | n
-un tro___bone | hint=Après, il y a un b : j’écris m. | m | n
-e___porter | hint=Après, il y a un p : j’écris m. | m | n
-un cha___pignon | hint=Après, il y a un p : j’écris m. | m | n
-une a___bulance | hint=Après, il y a un b : j’écris m. | m | n
+une o___bre | hint=Regarde la lettre après le trou. | m | n
+co___plet | hint=Le trou est devant « plet ». | m | n
+un tro___bone | hint=Quelle lettre vient après le trou ? | m | n
+e___porter | hint=Le trou est devant « porter ». | m | n
+un cha___pignon | hint=Après le trou : b, p ou autre ? | m | n
+une a___bulance | hint=Le trou est devant « bulance ». | m | n
 -- seul
 tre___bler | m | n
 se___bler | m | n
@@ -37,12 +37,12 @@ il tombe | fill= | ask=Pourquoi j’écris m dans ce mot ? | Après le m, il y a
 
 == n ailleurs | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant b ou p, j’écris m ; sinon, j’écris n.
 -- aide
-le li___ge | hint=Après, il y a un g : j’écris n. | n | m
-te___dre | hint=Après, il y a un d : j’écris n. | n | m
-le lu___di | hint=Après, il y a un d : j’écris n. | n | m
-un lapi___ | hint=Rien après : j’écris n. | n | m
-la mo___tagne | hint=Après, il y a un t : j’écris n. | n | m
-une bra___che | hint=Après, il y a un c : j’écris n. | n | m
+le li___ge | hint=Regarde la lettre après le trou. | n | m
+te___dre | hint=Le trou est devant « dre ». | n | m
+le lu___di | hint=Quelle lettre vient après le trou ? | n | m
+un lapi___ | hint=Y a-t-il une lettre après le trou ? | n | m
+la mo___tagne | hint=Le trou est devant « tagne ». | n | m
+une bra___che | hint=Après le trou : b, p ou autre ? | n | m
 -- seul
 pe___ser | n | m
 une ta___te | n | m
@@ -74,12 +74,12 @@ vendre | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a u
 
 == Je prouve | ch | hint=Je regarde la lettre qui suit.
 -- aide
-un conte | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-le matin | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Rien après le n : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-le linge | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-embrasser | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
-penser | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le n, il y a un s : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
-trembler | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Je regarde la lettre après le m ou le n. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+un conte | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Dans « conte », regarde après le n. | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+le matin | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Y a-t-il une lettre après le n ? | Rien après le n : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+le linge | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Dans « linge », regarde après le n. | Après le n, il y a un g : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+embrasser | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Dans « embrasser », regarde après le m. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
+penser | fill= | ask=Pourquoi j’écris n dans ce mot ? | hint=Dans « penser », regarde après le n. | Après le n, il y a un s : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
+trembler | fill= | ask=Pourquoi j’écris m dans ce mot ? | hint=Dans « trembler », regarde après le m. | Après le m, il y a un b. | Après le m, il y a un t. | On écrit toujours m.
 -- seul
 tendre | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un d : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
 content | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a un t : ni b ni p. | Après le n, il y a un b. | On écrit toujours n.
@@ -111,12 +111,12 @@ un singe | fill= | ask=Pourquoi j’écris n dans ce mot ? | Après le n, il y a
 
 == Je m’entraîne encore | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant b ou p, j’écris m ; sinon, j’écris n.
 -- aide
-un élépha___t | hint=Après, il y a un t : j’écris n. | n | m
-da___ser | hint=Après, il y a un s : j’écris n. | n | m
-e___prunter | hint=Après, il y a un p : j’écris m. | m | n
-une co___pote | hint=Après, il y a un p : j’écris m. | m | n
-un gla___d | hint=Après, il y a un d : j’écris n. | n | m
-so___bre | hint=Après, il y a un b : j’écris m. | m | n
+un élépha___t | hint=Quelle est la dernière lettre du mot ? | n | m
+da___ser | hint=Le trou est devant « ser ». | n | m
+e___prunter | hint=Regarde la lettre après le trou. | m | n
+une co___pote | hint=Le trou est devant « pote ». | m | n
+un gla___d | hint=Après le trou : b, p ou autre ? | n | m
+so___bre | hint=Quelle lettre vient après le trou ? | m | n
 -- seul
 ga___bader | m | n
 la ca___pagne | m | n

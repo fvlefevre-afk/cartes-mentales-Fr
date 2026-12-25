@@ -1,11 +1,11 @@
 == Sujet ou complément ? | ch | hint=Je trouve le verbe : qui fait l’action ? C’est le pronom sujet. L’autre pronom est complément.
 -- aide
-Nous vous attendons. | ask=Dans cette phrase, « vous » est… | hint=Qui attend ? Nous. « vous » est attendu. | pronom complément | pronom sujet
-Elle nous a vus. | ask=Dans cette phrase, « elle » est… | hint=Qui a vu ? Elle. | pronom sujet | pronom complément
-Ils te répondront demain. | ask=Dans cette phrase, « te » est… | hint=Qui répondra ? Ils. On répond à toi : « te » est complément. | pronom complément | pronom sujet
-Je les entends chanter. | ask=Dans cette phrase, « les » est… | hint=Qui entend ? Je. | pronom complément | pronom sujet
-Vous me direz la vérité. | ask=Dans cette phrase, « vous » est… | hint=Qui dira ? Vous. | pronom sujet | pronom complément
-On leur a offert des fleurs. | ask=Dans cette phrase, « leur » est… | hint=Qui a offert ? On. On offre à eux : « leur » est complément. | pronom complément | pronom sujet
+Nous vous attendons. | ask=Dans cette phrase, « vous » est… | hint=Qui attend ? Regarde la fin du verbe. | pronom complément | pronom sujet
+Elle nous a vus. | ask=Dans cette phrase, « elle » est… | hint=Qui a vu ? | pronom sujet | pronom complément
+Ils te répondront demain. | ask=Dans cette phrase, « te » est… | hint=Qui répondra ? À qui ? | pronom complément | pronom sujet
+Je les entends chanter. | ask=Dans cette phrase, « les » est… | hint=Qui entend ? | pronom complément | pronom sujet
+Vous me direz la vérité. | ask=Dans cette phrase, « vous » est… | hint=Qui dira la vérité ? | pronom sujet | pronom complément
+On leur a offert des fleurs. | ask=Dans cette phrase, « leur » est… | hint=Qui a offert des fleurs ? À qui ? | pronom complément | pronom sujet
 -- seul
 Tu nous accompagneras. | ask=Dans cette phrase, « nous » est… | pronom complément | pronom sujet
 Nous lui parlons souvent. | ask=Dans cette phrase, « nous » est… | pronom sujet | pronom complément
@@ -36,12 +36,12 @@ Tu nous écoutes. → « nous » est complément. | ask=Pourquoi ? | hint=Qui é
 Vous leur parlez. → « vous » est sujet. | ask=Pourquoi ? | hint=Qui parle ? | C’est « vous » qui fait l’action. | « vous » est au début. | « vous » est au pluriel.
 == COD ou COI ? | ch | hint=Je remplace le pronom par le groupe : s’il faut « à » devant, c’est un COI ; sinon, c’est un COD.
 -- aide
-Je la regarde. (la = ma sœur) | ask=« la » est… | hint=Je regarde ma sœur : pas de « à ». | COD | COI
-Je lui parle. (lui = ma sœur) | ask=« lui » est… | hint=Je parle à ma sœur : il y a « à ». | COI | COD
-Nous leur écrivons. (leur = nos cousins) | ask=« leur » est… | hint=Nous écrivons à nos cousins. | COI | COD
-Tu les invites. (les = tes amis) | ask=« les » est… | hint=Tu invites tes amis : pas de « à ». | COD | COI
-Elle le salue. (le = le voisin) | ask=« le » est… | hint=Elle salue le voisin. | COD | COI
-Il lui sourit. (lui = la boulangère) | ask=« lui » est… | hint=Il sourit à la boulangère. | COI | COD
+Je la regarde. (la = ma sœur) | ask=« la » est… | hint=Remets « ma sœur » après « regarde ». | COD | COI
+Je lui parle. (lui = ma sœur) | ask=« lui » est… | hint=Remets « ma sœur » après « parle ». | COI | COD
+Nous leur écrivons. (leur = nos cousins) | ask=« leur » est… | hint=Remets « nos cousins » après « écrivons ». | COI | COD
+Tu les invites. (les = tes amis) | ask=« les » est… | hint=Remets « tes amis » après « invites ». | COD | COI
+Elle le salue. (le = le voisin) | ask=« le » est… | hint=Remets « le voisin » après « salue ». | COD | COI
+Il lui sourit. (lui = la boulangère) | ask=« lui » est… | hint=Remets « la boulangère » après « sourit ». | COI | COD
 -- seul
 Je les aide. (les = mes parents) | ask=« les » est… | COD | COI
 Je leur obéis. (leur = mes parents) | ask=« leur » est… | COI | COD
@@ -77,7 +77,7 @@ Je vois ma voisine. Je ___ vois. | hint=voir quelqu’un : COD, féminin singuli
 Nous écrivons à nos grands-parents. Nous ___ écrivons. | hint=écrire à : COI, pluriel. | leur | les | eux
 Nous attendons nos grands-parents. Nous ___ attendons. | hint=attendre quelqu’un : COD, pluriel. | les | leur | eux
 Tu obéis à ton père. Tu ___ obéis. | hint=obéir à : COI, singulier. | lui | le | il
-Tu aides ton père. Tu ___ aides. | hint=aider quelqu’un : COD, masculin singulier, devant une voyelle. | l’ | lui | il
+Tu aides ton père. Tu ___ aides. | hint=COD, devant la voyelle de « aides ». | l’ | lui | il
 -- seul
 Il téléphone à ses amies. Il ___ téléphone. | leur | les | elles
 Il appelle ses amies. Il ___ appelle. | les | leur | elles
@@ -108,12 +108,12 @@ Mes frères chantent. → Ils chantent. | ask=Pourquoi « ils » ? | fill= | hin
 Nous obéissons au gardien. → Nous lui obéissons. | ask=Pourquoi « lui » ? | fill= | hint=obéir à… | COI au singulier | COD au singulier | sujet au singulier
 == Je remplace par le bon pronom | ch | ask=Quelle phrase remplace les groupes en gras par des pronoms ? | hint=Je remplace le sujet, puis le complément (COD ou COI), que je place devant le verbe.
 -- aide
-*Le maître* rend *les cahiers*. | hint=Le maître → il ; les cahiers (COD) → les. | Il les rend. | Il leur rend. | Elle les rend.
-*Ma mère* téléphone *à ma tante*. | hint=Ma mère → elle ; à ma tante (COI) → lui. | Elle lui téléphone. | Elle la téléphone. | Il lui téléphone.
-*Les enfants* écoutent *la conteuse*. | hint=Les enfants → ils ; la conteuse (COD) → la. | Ils l’écoutent. | Ils lui écoutent. | Elles l’écoutent.
-*Mes cousines* écrivent *à leurs amis*. | hint=Mes cousines → elles ; à leurs amis (COI) → leur. | Elles leur écrivent. | Elles les écrivent. | Ils leur écrivent.
-*Le chien* obéit *à son maître*. | hint=Le chien → il ; à son maître (COI) → lui. | Il lui obéit. | Il l’obéit. | Elle lui obéit.
-*La pharmacienne* conseille *les clients*. | hint=La pharmacienne → elle ; les clients (COD) → les. | Elle les conseille. | Elle leur conseille. | Il les conseille.
+*Le maître* rend *les cahiers*. | hint=« les cahiers » : COD ou COI ? | Il les rend. | Il leur rend. | Elle les rend.
+*Ma mère* téléphone *à ma tante*. | hint=Téléphoner à quelqu’un : COD ou COI ? | Elle lui téléphone. | Elle la téléphone. | Il lui téléphone.
+*Les enfants* écoutent *la conteuse*. | hint=Écouter quelqu’un : COD ou COI ? | Ils l’écoutent. | Ils lui écoutent. | Elles l’écoutent.
+*Mes cousines* écrivent *à leurs amis*. | hint=Écrire à quelqu’un : COD ou COI ? | Elles leur écrivent. | Elles les écrivent. | Ils leur écrivent.
+*Le chien* obéit *à son maître*. | hint=Obéir à quelqu’un : COD ou COI ? | Il lui obéit. | Il l’obéit. | Elle lui obéit.
+*La pharmacienne* conseille *les clients*. | hint=Conseiller quelqu’un : COD ou COI ? | Elle les conseille. | Elle leur conseille. | Il les conseille.
 -- seul
 *Le guide* montre *le chemin*. | Il le montre. | Il lui montre. | Elle le montre.
 *Les joueurs* serrent la main *à l’arbitre*. | Ils lui serrent la main. | Ils le serrent la main. | Elles lui serrent la main.

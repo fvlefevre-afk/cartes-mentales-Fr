@@ -1,11 +1,11 @@
 == on remplace des personnes | ch | ask=Complète avec le bon mot. | fill=circ | hint=On remplace des personnes.
 -- aide
-Le dimanche, ___ dîne chez mamie. | hint=Je peux dire « quelqu’un dîne » : on. | on | là | où
-Ton écharpe est ___, sur le banc. | hint=Je peux dire « ici » : là. | là | on | où
-Dans la cour, ___ entend des cris. | hint=Je peux dire « quelqu’un entend » : on. | on | là | où
-Au marché, ___ trouve de bons fruits. | hint=Je peux dire « quelqu’un trouve » : on. | on | là | où
-Je sais ___ dort le hérisson. | hint=On parle d’un lieu : où. | où | on | là
-En hiver, ___ met des gants. | hint=Je peux dire « quelqu’un met » : on. | on | là | où
+Le dimanche, ___ dîne chez mamie. | hint=Essaie avec « quelqu’un ». | on | là | où
+Ton écharpe est ___, sur le banc. | hint=Peux-tu dire « ici, sur le banc » ? | là | on | où
+Dans la cour, ___ entend des cris. | hint=Qui entend des cris ? Essaie « quelqu’un ». | on | là | où
+Au marché, ___ trouve de bons fruits. | hint=Il manque le sujet de « trouve ». | on | là | où
+Je sais ___ dort le hérisson. | hint=Pour dormir, il faut un lieu. | où | on | là
+En hiver, ___ met des gants. | hint=Qui met des gants ? Essaie « quelqu’un ». | on | là | où
 -- seul
 Pendant la récréation, ___ court partout. | on | là | où
 Pose ton sac ___, contre le mur. | hint=Je peux dire « ici » : là. | là | on | où
@@ -37,12 +37,12 @@ En automne, ___ ramasse les feuilles mortes. | on | là | où
 
 == on : le verbe au singulier | ch | fill=v | hint=Avec on, le verbe se conjugue comme avec il.
 -- aide
-Le dimanche, on ___ des crêpes. | hint=Je remplace « on » par « il » : il fait. | fait | font | faisons
-On ___ le bus à huit heures. | hint=Je remplace « on » par « il » : il attend. | attend | attendent | attendons
-Le soir, on ___ le chien. | hint=Je remplace « on » par « il » : il promène. | promène | promènent | promenons
-Ce soir, on ___ chez mamie. | hint=Je remplace « on » par « il » : il dîne. | dîne | dînent | dînons
-En classe, on ___ en silence. | hint=Je remplace « on » par « il » : il travaille. | travaille | travaillent | travaillons
-Demain, on ___ à la piscine. | hint=Je remplace « on » par « il » : il va. | va | vont | allons
+Le dimanche, on ___ des crêpes. | hint=Remplace « on » par « il ». | fait | font | faisons
+On ___ le bus à huit heures. | hint=Dis « il » à la place de « on ». | attend | attendent | attendons
+Le soir, on ___ le chien. | hint=Le verbe se conjugue comme avec « il ». | promène | promènent | promenons
+Ce soir, on ___ chez mamie. | hint=« on » se conjugue-t-il comme « ils » ou « il » ? | dîne | dînent | dînons
+En classe, on ___ en silence. | hint=Essaie : « En classe, il… en silence. » | travaille | travaillent | travaillons
+Demain, on ___ à la piscine. | hint=Conjugue aller avec « il ». | va | vont | allons
 -- seul
 On ___ nos devoirs. | termine | terminent | terminons
 Le soir, on ___ une histoire. | lit | lisent | lisons
@@ -74,12 +74,12 @@ On ___ en vacances. | est | sont | sommes
 
 == là : un lieu | ch | ask=Complète avec le bon mot. | fill=circ | hint=Là indique un lieu : je peux dire « ici ».
 -- aide
-Mets tes bottes ___, devant la porte. | hint=Je peux dire « ici » : là. | là | on | où
-Le chat dort ___, sur le canapé. | hint=Je peux dire « ici » : là. | là | on | où
-Le vendredi, ___ mange du poisson. | hint=Je peux dire « quelqu’un mange » : on. | on | là | où
-Ta trousse est ___, dans ton cartable. | hint=Je peux dire « ici » : là. | là | on | où
-Tu sais ___ est ma gourde ? | hint=On cherche un lieu : où. | où | là | on
-Range tes jouets ___, dans le coffre. | hint=Je peux dire « ici » : là. | là | on | où
+Mets tes bottes ___, devant la porte. | hint=Essaie « ici, devant la porte ». | là | on | où
+Le chat dort ___, sur le canapé. | hint=Le mot montre-t-il un lieu ? | là | on | où
+Le vendredi, ___ mange du poisson. | hint=Qui mange du poisson ? Essaie « quelqu’un ». | on | là | où
+Ta trousse est ___, dans ton cartable. | hint=Essaie « ici, dans ton cartable ». | là | on | où
+Tu sais ___ est ma gourde ? | hint=La gourde est à quel endroit ? C’est une question. | où | là | on
+Range tes jouets ___, dans le coffre. | hint=Le mot montre-t-il le coffre ? | là | on | où
 -- seul
 Le bus s’arrête ___, au coin de la rue. | là | on | où
 À la fête, ___ danse toute la soirée. | hint=Je peux dire « quelqu’un danse » : on. | on | là | où
@@ -111,12 +111,12 @@ Assieds-toi ___, près de la fenêtre. | là | on | où
 
 == où : le lieu | ch | ask=Complète avec le bon mot. | fill=circ | hint=Où indique un lieu : « Où vas-tu ? », « Le parc où je joue. »
 -- aide
-___ sont mes chaussons ? | hint=On demande un lieu : où. | Où | On | Là
-Ce soir, ___ mange des crêpes. | hint=Je peux dire « quelqu’un mange » : on. | on | où | là
-Je cherche ___ est la gare. | hint=On cherche un lieu : où. | où | on | là
-La ville ___ habite mon oncle est loin. | hint=Un lieu : la ville où il habite. | où | on | là
-Mets ton casque ___, sur l’étagère. | hint=Je peux dire « ici » : là. | là | où | on
-Montre-moi ___ tu as mal. | hint=On cherche un lieu : où. | où | on | là
+___ sont mes chaussons ? | hint=C’est une question sur un lieu. | Où | On | Là
+Ce soir, ___ mange des crêpes. | hint=Qui mange des crêpes ? Essaie « quelqu’un ». | on | où | là
+Je cherche ___ est la gare. | hint=Tu cherches à quel endroit est la gare. | où | on | là
+La ville ___ habite mon oncle est loin. | hint=Mon oncle habite dans la ville : c’est un lieu. | où | on | là
+Mets ton casque ___, sur l’étagère. | hint=Essaie « ici, sur l’étagère ». | là | où | on
+Montre-moi ___ tu as mal. | hint=À quel endroit as-tu mal ? | où | on | là
 -- seul
 ___ se cache le chat ? | Où | On | Là
 ___ frappe à la porte. | hint=Je peux dire « quelqu’un frappe » : on. | On | Où | Là
@@ -148,12 +148,12 @@ Dis-moi ___ tu as caché le cadeau. | où | on | là
 
 == Je choisis le bon mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=on : quelqu’un ; où : « Où vas-tu ? », « Le parc où je joue » ; là : ici.
 -- aide
-___ sonne à la porte. Qui est-ce ? | hint=Je peux dire « quelqu’un sonne » : on. | On | Où | Là
-___ as-tu rangé mes clés ? | hint=On demande un lieu : où. | Où | On | Là
-Mon cahier est ___, sur ton bureau. | hint=Je peux dire « ici » : là. | là | on | où
-Le jardin ___ nous mangeons est fleuri. | hint=Un lieu : le jardin où nous mangeons. | où | on | là
-Le soir, ___ raconte des blagues. | hint=Je peux dire « quelqu’un raconte » : on. | on | où | là
-Reste ___, je reviens. | hint=Je peux dire « ici » : là. | là | on | où
+___ sonne à la porte. Qui est-ce ? | hint=Qui sonne ? Essaie « quelqu’un ». | On | Où | Là
+___ as-tu rangé mes clés ? | hint=La question porte sur un endroit. | Où | On | Là
+Mon cahier est ___, sur ton bureau. | hint=Essaie « ici, sur ton bureau ». | là | on | où
+Le jardin ___ nous mangeons est fleuri. | hint=Nous mangeons dans le jardin : c’est un lieu. | où | on | là
+Le soir, ___ raconte des blagues. | hint=Qui raconte des blagues ? Essaie « quelqu’un ». | on | où | là
+Reste ___, je reviens. | hint=Essaie « Reste ici ». | là | on | où
 -- seul
 ___ est ton manteau ? | Où | On | Là
 Ton manteau est ___, sur la chaise. | là | on | où
@@ -185,12 +185,12 @@ Attends-moi ___, devant la boulangerie. | là | on | où
 
 == Les pièges | ch | ask=Complète la phrase. | fill=hl | hint=Avec on, le verbe est comme avec il.
 -- aide
-On ___ dans la cour. | hint=Je remplace « on » par « il » : il court. | court | courent | courons
-Voil___ ma maison. | ask=Complète avec la bonne lettre. | hint=Voilà prend un accent grave. | à | a
-Ce soir, on ___ au restaurant. | hint=Je remplace « on » par « il » : il dîne. | dîne | dînent | dînons
-Mes cousins habitent l___bas. | ask=Complète avec les bonnes lettres. | hint=Là-bas : accent grave et trait d’union. | à- | a
-Le dimanche, on ___ nos grands-parents. | hint=Je remplace « on » par « il » : il voit. | voit | voient | voyons
-Cette robe-l___ est jolie. | ask=Complète avec la bonne lettre. | hint=Comme « là », avec l’accent grave. | à | a
+On ___ dans la cour. | hint=Remplace « on » par « il ». | court | courent | courons
+Voil___ ma maison. | ask=Complète avec la bonne lettre. | hint=À la fin, tu retrouves le mot de lieu. | à | a
+Ce soir, on ___ au restaurant. | hint=Conjugue dîner avec « il ». | dîne | dînent | dînons
+Mes cousins habitent l___bas. | ask=Complète avec les bonnes lettres. | hint=C’est le mot qui montre un lieu, puis « bas ». | à- | a
+Le dimanche, on ___ nos grands-parents. | hint=Conjugue voir avec « il ». | voit | voient | voyons
+Cette robe-l___ est jolie. | ask=Complète avec la bonne lettre. | hint=On montre la robe : pense au mot de lieu. | à | a
 -- seul
 On ___ très vite. | nage | nagent | nageons
 Voil___ le facteur ! | ask=Complète avec la bonne lettre. | hint=Voilà prend un accent grave. | à | a

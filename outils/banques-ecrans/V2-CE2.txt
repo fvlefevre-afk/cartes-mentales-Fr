@@ -110,8 +110,8 @@ La rivière est profonde : on ne voit pas le fond, même en plongeant. | ask=Cet
 -- aide
 — | ask=Range ces mots dans l’ordre alphabétique. | hint=a, b, c… : je regarde la première lettre. | arbre, maison, tortue | maison, arbre, tortue | tortue, maison, arbre
 — | ask=Range ces mots dans l’ordre alphabétique. | hint=d vient avant l, et l avant r. | dent, lapin, robe | robe, dent, lapin | lapin, robe, dent
-— | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. b-a, b-o : a vient avant o. | balle | bol | bus
-— | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. c-a vient avant c-h. | canard | cheval | citron
+— | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Après b : a, o, u. Laquelle vient d’abord ? | balle | bol | bus
+— | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Après c : a, h, i. Laquelle vient d’abord ? | canard | cheval | citron
 — | ask=Dans le dictionnaire, « n. m. » veut dire… | hint=C’est écrit après « chat » ou « livre ». | nom masculin | nombre de mètres | nouveau mois
 Le chat se cache sous le lit. | ask=Quel est le bon sens de « se cache » dans cette phrase ? | hint=Je cherche le sens qui va dans la phrase. | Le chat se met là où on ne le voit pas. | Le chat joue avec une cachette. | Le chat dort.
 -- seul

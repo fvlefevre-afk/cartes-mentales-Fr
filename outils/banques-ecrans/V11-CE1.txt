@@ -74,12 +74,12 @@
 
 == Fabriquer | ch | hint=J’ajoute un petit morceau devant le mot.
 -- aide
-— | ask=Fabrique le contraire de « connu » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=J’ajoute in- devant « connu ». | inconnu | connaître | connu
-— | ask=Fabrique le contraire de « lisible » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=J’ajoute il- devant « lisible ». | illisible | lire | lisible
-— | ask=Fabrique le contraire de « confortable » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=J’ajoute in- devant « confortable ». | inconfortable | confort | confortable
-— | ask=Fabrique le contraire de « honnête » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=J’ajoute mal- devant « honnête ». | malhonnête | honnêteté | honnête
-— | ask=Fabrique le contraire de « boucher » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=J’ajoute dé- devant « boucher ». | déboucher | bouchon | boucher
-— | ask=Fabrique le contraire de « charger » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=J’ajoute dé- devant « charger ». | décharger | charge | charger
+— | ask=Fabrique le contraire de « connu » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=Pense à « invisible » : quel début ? | inconnu | connaître | connu
+— | ask=Fabrique le contraire de « lisible » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=Regarde la première lettre : l. | illisible | lire | lisible
+— | ask=Fabrique le contraire de « confortable » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=Devant c, écris-tu in- ou im- ? | inconfortable | confort | confortable
+— | ask=Fabrique le contraire de « honnête » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=Pense à « maladroit » : quel début ? | malhonnête | honnêteté | honnête
+— | ask=Fabrique le contraire de « boucher » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=Pense à « défaire » : quel début ? | déboucher | bouchon | boucher
+— | ask=Fabrique le contraire de « charger » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | hint=Le camion est plein, puis on le vide. | décharger | charge | charger
 -- seul
 — | ask=Fabrique le contraire de « exact » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | inexact | exactement | exact
 — | ask=Fabrique le contraire de « habiller » avec in-, im-, il-, ir-, dé-, dés-, mal- ou mé- : | déshabiller | habit | habiller

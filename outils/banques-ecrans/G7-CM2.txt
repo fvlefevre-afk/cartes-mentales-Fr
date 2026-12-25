@@ -1,11 +1,11 @@
 == Le nom noyau commande | ch | fill=pr | hint=Le nom noyau commande : l’adjectif s’accorde avec lui.
 -- aide
-une ___ voiture | petite | petit | petites
-des chiens ___ | gentils | gentil | gentilles
-une robe ___ | verte | vert | vertes
-des ___ arbres | hauts | haut | hautes
-un ___ livre | gros | grosse | grosses
-une soupe ___ | chaude | chaud | chaudes
+une ___ voiture | hint=« une voiture » : quel genre, quel nombre ? | petite | petit | petites
+des chiens ___ | hint=« des chiens » : quel genre, quel nombre ? | gentils | gentil | gentilles
+une robe ___ | hint=« une robe » : masculin ou féminin ? | verte | vert | vertes
+des ___ arbres | hint=« des arbres » : un seul ou plusieurs ? | hauts | haut | hautes
+un ___ livre | hint=« un livre » : masculin ou féminin ? | gros | grosse | grosses
+une soupe ___ | hint=Regarde « une » devant « soupe ». | chaude | chaud | chaudes
 -- seul
 des nuits ___ | froides | froide | froids
 un ___ ami | bon | bonne | bons
@@ -36,12 +36,12 @@ des ___ girafes | grandes | grande | grands
 un lion ___ | affamé | affamée | affamés
 == Deux adjectifs, un seul noyau | ch | fill=pr | hint=Le nom noyau commande : l’adjectif s’accorde avec lui.
 -- aide
-une ___ tasse bleue | petite | petit | petites
-des pulls chauds et ___ | doux | douce | douces
-une fille drôle et ___ | gentille | gentil | gentilles
-des ___ routes étroites | longues | longue | longs
-un ___ chien noir | gros | grosse | grosses
-des pommes ___ et sucrées | juteuses | juteuse | juteux
+une ___ tasse bleue | hint=« une tasse » : quel genre, quel nombre ? | petite | petit | petites
+des pulls chauds et ___ | hint=L’adjectif s’accorde avec « pulls ». | doux | douce | douces
+une fille drôle et ___ | hint=« une fille » : masculin ou féminin ? | gentille | gentil | gentilles
+des ___ routes étroites | hint=L’adjectif s’accorde avec « routes ». | longues | longue | longs
+un ___ chien noir | hint=« un chien » : masculin ou féminin ? | gros | grosse | grosses
+des pommes ___ et sucrées | hint=« des pommes » : quel genre, quel nombre ? | juteuses | juteuse | juteux
 -- seul
 une ___ voiture rouge | belle | beau | belles
 des enfants calmes et ___ | sages | sage
@@ -144,12 +144,12 @@ Samir et moi ___ un puzzle. | hint=Je remplace « Samir et moi » par « nous »
 Le singe et le perroquet ___ bruyants. | hint=Deux sujets reliés par « et » : ils. | sont | est | êtes
 == Avec être, le participe s’accorde | ch | fill=v | hint=Avec être, le participe passé s’accorde avec le sujet.
 -- aide
-Nina est ___ à la piscine. | allée | allé | allées
-Mes cousins sont ___ hier. | revenus | revenu | revenues
-Hugo est ___ de son vélo. | tombé | tombée | tombés
-Les touristes sont ___ en car. | arrivés | arrivé | arrivées
-Ma tante est ___ à Paris. | née | né | nées
-Mes sœurs sont ___ au parc. | allées | allé | allés
+Nina est ___ à la piscine. | hint=« Nina » : masculin ou féminin ? | allée | allé | allées
+Mes cousins sont ___ hier. | hint=« mes cousins » : quel genre, quel nombre ? | revenus | revenu | revenues
+Hugo est ___ de son vélo. | hint=« Hugo » : masculin ou féminin ? | tombé | tombée | tombés
+Les touristes sont ___ en car. | hint=« les touristes » : un seul ou plusieurs ? | arrivés | arrivé | arrivées
+Ma tante est ___ à Paris. | hint=« ma tante » : quel genre, quel nombre ? | née | né | nées
+Mes sœurs sont ___ au parc. | hint=« mes sœurs » : quel genre, quel nombre ? | allées | allé | allés
 -- seul
 Le train est ___ à l’heure. | arrivé | arrivée | arrivés
 Les feuilles sont ___ . | tombées | tombé | tombés
@@ -180,12 +180,12 @@ La fusée est ___ dans l’espace. | montée | monté | montées
 Mes grands-parents sont ___ en Italie. | allés | allé | allées
 == Comme un adjectif | ch | fill=v | hint=Le participe s’accorde comme un adjectif.
 -- aide
-La fenêtre est ___ . | ouverte | ouvert | ouvertes
-Les volets sont ___ . | fermés | fermé | fermées
-La tarte est ___ . | brûlée | brûlé | brûlées
-Les tables sont ___ . | rangées | rangé | rangés
-Le vase est ___ . | cassé | cassée | cassés
-Les lettres sont ___ . | écrites | écrit | écrite
+La fenêtre est ___ . | hint=« la fenêtre » : masculin ou féminin ? | ouverte | ouvert | ouvertes
+Les volets sont ___ . | hint=« les volets » : un seul ou plusieurs ? | fermés | fermé | fermées
+La tarte est ___ . | hint=« la tarte » : masculin ou féminin ? | brûlée | brûlé | brûlées
+Les tables sont ___ . | hint=« les tables » : quel genre, quel nombre ? | rangées | rangé | rangés
+Le vase est ___ . | hint=« le vase » : masculin ou féminin ? | cassé | cassée | cassés
+Les lettres sont ___ . | hint=« les lettres » : quel genre, quel nombre ? | écrites | écrit | écrite
 -- seul
 La porte du garage est ___ . | peinte | peint | peintes
 Les chaussures sont ___ . | mouillées | mouillé | mouillés
@@ -216,12 +216,12 @@ La route est ___ . | bloquée | bloqué | bloqués
 Les portes sont ___ . | ouvertes | ouvert | ouverte
 == Avec avoir, c’est différent | ch | fill=v | hint=Avec avoir, le participe passé ne s’accorde pas avec le sujet.
 -- aide
-Nina a ___ une lettre. | écrit | écrite | écrits
-Mes cousines ont ___ un château de sable. | construit | construites | construits
-Nous avons ___ le bus. | attendu | attendus | attendues
-Les enfants ont ___ un bonhomme de neige. | fait | faits | faites
-Ma mère a ___ la vaisselle. | lavé | lavée | lavés
-Mes sœurs ont ___ une chanson. | appris | apprises | apprise
+Nina a ___ une lettre. | hint=« a » : est-ce « être » ou « avoir » ? | écrit | écrite | écrits
+Mes cousines ont ___ un château de sable. | hint=« ont » : est-ce « être » ou « avoir » ? | construit | construites | construits
+Nous avons ___ le bus. | hint=« avons » : est-ce « être » ou « avoir » ? | attendu | attendus | attendues
+Les enfants ont ___ un bonhomme de neige. | hint=Plusieurs enfants, mais l’auxiliaire est « ont ». | fait | faits | faites
+Ma mère a ___ la vaisselle. | hint=N’accorde pas avec « ma mère ». | lavé | lavée | lavés
+Mes sœurs ont ___ une chanson. | hint=N’accorde pas avec « mes sœurs ». | appris | apprises | apprise
 -- seul
 Hugo a ___ son vélo. | réparé | réparée | réparés
 Les élèves ont ___ un exposé. | présenté | présentés | présentées
@@ -252,12 +252,12 @@ Ma sœur est ___ à l’école. | hint=Ici, c’est « être » : j’accorde av
 Les élèves ont ___ leur cahier. | ouvert | ouverts | ouverte
 == Toute la chaîne | ch | ask=Complète avec la bonne forme. | hint=Je trouve le nom noyau du sujet, puis je vérifie chaque mot. | fill=hl
 -- aide
-Les jeunes chevaux sont ___ . | fatigués | fatigué | fatiguées
-Ma ___ cousine est venue. | gentille | gentil | gentilles
-Les belles roses ___ fanées. | sont | est | es
-La vieille dame est ___ . | assise | assis | assises
-Les grands arbres sont ___ . | tombés | tombé | tombées
-Mes nouvelles voisines ___ venues hier. | sont | est | es
+Les jeunes chevaux sont ___ . | hint=« les chevaux » : quel genre, quel nombre ? | fatigués | fatigué | fatiguées
+Ma ___ cousine est venue. | hint=« ma cousine » : quel genre, quel nombre ? | gentille | gentil | gentilles
+Les belles roses ___ fanées. | hint=« les roses » : une seule ou plusieurs ? | sont | est | es
+La vieille dame est ___ . | hint=« la dame » : quel genre, quel nombre ? | assise | assis | assises
+Les grands arbres sont ___ . | hint=« les arbres » : quel genre, quel nombre ? | tombés | tombé | tombées
+Mes nouvelles voisines ___ venues hier. | hint=Remplace « mes nouvelles voisines » par « elles ». | sont | est | es
 -- seul
 Les longues journées sont ___ . | passées | passé | passés
 La jolie poupée est ___ . | cassée | cassé | cassées
@@ -288,12 +288,12 @@ Les jeunes joueurs sont ___ . | fill=v | rentrés | rentré | rentrées
 La grande sœur de Nina est ___ . | fill=v | venue | venu | venues
 == Je change le sujet | ch | fill=v | hint=Si le sujet change, toute la chaîne change.
 -- aide
-Le garçon est sorti. → Les garçons ___ sortis. | sont | est | es
-La fille est assise. → Les filles sont ___ . | assises | assise | assis
-Le chien est perdu. → La chienne est ___ . | perdue | perdu | perdues
-Mon ami est venu. → Mes amis sont ___ . | venus | venu | venues
-La voiture est garée. → Les voitures ___ garées. | sont | est | es
-L’oiseau est tombé. → Les oiseaux sont ___ . | tombés | tombé | tombées
+Le garçon est sorti. → Les garçons ___ sortis. | hint=Combien de garçons maintenant ? | sont | est | es
+La fille est assise. → Les filles sont ___ . | hint=« fille » passe au pluriel. | assises | assise | assis
+Le chien est perdu. → La chienne est ___ . | hint=« chien » passe au féminin. | perdue | perdu | perdues
+Mon ami est venu. → Mes amis sont ___ . | hint=« mon ami » passe au pluriel. | venus | venu | venues
+La voiture est garée. → Les voitures ___ garées. | hint=Combien de voitures maintenant ? | sont | est | es
+L’oiseau est tombé. → Les oiseaux sont ___ . | hint=Combien d’oiseaux maintenant ? | tombés | tombé | tombées
 -- seul
 Le lion est endormi. → La lionne est ___ . | endormie | endormi | endormies
 Ma sœur est partie. → Mes sœurs sont ___ . | parties | partie | partis
@@ -360,12 +360,12 @@ La jeune reine reste ___. | hint=La jeune reine : féminin singulier. | sage | s
 Les chevaux du cirque sont ___. | hint=Les chevaux : masculin pluriel. | blancs | blanc | blanches
 == Le participe avec avoir et le COD placé avant | ch | ask=Complète avec le participe bien accordé. | fill=pr
 -- aide
-La chanson, Inès l’a ___. | hint=« l’ » remplace « la chanson », placé avant le verbe : féminin singulier. | apprise | appris | apprises
-Mes crayons, je les ai ___. | hint=« les » remplace « mes crayons », placé avant : masculin pluriel. | taillés | taillé | taillées
-Les cousines ont ___ un gâteau. | hint=Le COD « un gâteau » est après le verbe : pas d’accord. | préparé | préparées | préparés
-Ces chaussettes, tu les as ___ ? | hint=« les » remplace « ces chaussettes », placé avant : féminin pluriel. | trouvées | trouvé | trouvés
-Mon vélo, Papa l’a ___. | hint=« l’ » remplace « mon vélo », placé avant : masculin singulier. | réparé | réparée | réparés
-Nous avons ___ des fleurs. | hint=Le COD « des fleurs » est après le verbe : pas d’accord. | cueilli | cueillies | cueillis
+La chanson, Inès l’a ___. | hint=« l’ » remplace « la chanson ». | apprise | appris | apprises
+Mes crayons, je les ai ___. | hint=« les » remplace « mes crayons ». | taillés | taillé | taillées
+Les cousines ont ___ un gâteau. | hint=« un gâteau » : avant ou après le verbe ? | préparé | préparées | préparés
+Ces chaussettes, tu les as ___ ? | hint=« les » remplace « ces chaussettes ». | trouvées | trouvé | trouvés
+Mon vélo, Papa l’a ___. | hint=« l’ » remplace « mon vélo ». | réparé | réparée | réparés
+Nous avons ___ des fleurs. | hint=« des fleurs » : avant ou après le verbe ? | cueilli | cueillies | cueillis
 -- seul
 La fenêtre, qui l’a ___ ? | ouverte | ouvert | ouvertes
 Les élèves ont ___ la poésie. | récité | récitée | récités
@@ -396,12 +396,12 @@ Les moutons, les chiens les ont ___. | hint=« les » remplace « les moutons »
 Cette histoire, je l’ai ___ à mon frère. | hint=« l’ » remplace « cette histoire », placé avant : féminin singulier. | racontée | raconté | racontées
 == Je vérifie une phrase | ch | ask=Je corrige : je complète avec le bon accord. | hint=Je trouve le nom noyau, puis je vérifie chaque mot. | fill=hl
 -- aide
-Les jeunes chiens sont ___ . | sortis | sorti
-La belle robe est ___ . | déchirée | déchiré
-Mes cousines sont ___ . | venues | venue
-Les ___ arbres sont tombés. | grands | grand
-Le gâteau au chocolat est ___ . | cuit | cuite
-Les tasses bleues ___ cassées. | sont | est
+Les jeunes chiens sont ___ . | hint=« les chiens » : un seul ou plusieurs ? | sortis | sorti
+La belle robe est ___ . | hint=« la robe » : masculin ou féminin ? | déchirée | déchiré
+Mes cousines sont ___ . | hint=« mes cousines » : une seule ou plusieurs ? | venues | venue
+Les ___ arbres sont tombés. | hint=« les arbres » : un seul ou plusieurs ? | grands | grand
+Le gâteau au chocolat est ___ . | hint=Le nom noyau est « gâteau », pas « chocolat ». | cuit | cuite
+Les tasses bleues ___ cassées. | hint=Remplace « les tasses bleues » par « elles ». | sont | est
 -- seul
 Les petits oiseaux sont ___ . | revenus | revenu
 La porte d’entrée est ___ . | ouverte | ouvert
@@ -432,12 +432,12 @@ La soupe chaude est ___ . | fill=v | servie | servi
 Les bonbons sucrés sont ___ . | fill=v | mangés | mangé
 == Je me corrige | ch | ask=Je corrige : je complète avec le bon accord. | hint=Je trouve le nom noyau, puis je vérifie chaque mot. | fill=hl
 -- aide
-Les enfants ___ dans le jardin. | courent | court | cours
-Ma tante est ___ . | sortie | sorti | sortis
-Les chaussettes ___ sèchent. | blanches | blanche
-Mes amis ___ en vacances. | sont | est
-Les oiseaux ___ dans les arbres. | chantent | chante
-La fille de ma voisine est ___ . | revenue | revenu
+Les enfants ___ dans le jardin. | hint=Remplace « les enfants » par « ils ». | courent | court | cours
+Ma tante est ___ . | hint=« ma tante » : quel genre, quel nombre ? | sortie | sorti | sortis
+Les chaussettes ___ sèchent. | hint=« les chaussettes » : une seule ou plusieurs ? | blanches | blanche
+Mes amis ___ en vacances. | hint=Remplace « mes amis » par « ils ». | sont | est
+Les oiseaux ___ dans les arbres. | hint=Remplace « les oiseaux » par « ils ». | chantent | chante
+La fille de ma voisine est ___ . | hint=Le nom noyau est « fille », pas « voisine ». | revenue | revenu
 -- seul
 Les chats ___ sur le canapé. | dorment | dort
 Mon frère et moi ___ du vélo. | faisons | font

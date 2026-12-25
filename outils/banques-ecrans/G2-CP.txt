@@ -1,11 +1,11 @@
 == Je raconte | ch | ask=Quel signe à la fin ? | hint=Je raconte : un point. | fill=v
 -- aide
-Le chien court vite ___ | hint=Je raconte quelque chose : un point. | . | ? | !
-Maman lit une histoire ___ | hint=Je raconte quelque chose : un point. | . | ? | !
-Tom joue dans la cour ___ | hint=Je raconte quelque chose : un point. | . | ? | !
-La poule pond un œuf ___ | hint=Je raconte quelque chose : un point. | . | ? | !
-Le bébé rit ___ | hint=Je raconte quelque chose : un point. | . | ? | !
-Lucas saute dans la flaque ___ | hint=Je raconte quelque chose : un point. | . | ? | !
+Le chien court vite ___ | hint=Est-ce que je pose une question ? | . | ? | !
+Maman lit une histoire ___ | hint=Je raconte ou je demande ? | . | ? | !
+Tom joue dans la cour ___ | hint=Je dis ce que fait Tom. | . | ? | !
+La poule pond un œuf ___ | hint=Est-ce que j’attends une réponse ? | . | ? | !
+Le bébé rit ___ | hint=Ma voix descend à la fin. | . | ? | !
+Lucas saute dans la flaque ___ | hint=Faut-il répondre à cette phrase ? | . | ? | !
 -- seul
 Le soleil brille ___ | . | ? | !
 Nina boit du lait ___ | . | ? | !
@@ -37,12 +37,12 @@ Emma colle une image | fill= | un point | un point d’interrogation | une virgu
 
 == Je demande | ch | ask=Quel signe à la fin ? | hint=Je demande : un point d’interrogation. | fill=v
 -- aide
-Où est mon ballon ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
-Qui veut du gâteau ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
-Est-ce que tu viens ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
-Où sont mes bottes ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
-Est-ce que tu as faim ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
-Quel âge as-tu ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
+Où est mon ballon ___ | hint=Regarde le premier mot : « Où ». | ? | . | !
+Qui veut du gâteau ___ | hint=« Qui » : je raconte ou je demande ? | ? | . | !
+Est-ce que tu viens ___ | hint=Ma voix monte à la fin. | ? | . | !
+Où sont mes bottes ___ | hint=Est-ce que j’attends une réponse ? | ? | . | !
+Est-ce que tu as faim ___ | hint=Tu peux dire oui ou non. | ? | . | !
+Quel âge as-tu ___ | hint=Que vas-tu répondre ? | ? | . | !
 -- seul
 Qui a pris ma gomme ___ | ? | . | !
 Qui a ouvert la fenêtre ___ | ? | . | !
@@ -74,12 +74,12 @@ Est-ce que tu as froid | fill= | un point d’interrogation | un point | une vir
 
 == J’ordonne | ch | ask=Laquelle donne un ordre ? | hint=Un ordre dit : « fais quelque chose ».
 -- aide
-— | hint=On demande de faire quelque chose. | Prends ton manteau. | Zoé chante une chanson.
-— | hint=On demande de faire quelque chose. | Mange ta soupe. | Le vent souffle fort.
-— | hint=On demande de faire quelque chose. | Range tes jouets. | Mon frère lave la voiture.
-— | hint=On demande de faire quelque chose. | Viens ici. | Le canard nage sur la mare.
-— | hint=On demande de faire quelque chose. | Lave tes mains. | La maîtresse écrit au tableau.
-— | hint=On demande de faire quelque chose. | Assieds-toi. | Le petit ours a froid.
+— | hint=Laquelle te dit de faire quelque chose ? | Prends ton manteau. | Zoé chante une chanson.
+— | hint=Que te dit papa à table ? | Mange ta soupe. | Le vent souffle fort.
+— | hint=Laquelle dit-on à un enfant ? | Range tes jouets. | Mon frère lave la voiture.
+— | hint=Laquelle dis-tu pour appeler Tom ? | Viens ici. | Le canard nage sur la mare.
+— | hint=Que dit-on avant de manger ? | Lave tes mains. | La maîtresse écrit au tableau.
+— | hint=Laquelle dit-on à un élève debout ? | Assieds-toi. | Le petit ours a froid.
 -- seul
 — | Écoute bien. | Lina ramasse des feuilles.
 — | Donne-moi la balle. | Le coq chante le matin.
@@ -111,12 +111,12 @@ Est-ce que tu as froid | fill= | un point d’interrogation | un point | une vir
 
 == Je dis non | ch | ask=Pour dire non : | hint=ne avant le verbe, pas après.
 -- aide
-Le chien ___ bouge pas. | hint=ne avant « bouge », pas après. | ne | pas | non
-Le bébé ne pleure ___. | hint=ne avant « pleure », pas après. | pas | ne | non
-Tom ___ court pas. | hint=ne avant « court », pas après. | ne | pas | non
-La poule ne chante ___. | hint=ne avant « chante », pas après. | pas | ne | non
-Le loup ___ mange pas. | hint=ne avant « mange », pas après. | ne | pas | non
-Nina ne danse ___. | hint=ne avant « danse », pas après. | pas | ne | non
+Le chien ___ bouge pas. | hint=Quel mot va avant « bouge » ? | ne | pas | non
+Le bébé ne pleure ___. | hint=Quel mot va après « pleure » ? | pas | ne | non
+Tom ___ court pas. | hint=Tu vois « pas ». Quel mot manque ? | ne | pas | non
+La poule ne chante ___. | hint=Tu vois « ne ». Quel mot manque ? | pas | ne | non
+Le loup ___ mange pas. | hint=Le trou est avant « mange ». | ne | pas | non
+Nina ne danse ___. | hint=Le trou est après « danse ». | pas | ne | non
 -- seul
 Le soleil ___ brille pas. | ne | pas | non
 Le train ne part ___. | pas | ne | non

@@ -1,11 +1,11 @@
 == Le nom commande | ch | fill=pr | hint=Le nom commande : l’adjectif s’accorde avec lui.
 -- aide
-une ___ voiture | petite | petit | petites
-des chiens ___ | gentils | gentil | gentilles
-une robe ___ | verte | vert | vertes
-des ___ arbres | hauts | haut | hautes
-un ___ livre | gros | grosse | grosses
-une soupe ___ | chaude | chaud | chaudes
+une ___ voiture | hint=« une voiture » : quel genre, quel nombre ? | petite | petit | petites
+des chiens ___ | hint=« des chiens » : quel genre, quel nombre ? | gentils | gentil | gentilles
+une robe ___ | hint=« une robe » : masculin ou féminin ? | verte | vert | vertes
+des ___ arbres | hint=« des arbres » : un seul ou plusieurs ? | hauts | haut | hautes
+un ___ livre | hint=« un livre » : masculin ou féminin ? | gros | grosse | grosses
+une soupe ___ | hint=Regarde « une » devant « soupe ». | chaude | chaud | chaudes
 -- seul
 des nuits ___ | froides | froide | froids
 un ___ ami | bon | bonne | bons
@@ -36,12 +36,12 @@ des ___ girafes | grandes | grande | grands
 un lion ___ | affamé | affamée | affamés
 == Deux adjectifs, un seul nom | ch | fill=pr | hint=Le nom commande : l’adjectif s’accorde avec lui.
 -- aide
-une ___ tasse bleue | petite | petit | petites
-des pulls chauds et ___ | doux | douce | douces
-une fille drôle et ___ | gentille | gentil | gentilles
-des ___ routes étroites | longues | longue | longs
-un ___ chien noir | gros | grosse | grosses
-des pommes ___ et sucrées | juteuses | juteuse | juteux
+une ___ tasse bleue | hint=« une tasse » : quel genre, quel nombre ? | petite | petit | petites
+des pulls chauds et ___ | hint=L’adjectif s’accorde avec « pulls ». | doux | douce | douces
+une fille drôle et ___ | hint=« une fille » : masculin ou féminin ? | gentille | gentil | gentilles
+des ___ routes étroites | hint=L’adjectif s’accorde avec « routes ». | longues | longue | longs
+un ___ chien noir | hint=« un chien » : masculin ou féminin ? | gros | grosse | grosses
+des pommes ___ et sucrées | hint=« des pommes » : quel genre, quel nombre ? | juteuses | juteuse | juteux
 -- seul
 une ___ voiture rouge | belle | beau | belles
 des enfants calmes et ___ | sages | sage

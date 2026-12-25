@@ -1,11 +1,11 @@
 == Des mots autour d’un nom | x | ask=Clique sur les 2 groupes nominaux. | hint=Cherche les noms avec leur déterminant. | n=2
 -- aide
-<Les enfants> regardent <un vieux film> ensemble.
-<Mon voisin> cultive <de beaux légumes> patiemment.
-<Ma sœur> porte <une longue écharpe rouge> aujourd’hui.
-Dans <la cour>, <les élèves> jouent ensemble.
-Voici <ma cousine> et <son nouveau chien>.
-Ne perds pas <ta clé> et <ton écharpe> !
+<Les enfants> regardent <un vieux film> ensemble. | hint=Qui regarde ? Qu’est-ce qu’ils regardent ?
+<Mon voisin> cultive <de beaux légumes> patiemment. | hint=Qui cultive ? Qu’est-ce qu’il cultive ?
+<Ma sœur> porte <une longue écharpe rouge> aujourd’hui. | hint=Qui porte ? Qu’est-ce qu’elle porte ?
+Dans <la cour>, <les élèves> jouent ensemble. | hint=Cherche « la » et « les », puis leur nom.
+Voici <ma cousine> et <son nouveau chien>. | hint=Cherche « ma » et « son », puis leur nom.
+Ne perds pas <ta clé> et <ton écharpe> ! | hint=Ne perds pas quoi ? Il y a deux choses.
 -- seul
 Pendant <la nuit>, <la neige> est tombée.
 As-tu vu <mes lunettes rondes> et <ma casquette> ?
@@ -36,12 +36,12 @@ ch: Le facteur apporte une lettre à ma voisine. | ask=Combien de groupes nomina
 ch: Mes amis jouent dans le parc. | ask=Combien de groupes nominaux y a-t-il dans cette phrase ? | hint=Cherche les noms avec leur déterminant. | 2 | 1 | 3
 == Le déterminant | x | ask=Clique sur le déterminant. | hint=C’est le petit mot devant le nom.
 -- aide
-<Mes> cousins arrivent demain soir.
-Nous cueillons <des> pommes mûres.
-Elle admire <cette> belle montagne.
-Léa range <ses> affaires.
-<Ces> nuages arrivent vite.
-Maya a oublié <sa> trousse chez Tom.
+<Mes> cousins arrivent demain soir. | hint=Quel petit mot est devant « cousins » ?
+Nous cueillons <des> pommes mûres. | hint=Regarde devant le nom « pommes ».
+Elle admire <cette> belle montagne. | hint=« belle montagne » : quel mot est devant ?
+Léa range <ses> affaires. | hint=Quel mot dit à qui sont les affaires ?
+<Ces> nuages arrivent vite. | hint=Quel petit mot est devant « nuages » ?
+Maya a oublié <sa> trousse chez Tom. | hint=Quel mot dit à qui est la trousse ?
 -- seul
 Papa lit <le> journal dans <le> salon. | ask=Clique sur les 2 déterminants. | hint=Ce sont les petits mots devant les noms. | n=2
 Hugo et Maya écoutent <la> maîtresse.
@@ -72,12 +72,12 @@ ch: Tom attend le bus. | ask=Quel mot est le déterminant ? | hint=C’est le pe
 ch: Léa admire leurs dessins. | ask=Quel mot est le déterminant ? | hint=C’est le petit mot devant le nom. | leurs | admire | dessins
 == Le mot le plus important | x | ask=Clique sur le nom noyau du groupe sujet. | hint=Le sujet est au début : qui est-ce qui… ?
 -- aide
-Mon vieux <vélo> rouge est cassé. | ask=Clique sur le nom noyau. | hint=Quel mot ne peut-on pas enlever ?
-Les jolies <fleurs> jaunes poussent partout. | ask=Clique sur le nom noyau. | hint=Quel mot ne peut-on pas enlever ?
-Mon petit <frère> blond aime le chocolat.
-Les grands <arbres> verts protègent le jardin.
-Une vieille <dame> aimable traverse la rue.
-Ces jolis <oiseaux> bleus mangent des graines.
+Mon vieux <vélo> rouge est cassé. | ask=Clique sur le nom noyau. | hint=Qu’est-ce qui est cassé ? Un seul mot.
+Les jolies <fleurs> jaunes poussent partout. | ask=Clique sur le nom noyau. | hint=Qu’est-ce qui pousse partout ?
+Mon petit <frère> blond aime le chocolat. | hint=Qui aime le chocolat ? Un seul mot.
+Les grands <arbres> verts protègent le jardin. | hint=Qu’est-ce qui protège le jardin ?
+Une vieille <dame> aimable traverse la rue. | hint=Qui traverse la rue ? Un seul mot.
+Ces jolis <oiseaux> bleus mangent des graines. | hint=Qu’est-ce qui mange des graines ?
 -- seul
 Notre nouvelle <voisine> sympathique habite ici.
 Mes deux petites <sœurs> jumelles chantent.
@@ -108,12 +108,12 @@ ch: cette belle étoile brillante | ask=Quel est le nom noyau ? | hint=Quel mot 
 ch: nos jeunes chats roux | ask=Quel est le nom noyau ? | hint=Quel mot ne peut-on pas enlever ? | chats | jeunes | roux
 == Le noyau ne s’enlève pas | ch | ask=Quel mot ne peut-on pas enlever ? | hint=C’est le nom noyau.
 -- aide
-la belle robe rouge | robe | belle | rouge
-mes vieux livres poussiéreux | livres | vieux | poussiéreux
-une petite souris grise | souris | petite | grise
-le grand chêne vert | chêne | grand | vert
-une longue route droite | route | longue | droite
-mes petits cousins blonds | cousins | petits | blonds
+la belle robe rouge | hint=Qu’est-ce qui est beau et rouge ? | robe | belle | rouge
+mes vieux livres poussiéreux | hint=Qu’est-ce qui est vieux et poussiéreux ? | livres | vieux | poussiéreux
+une petite souris grise | hint=Enlève « petite » : comprend-on encore ? | souris | petite | grise
+le grand chêne vert | hint=De quoi parle-t-on ? | chêne | grand | vert
+une longue route droite | hint=Enlève « longue » : comprend-on encore ? | route | longue | droite
+mes petits cousins blonds | hint=Qui est petit et blond ? | cousins | petits | blonds
 -- seul
 ces belles roses rouges | roses | belles | rouges
 un vieux pêcheur fatigué | pêcheur | vieux | fatigué
@@ -144,12 +144,12 @@ la jeune fille souriante | fille | jeune | souriante
 leurs longs cheveux bruns | cheveux | longs | bruns
 == Il dit comment est le nom | x | ask=Clique sur l’adjectif. | hint=Il dit comment est le nom.
 -- aide
-Elle porte une robe <bleue>.
-Le <vieux> pont de pierre tombe.
-Maya porte une écharpe <douce>.
-Hugo regarde un film <drôle>.
-Nous cueillons de <belles> fraises.
-Léa écoute une histoire <passionnante>.
+Elle porte une robe <bleue>. | hint=Comment est la robe ?
+Le <vieux> pont de pierre tombe. | hint=Comment est le pont ?
+Maya porte une écharpe <douce>. | hint=Comment est l’écharpe ?
+Hugo regarde un film <drôle>. | hint=Comment est le film ?
+Nous cueillons de <belles> fraises. | hint=Comment sont les fraises ?
+Léa écoute une histoire <passionnante>. | hint=Comment est l’histoire ?
 -- seul
 Un vent <froid> souffle sur la plage.
 Mon grand-père plante un <jeune> arbre.
@@ -180,12 +180,12 @@ ch: Nous aimons les chansons tristes. | ask=Quel mot est l’adjectif ? | hint=I
 ch: Tom a un cartable lourd. | ask=Quel mot est l’adjectif ? | hint=Il dit comment est le nom. | lourd | cartable | a
 == J’enrichis le GN | ch | ask=Complète avec l’adjectif qui convient. | hint=Cherche un mot qui dit comment est le nom. | fill=pr
 -- aide
-une histoire ___ | passionnante | rapidement | raconter
-un ___ chat | mignon | doucement | dormir
-des nuages ___ | sombres | soudain | passer
-une ___ tempête | violente | souvent | éclater
-Maya porte une écharpe ___ . | douce | souvent | tricoter
-Le boulanger vend un pain ___ . | chaud | vite | cuire
+une histoire ___ | hint=Comment est l’histoire ? | passionnante | rapidement | raconter
+un ___ chat | hint=Comment est le chat ? | mignon | doucement | dormir
+des nuages ___ | hint=Comment sont les nuages ? | sombres | soudain | passer
+une ___ tempête | hint=Comment est la tempête ? | violente | souvent | éclater
+Maya porte une écharpe ___ . | hint=Comment est l’écharpe de Maya ? | douce | souvent | tricoter
+Le boulanger vend un pain ___ . | hint=Comment est le pain ? | chaud | vite | cuire
 -- seul
 Hugo regarde un film ___ . | drôle | tard | rire
 Nous cueillons de ___ fraises. | belles | souvent | manger
@@ -216,12 +216,12 @@ une chanson ___ | joyeuse | fort | chanter
 un ___ voyage | long | demain | voyager
 == Le complément du nom | x | ask=Clique sur le complément du nom. | hint=Il précise le nom et commence souvent par de, à, en.
 -- aide
-un verre <à pied>
-la voiture <de mes parents>
-une robe <en soie>
-un moulin <à vent>
-le cahier <de Léa>
-une table <en bois>
+un verre <à pied> | hint=Quelle sorte de verre ?
+la voiture <de mes parents> | hint=La voiture de qui ?
+une robe <en soie> | hint=La robe est faite en quoi ?
+un moulin <à vent> | hint=Quelle sorte de moulin ?
+le cahier <de Léa> | hint=Le cahier de qui ?
+une table <en bois> | hint=La table est faite en quoi ?
 -- seul
 une brosse <à dents>
 le jardin <de mon grand-père>
@@ -252,12 +252,12 @@ ch: la fin du film | ask=Quel est le complément du nom ? | hint=Il précise le 
 ch: une tarte aux pommes | ask=Quel est le complément du nom ? | hint=Il précise le nom. | aux pommes | une tarte | tarte
 == Épithète ou attribut ? | ch
 -- aide
-Mon frère est fatigué. | ask=« fatigué » est… | hint=Il est relié au sujet par un verbe comme être, sembler, devenir. | attribut du sujet | épithète
-une veste chaude | ask=« chaude » est… | hint=Il est collé au nom. | épithète | attribut du sujet
-Le ciel devient sombre. | ask=« sombre » est… | hint=Il est relié au sujet par un verbe comme être, sembler, devenir. | attribut du sujet | épithète
-un petit village | ask=« petit » est… | hint=Il est collé au nom. | épithète | attribut du sujet
-Ces fleurs semblent fanées. | ask=« fanées » est… | hint=Il est relié au sujet par un verbe comme être, sembler, devenir. | attribut du sujet | épithète
-une rivière profonde | ask=« profonde » est… | hint=Il est collé au nom. | épithète | attribut du sujet
+Mon frère est fatigué. | ask=« fatigué » est… | hint=Quel mot relie « frère » et « fatigué » ? | attribut du sujet | épithète
+une veste chaude | ask=« chaude » est… | hint=Y a-t-il un verbe dans ce groupe ? | épithète | attribut du sujet
+Le ciel devient sombre. | ask=« sombre » est… | hint=Remplace « devient » par « est ». | attribut du sujet | épithète
+un petit village | ask=« petit » est… | hint=« petit » est-il collé au nom ? | épithète | attribut du sujet
+Ces fleurs semblent fanées. | ask=« fanées » est… | hint=Remplace « semblent » par « sont ». | attribut du sujet | épithète
+une rivière profonde | ask=« profonde » est… | hint=Y a-t-il un verbe entre les deux mots ? | épithète | attribut du sujet
 -- seul
 Le gâteau paraît délicieux. | ask=« délicieux » est… | attribut du sujet | épithète
 J’ai vu un oiseau magnifique. | ask=« magnifique » est… | épithète | attribut du sujet
@@ -288,12 +288,12 @@ Les nuits deviennent fraîches. | ask=« fraîches » est… | hint=Il est reli�
 Il conduit une voiture rapide. | ask=« rapide » est… | hint=Il est collé au nom. | épithète | attribut du sujet
 == Masculin ou féminin | ch | ask=Complète avec l’adjectif qui convient. | fill=pr
 -- aide
-Léa porte une écharpe ___ . | hint=Écharpe est féminin : j’ajoute un e. | verte | vert | verts
-Hugo caresse un lapin ___ . | hint=Lapin est masculin singulier. | blond | blonde | blonds
-Maya regarde la ___ fleur. | hint=Fleur est féminin : j’ajoute un e. | jolie | joli | jolis
-Tom prend un ___ gâteau. | hint=Gâteau est masculin singulier. | petit | petite | petits
-Elle ouvre une valise ___ . | hint=Valise est féminin : j’ajoute un e. | pleine | plein | pleins
-Il pousse un chariot ___ . | hint=Chariot est masculin singulier. | plein | pleine | pleins
+Léa porte une écharpe ___ . | hint=Regarde « une » devant « écharpe ». | verte | vert | verts
+Hugo caresse un lapin ___ . | hint=Regarde « un » devant « lapin ». | blond | blonde | blonds
+Maya regarde la ___ fleur. | hint=« la fleur » : masculin ou féminin ? | jolie | joli | jolis
+Tom prend un ___ gâteau. | hint=« un gâteau » : quel genre, quel nombre ? | petit | petite | petits
+Elle ouvre une valise ___ . | hint=« une valise » : masculin ou féminin ? | pleine | plein | pleins
+Il pousse un chariot ___ . | hint=« un chariot » : quel genre, quel nombre ? | plein | pleine | pleins
 -- seul
 Nous mangeons une pomme ___ . | hint=Pomme est féminin : j’ajoute un e. | mûre | mûr | mûrs
 Samir cherche son stylo ___ . | hint=Stylo est masculin singulier. | noir | noire | noirs
@@ -324,12 +324,12 @@ Nina dessine une étoile dorée. | ask=Pourquoi « dorée » s’écrit-il ainsi
 Le bébé tient un hochet bleu. | ask=Pourquoi « bleu » s’écrit-il sans e ? | hint=Je cherche le nom, puis je regarde s’il est masculin ou féminin. | fill= | Parce que « hochet » est masculin. | Parce que « hochet » est féminin. | Parce que « hochet » est au pluriel.
 == Des féminins qui changent | ch | ask=Complète avec l’adjectif qui convient. | fill=pr
 -- aide
-Tom porte une chemise ___ . | hint=Au féminin, -c devient -che. | blanche | blanc | blancs
-Nous suivons une route ___ . | hint=Au féminin, -g devient -gue. | longue | long | longs
-Il prépare une tarte ___ . | hint=Au féminin, -eux devient -euse. | délicieuse | délicieux | délicieuses
-Samir mange une pomme ___ . | hint=Au féminin, -ais devient -aîche. | fraîche | frais | fraîches
-Elle regarde une photo ___ . | hint=Au féminin, la consonne se double, puis e. | ancienne | ancien | anciens
-Nina verse une crème ___ . | hint=Au féminin, la consonne se double, puis e. | épaisse | épais | épaisses
+Tom porte une chemise ___ . | hint=Pense à « franc, franche ». | blanche | blanc | blancs
+Nous suivons une route ___ . | hint=« une route » : une seule, au féminin. | longue | long | longs
+Il prépare une tarte ___ . | hint=Pense à « heureux, heureuse ». | délicieuse | délicieux | délicieuses
+Samir mange une pomme ___ . | hint=« une pomme » : une seule, au féminin. | fraîche | frais | fraîches
+Elle regarde une photo ___ . | hint=Pense à « italien, italienne ». | ancienne | ancien | anciens
+Nina verse une crème ___ . | hint=Pense à « gros, grosse ». | épaisse | épais | épaisses
 -- seul
 Léo boit une ___ limonade. | hint=Au féminin, la consonne se double, puis e. | bonne | bon | bons
 Elle caresse une chatte ___ . | hint=Au féminin, -eux devient -euse. | curieuse | curieux | curieuses
@@ -360,12 +360,12 @@ pareil → pareille | ask=Comment se forme ce féminin ? | hint=Compare la fin d
 naïf → naïve | ask=Comment se forme ce féminin ? | hint=Compare la fin du masculin et du féminin. | fill= | -f devient -ve. | -er devient -ère. | La consonne se double.
 == Singulier ou pluriel | ch | ask=Complète avec l’adjectif qui convient. | fill=pr
 -- aide
-Elles choisissent des sacs ___ . | hint=Sacs est pluriel masculin. | pleins | plein | pleine
-Hugo cherche ses ___ lapins. | hint=Lapins est pluriel masculin. | petits | petit | petite
-Léa lave les assiettes ___ . | hint=Assiettes est pluriel féminin. | rondes | ronde | rond
-Nous plantons des fleurs ___ . | hint=Fleurs est pluriel féminin. | rouges | rouge
-Tom range ses ___ cahiers. | hint=Cahiers est pluriel masculin. | grands | grand | grande
-Samir regarde des chiens ___ . | hint=Chiens est pluriel masculin. | gentils | gentil | gentille
+Elles choisissent des sacs ___ . | hint=« des sacs » : un seul ou plusieurs ? | pleins | plein | pleine
+Hugo cherche ses ___ lapins. | hint=Regarde la fin du nom « lapins ». | petits | petit | petite
+Léa lave les assiettes ___ . | hint=« les assiettes » : quel genre, quel nombre ? | rondes | ronde | rond
+Nous plantons des fleurs ___ . | hint=« des fleurs » : une seule ou plusieurs ? | rouges | rouge
+Tom range ses ___ cahiers. | hint=« ses cahiers » : quel genre, quel nombre ? | grands | grand | grande
+Samir regarde des chiens ___ . | hint=« des chiens » : un seul ou plusieurs ? | gentils | gentil | gentille
 -- seul
 Nina prépare des tartes ___ . | hint=Tartes est pluriel féminin. | sucrées | sucrée | sucré
 Elle porte ses ___ robes. | hint=Robes est pluriel féminin. | jolies | jolie | joli
@@ -396,12 +396,12 @@ Hugo aime les histoires drôles. | ask=Pourquoi « drôles » prend-il un s ? | 
 Elle achète des poires mûres. | ask=Pourquoi « mûres » prend-il un s ? | hint=L’adjectif s’accorde avec le nom. | fill= | Parce que « poires » est au pluriel. | Parce que « Elle » est au pluriel. | Parce que « achète » est au pluriel.
 == Je vérifie les accords | ch | ask=Complète avec la bonne forme. | fill=pr
 -- aide
-des fleurs rouges | ask=Avec quel mot « rouges » s’accorde-t-il ? | hint=L’adjectif prend le genre et le nombre du nom noyau. | fill= | fleurs | des | rouges
-la cuisine lumineuse | ask=Pourquoi « lumineuse » s’écrit-il ainsi ? | hint=Je cherche le nom noyau, puis je regarde son genre et son nombre. | fill= | Parce que « cuisine » est féminin singulier. | Parce que « cuisine » est féminin pluriel. | Parce que « cuisine » est masculin pluriel.
-Maya mange ces poires ___. | hint=Le nom noyau « poires » est féminin pluriel : l’adjectif s’accorde avec lui. | mûres | mûr | mûre
-un chien doux | ask=Avec quel mot « doux » s’accorde-t-il ? | hint=L’adjectif prend le genre et le nombre du nom noyau. | fill= | chien | un | doux
-les hauts arbres | ask=Pourquoi « hauts » s’écrit-il ainsi ? | hint=Je cherche le nom noyau, puis je regarde son genre et son nombre. | fill= | Parce que « arbres » est masculin pluriel. | Parce que « arbres » est féminin pluriel. | Parce que « arbres » est masculin singulier.
-Samir aide une ___ voisine. | hint=Le nom noyau « voisine » est féminin singulier : l’adjectif s’accorde avec lui. | gentille | gentil | gentils
+des fleurs rouges | ask=Avec quel mot « rouges » s’accorde-t-il ? | hint=Qu’est-ce qui est rouge ? | fill= | fleurs | des | rouges
+la cuisine lumineuse | ask=Pourquoi « lumineuse » s’écrit-il ainsi ? | hint=« la cuisine » : quel genre, quel nombre ? | fill= | Parce que « cuisine » est féminin singulier. | Parce que « cuisine » est féminin pluriel. | Parce que « cuisine » est masculin pluriel.
+Maya mange ces poires ___. | hint=« ces poires » : quel genre, quel nombre ? | mûres | mûr | mûre
+un chien doux | ask=Avec quel mot « doux » s’accorde-t-il ? | hint=Qui est doux ? | fill= | chien | un | doux
+les hauts arbres | ask=Pourquoi « hauts » s’écrit-il ainsi ? | hint=« les arbres » : quel genre, quel nombre ? | fill= | Parce que « arbres » est masculin pluriel. | Parce que « arbres » est féminin pluriel. | Parce que « arbres » est masculin singulier.
+Samir aide une ___ voisine. | hint=« une voisine » : quel genre, quel nombre ? | gentille | gentil | gentils
 -- seul
 mes bottes noires | ask=Avec quel mot « noires » s’accorde-t-il ? | hint=L’adjectif prend le genre et le nombre du nom noyau. | fill= | bottes | mes | noires
 ce garçon curieux | ask=Pourquoi « curieux » s’écrit-il ainsi ? | hint=Je cherche le nom noyau, puis je regarde son genre et son nombre. | fill= | Parce que « garçon » est masculin singulier. | Parce que « garçon » est féminin pluriel. | Parce que « garçon » est féminin singulier.
@@ -432,12 +432,12 @@ ces longs bâtons | ask=Avec quel mot « longs » s’accorde-t-il ? | hint=L’
 des poules noires | ask=Pourquoi « noires » s’écrit-il ainsi ? | hint=Je cherche le nom noyau, puis je regarde son genre et son nombre. | fill= | Parce que « poules » est féminin pluriel. | Parce que « poules » est féminin singulier. | Parce que « poules » est masculin pluriel.
 == Des pluriels en x | ch | ask=Complète avec la fin du mot. | fill=circ
 -- aide
-Il écrit ses vœu___ sur une carte. | hint=Les mots en -eu prennent un x au pluriel. | x | s
-Le cuisinier aiguise ses couteau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
-Les drapeau___ flottent dans le vent. | hint=Les mots en -eau prennent un x au pluriel. | x | s
-Les vélo___ sont garés devant l’école. | hint=« vélo » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
-Nous visitons des château___ en Bretagne. | hint=Les mots en -eau prennent un x au pluriel. | x | s
-Elle porte deux anneau___ aux doigts. | hint=Les mots en -eau prennent un x au pluriel. | x | s
+Il écrit ses vœu___ sur une carte. | hint=Par quelles lettres finit « vœu » ? | x | s
+Le cuisinier aiguise ses couteau___ . | hint=Pense à « des gâteaux ». | x | s
+Les drapeau___ flottent dans le vent. | hint=Par quelles lettres finit « drapeau » ? | x | s
+Les vélo___ sont garés devant l’école. | hint=« vélo » ne finit ni par -eau ni par -eu. | s | x
+Nous visitons des château___ en Bretagne. | hint=« château » finit comme « bateau ». | x | s
+Elle porte deux anneau___ aux doigts. | hint=Par quelles lettres finit « anneau » ? | x | s
 -- seul
 Le musée expose de beaux tableau___ . | hint=Les mots en -eau prennent un x au pluriel. | x | s
 Les escargot___ sortent après la pluie. | hint=« escargot » ne finit ni par -eau ni par -eu : j’ajoute un s. | s | x
@@ -468,12 +468,12 @@ un carreau → des carreaux | ask=Pourquoi ce mot prend-il un x au pluriel ? | h
 un vélo → des vélos | ask=Pourquoi ce mot prend-il un s au pluriel ? | hint=Regarde la fin du mot au singulier. | fill= | Il ne finit ni par -eau ni par -eu. | Il finit par -eau. | Il finit par -al.
 == Des pluriels en -aux | ch | ask=Complète avec la fin du mot. | fill=circ | hint=-al devient -aux.
 -- aide
-Il y a deux tribun___ dans cette ville. | aux | als
-Les minér___ brillent au soleil. | aux | als
-Les maréch___ de l’armée défilent. | aux | als
-Maman range les boc___ de confiture. | aux | als
-Les sign___ clignotent dans la nuit. | aux | als
-Cette ville a trois hôpit___ . | aux | als
+Il y a deux tribun___ dans cette ville. | hint=Au singulier : un tribunal. | aux | als
+Les minér___ brillent au soleil. | hint=Au singulier : un minéral. | aux | als
+Les maréch___ de l’armée défilent. | hint=Au singulier : un maréchal. | aux | als
+Maman range les boc___ de confiture. | hint=Au singulier : un bocal. | aux | als
+Les sign___ clignotent dans la nuit. | hint=Au singulier : un signal. | aux | als
+Cette ville a trois hôpit___ . | hint=Au singulier : un hôpital. | aux | als
 -- seul
 L’école utilise plusieurs loc___ . | aux | als
 Les deux équipes sont des riv___ . | aux | als
@@ -504,12 +504,12 @@ un rival → des rivaux | ask=Pourquoi écrit-on ce pluriel ainsi ? | hint=Regar
 un éventail → des éventails | ask=Pourquoi écrit-on ce pluriel ainsi ? | hint=Regarde la fin du mot au singulier. | fill= | La plupart des mots en -ail prennent un s. | Au singulier, il finit par -al. | Au singulier, il finit par -eau.
 == Des mots qui ne changent pas | ch | ask=Quel nom ne change pas au pluriel ? | hint=Un nom qui finit déjà par s, x ou z ne change pas au pluriel.
 -- aide
-— | le bras | le stylo | la table
-— | le dos | le journal | l’animal
-une noix → plusieurs noix | ask=Que fait-on pour écrire le pluriel de « noix » ? | hint=Regarde la dernière lettre. | Rien : il finit déjà par x. | J’ajoute un s. | J’ajoute un x.
-— | le jus | le livre | le cadeau
-un tapis → plusieurs tapis | ask=Que fait-on pour écrire le pluriel de « tapis » ? | hint=Regarde la dernière lettre. | Rien : il finit déjà par s. | J’ajoute un s. | J’ajoute un x.
-— | ask=Quel adjectif ne change pas au féminin ? | hint=Un adjectif qui finit déjà par e ne change pas au féminin. | triste | petit | blond
+— | hint=Regarde la dernière lettre de chaque nom. | le bras | le stylo | la table
+— | hint=Quel nom finit déjà par s, x ou z ? | le dos | le journal | l’animal
+une noix → plusieurs noix | ask=Que fait-on pour écrire le pluriel de « noix » ? | hint=Regarde la dernière lettre de « noix ». | Rien : il finit déjà par x. | J’ajoute un s. | J’ajoute un x.
+— | hint=Essaie « des » devant chaque nom. | le jus | le livre | le cadeau
+un tapis → plusieurs tapis | ask=Que fait-on pour écrire le pluriel de « tapis » ? | hint=Regarde la dernière lettre de « tapis ». | Rien : il finit déjà par s. | J’ajoute un s. | J’ajoute un x.
+— | ask=Quel adjectif ne change pas au féminin ? | hint=Quel adjectif finit déjà par e ? | triste | petit | blond
 -- seul
 — | le bois | le chat | la fleur
 — | le puits | le gâteau | le cheval

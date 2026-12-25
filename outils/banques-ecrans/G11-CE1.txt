@@ -2,7 +2,7 @@
 -- aide
 <Ils> regardent la mer. | hint=Qui regarde ?
 <Tu> as faim. | hint=Qui a faim ?
-Le matin, <elle> court. | hint=Le pronom n’est pas toujours au début. Qui court ?
+Le matin, <elle> court. | hint=Qui court ? Regarde après « Le matin ».
 <Nous> partons demain. | hint=Qui part ?
 À midi, <vous> mangez ici. | hint=Qui mange ?
 Ce soir, <je> lis. | hint=Qui lit ?
@@ -41,8 +41,8 @@ Le garçon joue. → ___ joue. | hint=le garçon : un seul, masculin. | Il | Ell
 La poule picore. → ___ picore. | hint=la poule : une seule, féminin. | Elle | Il | Elles
 Les oiseaux volent. → ___ volent. | hint=les oiseaux : plusieurs, masculin. | Ils | Il | Elles
 Les filles dansent. → ___ dansent. | hint=les filles : plusieurs, féminin. | Elles | Elle | Ils
-Le soleil brille. → ___ brille. | hint=le soleil : masculin. Un pronom remplace aussi une chose. | Il | Elle | Ils
-Papa et Maman arrivent. → ___ arrivent. | hint=Plusieurs, et il y a un masculin : ils. | Ils | Elles | Il
+Le soleil brille. → ___ brille. | hint=« le soleil » : un seul, masculin. | Il | Elle | Ils
+Papa et Maman arrivent. → ___ arrivent. | hint=Deux personnes ; « Papa » est masculin. | Ils | Elles | Il
 -- seul
 Ma tante jardine. → ___ jardine. | Elle | Il | Elles
 Les camions roulent. → ___ roulent. | Ils | Elles | Il
@@ -79,7 +79,7 @@ ___ chantez bien. | hint=chantez finit par -ez. | Vous | Nous | Elles
 ___ joues dans la cour. | hint=joues finit par -es. | Tu | Je | Il
 ___ dansent en rond. | hint=dansent finit par -ent. | Elles | Elle | Vous
 ___ porte un sac lourd. | hint=porte finit par -e : un seul. | Il | Ils | Tu
-___ ferme la porte. | hint=ferme finit par -e : avec je aussi. | Je | Tu | Nous
+___ ferme la porte. | hint=Essaie « ferme » avec chaque pronom. | Je | Tu | Nous
 -- seul
 ___ sautons dans l’eau. | Nous | Vous | Elles
 ___ cherche son cartable. | Elle | Elles | Tu

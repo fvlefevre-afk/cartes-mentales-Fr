@@ -1,11 +1,11 @@
 == J’écris le verbe être | ch | ask=Quel mot va dans la phrase ? | fill=v | hint=je suis, tu es, il est, elle est, nous sommes, vous êtes, ils sont, elles sont.
 -- aide
-Je ___ grand. | hint=Avec je : je suis. | suis | es | est
-Tu ___ en retard. | hint=Avec tu : tu es. | es | suis | sont
-Papa ___ au travail. | hint=Papa, c’est il : il est. | est | es | sont
-Nous ___ prêts. | hint=Avec nous : nous sommes. | sommes | êtes | sont
-Vous ___ gentils. | hint=Avec vous : vous êtes. | êtes | sommes | est
-Les chats ___ noirs. | hint=Les chats, c’est ils : ils sont. | sont | est | sommes
+Je ___ grand. | hint=Récite : je …, tu es, il est. | suis | es | est
+Tu ___ en retard. | hint=Récite le verbe être : je suis, tu… | es | suis | sont
+Papa ___ au travail. | hint=Dis « il » à la place de « Papa ». | est | es | sont
+Nous ___ prêts. | hint=Récite le verbe être jusqu’à « nous ». | sommes | êtes | sont
+Vous ___ gentils. | hint=« vous » vient après « nous sommes ». | êtes | sommes | est
+Les chats ___ noirs. | hint=« Les chats », c’est « ils ». | sont | est | sommes
 -- seul
 Je ___ malade. | suis | est | sont
 Tu ___ petit. | es | est | sommes
@@ -36,12 +36,12 @@ Vous êtes là. | ask=Pourquoi « êtes » ? | fill= | hint=Qui ? vous | Avec vo
 Le bébé est petit. | ask=Pourquoi « est » ? | fill= | hint=Le bébé, c’est il. | Le bébé, c’est il : il est. | Le bébé, c’est nous. | Le bébé, c’est ils.
 == J’écris le verbe avoir | ch | ask=Quel mot va dans la phrase ? | fill=v | hint=j’ai, tu as, il a, elle a, nous avons, vous avez, ils ont, elles ont.
 -- aide
-J’___ un ballon. | hint=Avec je : j’ai. | ai | as | a
-Tu ___ faim. | hint=Avec tu : tu as. | as | a | ont
-Le chien ___ un os. | hint=Le chien, c’est il : il a. | a | as | ont
-Nous ___ un jeu. | hint=Avec nous : nous avons. | avons | avez | ont
-Vous ___ froid. | hint=Avec vous : vous avez. | avez | avons | a
-Mes cousins ___ un vélo. | hint=Mes cousins, c’est ils : ils ont. | ont | a | avons
+J’___ un ballon. | hint=Récite : j’…, tu as, il a. | ai | as | a
+Tu ___ faim. | hint=Récite le verbe avoir : j’ai, tu… | as | a | ont
+Le chien ___ un os. | hint=« Le chien », c’est « il ». | a | as | ont
+Nous ___ un jeu. | hint=Récite le verbe avoir jusqu’à « nous ». | avons | avez | ont
+Vous ___ froid. | hint=« vous » vient après « nous avons ». | avez | avons | a
+Mes cousins ___ un vélo. | hint=« Mes cousins », c’est « ils ». | ont | a | avons
 -- seul
 J’___ sommeil. | ai | a | ont
 Tu ___ un chat. | as | ai | avez
@@ -72,12 +72,12 @@ Vous avez un chat. | ask=Pourquoi « avez » ? | fill= | hint=Qui ? vous | Avec 
 Le lion a faim. | ask=Pourquoi « a » ? | fill= | hint=Le lion, c’est il. | Le lion, c’est il : il a. | Le lion, c’est tu. | Le lion, c’est ils.
 == Être ou avoir ? | ch | ask=Quel mot va dans la phrase ? | fill=v | hint=Je lis la phrase avec chaque mot : laquelle a du sens ?
 -- aide
-J’___ un vélo. | hint=J’ai un vélo : avoir. | ai | a
-Il ___ content. | hint=Il est content : être. | est | a
-Nous ___ un chat. | hint=Nous avons un chat : avoir. | avons | sommes
-Tu ___ là. | hint=Tu es là : être. | es | as
-Elles ___ un ballon. | hint=Elles ont un ballon : avoir. | ont | sont
-Vous ___ petits. | hint=Vous êtes petits : être. | êtes | avez
+J’___ un vélo. | hint=Récite le verbe avoir avec « je ». | ai | a
+Il ___ content. | hint=Pense à « je suis content ». | est | a
+Nous ___ un chat. | hint=Le chat est à nous : être ou avoir ? | avons | sommes
+Tu ___ là. | hint=« Là » dit où tu te trouves. | es | as
+Elles ___ un ballon. | hint=Le ballon est à elles : être ou avoir ? | ont | sont
+Vous ___ petits. | hint=Pense à « nous sommes petits ». | êtes | avez
 -- seul
 J’___ faim. | ai | a
 Je ___ triste. | suis | ai
@@ -108,12 +108,12 @@ Tu as soif. | ask=Pourquoi « as » ? | fill= | hint=Tu as soif ou tu es soif ? 
 Vous êtes grands. | ask=Pourquoi « êtes » ? | fill= | hint=Vous êtes grands ou vous avez grands ? | C’est le verbe être avec vous. | C’est le verbe avoir avec vous. | C’est le verbe être avec nous.
 == Qui est-ce ? | ch | ask=Quel petit mot va devant le verbe ? | fill=pr | hint=suis, ai : je ; es, as : tu ; est, a : il ou elle ; sommes, avons : nous ; êtes, avez : vous ; sont, ont : ils ou elles.
 -- aide
-___ suis à la maison. | hint=suis va avec je. | Je | Tu | Nous
-___ avons un chat. | hint=avons va avec nous. | Nous | Vous | Ils
-___ es gentille. | hint=es va avec tu. | Tu | Je | Vous
-___ ont un vélo. | hint=ont va avec ils. | Ils | Il | Nous
-___ êtes là. | hint=êtes va avec vous. | Vous | Nous | Tu
-___ a un chien. | hint=a va avec il ou elle. | Elle | Tu | Elles
+___ suis à la maison. | hint=Dis « suis » avec chaque petit mot. | Je | Tu | Nous
+___ avons un chat. | hint=Dis « avons » avec chaque petit mot. | Nous | Vous | Ils
+___ es gentille. | hint=Dis « es » avec chaque petit mot. | Tu | Je | Vous
+___ ont un vélo. | hint=« ont » : un seul ou plusieurs ? | Ils | Il | Nous
+___ êtes là. | hint=Dis « êtes » avec chaque petit mot. | Vous | Nous | Tu
+___ a un chien. | hint=« a » : un seul ou plusieurs ? | Elle | Tu | Elles
 -- seul
 ___ sommes contents. | Nous | Vous | Ils
 ___ as un jouet. | Tu | Je | Il

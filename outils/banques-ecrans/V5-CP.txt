@@ -1,8 +1,8 @@
 == L’alphabet | ch | hint=Je regarde la première lettre : a avant b, b avant c.
 -- aide
-— | ask=Quel mot vient en premier dans le dictionnaire ? robe ou orange | hint=« o » vient avant « r ». | orange | robe
-— | ask=Quel mot vient en premier dans le dictionnaire ? mouton ou citron | hint=« c » vient avant « m ». | citron | mouton
-— | ask=Quel mot vient en premier dans le dictionnaire ? ours ou table | hint=« o » vient avant « t ». | ours | table
+— | ask=Quel mot vient en premier dans le dictionnaire ? robe ou orange | hint=Compare les lettres r et o. | orange | robe
+— | ask=Quel mot vient en premier dans le dictionnaire ? mouton ou citron | hint=Compare les lettres m et c. | citron | mouton
+— | ask=Quel mot vient en premier dans le dictionnaire ? ours ou table | hint=Compare les lettres o et t. | ours | table
 — | ask=Quelle lettre vient juste avant « c » dans l’alphabet ? | hint=Je récite l’alphabet : a, …, c. | b | l | f
 — | ask=Quelle lettre vient juste avant « u » dans l’alphabet ? | hint=Je récite l’alphabet : r, s, …, u. | t | b | s
 — | ask=Quelle lettre vient juste après « n » dans l’alphabet ? | hint=Je récite l’alphabet : l, m, n, … | o | q | l
@@ -37,12 +37,12 @@
 
 == La première lettre | ch | hint=Je regarde la première lettre : a avant b, b avant c.
 -- aide
-— | ask=Quelle est la première lettre du mot « hibou » ? | hint=Je commence à gauche du mot. | h | f | y
-— | ask=Quelle est la première lettre du mot « camion » ? | hint=Je commence à gauche du mot. | c | t | o
-— | ask=Quelle est la première lettre du mot « tigre » ? | hint=Je commence à gauche du mot. | t | y | g
-— | ask=Quelle est la première lettre du mot « cheval » ? | hint=Je commence à gauche du mot. | c | g | r
-— | ask=Quelle est la première lettre du mot « éléphant » ? | hint=Je commence à gauche du mot. | e | w | g
-— | ask=Quelle est la première lettre du mot « papa » ? | hint=Je commence à gauche du mot. | p | l | n
+— | ask=Quelle est la première lettre du mot « hibou » ? | hint=Regarde tout à gauche de « hibou ». | h | f | y
+— | ask=Quelle est la première lettre du mot « camion » ? | hint=Regarde tout à gauche de « camion ». | c | t | o
+— | ask=Quelle est la première lettre du mot « tigre » ? | hint=Regarde le début de « tigre ». | t | y | g
+— | ask=Quelle est la première lettre du mot « cheval » ? | hint=Regarde le début de « cheval ». | c | g | r
+— | ask=Quelle est la première lettre du mot « éléphant » ? | hint=Regarde tout à gauche : oublie l’accent. | e | w | g
+— | ask=Quelle est la première lettre du mot « papa » ? | hint=Regarde le début de « papa ». | p | l | n
 -- seul
 — | ask=Quelle est la première lettre du mot « koala » ? | k | c | j
 — | ask=Quelle est la première lettre du mot « joue » ? | j | a | t
@@ -74,12 +74,12 @@
 
 == Qui est avant ? | ch | hint=Je regarde la première lettre : a avant b, b avant c.
 -- aide
-— | ask=Quel mot vient en premier dans le dictionnaire ? bonnet ou joue | hint=« b » vient avant « j ». | bonnet | joue
-— | ask=Quel mot vient en premier dans le dictionnaire ? bateau ou souris | hint=« b » vient avant « s ». | bateau | souris
-— | ask=Quel mot vient en premier dans le dictionnaire ? fleur ou gâteau | hint=« f » vient avant « g ». | fleur | gâteau
-— | ask=Quel mot vient en premier dans le dictionnaire ? table ou dinde | hint=« d » vient avant « t ». | dinde | table
-— | ask=Quel mot vient en premier dans le dictionnaire ? usine ou soleil | hint=« s » vient avant « u ». | soleil | usine
-— | ask=Quel mot vient en premier dans le dictionnaire ? gâteau ou wagon | hint=« g » vient avant « w ». | gâteau | wagon
+— | ask=Quel mot vient en premier dans le dictionnaire ? bonnet ou joue | hint=Compare les lettres b et j. | bonnet | joue
+— | ask=Quel mot vient en premier dans le dictionnaire ? bateau ou souris | hint=Compare les lettres b et s. | bateau | souris
+— | ask=Quel mot vient en premier dans le dictionnaire ? fleur ou gâteau | hint=Compare les lettres f et g. | fleur | gâteau
+— | ask=Quel mot vient en premier dans le dictionnaire ? table ou dinde | hint=Compare les lettres t et d. | dinde | table
+— | ask=Quel mot vient en premier dans le dictionnaire ? usine ou soleil | hint=Compare les lettres u et s. | soleil | usine
+— | ask=Quel mot vient en premier dans le dictionnaire ? gâteau ou wagon | hint=Compare les lettres g et w. | gâteau | wagon
 -- seul
 — | ask=Quel mot vient en premier dans le dictionnaire ? kangourou ou école | école | kangourou
 — | ask=Quel mot vient en premier dans le dictionnaire ? poule ou livre | livre | poule
@@ -111,12 +111,12 @@
 
 == Je m’entraîne encore | ch | hint=Je regarde la première lettre : a avant b, b avant c.
 -- aide
-— | ask=Quel mot vient en premier dans le dictionnaire ? fusée ou hibou | hint=« f » vient avant « h ». | fusée | hibou
-— | ask=Quel mot vient en premier dans le dictionnaire ? pain ou jardin | hint=« j » vient avant « p ». | jardin | pain
-— | ask=Quel mot vient en premier dans le dictionnaire ? robe ou crayon | hint=« c » vient avant « r ». | crayon | robe
-— | ask=Quel mot vient en premier dans le dictionnaire ? nez ou maman | hint=« m » vient avant « n ». | maman | nez
-— | ask=Quel mot vient en premier dans le dictionnaire ? ballon ou tortue | hint=« b » vient avant « t ». | ballon | tortue
-— | ask=Quel mot vient en premier dans le dictionnaire ? kangourou ou fusée | hint=« f » vient avant « k ». | fusée | kangourou
+— | ask=Quel mot vient en premier dans le dictionnaire ? fusée ou hibou | hint=Compare les lettres f et h. | fusée | hibou
+— | ask=Quel mot vient en premier dans le dictionnaire ? pain ou jardin | hint=Compare les lettres p et j. | jardin | pain
+— | ask=Quel mot vient en premier dans le dictionnaire ? robe ou crayon | hint=Compare les lettres r et c. | crayon | robe
+— | ask=Quel mot vient en premier dans le dictionnaire ? nez ou maman | hint=Compare les lettres n et m. | maman | nez
+— | ask=Quel mot vient en premier dans le dictionnaire ? ballon ou tortue | hint=Compare les lettres b et t. | ballon | tortue
+— | ask=Quel mot vient en premier dans le dictionnaire ? kangourou ou fusée | hint=Compare les lettres k et f. | fusée | kangourou
 -- seul
 — | ask=Quel mot vient en premier dans le dictionnaire ? livre ou tortue | livre | tortue
 — | ask=Quel mot vient en premier dans le dictionnaire ? nuage ou xylophone | nuage | xylophone

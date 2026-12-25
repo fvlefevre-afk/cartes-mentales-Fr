@@ -1,11 +1,11 @@
 == Avant : le préfixe | ch | hint=Je cherche le mot de départ, puis ce qu’on a ajouté.
 -- aide
-— | ask=Décompose le mot : regonfler | hint=C’est gonfler encore une fois. | re- + gonfler | dé- + gonfler | re- + voir
-— | ask=Décompose le mot : repartir | hint=C’est partir encore une fois. | re- + partir | dé- + boutonner | dé- + coudre
-— | ask=Le contraire de « boucher » : quel mot ? | hint=dé- : le contraire. | déboucher | reboucher | boucher
-— | ask=Le contraire de « coiffer » : quel mot ? | hint=dé- : le contraire. | décoiffer | recoiffer | coiffer
-— | ask=Décompose le mot : déclouer | hint=C’est enlever les clous. | dé- + clouer | re- + clouer | re- + nouer
-— | ask=« charger de nouveau » : quel mot ? | hint=re- : de nouveau. | recharger | décharger | charger
+— | ask=Décompose le mot : regonfler | hint=Quel verbe reste-t-il si tu caches re- ? | re- + gonfler | dé- + gonfler | re- + voir
+— | ask=Décompose le mot : repartir | hint=Cache re- : quel verbe reste-t-il ? | re- + partir | dé- + boutonner | dé- + coudre
+— | ask=Le contraire de « boucher » : quel mot ? | hint=Boucher un trou, puis le… | déboucher | reboucher | boucher
+— | ask=Le contraire de « coiffer » : quel mot ? | hint=Le vent emmêle mes cheveux : il me… | décoiffer | recoiffer | coiffer
+— | ask=Décompose le mot : déclouer | hint=Cache dé- : quel verbe reste-t-il ? | dé- + clouer | re- + clouer | re- + nouer
+— | ask=« charger de nouveau » : quel mot ? | hint=re- ou dé- : lequel veut dire « de nouveau » ? | recharger | décharger | charger
 -- seul
 — | ask=Décompose le mot : reclouer | re- + clouer | dé- + clouer | re- + coudre
 — | ask=Le contraire de « charger » : quel mot ? | décharger | recharger | charger
@@ -74,12 +74,12 @@
 
 == Le contraire | ch | hint=in-, im-, il-, ir-, dé-, dés-, mal-, mé- peuvent dire le contraire.
 -- aide
-— | ask=Quel mot veut dire le contraire de « honnête » ? | hint=mal- + honnête = le contraire. | malhonnête | malpropre | impair
+— | ask=Quel mot veut dire le contraire de « honnête » ? | hint=Cherche le mot « honnête » caché dedans. | malhonnête | malpropre | impair
 — | ask=« inattentif » : quel est le mot de départ ? | hint=J’enlève in- au début. | attentif | utile | prudent
-— | ask=Quel mot veut dire le contraire de « content » ? | hint=mé- + content = le contraire. | mécontent | imprudent | impoli
+— | ask=Quel mot veut dire le contraire de « content » ? | hint=Cherche le mot « content » caché dedans. | mécontent | imprudent | impoli
 — | ask=« infini » : quel est le mot de départ ? | hint=J’enlève in- au début. | fini | confortable | mangeable
-— | ask=Quel mot veut dire le contraire de « égal » ? | hint=in- + égal = le contraire. | inégal | immangeable | désagréable
-— | ask=Quel mot veut dire le contraire de « confortable » ? | hint=in- + confortable = le contraire. | inconfortable | impatient | impossible
+— | ask=Quel mot veut dire le contraire de « égal » ? | hint=Cherche le mot « égal » caché dedans. | inégal | immangeable | désagréable
+— | ask=Quel mot veut dire le contraire de « confortable » ? | hint=Cherche le mot « confortable » caché dedans. | inconfortable | impatient | impossible
 -- seul
 — | ask=Quel mot veut dire le contraire de « mangeable » ? | immangeable | impair | incapable
 — | ask=« imbuvable » : quel est le mot de départ ? | buvable | discret | heureux
@@ -111,12 +111,12 @@
 
 == Je m’entraîne encore | ch | hint=Je cherche le mot de départ, puis ce qu’on a ajouté.
 -- aide
-— | ask=« ficeler de nouveau » : quel mot ? | hint=re- : de nouveau. | reficeler | déficeler | ficeler
-— | ask=« coiffer de nouveau » : quel mot ? | hint=re- : de nouveau. | recoiffer | décoiffer | coiffer
-— | ask=Décompose le mot : recharger | hint=C’est charger encore une fois. | re- + charger | dé- + charger | re- + dire
-— | ask=« plier de nouveau » : quel mot ? | hint=re- : de nouveau. | replier | déplier | plier
-— | ask=Décompose le mot : revenir | hint=C’est venir encore une fois. | re- + venir | dé- + plier | dé- + placer
-— | ask=Le contraire de « coudre » : quel mot ? | hint=dé- : le contraire. | découdre | recoudre | coudre
+— | ask=« ficeler de nouveau » : quel mot ? | hint=Quel début veut dire « de nouveau » ? | reficeler | déficeler | ficeler
+— | ask=« coiffer de nouveau » : quel mot ? | hint=re- ou dé- devant « coiffer » ? | recoiffer | décoiffer | coiffer
+— | ask=Décompose le mot : recharger | hint=Cache re- : quel verbe reste-t-il ? | re- + charger | dé- + charger | re- + dire
+— | ask=« plier de nouveau » : quel mot ? | hint=re- ou dé- devant « plier » ? | replier | déplier | plier
+— | ask=Décompose le mot : revenir | hint=Que reste-t-il si tu caches re- ? | re- + venir | dé- + plier | dé- + placer
+— | ask=Le contraire de « coudre » : quel mot ? | hint=Le fil est enlevé : quel début dit le contraire ? | découdre | recoudre | coudre
 -- seul
 — | ask=Décompose le mot : recompter | re- + compter | re- + placer | re- + plier
 — | ask=« lacer de nouveau » : quel mot ? | relacer | délacer | lacer

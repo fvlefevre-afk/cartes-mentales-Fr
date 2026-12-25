@@ -2,7 +2,7 @@
 -- aide
 m, a, m, i, e | ask=Quel mot est épelé ? | hint=C’est une personne de ma famille. | mamie | mardi | midi
 l, i, v, r, e | ask=Quel mot est épelé ? | hint=Je le lis. | livre | libre | lire
-s, u, r | ask=Quel mot est épelé ? | hint=Trois lettres : s, u, r. | sur | sous | sud
+s, u, r | ask=Quel mot est épelé ? | hint=Regarde la dernière lettre. | sur | sous | sud
 r, o, u, g, e | ask=Quel mot est épelé ? | hint=C’est une couleur. | rouge | route | bouge
 a, m, i | ask=Quel mot est épelé ? | hint=Je joue avec lui. | ami | mai | mal
 b, é, b, é | ask=Quel mot est épelé ? | hint=Il est tout petit. | bébé | bête | bobo
@@ -37,12 +37,12 @@ sac | ask=Quelle est la dernière lettre ? | hint=J’entends « k » à la fin.
 
 == J’écris chaque son | ch | ask=Quelle lettre manque ? | hint=Je dis le mot tout doucement. | fill=hl
 -- aide
-un li___re | hint=J’entends « v ». Je le lis. | v | f | b
-une ro___e | hint=J’entends « b ». Elle est dans l’armoire. | b | d | p
-l’é___ole | hint=J’entends « k ». J’y vais le matin. | c | t | l
-un vé___o | hint=J’entends « l ». Il a deux roues. | l | r | n
-une to___ate | hint=J’entends « m ». Elle est rouge. | m | n | p
-la ta___le | hint=J’entends « b ». Je mange dessus. | b | d | t
+un li___re | hint=Je le lis. Dis le mot doucement. | v | f | b
+une ro___e | hint=Elle est dans l’armoire. Dis le mot. | b | d | p
+l’é___ole | hint=J’y vais le matin. Dis le mot. | c | t | l
+un vé___o | hint=Il a deux roues. Dis le mot. | l | r | n
+une to___ate | hint=Elle est rouge. Dis le mot. | m | n | p
+la ta___le | hint=Je mange dessus. Dis le mot. | b | d | t
 -- seul
 une mo___o | t | d | p
 un a___imal | n | l | r

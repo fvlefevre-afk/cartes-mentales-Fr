@@ -1,11 +1,11 @@
 == J’écris s | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une ___ouris | hint=Au début du mot : s. | s | ss | c
-le ___able | hint=Au début du mot : s. | s | ss | c
-dan___er | hint=Après n, une consonne : s. | s | ss | c
-une cour___e | hint=Après r, une consonne : s. | s | ss | c
-une val___e | hint=Après l, une consonne : s. | s | ss | c
-un ___avon | hint=Au début du mot : s. | s | ss | c
+une ___ouris | hint=Peut-on écrire ss au début d’un mot ? | s | ss | c
+le ___able | hint=Devant a, c se lit « k ». | s | ss | c
+dan___er | hint=Avant le trou : voyelle ou consonne ? | s | ss | c
+une cour___e | hint=ss s’écrit seulement entre deux voyelles. | s | ss | c
+une val___e | hint=Pense à « un valseur ». | s | ss | c
+un ___avon | hint=Le trou est au début, devant un a. | s | ss | c
 -- seul
 une ___oupe de poireaux | s | ss | c
 le ___apin | s | ss | c
@@ -36,12 +36,12 @@ une salopette | fill= | ask=Pourquoi j’écris s dans ce mot ? | Le s est au d�
 une veste | fill= | ask=Pourquoi j’écris s dans ce mot ? | Le s est à côté d’une consonne. | ss est entre deux voyelles : un seul s se lirait « z ». | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ».
 == J’écris ss | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une bro___e | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
-la mou___e | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
-un de___ert | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
-le cou___in du canapé | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
-une ca___erole | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
-une gli___ade | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
+une bro___e | hint=Quelles lettres entourent le trou ? | ss | s | c
+la mou___e | hint=Le trou est-il entre deux voyelles ? | ss | s | c
+un de___ert | hint=Un seul s entre deux e se lirait « z ». | ss | s | c
+le cou___in du canapé | hint=Avec un seul s, tu lirais « le cousin ». | ss | s | c
+une ca___erole | hint=Un seul s entre a et e se lirait « z ». | ss | s | c
+une gli___ade | hint=Pense à « glisser » : combien de s ? | ss | s | c
 -- seul
 une a___iette | ss | s | c
 la cha___e | ss | s | c
@@ -72,12 +72,12 @@ une écrevisse | fill= | ask=Pourquoi j’écris ss dans ce mot ? | ss est entre
 la paresse | fill= | ask=Pourquoi j’écris ss dans ce mot ? | ss est entre deux voyelles : un seul s se lirait « z ». | Le s est au début du mot. | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ».
 == J’écris c | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une ___igale | hint=Après, il y a un i : c. | c | ç | ss
-un ___itron | hint=Après, il y a un i : c. | c | ç | ss
-le ___iel | hint=Après, il y a un i : c. | c | ç | ss
-une pu___e | hint=Après, il y a un e : c. | c | ç | ss
-un ___ycliste | hint=Après, il y a un y : c. | c | ç | ss
-une ra___ine | hint=Après, il y a un i : c. | c | ç | ss
+une ___igale | hint=Devant i, faut-il une cédille ? | c | ç | ss
+un ___itron | hint=Regarde la lettre après le trou. | c | ç | ss
+le ___iel | hint=ss peut-il commencer un mot ? | c | ç | ss
+une pu___e | hint=Devant e, faut-il une cédille ? | c | ç | ss
+un ___ycliste | hint=Le trou est devant un y. | c | ç | ss
+une ra___ine | hint=Regarde la lettre après le trou : i. | c | ç | ss
 -- seul
 un ___irque | c | ç | ss
 un ber___eau | c | ç | ss
@@ -108,12 +108,12 @@ un cyclone | fill= | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y
 un lacet | fill= | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | ss est entre deux voyelles : un seul s se lirait « z ».
 == J’écris ç | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une le___on | hint=Après, il y a un o : ç. | ç | c | ss
-un hame___on | hint=Après, il y a un o : ç. | ç | c | ss
-un gla___on | hint=Après, il y a un o : ç. | ç | c | ss
-dé___u | hint=Après, il y a un u : ç. | ç | c | ss
-fran___ais | hint=Après, il y a un a : ç. | ç | c | ss
-il re___oit | hint=Après, il y a un o : ç. | ç | c | ss
+une le___on | hint=Devant o, c se lit « k » : que faut-il ? | ç | c | ss
+un hame___on | hint=Regarde la voyelle après le trou. | ç | c | ss
+un gla___on | hint=Devant o, c se lit « k » : que faut-il ? | ç | c | ss
+dé___u | hint=Le trou est devant un u. | ç | c | ss
+fran___ais | hint=Pense à « la France » : ici, un a suit. | ç | c | ss
+il re___oit | hint=Regarde la voyelle après le trou. | ç | c | ss
 -- seul
 un cale___on | ç | c | ss
 un poin___on | ç | c | ss
@@ -144,12 +144,12 @@ une balançoire | fill= | ask=Pourquoi j’écris ç dans ce mot ? | Après le c
 il a perçu | fill= | ask=Pourquoi j’écris ç dans ce mot ? | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Le s est à côté d’une consonne.
 == La cédille dans les verbes | ch | ask=Complète avec la bonne lettre. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-nous avan___ons | hint=Après, il y a un o : ç. | ç | c | ss
-vous pla___ez | hint=Après, il y a un e : c. | c | ç | ss
-il tra___ait | hint=Après, il y a un a : ç. | ç | c | ss
-nous effa___ions | hint=Après, il y a un i : c. | c | ç | ss
-tu pin___ais | hint=Après, il y a un a : ç. | ç | c | ss
-ils ber___ent | hint=Après, il y a un e : c. | c | ç | ss
+nous avan___ons | hint=La terminaison commence par o. | ç | c | ss
+vous pla___ez | hint=La terminaison est -ez : devant e, c suffit-il ? | c | ç | ss
+il tra___ait | hint=Regarde la première lettre de « -ait ». | ç | c | ss
+nous effa___ions | hint=Regarde la première lettre de « -ions ». | c | ç | ss
+tu pin___ais | hint=Devant a, c se lit « k » : que faut-il ? | ç | c | ss
+ils ber___ent | hint=Regarde la voyelle après le trou. | c | ç | ss
 -- seul
 nous pla___ons | ç | c | ss
 il annon___ait | ç | c | ss
@@ -180,12 +180,12 @@ ils avançaient | fill= | ask=Pourquoi j’écris ç dans ce mot ? | Après le c
 tu menaces | fill= | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | ss est entre deux voyelles : un seul s se lirait « z ».
 == Je prouve | ch | hint=Je regarde les lettres autour.
 -- aide
-une brosse | hint=Avant ss, il y a o ; après, il y a e. | ask=Pourquoi j’écris ss dans ce mot ? | ss est entre deux voyelles : un seul s se lirait « z ». | Le s est au début du mot. | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ».
-un citron | hint=Après le c, il y a un i. | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | ss est entre deux voyelles : un seul s se lirait « z ».
-un hameçon | hint=Après le c, il y a un o. | ask=Pourquoi j’écris ç dans ce mot ? | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Le s est à côté d’une consonne.
-le sable | hint=Le s est la première lettre. | ask=Pourquoi j’écris s dans ce mot ? | Le s est au début du mot. | ss est entre deux voyelles : un seul s se lirait « z ». | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ».
-une danse | hint=Avant le s, il y a un n. | ask=Pourquoi j’écris s dans ce mot ? | Le s est à côté d’une consonne. | ss est entre deux voyelles : un seul s se lirait « z ». | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ».
-nous plaçons | hint=Après le c, il y a un o. | ask=Pourquoi j’écris ç dans ce mot ? | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Le s est à côté d’une consonne.
+une brosse | hint=Quelles lettres entourent les deux s ? | ask=Pourquoi j’écris ss dans ce mot ? | ss est entre deux voyelles : un seul s se lirait « z ». | Le s est au début du mot. | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ».
+un citron | hint=Regarde la lettre après le c. | ask=Pourquoi j’écris c dans ce mot ? | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | ss est entre deux voyelles : un seul s se lirait « z ».
+un hameçon | hint=Dans « hameçon », regarde après le ç. | ask=Pourquoi j’écris ç dans ce mot ? | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Le s est à côté d’une consonne.
+le sable | hint=Où est le s dans le mot ? | ask=Pourquoi j’écris s dans ce mot ? | Le s est au début du mot. | ss est entre deux voyelles : un seul s se lirait « z ». | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ».
+une danse | hint=Dans « danse », regarde la lettre avant le s. | ask=Pourquoi j’écris s dans ce mot ? | Le s est à côté d’une consonne. | ss est entre deux voyelles : un seul s se lirait « z ». | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ».
+nous plaçons | hint=Regarde le début de la terminaison -ons. | ask=Pourquoi j’écris ç dans ce mot ? | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Le s est à côté d’une consonne.
 -- seul
 un dessert | ask=Pourquoi j’écris ss dans ce mot ? | ss est entre deux voyelles : un seul s se lirait « z ». | Le s est au début du mot. | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ».
 un glaçon | ask=Pourquoi j’écris ç dans ce mot ? | Après le c, il y a un a, un o ou un u : sans cédille, on lirait « k ». | Après le c, il y a un e, un i ou un y : le c se lit déjà « s ». | Le s est à côté d’une consonne.

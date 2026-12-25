@@ -1,11 +1,11 @@
 == Le nom | x | ask=Clique sur le nom qui fait l’action. | hint=Qui est-ce qui fait l’action ?
 -- aide
-Dans le jardin, le <jardinier> arrose les tomates.
-Chaque soir, mon <grand-père> lit le journal.
-Au bord de la mer, les <mouettes> crient.
-Très tôt, le <boulanger> prépare le pain.
-Dans la forêt, un <écureuil> ramasse des noisettes.
-Après le repas, ma <tante> fait la vaisselle.
+Dans le jardin, le <jardinier> arrose les tomates. | hint=Qui arrose les tomates ?
+Chaque soir, mon <grand-père> lit le journal. | hint=Qui lit le journal ?
+Au bord de la mer, les <mouettes> crient. | hint=Qu’est-ce qui crie au bord de la mer ?
+Très tôt, le <boulanger> prépare le pain. | hint=Qui prépare le pain ?
+Dans la forêt, un <écureuil> ramasse des noisettes. | hint=Quel animal ramasse des noisettes ?
+Après le repas, ma <tante> fait la vaisselle. | hint=Qui fait la vaisselle ?
 -- seul
 Sur la branche, un <merle> siffle.
 Devant l’école, les <parents> attendent.
@@ -36,12 +36,12 @@ ch: Le pompier sauve un enfant. | ask=Quel nom désigne celui qui fait l’actio
 ch: Dans la mare, les grenouilles coassent. | ask=Quel nom désigne celles qui font l’action ? | hint=Qui est-ce qui coasse ? | grenouilles | mare
 == Je trouve la classe d’un mot | ch | ask=« {x} » est… | hint=Je me pose des questions sur le mot : à quoi sert-il dans la phrase ?
 -- aide
-Ma grande sœur chante. | x=grande | un adjectif | un nom | un verbe
-Le vieux bateau flotte. | x=flotte | un verbe | un nom | un adjectif
-Un renard traverse la route. | x=renard | un nom | un verbe | un déterminant
-Ces pommes rouges brillent. | x=Ces | un déterminant | un adjectif | un nom
-Nos voisins arrivent. | x=arrivent | un verbe | un nom | un adjectif
-Le gros nuage cache le soleil. | x=gros | un adjectif | un verbe | un déterminant
+Ma grande sœur chante. | x=grande | hint=Comment est ma sœur ? | un adjectif | un nom | un verbe
+Le vieux bateau flotte. | x=flotte | hint=Que fait le bateau ? | un verbe | un nom | un adjectif
+Un renard traverse la route. | x=renard | hint=Quel animal traverse la route ? | un nom | un verbe | un déterminant
+Ces pommes rouges brillent. | x=Ces | hint=C’est le petit mot devant « pommes rouges ». | un déterminant | un adjectif | un nom
+Nos voisins arrivent. | x=arrivent | hint=Que font nos voisins ? | un verbe | un nom | un adjectif
+Le gros nuage cache le soleil. | x=gros | hint=Comment est le nuage ? | un adjectif | un verbe | un déterminant
 -- seul
 Mon oncle répare la voiture. | x=répare | un verbe | un nom | un adjectif
 Une jolie fleur pousse. | x=jolie | un adjectif | un nom | un verbe
@@ -72,12 +72,12 @@ Le marin observe la mer. | x=observe | un verbe | un nom | un adjectif
 Un jeune lièvre saute. | x=lièvre | un nom | un verbe | un adjectif
 == Nature ou fonction ? | ch | ask=« {x} » est… | hint=Je me pose des questions sur le mot : à quoi sert-il dans la phrase ?
 -- aide
-Le jardinier plante un arbre. | x=jardinier | un nom, sujet du verbe | un nom, complément du verbe | un verbe
-Nina dessine un cheval. | x=cheval | un nom, complément du verbe | un nom, sujet du verbe | un adjectif
-Les enfants regardent la télévision. | x=télévision | un nom, complément du verbe | un nom, sujet du verbe | un verbe
-Le singe mange une banane. | x=singe | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
-Mon frère attrape le ballon. | x=ballon | un nom, complément du verbe | un nom, sujet du verbe | un verbe
-La maîtresse ouvre la fenêtre. | x=maîtresse | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+Le jardinier plante un arbre. | x=jardinier | hint=Qui est-ce qui plante ? | un nom, sujet du verbe | un nom, complément du verbe | un verbe
+Nina dessine un cheval. | x=cheval | hint=Nina dessine quoi ? | un nom, complément du verbe | un nom, sujet du verbe | un adjectif
+Les enfants regardent la télévision. | x=télévision | hint=Les enfants regardent quoi ? | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+Le singe mange une banane. | x=singe | hint=Qui est-ce qui mange ? | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
+Mon frère attrape le ballon. | x=ballon | hint=Mon frère attrape quoi ? | un nom, complément du verbe | un nom, sujet du verbe | un verbe
+La maîtresse ouvre la fenêtre. | x=maîtresse | hint=Qui est-ce qui ouvre la fenêtre ? | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
 -- seul
 Le pêcheur attrape un poisson. | x=poisson | un nom, complément du verbe | un nom, sujet du verbe | un verbe
 Samir lance la balle. | x=Samir | un nom, sujet du verbe | un nom, complément du verbe | un adjectif
@@ -108,12 +108,12 @@ Les enfants plantent des graines. | x=plantent | un verbe | un nom, sujet du ver
 La souris mange le fromage. | x=fromage | un nom, complément du verbe | un nom, sujet du verbe | un verbe
 == Les articles | ch | ask=« {x} » est… | hint=L’article défini désigne quelque chose de connu (le, la, l’, les) ; l’indéfini, quelque chose de nouveau (un, une, des).
 -- aide
-Un oiseau siffle. | x=Un | un article indéfini | un article défini | un déterminant possessif
-La lune brille. | x=La | un article défini | un article indéfini | un déterminant démonstratif
-J’entends des cris. | x=des | un article indéfini | un article défini | un déterminant possessif
-Les vagues sont hautes. | x=Les | un article défini | un article indéfini | un déterminant démonstratif
-Une voiture passe. | x=Une | un article indéfini | un article défini | un déterminant démonstratif
-L’hiver arrive. | x=L’ | un article défini | un article indéfini | un déterminant possessif
+Un oiseau siffle. | x=Un | hint=Sait-on de quel oiseau on parle ? | un article indéfini | un article défini | un déterminant possessif
+La lune brille. | x=La | hint=La lune : est-ce que tout le monde la connaît ? | un article défini | un article indéfini | un déterminant démonstratif
+J’entends des cris. | x=des | hint=Sait-on de quels cris on parle ? | un article indéfini | un article défini | un déterminant possessif
+Les vagues sont hautes. | x=Les | hint=« Les » est ici le pluriel de « la ». | un article défini | un article indéfini | un déterminant démonstratif
+Une voiture passe. | x=Une | hint=A-t-on déjà parlé de cette voiture ? | un article indéfini | un article défini | un déterminant démonstratif
+L’hiver arrive. | x=L’ | hint=« L’ » est mis pour « le ». | un article défini | un article indéfini | un déterminant possessif
 -- seul
 Le soleil se lève. | x=Le | un article défini | un article indéfini | un déterminant démonstratif
 Nous mangeons une glace. | x=une | un article indéfini | un article défini | un déterminant possessif
@@ -148,7 +148,7 @@ Nina cherche ___ crayon. | hint=Un seul crayon, à elle. | son | sa | ses
 Je prends ___ manteau. | hint=Un seul manteau, à moi. | mon | ma | mes
 Vous rangez ___ chambre. | hint=Une seule chambre, à vous. | votre | vos | ton
 Les oiseaux nourrissent ___ petits. | hint=Plusieurs oiseaux, plusieurs petits. | leurs | leur | son
-Tu oublies ___ écharpe. | hint=« Écharpe » est féminin, mais commence par une voyelle. | ton | ta | tes
+Tu oublies ___ écharpe. | hint=« écharpe » commence par une voyelle. | ton | ta | tes
 Maman lave ___ mains. | hint=Plusieurs mains, à elle. | ses | sa | son
 -- seul
 Tom range ___ chaussures. | hint=Plusieurs chaussures, à lui. | ses | son | sa
@@ -216,12 +216,12 @@ ___ avion décolle. | hint=Avion commence par une voyelle. | Cet | Ce | Cette
 ___ tortue avance. | hint=Tortue est féminin. | Cette | Ce | Cet
 == Le verbe se conjugue | v | ask=Clique sur le verbe. | hint=Le verbe change avec le temps et avec le sujet.
 -- aide
-[Les hirondelles] (reviennent) au printemps.
-Demain, [mon oncle] (réparera) le toit.
-[Vous] (écoutez) la radio.
-Hier soir, [les enfants] (ont regardé) un film.
-[Le boulanger] (prépare) des croissants.
-L’été dernier, [nous] (campions) près d’un lac.
+json: {"p": "[Les hirondelles] (reviennent) au printemps.", "tasks": [{"click": "v", "ask": "Clique sur le verbe.", "hint": "Que font les hirondelles au printemps ?"}]}
+json: {"p": "Demain, [mon oncle] (réparera) le toit.", "tasks": [{"click": "v", "ask": "Clique sur le verbe.", "hint": "Que fera mon oncle demain ?"}]}
+json: {"p": "[Vous] (écoutez) la radio.", "tasks": [{"click": "v", "ask": "Clique sur le verbe.", "hint": "Que faites-vous avec la radio ?"}]}
+json: {"p": "Hier soir, [les enfants] (ont regardé) un film.", "tasks": [{"click": "v", "ask": "Clique sur le verbe.", "hint": "Qu’ont fait les enfants ? Prends deux mots."}]}
+json: {"p": "[Le boulanger] (prépare) des croissants.", "tasks": [{"click": "v", "ask": "Clique sur le verbe.", "hint": "Que fait le boulanger ?"}]}
+json: {"p": "L’été dernier, [nous] (campions) près d’un lac.", "tasks": [{"click": "v", "ask": "Clique sur le verbe.", "hint": "Dis la phrase avec « demain » : quel mot change ?"}]}
 -- seul
 [Ma grand-mère] (tricote) une écharpe.
 Chaque matin, [je] (bois) un verre de lait.
@@ -360,12 +360,12 @@ Papa répare la lampe. Papa ___ répare. | hint=La lampe : féminin singulier, c
 Je montre mon dessin à Samir. Je ___ montre mon dessin. | hint=À Samir : complément indirect, singulier. | lui | le | leur
 == L’adverbe précise | x | ask=Clique sur l’adverbe. | hint=Il précise le verbe, il ne change jamais.
 -- aide
-Le chat dort <paisiblement>.
-Mon frère mange <beaucoup>.
-Nous partirons <bientôt>.
-Les enfants jouent <dehors>.
-Elle danse <bien>.
-La tortue avance <lentement>.
+Le chat dort <paisiblement>. | hint=Comment dort-il ?
+Mon frère mange <beaucoup>. | hint=Mange-t-il un peu ? Quel mot le dit ?
+Nous partirons <bientôt>. | hint=Quand partirons-nous ?
+Les enfants jouent <dehors>. | hint=Où jouent les enfants ?
+Elle danse <bien>. | hint=Comment danse-t-elle ?
+La tortue avance <lentement>. | hint=Comment avance la tortue ?
 -- seul
 <Hier>, il a neigé.
 Le bébé pleure <souvent>.
@@ -396,12 +396,12 @@ ch: Les élèves écoutent attentivement. | ask=Quel mot est l’adverbe ? | att
 ch: Le soleil brille aujourd’hui. | ask=Quel mot est l’adverbe ? | aujourd’hui | soleil | brille
 == Des adverbes en -ment | ch | ask=Que faut-il écrire pour former l’adverbe ? | fill=circ | hint=J’ajoute -ment à l’adjectif au féminin.
 -- aide
-sage → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=« sage » finit déjà par e : il ne change pas au féminin. | sage | sages | sagesse
-heureux → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Je cherche le féminin de « heureux ». | heureuse | heureux | heureuses
-Le lion marche fi___ment. (fier) | hint=Au féminin, « fier » devient « fière ». | ère | er
-sérieux → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « sérieux » devient « sérieuse » ; puis j’ajoute -ment. | sérieusement | sérieuse | sérieux
-La plume tombe lég___ment. (léger) | hint=Au féminin, « léger » devient « légère ». | ère | er | ére
-calme → ___ | ask=Je forme l’adverbe : | hint=« calme » finit déjà par e : j’ajoute -ment. | calmement | calmes | calmer
+sage → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Dis « une fille… » avec cet adjectif. | sage | sages | sagesse
+heureux → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Dis « une fille… » avec « heureux ». | heureuse | heureux | heureuses
+Le lion marche fi___ment. (fier) | hint=Dis « une lionne… » avec « fier ». | ère | er
+sérieux → ___ | ask=Je forme l’adverbe : | hint=Forme d’abord le féminin de « sérieux ». | sérieusement | sérieuse | sérieux
+La plume tombe lég___ment. (léger) | hint=Dis « une plume… » avec « léger ». | ère | er | ére
+calme → ___ | ask=Je forme l’adverbe : | hint=« calme » finit déjà par e. | calmement | calmes | calmer
 -- seul
 facile → ___ | ask=Je forme l’adverbe : | hint=« facile » finit déjà par e : j’ajoute -ment. | facilement | faciles | facilité
 Le pompier agit courageu___ment. (courageux) | hint=Au féminin, « courageux » devient « courageuse ». | se | x | s
@@ -504,12 +504,12 @@ Il fait nuit, ___ j’allume la lampe. | hint=Il donne la conséquence. | donc |
 La fleur fane ___ elle manque d’eau. | hint=Il donne la cause. | car | mais | ou
 == Variable ou invariable ? | ch | ask=Quel mot de la phrase est invariable ? | hint=Un mot invariable ne change jamais.
 -- aide
-Mes amis arrivent bientôt. | bientôt | amis | arrivent
-Elle chante toujours. | toujours | chante
-Les grandes tours sont très hautes. | très | grandes | hautes
-Nous partons demain matin. | demain | partons | matin
-Le gâteau est trop sucré. | trop | gâteau | sucré
-Ils mangent souvent des pâtes. | souvent | mangent | pâtes
+Mes amis arrivent bientôt. | hint=Quand mes amis arrivent-ils ? | bientôt | amis | arrivent
+Elle chante toujours. | hint=À quel moment chante-t-elle ? | toujours | chante
+Les grandes tours sont très hautes. | hint=Dis « une grande tour » : quel mot reste pareil ? | très | grandes | hautes
+Nous partons demain matin. | hint=Quand partons-nous ? On dit aussi « des matins ». | demain | partons | matin
+Le gâteau est trop sucré. | hint=Mets au pluriel : quel mot reste pareil ? | trop | gâteau | sucré
+Ils mangent souvent des pâtes. | hint=Mangent-ils des pâtes tous les jours ? | souvent | mangent | pâtes
 -- seul
 — | ask=Quel mot ne change jamais ? | hier | maison | content
 — | ask=Quel mot ne change jamais ? | jamais | voiture | rouge
@@ -540,12 +540,12 @@ Les oiseaux chantent là-bas. | là-bas | oiseaux | chantent
 Mes cousins viennent aussi. | aussi | cousins | viennent
 == Les mots invariables | ch | ask=Quel mot ne change jamais ? | hint=Il ne prend ni e, ni s.
 -- aide
-— | toujours | rouge | lapin
-— | hier | gâteau | joyeux
-— | ici | montagne | grand
-— | trop | chemise | belle
-— | dehors | ballon | content
-— | jamais | château | gentil
+— | hint=« lapin » a un pluriel. Et « rouge » ? | toujours | rouge | lapin
+— | hint=Quel mot répond à « quand ? » | hier | gâteau | joyeux
+— | hint=Quel mot répond à « où ? » | ici | montagne | grand
+— | hint=« belle » s’accorde. « chemise » a un pluriel. | trop | chemise | belle
+— | hint=« content » a un féminin. « ballon » a un pluriel. | dehors | ballon | content
+— | hint=Essaie d’ajouter un e, puis un s ou un x. | jamais | château | gentil
 -- seul
 — | demain | voiture | neuf
 — | ensemble | cousin | rapide

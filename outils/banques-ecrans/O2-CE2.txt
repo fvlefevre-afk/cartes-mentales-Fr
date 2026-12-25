@@ -1,11 +1,11 @@
 == Une lettre muette | ch | ask=Quelle lettre est muette dans « {x} » ? | hint=La lettre muette est écrite, mais elle ne se lit pas.
 -- aide
-— | x=fort | hint=Je lis « fort » : la dernière lettre ne se prononce pas. | t | r | o
-— | x=chaud | hint=Je lis « chaud » : la dernière lettre ne se prononce pas. | d | u | h
-— | x=bras | hint=Je lis « bras » : la dernière lettre ne se prononce pas. | s | r | a
-— | x=blanc | hint=Je lis « blanc » : la dernière lettre ne se prononce pas. | c | n | l
-— | x=long | hint=Je lis « long » : la dernière lettre ne se prononce pas. | g | n | o
-— | x=tricot | hint=Je lis « tricot » : la dernière lettre ne se prononce pas. | t | c | o
+— | x=fort | hint=Compare « fort » et « forte ». | t | r | o
+— | x=chaud | hint=Compare « chaud » et « chaude ». | d | u | h
+— | x=bras | hint=Lis « bras » en suivant les lettres du doigt. | s | r | a
+— | x=blanc | hint=Compare « blanc » et « blanche ». | c | n | l
+— | x=long | hint=Une lettre se lit dans « longue », pas ici. | g | n | o
+— | x=tricot | hint=Lis « tricot » : quelle lettre ne dis-tu pas ? | t | c | o
 -- seul
 — | x=sourd | d | r | s
 — | x=bavard | d | r | v
@@ -36,12 +36,12 @@
 — | x=regard | d | r | g
 == La famille m’aide | ch | ask=Quelle lettre muette faut-il écrire ? | fill=hl | hint=Je cherche un mot de la même famille ou le féminin : la lettre muette s’y lit.
 -- aide
-le bor___ | hint=le bord → border : le d se lit dans « border ». | d | t | s
-un ra___ | hint=un rat → un raton : le t se lit dans « raton ». | t | s | d
-le sau___ | hint=le saut → sauter : le t se lit dans « sauter ». | t | d | s
-un cou___ de pied | hint=un coup → couper : le p se lit dans « couper ». | p | t | s
-un tapi___ | hint=un tapis → tapisser : le s se lit dans « tapisser ». | s | t | x
-un renar___ | hint=un renard → un renardeau : le d se lit dans « renardeau ». | d | t | s
+le bor___ | hint=Pense au verbe « border ». | d | t | s
+un ra___ | hint=Pense à son petit, le raton. | t | s | d
+le sau___ | hint=Que fais-tu quand tu fais un saut ? | t | d | s
+un cou___ de pied | hint=Pense au verbe « couper ». | p | t | s
+un tapi___ | hint=Pense au verbe « tapisser ». | s | t | x
+un renar___ | hint=Pense à son petit, le renardeau. | d | t | s
 -- seul
 un paque___ | t | d | s
 un abrico___ | t | s | d
@@ -72,12 +72,12 @@ un salu___ | t | s | x
 — | fill= | ask=Pourquoi « plomb » finit-il par b ? | On prononce le b dans « plombier ». | Il y a un m avant. | C’est un mot court.
 == Des familles de mots | ch | ask=Quelle lettre muette faut-il écrire ? | fill=hl | hint=Je cherche un mot de la même famille ou le féminin : la lettre muette s’y lit.
 -- aide
-un éléphan___ | hint=un éléphant → un éléphanteau : le t se lit dans « éléphanteau ». | t | d | s
-le goû___ | hint=le goût → goûter : le t se lit dans « goûter ». | t | s | d
-un poin___ | hint=un point → pointu : le t se lit dans « pointu ». | t | d | s
-un ban___ | hint=un banc → une banquette : c devient qu, qui se lit pareil. | c | t | s
-le brui___ | hint=le bruit → le bruitage : le t se lit dans « bruitage ». | t | s | x
-un sabo___ | hint=un sabot → saboter : le t se lit dans « saboter ». | t | s | d
+un éléphan___ | hint=Pense à son petit, l’éléphanteau. | t | d | s
+le goû___ | hint=Que fais-tu à quatre heures ? | t | s | d
+un poin___ | hint=Comment est un crayon bien taillé ? | t | d | s
+un regar___ | hint=Que fais-tu avec tes yeux ? | d | t | s
+le brui___ | hint=Pense à « bruiteur ». | t | s | x
+un sabo___ | hint=Pense au verbe « saboter ». | t | s | d
 -- seul
 le chocola___ | t | s | d
 un trico___ | t | d | s
@@ -108,12 +108,12 @@ le nor___ | d | t | s
 — | fill= | ask=Pourquoi « tas » finit-il par s ? | On prononce le s dans « tasser ». | C’est un pluriel. | C’est un mot court.
 == Le féminin m’aide | ch | ask=Quelle lettre muette faut-il écrire ? | fill=hl | hint=Je cherche un mot de la même famille ou le féminin : la lettre muette s’y lit.
 -- aide
-un pull chau___ | hint=Au féminin : le d se lit dans « chaude ». | d | t | s
-un sac lour___ | hint=Au féminin : le d se lit dans « lourde ». | d | t | s
-un chat blan___ | hint=Au féminin : blanche ; au masculin, il reste le c. | c | t | s
-un chien gourman___ | hint=Au féminin : le d se lit dans « gourmande ». | d | t | s
-un garçon conten___ | hint=Au féminin : le t se lit dans « contente ». | t | d | s
-un livre épai___ | hint=Au féminin : le s se lit dans « épaisse ». | s | t | x
+un pull chau___ | hint=Essaie avec « une robe ». | d | t | s
+un sac lour___ | hint=Essaie avec « une valise ». | d | t | s
+un chat blan___ | hint=Dans « blanche », quelle lettre est avant le h ? | c | t | s
+un chien gourman___ | hint=Essaie avec « une chienne ». | d | t | s
+un garçon conten___ | hint=Essaie avec « une fille ». | t | d | s
+un livre épai___ | hint=Essaie avec « une planche ». | s | t | x
 -- seul
 un vent froi___ | d | t | s
 un garçon blon___ | d | t | s
@@ -144,12 +144,12 @@ un poisson vivan___ | t | d | s
 — | fill= | ask=Pourquoi « parfait » finit-il par t ? | On dit « parfaite » : on prononce le t. | Il y a un i avant. | C’est un mot long.
 == Je prouve | ch | hint=Je cherche un mot de la même famille ou le féminin.
 -- aide
-— | fill= | ask=Pourquoi « sport » finit-il par t ? | hint=Je cherche un mot de la même famille : sportif. | On prononce le t dans « sportif ». | On prononce le t dans « sortir ». | C’est un nom.
-— | fill= | ask=Pourquoi « long » finit-il par g ? | hint=Je cherche le féminin : longue. | On prononce le g dans « longue ». | On prononce le g dans « langue ». | Le g se prononce à la fin de « long ».
-— | fill= | ask=Pourquoi « dos » finit-il par s ? | hint=Je cherche un mot de la même famille : dossier. | On prononce le s dans « dossier ». | On prononce le s dans « danser ». | Le s se prononce à la fin de « dos ».
-— | fill= | ask=Pourquoi « froid » finit-il par d ? | hint=Je cherche le féminin : froide. | On prononce le d dans « froide ». | On prononce le d dans « foudre ». | Le d se prononce à la fin de « froid ».
-— | fill= | ask=Pourquoi « saut » finit-il par t ? | hint=Je cherche un mot de la même famille : sauter. | On prononce le t dans « sauter ». | On prononce le t dans « santé ». | Le t se prononce à la fin de « saut ».
-— | fill= | ask=Pourquoi « blanc » finit-il par c ? | hint=Je cherche le féminin : blanche. | On lit « ch » dans « blanche ». | On lit « ch » dans « planche ». | Le c se prononce à la fin de « blanc ».
+— | fill= | ask=Pourquoi « sport » finit-il par t ? | hint=Lequel parle vraiment de sport ? | On prononce le t dans « sportif ». | On prononce le t dans « sortir ». | C’est un nom.
+— | fill= | ask=Pourquoi « long » finit-il par g ? | hint=Mets « long » au féminin. | On prononce le g dans « longue ». | On prononce le g dans « langue ». | Le g se prononce à la fin de « long ».
+— | fill= | ask=Pourquoi « refus » finit-il par s ? | hint=Que fait celui qui dit non ? | On prononce le s dans « refuser ». | On prononce le s dans « fusée ». | Le s se prononce à la fin de « refus ».
+— | fill= | ask=Pourquoi « froid » finit-il par d ? | hint=Essaie : une eau… comment ? | On prononce le d dans « froide ». | On prononce le d dans « foudre ». | Le d se prononce à la fin de « froid ».
+— | fill= | ask=Pourquoi « saut » finit-il par t ? | hint=Lequel parle vraiment d’un saut ? | On prononce le t dans « sauter ». | On prononce le t dans « santé ». | Le t se prononce à la fin de « saut ».
+— | fill= | ask=Pourquoi « blanc » finit-il par c ? | hint=Essaie : une page… comment ? | On lit « ch » dans « blanche ». | On lit « ch » dans « planche ». | Le c se prononce à la fin de « blanc ».
 -- seul
 — | fill= | ask=Pourquoi « dent » finit-il par t ? | On prononce le t dans « dentiste ». | On prononce le t dans « tente ». | Le t se prononce à la fin de « dent ».
 — | fill= | ask=Pourquoi « rond » finit-il par d ? | On prononce le d dans « ronde ». | On prononce le d dans « rendre ». | C’est un adjectif.
@@ -180,12 +180,12 @@ un poisson vivan___ | t | d | s
 — | fill= | ask=Pourquoi « épais » finit-il par s ? | On prononce le s dans « épaisse ». | On prononce le s dans « caisse ». | Le s se prononce à la fin du mot « épais ».
 == Je mémorise | ch | ask=Pour écrire la fin de « {x} », que fais-je ? | hint=Si un mot proche m’aide, je l’utilise ; sinon, je l’apprends par cœur.
 -- aide
-— | x=temps | hint=Aucun mot proche ne m’aide : je l’apprends par cœur. | Je l’apprends par cœur. | Je pense au féminin. | J’ajoute un s à tous les mots.
-— | x=saut | hint=Je pense à « sauter ». | Je pense à « sauter » : on y prononce le t. | Je l’apprends par cœur. | Je n’écris rien à la fin.
-— | x=corps | hint=Aucun mot proche ne m’aide : je l’apprends par cœur. | Je l’apprends par cœur. | Je pense au féminin. | Je n’écris rien à la fin.
-— | x=lourd | hint=Je pense au féminin : « lourde ». | Je pense à « lourde » : on y prononce le d. | J’ajoute un s à tous les mots. | Je l’apprends par cœur.
-— | x=sirop | hint=« siroter » a un t : il ne m’aide pas. Je l’apprends par cœur. | Je l’apprends par cœur. | Je pense à « siroter » : on y prononce le t. | Je n’écris rien à la fin.
-— | x=dent | hint=Je pense à « dentiste ». | Je pense à « dentiste » : on y prononce le t. | Je l’apprends par cœur. | J’ajoute un s à tous les mots.
+— | x=brebis | hint=« brebis » : trouves-tu un verbe ? un féminin ? | Je l’apprends par cœur. | Je pense au féminin. | J’ajoute un s à tous les mots.
+— | x=saut | hint=Connais-tu un verbe proche de « saut » ? | Je pense à « sauter » : on y prononce le t. | Je l’apprends par cœur. | Je n’écris rien à la fin.
+— | x=noix | hint=« noix » : trouves-tu un mot proche qui aide ? | Je l’apprends par cœur. | Je pense au féminin. | Je n’écris rien à la fin.
+— | x=lourd | hint=Mets « lourd » au féminin : que lis-tu ? | Je pense à « lourde » : on y prononce le d. | J’ajoute un s à tous les mots. | Je l’apprends par cœur.
+— | x=sirop | hint=« siroter » a un t : est-ce la bonne lettre ? | Je l’apprends par cœur. | Je pense à « siroter » : on y prononce le t. | Je n’écris rien à la fin.
+— | x=dent | hint=Qui soigne les dents ? | Je pense à « dentiste » : on y prononce le t. | Je l’apprends par cœur. | J’ajoute un s à tous les mots.
 -- seul
 — | x=souris | Je l’apprends par cœur. | Je pense au féminin. | Je n’écris rien à la fin.
 — | x=pied | Je l’apprends par cœur. | Je pense à « piéton » : on y prononce le t. | J’ajoute un s à tous les mots.
@@ -195,10 +195,10 @@ un poisson vivan___ | t | d | s
 — | x=bord | Je pense à « border » : on y prononce le d. | Je l’apprends par cœur. | Je n’écris rien à la fin.
 — | x=prix | Je l’apprends par cœur. | Je pense au féminin. | J’ajoute un s à tous les mots.
 — | x=long | Je pense à « longue » : on y prononce le g. | J’ajoute un s à tous les mots. | Je l’apprends par cœur.
-— | x=nid | Je l’apprends par cœur. | Je pense au féminin. | Je n’écris rien à la fin.
+— | x=radis | Je l’apprends par cœur. | Je pense au féminin. | Je n’écris rien à la fin.
 — | x=haut | Je pense à « hauteur » : on y prononce le t. | Je l’apprends par cœur. | Je n’écris rien à la fin.
 — | x=voix | Je l’apprends par cœur. | Je pense au féminin. | J’ajoute un s à tous les mots.
-— | x=dos | Je pense à « dossier » : on y prononce le s. | Je l’apprends par cœur. | Je n’écris rien à la fin.
+— | x=refus | Je pense à « refuser » : on y prononce le s. | Je l’apprends par cœur. | Je n’écris rien à la fin.
 — | x=croix | Je l’apprends par cœur. | Je pense au féminin. | Je n’écris rien à la fin.
 — | x=gros | Je pense à « grosse » : on y prononce le s. | J’ajoute un s à tous les mots. | Je l’apprends par cœur.
 — | x=choix | Je l’apprends par cœur. | Je pense à « choisir » : on y prononce le s. | Je n’écris rien à la fin.

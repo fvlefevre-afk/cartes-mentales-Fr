@@ -1,11 +1,11 @@
 == g + a, o, u | ch | hint=Devant a, o, u, le g fait « g » ; devant e, i, il fait « j ».
 -- aide
-rigoler | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un o : il fait « g ». | « g » : gue | « j » : je
-le gazon | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un a : il fait « g ». | « g » : gue | « j » : je
-la gauche | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un a : il fait « g ». | « g » : gue | « j » : je
-un gamin | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un a : il fait « g ». | « g » : gue | « j » : je
-un gorille | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un o : il fait « g ». | « g » : gue | « j » : je
-une cigale | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un a : il fait « g ». | « g » : gue | « j » : je
+rigoler | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, je vois un o. | « g » : gue | « j » : je
+le gazon | fill= | ask=Dans ce mot, le g se lit… | hint=Quelle lettre vient après le g ? | « g » : gue | « j » : je
+la gauche | fill= | ask=Dans ce mot, le g se lit… | hint=Il commence comme « gare ». | « g » : gue | « j » : je
+un gamin | fill= | ask=Dans ce mot, le g se lit… | hint=Lis seulement le début : ga. | « g » : gue | « j » : je
+un gorille | fill= | ask=Dans ce mot, le g se lit… | hint=Il commence comme « gomme ». | « g » : gue | « j » : je
+une cigale | fill= | ask=Dans ce mot, le g se lit… | hint=Regarde la lettre entre g et l. | « g » : gue | « j » : je
 -- seul
 un dragon | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 le goût | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
@@ -37,12 +37,12 @@ un étage | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : g
 
 == g + e, i | ch | hint=Devant a, o, u, le g fait « g » ; devant e, i, il fait « j ».
 -- aide
-un village | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-ranger | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-le linge | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-un géant | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un é : il fait « j ». | « j » : je | « g » : gue
-un voyage | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-un gendarme | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
+un village | fill= | ask=Dans ce mot, le g se lit… | hint=Il finit comme « page ». | « j » : je | « g » : gue
+ranger | fill= | ask=Dans ce mot, le g se lit… | hint=Quelle lettre vient après le g ? | « j » : je | « g » : gue
+le linge | fill= | ask=Dans ce mot, le g se lit… | hint=Lis seulement la fin : ge. | « j » : je | « g » : gue
+un géant | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, je vois un é. | « j » : je | « g » : gue
+un voyage | fill= | ask=Dans ce mot, le g se lit… | hint=Regarde la dernière lettre du mot. | « j » : je | « g » : gue
+un gendarme | fill= | ask=Dans ce mot, le g se lit… | hint=Regarde la lettre entre g et n. | « j » : je | « g » : gue
 -- seul
 une orange | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 un genou | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
@@ -68,18 +68,18 @@ un kangourou | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j »
 le fromage | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 un génie | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 manger | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
-le gymnase | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
+une cage | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 le goûter | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un escargot | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 
 == gu | ch | ask=Complète : g ou gu ? | fill=hl | hint=Devant e, i, pour « g », j’écris gu.
 -- aide
-la fati___e | hint=Après, il y a un e : sans u, on lirait « j ». | gu | g
-une ba___ette | hint=Après, il y a un e : sans u, on lirait « j ». | gu | g
-le ___idon | hint=Après, il y a un i : sans u, on lirait « j ». | gu | g
-une man___e | hint=Après, il y a un e : sans u, on lirait « j ». | gu | g
-un ___épard | hint=Après, il y a un é : sans u, on lirait « j ». | gu | g
-une merin___e | hint=Après, il y a un e : sans u, on lirait « j ». | gu | g
+la fati___e | hint=Quelle lettre vient après le trou ? | gu | g
+une ba___ette | hint=Avec g tout seul, on lirait « je ». | gu | g
+le ___idon | hint=Après le trou, je vois un i. | gu | g
+une man___e | hint=Il finit comme « bague ». | gu | g
+un ___épard | hint=Après le trou, je vois un é. | gu | g
+une merin___e | hint=Lis la fin : « gue » ou « je » ? | gu | g
 -- seul
 une di___e | gu | g
 une bla___e | gu | g
@@ -111,12 +111,12 @@ un galop | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a
 
 == Je m’entraîne encore | ch | ask=Complète : g ou gu ? | fill=hl | hint=Devant e, i, pour « g », j’écris gu.
 -- aide
-___entil | hint=J’entends « j » : j’écris g, sans u. | g | gu
-un ___endarme | hint=J’entends « j » : j’écris g, sans u. | g | gu
-un ma___icien | hint=J’entends « j » : j’écris g, sans u. | g | gu
-ran___er | hint=J’entends « j » : j’écris g, sans u. | g | gu
-un éta___e | hint=J’entends « j » : j’écris g, sans u. | g | gu
-bou___er | hint=J’entends « j » : j’écris g, sans u. | g | gu
+___entil | hint=Il commence comme « girafe ». | g | gu
+un ___endarme | hint=Dis le début : « j » ou « g » ? | g | gu
+un ma___icien | hint=Lis le milieu : « gi » ou « gui » ? | g | gu
+ran___er | hint=Avec gu, on lirait « gué ». | g | gu
+un éta___e | hint=Il finit comme « page ». | g | gu
+bou___er | hint=J’entends « j » avant la fin. | g | gu
 -- seul
 une auber___ine | g | gu
 un piè___e | g | gu

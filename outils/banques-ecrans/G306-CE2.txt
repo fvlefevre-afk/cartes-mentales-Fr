@@ -4,7 +4,7 @@ Le lion rugit. Ensuite, <il> s’endort. | hint=Qui s’endort ? Quel mot rempla
 Les filles plongent. Puis <elles> nagent vite. | hint=Qui nage ? Quel mot remplace « les filles » ?
 Ma tante jardine. <Elle> plante des tulipes. | hint=Qui plante ? Quel mot remplace « ma tante » ?
 Les pompiers arrivent. <Ils> déroulent le tuyau. | hint=Qui déroule ? Quel mot remplace « les pompiers » ?
-Le bébé pleure. Soudain, <il> sourit. | hint=Le pronom n’est pas toujours au début. Qui sourit ?
+Le bébé pleure. Soudain, <il> sourit. | hint=Qui sourit ? Regarde après « Soudain ».
 La voiture freine. <Elle> s’arrête au feu. | hint=Qui s’arrête ? Quel mot remplace « la voiture » ?
 -- seul
 Le cheval galope. <Il> saute la barrière.

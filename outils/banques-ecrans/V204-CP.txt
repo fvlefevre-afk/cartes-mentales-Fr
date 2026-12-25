@@ -1,11 +1,11 @@
 == Encore une fois | ch | ask=Que veut dire ce mot ? | hint=re- au début : encore une fois.
 -- aide
-relire | hint=J’entends « lire » : je lis encore une fois. | lire encore une fois | lire pour la première fois
-revoir | hint=J’entends « voir » : je vois encore une fois. | voir encore une fois | voir pour la première fois
-rejouer | hint=J’entends « jouer » : je joue encore une fois. | jouer encore une fois | finir de jouer
-recompter | hint=J’entends « compter » : je compte encore une fois. | compter encore une fois | compter pour la première fois
-replier | hint=J’entends « plier » : je plie encore une fois. | plier encore une fois | ouvrir le papier en grand
-redire | hint=J’entends « dire » : je dis encore une fois. | dire encore une fois | ne plus rien dire à personne
+relire | hint=J’entends « lire » après re-. | lire encore une fois | lire pour la première fois
+revoir | hint=J’entends « voir » après re-. | voir encore une fois | voir pour la première fois
+rejouer | hint=J’entends « jouer » après re-. | jouer encore une fois | finir de jouer
+recompter | hint=J’entends « compter » après re-. | compter encore une fois | compter pour la première fois
+replier | hint=J’entends « plier » après re-. | plier encore une fois | ouvrir le papier en grand
+redire | hint=J’entends « dire » après re-. | dire encore une fois | ne plus rien dire à personne
 -- seul
 recoller | coller encore une fois | enlever toute la colle
 refermer | fermer encore une fois | ouvrir la porte et la fenêtre

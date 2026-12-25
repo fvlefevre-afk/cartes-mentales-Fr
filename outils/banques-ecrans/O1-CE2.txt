@@ -1,11 +1,11 @@
 == La règle | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
 -- aide
-une o___bre | hint=Après, il y a un b : j’écris m. | m | n
-le ja___bon | hint=Après, il y a un b : j’écris m. | m | n
-une po___pe | hint=Après, il y a un p : j’écris m. | m | n
-une colo___be | hint=Après, il y a un b : j’écris m. | m | n
-tre___bler | hint=Après, il y a un b : j’écris m. | m | n
-la ca___pagne | hint=Après, il y a un p : j’écris m. | m | n
+une o___bre | hint=Regarde la lettre après le trou. | m | n
+le ja___bon | hint=Le trou est devant un b : que dit la règle ? | m | n
+une po___pe | hint=Quelle consonne vient juste après le trou ? | m | n
+une colo___be | hint=Regarde la lettre avant le e de la fin. | m | n
+tre___bler | hint=Quelle lettre suit le trou ? Un b, un d ? | m | n
+la ca___pagne | hint=Le trou est devant « pagne ». | m | n
 -- seul
 un co___bat | m | n
 la te___pête | m | n
@@ -36,12 +36,12 @@ une bombe | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit
 comparer | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un p. | La lettre qui suit est un a. | C’est un verbe.
 == Devant m aussi | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
 -- aide
-i___mobile | hint=Après, il y a un m : j’écris m. | m | n
-e___ménager | hint=Après, il y a un m : j’écris m. | m | n
-co___mencer | hint=Après, il y a un m : j’écris m. | m | n
-i___mangeable | hint=Après, il y a un m : j’écris m. | m | n
-e___mitoufler | hint=Après, il y a un m : j’écris m. | m | n
-i___mortel | hint=Après, il y a un m : j’écris m. | m | n
+i___mobile | hint=Regarde la lettre après le trou. | m | n
+e___ménager | hint=Le trou est devant « ménager ». | m | n
+co___mencer | hint=Quelle consonne vient juste après le trou ? | m | n
+i___mangeable | hint=Regarde la première lettre de « mangeable ». | m | n
+e___mitoufler | hint=Le trou est devant un m : que dit la règle ? | m | n
+i___mortel | hint=Lis « mortel » : quelle est sa première lettre ? | m | n
 -- seul
 co___mander | m | n
 co___ment | m | n
@@ -72,12 +72,12 @@ immense | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit e
 le commerce | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit est un m. | La lettre qui suit est un r. | C’est un nom.
 == Ailleurs : n | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
 -- aide
-une ta___te | hint=Après, il y a un t : j’écris n. | n | m
-un ga___t | hint=Après, il y a un t : j’écris n. | n | m
-une ro___de | hint=Après, il y a un d : j’écris n. | n | m
-la ma___che | hint=Après, il y a un c : j’écris n. | n | m
-un pi___ceau | hint=Après, il y a un c : j’écris n. | n | m
-un do___jon | hint=Après, il y a un j : j’écris n. | n | m
+une ta___te | hint=Regarde la lettre après le trou. | n | m
+un ga___t | hint=Quelle est la dernière lettre du mot ? | n | m
+une ro___de | hint=Le trou est devant un d : que dit la règle ? | n | m
+la ma___che | hint=Le trou est devant « che ». | n | m
+un pi___ceau | hint=Après le trou : est-ce m, b ou p ? | n | m
+un do___jon | hint=Quelle consonne vient juste après le trou ? | n | m
 -- seul
 le ve___dredi | n | m
 une pe___te | n | m
@@ -108,12 +108,12 @@ un danger | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit
 le ventilateur | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un m. | C’est un mot long.
 == an, en, in, on | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n.
 -- aide
-une a___poule | hint=Après, il y a un p : j’écris m. | m | n
-la ce___dre | hint=Après, il y a un d : j’écris n. | n | m
-i___portant | hint=Après, il y a un p : j’écris m. | m | n
-la co___fiture | hint=Après, il y a un f : j’écris n. | n | m
-un e___ployé | hint=Après, il y a un p : j’écris m. | m | n
-une fo___taine | hint=Après, il y a un t : j’écris n. | n | m
+une a___poule | hint=Le trou est devant « poule ». | m | n
+la ce___dre | hint=Regarde la lettre après le trou. | n | m
+i___portant | hint=Le trou est devant « portant ». | m | n
+la co___fiture | hint=Après le trou : est-ce m, b ou p ? | n | m
+un e___ployé | hint=Quelle consonne vient juste après le trou ? | m | n
+une fo___taine | hint=Le trou est devant un t : que dit la règle ? | n | m
 -- seul
 e___bêter | m | n
 une pe___sée | n | m
@@ -144,12 +144,12 @@ un timbre | fill= | ask=Pourquoi j’écris m dans ce mot ? | La lettre qui suit
 un monstre | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui suit est un s : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot long.
 == Je prouve | ch | ask=Pourquoi « {x} » s’écrit-il avec m ? | hint=Je regarde la lettre qui suit.
 -- aide
-— | x=ombre | hint=Dans « ombre », je regarde la lettre après le m. | La lettre qui suit est un b. | La lettre qui suit est un t. | C’est un nom.
-— | x=tante | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « tante », je regarde la lettre après le n. | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | Le mot finit par e.
-— | x=pompier | hint=Dans « pompier », je regarde la lettre après le m. | La lettre qui suit est un p. | La lettre qui suit est un i. | C’est un métier.
-— | x=conte | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « conte », je regarde la lettre après le n. | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un p. | C’est un mot court.
-— | x=nombril | hint=Dans « nombril », je regarde la lettre après le m. | La lettre qui suit est un b. | La lettre qui suit est un d. | C’est un mot court.
-— | x=lundi | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « lundi », je regarde la lettre après le n. | La lettre qui suit est un d : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un jour.
+— | x=ombre | hint=Dans « ombre », regarde la lettre après le m. | La lettre qui suit est un b. | La lettre qui suit est un t. | C’est un nom.
+— | x=tante | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « tante », regarde la lettre après le n. | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | Le mot finit par e.
+— | x=pompier | hint=Dans « pompier », regarde la lettre après le m. | La lettre qui suit est un p. | La lettre qui suit est un i. | C’est un métier.
+— | x=conte | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « conte », regarde la lettre après le n. | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un p. | C’est un mot court.
+— | x=nombril | hint=Dans « nombril », regarde la lettre après le m. | La lettre qui suit est un b. | La lettre qui suit est un d. | C’est un mot court.
+— | x=lundi | ask=Pourquoi « {x} » s’écrit-il avec n ? | hint=Dans « lundi », regarde la lettre après le n. | La lettre qui suit est un d : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un jour.
 -- seul
 — | x=chambre | La lettre qui suit est un b. | La lettre qui suit est un r. | C’est un nom.
 — | x=pantalon | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un t : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot long.
@@ -180,12 +180,12 @@ un monstre | fill= | ask=Pourquoi j’écris n dans ce mot ? | La lettre qui sui
 — | x=ange | ask=Pourquoi « {x} » s’écrit-il avec n ? | La lettre qui suit est un g : ni m, ni b, ni p. | La lettre qui suit est un b. | C’est un mot court.
 == Attention ! | ch | ask=Complète : m ou n ? | fill=hl | hint=Devant m, b, p : m. Devant les autres lettres : n. Quelques mots font exception.
 -- aide
-une bo___bonnière | hint=Exception, comme le mot « bonbon » : n devant b. | n | m
-déce___bre | hint=Après, il y a un b : j’écris m. | m | n
-e___semble | hint=Après, il y a un s : j’écris n. | n | m
-le no___bril | hint=Après, il y a un b : j’écris m. | m | n
-un i___perméable | hint=Après, il y a un p : j’écris m. | m | n
-une e___veloppe | hint=Après, il y a un v : j’écris n. | n | m
+une bo___bonnière | hint=Pense à « bonbon » : c’est une exception. | n | m
+déce___bre | hint=Regarde la lettre après le trou. | m | n
+e___semble | hint=Le trou est devant « semble ». | n | m
+le no___bril | hint=Quelle consonne vient juste après le trou ? | m | n
+un i___perméable | hint=Le trou est devant « perméable ». | m | n
+une e___veloppe | hint=Après le trou : est-ce m, b ou p ? | n | m
 -- seul
 la te___pérature | m | n
 un e___pire | m | n

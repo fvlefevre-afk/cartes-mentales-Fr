@@ -1,11 +1,11 @@
 == g ou gu ? | ch | ask=Complète : g ou gu ? | fill=hl | hint=Devant e, i, pour « g », j’écris gu.
 -- aide
-le ___oûter | hint=J’entends « g » : j’écris g, sans u. | g | gu
-le ___azon | hint=J’entends « g » : j’écris g, sans u. | g | gu
-un ___amin | hint=J’entends « g » : j’écris g, sans u. | g | gu
-dé___iser | hint=Après, il y a un i : sans u, on lirait « j ». | gu | g
-une merin___e | hint=Après, il y a un e : sans u, on lirait « j ». | gu | g
-une bla___e | hint=Après, il y a un e : sans u, on lirait « j ». | gu | g
+le ___oûter | hint=Regarde la lettre après le trou. | g | gu
+le ___azon | hint=Devant a, faut-il ajouter un u ? | g | gu
+un ___amin | hint=Quelle voyelle vient après le trou ? | g | gu
+dé___iser | hint=Devant i, g seul se lirait « j ». | gu | g
+une merin___e | hint=Le trou est devant un e : g suffit-il ? | gu | g
+une bla___e | hint=Regarde la lettre après le trou. | gu | g
 -- seul
 un ___épard | gu | g
 un ___alop | g | gu
@@ -37,12 +37,12 @@ une cigale | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un
 
 == g ou ge ? | ch | ask=Complète : g ou ge ? | fill=hl | hint=Devant a, o, pour « j », j’écris ge.
 -- aide
-un ___ant | hint=J’entends « g » : j’écris g, sans e. | g | ge
-il nei___ait | hint=Après, il y a un a : sans e, on lirait « g ». | ge | g
-nous déména___ons | hint=Après, il y a un o : sans e, on lirait « g ». | ge | g
-nous man___ons | hint=Après, il y a un o : sans e, on lirait « g ». | ge | g
-nous bou___ons | hint=Après, il y a un o : sans e, on lirait « g ». | ge | g
-un ___âteau | hint=J’entends « g » : j’écris g, sans e. | g | ge
+un ___ant | hint=Dis le mot : « g » ou « j » ? | g | ge
+il nei___ait | hint=Devant a, g seul se lirait « g ». | ge | g
+nous déména___ons | hint=Le trou est devant un o : g suffit-il ? | ge | g
+nous man___ons | hint=Regarde la lettre après le trou. | ge | g
+nous bou___ons | hint=Dis le mot : « g » ou « j » ? | ge | g
+un ___âteau | hint=Écoute le début : « g » ou « j » ? | g | ge
 -- seul
 nous plon___ons | ge | g
 il man___ait | ge | g
@@ -74,12 +74,12 @@ une bagarre | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a u
 
 == « g » ou « j » ? | ch | hint=Je regarde la lettre qui suit le g.
 -- aide
-une image | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-le collège | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-un voyage | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-le linge | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-gentil | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
-le fromage | fill= | ask=Dans ce mot, le g se lit… | hint=Après le g, il y a un e : il fait « j ». | « j » : je | « g » : gue
+une image | fill= | ask=Dans ce mot, le g se lit… | hint=Regarde la lettre après le g. | « j » : je | « g » : gue
+le collège | fill= | ask=Dans ce mot, le g se lit… | hint=Dans « collège », regarde après le g. | « j » : je | « g » : gue
+un voyage | fill= | ask=Dans ce mot, le g se lit… | hint=Quelle voyelle vient après le g ? | « j » : je | « g » : gue
+le linge | fill= | ask=Dans ce mot, le g se lit… | hint=Dans « linge », regarde après le g. | « j » : je | « g » : gue
+gentil | fill= | ask=Dans ce mot, le g se lit… | hint=Le g est devant quelle voyelle ? | « j » : je | « g » : gue
+le fromage | fill= | ask=Dans ce mot, le g se lit… | hint=Regarde la dernière lettre du mot. | « j » : je | « g » : gue
 -- seul
 le gymnase | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 le gel | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
@@ -111,12 +111,12 @@ un gâteau | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » :
 
 == Je m’entraîne encore | ch | ask=Complète avec g, gu ou ge. | fill=hl | hint=Je regarde la lettre qui suit.
 -- aide
-une ___irlande | hint=Après, il y a un i : sans u, on lirait « j ». | gu | g
-la nei___e | hint=J’entends « j » : j’écris g, sans u. | g | gu
-un ___enou | hint=J’entends « j » : j’écris g, sans u. | g | gu
-elle na___ait | hint=Après, il y a un a : sans e, on lirait « g ». | ge | g
-un nua___e | hint=J’entends « j » : j’écris g, sans u. | g | gu
-un visa___e | hint=J’entends « j » : j’écris g, sans u. | g | gu
+une ___irlande | hint=Devant i, g seul se lirait « j ». | gu | g
+la nei___e | hint=Elle tombe en hiver : « g » ou « j » ? | g | gu
+un ___enou | hint=Devant e, g se lit-il déjà « j » ? | g | gu
+elle na___ait | hint=Devant a, g seul se lirait « g ». | ge | g
+un nua___e | hint=Avec gu, on lirait « g ». | g | gu
+un visa___e | hint=Dis le mot : « g » ou « j » ? | g | gu
 -- seul
 il ran___ait | ge | g
 un éta___e | g | gu

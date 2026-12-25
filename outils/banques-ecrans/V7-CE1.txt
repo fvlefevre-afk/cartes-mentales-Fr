@@ -74,12 +74,12 @@
 
 == Du général au précis | ch | hint=Je commence par le mot qui range le plus de choses.
 -- aide
-— | ask=Range du mot le plus général au plus précis. | hint=Une voiture de course est une voiture. Toutes les voitures sont des véhicules. | un véhicule → une voiture → une voiture de course | une voiture de course → une voiture → un véhicule | un véhicule → une voiture de course → une voiture
-— | ask=Range du mot le plus général au plus précis. | hint=Un anorak est un manteau. Tous les manteaux sont des vêtements. | un vêtement → un manteau → un anorak | un anorak → un manteau → un vêtement | un vêtement → un anorak → un manteau
-— | ask=Range du mot le plus général au plus précis. | hint=Une guitare électrique est une guitare. Toutes les guitares sont des instruments. | un instrument → une guitare → une guitare électrique | une guitare électrique → une guitare → un instrument | un instrument → une guitare électrique → une guitare
-— | ask=Range du mot le plus général au plus précis. | hint=Un caniche est un chien. Tous les chiens sont des animaux. | un animal → un chien → un caniche | un caniche → un chien → un animal | un chien → un animal → un caniche
-— | ask=Range du mot le plus général au plus précis. | hint=Un sapin est un arbre. Tous les arbres sont des plantes. | une plante → un arbre → un sapin | un sapin → un arbre → une plante | une plante → un sapin → un arbre
-— | ask=Range du mot le plus général au plus précis. | hint=Un aigle est un rapace. Tous les rapaces sont des oiseaux. | un oiseau → un rapace → un aigle | un aigle → un rapace → un oiseau | un rapace → un oiseau → un aigle
+— | ask=Range du mot le plus général au plus précis. | hint=Toutes les voitures sont-elles des véhicules ? | un véhicule → une voiture → une voiture de course | une voiture de course → une voiture → un véhicule | un véhicule → une voiture de course → une voiture
+— | ask=Range du mot le plus général au plus précis. | hint=Tous les manteaux sont-ils des vêtements ? | un vêtement → un manteau → un anorak | un anorak → un manteau → un vêtement | un vêtement → un anorak → un manteau
+— | ask=Range du mot le plus général au plus précis. | hint=Un instrument est-il toujours une guitare ? | un instrument → une guitare → une guitare électrique | une guitare électrique → une guitare → un instrument | un instrument → une guitare électrique → une guitare
+— | ask=Range du mot le plus général au plus précis. | hint=Tous les animaux sont-ils des chiens ? | un animal → un chien → un caniche | un caniche → un chien → un animal | un chien → un animal → un caniche
+— | ask=Range du mot le plus général au plus précis. | hint=Toutes les plantes sont-elles des arbres ? | une plante → un arbre → un sapin | un sapin → un arbre → une plante | une plante → un sapin → un arbre
+— | ask=Range du mot le plus général au plus précis. | hint=Tous les oiseaux sont-ils des rapaces ? | un oiseau → un rapace → un aigle | un aigle → un rapace → un oiseau | un rapace → un oiseau → un aigle
 -- seul
 — | ask=Range du mot le plus général au plus précis. | un sport → un sport de ballon → le football | le football → un sport de ballon → un sport | un sport de ballon → un sport → le football
 — | ask=Range du mot le plus général au plus précis. | un jouet → une poupée → une poupée de chiffon | une poupée de chiffon → une poupée → un jouet | une poupée → un jouet → une poupée de chiffon

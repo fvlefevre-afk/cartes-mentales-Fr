@@ -1,11 +1,11 @@
 == Je cherche le verbe | v | hint=Je change le moment : « Hier, … ». Le mot qui change est le verbe.
 -- aide
-Mamie (prépare) le goûter à midi.
-Papi (cueille) des cerises ce week-end.
-Emma (joue) du piano chaque semaine.
-Lina (construit) une cabane le soir.
-Paul (dessine) un château le lundi.
-Lina (attrape) le ballon samedi matin.
+json: {"p": "Mamie (prépare) le goûter à midi.", "tasks": [{"click": "v", "hint": "Dis : « Hier, mamie… » Quel mot change ?"}]}
+json: {"p": "Papi (cueille) des cerises ce week-end.", "tasks": [{"click": "v", "hint": "Que fait papi avec les cerises ?"}]}
+json: {"p": "Emma (joue) du piano chaque semaine.", "tasks": [{"click": "v", "hint": "Dis : « Demain, Emma… » Quel mot change ?"}]}
+json: {"p": "Lina (construit) une cabane le soir.", "tasks": [{"click": "v", "hint": "Que fait Lina avec la cabane ?"}]}
+json: {"p": "Paul (dessine) un château le lundi.", "tasks": [{"click": "v", "hint": "Quel mot dit ce que fait Paul ?"}]}
+json: {"p": "Lina (attrape) le ballon samedi matin.", "tasks": [{"click": "v", "hint": "Dis : « Hier, Lina… » Quel mot change ?"}]}
 -- seul
 Mon frère (gonfle) les ballons à midi.
 Lucas (écrit) une lettre pendant les vacances.
@@ -37,12 +37,12 @@ Hugo (garde) le bébé le lundi.
 
 == Je cherche le groupe sujet | sv | hint=Qui est-ce qui fait l’action ? C’est le groupe sujet.
 -- aide
-[Les enfants] (arrosent) les tomates le soir.
-[Noé] (cherche) ses clés avant le dîner.
-[Ma tante] (coupe) le pain samedi matin.
-[Mes parents] (rangent) leurs affaires samedi matin.
-[Tom] (attrape) le ballon chaque semaine.
-[Le pompier] (trie) les papiers pendant les vacances.
+json: {"p": "[Les enfants] (arrosent) les tomates le soir.", "tasks": [{"click": "s", "hint": "Qui s’occupe des tomates ?"}, {"click": "v", "hint": "Que font les enfants ?"}]}
+json: {"p": "[Noé] (cherche) ses clés avant le dîner.", "tasks": [{"click": "s", "hint": "Qui a perdu ses clés ?"}, {"click": "v", "hint": "Que fait Noé ?"}]}
+json: {"p": "[Ma tante] (coupe) le pain samedi matin.", "tasks": [{"click": "s", "hint": "Qui s’occupe du pain ?"}, {"click": "v", "hint": "Dis : « Hier, ma tante… » Quel mot change ?"}]}
+json: {"p": "[Mes parents] (rangent) leurs affaires samedi matin.", "tasks": [{"click": "s", "hint": "À qui sont les affaires ?"}, {"click": "v", "hint": "Que font mes parents ?"}]}
+json: {"p": "[Tom] (attrape) le ballon chaque semaine.", "tasks": [{"click": "s", "hint": "Qui a le ballon ?"}, {"click": "v", "hint": "Dis : « Hier, Tom… » Quel mot change ?"}]}
+json: {"p": "[Le pompier] (trie) les papiers pendant les vacances.", "tasks": [{"click": "s", "hint": "Qui s’occupe des papiers ?"}, {"click": "v", "hint": "Que fait le pompier ?"}]}
 -- seul
 Cet après-midi, [nos grands-parents] (gonflent) les ballons.
 Le lundi, [la fillette] (range) ses affaires.
@@ -74,12 +74,12 @@ Avant le dîner, [la voisine] (ramasse) les feuilles.
 
 == Je supprime un complément | ch | ask=Que peut-on supprimer ? | hint=Je barre le groupe : la phrase doit rester juste.
 -- aide
-Mes parents gardent le bébé dimanche. | hint=Sans ce groupe : « Mes parents gardent le bébé. » La phrase reste juste. | dimanche | Mes parents | gardent
-Noé joue du piano chaque semaine. | hint=Sans ce groupe : « Noé joue du piano. » La phrase reste juste. | chaque semaine | Noé | joue
-Mon voisin lit une histoire le lundi. | hint=Sans ce groupe : « Mon voisin lit une histoire. » La phrase reste juste. | le lundi | Mon voisin | lit
-Les voisins coupent le pain cet après-midi. | hint=Sans ce groupe : « Les voisins coupent le pain. » La phrase reste juste. | cet après-midi | Les voisins | coupent
-Lucas boit un jus d’orange avant le dîner. | hint=Sans ce groupe : « Lucas boit un jus d’orange. » La phrase reste juste. | avant le dîner | Lucas | boit
-Rose garde le bébé le lundi. | hint=Sans ce groupe : « Rose garde le bébé. » La phrase reste juste. | le lundi | Rose | garde
+Mes parents gardent le bébé dimanche. | hint=Quel mot dit le jour ? | dimanche | Mes parents | gardent
+Noé joue du piano chaque semaine. | hint=Essaie sans « Noé » : est-ce une phrase ? | chaque semaine | Noé | joue
+Mon voisin lit une histoire le lundi. | hint=Quels mots disent quand il lit ? | le lundi | Mon voisin | lit
+Les voisins coupent le pain cet après-midi. | hint=Garde ceux qui agissent et ce qu’ils font. | cet après-midi | Les voisins | coupent
+Lucas boit un jus d’orange avant le dîner. | hint=Barre un groupe, puis relis la phrase. | avant le dîner | Lucas | boit
+Rose garde le bébé le lundi. | hint=On doit savoir qui garde le bébé. | le lundi | Rose | garde
 -- seul
 Nos grands-parents jouent du piano tous les jours. | tous les jours | Nos grands-parents | jouent
 Le facteur ouvre la fenêtre chaque semaine. | chaque semaine | Le facteur | ouvre
@@ -111,12 +111,12 @@ Le maître décore sa chambre avant le dîner. | avant le dîner | Le maître | 
 
 == Je déplace un complément | ch | ask=Quelle phrase met le complément au début ? | hint=Je déplace le groupe qui dit quand.
 -- aide
-Le pompier joue du piano dimanche. | hint=Je mets « dimanche » au début, avec une virgule. | Dimanche, le pompier joue du piano. | Le pompier joue dimanche du piano.
-Ma cousine prépare le goûter ce matin. | hint=Je mets « ce matin » au début, avec une virgule. | Ce matin, ma cousine prépare le goûter. | Ma cousine prépare ce matin le goûter.
-Mes amis caressent le poney à midi. | hint=Je mets « à midi » au début, avec une virgule. | À midi, mes amis caressent le poney. | Mes amis caressent à midi le poney.
-La maîtresse ouvre la fenêtre cet après-midi. | hint=Je mets « cet après-midi » au début, avec une virgule. | Cet après-midi, la maîtresse ouvre la fenêtre. | La maîtresse ouvre cet après-midi la fenêtre.
-Noé fait un gâteau ce week-end. | hint=Je mets « ce week-end » au début, avec une virgule. | Ce week-end, Noé fait un gâteau. | Noé fait ce week-end un gâteau.
-Les élèves écrivent une lettre à midi. | hint=Je mets « à midi » au début, avec une virgule. | À midi, les élèves écrivent une lettre. | Les élèves écrivent à midi une lettre.
+Le pompier joue du piano dimanche. | hint=Quel mot dit le jour ? Cherche-le au début. | Dimanche, le pompier joue du piano. | Le pompier joue dimanche du piano.
+Ma cousine prépare le goûter ce matin. | hint=Quels mots disent quand ? | Ce matin, ma cousine prépare le goûter. | Ma cousine prépare ce matin le goûter.
+Mes amis caressent le poney à midi. | hint=Regarde les premiers mots de chaque phrase. | À midi, mes amis caressent le poney. | Mes amis caressent à midi le poney.
+La maîtresse ouvre la fenêtre cet après-midi. | hint=Quand ouvre-t-elle la fenêtre ? | Cet après-midi, la maîtresse ouvre la fenêtre. | La maîtresse ouvre cet après-midi la fenêtre.
+Noé fait un gâteau ce week-end. | hint=Où est « ce week-end » dans chaque phrase ? | Ce week-end, Noé fait un gâteau. | Noé fait ce week-end un gâteau.
+Les élèves écrivent une lettre à midi. | hint=Cherche la virgule. | À midi, les élèves écrivent une lettre. | Les élèves écrivent à midi une lettre.
 -- seul
 Inès dessine un château le lundi. | Le lundi, Inès dessine un château. | Inès dessine le lundi un château.
 Le petit garçon fait un gâteau après l’école. | Après l’école, le petit garçon fait un gâteau. | Le petit garçon fait après l’école un gâteau.

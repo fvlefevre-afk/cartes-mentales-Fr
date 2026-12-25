@@ -1,11 +1,11 @@
 == Que fait la phrase ? | ch | ask=Que fait la phrase ?
 -- aide
-Il neige sur la montagne. | hint=Elle finit par un point : elle raconte. | je raconte | je demande | j’ordonne
-La maîtresse écrit la date au tableau. | hint=Elle finit par un point : elle raconte. | je raconte | je demande | j’ordonne
-Veux-tu un morceau de gâteau ? | hint=Elle pose une question : un point d’interrogation. | je demande | je raconte | j’ordonne
-Comment s’appelle ton chien ? | hint=Elle pose une question : un point d’interrogation. | je demande | je raconte | j’ordonne
-Attends-moi à la sortie. | hint=Elle donne un ordre : « fais… ». | j’ordonne | je raconte | je demande
-Ferme la porte, s’il te plaît. | hint=Elle donne un ordre : « fais… ». | j’ordonne | je raconte | je demande
+Il neige sur la montagne. | hint=Regarde le signe à la fin. | je raconte | je demande | j’ordonne
+La maîtresse écrit la date au tableau. | hint=Dois-tu répondre à cette phrase ? | je raconte | je demande | j’ordonne
+Veux-tu un morceau de gâteau ? | hint=Peux-tu répondre oui ou non ? | je demande | je raconte | j’ordonne
+Comment s’appelle ton chien ? | hint=Dois-tu donner une réponse ? | je demande | je raconte | j’ordonne
+Attends-moi à la sortie. | hint=Dois-tu faire quelque chose ? | j’ordonne | je raconte | je demande
+Ferme la porte, s’il te plaît. | hint=Que veut-on que tu fasses ? | j’ordonne | je raconte | je demande
 -- seul
 Les oiseaux font leur nid. | je raconte | je demande | j’ordonne
 Maman prépare une soupe. | je raconte | je demande | j’ordonne
@@ -37,12 +37,12 @@ Rends-moi mon crayon. | j’ordonne | je raconte | je demande
 
 == Oui ou non | ch | ask=Pour dire non : | hint=ne avant le verbe, pas après.
 -- aide
-Tom ___ joue pas au ballon. | hint=ne se met avant le verbe. | ne | pas | non
-Ma sœur ne lit ___ le journal. | hint=pas se met après le verbe. | pas | ne | non
-Le bébé ___ dort pas bien. | hint=ne se met avant le verbe. | ne | pas | non
-Papi ne conduit ___ la voiture. | hint=pas se met après le verbe. | pas | ne | non
-Le chien ___ mange pas sa pâtée. | hint=ne se met avant le verbe. | ne | pas | non
-Nina ne boit ___ son lait. | hint=pas se met après le verbe. | pas | ne | non
+Tom ___ joue pas au ballon. | hint=Le trou est devant le verbe « joue ». | ne | pas | non
+Ma sœur ne lit ___ le journal. | hint=Le trou est après le verbe « lit ». | pas | ne | non
+Le bébé ___ dort pas bien. | hint=« pas » est déjà là : que manque-t-il ? | ne | pas | non
+Papi ne conduit ___ la voiture. | hint=« ne » est déjà là : que manque-t-il ? | pas | ne | non
+Le chien ___ mange pas sa pâtée. | hint=Le trou est devant le verbe « mange ». | ne | pas | non
+Nina ne boit ___ son lait. | hint=Le trou est après le verbe « boit ». | pas | ne | non
 -- seul
 Le maître ___ crie pas fort. | ne | pas | non
 Mon frère ne range ___ sa chambre. | pas | ne | non
@@ -74,12 +74,12 @@ Le chiot ne mord ___ ses jouets. | pas | ne | non
 
 == Une émotion | ch | ask=Quel signe à la fin ? | hint=Une émotion : un point d’exclamation. | fill=v
 -- aide
-Oh, il neige ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
-Est-ce que tu viens au parc ___ | hint=Une question : un point d’interrogation. | ? | . | !
-Hourra, nous avons fini ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
-Attention, ça glisse ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
-Comme tu es grand ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
-As-tu fini tes devoirs ___ | hint=Une question : un point d’interrogation. | ? | . | !
+Oh, il neige ___ | hint=« Oh » : on est surpris. | ! | . | ?
+Est-ce que tu viens au parc ___ | hint=Peux-tu répondre oui ou non ? | ? | . | !
+Hourra, nous avons fini ___ | hint=« Hourra » : on crie de joie. | ! | . | ?
+Attention, ça glisse ___ | hint=« Attention » : on crie pour prévenir. | ! | . | ?
+Comme tu es grand ___ | hint=On est étonné de sa taille. | ! | . | ?
+As-tu fini tes devoirs ___ | hint=Attend-on une réponse ? | ? | . | !
 -- seul
 Que ce gâteau est bon ___ | ! | . | ?
 Comme il fait chaud ___ | ! | . | ?
@@ -111,12 +111,12 @@ Comme la neige est blanche | fill= | un point d’exclamation | un point | un po
 
 == Je transforme | ch | hint=ne … pas : je dis non.
 -- aide
-— | ask=Laquelle dit non ? | hint=Ne … pas autour du verbe : je dis non. | Le clown ne fait pas rire. | Le clown fait rire.
-— | ask=Laquelle dit oui ? | hint=Ne … pas autour du verbe : je dis non. | Le cheval galope dans le pré. | Le cheval ne galope pas dans le pré.
-— | ask=Laquelle dit non ? | hint=Ne … pas autour du verbe : je dis non. | Le perroquet ne parle pas beaucoup. | Le perroquet parle beaucoup.
-— | ask=Laquelle dit oui ? | hint=Ne … pas autour du verbe : je dis non. | Ma copine danse bien. | Ma copine ne danse pas bien.
-— | ask=Laquelle dit non ? | hint=Ne … pas autour du verbe : je dis non. | Le robot ne marche pas tout seul. | Le robot marche tout seul.
-— | ask=Laquelle dit oui ? | hint=Ne … pas autour du verbe : je dis non. | Le gardien ferme la grille. | Le gardien ne ferme pas la grille.
+— | ask=Laquelle dit non ? | hint=Cherche les mots « ne » et « pas ». | Le clown ne fait pas rire. | Le clown fait rire.
+— | ask=Laquelle dit oui ? | hint=Regarde devant et après « galope ». | Le cheval galope dans le pré. | Le cheval ne galope pas dans le pré.
+— | ask=Laquelle dit non ? | hint=Regarde devant et après « parle ». | Le perroquet ne parle pas beaucoup. | Le perroquet parle beaucoup.
+— | ask=Laquelle dit oui ? | hint=Y a-t-il « pas » après « danse » ? | Ma copine danse bien. | Ma copine ne danse pas bien.
+— | ask=Laquelle dit non ? | hint=Regarde devant et après « marche ». | Le robot ne marche pas tout seul. | Le robot marche tout seul.
+— | ask=Laquelle dit oui ? | hint=Y a-t-il « ne » devant « ferme » ? | Le gardien ferme la grille. | Le gardien ne ferme pas la grille.
 -- seul
 — | ask=Laquelle dit non ? | Le pêcheur ne prend pas de poisson. | Le pêcheur prend du poisson.
 — | ask=Laquelle dit oui ? | Mon cousin nage vite. | Mon cousin ne nage pas vite.

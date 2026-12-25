@@ -1,11 +1,11 @@
 == L’histoire m’aide | ch | hint=J’écoute toute la phrase : les mots autour m’aident.
 -- aide
-— | ask=Le bébé a sommeil : il bâille et ferme les yeux. — Que veut dire « bâille » ? | hint=Je relis : « Le bébé a sommeil : il bâille et ferme les yeux. » | il ouvre grand la bouche | il chante une petite chanson | il mange
-— | ask=Le lion rugit très fort dans la savane. — Que veut dire « rugit » ? | hint=Je relis : « Le lion rugit très fort dans la savane. » | il fait un grand cri | il dort à l’ombre d’un arbre | il court
-— | ask=Il fait froid : Lina grelotte dans la cour. — Que veut dire « grelotte » ? | hint=Je relis : « Il fait froid : Lina grelotte dans la cour. » | elle tremble de froid | elle saute dans les flaques | elle rit
-— | ask=Le chien remue la queue : il est content. — Que veut dire « remue » ? | hint=Je relis : « Le chien remue la queue : il est content. » | il bouge | il coupe | il lave
-— | ask=Après la course, Hugo est essoufflé. — Que veut dire « essoufflé » ? | hint=Je relis : « Après la course, Hugo est essoufflé. » | il a du mal à respirer | il a gagné la course | il a faim
-— | ask=La sorcière tourne la soupe dans son chaudron. — Que veut dire « chaudron » ? | hint=Je relis : « La sorcière tourne la soupe dans son chaudron. » | une grosse marmite | un chapeau pointu | un balai
+— | ask=Le bébé a sommeil : il bâille et ferme les yeux. — Que veut dire « bâille » ? | hint=Que fais-tu quand tu as sommeil ? | il ouvre grand la bouche | il chante une petite chanson | il mange
+— | ask=Le lion rugit très fort dans la savane. — Que veut dire « rugit » ? | hint=Que fait le lion pour faire peur ? | il fait un grand cri | il dort à l’ombre d’un arbre | il court
+— | ask=Il fait froid : Lina grelotte dans la cour. — Que veut dire « grelotte » ? | hint=Que fait ton corps quand il a froid ? | elle tremble de froid | elle saute dans les flaques | elle rit
+— | ask=Le chien remue la queue : il est content. — Que veut dire « remue » ? | hint=Que fait la queue d’un chien content ? | il bouge | il coupe | il lave
+— | ask=Après la course, Hugo est essoufflé. — Que veut dire « essoufflé » ? | hint=Comment respires-tu après une course ? | il a du mal à respirer | il a gagné la course | il a faim
+— | ask=La sorcière tourne la soupe dans son chaudron. — Que veut dire « chaudron » ? | hint=Dans quoi cuit la soupe ? | une grosse marmite | un chapeau pointu | un balai
 -- seul
 — | ask=Le bébé gazouille dans son lit. — Que veut dire « gazouille » ? | il fait de petits bruits doux | il pleure fort pour avoir son lait | il dort
 — | ask=Le pirate a trouvé un trésor sur une île. — Que veut dire « trésor » ? | des pièces d’or et des bijoux | un bateau avec de grandes voiles | un perroquet
@@ -37,12 +37,12 @@
 
 == Plusieurs sens | ch | hint=J’écoute toute la phrase : les mots autour m’aident.
 -- aide
-— | ask=La souris mange du fromage. — La souris de l’ordinateur est sur la table. — Que veut dire « souris » dans la 2e phrase ? | hint=Dans la 2e phrase : « La souris de l’ordinateur est sur la table. » | un objet de l’ordinateur | un petit animal | un fromage
-— | ask=Je mange une glace à la fraise. — Je me regarde dans la glace. — Que veut dire « glace » dans la 2e phrase ? | hint=Dans la 2e phrase : « Je me regarde dans la glace. » | un miroir | un dessert froid | de la neige
-— | ask=Le lit est dans la chambre. — Papa lit le journal. — Que veut dire « lit » dans la 2e phrase ? | hint=Dans la 2e phrase : « Papa lit le journal. » | il regarde les mots du journal | un meuble pour dormir | il se couche
-— | ask=Le livre est sur la table. — Le marchand vend une livre de cerises. — Que veut dire « livre » dans la 2e phrase ? | hint=Dans la 2e phrase : « Le marchand vend une livre de cerises. » | un poids | un objet pour lire | un cahier
-— | ask=Le bébé a une dent. — Le peigne a des dents. — Que veut dire « dents » dans la 2e phrase ? | hint=Dans la 2e phrase : « Le peigne a des dents. » | les pointes du peigne | les dents de la bouche | des cheveux
-— | ask=Le pied sert à marcher. — Le pied de la table est cassé. — Que veut dire « pied » dans la 2e phrase ? | hint=Dans la 2e phrase : « Le pied de la table est cassé. » | ce qui tient la table | une partie du corps | un tiroir
+— | ask=La souris mange du fromage. — La souris de l’ordinateur est sur la table. — Que veut dire « souris » dans la 2e phrase ? | hint=Elle est à côté de l’ordinateur. | un objet de l’ordinateur | un petit animal | un fromage
+— | ask=Je mange une glace à la fraise. — Je me regarde dans la glace. — Que veut dire « glace » dans la 2e phrase ? | hint=Où peux-tu te voir ? | un miroir | un dessert froid | de la neige
+— | ask=Le lit est dans la chambre. — Papa lit le journal. — Que veut dire « lit » dans la 2e phrase ? | hint=Que fait papa avec le journal ? | il regarde les mots du journal | un meuble pour dormir | il se couche
+— | ask=Le livre est sur la table. — Le marchand vend une livre de cerises. — Que veut dire « livre » dans la 2e phrase ? | hint=Le marchand met les cerises sur la balance. | un poids | un objet pour lire | un cahier
+— | ask=Le bébé a une dent. — Le peigne a des dents. — Que veut dire « dents » dans la 2e phrase ? | hint=Le peigne a-t-il une bouche ? | les pointes du peigne | les dents de la bouche | des cheveux
+— | ask=Le pied sert à marcher. — Le pied de la table est cassé. — Que veut dire « pied » dans la 2e phrase ? | hint=La table peut-elle marcher ? | ce qui tient la table | une partie du corps | un tiroir
 -- seul
 — | ask=Le sol est mouillé. — Do, ré, mi, fa, sol. — Que veut dire « sol » dans la 2e phrase ? | une note de musique | le plancher | un soleil
 — | ask=La feuille de l’arbre est verte. — J’écris sur une feuille. — Que veut dire « feuille » dans la 2e phrase ? | un morceau de papier | une partie de l’arbre | un livre
@@ -74,12 +74,12 @@
 
 == Je vérifie | ch | hint=J’écoute toute la phrase : les mots autour m’aident.
 -- aide
-— | ask=L’écureuil grignote une noisette. — Que veut dire « grignote » ? | hint=Je relis : « L’écureuil grignote une noisette. » | il mange par petits bouts | il lance | il cache sous les feuilles
-— | ask=Le marchand pèse les carottes sur la balance. — Que veut dire « balance » ? | hint=Je relis : « Le marchand pèse les carottes sur la balance. » | l’objet qui sert à peser | un grand sac pour les légumes | une caisse
-— | ask=Le facteur glisse la lettre dans la boîte. — Que veut dire « glisse » ? | hint=Je relis : « Le facteur glisse la lettre dans la boîte. » | il fait entrer doucement | il déchire | il lit devant la porte
-— | ask=Le bébé dort dans son berceau. — Que veut dire « berceau » ? | hint=Je relis : « Le bébé dort dans son berceau. » | un petit lit de bébé | une poussette à trois roues | un jouet
-— | ask=Les feuilles mortes craquent sous mes pieds. — Que veut dire « craquent » ? | hint=Je relis : « Les feuilles mortes craquent sous mes pieds. » | elles font un petit bruit sec | elles poussent sur les branches | elles volent
-— | ask=Le dragon crache des flammes. — Que veut dire « flammes » ? | hint=Je relis : « Le dragon crache des flammes. » | du feu | de l’eau | de la fumée
+— | ask=L’écureuil grignote une noisette. — Que veut dire « grignote » ? | hint=Une noisette est petite et dure. | il mange par petits bouts | il lance | il cache sous les feuilles
+— | ask=Le marchand pèse les carottes sur la balance. — Que veut dire « balance » ? | hint=Cherche le mot « pèse » dans la phrase. | l’objet qui sert à peser | un grand sac pour les légumes | une caisse
+— | ask=Le facteur glisse la lettre dans la boîte. — Que veut dire « glisse » ? | hint=La lettre passe par une petite fente. | il fait entrer doucement | il déchire | il lit devant la porte
+— | ask=Le bébé dort dans son berceau. — Que veut dire « berceau » ? | hint=Où dort un bébé ? | un petit lit de bébé | une poussette à trois roues | un jouet
+— | ask=Les feuilles mortes craquent sous mes pieds. — Que veut dire « craquent » ? | hint=Quel bruit font les feuilles sèches ? | elles font un petit bruit sec | elles poussent sur les branches | elles volent
+— | ask=Le dragon crache des flammes. — Que veut dire « flammes » ? | hint=Le dragon crache : est-ce chaud ? | du feu | de l’eau | de la fumée
 -- seul
 — | ask=Zoé est timide : elle n’ose pas parler. — Que veut dire « timide » ? | qui a peur d’aller vers les autres | qui parle fort à tout le monde | très forte
 — | ask=Lucas est bavard : il parle tout le temps. — Que veut dire « bavard » ? | qui parle beaucoup | qui dort beaucoup | qui mange beaucoup
@@ -111,12 +111,12 @@
 
 == Je m’entraîne encore | ch | hint=J’écoute toute la phrase : les mots autour m’aident.
 -- aide
-— | ask=Le chien creuse un trou pour cacher son os. — Que veut dire « creuse » ? | hint=Je relis : « Le chien creuse un trou pour cacher son os. » | il fait un trou | il bouche | il saute par-dessus
-— | ask=Le paysan laboure son champ avec le tracteur. — Que veut dire « laboure » ? | hint=Je relis : « Le paysan laboure son champ avec le tracteur. » | il retourne la terre | il plante des arbres | il coupe l’herbe
-— | ask=Le soleil se lève à l’horizon. — Que veut dire « horizon » ? | hint=Je relis : « Le soleil se lève à l’horizon. » | la ligne au loin, entre ciel et terre | le haut du ciel, juste au-dessus de nous | le bas d’une montagne
-— | ask=Les enfants se chamaillent pour un ballon. — Que veut dire « se chamaillent » ? | hint=Je relis : « Les enfants se chamaillent pour un ballon. » | ils se disputent | ils s’embrassent | ils dorment
-— | ask=La batterie du téléphone est vide. — Mon frère joue de la batterie. — Que veut dire « batterie » dans la 2e phrase ? | hint=Dans la 2e phrase : « Mon frère joue de la batterie. » | un instrument de musique | ce qui donne l’énergie au téléphone | un jeu
-— | ask=Quel temps fait-il aujourd’hui ? — Je n’ai pas le temps de jouer. — Que veut dire « le temps » dans la 2e phrase ? | hint=Dans la 2e phrase : « Je n’ai pas le temps de jouer. » | un moment pour faire quelque chose | la pluie ou le soleil | une horloge accrochée au mur
+— | ask=Le chien creuse un trou pour cacher son os. — Que veut dire « creuse » ? | hint=Où le chien va-t-il cacher son os ? | il fait un trou | il bouche | il saute par-dessus
+— | ask=Le paysan laboure son champ avec le tracteur. — Que veut dire « laboure » ? | hint=Que fait le tracteur dans le champ ? | il retourne la terre | il plante des arbres | il coupe l’herbe
+— | ask=Le soleil se lève à l’horizon. — Que veut dire « horizon » ? | hint=Le soleil se lève loin, très loin. | la ligne au loin, entre ciel et terre | le haut du ciel, juste au-dessus de nous | le bas d’une montagne
+— | ask=Les enfants se chamaillent pour un ballon. — Que veut dire « se chamaillent » ? | hint=Un seul ballon : sont-ils d’accord ? | ils se disputent | ils s’embrassent | ils dorment
+— | ask=La batterie du téléphone est vide. — Mon frère joue de la batterie. — Que veut dire « batterie » dans la 2e phrase ? | hint=Mon frère en joue : on l’entend ! | un instrument de musique | ce qui donne l’énergie au téléphone | un jeu
+— | ask=Quel temps fait-il aujourd’hui ? — Je n’ai pas le temps de jouer. — Que veut dire « le temps » dans la 2e phrase ? | hint=Parle-t-on de la pluie ? | un moment pour faire quelque chose | la pluie ou le soleil | une horloge accrochée au mur
 -- seul
 — | ask=Le loup frappe à la porte de la chaumière. — Que veut dire « chaumière » ? | une petite maison au toit de paille | un grand château avec des tours | une école
 — | ask=Le gâteau est délicieux : j’en reprends. — Que veut dire « délicieux » ? | très bon | très dur | très froid

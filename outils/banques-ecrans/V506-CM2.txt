@@ -36,12 +36,12 @@ Les racines du problème. → les causes | ask=Pourquoi ? | Comme les racines no
 Il pèse ses mots. → choisit avec soin | ask=Pourquoi ? | Il réfléchit à chaque mot comme on pèse avec précision. | Il met ses mots sur une balance. | Ses mots sont lourds.
 == Concret ou abstrait ? | ch | ask=Le mot en gras désigne-t-il ici une chose concrète ou une idée ? | hint=Concret : on peut le voir, le toucher. Abstrait : une idée, un sentiment.
 -- aide
-Il tire sur le *fil* du cerf-volant. | hint=On peut le toucher. | une chose concrète | une idée
-Il a perdu le *fil* de la discussion. | hint=On ne peut pas le toucher. | une idée | une chose concrète
-La *clé* est dans la serrure. | hint=On peut la toucher. | une chose concrète | une idée
-La patience est la *clé* du succès. | hint=On ne peut pas la toucher. | une idée | une chose concrète
-Le *poids* de la valise. | hint=On peut le mesurer en kilos. | une chose concrète | une idée
-Le *poids* de la tristesse. | hint=Un sentiment. | une idée | une chose concrète
+Il tire sur le *fil* du cerf-volant. | hint=Peut-on toucher ce fil ? | une chose concrète | une idée
+Il a perdu le *fil* de la discussion. | hint=Une discussion a-t-elle un vrai fil ? | une idée | une chose concrète
+La *clé* est dans la serrure. | hint=Peut-on mettre cette clé dans sa poche ? | une chose concrète | une idée
+La patience est la *clé* du succès. | hint=Cette clé ouvre-t-elle une porte ? | une idée | une chose concrète
+Le *poids* de la valise. | hint=Peut-on mesurer ce poids en kilos ? | une chose concrète | une idée
+Le *poids* de la tristesse. | hint=Peut-on peser la tristesse ? | une idée | une chose concrète
 -- seul
 Le *pont* enjambe la rivière. | une chose concrète | une idée
 Ce livre est un *pont* entre deux cultures. | une idée | une chose concrète

@@ -1,11 +1,11 @@
 == Le petit mot et le nom | ch | ask=Quel petit mot va avec ce nom ? | hint=Je dis les deux mots ensemble. | fill=hl
 -- aide
-___ ballon | hint=Il y a un seul ballon. Je dis les deux mots. | un | une | des
-___ fleur | hint=Il y a une seule fleur. Je dis les deux mots. | une | un | des
-___ billes | hint=Je vois un s à la fin : plusieurs billes. | des | un | une
-___ vélo | hint=Il y a un seul vélo. Je dis les deux mots. | un | une | des
-___ bonbons | hint=Je vois un s à la fin : plusieurs bonbons. | des | un | une
-___ robe | hint=Il y a une seule robe. Je dis les deux mots. | une | un | des
+___ ballon | hint=Dis « ballon » avec chaque petit mot. | un | une | des
+___ fleur | hint=Dis « fleur » avec chaque petit mot. | une | un | des
+___ billes | hint=Regarde la fin de « billes ». | des | un | une
+___ vélo | hint=Dis « vélo » avec chaque petit mot. | un | une | des
+___ bonbons | hint=Un bonbon ou plusieurs ? Regarde la fin. | des | un | une
+___ robe | hint=Dis « robe » avec chaque petit mot. | une | un | des
 -- seul
 ___ pomme | une | un | des
 ___ sac | un | une | des
@@ -37,12 +37,12 @@ mes jouets | ask=Quel mot est le petit mot ? | fill= | hint=Il est devant le nom
 
 == Un seul ou plusieurs | ch | ask=Combien y en a-t-il ? | hint=J’écoute le petit mot.
 -- aide
-la porte | hint=« la » : une seule. | une seule | plusieurs
-les robes | hint=« les » : plusieurs. | plusieurs | une seule
-mon ami | hint=« mon » : un seul. | un seul | plusieurs
-mes cahiers | hint=« mes » : plusieurs. | plusieurs | un seul
-un mouton | hint=« un » : un seul. | un seul | plusieurs
-des ballons | hint=« des » : plusieurs. | plusieurs | un seul
+la porte | hint=Regarde le petit mot « la ». | une seule | plusieurs
+les robes | hint=Regarde la fin de « robes ». | plusieurs | une seule
+mon ami | hint=Regarde le petit mot « mon ». | un seul | plusieurs
+mes cahiers | hint=Regarde le petit mot « mes ». | plusieurs | un seul
+un mouton | hint=Y a-t-il un s à la fin ? | un seul | plusieurs
+des ballons | hint=Regarde la fin de « ballons ». | plusieurs | un seul
 -- seul
 le lapin | un seul | plusieurs
 les fraises | plusieurs | une seule
@@ -74,12 +74,12 @@ une tasse | ask=Quel mot dit qu’il y en a une seule ? | hint=J’écoute le pe
 
 == Masculin ou féminin | ch | ask=Masculin ou féminin ? | hint=un, le, mon : masculin. une, la, ma : féminin.
 -- aide
-un garçon | hint=« un » : masculin. | masculin | féminin
-une fille | hint=« une » : féminin. | féminin | masculin
-le soleil | hint=« le » : masculin. | masculin | féminin
-la lune | hint=« la » : féminin. | féminin | masculin
-un sapin | hint=« un » : masculin. | masculin | féminin
-une tomate | hint=« une » : féminin. | féminin | masculin
+un garçon | hint=On dit aussi « le garçon ». | masculin | féminin
+une fille | hint=On dit aussi « la fille ». | féminin | masculin
+le soleil | hint=On dit aussi « un soleil ». | masculin | féminin
+la lune | hint=On dit aussi « une lune ». | féminin | masculin
+un sapin | hint=On dit aussi « le sapin ». | masculin | féminin
+une tomate | hint=On dit aussi « la tomate ». | féminin | masculin
 -- seul
 le tableau | masculin | féminin
 la classe | féminin | masculin
@@ -111,12 +111,12 @@ un pont | ask=Quel mot dit que c’est masculin ? | hint=Je regarde le petit mot
 
 == Le mot qui dit comment | ch | ask=Quel mot va dans le groupe ? | hint=Je dis tout le groupe à voix haute. | fill=hl
 -- aide
-un ___ sac | hint=« un » : masculin. | petit | petite
-une ___ maison | hint=« une » : féminin. | grande | grand
-un ballon ___ | hint=« un » : masculin. | rond | ronde
-une feuille ___ | hint=« une » : féminin. | verte | vert
-un bol ___ | hint=« un » : masculin. | chaud | chaude
-une nuit ___ | hint=« une » : féminin. | froide | froid
+un ___ sac | hint=Lis le petit mot devant « sac ». | petit | petite
+une ___ maison | hint=Lis le petit mot devant « maison ». | grande | grand
+un ballon ___ | hint=Lis le petit mot devant « ballon ». | rond | ronde
+une feuille ___ | hint=Lis le petit mot devant « feuille ». | verte | vert
+un bol ___ | hint=Lis le petit mot devant « bol ». | chaud | chaude
+une nuit ___ | hint=Lis le petit mot devant « nuit ». | froide | froid
 -- seul
 un ___ camion | grand | grande
 une ___ tour | grande | grand

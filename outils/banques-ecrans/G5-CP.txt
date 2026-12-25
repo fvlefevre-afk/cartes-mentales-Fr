@@ -37,12 +37,12 @@ Le cochon ___. | rentre | rentrent
 
 == Plusieurs sujets | ch | ask=Quelle forme du verbe ? | hint=Plusieurs : le verbe finit par -ent. | fill=v
 -- aide
-Les bébés ___. | hint=« Les bébés » : plusieurs, -ent. | pleurent | pleure
-Les poules ___. | hint=« Les poules » : plusieurs, -ent. | chantent | chante
-Les chevaux ___. | hint=« Les chevaux » : plusieurs, -ent. | galopent | galope
-Les bus ___. | hint=« Les bus » : plusieurs, -ent. | roulent | roule
-Les singes ___. | hint=« Les singes » : plusieurs, -ent. | grimpent | grimpe
-Les oiseaux ___. | hint=« Les oiseaux » : plusieurs, -ent. | volent | vole
+Les bébés ___. | hint=Combien de bébés ? Regarde « Les ». | pleurent | pleure
+Les poules ___. | hint=« Les poules », c’est « elles ». | chantent | chante
+Les chevaux ___. | hint=« Les chevaux », c’est « ils ». | galopent | galope
+Les bus ___. | hint=Un seul bus ou plusieurs ? | roulent | roule
+Les singes ___. | hint=« Les singes », c’est « ils ». | grimpent | grimpe
+Les oiseaux ___. | hint=Un seul oiseau ou plusieurs ? | volent | vole
 -- seul
 Les cloches ___. | sonnent | sonne
 Les trains ___. | sifflent | siffle
@@ -74,12 +74,12 @@ Les cochons ___. | crient | crie
 
 == La fin du verbe | ch | ask=Quelle forme ? | hint=nous -ons, vous -ez, ils -ent. | fill=v
 -- aide
-Nous ___. | hint=Avec nous : -ons. | chantons | chantez | chantent
-Vous ___. | hint=Avec vous : -ez. | roulez | roulons | roulent
-Ils ___. | hint=Avec ils : -ent. | sonnent | sonnons | sonnez
-Nous ___. | hint=Avec nous : -ons. | arrivons | arrivez | arrivent
-Vous ___. | hint=Avec vous : -ez. | grattez | grattons | grattent
-Elles ___. | hint=Avec elles : -ent. | crient | crions | criez
+Nous ___. | hint=Dis « chanter » avec « nous ». | chantons | chantez | chantent
+Vous ___. | hint=Dis « rouler » avec « vous ». | roulez | roulons | roulent
+Ils ___. | hint=Dis « sonner » avec « ils ». | sonnent | sonnons | sonnez
+Nous ___. | hint=Dis « arriver » avec « nous ». | arrivons | arrivez | arrivent
+Vous ___. | hint=Dis « gratter » avec « vous ». | grattez | grattons | grattent
+Elles ___. | hint=Dis « crier » avec « elles ». | crient | crions | criez
 -- seul
 Tu ___. | marches | marchons | marchez
 Nous ___. | tirons | tirez | tirent
@@ -111,12 +111,12 @@ Nous ___. | roulons | roulez | roulent
 
 == Je remplace le sujet | ch | ask=Quelle forme du verbe ? | hint=Un seul : -e ; plusieurs : -ent. | fill=v
 -- aide
-La poule ___. | hint=« La poule » : un seul. | chante | chantent
-Les chevaux ___. | hint=« Les chevaux » : plusieurs, -ent. | galopent | galope
-Le singe ___. | hint=« Le singe » : un seul. | grimpe | grimpent
-Les oiseaux ___. | hint=« Les oiseaux » : plusieurs, -ent. | volent | vole
-Le train ___. | hint=« Le train » : un seul. | siffle | sifflent
-Les poissons ___. | hint=« Les poissons » : plusieurs, -ent. | nagent | nage
+La poule ___. | hint=« La poule », c’est « elle ». | chante | chantent
+Les chevaux ___. | hint=« Les chevaux », c’est « ils ». | galopent | galope
+Le singe ___. | hint=« Le singe », c’est « il ». | grimpe | grimpent
+Les oiseaux ___. | hint=« Les oiseaux », c’est « ils ». | volent | vole
+Le train ___. | hint=« Le train », c’est « il ». | siffle | sifflent
+Les poissons ___. | hint=« Les poissons », c’est « ils ». | nagent | nage
 -- seul
 La fille ___. | joue | jouent
 Les lapins ___. | sautent | saute

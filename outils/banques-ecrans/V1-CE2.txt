@@ -108,12 +108,12 @@ ch: — | ask=Quel mot va sous l’étiquette « fleurs » ? | marguerite | chê
 — | ask=Quels mots vont sous l’étiquette « vêtements » ? | jupe – chemise – gilet | bague – collier – broche | lit – armoire – chaise
 == Du général au précis | ch | hint=Je pars du mot qui regroupe le plus, vers le plus précis.
 -- aide
-— | ask=Quelle échelle va du plus général au plus précis ? | hint=Une fleur est une plante ; une tulipe est une fleur. | plante → fleur → tulipe | tulipe → fleur → plante | fleur → plante → tulipe
-— | ask=Quelle échelle va du plus général au plus précis ? | hint=Un légume est un aliment ; une carotte est un légume. | aliment → légume → carotte | carotte → légume → aliment | légume → carotte → aliment
-— | ask=Quelle échelle va du plus général au plus précis ? | hint=Une chaussure est un vêtement ; une botte est une chaussure. | vêtement → chaussure → botte | botte → chaussure → vêtement | chaussure → vêtement → botte
-— | ask=Quel mot est le plus précis ? | hint=Le plus précis désigne une seule sorte. | moineau | oiseau | être vivant
-— | ask=Quel mot est le plus général ? | hint=Le plus général regroupe tous les autres. | véhicule | voiture | taxi
-— | ask=Quel mot est le plus précis ? | hint=Le plus précis désigne une seule sorte. | sapin | arbre | plante
+— | ask=Quelle échelle va du plus général au plus précis ? | hint=Toutes les plantes sont-elles des fleurs ? | plante → fleur → tulipe | tulipe → fleur → plante | fleur → plante → tulipe
+— | ask=Quelle échelle va du plus général au plus précis ? | hint=La carotte est-elle le seul légume ? | aliment → légume → carotte | carotte → légume → aliment | légume → carotte → aliment
+— | ask=Quelle échelle va du plus général au plus précis ? | hint=Un jean est une sorte de… quoi ? | vêtement → pantalon → jean | jean → pantalon → vêtement | pantalon → vêtement → jean
+— | ask=Quel mot est le plus précis ? | hint=Lequel peux-tu dessiner sans hésiter ? | moineau | oiseau | être vivant
+— | ask=Quel mot est le plus général ? | hint=Lequel regroupe aussi le camion et le vélo ? | véhicule | voiture | taxi
+— | ask=Quel mot est le plus précis ? | hint=Lequel a toujours des aiguilles ? | sapin | arbre | plante
 -- seul
 — | ask=Quelle échelle va du plus général au plus précis ? | meuble → siège → tabouret | tabouret → siège → meuble | siège → meuble → tabouret
 — | ask=Quelle échelle va du plus général au plus précis ? | animal → chien → caniche | caniche → chien → animal | chien → animal → caniche
@@ -126,7 +126,7 @@ ch: — | ask=Quel mot va sous l’étiquette « fleurs » ? | marguerite | chê
 — | ask=Quelle échelle va du plus général au plus précis ? | bâtiment → maison → chalet | chalet → maison → bâtiment | maison → bâtiment → chalet
 — | ask=Quelle échelle va du plus général au plus précis ? | arbre → arbre fruitier → cerisier | cerisier → arbre fruitier → arbre | arbre fruitier → arbre → cerisier
 — | ask=Quel mot est le plus précis ? | marguerite | fleur | plante
-— | ask=Quel mot est le plus précis ? | baskets | chaussures | vêtements
+— | ask=Quel mot est le plus précis ? | anorak | manteau | vêtement
 — | ask=Quel mot est le plus précis ? | truite | poisson | être vivant
 — | ask=Quel mot est le plus précis ? | piano | instrument | objet
 — | ask=Quel mot est le plus précis ? | tabouret | siège | meuble
@@ -139,7 +139,7 @@ ch: — | ask=Quel mot va sous l’étiquette « fleurs » ? | marguerite | chê
 — | ask=Quelle échelle va du plus général au plus précis ? | véhicule → bateau → voilier | voilier → bateau → véhicule | bateau → véhicule → voilier
 — | ask=Quelle échelle va du plus général au plus précis ? | fruit → agrume → citron | citron → agrume → fruit | agrume → fruit → citron
 — | ask=Quel mot est le plus précis ? | mésange | oiseau | être vivant
-— | ask=Quel mot est le plus précis ? | casquette | chapeau | vêtement
+— | ask=Quel mot est le plus précis ? | coccinelle | insecte | être vivant
 — | ask=Quel mot est le plus général ? | légume | haricot | haricot vert
 — | ask=Quel mot est le plus général ? | boisson | lait | lait chocolaté
 == Convenir à tous les mots | x | ask=Clique sur l’intrus. | hint=Quel mot ne va pas avec les autres ?

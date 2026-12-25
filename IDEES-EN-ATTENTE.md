@@ -13,17 +13,18 @@ Rayer ou supprimer une ligne une fois la décision prise.
 ## Points vus en relisant les cartes de français, à trancher par l'enseignante (25/12/2026)
 
 - [x] a) **Homophones (H2 à H7)** : fait le 25/12/2026 (accord de l'enseignante). Les 17 écrans qui avaient presque toujours la même réponse mélangent maintenant les homophones (environ 12 exercices sur 32, chacun avec son indice).
-- [ ] b) **Indices « Avec aide » qui récitent la règle entière** (V3-CM2, V204-CP et d'autres) : laissés quand c'est la leçon.
+- [x] b) **Indices « Avec aide » qui récitaient la règle ou donnaient la réponse** : **Fait le 25/12/2026** (accord de l’enseignante) : environ 4 900 indices réécrits (G, C, O, V, H, toutes classes). Règle : un indice court (50 signes), propre à la phrase, qui fait faire un pas sans donner la réponse.
 - [x] c) **Au-dessus de la classe** : fait le 25/12/2026 (accord de l'enseignante) pour O3-CP (plus d'imparfait), R403-CE1 (passé composé avec avoir et verbes en -er seulement, comme C5-CE1), C2 et C3 au CE2 (être, avoir et verbes en -er).
 - [x] c bis) **Passé simple au CM1** : fait le 25/12/2026 (accord de l'enseignante) : R401 (exercices et démonstrations) au passé composé, V408 « Ils prenaient. ».
 - [x] d) **« des jolies boîtes »** (G3-CP, G8-CE1) : **Fait le 25/12/2026** (accord de l’enseignante) : « les jolies boîtes » (la règle soignée est « de » devant l'adjectif, trop tôt au CP et au CE1).
 - [x] e) **« demain » avec le présent** (C2, C3) : **Fait le 25/12/2026** (accord de l’enseignante) : la consigne dit « Complète avec le verbe au futur » quand le présent se dirait aussi (demain, la semaine prochaine, dans deux jours…).
 - [x] f) **Même exercice posé deux fois** (C8-CM2, V5-CP, V10-CE1) : fait le 25/12/2026.
-- [ ] f bis) **Petite liste répétée** (la 4e démonstration des cartes CP et CE1 a un nouvel exemple depuis le 25/12/2026 : `outils/lecons/demos_encore.py`) ; reste : listes fermées reposées d'une série à l'autre (abréviations de V408, mots avec œ d'O305, O405 et O505, « è avant s » d'O7-CE2).
+- [x] f bis) **Petites listes répétées** : **Fait le 25/12/2026** (accord de l’enseignante) : V408, O305, O405, O505, O7-CE2 ; 4e démonstration des cartes CP et CE1 (`outils/lecons/demos_encore.py`).
 - [x] g) **Mots discutables en niveaux de langue** (V14-CE1, V307-CE2, V5-CE2) : **Fait le 25/12/2026** (accord de l’enseignante) : remplacés (un destrier, se vêtir, se méprendre, secourir, dissimuler…). Avant : « extrêmement », « bicyclette », « automobile », « la face », « splendide » donnés comme soutenus.
-- [ ] h) **Sens figuré discutable** (V306-CE2) : « rouge de colère », « vert de peur ».
-- [ ] i) **Détails d'orthographe** : (O10 en -œur : fait le 25/12/2026, « un nom en œur à mémoriser ») ; O12 « assidûment » (sans accent depuis 1990) ; « gymnase » dans O4-CP (y pas dans la règle) ; « ficelle » dans C406 ; O2 « corps » / « corporel » ; O2-CP « banc » / « banquette ».
-- [ ] j) **Vocabulaire** : (V5 « la froideur » et V7-CE1 « une fleuristerie » : faits le 25/12/2026) ; V4 « dos → dossier », « pain → panier » (lien peu visible) ; V1 « vêtement → chaussure » ; R407 (CM1) « En quoi se ressemblent-ils ? ».
+- [x] h) **Sens figuré discutable** (V306-CE2) : **Fait le 25/12/2026** (accord de l’enseignante) : un ours, une faim de loup, fondre en larmes…
+- [ ] i) **Détails d'orthographe** : faits le 25/12/2026 pour O10, O4-CP (gymnase), O2 (corps, temps, nid), O2-CP et O7-CE1 (banc, dos), C406 (ficelle). Reste : O12 « assidûment » (sans accent depuis 1990) ; O9-CE1 « gymnase ».
+- [ ] j) **Vocabulaire** : faits le 25/12/2026 pour V4 (dossier, panier), V1 (chaussure), V5, V7-CE1. Reste : R407 (CM1) « En quoi se ressemblent-ils ? ».
+- [ ] k) **Exercices trop faciles ou qui ne travaillent pas la notion** (relevés le 25/12/2026, à lui proposer) : C1-CP « Être ou avoir ? » (« J'___ un vélo » : ai / a, deux formes d'avoir) ; C2 et C2-CM2 « 2e groupe et le e muet », « Les radicaux qui changent » (les mauvais choix ne changent que la personne) ; V9-CE1 (mauvais choix sans le mot demandé) ; V3 et V5 « Un préfixe pour le contraire » (une seule réponse a un préfixe) ; V10-CE1 « beignet » pour « beurre ».
 
 ## Cartes d'écriture (23/12/2026)
 

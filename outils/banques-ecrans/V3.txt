@@ -74,12 +74,12 @@ retracer | tracer encore une fois | effacer encore une fois | mesurer
 
 == dé-, in-, im-, mal- : le contraire | ch | ask=Quel est son contraire, avec un préfixe ? | hint=dé-, in-, im- ou mal- donnent le contraire.
 -- aide
-monter | hint=dé- : le contraire. | démonter | remonter | montage
-faire | hint=dé- : le contraire. | défaire | refaire | faiseur
-utile | hint=in- : pas. | inutile | utilité | utiliser
-patient | hint=im- devant p. | impatient | patience | patiemment
-habile | hint=mal- : pas. | malhabile | habileté | habiller
-boucher | hint=dé- : le contraire. | déboucher | reboucher | boucherie
+monter | hint=Monter une tente, puis la… | démonter | remonter | montage
+faire | hint=Faire un nœud, puis le… | défaire | refaire | faiseur
+utile | hint=Pense à « invisible » : quel préfixe ? | inutile | utilité | utiliser
+patient | hint=« patient » commence par p : quel préfixe ? | impatient | patience | patiemment
+habile | hint=Pense à « maladroit » : quel préfixe ? | malhabile | habileté | habiller
+boucher | hint=Boucher un trou, puis le… | déboucher | reboucher | boucherie
 -- seul
 visible | invisible | visiter | vision
 juste | injuste | justement | justice
@@ -111,12 +111,12 @@ traiter | maltraiter | traitement | traiteur
 
 == Les personnes et les métiers | ch | hint=-ier, -eur, -euse, -iste : la personne qui…
 -- aide
-nager | ask=La personne qui nage : | hint=nag(er) + eur. | un nageur | une nage | un navire
-ferme | ask=La personne qui s’occupe d’une ferme : | hint=ferm(e) + ier. | un fermier | un fermoir | une fermeture
-coiffer | ask=La personne qui coiffe : | hint=coiff(er) + eur. | un coiffeur | une coiffure | un coffre
-dent | ask=La personne qui soigne les dents : | hint=dent + iste. | un dentiste | un dentier | un dentifrice
-patiner | ask=La personne qui patine : | hint=patin(er) + euse. | une patineuse | une patinoire | un patin
-lait | ask=La personne qui vend du lait : | hint=lait + ier. | un laitier | une laiterie | un laitage
+nager | ask=La personne qui nage : | hint=Même fin que « un danseur ». | un nageur | une nage | un navire
+ferme | ask=La personne qui s’occupe d’une ferme : | hint=Même fin que « un jardinier ». | un fermier | un fermoir | une fermeture
+coiffer | ask=La personne qui coiffe : | hint=Même fin que « un chanteur ». | un coiffeur | une coiffure | un coffre
+dent | ask=La personne qui soigne les dents : | hint=Même fin que « un fleuriste ». | un dentiste | un dentier | un dentifrice
+patiner | ask=La personne qui patine : | hint=Même fin que « une danseuse ». | une patineuse | une patinoire | un patin
+lait | ask=La personne qui vend du lait : | hint=Même fin que « un épicier ». | un laitier | une laiterie | un laitage
 -- seul
 piano | ask=La personne qui joue du piano : | un pianiste | un piano à queue | un tabouret
 pêcher | ask=La personne qui pêche : | un pêcheur | une pêche | un pêcher
@@ -222,12 +222,12 @@ Le garçon est maladroit. | ask=« maladroit » veut dire… | pas adroit | trè
 
 == Les pièges | ch | hint=Si j’enlève le morceau, il doit rester un mot de la même idée.
 -- aide
-repas | ask=Ce mot a-t-il un préfixe ? | hint=Sans re-, il reste « pas » : aucun rapport. | non | oui, re-
+repas | ask=Ce mot a-t-il un préfixe ? | hint=Sans re-, il reste « pas » : même idée ? | non | oui, re-
 défaire | ask=Ce mot a-t-il un préfixe ? | hint=Sans dé-, il reste « faire ». | oui, dé- | non
-insecte | ask=Ce mot a-t-il un préfixe ? | hint=Sans in-, il reste « secte » : aucun rapport. | non | oui, in-
+insecte | ask=Ce mot a-t-il un préfixe ? | hint=Sans in-, il reste « secte » : même idée ? | non | oui, in-
 impatient | ask=Pourquoi écrit-on im- et non in- ? | hint=Regarde la première lettre de « patient ». | « patient » commence par p | on écrit toujours im- | le mot est long
 inutile | ask=Pourquoi écrit-on in- ? | hint=Regarde la première lettre de « utile ». | « utile » ne commence ni par p, ni par b, ni par m | on écrit toujours in- | le mot est court
-malade | ask=Ce mot a-t-il un préfixe ? | hint=Sans mal-, il reste « ade » : ce n’est pas un mot. | non | oui, mal-
+malade | ask=Ce mot a-t-il un préfixe ? | hint=Sans mal-, il reste « ade » : est-ce un mot ? | non | oui, mal-
 -- seul
 requin | ask=Ce mot a-t-il un préfixe ? | non | oui, re-
 retrouver | ask=Ce mot a-t-il un préfixe ? | oui, re- | non
