@@ -117,7 +117,7 @@ un compositeur | hint=Il écrit de la musique. | une personne qui écrit de la m
 -- seul
 une démocratie | un pays où le peuple choisit ses dirigeants | un pays où un roi prend seul toutes les décisions | une armée
 un invertébré | un animal sans colonne vertébrale | un animal à quatre pattes couvert de poils | un poisson
-un parallélogramme | un quadrilatère aux côtés opposés parallèles | un triangle dont deux côtés ont la même longueur | un cercle
+un trapèze | un quadrilatère qui a au moins deux côtés parallèles | un triangle dont deux côtés ont la même longueur | un cercle
 un volcan | une montagne d’où sort de la lave | une montagne couverte de neige toute l’année | un désert
 un sculpteur | une personne qui façonne des statues | une personne qui écrit des livres | un musicien
 une colonie | un territoire dominé par un pays étranger | un pays qui se gouverne tout seul | un village
