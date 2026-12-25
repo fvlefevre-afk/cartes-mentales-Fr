@@ -76,31 +76,31 @@ retracer | tracer encore une fois | effacer encore une fois | mesurer
 -- aide
 monter | hint=Monter une tente, puis la… | démonter | remonter | montage
 faire | hint=Faire un nœud, puis le… | défaire | refaire | faiseur
-utile | hint=Pense à « invisible » : quel préfixe ? | inutile | utilité | utiliser
-patient | hint=« patient » commence par p : quel préfixe ? | impatient | patience | patiemment
-habile | hint=Pense à « maladroit » : quel préfixe ? | malhabile | habileté | habiller
+___utile | ask=Quel préfixe donne le contraire de « utile » ? | fill=hl | hint=Pense à « invisible » : quel préfixe ? | in | im | dé
+___patient | ask=Quel préfixe donne le contraire de « patient » ? | fill=hl | hint=« patient » commence par p : quel préfixe ? | im | in | dé
+___habile | ask=Quel préfixe donne le contraire de « habile » ? | fill=hl | hint=Pense à « maladroit » : quel préfixe ? | mal | im | dé
 boucher | hint=Boucher un trou, puis le… | déboucher | reboucher | boucherie
 -- seul
-visible | invisible | visiter | vision
-juste | injuste | justement | justice
-poli | impoli | polir | politesse
+___visible | ask=Quel préfixe donne le contraire de « visible » ? | fill=hl | in | im | dé
+___juste | ask=Quel préfixe donne le contraire de « juste » ? | fill=hl | in | im | mal
+___poli | ask=Quel préfixe donne le contraire de « poli » ? | fill=hl | im | in | mal
 plier | déplier | replier | pliage
 brancher | débrancher | rebrancher | branche
 ranger | déranger | rangement | arranger
-mortel | immortel | mortellement | mort
+___mortel | ask=Quel préfixe donne le contraire de « mortel » ? | fill=hl | im | in | dé
 honnête | malhonnête | honnêteté | honnêtement
 chausser | déchausser | chaussure | chaussette
-capable | incapable | capacité | capitaine
-prudent | imprudent | prudence | prudemment
+___capable | ask=Quel préfixe donne le contraire de « capable » ? | fill=hl | in | im | dé
+___prudent | ask=Quel préfixe donne le contraire de « prudent » ? | fill=hl | im | in | mal
 nouer | dénouer | renouer | nœud
-complet | incomplet | compléter | complètement
-adroit | maladroit | adresse | droite
-mobile | immobile | mobilier | automobile
-ordre | désordre | ordinateur | ordonner
+___complet | ask=Quel préfixe donne le contraire de « complet » ? | fill=hl | in | im | dé
+___adroit | ask=Quel préfixe donne le contraire de « adroit » ? | fill=hl | mal | in | dé
+___mobile | ask=Quel préfixe donne le contraire de « mobile » ? | fill=hl | im | in | dé
+___ordre | ask=Quel préfixe donne le contraire de « ordre » ? | fill=hl | dés | mal | in
 habiller | déshabiller | rhabiller | habillement
-croyable | incroyable | croire | croyance
+___croyable | ask=Quel préfixe donne le contraire de « croyable » ? | fill=hl | in | im | dé
 couvrir | découvrir | recouvrir | couverture
-lisible | illisible | lire | lisiblement
+___lisible | ask=Quel préfixe donne le contraire de « lisible » ? | fill=hl | il | in | im
 -- corrige
 content | mécontent | contenu | contenir
 égal | inégal | égalité | également

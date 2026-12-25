@@ -885,3 +885,38 @@ cyprès | procès | Un procès a lieu devant un juge.
 cyprès | excès | Un excès est une trop grande quantité.
 excès | abcès | Un abcès est une boule de pus, à la dent par exemple.
 excès | procès | Un procès a lieu devant un juge.
+## 2e groupe et le e muet
+ier | ir | L’infinitif finit par -ier : le e reste au futur, même s’il est muet.
+ir | ier | L’infinitif finit par -ir : il n’y a pas de e avant le r.
+uer | ur | L’infinitif finit par -uer : le e reste au futur, même s’il est muet.
+ouer | our | L’infinitif finit par -ouer : le e reste au futur, même s’il est muet.
+## Les radicaux qui changent
+è | e | La syllabe d’après contient un e muet : le e prend un accent grave.
+i | y | Devant un e muet, le y devient i.
+tt | t | Avec « jeter », devant un e muet, il faut deux t.
+ll | l | Avec ce verbe, devant un e muet, il faut deux l.
+## Un préfixe pour le contraire
+in | im | im- s’écrit devant m, b ou p. Regarde la première lettre du mot.
+in | dé | dé- veut dire « enlever » ou « défaire » : il se met surtout devant un verbe.
+in | mal | mal- ne se met pas devant ce mot.
+im | in | Devant m, b ou p, le n devient m.
+im | dé | dé- veut dire « enlever » ou « défaire » : il se met surtout devant un verbe.
+im | mal | mal- ne se met pas devant ce mot.
+mal | in | in- ne se met pas devant ce mot. Pense à « malpropre ».
+mal | dé | dé- veut dire « enlever » ou « défaire » : il se met surtout devant un verbe.
+mé | dé | Pense à « méfait » : le bon préfixe lui ressemble.
+mé | im | im- s’écrit devant m, b ou p. Ici, le mot commence par c.
+## dé-, in-, im-, mal- : le contraire
+in | im | im- s’écrit devant m, b ou p. Regarde la première lettre du mot.
+in | dé | dé- veut dire « enlever » ou « défaire » : il se met surtout devant un verbe.
+in | mal | mal- ne se met pas devant ce mot.
+im | in | Devant m, b ou p, le n devient m.
+im | dé | dé- veut dire « enlever » ou « défaire » : il se met surtout devant un verbe.
+im | mal | mal- ne se met pas devant ce mot.
+mal | in | in- ne se met pas devant ce mot. Pense à « malpropre ».
+mal | im | im- s’écrit devant m, b ou p. Regarde la première lettre du mot.
+mal | dé | dé- veut dire « enlever » ou « défaire » : il se met surtout devant un verbe.
+dés | mal | mal- ne se met pas devant ce mot. Pense à une chambre mal rangée.
+dés | in | in- ne se met pas devant ce mot. Pense à une chambre mal rangée.
+il | in | Devant un l, le n devient l.
+il | im | im- s’écrit devant m, b ou p. Ici, le mot commence par l.
