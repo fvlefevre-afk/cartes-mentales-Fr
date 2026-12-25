@@ -120,7 +120,7 @@ Le cheval ___ très vite dans le pré. | hint=Comment avance un cheval pressé ?
 -- seul
 Le petit de la chèvre s’appelle le ___. | chevreau | poulain | caneton
 Le petit de la jument s’appelle le ___. | poulain | chiot | veau
-Le petit du mouton s’appelle le ___. | agneau | caneton | chaton
+Le petit du mouton est un ___. | agneau | caneton | chaton
 Le cheval pose ses ___ sur le sol. | sabots | griffes | pinces
 Le chat sort ses ___ pour grimper. | griffes | sabots | nageoires
 Le corps du serpent est couvert d’___. | écailles | épines | ailes

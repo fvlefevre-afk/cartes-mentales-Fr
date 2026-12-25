@@ -277,7 +277,7 @@ Pardon pour cet ___ ! | fill=circ | hint=Après « cet », c’est un nom. | oub
 Mon frère ___ toujours ses clés. | fill=v | hint=Avec le sujet « mon frère », c’est un verbe. | oublie | oubli
 La ___ en forêt est longue. | fill=circ | hint=Après « la », c’est un nom. | marche | marchent
 Les randonneurs ___ en forêt. | fill=v | hint=Le sujet est pluriel : un verbe au pluriel. | marchent | marche
-Le ___ du chien me réveille. | fill=circ | hint=Après « le », c’est un nom. | aboiement | aboie
+L’___ du chien me réveille. | fill=circ | hint=Après « l’ », c’est un nom. | aboiement | aboie
 Mon grand-père ___ ses tomates. | fill=v | hint=Avec le sujet « mon grand-père », c’est un verbe. | arrose | arrosoir
 -- corrige
 Le bébé ___ dans son berceau. | fill=v | hint=Avec le sujet « le bébé », c’est un verbe. | sommeille | sommeil

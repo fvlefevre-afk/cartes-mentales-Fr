@@ -72,14 +72,14 @@ Vous avez un chat. | ask=Pourquoi « avez » ? | fill= | hint=Qui ? vous | Avec 
 Le lion a faim. | ask=Pourquoi « a » ? | fill= | hint=Le lion, c’est il. | Le lion, c’est il : il a. | Le lion, c’est tu. | Le lion, c’est ils.
 == Être ou avoir ? | ch | ask=Quel mot va dans la phrase ? | fill=v | hint=Je lis la phrase avec chaque mot : laquelle a du sens ?
 -- aide
-Je ___ un vélo. | hint=J’ai un vélo : avoir. | ai | suis
+J’___ un vélo. | hint=J’ai un vélo : avoir. | ai | a
 Il ___ content. | hint=Il est content : être. | est | a
 Nous ___ un chat. | hint=Nous avons un chat : avoir. | avons | sommes
 Tu ___ là. | hint=Tu es là : être. | es | as
 Elles ___ un ballon. | hint=Elles ont un ballon : avoir. | ont | sont
 Vous ___ petits. | hint=Vous êtes petits : être. | êtes | avez
 -- seul
-Je ___ faim. | ai | suis
+J’___ faim. | ai | a
 Je ___ triste. | suis | ai
 Tu ___ un frère. | as | es
 Tu ___ gentil. | es | as

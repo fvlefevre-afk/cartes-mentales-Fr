@@ -94,7 +94,7 @@ Vous ___ un cadeau. (choisir, imparfait) | choisissiez | choisissez | choisiriez
 Elle rempl___ait sa tasse. (remplir, imparfait) | ask=Que faut-il écrire ? | iss | i | ir
 Nous ___ ensemble. (grandir, présent) | grandissons | grandissent | grandirons
 Il ___ à l’heure. (finir, imparfait) | finissait | finit | finirait
-Je ___ toujours. (obéir, présent) | obéis | obéit | obéissent
+J’___ toujours. (obéir, présent) | obéis | obéit | obéissent
 Ils ___ le seau. (remplir, présent) | remplissent | remplit | remplissez
 Vous rougi___ez facilement. (rougir, présent) | ask=Que faut-il écrire ? | ss | s
 Tu ___ un ami. (choisir, présent) | choisis | choisit | choisissez

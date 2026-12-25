@@ -18,7 +18,7 @@ Bientôt, le bébé ___ tout seul. | marchera | marcheras | marcherai
 Après la récréation, tu ___ ta poésie. | réciteras | récitera | réciterai
 Demain matin, le boulanger ___ très tôt. | travaillera | travailleras | travailleront
 La semaine prochaine, les élèves ___ leur exposé. | présenteront | présentera | présenterez
-Ce soir, je ___ mes plantes. | arroserai | arroseras | arroseront
+Ce soir, j’___ mes plantes. | arroserai | arroseras | arroseront
 Dans deux jours, vous ___ votre spectacle. | donnerez | donneront | donnerons
 Plus tard, mon frère ___ des avions. | pilotera | piloteras | piloterai
 Lundi, la maîtresse ___ nos cahiers. | ramassera | ramasseras | ramasseront
@@ -31,7 +31,7 @@ Bientôt, je ___ mes neuf ans. | fêterai | fêteras | fêteront
 Demain, tu ___ le chat. | caresseras | caressera | caresserai
 Ce soir, nous ___ des crêpes. | mangerons | mangerez | mangeront
 Bientôt, mes amis ___ de vacances. | rentreront | rentrera | rentrerons
-La semaine prochaine, je ___ ma tante. | aiderai | aideras | aideront
+La semaine prochaine, j’___ ma tante. | aiderai | aideras | aideront
 Samedi, vous ___ au football. | jouerez | joueront | jouerons
 Plus tard, ma cousine ___ des robes. | dessinera | dessineras | dessinerai
 
@@ -160,7 +160,7 @@ Bientôt, nous ___ un nouveau maître. | aurons | aurez | auront
 Dans une heure, le gâteau ___ cuit. | sera | seras | serai
 L’an prochain, mes cousins ___ un chien. | auront | aura | aurez
 Demain, vous ___ une dictée. | aurez | auront | aurons
-Après la course, je ___ très soif. | aurai | auras | auront
+Après la course, j’___ très soif. | aurai | auras | auront
 Cet été, la piscine ___ ouverte tous les jours. | sera | seras | seront
 Ce soir, les enfants ___ sages. | seront | sera | serez
 La semaine prochaine, tu ___ une surprise. | auras | aura | aurai
@@ -173,13 +173,13 @@ Bientôt, tu ___ capable de nager seul. | seras | sera | serai
 Ce week-end, nous ___ chez mamie. | serons | serez | seront
 Avec ce manteau, ton frère ___ chaud. | aura | auras | aurai
 Demain, la cantine ___ fermée. | sera | seras | seront
-Ce soir, je ___ mal aux jambes. | aurai | auras | auront
+Ce soir, j’___ mal aux jambes. | aurai | auras | auront
 Mercredi, vous ___ au stade. | serez | seront | serons
 -- corrige
 Ce soir, nous ___ une histoire. | aurons | aurez | auront
 Bientôt, tu ___ en vacances. | seras | sera | serai
 Samedi, mes parents ___ contents. | seront | sera | serez
-L’an prochain, je ___ un vélo. | aurai | auras | auront
+L’an prochain, j’___ un vélo. | aurai | auras | auront
 Tout à l’heure, vous ___ la réponse. | aurez | auront | aurons
 Ce soir, la lune ___ pleine. | sera | seras | seront
 
@@ -240,7 +240,7 @@ Demain, mes amis ___ au revoir à la maîtresse. | diront | dira | direz
 Tout à l’heure, tu ___ la réponse au maître. | diras | dira | dirai
 Dans un instant, vous ___ votre place. | reprendrez | reprendront | reprendrons
 Samedi, nous ___ bonjour à la gardienne. | dirons | direz | diront
-L’an prochain, je ___ l’anglais. | apprendrai | apprendras | apprendront
+L’an prochain, j’___ l’anglais. | apprendrai | apprendras | apprendront
 Ce soir, mes grands-parents ___ une tisane. | prendront | prendra | prendrons
 Bientôt, tu ___ pourquoi. | comprendras | comprendra | comprendrai
 Demain, vous ___ vos crayons de couleur. | prendrez | prendront | prendrons
@@ -290,20 +290,20 @@ Cet hiver, les flaques ___. | gèleront | gèlera | gèlerez
 Demain, nous ___ la table. | nettoierons | nettoierez | nettoieront
 Ce soir, tu ___ ton petit frère au parc. | promèneras | promènera | promènerai
 Samedi, mes oncles ___ le vieux canapé. | jetteront | jettera | jetterez
-Demain, je ___ mon nom à voix haute. | épellerai | épelleras | épelleront
+Demain, j’___ mon nom à voix haute. | épellerai | épelleras | épelleront
 Tout à l’heure, vous ___ votre colis. | pèserez | pèseront | pèserons
 Dans une minute, mon frère ___ sur le bouton. | appuiera | appuieras | appuierai
 
 == Les pièges | ch | ask=Complète la phrase. | fill=t | hint=Je trouve le sujet, puis j’écris la bonne terminaison.
 -- aide
-Demain, je ___ mes amis. | hint=Avec « je » : -rai, sans s à la fin. | inviterai | inviteras | invitera
+Demain, j’___ mes amis. | hint=Avec « je » : -rai, sans s à la fin. | inviterai | inviteras | invitera
 Ce soir, tu ___ ta grand-mère. | hint=remercier : on garde le e ; avec « tu » : -ras. | remercieras | remerciera | remercierai
 Bientôt, mes cousins ___ chez nous. | hint=Avec « ils » : -ront, avec un t. | viendront | viendrons | viendra
 Demain, nous ___ le haut de la tour. | hint=voir : deux r, nous verrons. | verrons | verront | verra
 Samedi, ma sœur ___ à son amie. | hint=Avec « elle » : -ra, sans s. | téléphonera | téléphoneras | téléphonerai
 Mardi, vous ___ rester plus longtemps. | hint=pouvoir : deux r, vous pourrez. | pourrez | pourrons | pourront
 -- seul
-Demain, je ___ mon ami. | aiderai | aideras | aidera
+Demain, j’___ mon ami. | aiderai | aideras | aidera
 Ce soir, tu ___ ta leçon. | réviseras | révisera | réviserai
 Bientôt, nous ___ des nouvelles. | aurons | auront | aura
 Samedi, mes amis ___ au parc. | iront | irons | ira
@@ -327,6 +327,6 @@ Cet après-midi, nous ___ nos cahiers. | rangerons | rangeront | rangera
 Demain, je ___ la porte. | fermerai | fermeras | fermera
 Ce soir, tu ___ la télévision. | regarderas | regardera | regarderai
 Bientôt, ils ___ le car. | prendront | prendrons | prendra
-Dimanche, je ___ des fleurs à ma mère. | apporterai | apporteras | apportera
+Dimanche, j’___ des fleurs à ma mère. | apporterai | apporteras | apportera
 Samedi, nous ___ rester dormir. | pourrons | pourront | pourra
 Demain, tu ___ ta tante. | verras | verra | verrai

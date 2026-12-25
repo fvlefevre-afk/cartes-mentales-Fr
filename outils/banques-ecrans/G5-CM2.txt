@@ -245,7 +245,7 @@ Au loin ___ des loups. | hurlent | hurle
 Où ___ la boulangerie ? | se trouve | se trouvent
 -- corrige
 Dans le désert ___ des chameaux. | hint=Qui est-ce qui ? Des chameaux : pluriel. | marchent | marche
-Que ___ le facteur ? | hint=Qui est-ce qui ? Le facteur : singulier. | apporte | apportent
+Qu’___ le facteur ? | hint=Qui est-ce qui ? Le facteur : singulier. | apporte | apportent
 Sous les feuilles ___ des escargots. | hint=Qui est-ce qui ? Des escargots : pluriel. | se cachent | se cache
 Dans la cour ___ la cloche. | hint=Qui est-ce qui ? La cloche : singulier. | sonne | sonnent
 Où ___ tes lunettes ? | hint=Qui est-ce qui ? Tes lunettes : pluriel. | sont | est
