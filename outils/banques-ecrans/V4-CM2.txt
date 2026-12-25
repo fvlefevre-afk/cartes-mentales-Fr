@@ -142,21 +142,21 @@ ch: école · écolier · écorce · écolière | ask=Quel est l’intrus ? | é
 ch: chat · chaton · château · chatte | ask=Quel est l’intrus ? | château | chaton | chatte
 ch: goutte · gouttelette · goûter · égoutter | ask=Quel est l’intrus ? | goûter | gouttelette | égoutter
 ch: cheval · chevalier · cheveu · chevaucher | ask=Quel est l’intrus ? | cheveu | chevalier | chevaucher
-== La famille m’aide à écrire | ch | hint=J’entends la lettre muette dans un mot de la famille.
+== La famille m’aide à écrire | ch | hint=Un mot de la famille me montre la lettre muette.
 -- aide
-— | ask=« chant » finit par t, car on dit… | hint=J’entends le t dans un mot de la famille. | chanter | chanson | chaise
-— | ask=« bord » finit par d, car on dit… | hint=J’entends le d dans un mot de la famille. | border | bol | bonbon
-— | ask=« sport » finit par t, car on dit… | hint=J’entends le t dans un mot de la famille. | sportif | sapin | soupe
-— | ask=« gros » finit par s, car on dit… | hint=J’entends le s dans un mot de la famille. | grosse | grotte | grue
-— | ask=« camp » finit par p, car on dit… | hint=J’entends le p dans un mot de la famille. | camper | canal | cape
-— | ask=« rang » finit par g, car on dit… | hint=J’entends le g dans un mot de la famille. | ranger | rame | ruban
+— | ask=« chant » finit par t, car on dit… | hint=Il y a un t dans un mot de la famille. | chanter | chanson | chaise
+— | ask=« bord » finit par d, car on dit… | hint=Il y a un d dans un mot de la famille. | border | bol | bonbon
+— | ask=« sport » finit par t, car on dit… | hint=Il y a un t dans un mot de la famille. | sportif | sapin | soupe
+— | ask=« gros » finit par s, car on dit… | hint=Il y a un s dans un mot de la famille. | grosse | grotte | grue
+— | ask=« camp » finit par p, car on dit… | hint=Il y a un p dans un mot de la famille. | camper | canal | cape
+— | ask=« rang » finit par g, car on dit… | hint=Il y a un g dans un mot de la famille. | ranger | rame | ruban
 -- seul
 — | ask=« dos » finit par s, car on dit… | dossier | dodo | doux
 — | ask=« bond » finit par d, car on dit… | bondir | bouton | bocal
 — | ask=« tricot » finit par t, car on dit… | tricoter | tricycle | tribu
 — | ask=« drap » finit par p, car on dit… | drapeau | dragon | droit
 — | ask=« regard » finit par d, car on dit… | regarder | regret | règle
-— | ask=« repos » finit par s, car on dit… | reposer | repas | ruban
+— | ask=« repos » finit par s, car on dit… | reposer | repère | ruban
 — | ask=« refus » finit par s, car on dit… | refuser | refrain | renard
 — | ask=« éclat » finit par t, car on dit… | éclater | écran | école
 — | ask=« toit » finit par t, car on dit… | toiture | tomate | tortue
@@ -167,8 +167,8 @@ ch: cheval · chevalier · cheveu · chevaucher | ask=Quel est l’intrus ? | ch
 — | ask=« blanc » finit par c, car on dit… | blanche | blé | blond
 — | ask=« long » finit par g, car on dit… | longue | loin | lourd
 — | ask=« sang » finit par g, car on dit… | sanguin | sage | santé
-— | ask=« tabac » finit par c, car on dit… | tabatière | table | tablier
-— | ask=« banc » finit par c, car on dit… | banquette | bateau | balle
+— | ask=« franc » finit par c, car on dit… | franchise | frange | front
+— | ask=« porc » finit par c, car on dit… | porcherie | porte | portail
 — | ask=« gris » finit par s, car on dit… | grise | grille | grimace
 — | ask=« tard » finit par d, car on dit… | tarder | tarte | tasse
 -- corrige
