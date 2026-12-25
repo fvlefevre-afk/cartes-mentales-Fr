@@ -80,7 +80,7 @@ function persoEmballer(racine,noeudD,offD,noeudF,offF,cl,img){
   C.insertBefore(w,a); for(let n=a;n;){const s=n===b?null:n.nextSibling;t.appendChild(n);n=s;} w.append(t,i);
 }
 function persosPoser(el,ceinture,niveau){
-  if(/^G3[48]$/.test(ceinture)) ceinture='G3';   /* cartes coupées de G3 (outils/cartes_coupees.py) */
+  if(/^G3[48]$/.test(ceinture)) ceinture='G3'; if(ceinture==='G39') ceinture='G7';   /* cartes coupées de G3 (outils/cartes_coupees.py) */
   if(!el||!PERSO_CEINT.includes(ceinture)||el.querySelector('.mp')) return;
   const blocs=el.querySelector('.cumul')?[...el.querySelectorAll('.cumul.cur')]:[el];
   blocs.forEach(bloc=>{
