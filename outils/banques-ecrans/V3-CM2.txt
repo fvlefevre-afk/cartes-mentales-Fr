@@ -24,15 +24,15 @@ fleuriste | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | 
 lentement | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
 déboucher | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
 malchance | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
-fourchette | ask=Quel est le mot de base ? | fourche | four | chette
-dentiste | ask=Quel est le mot de base ? | dent | dentis | tiste
+fourchette | ask=Quel est le mot de base ? | fourche | four | chat
+dentiste | ask=Quel est le mot de base ? | dent | liste | triste
 refermer | ask=Quel est le mot de base ? | fermer | fer | mer
 -- corrige
 découdre | ask=Comment se découpe ce mot ? | dé + coudre | déc + oudre | décou + dre
 pianiste | ask=Comment se découpe ce mot ? | pian(o) + iste | pia + niste | pi + aniste
 réchauffer | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
 glacier | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
-invisible | ask=Quel est le mot de base ? | visible | vis | sible
+invisible | ask=Quel est le mot de base ? | visible | vis | cible
 balayage | ask=Quel est le mot de base ? | balayer | bal | âge
 == Des racines latines et grecques | ch
 -- aide

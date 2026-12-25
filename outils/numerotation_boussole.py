@@ -8,7 +8,7 @@ Quand la page est ouverte depuis un dossier « BOUSSOLE » (clé USB : BOUSSOLE/
   - les cinq niveaux sont montrés (CP, CE1, CE2, CM1, CM2).
 Ouverte ailleurs (TABLEAU DE BORD de la clé, en ligne), rien ne change : anciens codes au CE2, CM1, CM2 jusqu'à la rentrée 2027 (décision du 16/12/2026).
 UNE COMPÉTENCE = UN NUMÉRO (24/12/2026, règle de l'enseignante) : les révisions du CM en orthographe portent le numéro du CE2 (O1·1 à O1·5, O2, plus O4·x) ;
-« La chaîne des accords » n'est pas une compétence : elle montre toutes celles qu'elle travaille (G8 · G9, et G10 au CM) ; homonymes = V6·2 à tous les niveaux, polysémie = V6·1 au CM ; verbes irréguliers du CM2 = C5·1 · C5·2.
+« La chaîne des accords » du CM = G10 (accord du participe passé, 25/12/2026, choix de l'enseignante) ; celle du CE2 est partagée entre G8 et G9 (cartes_coupees.py) ; homonymes = V6·2 à tous les niveaux, polysémie = V6·1 au CM ; verbes irréguliers du CM2 = C5·1 · C5·2.
 Table CODE_COMPETENCE (clé « code interne|niveau ») : calculée dans Boussole (rcpAncienVersNouveau puis codeAffCeint, 19/12/2026) ; homophones (H) : gardent leur code (règle de Boussole).
 Les noms internes ne changent pas (id, code, adresses, dates, résultats, liens de Boussole et des pages vivantes).
 Usage : python3 outils/numerotation_boussole.py      (rejouable ; à relancer si un outil réécrit codeAff, niveauVisible ou chipCM2)"""
@@ -18,7 +18,7 @@ R = pathlib.Path(__file__).resolve().parent.parent
 CODE_COMPETENCE = {
  "G1|CE2": "G1·1", "G1|CM1": "G1", "G1|CM2": "G1", "G2|CE2": "G2", "G2|CM1": "G2", "G2|CM2": "G2", "G3|CE2": "G4 · G8", "G3|CM1": "G4 · G8", "G3|CM2": "G4 · G8",
  "G4|CE2": "G3", "G4|CM1": "G3", "G4|CM2": "G3", "G5|CE2": "G9", "G5|CM1": "G9", "G5|CM2": "G9", "G6|CE2": "G1·2", "G6|CM1": "G5", "G6|CM2": "G5",
- "G7|CE2": "G8 · G9", "G7|CM1": "G8 · G9 · G10", "G7|CM2": "G8 · G9 · G10",
+ "G7|CE2": "G8 · G9", "G7|CM1": "G10", "G7|CM2": "G10",
  "C1|CE2": "C1", "C1|CM1": "C1", "C1|CM2": "C1", "C2|CE2": "C2", "C2|CM1": "C2", "C2|CM2": "C2", "C3|CE2": "C3", "C3|CM1": "C3", "C3|CM2": "C3",
  "C4|CE2": "C4·1", "C4|CM1": "C4·1", "C4|CM2": "C4·1", "C5|CE2": "C4·2", "C5|CM1": "C4·2", "C5|CM2": "C4·2", "C6|CE2": "C5·1", "C6|CM1": "C5·1", "C6|CM2": "C5·1",
  "C7|CE2": "C5·2", "C7|CM1": "C5·2", "C7|CM2": "C5·2", "C8|CM2": "C7", "C9|CM2": "C8",

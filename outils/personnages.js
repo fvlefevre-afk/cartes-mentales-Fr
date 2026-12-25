@@ -80,8 +80,9 @@ function persoEmballer(racine,noeudD,offD,noeudF,offF,cl,img){
   C.insertBefore(w,a); for(let n=a;n;){const s=n===b?null:n.nextSibling;t.appendChild(n);n=s;} w.append(t,i);
 }
 function persosPoser(el,ceinture,niveau){
-  if(/^G3[48]$/.test(ceinture)) ceinture='G3';   /* cartes coupées de G3 (outils/cartes_coupees.py) */
+  if(/^G3[48]$/.test(ceinture)) ceinture='G3'; if(ceinture==='G39') ceinture='G7';   /* cartes coupées de G3 (outils/cartes_coupees.py) */
   if(!el||!PERSO_CEINT.includes(ceinture)||el.querySelector('.mp')) return;
+  if(ceinture!=='G3'&&/^C(P|E1)$/.test(niveau||'')) return;   /* CP et CE1 : G4 et G7 y sont d'autres leçons (G7-CE1 = types de phrases) ; la table des phrases est celle du CE2 au CM2 */
   const blocs=el.querySelector('.cumul')?[...el.querySelectorAll('.cumul.cur')]:[el];
   blocs.forEach(bloc=>{
     const w=document.createTreeWalker(bloc,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('small,.sr-only')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});

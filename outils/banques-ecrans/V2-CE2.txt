@@ -36,20 +36,20 @@ Les feuilles mortes tourbillonnent dans le vent. | ask=« tourbillonnent » veut
 Le magicien a escamoté la carte : elle a disparu ! | ask=« escamoté » veut dire… | fait disparaître | déchiré | montré
 == Un mot caché dans le mot | ch | hint=Je cherche un mot que je connais, caché dans le mot.
 -- aide
-fleuriste | ask=Quel mot connu est caché dedans ? | hint=On le cueille dans le jardin. | fleur | fleu | riste
+fleuriste | ask=Quel mot connu est caché dedans ? | hint=On le cueille dans le jardin. | fleur | fleuve | feu
 poissonnier | ask=Quel mot connu est caché dedans ? | hint=Il vit dans l’eau. | poisson | pois | nier
 jardinage | ask=Quel mot connu est caché dedans ? | hint=On y fait pousser des légumes. | jardin | jar | nage
 lavable | ask=Que veut dire ce mot ? | hint=Le mot caché : laver. | qu’on peut laver | qui est sale | qui lave
 démonter | ask=Que veut dire ce mot ? | hint=Le mot caché : monter. | défaire ce qui était monté | monter très haut | monter encore
 nageur | ask=Que veut dire ce mot ? | hint=Le mot caché : nager. | une personne qui nage | un endroit pour nager | un poisson
 -- seul
-pianiste | ask=Quel mot connu est caché dedans ? | piano | pian | niste
-fermier | ask=Quel mot connu est caché dedans ? | ferme | fer | mier
-glacier | ask=Quel mot connu est caché dedans ? | glace | las | cier
+pianiste | ask=Quel mot connu est caché dedans ? | piano | pion | liste
+fermier | ask=Quel mot connu est caché dedans ? | ferme | fer | miel
+glacier | ask=Quel mot connu est caché dedans ? | glace | classe | cire
 laitier | ask=Quel mot connu est caché dedans ? | lait | tier | lai
-boulangerie | ask=Quel mot connu est caché dedans ? | boulanger | boule | rie
+boulangerie | ask=Quel mot connu est caché dedans ? | boulanger | boule | rire
 illisible | ask=Quel mot connu est caché dedans ? | lire | lisse | île
-nuageux | ask=Quel mot connu est caché dedans ? | nuage | nu | geux
+nuageux | ask=Quel mot connu est caché dedans ? | nuage | nu | jeu
 repeindre | ask=Que veut dire ce mot ? | peindre encore une fois | ne pas peindre | peindre en rouge
 imperméable | ask=Que veut dire ce mot ? | qui ne laisse pas passer l’eau | qui laisse passer l’eau | qui sèche vite
 dessinateur | ask=Que veut dire ce mot ? | une personne qui dessine | un dessin | un crayon

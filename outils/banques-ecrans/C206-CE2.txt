@@ -1,7 +1,7 @@
 == Je trouve l’infinitif | ch | ask=Quel est l’infinitif du verbe ? | hint=L’infinitif est le nom du verbe : je dis « il faut… ».
 -- aide
 Nous dansons. | hint=Il faut danser. | danser | dansons | dansez
-Ils font du vélo. | hint=Il faut faire. | faire | font | fond
+Ils font du vélo. | hint=Il faut faire. | faire | font | fait
 Tu prendras le bus. | hint=Il faut prendre. | prendre | prendras | prends
 Je jouais dehors. | hint=Il faut jouer. | jouer | jouais | joue
 Elle a mangé. | hint=Il faut manger. | manger | mangé | mange

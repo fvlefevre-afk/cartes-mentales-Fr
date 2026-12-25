@@ -33,10 +33,10 @@ with sync_playwright() as p:
     pg.locator(".cu-et").nth(2).click(force=True); pg.wait_for_timeout(700)
     pg.evaluate("document.querySelectorAll('#tok .tk').forEach(b=>b.click())"); pg.wait_for_timeout(500)
     ok(pg.locator("#atoi .mp").count() == 0, "Seul : jamais de personnage, même après la réussite")
-    # G4 et G7 : chaque phrase affichée des leçons (trois classes) est dans la table, et tous ses mots repérés reçoivent leur personnage
+    # G4 et G7 : chaque phrase affichée des leçons (CE2, CM1, CM2 : les trois classes prévues ; au CP et au CE1 le même code est une autre leçon, vérifiée à part plus bas) est dans la table, et tous ses mots repérés reçoivent leur personnage
     pg.goto((d / "t.html").as_uri()); pg.wait_for_timeout(900)
     r = pg.evaluate(r"""()=>{ const T=window.__T, manque=[], mauvais=[]; let n=0, mots=0;
-      for(const id of Object.keys(T.LESSONS).filter(k=>/^G[47](-|$)/.test(k))){ const c=id.slice(0,2), niv=id.endsWith('-CE2')?'CE2':id.endsWith('-CM2')?'CM2':'CM1', lv=niv==='CE2'?1:niv==='CM2'?3:2;
+      for(const id of Object.keys(T.LESSONS).filter(k=>/^G[47](-CE2|-CM2)?$/.test(k))){ const c=id.slice(0,2), niv=id.endsWith('-CE2')?'CE2':id.endsWith('-CM2')?'CM2':'CM1', lv=niv==='CE2'?1:niv==='CM2'?3:2;
         const voir=(html,texte)=>{ const d=document.createElement('div'); if(html!==null) d.innerHTML=html; else d.textContent=texte; d.querySelectorAll('small,.sr-only').forEach(x=>x.remove());
           const avant=d.textContent, cle=avant.replace(/\s+/g,' ').trim(); if(!cle) return; n++; const ligne=T.PERSOS_PHRASES[c][cle]; if(ligne===undefined){ manque.push(id+' : '+cle); return; }
           const tous=T.naturesEcrites(avant,c,'CM2').length, vus=T.naturesEcrites(avant,c,niv); T.persosPoser(d,c,niv); const k=d.querySelectorAll('.mp img').length; mots+=k;
@@ -50,6 +50,13 @@ with sync_playwright() as p:
       return {n,mots,manque,mauvais}; }""")
     ok(not r["manque"], f"G4 / G7 : les {r['n']} phrases affichées sont toutes repérées " + " ; ".join(r["manque"][:5]) + f" ({len(r['manque'])} : " + ", ".join(sorted({x.split(" : ")[0] for x in r["manque"]})) + ")")
     ok(not r["mauvais"], f"G4 / G7 : {r['mots']} personnages posés sans changer le texte " + " ; ".join(r["mauvais"][:5]))
+    # CP et CE1 : G4-CP (noms, verbes, petits mots) et G7-CE1 (types de phrases) ne sont pas G4 et G7 : aucun personnage, même pour une phrase présente dans la table
+    r = pg.evaluate(r"""()=>{ const T=window.__T, poses=[]; let n=0; const table=Object.keys(T.PERSOS_PHRASES.G4).concat(Object.keys(T.PERSOS_PHRASES.G7));
+      for(const id of Object.keys(T.LESSONS).filter(k=>/^G[47]-(CP|CE1)$/.test(k))){ const [c,niv]=id.split('-');
+        const voir=t=>{ const d=document.createElement('div'); d.innerHTML=t; n++; T.persosPoser(d,c,niv); if(d.querySelector('.mp')) poses.push(id+' : '+d.textContent); };
+        T.LESSONS[id].ecrans.forEach(e=>(e.steps||[]).forEach(s=>voir(T.phraseHTML(s.p)))); table.forEach(voir); }
+      return {n,poses}; }""")
+    ok(r["n"] > 0 and not r["poses"], f"G4-CP / G7-CE1 : aucun personnage ({r['n']} phrases) " + " ; ".join(r["poses"][:5]))
     t = pg.evaluate(r"""()=>{ const T=window.__T, f=(c,n,p)=>T.naturesEcrites(p,c,n).map(x=>p.slice(x.d,x.f)+'/'+x.n).join(' ');
       return [f('G4','CE2','Je voulais sortir mais il pleuvait.'), f('G4','CM1','Je voulais sortir mais il pleuvait.'), f('G4','CM1','Le chat dort sur le canapé.'), f('G4','CM2','Je reste parce qu’il pleut.'), f('G4','CM1','tu élèves · elles élèventdes élèves')]; }""")
     ok("mais/conj" not in t[0] and "mais/conj" in t[1], "G4 : pas de conjonction au CE2, oui au CM1")

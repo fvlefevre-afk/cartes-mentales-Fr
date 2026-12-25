@@ -265,7 +265,7 @@ lecon('V2', ['Quand les indices ne suffisent pas, j’utilise le <b>dictionnaire
 lecon('V3', ['Des <b>racines latines et grecques</b> : télé (loin), aqua (l’eau), bio (la vie), géo (la Terre).',
              'Je <b>classe</b> préfixes et suffixes par sens : le contraire (dé-, in-, mal-), à nouveau (re-), la personne (-eur, -iste, -ier), petit (-ette, -on).'],
  E('mot', 'loupe', 'Des racines latines et grecques', 'girl', 'Certains morceaux de mots viennent du latin ou du grec.',
-   [('|télé|phone · |télé|scope', 'télé : loin.'),
+   [('|télé|phone · |télé|vision', 'télé : loin.'),
     ('|aqua|rium · |aqua|tique', 'aqua : l’eau.'),
     ('|bio|logie · |géo|graphie', 'bio : la vie ; géo : la Terre.')],
    Q('', ['la Terre', 'l’eau', 'la vie'], 'Pense à « géographie ».', 'Dans « géologie », « géo » veut dire…'),

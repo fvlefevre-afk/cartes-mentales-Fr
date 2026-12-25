@@ -17,10 +17,10 @@ nous écoutons | ask=Quel est le radical ? | écout- | -ons | nous
 vous toussez | ask=Quel est le radical ? | touss- | -ez | vous
 elles sautent | ask=Quel est le radical ? | saut- | -ent | elles
 je calcule | ask=Quel est le radical ? | calcul- | -e | je
-nous plantons | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | planter | plantons | plant
-ils bougent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | bouger | bougent | boug
-tu cuisines | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | cuisiner | cuisines | cuisin
-vous collez | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | coller | collez | coll
+nous plantons | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | planter | plantons | plante
+ils bougent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | bouger | bougent | bouge
+tu cuisines | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | cuisiner | cuisines | cuisine
+vous collez | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | coller | collez | colle
 le chien grogne | -e | grogn- | le chien
 nous rêvons | -ons | rêv- | nous
 mes sœurs dansent | -ent | dans- | mes sœurs
@@ -31,9 +31,9 @@ elle rêve | -e | rêv- | elle
 vous montez | -ez | mont- | vous
 ils sonnent | -ent | sonn- | ils
 nous jouons | ask=Quel est le radical ? | jou- | -ons | nous
-elles brillent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | briller | brillent | brill
+elles brillent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | briller | brillent | brille
 tu gonfles | -es | gonfl- | tu
-je salis | -is | sal- | je
+je danse | -e | dans- | je
 == La terminaison change avec le sujet | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
 -- aide
 Les élèves ___ leur cahier. | hint=Avec « ils » : -ent. | rangent | range | rangez

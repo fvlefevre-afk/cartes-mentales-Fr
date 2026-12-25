@@ -1,32 +1,32 @@
 == Au présent | ch | ask=Quelle forme va dans la phrase ? | fill=v | hint=faire, aller, dire, venir, pouvoir, voir, vouloir, prendre : leur radical change au présent.
 -- aide
-Vous ___ du bruit. (faire) | hint=vous faites. | faites | faisons | fais
-Ils ___ au stade. (aller) | hint=ils vont. | vont | va | allez
-Vous ___ la vérité. (dire) | hint=vous dites. | dites | disons | dis
-Ils ___ ce soir. (venir) | hint=ils viennent. | viennent | vient | venez
-Tu ___ entrer. (pouvoir) | hint=tu peux. | peux | peut | pouvez
-Elles ___ un gâteau. (vouloir) | hint=elles veulent. | veulent | veut | voulez
+Vous ___ du bruit. | ask=Complète avec « faire » au présent. | hint=vous faites. | faites | faisons | fais
+Ils ___ au stade. | ask=Complète avec « aller » au présent. | hint=ils vont. | vont | va | allez
+Vous ___ la vérité. | ask=Complète avec « dire » au présent. | hint=vous dites. | dites | disons | dis
+Ils ___ ce soir. | ask=Complète avec « venir » au présent. | hint=ils viennent. | viennent | vient | venez
+Tu ___ entrer. | ask=Complète avec « pouvoir » au présent. | hint=tu peux. | peux | peut | pouvez
+Elles ___ un gâteau. | ask=Complète avec « vouloir » au présent. | hint=elles veulent. | veulent | veut | voulez
 -- seul
-Ils ___ leurs devoirs. (faire) | font | fait | faites
-Je ___ au marché. (aller) | vais | va | vas
-Ils ___ merci. (dire) | disent | dit | dites
-Tu ___ avec nous. (venir) | viens | vient | venez
-Ils ___ sortir. (pouvoir) | peuvent | peut | pouvez
-Vous ___ la mer. (voir) | voyez | voyons | vois
-Je ___ du chocolat. (vouloir) | veux | veut | voulons
-Ils ___ le train. (prendre) | prennent | prend | prenez
-Nous ___ un puzzle. (faire) | faisons | faites | font
-Vous ___ à la piscine. (aller) | allez | allons | vas
-Il ___ au revoir. (dire) | dit | dis | disent
-Nous ___ demain. (venir) | venons | venez | viennent
-Elle ___ partir. (pouvoir) | peut | peux | peuvent
-Ils ___ la lune. (voir) | voient | voit | voyez
-Vous ___ jouer. (vouloir) | voulez | voulons | veux
-Tu ___ ton temps. (prendre) | prends | prend | prenez
-Je ___ un dessin. (faire) | fais | fait | faisons
-Ils ___ en classe. (aller) | vont | va | allez
-Vous ___ un bonbon. (prendre) | prenez | prenons | prends
-Tu ___ ton frère. (voir) | vois | voit | voyez
+Ils ___ leurs devoirs. | ask=Complète avec « faire » au présent. | font | fait | faites
+Je ___ au marché. | ask=Complète avec « aller » au présent. | vais | va | vas
+Ils ___ merci. | ask=Complète avec « dire » au présent. | disent | dit | dites
+Tu ___ avec nous. | ask=Complète avec « venir » au présent. | viens | vient | venez
+Ils ___ sortir. | ask=Complète avec « pouvoir » au présent. | peuvent | peut | pouvez
+Vous ___ la mer. | ask=Complète avec « voir » au présent. | voyez | voyons | vois
+Je ___ du chocolat. | ask=Complète avec « vouloir » au présent. | veux | veut | voulons
+Ils ___ le train. | ask=Complète avec « prendre » au présent. | prennent | prend | prenez
+Nous ___ un puzzle. | ask=Complète avec « faire » au présent. | faisons | faites | font
+Vous ___ à la piscine. | ask=Complète avec « aller » au présent. | allez | allons | vas
+Il ___ au revoir. | ask=Complète avec « dire » au présent. | dit | dis | disent
+Nous ___ demain. | ask=Complète avec « venir » au présent. | venons | venez | viennent
+Elle ___ partir. | ask=Complète avec « pouvoir » au présent. | peut | peux | peuvent
+Ils ___ la lune. | ask=Complète avec « voir » au présent. | voient | voit | voyez
+Vous ___ jouer. | ask=Complète avec « vouloir » au présent. | voulez | voulons | veux
+Tu ___ ton temps. | ask=Complète avec « prendre » au présent. | prends | prend | prenez
+Je ___ un dessin. | ask=Complète avec « faire » au présent. | fais | fait | faisons
+Ils ___ en classe. | ask=Complète avec « aller » au présent. | vont | va | allez
+Vous ___ un bonbon. | ask=Complète avec « prendre » au présent. | prenez | prenons | prends
+Tu ___ ton frère. | ask=Complète avec « voir » au présent. | vois | voit | voyez
 -- corrige
 Vous faites. → faites | ask=Pourquoi ? | fill= | faire est irrégulier : vous faites. | Avec vous, la terminaison est toujours -tes. | faire est du 1er groupe.
 Ils vont. → vont | ask=Pourquoi ? | fill= | aller est irrégulier : ils vont. | aller est du 1er groupe. | Avec ils, on écrit toujours -ont.
@@ -36,33 +36,33 @@ Tu peux. → peux | ask=Pourquoi -x ? | fill= | pouvoir prend -x avec je et tu. 
 Ils prennent. → prennent | ask=Pourquoi deux n ? | fill= | Le radical change : nous prenons, ils prennent. | Avec ils, on double toujours le n. | prendre est du 1er groupe.
 == Au futur et à l’imparfait | ch | ask=Quelle forme va dans la phrase ? | fill=v | hint=Au futur, le radical change souvent : ir-, fer-, viendr-, pourr-, verr-, voudr-. À l’imparfait, on part de « nous » au présent.
 -- aide
-Demain, j’___ à Paris. (aller, futur) | hint=aller au futur : j’irai. | irai | allais | iras
-Nous ___ une fête. (faire, futur) | hint=faire au futur : nous ferons. | ferons | faisions | faisons
-Tu ___ me voir. (pouvoir, futur) | hint=pouvoir au futur : tu pourras. | pourras | pouvais | peux
-Autrefois, nous ___ souvent. (venir, imparfait) | hint=nous venons → nous venions. | venions | viendrons | venons
-Il ___ la vérité. (dire, imparfait) | hint=nous disons → il disait. | disait | dira | dit
-Vous ___ la montagne. (voir, futur) | hint=voir au futur : vous verrez. | verrez | voyiez | voyez
+Demain, j’___ à Paris. | ask=Complète avec « aller » au futur. | hint=aller au futur : j’irai. | irai | allais | iras
+Nous ___ une fête. | ask=Complète avec « faire » au futur. | hint=faire au futur : nous ferons. | ferons | faisions | faisons
+Tu ___ me voir. | ask=Complète avec « pouvoir » au futur. | hint=pouvoir au futur : tu pourras. | pourras | pouvais | peux
+Autrefois, nous ___ souvent. | ask=Complète avec « venir » à l’imparfait. | hint=nous venons → nous venions. | venions | viendrons | venons
+Il ___ la vérité. | ask=Complète avec « dire » à l’imparfait. | hint=nous disons → il disait. | disait | dira | dit
+Vous ___ la montagne. | ask=Complète avec « voir » au futur. | hint=voir au futur : vous verrez. | verrez | voyiez | voyez
 -- seul
-Ils ___ demain. (venir, futur) | viendront | venaient | viennent
-Je ___ un château. (voir, futur) | verrai | voyais | vois
-Elle ___ un gâteau. (vouloir, imparfait) | voulait | voudra | veut
-Nous ___ au cinéma. (aller, futur) | irons | allions | allons
-Tu ___ du vélo. (faire, imparfait) | faisais | feras | fais
-Ils ___ entrer. (pouvoir, imparfait) | pouvaient | pourront | peuvent
-Vous ___ merci. (dire, futur) | direz | disiez | dites
-Je ___ le bus. (prendre, imparfait) | prenais | prendrai | prends
-Tu ___ ton cousin. (voir, imparfait) | voyais | verras | vois
-Elles ___ un dessert. (vouloir, futur) | voudront | voulaient | veulent
-Il ___ à l’école à pied. (aller, imparfait) | allait | ira | va
-Nous ___ ce travail. (faire, futur) | ferons | faisions | faisons
-Je ___ demain. (pouvoir, futur) | pourrai | pouvais | peux
-Vous ___ souvent. (venir, imparfait) | veniez | viendrez | venez
-Ils ___ la vérité. (dire, imparfait) | disaient | diront | disent
-Tu ___ le train. (prendre, futur) | prendras | prenais | prends
-Elle ___ la mer. (voir, futur) | verra | voyait | voit
-Nous ___ partir. (vouloir, imparfait) | voulions | voudrons | voulons
-Ils ___ au parc. (aller, futur) | iront | allaient | vont
-Je ___ des crêpes. (faire, imparfait) | faisais | ferai | fais
+Ils ___ demain. | ask=Complète avec « venir » au futur. | viendront | venaient | viennent
+Je ___ un château. | ask=Complète avec « voir » au futur. | verrai | voyais | vois
+Elle ___ un gâteau. | ask=Complète avec « vouloir » à l’imparfait. | voulait | voudra | veut
+Nous ___ au cinéma. | ask=Complète avec « aller » au futur. | irons | allions | allons
+Tu ___ du vélo. | ask=Complète avec « faire » à l’imparfait. | faisais | feras | fais
+Ils ___ entrer. | ask=Complète avec « pouvoir » à l’imparfait. | pouvaient | pourront | peuvent
+Vous ___ merci. | ask=Complète avec « dire » au futur. | direz | disiez | dites
+Je ___ le bus. | ask=Complète avec « prendre » à l’imparfait. | prenais | prendrai | prends
+Tu ___ ton cousin. | ask=Complète avec « voir » à l’imparfait. | voyais | verras | vois
+Elles ___ un dessert. | ask=Complète avec « vouloir » au futur. | voudront | voulaient | veulent
+Il ___ à l’école à pied. | ask=Complète avec « aller » à l’imparfait. | allait | ira | va
+Nous ___ ce travail. | ask=Complète avec « faire » au futur. | ferons | faisions | faisons
+Je ___ demain. | ask=Complète avec « pouvoir » au futur. | pourrai | pouvais | peux
+Vous ___ souvent. | ask=Complète avec « venir » à l’imparfait. | veniez | viendrez | venez
+Ils ___ la vérité. | ask=Complète avec « dire » à l’imparfait. | disaient | diront | disent
+Tu ___ le train. | ask=Complète avec « prendre » au futur. | prendras | prenais | prends
+Elle ___ la mer. | ask=Complète avec « voir » au futur. | verra | voyait | voit
+Nous ___ partir. | ask=Complète avec « vouloir » à l’imparfait. | voulions | voudrons | voulons
+Ils ___ au parc. | ask=Complète avec « aller » au futur. | iront | allaient | vont
+Je ___ des crêpes. | ask=Complète avec « faire » à l’imparfait. | faisais | ferai | fais
 -- corrige
 J’irai. → irai | ask=Pourquoi ? | fill= | Au futur, aller a le radical ir-. | Au futur, on garde l’infinitif aller. | irai est à l’imparfait.
 Nous ferons. → ferons | ask=Pourquoi ? | fill= | Au futur, faire a le radical fer-. | Au futur, on garde l’infinitif faire. | ferons est au présent.
@@ -72,33 +72,33 @@ Ils pourront. → pourront | ask=Pourquoi deux r ? | fill= | Au futur, pouvoir a
 Je faisais. → faisais | ask=Pourquoi ? | fill= | À l’imparfait, on part de « nous faisons ». | À l’imparfait, on part de « ils font ». | faisais est au futur.
 == Passé composé et plus-que-parfait | ch | ask=Quelle forme va dans la phrase ? | fill=v | hint=Passé composé : avoir ou être au présent + participe passé. Plus-que-parfait : avoir ou être à l’imparfait + participe passé.
 -- aide
-Hier, j’___ un gâteau. (faire, passé composé) | hint=j’ai + fait. | ai fait | avais fait | as fait
-Elle ___ au cinéma. (aller, passé composé) | hint=elle est + allée. | est allée | était allée | sont allées
-Ils ___ la vérité. (dire, plus-que-parfait) | hint=ils avaient + dit. | avaient dit | ont dit | avait dit
-Nous ___ à pied. (venir, passé composé) | hint=nous sommes + venus. | sommes venus | étions venus | êtes venus
-Tu ___ le dernier bus. (prendre, plus-que-parfait) | hint=tu avais + pris. | avais pris | as pris | avait pris
-Vous ___ ce film. (voir, passé composé) | hint=vous avez + vu. | avez vu | aviez vu | avons vu
+Hier, j’___ un gâteau. | ask=Complète avec « faire » au passé composé. | hint=j’ai + fait. | ai fait | avais fait | as fait
+Elle ___ au cinéma. | ask=Complète avec « aller » au passé composé. | hint=elle est + allée. | est allée | était allée | sont allées
+Ils ___ la vérité. | ask=Complète avec « dire » au plus-que-parfait. | hint=ils avaient + dit. | avaient dit | ont dit | avait dit
+Nous ___ à pied. | ask=Complète avec « venir » au passé composé. | hint=nous sommes + venus. | sommes venus | étions venus | êtes venus
+Tu ___ le dernier bus. | ask=Complète avec « prendre » au plus-que-parfait. | hint=tu avais + pris. | avais pris | as pris | avait pris
+Vous ___ ce film. | ask=Complète avec « voir » au passé composé. | hint=vous avez + vu. | avez vu | aviez vu | avons vu
 -- seul
-J’___ partir. (vouloir, passé composé) | ai voulu | avais voulu | as voulu
-Il ___ entrer. (pouvoir, plus-que-parfait) | avait pu | a pu | avaient pu
-Elles ___ à la plage. (aller, plus-que-parfait) | étaient allées | sont allées | était allée
-Tu ___ ton lit. (faire, passé composé) | as fait | avais fait | a fait
-Nous ___ ce château. (voir, plus-que-parfait) | avions vu | avons vu | aviez vu
-Il ___ bonjour. (dire, passé composé) | a dit | avait dit | ont dit
-Elle ___ me voir. (venir, plus-que-parfait) | était venue | est venue | étaient venues
-Ils ___ le métro. (prendre, passé composé) | ont pris | avaient pris | a pris
-J’___ ce livre. (vouloir, plus-que-parfait) | avais voulu | ai voulu | avait voulu
-Vous ___ gagner. (pouvoir, passé composé) | avez pu | aviez pu | avons pu
-Nous ___ au musée. (aller, passé composé) | sommes allés | étions allés | êtes allés
-Tu ___ une erreur. (faire, plus-que-parfait) | avais fait | as fait | avait fait
-Ils ___ la neige. (voir, passé composé) | ont vu | avaient vu | a vu
-Elle ___ merci. (dire, plus-que-parfait) | avait dit | a dit | avaient dit
-Ils ___ hier. (venir, passé composé) | sont venus | étaient venus | est venu
-J’___ mon goûter. (prendre, plus-que-parfait) | avais pris | ai pris | avait pris
-Nous ___ jouer. (vouloir, passé composé) | avons voulu | avions voulu | avez voulu
-Elles ___ sortir. (pouvoir, plus-que-parfait) | avaient pu | ont pu | avait pu
-Tu ___ en vacances. (aller, plus-que-parfait) | étais allé | es allé | était allé
-Vous ___ du feu. (faire, passé composé) | avez fait | aviez fait | avons fait
+J’___ partir. | ask=Complète avec « vouloir » au passé composé. | ai voulu | avais voulu | as voulu
+Il ___ entrer. | ask=Complète avec « pouvoir » au plus-que-parfait. | avait pu | a pu | avaient pu
+Elles ___ à la plage. | ask=Complète avec « aller » au plus-que-parfait. | étaient allées | sont allées | était allée
+Tu ___ ton lit. | ask=Complète avec « faire » au passé composé. | as fait | avais fait | a fait
+Nous ___ ce château. | ask=Complète avec « voir » au plus-que-parfait. | avions vu | avons vu | aviez vu
+Il ___ bonjour. | ask=Complète avec « dire » au passé composé. | a dit | avait dit | ont dit
+Elle ___ me voir. | ask=Complète avec « venir » au plus-que-parfait. | était venue | est venue | étaient venues
+Ils ___ le métro. | ask=Complète avec « prendre » au passé composé. | ont pris | avaient pris | a pris
+J’___ ce livre. | ask=Complète avec « vouloir » au plus-que-parfait. | avais voulu | ai voulu | avait voulu
+Vous ___ gagner. | ask=Complète avec « pouvoir » au passé composé. | avez pu | aviez pu | avons pu
+Nous ___ au musée. | ask=Complète avec « aller » au passé composé. | sommes allés | étions allés | êtes allés
+Tu ___ une erreur. | ask=Complète avec « faire » au plus-que-parfait. | avais fait | as fait | avait fait
+Ils ___ la neige. | ask=Complète avec « voir » au passé composé. | ont vu | avaient vu | a vu
+Elle ___ merci. | ask=Complète avec « dire » au plus-que-parfait. | avait dit | a dit | avaient dit
+Ils ___ hier. | ask=Complète avec « venir » au passé composé. | sont venus | étaient venus | est venu
+J’___ mon goûter. | ask=Complète avec « prendre » au plus-que-parfait. | avais pris | ai pris | avait pris
+Nous ___ jouer. | ask=Complète avec « vouloir » au passé composé. | avons voulu | avions voulu | avez voulu
+Elles ___ sortir. | ask=Complète avec « pouvoir » au plus-que-parfait. | avaient pu | ont pu | avait pu
+Tu ___ en vacances. | ask=Complète avec « aller » au plus-que-parfait. | étais allé | es allé | était allé
+Vous ___ du feu. | ask=Complète avec « faire » au passé composé. | avez fait | aviez fait | avons fait
 -- corrige
 J’avais fait. → plus-que-parfait | ask=Pourquoi ? | fill= | L’auxiliaire avoir est à l’imparfait : avais. | L’auxiliaire est au présent. | Le participe passé est à l’imparfait.
 Elle est allée. → passé composé | ask=Pourquoi ? | fill= | L’auxiliaire être est au présent : est. | L’auxiliaire est à l’imparfait. | allée est à l’infinitif.
@@ -108,33 +108,33 @@ Tu as vu. → passé composé | ask=Pourquoi ? | fill= | L’auxiliaire avoir es
 Elles étaient venues. → plus-que-parfait | ask=Pourquoi ? | fill= | L’auxiliaire être est à l’imparfait : étaient. | L’auxiliaire est au présent. | venues est à l’imparfait.
 == Au passé simple | ch | ask=Quelle forme va dans la phrase ? | fill=v | hint=Au passé simple, à la 3e personne : il fit, il alla, il dit, il vint, il put, il vit, il voulut, il prit ; ils firent, ils allèrent…
 -- aide
-Le roi ___ un discours. (faire) | hint=il fit. | fit | faisait | firent
-Les soldats ___ vers le château. (aller) | hint=ils allèrent. | allèrent | allaient | alla
-La fée ___ trois mots. (dire) | hint=elle dit. | dit | disait | dirent
-Un géant ___ au village. (venir) | hint=il vint. | vint | venait | vinrent
-Le chevalier ne ___ pas entrer. (pouvoir) | hint=il put. | put | pouvait | purent
-Les enfants ___ un loup. (voir) | hint=ils virent. | virent | voyaient | vit
+Le roi ___ un discours. | ask=Complète avec « faire » au passé simple. | hint=il fit. | fit | faisait | firent
+Les soldats ___ vers le château. | ask=Complète avec « aller » au passé simple. | hint=ils allèrent. | allèrent | allaient | alla
+La fée ___ trois mots. | ask=Complète avec « dire » au passé simple. | hint=elle dit. | dit | disait | dirent
+Un géant ___ au village. | ask=Complète avec « venir » au passé simple. | hint=il vint. | vint | venait | vinrent
+Le chevalier ne ___ pas entrer. | ask=Complète avec « pouvoir » au passé simple. | hint=il put. | put | pouvait | purent
+Les enfants ___ un loup. | ask=Complète avec « voir » au passé simple. | hint=ils virent. | virent | voyaient | vit
 -- seul
-La reine ___ partir. (vouloir) | voulut | voulait | voulurent
-Le voleur ___ la clé. (prendre) | prit | prenait | prirent
-Les marins ___ un grand feu. (faire) | firent | faisaient | fit
-Le prince ___ vers la forêt. (aller) | alla | allait | allèrent
-Les sorcières ___ une formule. (dire) | dirent | disaient | dit
-Les loups ___ la nuit. (venir) | vinrent | venaient | vint
-Le dragon ne ___ pas voler. (pouvoir) | put | pouvait | purent
-Le berger ___ une lumière. (voir) | vit | voyait | virent
-Les paysans ___ fuir. (vouloir) | voulurent | voulaient | voulut
-Les pirates ___ le trésor. (prendre) | prirent | prenaient | prit
-La sorcière ___ une potion. (faire) | fit | faisait | firent
-Les chevaliers ___ au combat. (aller) | allèrent | allaient | alla
-Le magicien ___ « Abracadabra ». (dire) | dit | disait | dirent
-La princesse ___ au bal. (venir) | vint | venait | vinrent
-Les oiseaux ne ___ pas s’envoler. (pouvoir) | purent | pouvaient | put
-Les villageois ___ un dragon. (voir) | virent | voyaient | vit
-Le roi ___ un trésor. (vouloir) | voulut | voulait | voulurent
-L’ogre ___ son épée. (prendre) | prit | prenait | prirent
-Les fées ___ un vœu. (faire) | firent | faisaient | fit
-Le meunier ___ au marché. (aller) | alla | allait | allèrent
+La reine ___ partir. | ask=Complète avec « vouloir » au passé simple. | voulut | voulait | voulurent
+Le voleur ___ la clé. | ask=Complète avec « prendre » au passé simple. | prit | prenait | prirent
+Les marins ___ un grand feu. | ask=Complète avec « faire » au passé simple. | firent | faisaient | fit
+Le prince ___ vers la forêt. | ask=Complète avec « aller » au passé simple. | alla | allait | allèrent
+Les sorcières ___ une formule. | ask=Complète avec « dire » au passé simple. | dirent | disaient | dit
+Les loups ___ la nuit. | ask=Complète avec « venir » au passé simple. | vinrent | venaient | vint
+Le dragon ne ___ pas voler. | ask=Complète avec « pouvoir » au passé simple. | put | pouvait | purent
+Le berger ___ une lumière. | ask=Complète avec « voir » au passé simple. | vit | voyait | virent
+Les paysans ___ fuir. | ask=Complète avec « vouloir » au passé simple. | voulurent | voulaient | voulut
+Les pirates ___ le trésor. | ask=Complète avec « prendre » au passé simple. | prirent | prenaient | prit
+La sorcière ___ une potion. | ask=Complète avec « faire » au passé simple. | fit | faisait | firent
+Les chevaliers ___ au combat. | ask=Complète avec « aller » au passé simple. | allèrent | allaient | alla
+Le magicien ___ « Abracadabra ». | ask=Complète avec « dire » au passé simple. | dit | disait | dirent
+La princesse ___ au bal. | ask=Complète avec « venir » au passé simple. | vint | venait | vinrent
+Les oiseaux ne ___ pas s’envoler. | ask=Complète avec « pouvoir » au passé simple. | purent | pouvaient | put
+Les villageois ___ un dragon. | ask=Complète avec « voir » au passé simple. | virent | voyaient | vit
+Le roi ___ un trésor. | ask=Complète avec « vouloir » au passé simple. | voulut | voulait | voulurent
+L’ogre ___ son épée. | ask=Complète avec « prendre » au passé simple. | prit | prenait | prirent
+Les fées ___ un vœu. | ask=Complète avec « faire » au passé simple. | firent | faisaient | fit
+Le meunier ___ au marché. | ask=Complète avec « aller » au passé simple. | alla | allait | allèrent
 -- corrige
 Le roi fit un discours. → fit | ask=À quel temps est « fit » ? | fill= | Au passé simple de faire, 3e personne du singulier. | Au présent de faire. | À l’imparfait de faire.
 Les soldats allèrent au combat. → allèrent | ask=À quel temps est « allèrent » ? | fill= | Au passé simple de aller, 3e personne du pluriel. | À l’imparfait de aller. | Au futur de aller.

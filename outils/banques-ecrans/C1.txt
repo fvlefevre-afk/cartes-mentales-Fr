@@ -17,10 +17,10 @@ nous écoutons | ask=Quel est le radical ? | écout- | -ons | nous
 vous rougissez | ask=Quel est le radical ? | roug- | -issez | vous
 elles sautent | ask=Quel est le radical ? | saut- | -ent | elles
 je bâtis | ask=Quel est le radical ? | bât- | -is | je
-nous plantons | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | planter | plantons | plant
-ils réfléchissent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | réfléchir | réfléchissent | réfléch
-tu cuisines | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | cuisiner | cuisines | cuisin
-vous applaudissez | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | applaudir | applaudissez | applaud
+nous plantons | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | planter | plantons | plante
+ils réfléchissent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | réfléchir | réfléchissent | réfléchit
+tu cuisines | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | cuisiner | cuisines | cuisine
+vous applaudissez | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | applaudir | applaudissez | applaudit
 le chien grogne | -e | grogn- | le chien
 nous réussissons | -issons | réuss- | nous
 mes sœurs dansent | -ent | dans- | mes sœurs
@@ -31,7 +31,7 @@ elle rêve | -e | rêv- | elle
 vous montez | -ez | mont- | vous
 ils guérissent | -issent | guér- | ils
 nous jouons | ask=Quel est le radical ? | jou- | -ons | nous
-elles ralentissent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | ralentir | ralentissent | ralent
+elles ralentissent | ask=Quel est l’infinitif ? | hint=L’infinitif est le nom du verbe : il finit par -er, -ir, -re… | ralentir | ralentissent | ralentit
 tu gonfles | -es | gonfl- | tu
 je salis | -is | sal- | je
 == La terminaison change avec le sujet | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Je cherche le sujet, puis la terminaison du présent.
@@ -106,7 +106,7 @@ Vous ___ la radio. | écoutez | écoutons | écoutent
 Les pompiers ___ un chaton. | sauvent | sauve | sauvez
 Je ___ la vaisselle. | lave | laves | lavent
 Mon frère ___ un ballon. | gonfle | gonfles | gonflent
-== Des radicaux qui changent (1) | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Devant une terminaison muette (-e, -es, -ent), le radical change ; avec « nous » et « vous », il ne change pas.
+== Des radicaux qui changent (1) | ch | ask=Complète avec le verbe au présent. | fill=t | hint=Je cherche le sujet. Devant une terminaison muette (-e, -es, -ent), le radical change ; avec « nous » et « vous », il ne change pas.
 -- aide
 Je p___se ma valise. | fill=hl | hint=La terminaison -e est muette : le e du radical change. | è | e | é
 Nous ___ le chien. | hint=Avec « nous », la terminaison n’est pas muette : pas d’accent grave. | promenons | promènent | promène

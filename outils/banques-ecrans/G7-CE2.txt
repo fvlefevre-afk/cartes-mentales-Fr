@@ -144,73 +144,73 @@ Samir et moi ___ un puzzle. | hint=Je remplace « Samir et moi » par « nous »
 Le singe et le perroquet ___ bruyants. | hint=Deux sujets reliés par « et » : ils. | sont | est | êtes
 == Toute la chaîne | ch | ask=Complète avec la bonne forme. | hint=Je trouve le nom du sujet, puis je vérifie chaque mot. | fill=hl
 -- aide
-Les jeunes chevaux sont ___ . | fatigués | fatigué | fatiguées
-Ma ___ cousine est venue. | gentille | gentil | gentilles
-Les belles roses ___ fanées. | sont | est | es
-La vieille dame est ___ . | assise | assis | assises
-Les grands arbres sont ___ . | tombés | tombé | tombées
-Mes nouvelles voisines ___ venues hier. | sont | est | es
+Les jeunes chevaux ___ dans le pré. | hint=Le nom du sujet est « chevaux » : pluriel. | fill=v | galopent | galope | galopes
+Ma ___ cousine arrive demain. | hint=Le nom est « cousine » : féminin singulier. | fill=pr | petite | petit | petites
+Les belles roses ___ bon. | hint=Le nom du sujet est « roses » : pluriel. | fill=v | sentent | sent | sens
+La vieille dame ___ son manteau. | hint=Le nom du sujet est « dame » : singulier. | fill=v | cherche | cherchent | cherches
+Les ___ arbres perdent leurs feuilles. | hint=Le nom est « arbres » : masculin pluriel. | fill=pr | grands | grand | grandes
+Mes nouvelles voisines ___ du piano. | hint=Le nom du sujet est « voisines » : pluriel. | fill=v | jouent | joue | joues
 -- seul
-Les longues journées sont ___ . | passées | passé | passés
-La jolie poupée est ___ . | cassée | cassé | cassées
-Les souris ___ sont parties. | grises | grise | gris
-Mon vieil oncle est ___ . | revenu | revenue | revenus
-Les tartes chaudes sont ___ . | servies | servi | servie
-La porte rouge ___ fermée. | est | sont | es
-Les ___ chiens sont rentrés. | gros | grosse | grosses
-Ma meilleure amie est ___ . | venue | venu | venues
-Les vieux livres ___ rangés. | sont | est | es
-La grande tour est ___ . | tombée | tombé | tombés
-Les ___ princesses sont sorties. | belles | belle | beaux
-Mes deux cousins sont ___ . | partis | parti | parties
-La ___ lune est apparue. | pleine | plein | pleines
-Les feuilles mortes sont ___ . | tombées | tombé | tombés
-Le jeune garçon est ___ . | monté | montée | montés
-Les sœurs ___ sont venues. | jumelles | jumelle | jumeaux
-Ma tante préférée ___ revenue. | est | sont | es
-Les nouveaux élèves sont ___ . | entrés | entré | entrées
-La neige fraîche est ___ . | tombée | tombé | tombées
-Les ___ fenêtres sont ouvertes. | grandes | grande | grands
+Les petits lapins ___ dans l’herbe. | fill=v | sautent | saute | sautes
+La ___ poupée ferme les yeux. | fill=pr | jolie | joli | jolies
+Les souris ___ traversent la cuisine. | fill=pr | grises | grise | gris
+Mon vieil oncle ___ des histoires drôles. | fill=v | raconte | racontent | racontes
+Les tartes ___ attendent sur la table. | fill=pr | chaudes | chaude | chauds
+La porte rouge ___ mal. | fill=v | ferme | ferment | fermes
+Les ___ chiens gardent la maison. | fill=pr | gros | grosse | grosses
+Ma meilleure amie ___ un secret. | fill=v | garde | gardent | gardes
+Les vieux livres ___ dans l’armoire. | fill=v | sont | est | es
+La ___ tour domine la ville. | fill=pr | haute | haut | hautes
+Les ___ princesses dansent au château. | fill=pr | belles | belle | beaux
+Mes deux cousins ___ du vélo. | fill=v | font | fait | fais
+La lune ___ éclaire le jardin. | fill=pr | pleine | plein | pleines
+Les feuilles mortes ___ du chêne. | fill=v | tombent | tombe | tombes
+Le ___ garçon monte l’escalier. | fill=pr | jeune | jeunes
+Les sœurs jumelles ___ les mêmes chaussures. | fill=v | portent | porte | portes
+Ma tante préférée ___ dimanche. | fill=v | vient | viennent | viens
+Les ___ élèves découvrent l’école. | fill=pr | nouveaux | nouveau | nouvelles
+La neige fraîche ___ les toits. | fill=v | couvre | couvrent | couvres
+Les ___ fenêtres donnent sur la mer. | fill=pr | grandes | grande | grands
 -- corrige
-Les jolies fleurs sont ___ . | fill=v | fanées | fané | fanés
-La vieille horloge est ___ . | fill=v | arrêtée | arrêté | arrêtés
-Les gros nuages ___ partis. | fill=v | sont | est | es
-Ma ___ voisine est sortie. | fill=pr | gentille | gentil | gentilles
-Les jeunes joueurs sont ___ . | fill=v | rentrés | rentré | rentrées
-La grande sœur de Nina est ___ . | fill=v | venue | venu | venues
-== Je vérifie une phrase | ch | ask=Je corrige : je complète avec le bon accord. | hint=Je trouve le nom, puis je vérifie chaque mot. | fill=hl
+Les ___ fleurs décorent la table. | fill=pr | jolies | jolie | jolis
+La vieille horloge ___ minuit. | fill=v | sonne | sonnent | sonnes
+Les gros nuages ___ le soleil. | fill=v | cachent | cache | caches
+Ma ___ voisine arrose ses plantes. | fill=pr | gentille | gentil | gentilles
+Les jeunes joueurs ___ leurs chaussures. | fill=v | attachent | attache | attaches
+La grande sœur de Nina ___ la guitare. | fill=v | apprend | apprennent | apprends
+== Je vérifie une phrase | ch | ask=Je corrige : je complète avec le bon accord. | hint=J’accorde le groupe nominal, puis le verbe. | fill=hl
 -- aide
-Les jeunes chiens sont ___ . | sortis | sorti
-La belle robe est ___ . | déchirée | déchiré
-Mes cousines sont ___ . | venues | venue
-Les ___ arbres sont tombés. | grands | grand
-Le gâteau au chocolat est ___ . | cuit | cuite
-Les tasses bleues ___ cassées. | sont | est
+Les jeunes chiens ___ dehors. | hint=Le nom du sujet est « chiens » : pluriel. | fill=v | courent | court
+La ___ robe brille au soleil. | hint=Le nom est « robe » : féminin singulier. | fill=pr | belle | beau
+Mes grandes cousines ___ en ville. | hint=Le nom du sujet est « cousines » : pluriel. | fill=v | habitent | habite
+Les ___ arbres bougent avec le vent. | hint=Le nom est « arbres » : masculin pluriel. | fill=pr | hauts | haut
+Le bon gâteau ___ dans le four. | hint=Le nom du sujet est « gâteau » : singulier. | fill=v | cuit | cuisent
+Les petites filles ___ une histoire. | hint=Le nom du sujet est « filles » : pluriel. | fill=v | écoutent | écoute
 -- seul
-Les petits oiseaux sont ___ . | revenus | revenu
-La porte d’entrée est ___ . | ouverte | ouvert
-Mes amies sont ___ à la fête. | allées | allée
-Les ___ tartes sont servies. | bonnes | bonne
-La neige est ___ toute la nuit. | tombée | tombé
-Les enfants sages sont ___ . | récompensés | récompensé
-Ma tante ___ venue. | est | sont
-Les ___ voitures sont garées. | nouvelles | nouvelle
-Les fleurs du jardin sont ___ . | fanées | fané
-Le vieux pont est ___ . | réparé | réparée
-Les lettres ___ arrivées. | sont | est
-Ma petite sœur est ___ . | née | né
-Les volets verts sont ___ . | repeints | repeint
-La lune est ___ . | apparue | apparu
-Les ___ élèves sont rentrés. | jeunes | jeune
-Mon grand frère est ___ . | parti | partie
-Les chaussures neuves sont ___ . | mouillées | mouillé
-La grande cabane est ___ . | construite | construit
-Les feuilles mortes ___ tombées. | sont | est
-Mes deux chattes sont ___ . | perdues | perdue
+Les ___ oiseaux quittent le nid. | fill=pr | petits | petit
+La lourde porte ___ mal. | fill=v | tourne | tournent
+Mes meilleures amies ___ à la fête. | fill=v | vont | va
+Les ___ tartes sortent du four. | fill=pr | bonnes | bonne
+La neige ___ fond au soleil. | fill=pr | blanche | blanc
+Les enfants sages ___ leur tour. | fill=v | attendent | attend
+Ma tante ___ prend le train. | fill=pr | préférée | préféré
+Les ___ voitures roulent sans bruit. | fill=pr | nouvelles | nouvelle
+Les fleurs jaunes ___ au printemps. | fill=v | poussent | pousse
+Le ___ pont traverse la rivière. | fill=pr | vieux | vieille
+Les longues lettres ___ dans le tiroir. | fill=v | restent | reste
+Ma ___ sœur dort encore. | fill=pr | petite | petit
+Les volets ___ claquent la nuit. | fill=pr | verts | vert
+La lune ronde ___ dans le ciel. | fill=v | monte | montent
+Les jeunes élèves ___ une chanson. | fill=v | apprennent | apprend
+Mon ___ frère prépare le repas. | fill=pr | grand | grande
+Les chaussures neuves ___ mal aux pieds. | fill=v | font | fait
+La ___ cabane cache un trésor. | fill=pr | grande | grand
+Les branches ___ craquent sous mes pieds. | fill=pr | mortes | morte
+Mes deux chattes ___ sur le canapé. | fill=v | dorment | dort
 -- corrige
-Les jolies poupées sont ___ . | fill=v | rangées | rangé
-La grosse valise est ___ . | fill=v | prête | prêt
-Mes cousins sont ___ . | fill=v | arrivés | arrivé
-Les grandes tours ___ illuminées. | fill=v | sont | est
-La soupe chaude est ___ . | fill=v | servie | servi
-Les bonbons sucrés sont ___ . | fill=v | mangés | mangé
+Les jolies poupées ___ dans la chambre. | fill=v | sont | est
+La ___ valise pèse dix kilos. | fill=pr | grosse | gros
+Mes petits cousins ___ mes jouets. | fill=v | prennent | prend
+Les ___ tours touchent les nuages. | fill=pr | grandes | grande
+La soupe chaude ___ bon. | fill=v | sent | sentent
+Les bonbons ___ collent aux dents. | fill=pr | sucrés | sucré

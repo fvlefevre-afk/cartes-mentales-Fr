@@ -155,10 +155,10 @@ G4 | Le cycliste monte lentement la côte. | Le:d cycliste:n monte:v lentement:a
 G4 | Mon frère se lève tôt chaque matin. | Mon:d frère:n se:p lève:v tôt:adv chaque:d matin:n
 G4 | Les enfants sont très contents. | Les:d enfants:n sont:v très:adv contents:a
 G4 | Nous irons bientôt au bord de la mer. | Nous:p irons:v bientôt:adv au:d bord:n de:pr la:d mer:n
-G4 | Le chat marche silencieusement sur le toit. silencieux | Le:d chat:n marche:v silencieusement:adv sur:pr le:d toit:n silencieux:a
-G4 | Ils ont répondu poliment à la question. poli | Ils:p ont:v répondu:v poliment:adv à:pr la:d question:n poli:a
-G4 | Elle a travaillé courageusement toute la journée. courageux | Elle:p a:v travaillé:v courageusement:adv la:d journée:n courageux:a
-G4 | Nous avançons prudemment dans la nuit. prudent | Nous:p avançons:v prudemment:adv dans:pr la:d nuit:n prudent:a
+G4 | Le chat marche silencieusement sur le toit. (silencieux) | Le:d chat:n marche:v silencieusement:adv sur:pr le:d toit:n silencieux:a
+G4 | Ils ont répondu poliment à la question. (poli) | Ils:p ont:v répondu:v poliment:adv à:pr la:d question:n poli:a
+G4 | Elle a travaillé courageusement toute la journée. (courageux) | Elle:p a:v travaillé:v courageusement:adv la:d journée:n courageux:a
+G4 | Nous avançons prudemment dans la nuit. (prudent) | Nous:p avançons:v prudemment:adv dans:pr la:d nuit:n prudent:a
 G4 | Elle s’est dépêchée car elle était en retard. | Elle:p s’:p est:v dépêchée:v car:c elle:p était:v en:pr retard:n
 G4 | Nous sommes restés à la maison car il pleuvait fort. | Nous:p sommes:v restés:v à:pr la:d maison:n car:c il:p pleuvait:v fort:adv
 G4 | Mon frère aime le football mais ma sœur préfère la natation. | Mon:d frère:n aime:v le:d football:n mais:c ma:d sœur:n préfère:v la:d natation:n
@@ -653,3 +653,27 @@ G7 | Les pommes rouges sont mûres. | Les:d pommes:n rouges:a sont:v mûres:a
 G7 | Mes sœurs vont au cinéma. | Mes:d sœurs:n vont:v au:d cinéma:n
 G7 | La lettre est arrivée . | La:d lettre:n est:v arrivée:v
 G7 | Les enfants sont contents. | Les:d enfants:n sont:v contents:a
+G7 | Les jeunes chevaux galopent dans le pré. | Les:d jeunes:a chevaux:n galopent:v le:d pré:n
+G7 | Ma petite cousine arrive demain. | Ma:d petite:a cousine:n arrive:v
+G7 | Les belles roses sentent bon. | Les:d belles:a roses:n sentent:v bon:adv
+G7 | La vieille dame cherche son manteau. | La:d vieille:a dame:n cherche:v son:d manteau:n
+G7 | Les grands arbres perdent leurs feuilles. | Les:d grands:a arbres:n perdent:v leurs:d feuilles:n
+G7 | Mes nouvelles voisines jouent du piano. | Mes:d nouvelles:a voisines:n jouent:v du:d piano:n
+G7 | Les jolies fleurs décorent la table. | Les:d jolies:a fleurs:n décorent:v la:d table:n
+G7 | La vieille horloge sonne minuit. | La:d vieille:a horloge:n sonne:v minuit:n
+G7 | Les gros nuages cachent le soleil. | Les:d gros:a nuages:n cachent:v le:d soleil:n
+G7 | Ma gentille voisine arrose ses plantes. | Ma:d gentille:a voisine:n arrose:v ses:d plantes:n
+G7 | Les jeunes joueurs attachent leurs chaussures. | Les:d jeunes:a joueurs:n attachent:v leurs:d chaussures:n
+G7 | La grande sœur de Nina apprend la guitare. | La:d grande:a sœur:n Nina:n apprend:v la:d guitare:n
+G7 | Les jeunes chiens courent dehors. | Les:d jeunes:a chiens:n courent:v
+G7 | La belle robe brille au soleil. | La:d belle:a robe:n brille:v soleil:n
+G7 | Mes grandes cousines habitent en ville. | Mes:d grandes:a cousines:n habitent:v ville:n
+G7 | Les hauts arbres bougent avec le vent. | Les:d hauts:a arbres:n bougent:v le:d vent:n
+G7 | Le bon gâteau cuit dans le four. | Le:d bon:a gâteau:n cuit:v le:d four:n
+G7 | Les petites filles écoutent une histoire. | Les:d petites:a filles:n écoutent:v une:d histoire:n
+G7 | Les jolies poupées sont dans la chambre. | Les:d jolies:a poupées:n sont:v la:d chambre:n
+G7 | La grosse valise pèse dix kilos. | La:d grosse:a valise:n pèse:v kilos:n
+G7 | Mes petits cousins prennent mes jouets. | Mes:d petits:a cousins:n prennent:v mes:d jouets:n
+G7 | Les grandes tours touchent les nuages. | Les:d grandes:a tours:n touchent:v les:d nuages:n
+G7 | La soupe chaude sent bon. | La:d soupe:n chaude:a sent:v bon:adv
+G7 | Les bonbons sucrés collent aux dents. | Les:d bonbons:n sucrés:a collent:v aux:d dents:n
