@@ -74,7 +74,7 @@ Je ___ mes lacets. | hint=Avec « je » : -e. | noue | noues | nouent
 -- aide
 Les rues sont ___. | hint=Les rues : féminin pluriel. | animées | animée | animé
 Mon oncle semble ___. | hint=Mon oncle : masculin singulier. | inquiet | inquiète | inquiets
-Ces fillettes paraissent ___. | hint=Ces fillettes : féminin pluriel. | timides | timide | timidé
+Ces fillettes paraissent ___. | hint=Ces fillettes : féminin pluriel. | timides | timide | timidité
 La soupe devient ___. | hint=La soupe : féminin singulier. | froide | froid | froides
 Les chiots restent ___. | hint=Les chiots : masculin pluriel. | calmes | calme | calmé
 Ma cousine est ___. | hint=Ma cousine : féminin singulier. | courageuse | courageux | courageuses
@@ -86,7 +86,7 @@ Mes voisins sont ___. | gentils | gentil | gentilles
 Cette maison semble ___. | abandonnée | abandonné | abandonnés
 Les élèves restent ___. | silencieux | silencieuse | silencieuses
 La mer est ___. | agitée | agité | agitées
-Ces exercices paraissent ___. | faciles | facile | facilé
+Ces exercices paraissent ___. | faciles | facile | facilité
 Ma grand-mère devient ___. | âgée | âgé | âgées
 Le chemin est ___. | boueux | boueuse | boueuses
 Les cerises sont ___. | mûres | mûre | mûrs
@@ -382,17 +382,17 @@ Je ___ mon dessin. | hint=Avec « je » : -is. | réussis | réussit | réussiss
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | nous bâtissons | nous courons | nous sortons
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | ils obéissent | ils dorment | ils viennent
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | vous guérissez | vous servez | vous ouvrez
-— | ask=Avec « nous », « dormir » devient… | hint=Dormir n’est pas du 2e groupe : pas de -iss-. | nous dormons | nous dormissons
-— | ask=Avec « nous », « bâtir » devient… | hint=Bâtir est du 2e groupe : -iss-. | nous bâtissons | nous bâtons
-— | ask=Avec « nous », « sortir » devient… | hint=Sortir n’est pas du 2e groupe : pas de -iss-. | nous sortons | nous sortissons
-— | ask=Avec « nous », « obéir » devient… | hint=Obéir est du 2e groupe : -iss-. | nous obéissons | nous obéons
-— | ask=Avec « nous », « courir » devient… | hint=Courir n’est pas du 2e groupe : pas de -iss-. | nous courons | nous courissons
+nous dorm___ | ask=Complète le verbe « dormir » au présent. | fill=v | hint=Dormir n’est pas du 2e groupe : pas de -iss-. | ons | issons
+nous bât___ | ask=Complète le verbe « bâtir » au présent. | fill=v | hint=Bâtir est du 2e groupe : -iss-. | issons | ons
+nous sort___ | ask=Complète le verbe « sortir » au présent. | fill=v | hint=Sortir n’est pas du 2e groupe : pas de -iss-. | ons | issons
+nous obé___ | ask=Complète le verbe « obéir » au présent. | fill=v | hint=Obéir est du 2e groupe : -iss-. | issons | ons
+nous cour___ | ask=Complète le verbe « courir » au présent. | fill=v | hint=Courir n’est pas du 2e groupe : pas de -iss-. | ons | issons
 -- corrige
 — | salir | venir | ouvrir
 — | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous offrons : pas de -iss-. | offrir | jaunir | punir
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | elles nourrissent | elles sortent | elles courent
-— | ask=Avec « nous », « guérir » devient… | hint=Guérir est du 2e groupe : -iss-. | nous guérissons | nous guérons
-— | ask=Avec « nous », « servir » devient… | hint=Servir n’est pas du 2e groupe : pas de -iss-. | nous servons | nous servissons
+— | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | nous guérissons | nous servons | nous ouvrons
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous servons : pas de -iss-. | servir | guérir | bâtir
 — | garnir | mentir | tenir
 == Ma méthode en 4 étapes | ch | fill=v
 -- aide

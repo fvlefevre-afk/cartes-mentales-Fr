@@ -59,7 +59,7 @@ la s___ | œur | eur | our
 un b___ | œuf | euf | ouf
 un v___ | œu | eu | ou
 un n___ | œud | eud | oeu
-les ___ | œufs | eufs | oufs
+les ___fs | œu | eu | ou
 mon c___ur | œ | e | o
 ta s___ur | œ | e | o
 un ___il ouvert | œ | e | o
@@ -68,37 +68,37 @@ un nœud | ask=Quelle lettre ne s’entend pas ? | fill= | hint=nœu-d : le d es
 une œuvre | ask=Combien de lettres ? | fill= | hint=œ, u, v, r, e. | 5 | 6 | 4
 le cœur | ask=Quelles lettres sont collées ? | fill= | hint=c-œ-u-r. | o et e | e et u | u et r
 un bœuf | ask=Quelle lettre s’entend à la fin ? | fill= | hint=« bœuf » rime avec « neuf ». | f | u | aucune
-un œil | ask=Quel est le pluriel de « œil » ? | fill= | hint=C’est un pluriel irrégulier. | des yeux | des œils | des œuils
-un vœu | ask=Quel est le pluriel de « vœu » ? | fill= | hint=Comme « jeu » : x. | des vœux | des vœus | des vœu
-== Les mots à ne pas rater | ch | ask=Quel mot est bien écrit ? | hint=Ces petits mots très fréquents s’écrivent de façon surprenante. Ils sont invariables : ils ne changent jamais.
+un œil | ask=Quel est le pluriel de « œil » ? | fill= | hint=C’est un pluriel irrégulier : le mot change complètement. | des yeux | des œufs | des nœuds
+un vœu, des vœux | ask=Quelle lettre marque le pluriel ? | fill= | hint=Comme « un jeu, des jeux ». | x | u | v
+== Les mots à ne pas rater | ch | ask=Que faut-il écrire ? | hint=Ces petits mots très fréquents s’écrivent de façon surprenante. Ils sont invariables : ils ne changent jamais. | fill=hl
 -- aide
-aujourd’hui | hint=au + jour + d’ + hui. | aujourd’hui | aujourdhui | aujourd’hu
-peut-être | hint=peut + trait d’union + être. | peut-être | peut-ètre | peutêtre
-beaucoup | hint=eau, puis -coup. | beaucoup | bocoup | beaucou
-longtemps | hint=long + temps. | longtemps | lontemps | longtemp
-ensuite | hint=en + suite. | ensuite | ansuite | ensuitte
-dedans | hint=de + dans. | dedans | dedan | dedent
+aujour___ | hint=au + jour + d’ + hui. | d’hui | dui | dhui
+peut___ | hint=peut + trait d’union + être. | -être | -ètre | -étre
+b___coup | hint=eau, puis -coup. | eau | au | o
+lon___temps | hint=long + temps. | g | c | gue
+___suite | hint=en + suite. | en | an | am
+ded___ | hint=de + dans. | ans | an | ens
 -- seul
-toujours | toujours | toujour | toujoure
-presque | presque | preske | presqe
-vraiment | vraiment | vrément | vraimant
-pourtant | pourtant | pourtan | pourtent
-avant | avant | avan | avent
-après | après | aprés | aprè
-pendant | pendant | pandant | pendent
-dehors | dehors | dehor | déhors
-autour | autour | otour | autoure
-depuis | depuis | depui | depuit
-jamais | jamais | jamai | jamé
-souvent | souvent | souvant | souven
-aussi | aussi | ausi | aussit
-alors | alors | alor | alord
-puis | puis | pui | puit
-donc | donc | don | donk
-ensuite | ensuite | ansuite | ensuit
-dedans | dedans | dedan | dedent
-aujourd’hui | aujourd’hui | aujourdhui | aujour d’hui
-peut-être | peut-être | peu-être | peutétre
+toujour___ | s | t | e
+pres___ | que | ke | qe
+vraim___ | ent | ant | en
+pourt___ | ant | an | ent
+av___t | an | en | am
+apr___s | è | é | ê
+p___dant | en | an | em
+deh___ | ors | or | ort
+___tour | au | o | eau
+dep___ | uis | ui | uit
+jam___ | ais | ai | é
+souv___ | ent | ant | en
+au___i | ss | s | c
+al___ | ors | or | ort
+pu___ | is | i | it
+don___ | hint=« Je pense, … je suis. » | c | k | que
+ensui___ | te | tte | t
+d___dans | e | é | eu
+aujourd’___ | hui | ui | huit
+p___t-être | eu | e | œu
 -- corrige
 toujours | ask=Ce mot change-t-il au pluriel ? | fill= | hint=toujours garde son s. | Non : il est invariable. | Oui : il perd son s au singulier. | Oui : il prend un x.
 beaucoup | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=beau-cou-p. | p | u | c
@@ -106,35 +106,35 @@ après | ask=Quel accent y a-t-il sur le e ? | fill= | hint=La lettre se lit « 
 dehors | ask=Quelle lettre ne s’entend pas, à la fin ? | fill= | hint=de-hor-s. | s | r | h
 longtemps | ask=Quel mot s’y cache ? | fill= | hint=long + temps. | temps | tant | tante
 pendant | ask=Quelle est la fin de ce mot ? | fill= | hint=pen-dant. | -ant | -ent | -an
-== Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase et je choisis le mot bien écrit. | fill=hl
+== Le mot dans la phrase | ch | ask=Complète le mot de la phrase. | hint=Je relis toute la phrase, puis je choisis les lettres du mot. | fill=hl
 -- aide
-Il habite au ___ étage. | hint=Après le premier. | second | segond | secon
-Les vacances d’été continuent en ___. | hint=Le huitième mois. | août | oût | aoû
-Il a fait un ___ à son lacet. | hint=On l’attache. | nœud | neud | nœu
-___, il fait beau. | hint=Le jour où nous sommes. | Aujourd’hui | Aujourdhui | Aujour d’hui
-Elle est ___ malade. | hint=Ce n’est pas sûr. | peut-être | peut-ètre | peutêtre
-Ce tableau est une ___ d’art. | hint=Un travail d’artiste. | œuvre | euvre | œuvres
+Il habite au se___ond étage. | hint=Après le premier. | c | g | qu
+Les vacances d’été continuent en ao___t. | hint=Un accent circonflexe sur le u. | û | u | ù
+Il a fait un n___d à son lacet. | hint=On l’attache. | œu | eu | ue
+Aujourd___, il fait beau. | hint=Le jour où nous sommes. | ’hui | ’ui | hui
+Elle est peut-___tre malade. | hint=Ce n’est pas sûr. | ê | è | é
+Ce tableau est une ___vre d’art. | hint=Un travail d’artiste. | œu | eu | ou
 -- seul
-J’ai mal au ___. | doigt | doit | doi
-Le ___ de mon voisin a dix ans. | fils | fis | fisse
-Il fait ___ : on voit les étoiles. | nuit | nui | nuie
-Le chat dort ___ la pluie. | pendant | pandant | pendent
-Je joue ___ avec mon chien. | souvent | souvant | souven
-Il ne ment ___. | jamais | jamai | jamé
-Le cheval galope ___ du champ. | autour | otour | autoure
-Je me lave les mains ___ de manger. | avant | avan | avent
-Ma ___ lit un livre. | sœur | seur | sœure
-Le ___ laboure le champ. | bœuf | beuf | bœufe
-Une ___ ouvre la porte. | femme | fame | famme
-Bonjour, ___ ! | monsieur | messieur | mosieur
-Mon ___ bat très vite. | cœur | queur | cœure
-Il est ___ : il faut dormir. | tard | tar | tart
-J’ai ___ de travail. | beaucoup | bocoup | beaucou
-Nous sommes ___ en retard. | toujours | toujour | toujoure
-Il range ses jouets, ___ il se couche. | ensuite | ansuite | ensuit
-Il pleut : restons ___. | dedans | dedan | dedent
-J’ai ___ fini. | presque | preske | presqe
-Il fait froid ___. | dehors | dehor | déhors
+J’ai mal au doi___. | gt | t | s
+Le fi___ de mon voisin a dix ans. | ls | s | sse
+Il fait nui___ : on voit les étoiles. | t | e | s
+Le chat dort p___dant la pluie. | en | an | em
+Je joue souv___ avec mon chien. | ent | ant | en
+Il ne ment jam___. | ais | ai | é
+Le cheval galope ___tour du champ. | au | o | eau
+Je me lave les mains av___t de manger. | an | en | am
+Ma s___r lit un livre. | œu | eu | ue
+Le b___f laboure le champ. | œu | eu | ue
+Une f___e ouvre la porte. | emm | am | amm
+Bonjour, m___sieur ! | on | e | o
+Mon c___r bat très vite. | œu | eu | ue
+Il est tar___ : il faut dormir. | d | t | s
+J’ai beauc___ de travail. | oup | ou | out
+Nous sommes toujour___ en retard. | s | t | e
+Il range ses jouets, ___suite il se couche. | en | an | am
+Il pleut : restons ded___. | ans | an | ens
+J’ai pres___ fini. | que | ke | qe
+Il fait froid deh___. | ors | or | ort
 -- corrige
 Il habite au second étage. | ask=Quelle lettre se lit « g » dans « second » ? | fill= | hint=se-cond. | c | s | d
 Ce tableau est une œuvre. | ask=Quelles lettres sont collées dans « œuvre » ? | fill= | hint=œ-u-v-r-e. | o et e | u et v | r et e

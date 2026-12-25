@@ -70,35 +70,35 @@ le soleil | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=s
 la neige | ask=Quelles lettres se lisent « è » ? | fill= | hint=nei-ge. | ei | ai | è
 un chien | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=chi-en. | ien | ain | in
 le tiroir | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=ti-roir. | oir | our | eur
-== La bonne écriture | ch | ask=Quel mot est bien écrit ? | hint=Je regarde le mot dans ma tête, je pense à la série de la semaine.
+== La bonne écriture | ch | ask=Que faut-il écrire ? | hint=Je regarde le mot dans ma tête, je pense à la série de la semaine. | fill=hl
 -- aide
-le jardin | hint=Les lettres in se lisent ensemble, comme dans « matin ». | jardin | jardain | jardein
-une galette | hint=-ette, comme dans « baguette ». | galette | galète | galaite
-le couloir | hint=-oir, comme dans « miroir ». | couloir | couloire | coulouar
-le gâteau | hint=-eau, comme dans « bateau ». | gâteau | gâtau | gâto
-le printemps | hint=Au début, les lettres in se lisent ensemble. | printemps | praintemps | preintemps
-la tête | hint=ê, comme dans « fête ». | tête | tète | taite
+le lap___ | hint=Les lettres in se lisent ensemble, comme dans « matin ». | in | ain | ein
+une gal___ | hint=-ette, comme dans « baguette ». | ette | ète | aite
+le coul___ | hint=-oir, comme dans « miroir ». | oir | oire | oar
+le gât___ | hint=-eau, comme dans « bateau ». | eau | au | o
+le pr___temps | hint=Les lettres in se lisent ensemble, comme dans « lapin ». | in | ain | ein
+la t___te | hint=ê, comme dans « fête ». | ê | è | ai
 -- seul
-le voisin | voisin | voisain | voizin
-une carotte | carotte | carote | carrote
-la fourchette | fourchette | fourchète | fourchaite
-le réveil | réveil | réveille | révail
-un tiroir | tiroir | tiroire | tiroar
-un oiseau | oiseau | oisau | oizo
-le château | château | châtau | chato
-la reine | reine | raine | rène
-la forêt | forêt | foret | forai
-le pain | pain | pin | pein
-le train | train | trin | trein
-le chemin | chemin | chemain | chemein
-la chaussette | chaussette | chosette | chaussète
-la baguette | baguette | baguète | bagette
-une assiette | assiette | assiète | asiette
-le sommeil | sommeil | somail | sommeille
-le dimanche | dimanche | dimenche | dimanch
-la plante | plante | plente | plantte
-le vent | vent | vant | ven
-la chambre | chambre | chanbre | chembre
+le vois___ | in | ain | ein
+une car___ | otte | ote | aute
+la fourch___ | ette | ète | aite
+le rév___ | eil | eille | ail
+un tir___ | oir | oire | oar
+un oi___eau | s | z | ss
+le ch___teau | â | a | à
+la rei___ | ne | nne | n
+la for___ | êt | et | ai
+le p___ | ain | in | ein
+un cop___ | ain | in | ein
+le chem___ | in | ain | ein
+la chau___ette | ss | s | c
+la bagu___ | ette | ète | aite
+une assi___ | ette | ète | aite
+le so___eil | mm | m | n
+le dim___che | an | en | am
+la pl___te | an | en | am
+le v___t | en | an | em
+la ch___bre | am | an | em
 -- corrige
 la maison | ask=Pourquoi « ai » ? | fill= | hint=mai-son. | ai se lit « è » dans ce mot : je le mémorise. | ai se lit toujours « a ». | On écrit toujours ai.
 un bateau | ask=Pourquoi « eau » ? | fill= | hint=ba-teau. | eau se lit « o » à la fin de ce mot. | eau se lit toujours « é ». | On écrit toujours o.
@@ -106,35 +106,35 @@ le soleil | ask=Pourquoi « -eil » ? | fill= | hint=le soleil. | C’est un nom
 le miroir | ask=Pourquoi « -oir » ? | fill= | hint=le miroir. | C’est un nom d’objet en -oir. | On écrit toujours -oire. | C’est un verbe.
 la galette | ask=Pourquoi « -ette » ? | fill= | hint=ga-lette. | Beaucoup de noms finissent par -ette. | On écrit toujours -ète. | C’est un verbe.
 la chambre | ask=Pourquoi « am » ? | fill= | hint=cham-bre. | Devant b, on écrit m. | Devant b, on écrit n. | On écrit toujours an.
-== Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase, puis je choisis le mot bien écrit qui a du sens. | fill=hl
+== Le mot dans la phrase | ch | ask=Complète le mot de la phrase. | hint=Je relis toute la phrase, puis je choisis les lettres du mot. | fill=hl
 -- aide
-Le ___ aboie dans le jardin. | hint=Il garde la maison. | chien | chein | chat
-Je dors dans ma ___. | hint=C’est une pièce de la maison. | chambre | chanbre | cuisine
-Le ___ brille dans le ciel. | hint=Il fait jour. | soleil | soleille | bateau
-Il fait ___ en été. | hint=Le contraire de froid. | chaud | chau | jaune
-Le ___ vole au-dessus de l’arbre. | hint=Il a des plumes. | oiseau | oiseaux | oisau
-Je range mes chaussettes dans le ___. | hint=Il s’ouvre et se ferme dans la commode. | tiroir | tiroire | miroir
+Le ch___ aboie dans le jardin. | hint=Il garde la maison. | ien | ein | ain
+Je dors dans ma ch___bre. | hint=C’est une pièce de la maison. | am | an | em
+Le sol___ brille dans le ciel. | hint=Un nom masculin, comme « réveil ». | eil | eille | ail
+Il fait ch___d en été. | hint=Le contraire de froid. | au | eau | o
+L’ois___ vole au-dessus de l’arbre. | hint=Il a des plumes. | eau | au | o
+Je range mes chaussettes dans le tir___. | hint=Il s’ouvre et se ferme dans la commode. | oir | oire | oar
 -- seul
-Le ___ arrive en gare. | train | trin | pain
-Le ___ sonne à sept heures. | réveil | réveille | soleil
-Je coupe ma viande avec un ___. | couteau | coutau | château
-Le roi et la ___ habitent un château. | reine | raine | neige
-Le ___ mange une carotte. | lapin | lapain | jardin
-Je me regarde dans le ___. | miroir | miroire | tiroir
-La ___ tombe en hiver. | neige | naige | reine
-Je bois dans une tasse et je mange dans une ___. | assiette | assiète | baguette
-Mon ___ habite à côté de chez moi. | voisin | voisain | chemin
-Le ___ souffle fort. | vent | vant | dent
-Le ___ est un jour sans école. | dimanche | dimenche | vendredi
-J’ai mangé une ___ des rois. | galette | galète | carotte
-Il fait encore nuit le ___. | matin | matain | lapin
-Le bébé a une petite ___ de lait. | dent | dant | vent
-Je prends le ___ pour aller à l’école. | chemin | chemain | jardin
-Le boulanger vend du ___. | pain | pin | train
-Je mets mes ___ à mes pieds. | chaussettes | chossettes | assiettes
-Le ___ est jaune. | soleil | soleille | réveil
-Papa a beaucoup de ___ au bureau. | travail | travaille | portail
-Nous fêtons ton anniversaire : c’est la ___. | fête | faite | tête
+Le tr___ arrive en gare. | ain | in | ein
+Le rév___ sonne à sept heures. | eil | eille | ail
+Je coupe ma viande avec un cout___. | eau | au | o
+Le roi et la r___ne habitent un château. | ei | ai | è
+Le lap___ mange une carotte. | in | ain | ein
+Je me regarde dans le mir___. | oir | oire | oar
+La n___ge tombe en hiver. | ei | ai | è
+Je bois dans une tasse et je mange dans une assi___. | ette | ète | aite
+Mon vois___ habite à côté de chez moi. | in | ain | ein
+Le v___t souffle fort. | en | an | em
+Le dim___che est un jour sans école. | an | en | am
+J’ai mangé une gal___ des rois. | ette | ète | aite
+Il fait encore nuit le mat___. | in | ain | ein
+Le bébé a une petite d___t de lait. | en | an | em
+Je prends le chem___ pour aller à l’école. | in | ain | ein
+Le boulanger vend du p___. | ain | in | ein
+Je mets mes ch___ssettes à mes pieds. | au | o | eau
+Le sol___ est jaune. | eil | eille | ail
+Papa a beaucoup de trav___ au bureau. | ail | aille | eil
+Nous fêtons ton anniversaire : c’est la f___te. | ê | è | ai
 -- corrige
 Le chien dort. | ask=Pourquoi « chien » s’écrit-il « ien » ? | fill= | hint=chi-en. | Les lettres ien se lisent ensemble : je le mémorise. | On écrit toujours ein. | ien se lit « an ».
 Il fait chaud. | ask=Quelles lettres se lisent « o » dans « chaud » ? | fill= | hint=ch-au-d. | au | eau | o

@@ -60,7 +60,7 @@ la man___ | œuvre | euvre | ouvre
 la ranc___ | œur | eur | our
 un n___ | œud | eud | oeu
 le ch___ | œur | eur | our
-des ___ | œufs | eufs | oufs
+des ___fs | œu | eu | ou
 un c___ | œur | eur | our
 une é___ | cœurante | cheurante | queurante
 -- corrige
@@ -70,35 +70,35 @@ une manœuvre | ask=Quelles lettres sont collées ? | fill= | hint=man-œu-vre. 
 la rancœur | ask=Combien de syllabes ? | fill= | hint=ran-cœur. | 2 | 3 | 1
 un nœud | ask=Quelle lettre ne s’entend pas ? | fill= | hint=nœu-d. | d | n | u
 le chœur | ask=Que veut dire ce mot ? | fill= | hint=On y chante. | un groupe de chanteurs | l’organe qui bat | un gâteau
-== Les mots invariables | ch | ask=Quel mot est bien écrit ? | hint=Ces mots ne changent jamais : ni s au pluriel, ni e au féminin. Je les apprends un par un.
+== Les mots invariables | ch | ask=Que faut-il écrire ? | hint=Ces mots ne changent jamais : ni s au pluriel, ni e au féminin. Je les apprends un par un. | fill=hl
 -- aide
-lorsque | hint=lors + que. | lorsque | lorske | lorsqe
-cependant | hint=ce + pendant. | cependant | sependant | cependent
-volontiers | hint=Un s à la fin, toujours. | volontiers | volontier | vollontiers
-davantage | hint=d + avantage, collés. | davantage | davantâge | davantages
-néanmoins | hint=néan + moins. | néanmoins | néamoins | néanmoin
-quelquefois | hint=quelque + fois, collés. | quelquefois | quelquefoi | quelqefois
+lors___ | hint=lors + que. | que | ke | qe
+cepend___ | hint=ce + pendant. | ant | ent | an
+volonti___ | hint=Un s à la fin, toujours. | ers | er | ié
+dav___tage | hint=d + avantage, collés. | an | en | am
+néanm___ | hint=néan + moins. | oins | oin | oint
+quelque___ | hint=quelque + fois, collés. | fois | foi | foie
 -- seul
-parmi | parmi | parmis | parmit
-auparavant | auparavant | auparavent | au paravant
-désormais | désormais | désormai | dèsormais
-quelqu’un | quelqu’un | quelquun | quelqu’uns
-parfois | parfois | parfoi | par fois
-bientôt | bientôt | bientot | bientôs
-cependant | cependant | sependant | cependent
-lorsque | lorsque | lorske | lorsqe
-volontiers | volontiers | volontier | vollontiers
-davantage | davantage | davantâge | davanntage
-néanmoins | néanmoins | néamoins | néanmoin
-quelquefois | quelquefois | quelquefoit | quelquesfois
-depuis | depuis | depuit | depui
-pourtant | pourtant | pourtan | pourtent
-ensuite | ensuite | ansuite | ensuitte
-autour | autour | otour | autoure
-dedans | dedans | dedan | dedent
-dehors | dehors | dehor | déhors
-toujours | toujours | toujour | toujoure
-aujourd’hui | aujourd’hui | aujourdhui | aujour d’hui
+parm___ | i | is | it
+auparav___ | ant | ent | an
+désorm___ | ais | ai | é
+quelqu___ | ’un | un | -un
+parf___ | ois | oi | oit
+bient___t | ô | o | au
+___pendant | ce | se | sse
+lor___ | sque | ske | squ
+volon___ers | ti | ci | thi
+davanta___ | ge | je | gue
+néan___oins | m | mm | n
+quel___efois | qu | k | c
+dep___ | uis | ui | uit
+pourt___ | ant | an | ent
+___suite | en | an | am
+___tour | au | o | eau
+ded___ | ans | an | ens
+deh___ | ors | or | ort
+toujour___ | s | t | e
+aujourd’___ | hui | ui | huit
 -- corrige
 volontiers | ask=Pourquoi un s à la fin ? | fill= | hint=Il est invariable. | Ce mot s’écrit toujours avec un s : je le mémorise. | C’est un pluriel. | C’est un verbe conjugué avec tu.
 parmi | ask=Ce mot prend-il un s ? | fill= | hint=parmi les élèves, parmi eux. | Non : il s’écrit toujours parmi. | Oui : devant un pluriel. | Oui : toujours.
@@ -108,7 +108,7 @@ davantage | ask=Quel mot veut dire la même chose ? | fill= | hint=J’en veux d
 désormais | ask=Quel mot veut dire la même chose ? | fill= | hint=Désormais, je travaille. | à partir de maintenant | autrefois | jamais
 == Invariable ou pas ? | ch | ask=Ce mot peut-il changer ? | hint=J’essaie de le mettre au pluriel ou au féminin, ou de le conjuguer.
 -- aide
-cependant | hint=Je ne peux pas dire « des cependants ». | Non : il est invariable. | Oui : il peut changer.
+cependant | hint=Il relie deux idées : ni pluriel, ni féminin. | Non : il est invariable. | Oui : il peut changer.
 une poêle | hint=une poêle, des poêles. | Oui : il peut changer. | Non : il est invariable.
 lorsque | hint=Il relie deux phrases et ne change pas. | Non : il est invariable. | Oui : il peut changer.
 le poignet | hint=le poignet, les poignets. | Oui : il peut changer. | Non : il est invariable.

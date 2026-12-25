@@ -111,7 +111,7 @@ un enfant sage | ask=Ici, « sage » veut dire… | obéissant | savant | lent
 
 == Un préfixe pour le contraire | ch | hint=Je pense au préfixe : in-, im-, dé-, mal-.
 -- aide
-— | ask=Le contraire de « poli » : | hint=im- devant p. | impoli | repoli | polissant
+— | ask=Le contraire de « poli » : | hint=im- devant p. | impoli | politesse | poliment
 — | ask=Le contraire de « utile » : | hint=in- : pas. | inutile | utilisé | utilité
 — | ask=Le contraire de « plier » : | hint=dé- : le contraire. | déplier | replier | pliage
 — | ask=Le contraire de « adroit » : | hint=mal- : pas. | maladroit | adresse | droitier

@@ -396,40 +396,40 @@ ch: Les élèves écoutent attentivement. | ask=Quel mot est l’adverbe ? | att
 ch: Le soleil brille aujourd’hui. | ask=Quel mot est l’adverbe ? | aujourd’hui | soleil | brille
 == Des adverbes en -ment | ch | ask=Je forme l’adverbe : | fill=circ | hint=J’ajoute -ment à l’adjectif au féminin.
 -- aide
-sage → ___ | hint=« sage » finit déjà par e : j’ajoute -ment. | sagement | sageement | sages
-heureux → ___ | hint=Au féminin, « heureux » devient « heureuse » ; puis l’adverbe est « heureusement ». | heureusement | heureuxment | heureuse
-fier → ___ | hint=Au féminin, « fier » devient « fière » ; puis l’adverbe est « fièrement ». | fièrement | fierment | fière
-sérieux → ___ | hint=Au féminin, « sérieux » devient « sérieuse » ; puis l’adverbe est « sérieusement ». | sérieusement | sérieuxment | sérieuse
-léger → ___ | hint=Au féminin, « léger » devient « légère » ; puis l’adverbe est « légèrement ». | légèrement | légerment | légère
-calme → ___ | hint=« calme » finit déjà par e : j’ajoute -ment. | calmement | calmment | calmes
+sage → ___ | hint=« sage » finit déjà par e : j’ajoute -ment. | sagement | sages | sagesse
+heureux → heureu___ment | hint=Au féminin, « heureux » devient « heureuse » ; puis l’adverbe est « heureusement ». | se | x
+fier → fi___ment | hint=Au féminin, « fier » devient « fière » ; puis l’adverbe est « fièrement ». | ère | er
+sérieux → sérieu___ment | hint=Au féminin, « sérieux » devient « sérieuse » ; puis l’adverbe est « sérieusement ». | se | x
+léger → lég___ment | hint=Au féminin, « léger » devient « légère » ; puis l’adverbe est « légèrement ». | ère | er
+calme → ___ | hint=« calme » finit déjà par e : j’ajoute -ment. | calmement | calmes | calmer
 -- seul
-facile → ___ | facilement | facilment | faciles
-courageux → ___ | courageusement | courageuxment | courageuse
-long → ___ | hint=Au féminin, « long » devient « longue » ; puis l’adverbe est « longuement ». | longuement | longment | longue
-fort → ___ | fortement | fortment | forte
-triste → ___ | tristement | tristment | tristes
-attentif → ___ | hint=Au féminin, « attentif » devient « attentive » ; puis l’adverbe est « attentivement ». | attentivement | attentifment | attentive
-dangereux → ___ | dangereusement | dangereuxment | dangereuse
-franc → ___ | hint=Au féminin, « franc » devient « franche » ; puis l’adverbe est « franchement ». | franchement | francment | franche
-naturel → ___ | hint=Au féminin, « naturel » devient « naturelle » ; puis l’adverbe est « naturellement ». | naturellement | naturelment | naturelle
-complet → ___ | hint=Au féminin, « complet » devient « complète » ; puis l’adverbe est « complètement ». | complètement | completment | complète
-silencieux → ___ | silencieusement | silencieuxment | silencieuse
-vif → ___ | hint=Au féminin, « vif » devient « vive » ; puis l’adverbe est « vivement ». | vivement | vifment | vive
-sec → ___ | hint=Au féminin, « sec » devient « sèche » ; puis l’adverbe est « sèchement ». | sèchement | secment | sèche
-nerveux → ___ | nerveusement | nerveuxment | nerveuse
-brusque → ___ | brusquement | brusqueement | brusques
-seul → ___ | seulement | seulment | seule
-cruel → ___ | hint=Au féminin, « cruel » devient « cruelle » ; puis l’adverbe est « cruellement ». | cruellement | cruelment | cruelle
-premier → ___ | hint=Au féminin, « premier » devient « première » ; puis l’adverbe est « premièrement ». | premièrement | premierment | première
-vrai → ___ | hint=Après une voyelle, j’ajoute -ment directement au masculin : vraiment. | vraiment | vraiement | vraie
-poli → ___ | hint=Après une voyelle, j’ajoute -ment directement au masculin : poliment. | poliment | poliement | polie
+facile → ___ | facilement | faciles | facilité
+courageux → courageu___ment | se | x
+long → lon___ment | hint=Au féminin, « long » devient « longue » ; puis l’adverbe est « longuement ». | gue | g
+fort → for___ment | te | t
+triste → ___ | tristement | tristes | tristesse
+attentif → attenti___ment | hint=Au féminin, « attentif » devient « attentive » ; puis l’adverbe est « attentivement ». | ve | f
+dangereux → dangereu___ment | se | x
+franc → fran___ment | hint=Au féminin, « franc » devient « franche » ; puis l’adverbe est « franchement ». | che | c
+naturel → nature___ment | hint=Au féminin, « naturel » devient « naturelle » ; puis l’adverbe est « naturellement ». | lle | l
+complet → compl___ment | hint=Au féminin, « complet » devient « complète » ; puis l’adverbe est « complètement ». | ète | et
+silencieux → silencieu___ment | se | x
+vif → vi___ment | hint=Au féminin, « vif » devient « vive » ; puis l’adverbe est « vivement ». | ve | f
+sec → s___ment | hint=Au féminin, « sec » devient « sèche » ; puis l’adverbe est « sèchement ». | èche | ec
+nerveux → nerveu___ment | se | x
+brusque → ___ | brusquement | brusques | brusquer
+seul → seu___ment | le | l
+cruel → crue___ment | hint=Au féminin, « cruel » devient « cruelle » ; puis l’adverbe est « cruellement ». | lle | l
+premier → premi___ment | hint=Au féminin, « premier » devient « première » ; puis l’adverbe est « premièrement ». | ère | er
+vrai → ___ | hint=Après une voyelle, j’ajoute -ment directement au masculin : vraiment. | vraiment | vraie | vérité
+poli → ___ | hint=Après une voyelle, j’ajoute -ment directement au masculin : poliment. | poliment | polie | politesse
 -- corrige
-tendre → ___ | tendrement | tendrment | tendres
-affreux → ___ | hint=Au féminin, « affreux » devient « affreuse » ; puis l’adverbe est « affreusement ». | affreusement | affreuxment | affreuse
-discret → ___ | hint=Au féminin, « discret » devient « discrète » ; puis l’adverbe est « discrètement ». | discrètement | discretment | discrète
-large → ___ | largement | largment | larges
-amical → ___ | hint=Au féminin, « amical » devient « amicale » ; puis l’adverbe est « amicalement ». | amicalement | amicalment | amicale
-généreux → ___ | hint=Au féminin, « généreux » devient « généreuse » ; puis l’adverbe est « généreusement ». | généreusement | généreuxment | généreuse
+tendre → ___ | tendrement | tendres | tendresse
+affreux → ___ | hint=Au féminin, « affreux » devient « affreuse » ; puis l’adverbe est « affreusement ». | affreusement | affreuse | affreux
+discret → ___ | hint=Au féminin, « discret » devient « discrète » ; puis l’adverbe est « discrètement ». | discrètement | discrète | discret
+large → ___ | largement | larges | largeur
+amical → ___ | hint=Au féminin, « amical » devient « amicale » ; puis l’adverbe est « amicalement ». | amicalement | amicale | amical
+généreux → ___ | hint=Au féminin, « généreux » devient « généreuse » ; puis l’adverbe est « généreusement ». | généreusement | généreuse | généreux
 == Les mots qui relient | ch | fill=circ
 -- aide
 Je prends mon manteau ___ il fait froid. | hint=Il donne la cause. | car | mais | ou

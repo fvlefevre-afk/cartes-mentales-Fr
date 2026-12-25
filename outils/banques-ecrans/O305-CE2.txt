@@ -51,8 +51,8 @@ un b___uf | œ | o | e
 ton v___u le plus cher | œ | o | e
 le c___ | œur | eur | oeur
 ma s___ | œur | eur | our
-un ___ | œuf | euf | ouf
-un ___ | œil | euil | oeil
+un ___f | œu | eu | ou
+un œ___ | il | ille | ile
 un b___ | œuf | euf | ouf
 un v___ | œu | eu | ou
 des ___ufs | œ | e | o
@@ -70,35 +70,35 @@ un œuf | ask=Quelle lettre est au début ? | fill= | hint=Elle est collée. | �
 un œil | ask=Quelle lettre est au début ? | fill= | hint=Elle est collée. | œ | e | i
 un bœuf | ask=Quelles lettres se lisent ensemble, au milieu ? | fill= | hint=b-œu-f. | œu | eu | ou
 un vœu | ask=Quelles lettres se lisent ensemble, à la fin ? | fill= | hint=v-œu. | œu | eu | ou
-== Je les écris de mémoire | ch | ask=Quel mot est bien écrit ? | hint=Je regarde le mot dans ma tête : ces mots ne suivent pas de règle.
+== Je les écris de mémoire | ch | ask=Que faut-il écrire ? | hint=Je regarde le mot dans ma tête : ces mots ne suivent pas de règle. | fill=hl
 -- aide
-une femme | hint=La lettre e se lit « a », puis il y a deux m. | femme | fame | famme
-monsieur | hint=mon se lit « me », comme dans « melon ». | monsieur | messieur | mosieur
-toujours | hint=Un s à la fin, même avec un seul jour. | toujours | toujour | toujoure
-beaucoup | hint=eau, puis -coup. | beaucoup | bocoup | beaucou
-longtemps | hint=long + temps. | longtemps | lontemps | longtemp
-presque | hint=pres + que. | presque | preske | presqe
+une f___e | hint=La lettre e se lit « a », puis il y a deux m. | emm | am | amm
+m___sieur | hint=Ces lettres se lisent « e », comme dans « melon ». | on | e | o
+toujo___ | hint=Un s à la fin, même avec un seul jour. | urs | ur | ure
+b___coup | hint=Trois lettres se lisent « o ». | eau | au | o
+lon___temps | hint=long + temps. | g | c | gue
+pres___ | hint=pres + que. | que | ke | qe
 -- seul
-la femme | femme | fame | famme
-monsieur | monsieur | messieur | mosieur
-sept | sept | sète | set
-le temps | temps | tant | temp
-un doigt | doigt | doit | doi
-le fils | fils | fisse | fis
-un pied | pied | pié | piet
-la nuit | nuit | nui | nuie
-le dos | dos | do | dot
-gros | gros | gro | grot
-le bras | bras | bra | brat
-tard | tard | tar | tart
-toujours | toujours | toujour | toujoure
-beaucoup | beaucoup | bocoup | beaucou
-presque | presque | preske | presqe
-longtemps | longtemps | lontemps | longtemp
-vraiment | vraiment | vrément | vraimant
-pourtant | pourtant | pourtan | pourtent
-le cœur | cœur | queur | cœure
-ma sœur | sœur | seur | sœure
+la fe___e | mm | m | nn
+monsi___ | eur | eure | eu
+s___t (6 + 1) | ep | è | et
+le t___ps | em | en | am
+un d___gt | oi | oua | oe
+le fi___ | ls | s | sse
+un pi___ | ed | é | er
+la n___t | ui | uie | oui
+le d___ | os | o | ot
+gr___ | os | o | ot
+le br___ | as | a | at
+t___ | hint=Le contraire de « tôt ». | ard | ar | art
+touj___rs | ou | o | u
+beau___ | coup | cou | cout
+pres___e | qu | k | c
+longt___ | emps | emp | ant
+vr___ment | ai | é | è
+pourt___ | ant | an | ent
+le c___r | œu | eu | ue
+ma s___r | œu | eu | ue
 -- corrige
 une femme | ask=Pourquoi faut-il l’apprendre par cœur ? | fill= | hint=« femme » rime avec « dame ». | La lettre e se lit « a » : c’est irrégulier. | La lettre e se lit toujours « a ». | C’est un mot de la même famille que « fumer ».
 toujours | ask=Ce mot change-t-il ? | fill= | hint=toujours, avec un s, toujours pareil. | Non : il est invariable, il garde son s. | Oui : il prend un s au pluriel. | Oui : il change avec la personne.
@@ -106,35 +106,35 @@ sept | ask=Quelle lettre ne s’entend pas ? | fill= | hint=« sept » rime avec
 monsieur | ask=Comment se lit « mon » dans ce mot ? | fill= | hint=« monsieur » commence comme « melon ». | comme « me » | comme « mon » | comme « ma »
 beaucoup | ask=Quelles lettres se lisent « o » ? | fill= | hint=b-eau-coup. | eau | au | o
 le temps | ask=Quelles lettres ne s’entendent pas ? | fill= | hint=t-em-p-s. | p et s | e et m | t et e
-== Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase et je choisis le mot bien écrit. | fill=hl
+== Le mot dans la phrase | ch | ask=Complète le mot de la phrase. | hint=Je relis toute la phrase, puis je choisis les lettres du mot. | fill=hl
 -- aide
-J’ai mal au ___. | hint=Il est au bout de la main. | doigt | doit | doi
-Il fait ___ : le soleil est couché. | hint=Le contraire de « jour ». | nuit | nui | nuie
-Ma ___ a deux ans de plus que moi. | hint=Elle est de ma famille. | sœur | seur | sœure
-Le chat a ___ vies, dit-on. | hint=Après six. | sept | set | sète
-Je mange un ___ à la coque. | hint=La poule le pond. | œuf | euf | œufe
-Il est ___ : je vais me coucher. | hint=Le contraire de « tôt ». | tard | tar | tart
+J’ai mal au doi___. | hint=Il est au bout de la main. | gt | t | s
+Il fait nui___ : le soleil est couché. | hint=Le contraire de « jour ». | t | e | s
+Ma s___r a deux ans de plus que moi. | hint=Elle est de ma famille. | œu | eu | ue
+Le chat a se___t vies, dit-on. | hint=Après six. | p | t | b
+Je mange un ___uf à la coque. | hint=La poule le pond. | œ | e | o
+Il est tar___ : je vais me coucher. | hint=Le contraire de « tôt ». | d | t | s
 -- seul
-Je porte mon sac sur le ___. | dos | do | dot
-Un éléphant est très ___. | gros | gro | grot
-Je lève le ___ pour parler. | bras | bra | brat
-Je mets ma chaussure au ___. | pied | pié | piet
-Bonjour, ___ le directeur ! | monsieur | messieur | mosieur
-Cette ___ est ma maîtresse. | femme | fame | famme
-J’ai ___ de livres. | beaucoup | bocoup | beaucou
-Le ___ du boulanger l’aide au travail. | fils | fis | fisse
-Mon ___ bat vite quand je cours. | cœur | queur | cœure
-Le ___ tire la charrue. | bœuf | beuf | bœufe
-Je fais un ___ avant de souffler les bougies. | vœu | veu | vœux
-Il ferme un ___ pour viser. | œil | euil | œille
-Je me lève ___ à sept heures. | toujours | toujour | toujoure
-Il fait beau ___. | temps | tant | temp
-J’ai ___ fini mon dessin. | presque | preske | presqe
-Nous avons joué ___. | longtemps | lontemps | longtemp
-Ce gâteau est ___ bon. | vraiment | vrément | vraimant
-Il pleut, ___ je sors. | pourtant | pourtan | pourtent
-Le soir, je rentre ___. | tard | tar | tart
-Une ___ et un homme marchent. | femme | famme | fame
+Je porte mon sac sur le do___. | s | t | x
+Un éléphant est très gro___. | s | t | x
+Je lève le bra___ pour parler. | s | t | x
+Je mets ma chaussure au pie___. | d | t | s
+Bonjour, m___sieur le directeur ! | on | e | o
+Cette f___e est ma maîtresse. | emm | am | amm
+J’ai beauc___ de livres. | oup | ou | out
+Le fi___ du boulanger l’aide au travail. | ls | s | sse
+Mon c___r bat vite quand je cours. | œu | eu | ue
+Le b___f tire la charrue. | œu | eu | ue
+Je fais un v___ avant de souffler les bougies. | œu | eu | eut
+Il ferme un ___il pour viser. | œ | e | eu
+Je me lève toujour___ à sept heures. | s | t | e
+Il fait beau tem___s. | p | b | t
+J’ai pres___ fini mon dessin. | que | ke | qe
+Nous avons joué lon___temps. | g | c | gue
+Ce gâteau est vraim___ bon. | ent | ant | en
+Il pleut, pourt___ je sors. | ant | an | ent
+Le soir, je rentre tar___. | d | t | s
+Une fe___e et un homme marchent. | mm | m | nn
 -- corrige
 J’ai sept ans. | ask=Pourquoi « sept » a-t-il un p ? | fill= | hint=On ne l’entend pas. | C’est un mot irrégulier : je le mémorise. | Le p s’entend. | Tous les nombres ont un p.
 Il fait nuit. | ask=Pourquoi un t à la fin de « nuit » ? | fill= | hint=On pense à « nuitée ». | Le t ne s’entend pas, mais il est là. | Le t s’entend. | C’est un verbe.
