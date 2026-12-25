@@ -35,79 +35,79 @@
 — | ask=Que veut dire « être rouge comme une tomate » ? | devenir tout rouge de honte | aimer les tomates | avoir chaud au soleil
 — | ask=Que veut dire « être léger comme une plume » ? | ne pas peser lourd | avoir des plumes | voler
 
-== Avec les copains | ch | hint=Je me demande : c’est pour de vrai ?
+== Pour de vrai ou façon de parler ? | ch | ask=Pour de vrai ou une façon de parler ? | hint=Est-ce que ça se passe pour de vrai ?
 -- aide
-— | ask=Quel mot dit-on avec les copains : la peur ou la trouille ? | hint=« la trouille » : un mot qu’on dit avec les copains. | la trouille | la peur
-— | ask=Quel mot dit-on avec les copains : une bagnole ou une voiture ? | hint=« une bagnole » : un mot qu’on dit avec les copains. | une bagnole | une voiture
-— | ask=Quel mot dit-on avec les copains : un bouquin ou un livre ? | hint=« un bouquin » : un mot qu’on dit avec les copains. | un bouquin | un livre
-— | ask=Quel mot dit-on avec les copains : un enfant ou un gamin ? | hint=« un gamin » : un mot qu’on dit avec les copains. | un gamin | un enfant
-— | ask=Quel mot dit-on avec les copains : embêter ou enquiquiner ? | hint=« enquiquiner » : un mot qu’on dit avec les copains. | enquiquiner | embêter
-— | ask=Quel mot dit-on avec les copains : le boulot ou le travail ? | hint=« le boulot » : un mot qu’on dit avec les copains. | le boulot | le travail
+Tom a un poil dans la main. | hint=Non, ça ne se passe pas pour de vrai : c’est une image. | une façon de parler | pour de vrai
+Il pleut. | hint=Oui, ça se passe pour de vrai. | pour de vrai | une façon de parler
+Papa est fort comme un lion. | hint=Non, ça ne se passe pas pour de vrai : c’est une image. | une façon de parler | pour de vrai
+Mon chat a quatre pattes. | hint=Oui, ça se passe pour de vrai. | pour de vrai | une façon de parler
+La tomate est rouge. | hint=Oui, ça se passe pour de vrai. | pour de vrai | une façon de parler
+Il est têtu comme une mule. | hint=Non, ça ne se passe pas pour de vrai : c’est une image. | une façon de parler | pour de vrai
 -- seul
-— | ask=Quel mot dit-on avec les copains : des chaussures ou des godasses ? | des godasses | des chaussures
-— | ask=Quel mot dit-on avec les copains : la caboche ou la tête ? | la caboche | la tête
-— | ask=Quel mot dit-on avec les copains : des fringues ou des vêtements ? | des fringues | des vêtements
-— | ask=Quel mot dit-on avec les copains : se dépêcher ou se grouiller ? | se grouiller | se dépêcher
-— | ask=Quel mot dit-on avec les copains : dormir ou roupiller ? | roupiller | dormir
-— | ask=Quel mot dit-on avec les copains : une baraque ou une maison ? | une baraque | une maison
-— | ask=Quel mot dit-on avec les copains : un ami ou un pote ? | un pote | un ami
-— | ask=Quel mot dit-on avec les copains : bosser ou travailler ? | bosser | travailler
-— | ask=Quel mot dit-on avec les copains : être crevé ou être fatigué ? | être crevé | être fatigué
-— | ask=Quel mot dit-on avec les copains : la bouffe ou la nourriture ? | la bouffe | la nourriture
-— | ask=Quel mot dit-on avec les copains : beaucoup ou vachement ? | vachement | beaucoup
-— | ask=Quel mot dit-on avec les copains : avoir les jetons ou avoir peur ? | avoir les jetons | avoir peur
-— | ask=Quel mot dit-on avec les copains : le nez ou le pif ? | le pif | le nez
-— | ask=Quel mot dit-on avec les copains : un frangin ou un frère ? | un frangin | un frère
-— | ask=Quel mot dit-on avec les copains : une frangine ou une sœur ? | une frangine | une sœur
-— | ask=Quel mot dit-on avec les copains : piquer ou voler ? | piquer | voler
-— | ask=Quel mot dit-on avec les copains : la flotte ou l’eau ? | la flotte | l’eau
-— | ask=Quel mot dit-on avec les copains : se casser la figure ou tomber ? | se casser la figure | tomber
-— | ask=Quel mot dit-on avec les copains : la bouille ou le visage ? | la bouille | le visage
-— | ask=Quel mot dit-on avec les copains : partir ou se tirer ? | se tirer | partir
+Le loup vit dans la forêt. | pour de vrai | une façon de parler
+Papi ronfle comme un tracteur. | une façon de parler | pour de vrai
+Il mange comme un ogre. | une façon de parler | pour de vrai
+Mon frère est une vraie pie. | une façon de parler | pour de vrai
+Le poisson nage dans la mare. | pour de vrai | une façon de parler
+Papa coupe le pain. | pour de vrai | une façon de parler
+Elle est sage comme une image. | une façon de parler | pour de vrai
+Le nuage est gris. | pour de vrai | une façon de parler
+Léa a la tête dans les nuages. | une façon de parler | pour de vrai
+Le lion dort à l’ombre. | pour de vrai | une façon de parler
+Léa court vite. | pour de vrai | une façon de parler
+Mamie se lave les doigts. | pour de vrai | une façon de parler
+Le chat a faim. | pour de vrai | une façon de parler
+Mamie a des doigts de fée. | une façon de parler | pour de vrai
+Elle a les yeux plus gros que le ventre. | une façon de parler | pour de vrai
+Papa dort comme un loir. | une façon de parler | pour de vrai
+Tom lave ses mains. | pour de vrai | une façon de parler
+Tom nage comme un poisson. | une façon de parler | pour de vrai
+Léo dort comme une marmotte. | une façon de parler | pour de vrai
+Léa file comme une fusée. | une façon de parler | pour de vrai
 -- corrige
-— | ask=Quel mot dit-on avec les copains : une bécane ou une moto ? | une bécane | une moto
-— | ask=Quel mot dit-on avec les copains : c’est trop cool ou c’est très bien ? | c’est trop cool | c’est très bien
-— | ask=Quel mot dit-on avec les copains : les guibolles ou les jambes ? | les guibolles | les jambes
-— | ask=Quel mot dit-on avec les copains : regarder ou zieuter ? | zieuter | regarder
-— | ask=Quel mot dit-on avec les copains : la bouche ou le bec ? | le bec | la bouche
-— | ask=Quel mot dit-on avec les copains : un chien ou un toutou ? | un toutou | un chien
+La mule porte un sac. | pour de vrai | une façon de parler
+Il a avalé sa langue. | une façon de parler | pour de vrai
+Papa a un chat dans la gorge. | une façon de parler | pour de vrai
+Mamie a les cheveux blancs. | pour de vrai | une façon de parler
+Le lion est un animal. | pour de vrai | une façon de parler
+Léa regarde une image. | pour de vrai | une façon de parler
 
-== En classe | ch | hint=Je me demande : c’est pour de vrai ?
+== Un mot, deux sens | ch | hint=Je lis toute la phrase : elle m’aide.
 -- aide
-— | ask=En classe, tu dis : un chien ou un toutou ? | hint=En classe, je parle bien : « un chien ». | un chien | un toutou
-— | ask=En classe, tu dis : la bouche ou le bec ? | hint=En classe, je parle bien : « la bouche ». | la bouche | le bec
-— | ask=En classe, tu dis : regarder ou zieuter ? | hint=En classe, je parle bien : « regarder ». | regarder | zieuter
-— | ask=En classe, tu dis : les guibolles ou les jambes ? | hint=En classe, je parle bien : « les jambes ». | les jambes | les guibolles
-— | ask=En classe, tu dis : c’est trop cool ou c’est très bien ? | hint=En classe, je parle bien : « c’est très bien ». | c’est très bien | c’est trop cool
-— | ask=En classe, tu dis : une bécane ou une moto ? | hint=En classe, je parle bien : « une moto ». | une moto | une bécane
+La poule a deux ailes. | ask=Que veut dire « ailes » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | sur un animal | sur un avion
+Nina parle une autre langue. | ask=Que veut dire « langue » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | ce que l’on parle | dans la bouche
+Il y a une pile de livres. | ask=Que veut dire « pile » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | un tas | pour faire marcher un objet
+Le peigne a perdu une dent. | ask=Que veut dire « dent » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | sur un peigne | dans la bouche
+Le tableau est au musée. | ask=Que veut dire « tableau » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | une peinture | pour écrire en classe
+La tour du château est haute. | ask=Que veut dire « tour » ici ? | hint=Je lis toute la phrase et je pense à ce qui se passe. | un grand bâtiment | quand on joue
 -- seul
-— | ask=En classe, tu dis : partir ou se tirer ? | partir | se tirer
-— | ask=En classe, tu dis : la bouille ou le visage ? | le visage | la bouille
-— | ask=En classe, tu dis : se casser la figure ou tomber ? | tomber | se casser la figure
-— | ask=En classe, tu dis : la flotte ou l’eau ? | l’eau | la flotte
-— | ask=En classe, tu dis : piquer ou voler ? | voler | piquer
-— | ask=En classe, tu dis : une frangine ou une sœur ? | une sœur | une frangine
-— | ask=En classe, tu dis : un frangin ou un frère ? | un frère | un frangin
-— | ask=En classe, tu dis : le nez ou le pif ? | le nez | le pif
-— | ask=En classe, tu dis : avoir les jetons ou avoir peur ? | avoir peur | avoir les jetons
-— | ask=En classe, tu dis : beaucoup ou vachement ? | beaucoup | vachement
-— | ask=En classe, tu dis : la bouffe ou la nourriture ? | la nourriture | la bouffe
-— | ask=En classe, tu dis : être crevé ou être fatigué ? | être fatigué | être crevé
-— | ask=En classe, tu dis : bosser ou travailler ? | travailler | bosser
-— | ask=En classe, tu dis : un ami ou un pote ? | un ami | un pote
-— | ask=En classe, tu dis : une baraque ou une maison ? | une maison | une baraque
-— | ask=En classe, tu dis : dormir ou roupiller ? | dormir | roupiller
-— | ask=En classe, tu dis : se dépêcher ou se grouiller ? | se dépêcher | se grouiller
-— | ask=En classe, tu dis : des fringues ou des vêtements ? | des vêtements | des fringues
-— | ask=En classe, tu dis : la caboche ou la tête ? | la tête | la caboche
-— | ask=En classe, tu dis : des chaussures ou des godasses ? | des chaussures | des godasses
+La vitre est en verre. | ask=Que veut dire « verre » ici ? | la matière | pour boire
+Je dessine sur une feuille. | ask=Que veut dire « feuille » ici ? | en papier | sur la plante
+La dent de Léo bouge. | ask=Que veut dire « dent » ici ? | dans la bouche | sur un peigne
+La feuille tombe de l’arbre. | ask=Que veut dire « feuille » ici ? | sur la plante | en papier
+Le chat tire la langue. | ask=Que veut dire « langue » ici ? | dans la bouche | ce que l’on parle
+Mon pull est rose. | ask=Que veut dire « rose » ici ? | la couleur | la fleur
+Je mange une glace à la fraise. | ask=Que veut dire « glace » ici ? | à manger | l’eau gelée de la mare
+C’est à ton tour de jouer. | ask=Que veut dire « tour » ici ? | quand on joue | un grand bâtiment
+La première lettre de mon prénom. | ask=Que veut dire « lettre » ici ? | un signe de l’alphabet | un message
+J’écris une lettre à mamie. | ask=Que veut dire « lettre » ici ? | un message | un signe de l’alphabet
+Je mets une pile dans la lampe. | ask=Que veut dire « pile » ici ? | pour faire marcher un objet | un tas
+Mon lit est en bois. | ask=Que veut dire « bois » ici ? | la matière du lit | une petite forêt
+Nous jouons avec des cartes. | ask=Que veut dire « cartes » ici ? | pour jouer | pour trouver sa route
+Papa sent une jolie rose. | ask=Que veut dire « rose » ici ? | la fleur | la couleur
+Le pilote regarde les ailes. | ask=Que veut dire « ailes » ici ? | sur un avion | sur un animal
+Le pied de la table est cassé. | ask=Que veut dire « pied » ici ? | le bas de la table | une partie du corps
+Tom met son pied dans la botte. | ask=Que veut dire « pied » ici ? | une partie du corps | le bas de la table
+Il manque un bouton à ma veste. | ask=Que veut dire « bouton » ici ? | pour fermer un vêtement | pour allumer
+Je clique avec la souris. | ask=Que veut dire « souris » ici ? | l’objet de l’ordinateur | l’animal
+Papa regarde la carte sur la route. | ask=Que veut dire « carte » ici ? | pour trouver sa route | pour jouer
 -- corrige
-— | ask=En classe, tu dis : le boulot ou le travail ? | le travail | le boulot
-— | ask=En classe, tu dis : embêter ou enquiquiner ? | embêter | enquiquiner
-— | ask=En classe, tu dis : un enfant ou un gamin ? | un enfant | un gamin
-— | ask=En classe, tu dis : un bouquin ou un livre ? | un livre | un bouquin
-— | ask=En classe, tu dis : une bagnole ou une voiture ? | une voiture | une bagnole
-— | ask=En classe, tu dis : la peur ou la trouille ? | la peur | la trouille
+La maîtresse écrit sur le tableau. | ask=Que veut dire « tableau » ici ? | pour écrire en classe | une peinture
+Il y a de la glace sur la mare. | ask=Que veut dire « glace » ici ? | l’eau gelée | à manger
+Je bois dans un verre. | ask=Que veut dire « verre » ici ? | pour boire | la matière de la vitre
+La souris mange du fromage. | ask=Que veut dire « souris » ici ? | l’animal | l’objet de l’ordinateur
+Nous marchons dans le bois. | ask=Que veut dire « bois » ici ? | une petite forêt | la matière du lit
+J’appuie sur le bouton de la lampe. | ask=Que veut dire « bouton » ici ? | pour allumer | pour fermer un vêtement
 
 == Je m’entraîne encore | ch | hint=Je me demande : c’est pour de vrai ?
 -- aide

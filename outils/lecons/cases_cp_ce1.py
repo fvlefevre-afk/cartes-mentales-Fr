@@ -20,7 +20,7 @@ COUL = {'vert': '#23845a', 'rouge': '#c62828', 'bleu': '#1f5fc4', 'orange': '#e6
 FAM = {'G': 'Grammaire', 'O': 'Orthographe', 'V': 'Vocabulaire'}
 PRON = lambda t: f'<b style="color:#8e44c9">{t}</b>'
 
-LIBRE = {'G204-CP': {'plusieurs', 'seul', 'seule', 'féminin', 'masculin'}, 'G304-CE1': {'déterminant', 'adjectif', 'nominal', 'groupe'}, 'V204-CP': {'encore', 'fois', 'contraire', 'petite', 'ette'}, 'O206-CP': {'encore', 'fois', 'contraire', 'petite', 'puis'},
+LIBRE = {'V6-CP': set(), 'V207-CP': {'classe'}, 'G204-CP': {'plusieurs', 'seul', 'seule', 'féminin', 'masculin'}, 'G304-CE1': {'déterminant', 'adjectif', 'nominal', 'groupe'}, 'V204-CP': {'encore', 'fois', 'contraire', 'petite', 'ette'}, 'O206-CP': {'encore', 'fois', 'contraire', 'petite', 'puis'},
          'O204-CP': set(), 'O304-CE1': set(), 'O205-CE1': {'quand', 'combien', 'invariable'}}   # consigne ou réponse propre à ces cartes
 _e = lambda t: f'<span class="e">{t}</span>'   # morceau surligné
 # cadres : (id, titre, couleur, texte, exemple) ; écrans : (cadre, picto, titre, guide, bulle, étapes de « Je regarde »)
@@ -113,6 +113,22 @@ CARTES = {
           ('a', 'loupe', 'Invariable ou pas ?', 'boy', 'Est-ce que ce mot peut changer ?', ['Le livre est dessus.', ('Les livres sont *dessus*.', '« dessus » ne change pas : il est invariable.'), ('Les livre*s* sont dessus.', '« livre » a pris un s : il peut changer.')]),
           ('b', 'coche', 'Le mot dans la phrase', 'girl', 'Je relis toute la phrase.', ['Je viendrai…', ('Je viendrai *demain*.', 'Quand ? Demain : la phrase a du sens.')]),
           ('c', 'etiquette', 'La fin du mot', 'boy', 'Je pense aux mots qui lui ressemblent.', ['tôt', ('t*ôt*', 'Je sais écrire « tôt ».'), ('plut*ôt*', '« plutôt » a la même fin.')])]),
+ # V6 et V7 du CP : une carte pour deux compétences (« V6-7 ») coupée en deux le 25/12/2026 (règle de l'enseignante : une ceinture = une carte = un numéro)
+ 'V6-CP': dict(belt='Bleue', titre='Pour de vrai ou façon de parler', sous='les expressions, les mots à deux sens', nuage='Pour de vrai<br>ou façon<br>de parler ?', tn=30,
+  cadres=[('a', 'Pour de faux', 'violet', 'une image', '<b>vert de peur</b><br>= avoir très peur'),
+          ('b', 'Pour de vrai ?', 'vert', 'est-ce possible ?', 'Il pleut.<br>Il pleut<br><b>des cordes</b>.'),
+          ('c', 'Un mot, deux sens', 'orange', 'la phrase m’aide', 'la <b>glace</b> à la fraise<br>la <b>glace</b> sur la mare')],
+  ecrans=[('a', 'bulle', 'Pour de faux', 'girl', 'Je me demande : c’est pour de vrai ?', ['Il est vert de peur.', ('Il est *vert de peur*.', 'Il n’est pas vert pour de vrai : il a très peur.')]),
+          ('b', 'loupe', 'Pour de vrai ou façon de parler ?', 'boy', 'Est-ce que ça se passe pour de vrai ?', ['Zoé a un collier en or.', ('Zoé a un collier *en or*.', 'Je peux voir le collier : c’est pour de vrai.'), ('Zoé a un cœur *d’or*.', 'Son cœur n’est pas en or : elle est très gentille.')]),
+          ('c', 'etiquette', 'Un mot, deux sens', 'girl', 'Je lis toute la phrase : elle m’aide.', ['un bouchon', ('Je remets le *bouchon* de la bouteille.', 'Le bouchon ferme la bouteille.'), ('Nous attendons dans un *bouchon*.', 'Il y a trop de voitures : elles n’avancent plus.')]),
+          ('a', 'coche', 'Je m’entraîne encore', 'boy', 'Je me demande : c’est pour de vrai ?', ['Il est tombé du lit.', ('Il est *tombé du lit*.', 'Il s’est levé très tôt : c’est une façon de parler.')])]),
+ 'V207-CP': dict(belt='Violette', titre='Deux façons de parler', sous='avec les copains, en classe', nuage='Deux façons<br>de parler', tn=34,
+  cadres=[('a', 'Avec les copains', 'orange', 'je peux dire', '<b>rigoler</b><br>un <b>gars</b>'),
+          ('b', 'En classe', 'vert', 'je dis', '<b>rire</b><br>un <b>garçon</b>'),
+          ('c', 'À qui je parle ?', 'bleu', 'je choisis selon la personne', 'un copain : « <b>Salut !</b> »<br>une dame : « <b>Bonjour, madame.</b> »')],
+  ecrans=[('a', 'bulle', 'Avec les copains', 'girl', 'Avec les copains, je peux dire des mots familiers.', ['rire · rigoler', ('*rigoler*', 'Je le dis avec les copains.')]),
+          ('b', 'loupe', 'En classe', 'boy', 'En classe, je choisis le mot que tout le monde emploie.', ['rire · rigoler', ('*rire*', 'Je le dis en classe.')]),
+          ('c', 'etiquette', 'Je choisis selon la personne', 'girl', 'À qui est-ce que je parle ?', ['Je croise un voisin.', ('« *Bonsoir*, monsieur Dubois. »', 'Je parle à un adulte que je connais peu : je suis poli.')])]),
 }
 
 def faire(lid):

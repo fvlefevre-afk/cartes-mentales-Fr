@@ -56,8 +56,7 @@ carte('V4-CP', 'Orange', 'Contraires et mots de sens proche', 'l’inverse ou pr
   [('a', 'Les contraires', 'rouge', 'l’inverse', '<b>lourd</b> ↔ <b>léger</b>'), ('b', 'Presque pareil', 'vert', 'le même sens', '<b>beau</b> ≈ <b>joli</b>'), ('c', 'Je choisis', 'bleu', 'dans ma phrase', 'Il est <b>content</b>. Il est <b>heureux</b>.')], titre_nuage=30)
 carte('V5-CP', 'Verte', 'L’ordre alphabétique', 'pour utiliser un dictionnaire', 'L’ordre<br>alphabétique', 'Je regarde la première lettre : a avant b, b avant c.',
   [('a', 'L’alphabet', 'bleu', 'dans l’ordre', '<b>a b c d e f g</b> …'), ('b', 'La première lettre', 'vert', 'dit où chercher', '<span class="e">m</span>aison : à la lettre <b>m</b>'), ('c', 'Qui est avant ?', 'orange', 'je compare', '<b>arbre</b> vient avant <b>chat</b>')])
-carte('V6-CP', 'Bleue', 'Les expressions et deux façons de dire', 'pour de faux, avec les copains, en classe', 'Pour de<br>faux, et deux<br>façons', 'Je me demande : c’est pour de vrai ?',
-  [('a', 'Pour de faux', 'violet', 'une image', '<b>vert de peur</b> : avoir très peur'), ('b', 'Avec les copains', 'orange', 'je peux dire', '<b>rigoler</b>'), ('c', 'En classe', 'vert', 'je dis', '<b>rire</b>')], titre_nuage=28)
+# V6-CP : cases_cp_ce1.py depuis le 25/12/2026 (coupée : V6-CP et V207-CP)
 carte('V7-CE1', 'Violette', 'Le mot qui range', 'mots de base et mots précis', 'Le mot<br>qui range', 'Je cherche le mot qui réunit tous les autres.',
   [('a', 'Le mot qui range', 'vert', 'il réunit les autres', 'pomme, poire → les <b>fruits</b>'), ('b', 'L’intrus', 'rouge', 'il ne va pas avec les autres', 'pomme, <span class="e">robe</span>, poire'), ('c', 'Du général au précis', 'bleu', 'je range dans l’ordre', 'aliment → fromage → gruyère')])
 carte('V8-CE1', 'Marron', 'Le sens d’un mot inconnu', 'la phrase et le mot caché', 'Un mot<br>inconnu ?', 'Je lis toute la phrase, puis je cherche un mot connu.',

@@ -1,0 +1,110 @@
+== Avec les copains | ch | hint=À qui est-ce que je parle ?
+-- aide
+— | ask=Quel mot dit-on avec les copains : la peur ou la trouille ? | hint=« la trouille » : un mot qu’on dit avec les copains. | la trouille | la peur
+— | ask=Quel mot dit-on avec les copains : une bagnole ou une voiture ? | hint=« une bagnole » : un mot qu’on dit avec les copains. | une bagnole | une voiture
+— | ask=Quel mot dit-on avec les copains : un bouquin ou un livre ? | hint=« un bouquin » : un mot qu’on dit avec les copains. | un bouquin | un livre
+— | ask=Quel mot dit-on avec les copains : un enfant ou un gamin ? | hint=« un gamin » : un mot qu’on dit avec les copains. | un gamin | un enfant
+— | ask=Quel mot dit-on avec les copains : embêter ou enquiquiner ? | hint=« enquiquiner » : un mot qu’on dit avec les copains. | enquiquiner | embêter
+— | ask=Quel mot dit-on avec les copains : le boulot ou le travail ? | hint=« le boulot » : un mot qu’on dit avec les copains. | le boulot | le travail
+-- seul
+— | ask=Quel mot dit-on avec les copains : des chaussures ou des godasses ? | des godasses | des chaussures
+— | ask=Quel mot dit-on avec les copains : la caboche ou la tête ? | la caboche | la tête
+— | ask=Quel mot dit-on avec les copains : des fringues ou des vêtements ? | des fringues | des vêtements
+— | ask=Quel mot dit-on avec les copains : se dépêcher ou se grouiller ? | se grouiller | se dépêcher
+— | ask=Quel mot dit-on avec les copains : dormir ou roupiller ? | roupiller | dormir
+— | ask=Quel mot dit-on avec les copains : une baraque ou une maison ? | une baraque | une maison
+— | ask=Quel mot dit-on avec les copains : un ami ou un pote ? | un pote | un ami
+— | ask=Quel mot dit-on avec les copains : bosser ou travailler ? | bosser | travailler
+— | ask=Quel mot dit-on avec les copains : être crevé ou être fatigué ? | être crevé | être fatigué
+— | ask=Quel mot dit-on avec les copains : la bouffe ou la nourriture ? | la bouffe | la nourriture
+— | ask=Quel mot dit-on avec les copains : beaucoup ou vachement ? | vachement | beaucoup
+— | ask=Quel mot dit-on avec les copains : avoir les jetons ou avoir peur ? | avoir les jetons | avoir peur
+— | ask=Quel mot dit-on avec les copains : le nez ou le pif ? | le pif | le nez
+— | ask=Quel mot dit-on avec les copains : un frangin ou un frère ? | un frangin | un frère
+— | ask=Quel mot dit-on avec les copains : une frangine ou une sœur ? | une frangine | une sœur
+— | ask=Quel mot dit-on avec les copains : piquer ou voler ? | piquer | voler
+— | ask=Quel mot dit-on avec les copains : la flotte ou l’eau ? | la flotte | l’eau
+— | ask=Quel mot dit-on avec les copains : se casser la figure ou tomber ? | se casser la figure | tomber
+— | ask=Quel mot dit-on avec les copains : la bouille ou le visage ? | la bouille | le visage
+— | ask=Quel mot dit-on avec les copains : partir ou se tirer ? | se tirer | partir
+-- corrige
+— | ask=Quel mot dit-on avec les copains : une bécane ou une moto ? | une bécane | une moto
+— | ask=Quel mot dit-on avec les copains : c’est trop cool ou c’est très bien ? | c’est trop cool | c’est très bien
+— | ask=Quel mot dit-on avec les copains : les guibolles ou les jambes ? | les guibolles | les jambes
+— | ask=Quel mot dit-on avec les copains : regarder ou zieuter ? | zieuter | regarder
+— | ask=Quel mot dit-on avec les copains : la bouche ou le bec ? | le bec | la bouche
+— | ask=Quel mot dit-on avec les copains : un chien ou un toutou ? | un toutou | un chien
+
+== En classe | ch | hint=À qui est-ce que je parle ?
+-- aide
+— | ask=En classe, tu dis : un chien ou un toutou ? | hint=En classe, je parle bien : « un chien ». | un chien | un toutou
+— | ask=En classe, tu dis : la bouche ou le bec ? | hint=En classe, je parle bien : « la bouche ». | la bouche | le bec
+— | ask=En classe, tu dis : regarder ou zieuter ? | hint=En classe, je parle bien : « regarder ». | regarder | zieuter
+— | ask=En classe, tu dis : les guibolles ou les jambes ? | hint=En classe, je parle bien : « les jambes ». | les jambes | les guibolles
+— | ask=En classe, tu dis : c’est trop cool ou c’est très bien ? | hint=En classe, je parle bien : « c’est très bien ». | c’est très bien | c’est trop cool
+— | ask=En classe, tu dis : une bécane ou une moto ? | hint=En classe, je parle bien : « une moto ». | une moto | une bécane
+-- seul
+— | ask=En classe, tu dis : partir ou se tirer ? | partir | se tirer
+— | ask=En classe, tu dis : la bouille ou le visage ? | le visage | la bouille
+— | ask=En classe, tu dis : se casser la figure ou tomber ? | tomber | se casser la figure
+— | ask=En classe, tu dis : la flotte ou l’eau ? | l’eau | la flotte
+— | ask=En classe, tu dis : piquer ou voler ? | voler | piquer
+— | ask=En classe, tu dis : une frangine ou une sœur ? | une sœur | une frangine
+— | ask=En classe, tu dis : un frangin ou un frère ? | un frère | un frangin
+— | ask=En classe, tu dis : le nez ou le pif ? | le nez | le pif
+— | ask=En classe, tu dis : avoir les jetons ou avoir peur ? | avoir peur | avoir les jetons
+— | ask=En classe, tu dis : beaucoup ou vachement ? | beaucoup | vachement
+— | ask=En classe, tu dis : la bouffe ou la nourriture ? | la nourriture | la bouffe
+— | ask=En classe, tu dis : être crevé ou être fatigué ? | être fatigué | être crevé
+— | ask=En classe, tu dis : bosser ou travailler ? | travailler | bosser
+— | ask=En classe, tu dis : un ami ou un pote ? | un ami | un pote
+— | ask=En classe, tu dis : une baraque ou une maison ? | une maison | une baraque
+— | ask=En classe, tu dis : dormir ou roupiller ? | dormir | roupiller
+— | ask=En classe, tu dis : se dépêcher ou se grouiller ? | se dépêcher | se grouiller
+— | ask=En classe, tu dis : des fringues ou des vêtements ? | des vêtements | des fringues
+— | ask=En classe, tu dis : la caboche ou la tête ? | la tête | la caboche
+— | ask=En classe, tu dis : des chaussures ou des godasses ? | des chaussures | des godasses
+-- corrige
+— | ask=En classe, tu dis : le boulot ou le travail ? | le travail | le boulot
+— | ask=En classe, tu dis : embêter ou enquiquiner ? | embêter | enquiquiner
+— | ask=En classe, tu dis : un enfant ou un gamin ? | un enfant | un gamin
+— | ask=En classe, tu dis : un bouquin ou un livre ? | un livre | un bouquin
+— | ask=En classe, tu dis : une bagnole ou une voiture ? | une voiture | une bagnole
+— | ask=En classe, tu dis : la peur ou la trouille ? | la peur | la trouille
+
+== Je choisis selon la personne | ch | ask=Que dis-tu ? | hint=À qui est-ce que je parle ?
+-- aide
+Tu parles d’un livre, en classe. | hint=Je pense à la personne à qui je parle. | J’ai aimé ce livre. | Ce bouquin est trop cool.
+Tu arrives en retard, en classe. | hint=Je pense à la personne à qui je parle. | Pardon, je suis en retard. | Oups, j’ai traîné.
+Tu dis au revoir à un copain. | hint=Je pense à la personne à qui je parle. | Salut, à demain ! | Je vous salue, monsieur.
+Tu demandes un stylo en classe. | hint=Je pense à la personne à qui je parle. | Tu me prêtes un stylo, s’il te plaît ? | File ton stylo.
+Tu montres ton dessin à la maîtresse. | hint=Je pense à la personne à qui je parle. | Voici mon dessin. | Mate un peu ça.
+Tu veux passer devant une dame. | hint=Je pense à la personne à qui je parle. | Pardon, madame, je peux passer ? | Pousse-toi !
+-- seul
+Tu parles au médecin. | J’ai mal au ventre. | J’ai mal au bidon.
+Tu pars de l’école, le soir. | Au revoir, maîtresse. | Allez, je me tire.
+Tu réponds au directeur. | Oui, monsieur. | Ouais.
+Tu parles à une dame, dans la rue. | Pardon, madame, où est la gare ? | Elle est où, la gare ?
+Tu n’as pas compris l’exercice. | Je n’ai pas compris. | J’ai rien pigé.
+Tu as soif, en classe. | Je peux boire, s’il vous plaît ? | J’ai le gosier tout sec.
+Tu demandes le sel à ton papa. | Tu me passes le sel, s’il te plaît ? | Le sel, et vite !
+Tu remercies la dame de la cantine. | Merci beaucoup, madame. | Ouais, merci.
+Tu demandes son ballon à Léa. | Tu me prêtes ton ballon ? | Donne ça, vite !
+Tu parles à la maîtresse. | Je peux sortir, s’il vous plaît ? | Je me casse, là.
+Tu donnes un gâteau à la voisine. | C’est pour vous, madame. | Tiens, prends ça.
+Tu parles à ta mamie. | Bonjour mamie, ça va ? | Madame, je vous salue.
+Tu as faim, en classe. | J’ai très faim. | J’ai la dalle.
+Tu racontes ton match en classe. | Nous avons gagné. | On les a écrabouillés !
+Tu parles à ta petite sœur. | Viens jouer avec moi. | Venez donc jouer, madame.
+Tu as bousculé Tom. | Pardon, Tom. | Bouge de là, toi !
+Tu achètes du pain. | Une baguette, s’il vous plaît. | File une baguette.
+Tu écris un mot à la maîtresse. | Merci pour la sortie. | C’était trop cool, la sortie.
+Tu es content, en classe. | Je suis très content. | C’est trop mortel.
+Tu as mal au pied, en classe. | J’ai mal au pied. | J’ai mal à la papatte.
+-- corrige
+Tu demandes de la colle à la maîtresse. | Je peux avoir de la colle, s’il vous plaît ? | Allez, la colle !
+Tu ne veux pas de soupe à la cantine. | Non merci, je n’aime pas la soupe. | Beurk, c’est nul !
+Tu appelles un copain, dans la cour. | Viens, Sami ! | Monsieur Sami, venez donc.
+Tu joues avec un copain. | Tu viens jouer ? | Veuillez venir jouer, monsieur.
+Tu as eu peur, tu le racontes à la classe. | J’ai eu très peur. | J’ai eu une de ces trouilles.
+Tu dis bonjour au papa de Léo. | Bonjour, monsieur. | Salut, mon pote.

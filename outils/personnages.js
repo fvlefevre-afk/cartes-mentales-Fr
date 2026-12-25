@@ -11,6 +11,8 @@ const PERSO_NOMS={det:'Déterminant',nom:'Nom',adj:'Adjectif',verbe:'Verbe',pron
 const persoOk=v=>typeof v==='string'&&/^data:image\/(webp|png);base64,[A-Za-z0-9+/=]+$/.test(v)&&v.length<=200000;
 /* dessins choisis par l'enseignant(e) : seulement ceux qui changent ; "" = pas de personnage pour cette classe */
 const persosValides=o=>{const r={};if(o&&typeof o==='object')PERSO_CL.forEach(k=>{const v=o[k];if(v===''||persoOk(v))r[k]=v;});return r;};
+/* Personnage guide choisi par l'enseignant (05/12/2026, idée 394 : « chaque enseignant importe celui qu'il veut ») : remplace la fille et le garçon des cartes, sur cet ordinateur (localStorage) */
+const K_GUIDE='francais-guide-perso', guidePerso=()=>{try{const v=localStorage.getItem(K_GUIDE)||'';return /^data:image\/(png|webp|jpeg);base64,/.test(v)?v:'';}catch(_){return '';}};
 const persosLocaux=()=>{try{const c=JSON.parse(localStorage.getItem('francais-persos-locaux')||'null');return c&&typeof c==='object'?c:null;}catch(x){return null;}};
 const persosChoisis=()=>persosValides(BROUILLON.persos||persosLocaux()||(OUVERTURE_REELLE&&OUVERTURE_REELLE.persos)||{});
 const persoImg=k=>{const c=persosChoisis();return k in c?c[k]:(PERSOS_DEF[k]||'');};
@@ -78,6 +80,7 @@ function persoEmballer(racine,noeudD,offD,noeudF,offF,cl,img){
   C.insertBefore(w,a); for(let n=a;n;){const s=n===b?null:n.nextSibling;t.appendChild(n);n=s;} w.append(t,i);
 }
 function persosPoser(el,ceinture,niveau){
+  if(/^G3[48]$/.test(ceinture)) ceinture='G3';   /* cartes coupées de G3 (outils/cartes_coupees.py) */
   if(!el||!PERSO_CEINT.includes(ceinture)||el.querySelector('.mp')) return;
   const blocs=el.querySelector('.cumul')?[...el.querySelectorAll('.cumul.cur')]:[el];
   blocs.forEach(bloc=>{
