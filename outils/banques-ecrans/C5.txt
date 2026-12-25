@@ -35,7 +35,7 @@ Tout à l’heure, je ___ de l’école. | suis revenu | es revenu | sommes reve
 Dimanche, nous ___ chez mamie. | sommes allés | êtes allés | est allés
 Mardi, ma petite cousine ___. | est née | es née | sont née
 
-== Les verbes avec être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Les verbes de mouvement se conjuguent avec être.
+== Les verbes avec être | ch | ask=Complète avec l’auxiliaire. | fill=v | hint=Avec être : aller, venir, arriver, partir, entrer, sortir, monter, descendre, tomber, rester, naître…
 -- aide
 Samedi, Marc ___ resté à la maison. | hint=rester : un verbe avec être. | est | a
 Ce matin, nous ___ venus à vélo. | hint=venir : un verbe de mouvement, avec être. | sommes | avons
@@ -168,7 +168,7 @@ Lundi, vous ___ visité le musée. | avez | êtes
 Ce matin, Inès s’est ___ vite. | fill=t | ask=Complète avec le participe passé. | habillée | habillé | habillées
 Samedi, les garçons se sont ___ en rentrant. | fill=t | ask=Complète avec le participe passé. | douchés | douché | douchées
 Dimanche, ma sœur s’est ___ au soleil. | fill=t | ask=Complète avec le participe passé. | reposée | reposé | reposées
-Ce midi, nous nous sommes ___ à table. | fill=t | ask=Complète avec le participe passé. | assis | assise | assises
+Ce midi, mes cousins se sont ___ à table. | fill=t | ask=Complète avec le participe passé. | assis | assise | assises
 Mardi, les filles se sont ___ dans la cour. | fill=t | ask=Complète avec le participe passé. | disputées | disputé | disputés
 Ce soir-là, papa s’est ___ tard. | fill=t | ask=Complète avec le participe passé. | couché | couchée | couchés
 Ce matin, les chats se sont ___ au soleil. | fill=t | ask=Complète avec le participe passé. | étirés | étiré | étirées
@@ -178,7 +178,7 @@ Cette nuit, le poulain ___ né à la ferme. | est | a
 -- corrige
 Samedi, Chloé ___ allée au marché. | est | a
 Samedi, Chloé ___ acheté des fruits. | a | est
-Ce matin, les enfants se sont ___ tôt. | fill=t | ask=Complète avec le participe passé. | réveillés | réveillé | réveillées
+Ce matin, les enfants se sont ___ tôt. | fill=t | ask=Complète avec le participe passé. | réveillés | réveillé | réveillée
 Dimanche, ma mère s’est ___ dans le jardin. | fill=t | ask=Complète avec le participe passé. | promenée | promené | promenées
 Mardi, nous ___ sortis du cinéma. | sommes | avons
 Mardi, nous ___ regardé un dessin animé. | avons | sommes

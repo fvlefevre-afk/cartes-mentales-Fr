@@ -12,7 +12,7 @@ Ce matin, vous ___ (donner) du pain aux canards. | fill=v | donnez | donnons | d
 En ce moment, nos grands-parents ___ (dessiner) un bateau. | fill=v | dessinent | dessine | dessinons
 Aujourd’hui, je ___ (coller) des gommettes. | fill=v | colle | colles | collent
 Aujourd’hui, tu ___ (tirer) la corde. | fill=v | tires | tire | tirez
-Tous les jours, le boulanger ___ (décorer) le sapin. | fill=v | décore | décorons | décorent
+Ce matin, le boulanger ___ (décorer) le sapin. | fill=v | décore | décorons | décorent
 Aujourd’hui, nous ___ (monter) une tente. | fill=v | montons | montez | montent
 Le dimanche, vous ___ (sauter) dans les flaques. | fill=v | sautez | sautons | sautent
 Tous les jours, les filles ___ (brosser) le cheval. | fill=v | brossent | brosse | brossons
@@ -29,7 +29,7 @@ Le mercredi, nous ___ (pousser) le chariot. | fill=v | poussons | poussez | pous
 Chaque soir, vous ___ (écouter) la radio. | fill=v | écoutez | écoutons | écoutent
 -- corrige
 Le dimanche, mes parents ___ (visiter) le musée. | fill=v | visitent | visite | visitons
-Chaque soir, je ___ (trouver) un trésor. | fill=v | trouve | trouves | trouvent
+Aujourd’hui, je ___ (trouver) un trésor. | fill=v | trouve | trouves | trouvent
 En ce moment, tu ___ (planter) des fleurs. | fill=v | plantes | plante | plantez
 Aujourd’hui, Sami ___ (apporter) des fleurs. | fill=v | apporte | apportons | apportent
 En ce moment, nous ___ (goûter) la tarte. | fill=v | goûtons | goûtez | goûtent
@@ -47,7 +47,7 @@ Tous les jours, je ___ (parler) à la voisine. | fill=v | hint=Avec « je » : -
 Le dimanche, tu ___ (cuisiner) une soupe. | fill=v | cuisines | cuisine | cuisinez
 Le dimanche, Mamie ___ (jouer) au ballon. | fill=v | joue | jouons | jouent
 Tous les jours, nous ___ (planter) des fleurs. | fill=v | plantons | plantez | plantent
-Chaque soir, les élèves ___ (monter) une tente. | fill=v | montent | monte | montons
+Ce matin, les élèves ___ (monter) une tente. | fill=v | montent | monte | montons
 Ce matin, je ___ (cacher) un cadeau. | fill=v | cache | caches | cachent
 En ce moment, tu ___ (préparer) le goûter. | fill=v | prépares | prépare | préparez
 Le dimanche, Lucas ___ (chercher) le chat. | fill=v | cherche | cherchons | cherchent
@@ -62,10 +62,10 @@ Aujourd’hui, tu ___ (rouler) à vélo. | fill=v | roules | roule | roulez
 Aujourd’hui, la voisine ___ (goûter) la tarte. | fill=v | goûte | goûtons | goûtent
 Aujourd’hui, nous ___ (arroser) les tomates. | fill=v | arrosons | arrosez | arrosent
 Aujourd’hui, vous ___ (brosser) le cheval. | fill=v | brossez | brossons | brossent
-Le mercredi, les enfants ___ (trouver) un trésor. | fill=v | trouvent | trouve | trouvons
+Aujourd’hui, les enfants ___ (trouver) un trésor. | fill=v | trouvent | trouve | trouvons
 En ce moment, tu ___ (fermer) les volets. | fill=v | fermes | ferme | fermez
 -- corrige
-Chaque soir, Zoé ___ (fabriquer) un cerf-volant. | fill=v | fabrique | fabriquons | fabriquent
+Ce matin, Zoé ___ (fabriquer) un cerf-volant. | fill=v | fabrique | fabriquons | fabriquent
 Chaque soir, nous ___ (souffler) les bougies. | fill=v | soufflons | soufflez | soufflent
 Tous les jours, vous ___ (tourner) la page. | fill=v | tournez | tournons | tournent
 Tous les jours, les filles ___ (gonfler) les ballons. | fill=v | gonflent | gonfle | gonflons
@@ -74,25 +74,25 @@ Le mercredi, tu ___ (garder) le bébé. | fill=v | gardes | garde | gardez
 
 == Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir : je les connais par cœur.
 -- aide
-Le mercredi, nous ___ (être) en retard. | fill=v | hint=Avec « nous » : « sommes ». | sommes | êtes | sont
-Chaque soir, vous ___ (avoir) soif. | fill=v | hint=Avec « vous » : « avez ». | avez | avons | ont
-Ce matin, les élèves ___ (être) dans la cour. | fill=v | hint=« les élèves », c’est « ils » : « sont ». | sont | est | sommes
-Le mercredi, tu ___ (être) dans le jardin. | fill=v | hint=Avec « tu » : « es ». | es | est | êtes
-En ce moment, mon voisin ___ (avoir) sommeil. | fill=v | hint=« mon voisin », c’est « il » : « a ». | a | avons | ont
-Ce matin, nous ___ (être) chez mamie. | fill=v | hint=Avec « nous » : « sommes ». | sommes | êtes | sont
+Le mercredi, nous ___ (être) en retard. | fill=v | hint=Le sujet est « nous » : je récite le verbe être. | sommes | êtes | sont
+Chaque soir, vous ___ (avoir) soif. | fill=v | hint=Le sujet est « vous » : je récite le verbe avoir. | avez | avons | ont
+Ce matin, les élèves ___ (être) dans la cour. | fill=v | hint=« les élèves », c’est « ils » : je récite le verbe être. | sont | est | sommes
+Le mercredi, tu ___ (être) dans le jardin. | fill=v | hint=Le sujet est « tu » : je récite le verbe être. | es | est | êtes
+En ce moment, mon voisin ___ (avoir) sommeil. | fill=v | hint=« mon voisin », c’est « il » : je récite le verbe avoir. | a | avons | ont
+Ce matin, nous ___ (être) chez mamie. | fill=v | hint=Le sujet est « nous » : je récite le verbe être. | sommes | êtes | sont
 -- seul
 Aujourd’hui, vous ___ (avoir) un poisson rouge. | fill=v | avez | avons | ont
 Tous les jours, les filles ___ (être) dans la cour. | fill=v | sont | est | sommes
 Aujourd’hui, la maîtresse ___ (avoir) froid. | fill=v | a | avons | ont
 En ce moment, nous ___ (être) en classe. | fill=v | sommes | êtes | sont
-Le mercredi, vous ___ (avoir) un vélo rouge. | fill=v | avez | avons | ont
+Maintenant, vous ___ (avoir) un vélo rouge. | fill=v | avez | avons | ont
 Aujourd’hui, les élèves ___ (être) au marché. | fill=v | sont | est | sommes
 Ce matin, tu ___ (être) en vacances. | fill=v | es | est | êtes
 En ce moment, Emma ___ (avoir) une cabane. | fill=v | a | avons | ont
-Chaque soir, nous ___ (être) malades. | fill=v | sommes | êtes | sont
+En ce moment, nous ___ (être) malades. | fill=v | sommes | êtes | sont
 Ce matin, les jumeaux ___ (être) à la bibliothèque. | fill=v | sont | est | sommes
 Aujourd’hui, tu ___ (être) au marché. | fill=v | es | est | êtes
-Tous les jours, ma sœur ___ (avoir) une cabane. | fill=v | a | avons | ont
+Maintenant, ma sœur ___ (avoir) une cabane. | fill=v | a | avons | ont
 En ce moment, nous ___ (être) sur la plage. | fill=v | sommes | êtes | sont
 Aujourd’hui, les enfants ___ (être) en retard. | fill=v | sont | est | sommes
 Aujourd’hui, nous ___ (être) dans le jardin. | fill=v | sommes | êtes | sont
@@ -100,14 +100,14 @@ Ce matin, les garçons ___ (être) en retard. | fill=v | sont | est | sommes
 Aujourd’hui, tu ___ (être) dans la cour. | fill=v | es | est | êtes
 En ce moment, on ___ (avoir) peur de l’orage. | fill=v | a | avons | ont
 Aujourd’hui, nous ___ (être) très sages. | fill=v | sommes | êtes | sont
-Chaque soir, vous ___ (avoir) une cabane. | fill=v | avez | avons | ont
+Aujourd’hui, vous ___ (avoir) une cabane. | fill=v | avez | avons | ont
 -- corrige
 Ce matin, les joueurs ___ (être) très sages. | fill=v | sont | est | sommes
 En ce moment, tu ___ (être) en avance. | fill=v | es | est | êtes
-Chaque soir, ma cousine ___ (avoir) un vélo rouge. | fill=v | a | avons | ont
+Maintenant, ma cousine ___ (avoir) un vélo rouge. | fill=v | a | avons | ont
 Le dimanche, elles ___ (être) dans la cour. | fill=v | sont | est | sommes
 Le dimanche, tu ___ (être) au cinéma. | fill=v | es | est | êtes
-Le mercredi, Paul ___ (avoir) un chat noir. | fill=v | a | avons | ont
+Maintenant, Paul ___ (avoir) un chat noir. | fill=v | a | avons | ont
 
 == Je m’entraîne encore | ch | ask=Quelle forme du verbe ? | fill=v | hint=Je trouve le sujet : la fin du verbe change.
 -- aide
@@ -116,7 +116,7 @@ Ce matin, nous ___ (donner) du pain aux canards. | fill=v | hint=Avec « nous »
 En ce moment, vous ___ (découper) des étoiles. | fill=v | hint=Avec « vous » : -ez. | découpez | découpons | découpent
 Chaque soir, mes amis ___ (garder) le bébé. | fill=v | hint=« mes amis », c’est « ils » : -ent. | gardent | garde | gardons
 En ce moment, tu ___ (ranger) le placard. | fill=v | hint=Avec « tu » : -es. | ranges | range | rangez
-Chaque soir, Hugo ___ (trouver) un trésor. | fill=v | hint=« Hugo », c’est « il » : -e. | trouve | trouvons | trouvent
+Ce matin, Hugo ___ (trouver) un trésor. | fill=v | hint=« Hugo », c’est « il » : -e. | trouve | trouvons | trouvent
 -- seul
 Tous les jours, vous ___ (pousser) le chariot. | fill=v | poussez | poussons | poussent
 Le dimanche, ils ___ (caresser) le chien. | fill=v | caressent | caresse | caressons
@@ -127,13 +127,13 @@ Ce matin, vous ___ (visiter) le musée. | fill=v | visitez | visitons | visitent
 En ce moment, les jumeaux ___ (dessiner) un bateau. | fill=v | dessinent | dessine | dessinons
 Ce matin, je ___ (fabriquer) un cerf-volant. | fill=v | fabrique | fabriques | fabriquent
 Ce matin, tu ___ (marcher) dans la forêt. | fill=v | marches | marche | marchez
-Tous les jours, Mamie ___ (décorer) le sapin. | fill=v | décore | décorons | décorent
+Aujourd’hui, Mamie ___ (décorer) le sapin. | fill=v | décore | décorons | décorent
 En ce moment, nous ___ (tourner) la page. | fill=v | tournons | tournez | tournent
 Le dimanche, vous ___ (chercher) le chat. | fill=v | cherchez | cherchons | cherchent
 Aujourd’hui, elles ___ (réparer) le vélo. | fill=v | réparent | répare | réparons
 En ce moment, mon voisin ___ (apporter) des fleurs. | fill=v | apporte | apportons | apportent
 Aujourd’hui, Tom ___ (souffler) les bougies. | fill=v | souffle | soufflons | soufflent
-Tous les jours, nous ___ (toucher) la neige. | fill=v | touchons | touchez | touchent
+Ce matin, nous ___ (toucher) la neige. | fill=v | touchons | touchez | touchent
 En ce moment, les voisins ___ (jouer) au ballon. | fill=v | jouent | joue | jouons
 Ce matin, je ___ (goûter) la tarte. | fill=v | goûte | goûtes | goûtent
 Tous les jours, la voisine ___ (planter) des fleurs. | fill=v | plante | plantons | plantent

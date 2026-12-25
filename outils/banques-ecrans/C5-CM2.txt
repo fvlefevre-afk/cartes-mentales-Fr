@@ -117,7 +117,7 @@ Ce matin sont ___ les invités. | hint=Le sujet « les invités » est après le
 -- seul
 Par la fenêtre est ___ un oiseau. | entré | entrée | entrés
 Où sont ___ mes lunettes ? | tombées | tombé | tombés
-Dans la classe sont ___ les élèves. | restés | resté | restées
+Dans la classe sont ___ les élèves. | restés | resté | restée
 Quand sont ___ tes sœurs ? | nées | né | nés
 Au loin est ___ un orage. | apparu | apparue | apparus
 Hier est ___ ma tante. | venue | venu | venues
@@ -210,7 +210,7 @@ Cette nuit, le poulain ___ né à la ferme. | est | a
 -- corrige
 Samedi, Chloé ___ allée au marché. | est | a
 Samedi, Chloé ___ acheté des fruits. | a | est
-Ce matin, les enfants se sont ___ tôt. | fill=t | ask=Complète avec le participe passé. | réveillés | réveillé | réveillées
+Ce matin, les enfants se sont ___ tôt. | fill=t | ask=Complète avec le participe passé. | réveillés | réveillé | réveillée
 Dimanche, ma mère s’est ___ dans le jardin. | fill=t | ask=Complète avec le participe passé. | promenée | promené | promenées
 Mardi, nous ___ sortis du cinéma. | sommes | avons
 Mardi, nous ___ regardé un dessin animé. | avons | sommes

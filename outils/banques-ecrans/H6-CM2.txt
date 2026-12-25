@@ -34,7 +34,7 @@ Il mange ___ yaourt. | son | ses | mes
 Le castor ronge ___ bâton. | son | ses | mes
 Elle brosse ___ cheval. | son | ses | mes
 Le peintre lave ___ pinceau. | son | ses | mes
-== ses : plusieurs choses | ch | ask=Complète avec le bon mot. | fill=circ | hint=Plusieurs choses à lui ou à elle : ses.
+== ses : plusieurs choses | ch | ask=Complète : c’est à celui qui fait l’action. | fill=circ | hint=Plusieurs choses à lui ou à elle : ses.
 -- aide
 Paul lace ___ chaussures. | hint=Plusieurs chaussures, à lui : ses. | ses | son | mes
 Nina lave ___ mains. | hint=Deux mains, à elle : ses. | ses | son | mes
@@ -70,7 +70,7 @@ Il mange ___ frites. | ses | son | mes
 Le chien enterre ___ os. | ses | son | mes
 Elle plie ___ vêtements. | ses | son | mes
 Le peintre lave ___ pinceaux. | ses | son | mes
-== mes : à moi | ch | ask=Complète avec le bon mot. | fill=circ | hint=Plusieurs choses à moi : mes.
+== mes : à moi | ch | ask=Complète : c’est à celui qui fait l’action. | fill=circ | hint=Plusieurs choses à moi : mes.
 -- aide
 Je lace ___ chaussures. | hint=Plusieurs chaussures, à moi : mes. | mes | son | ses
 Je lave ___ mains. | hint=Deux mains, à moi : mes. | mes | son | ses
@@ -110,39 +110,39 @@ Je retrouve ___ copines. | mes | son | ses
 -- aide
 Tu cherches ___ chaussons. | hint=Plusieurs chaussons à toi : tes. | tes | ton | ta
 Nous lavons ___ voiture. | hint=Une seule voiture à nous : notre. | notre | nos | nous
-Ils promènent ___ chiens. | hint=Plusieurs chiens à eux : leurs. | leurs | leur | les
+Ils promènent ___ chiens. | hint=Plusieurs chiens à eux : leurs. | leurs | leur | son
 Nous rangeons ___ jouets. | hint=Plusieurs jouets à nous : nos. | nos | notre | nous
 Ils réparent ___ toit. | hint=Un seul toit à eux : leur. | leur | leurs | les
 Tu manges ___ soupe. | hint=Une seule soupe à toi : ta. | ta | tes | ton
 -- seul
 Tu ouvres ___ cadeaux. | tes | ton | ta
 Nous attendons ___ maîtresse. | notre | nos | nous
-Ils mangent ___ goûters. | leurs | leur | les
+Ils mangent ___ goûters. | leurs | leur | son
 Nous écoutons ___ parents. | nos | notre | nous
 Elles visitent ___ grand-mère. | leur | leurs | les
 Tu as ___ ballon ? | ton | tes | ta
 Nous fêtons ___ victoire. | notre | nos | nous
-Ils cherchent ___ clés. | leurs | leur | les
+Ils cherchent ___ clés. | leurs | leur | son
 Tu brosses ___ cheveux. | tes | ton | ta
 Nous saluons ___ voisins. | nos | notre | nous
 Elles chantent ___ chanson. | leur | leurs | les
 Tu remplis ___ verre. | ton | tes | ta
-Ils lavent ___ mains. | leurs | leur | les
+Ils lavent ___ mains. | leurs | leur | son
 Nous montons dans ___ chambre. | notre | nos | nous
 Nous fermons ___ cahiers. | nos | notre | nous
 Ils écoutent ___ maître. | leur | leurs | les
 Tu poses ___ question. | ta | tes | ton
-Elles ramassent ___ affaires. | leurs | leur | les
+Elles ramassent ___ affaires. | leurs | leur | son
 Nous plantons ___ graines. | nos | notre | nous
 Tu rejoins ___ copains. | tes | ton | ta
 -- corrige
 Tu cires ___ chaussures. | tes | ton | ta
 Nous peignons ___ cabane. | notre | nos | nous
-Ils rangent ___ jeux. | leurs | leur | les
+Ils rangent ___ jeux. | leurs | leur | son
 Nous gonflons ___ ballons. | nos | notre | nous
 Ils aiment ___ jardin. | leur | leurs | les
 Tu finis ___ assiette. | ton | tes | ta
-== À qui ? Combien ? | ch | ask=Complète avec le bon mot. | fill=circ | hint=À qui ? Combien ? À lui ou à elle : son, ses ; à moi : mes.
+== À qui ? Combien ? | ch | ask=Complète : c’est à celui qui fait l’action. | fill=circ | hint=À qui ? Combien ? À lui ou à elle : son, ses ; à moi : mes.
 -- aide
 Moi, je cherche ___ chaussons. | hint=À moi, plusieurs : mes. | mes | son | ses
 Paul cherche ___ ballon. | hint=À lui, un seul : son. | son | ses | mes

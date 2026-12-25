@@ -37,12 +37,12 @@
 
 == L’article | ch | hint=Je lis l’article : il dit le sens du mot.
 -- aide
-— | ask=Dans le dictionnaire, que veut dire « banquise » ? | hint=L’article dit : « banquise » : mer gelée près des pôles. | mer gelée près des pôles | plage de sable au bord de la mer | forêt de sapins
-— | ask=Dans le dictionnaire, que veut dire « prairie » ? | hint=L’article dit : « prairie » : grand terrain couvert d’herbe. | grand terrain couvert d’herbe | grande forêt | village entouré de champs et de bois
-— | ask=Dans le dictionnaire, que veut dire « étable » ? | hint=L’article dit : « étable » : bâtiment où vivent les vaches. | bâtiment où vivent les vaches | cabane du berger | bâtiment où l’on range le tracteur
-— | ask=Dans le dictionnaire, que veut dire « caravane » ? | hint=L’article dit : « caravane » : logement sur roues tiré par une voiture. | logement sur roues tiré par une voiture | grand camion qui livre des colis | petit train
-— | ask=Dans le dictionnaire, que veut dire « chaumière » ? | hint=L’article dit : « chaumière » : petite habitation au toit de paille. | petite habitation au toit de paille | grand château entouré d’eau et de murs | immeuble en ville
-— | ask=Dans le dictionnaire, que veut dire « quai » ? | hint=L’article dit : « quai » : bord où s’arrêtent les bateaux ou les trains. | bord où s’arrêtent les bateaux ou les trains | toit de la gare qui protège de la pluie | ticket de bus
+— | ask=Dans le dictionnaire, que veut dire « banquise » ? | hint=Exemple : L’ours blanc marche sur la banquise. | mer gelée près des pôles | plage de sable au bord de la mer | forêt de sapins
+— | ask=Dans le dictionnaire, que veut dire « prairie » ? | hint=Exemple : Les vaches broutent dans la prairie. | grand terrain couvert d’herbe | grande forêt | village entouré de champs et de bois
+— | ask=Dans le dictionnaire, que veut dire « étable » ? | hint=Exemple : Le soir, le fermier rentre ses vaches à l’étable. | bâtiment où vivent les vaches | cabane du berger | bâtiment où l’on range le tracteur
+— | ask=Dans le dictionnaire, que veut dire « caravane » ? | hint=Exemple : En vacances, nous dormons dans la caravane. | logement sur roues tiré par une voiture | grand camion qui livre des colis | petit train
+— | ask=Dans le dictionnaire, que veut dire « chaumière » ? | hint=Exemple : La grand-mère du conte vit dans une chaumière. | petite habitation au toit de paille | grand château entouré d’eau et de murs | immeuble en ville
+— | ask=Dans le dictionnaire, que veut dire « quai » ? | hint=Exemple : J’attends le train sur le quai. | bord où s’arrêtent les bateaux ou les trains | toit de la gare qui protège de la pluie | ticket de bus
 -- seul
 — | ask=Dans le dictionnaire, que veut dire « saumon » ? | grand poisson | petit oiseau | insecte des bois
 — | ask=Dans le dictionnaire, que veut dire « grotte » ? | trou profond dans la roche | cabane en bois dans la forêt | tour de château

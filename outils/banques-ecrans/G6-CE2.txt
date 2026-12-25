@@ -180,12 +180,12 @@ Le soleil se couche derrière la colline. | ask=Quel groupe peut-on supprimer ? 
 En hiver, les ours dorment. | ask=Quel groupe peut-on supprimer ? | hint=La phrase doit garder son sens. | En hiver | les ours | dorment
 == Je remplace | ch
 -- aide
-Le facteur passe. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « le facteur » par « il ». | Il passe. | Elle passe. | Ils passent.
-La voisine arrose. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « la voisine » par « elle ». | Elle arrose. | Il arrose. | Elles arrosent.
-Les garçons courent. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « les garçons » par « ils ». | Ils courent. | Elles courent. | Il court.
-Les fleurs poussent. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « les fleurs » par « elles ». | Elles poussent. | Ils poussent. | Elle pousse.
-Mon oncle chante. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « mon oncle » par « il ». | Il chante. | Elle chante. | Ils chantent.
-Ma tante cuisine. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « ma tante » par « elle ». | Elle cuisine. | Il cuisine. | Elles cuisinent.
+Le facteur passe. | ask=Je remplace le groupe sujet par un pronom : | hint=« le facteur » : masculin singulier. | Il passe. | Elle passe. | Ils passent.
+La voisine arrose. | ask=Je remplace le groupe sujet par un pronom : | hint=« la voisine » : féminin singulier. | Elle arrose. | Il arrose. | Elles arrosent.
+Les garçons courent. | ask=Je remplace le groupe sujet par un pronom : | hint=« les garçons » : masculin pluriel. | Ils courent. | Elles courent. | Il court.
+Les fleurs poussent. | ask=Je remplace le groupe sujet par un pronom : | hint=« les fleurs » : féminin pluriel. | Elles poussent. | Ils poussent. | Elle pousse.
+Mon oncle chante. | ask=Je remplace le groupe sujet par un pronom : | hint=« mon oncle » : masculin singulier. | Il chante. | Elle chante. | Ils chantent.
+Ma tante cuisine. | ask=Je remplace le groupe sujet par un pronom : | hint=« ma tante » : féminin singulier. | Elle cuisine. | Il cuisine. | Elles cuisinent.
 -- seul
 Le train arrive. | ask=Je remplace le groupe sujet par un pronom : | Il arrive. | Elle arrive. | Ils arrivent.
 La pluie tombe. | ask=Je remplace le groupe sujet par un pronom : | Elle tombe. | Il tombe. | Elles tombent.
@@ -208,12 +208,12 @@ La cloche sonne. | ask=Je remplace le groupe sujet par un pronom : | Elle sonne.
 Les camions roulent. | ask=Je remplace le groupe sujet par un pronom : | Ils roulent. | Elles roulent. | Il roule.
 Les abeilles volent. | ask=Je remplace le groupe sujet par un pronom : | Elles volent. | Ils volent. | Elle vole.
 -- corrige
-Le cuisinier goûte. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « le cuisinier » par « il ». | Il goûte. | Elle goûte. | Ils goûtent.
-La vache meugle. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « la vache » par « elle ». | Elle meugle. | Il meugle. | Elles meuglent.
-Tom et Hugo nagent. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « Tom et Hugo » par « ils ». | Ils nagent. | Elles nagent. | Il nage.
-Léa et Zoé rient. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « Léa et Zoé » par « elles ». | Elles rient. | Ils rient. | Elle rit.
-Le loup hurle. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « le loup » par « il ». | Il hurle. | Elle hurle. | Ils hurlent.
-Les pompiers sortent. | ask=Je remplace le groupe sujet par un pronom : | hint=Je remplace « les pompiers » par « ils ». | Ils sortent. | Elles sortent. | Il sort.
+Le cuisinier goûte. | ask=Je remplace le groupe sujet par un pronom : | hint=« le cuisinier » : masculin singulier. | Il goûte. | Elle goûte. | Ils goûtent.
+La vache meugle. | ask=Je remplace le groupe sujet par un pronom : | hint=« la vache » : féminin singulier. | Elle meugle. | Il meugle. | Elles meuglent.
+Tom et Hugo nagent. | ask=Je remplace le groupe sujet par un pronom : | hint=« Tom et Hugo » : deux garçons, masculin pluriel. | Ils nagent. | Elles nagent. | Il nage.
+Léa et Zoé rient. | ask=Je remplace le groupe sujet par un pronom : | hint=« Léa et Zoé » : deux filles, féminin pluriel. | Elles rient. | Ils rient. | Elle rit.
+Le loup hurle. | ask=Je remplace le groupe sujet par un pronom : | hint=« le loup » : masculin singulier. | Il hurle. | Elle hurle. | Ils hurlent.
+Les pompiers sortent. | ask=Je remplace le groupe sujet par un pronom : | hint=« les pompiers » : masculin pluriel. | Ils sortent. | Elles sortent. | Il sort.
 == La virgule | ch | ask=Pourquoi y a-t-il une virgule ? | hint=En début de phrase, le complément circonstanciel est suivi d’une virgule.
 -- aide
 Ce soir, nous irons au cinéma. | Elle suit le complément « Ce soir ». | Elle sépare le sujet « nous » et le verbe « irons ». | Elle termine la phrase.

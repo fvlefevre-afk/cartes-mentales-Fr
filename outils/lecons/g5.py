@@ -88,7 +88,7 @@ ecrans = [
     Q('La maîtresse leur ___ une histoire.', ['lit', 'lisent'], 'Qui est-ce qui lit ? La maîtresse.', fill='v')]),
  E('groupe2', 'tableau', 'Le 2e groupe : -ir avec -iss-', 'boy', 'J’entends -iss- avec nous : c’est le 2e groupe.',
    ['finir',
-    ('nous fin*iss*ons · vous fin*iss*ez · ils fin*iss*ent', 'On entend -iss- : 2e groupe.'),
+    ('nous fin*iss*ons · vous fin*iss*ez · ils fin*iss*ent', 'Je vois -iss- : 2e groupe.'),
     ('je fin*is* · tu fin*is* · il fin*it*', 'Au singulier : -is, -is, -it.')],
    Q('Nous ___ nos devoirs.', ['finissons', 'finons', 'finisons'], 'Au 2e groupe, nous → -issons.', fill='v'),
    [Q('Les enfants ___ vite.', ['grandissent', 'grandent', 'grandit'], 'Ils → -issent.', fill='v'),

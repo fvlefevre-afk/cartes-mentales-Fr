@@ -65,7 +65,7 @@ def g3_cp():
      E('ensemble', 'remplacer', 'Tous les mots changent', 'girl', 'Le petit mot, le nom et l’adjectif changent.', ['un petit garçon', ('une petit*e* fille', 'Le petit mot, l’adjectif et le nom changent.')],
        Q('une petite ___', ['fille', 'garçon', 'chat'], 'une petite : au féminin.', 'une petite…'),
        [Q('un grand ___', ['arbre', 'maison', 'fleur'], 'un grand : au masculin.', 'un grand…'), Q('des pommes ___', ['rouges', 'rouge'], 'des pommes : plusieurs.', 'des pommes…')]),
-     E('ensemble', 'liste', 'Les trois petits mots', 'boy', 'un, une, des : je regarde le petit mot.', [('un chat', 'masculin, un seul'), ('une chatte', 'féminin, un seul'), ('des chats', 'plusieurs')],
+     E('ensemble', 'liste', 'Les trois petits mots', 'boy', 'un, une, des : je regarde le petit mot.', [('un chat', 'masculin, un seul'), ('une chatte', 'féminin, une seule'), ('des chats', 'plusieurs')],
        Q('', ['des chats', 'un chat'], 'des : plusieurs.', 'Où y a-t-il plusieurs chats ?'),
        [Q('', ['une fleur', 'un arbre'], 'une : féminin.', 'Lequel est féminin ?'), Q('', ['des chiens', 'le chien'], 'des : plusieurs.', 'Lequel dit plusieurs ?')])]
     faire('G3-CP', 'Un ou plusieurs ?<br>Un garçon ou<br>une fille ?', 'G3', 'CP', boxes, sections, ecrans, {'ceinture': 'Jaune', 'titre': 'Genre et nombre', 'sous': 'masculin, féminin, un ou plusieurs'}, title_size=30)
@@ -171,7 +171,7 @@ def g8_ce1():
        Q('une petit___ fille', ['e', 's', 'x'], 'Au féminin : un e.', 'Quelle lettre ?', fill='hl'), [Q('une grand___ maison', ['e', 's', 'x'], 'Au féminin : un e.', 'Quelle lettre ?', fill='hl'), Q('une gentil___ fille', ['le', 's', 'x'], 'Au féminin : gentil → gentille.', 'Quelles lettres ?', fill='hl')]),
      E('pluriel', 'wagon', 'Le pluriel', 'girl', 'Au pluriel, j’ajoute souvent un s.', ['une pomme', ('des pomme*s*', 'Un s au pluriel.')],
        Q('des pomme___', ['s', 'e', 'x'], 'Au pluriel : un s.', 'Quelle lettre ?'), [Q('les chat___', ['s', 'e', 'x'], 'Au pluriel : un s.', 'Quelle lettre ?'), Q('des lapin___', ['s', 'e', 'x'], 'Au pluriel : un s.', 'Quelle lettre ?')]),
-     E('pluriel', 'liste', 'Je devine', 'boy', 'Le sens et l’accord disent le mot.', [('Je suis bleue.', 'Je suis féminin : la mer ?'), ('Je suis bleue : suis-je la mer ?', 'Oui : la mer est féminin.')],
+     E('pluriel', 'liste', 'Je devine', 'boy', 'Le sens et l’accord disent le mot.', [('Je suis bleue.', 'Je suis féminin : la mer ?'), ('Je suis bleue : suis-je la mer ?', 'Oui : « la mer » est au féminin.')],
        Q('Je suis bleue.', ['la mer', 'le ciel'], 'bleue : au féminin.', 'Qui suis-je ?'), [Q('Je suis grand.', ['le chat', 'la souris'], 'grand : au masculin.', 'Qui suis-je ?'), Q('Elles sont rouges.', ['les pommes', 'le ballon'], 'Elles : plusieurs et féminin.', 'Qui sont-elles ?')])]
     faire('G8-CE1', 'La chaîne<br>d’accords', 'G8', 'CE1', boxes, sections, ecrans, {'ceinture': 'Marron', 'titre': 'La chaîne d’accords', 'sous': 'déterminant, nom, adjectif'})
 

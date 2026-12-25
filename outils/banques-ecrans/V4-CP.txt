@@ -1,11 +1,11 @@
 == Les contraires | ch | hint=Je dis l’inverse, ou je remplace le mot.
 -- aide
-— | ask=Le contraire de « chaud », c’est… | hint=« chaud » ↔ « froid » : l’inverse. | froid | lent | tiède
-— | ask=Le contraire de « grand », c’est… | hint=« grand » ↔ « petit » : l’inverse. | petit | gros | long
-— | ask=Le contraire de « rapide », c’est… | hint=« rapide » ↔ « lent » : l’inverse. | lent | fort | vif
-— | ask=Le contraire de « jeune », c’est… | hint=« jeune » ↔ « vieux » : l’inverse. | vieux | petit | doux
-— | ask=Le contraire de « haut », c’est… | hint=« haut » ↔ « bas » : l’inverse. | bas | grand | long
-— | ask=Le contraire de « propre », c’est… | hint=« propre » ↔ « sale » : l’inverse. | sale | neuf | beau
+— | ask=Le contraire de « chaud », c’est… | hint=La glace n’est pas chaude. | froid | lent | tiède
+— | ask=Le contraire de « grand », c’est… | hint=La fourmi n’est pas grande. | petit | gros | long
+— | ask=Le contraire de « rapide », c’est… | hint=L’escargot n’est pas rapide. | lent | fort | vif
+— | ask=Le contraire de « jeune », c’est… | hint=Un papi n’est plus jeune. | vieux | petit | doux
+— | ask=Le contraire de « haut », c’est… | hint=Le tapis n’est pas en haut. | bas | grand | long
+— | ask=Le contraire de « propre », c’est… | hint=Mes bottes sont pleines de boue. | sale | neuf | beau
 -- seul
 — | ask=Le contraire de « ouvert », c’est… | fermé | cassé | rangé
 — | ask=Le contraire de « jour », c’est… | nuit | matin | midi
@@ -37,12 +37,12 @@
 
 == Presque pareil | ch | hint=Je dis l’inverse, ou je remplace le mot.
 -- aide
-— | ask=Quel mot veut dire presque la même chose que « gros » ? | hint=« gros » ≈ « énorme » : presque le même sens. | énorme | court | mince
-— | ask=Quel mot veut dire presque la même chose que « content » ? | hint=« content » ≈ « heureux » : presque le même sens. | heureux | triste | fâché
-— | ask=Quel mot veut dire presque la même chose que « rapide » ? | hint=« rapide » ≈ « vite » : presque le même sens. | vite | lent | lourd
-— | ask=Quel mot veut dire presque la même chose que « petit » ? | hint=« petit » ≈ « minuscule » : presque le même sens. | minuscule | géant | large
-— | ask=Quel mot veut dire presque la même chose que « grand » ? | hint=« grand » ≈ « immense » : presque le même sens. | immense | petit | bas
-— | ask=Quel mot veut dire presque la même chose que « peur » ? | hint=« peur » ≈ « frayeur » : presque le même sens. | frayeur | joie | colère
+— | ask=Quel mot veut dire presque la même chose que « gros » ? | hint=Un éléphant est très gros. | énorme | court | mince
+— | ask=Quel mot veut dire presque la même chose que « content » ? | hint=Je suis content : je souris. | heureux | triste | fâché
+— | ask=Quel mot veut dire presque la même chose que « rapide » ? | hint=Un lapin est rapide. | vif | lent | lourd
+— | ask=Quel mot veut dire presque la même chose que « petit » ? | hint=La fourmi est très petite. | minuscule | géant | large
+— | ask=Quel mot veut dire presque la même chose que « grand » ? | hint=Un géant est très grand. | immense | petit | bas
+— | ask=Quel mot veut dire presque la même chose que « peur » ? | hint=Je tremble et je crie. | frayeur | joie | colère
 -- seul
 — | ask=Quel mot veut dire presque la même chose que « maison » ? | habitation | jardin | rue
 — | ask=Quel mot veut dire presque la même chose que « voiture » ? | auto | vélo | bus
@@ -52,7 +52,7 @@
 — | ask=Quel mot veut dire presque la même chose que « regarder » ? | observer | écouter | toucher
 — | ask=Quel mot veut dire presque la même chose que « crier » ? | hurler | chuchoter | chanter
 — | ask=Quel mot veut dire presque la même chose que « manger » ? | dévorer | boire | dormir
-— | ask=Quel mot veut dire presque la même chose que « parler » ? | dire | écouter | taire
+— | ask=Quel mot veut dire presque la même chose que « parler » ? | discuter | écouter | se taire
 — | ask=Quel mot veut dire presque la même chose que « habit » ? | vêtement | chaussure | bijou
 — | ask=Quel mot veut dire presque la même chose que « sale » ? | crasseux | propre | neuf
 — | ask=Quel mot veut dire presque la même chose que « drôle » ? | amusant | triste | sérieux
@@ -74,12 +74,12 @@
 
 == Je choisis | ch | hint=Je dis l’inverse, ou je remplace le mot.
 -- aide
-— | ask=Le loup est méchant. — Quel mot peut remplacer « méchant » ? | hint=Je remplace dans la phrase : « Le loup est cruel. » | cruel | gentil | petit
-— | ask=Ce film est drôle. — Quel mot peut remplacer « drôle » ? | hint=Je remplace dans la phrase : « Ce film est amusant. » | amusant | triste | long
-— | ask=Le bébé est fatigué. — Quel mot peut remplacer « fatigué » ? | hint=Je remplace dans la phrase : « Le bébé est épuisé. » | épuisé | réveillé | malade
-— | ask=Le chien a dévoré sa pâtée. — Quel mot peut remplacer « dévoré » ? | hint=Je remplace dans la phrase : « Le chien a mangé sa pâtée. » | mangé | refusé | lavé
-— | ask=Papi est âgé. — Quel mot peut remplacer « âgé » ? | hint=Je remplace dans la phrase : « Papi est vieux. » | vieux | jeune | grand
-— | ask=Le lapin bondit. — Quel mot peut remplacer « bondit » ? | hint=Je remplace dans la phrase : « Le lapin saute. » | saute | dort | mange
+— | ask=Le loup est méchant. — Quel mot peut remplacer « méchant » ? | hint=Il veut manger tout le monde. | cruel | gentil | petit
+— | ask=Ce film est drôle. — Quel mot peut remplacer « drôle » ? | hint=Je ris beaucoup. | amusant | triste | long
+— | ask=Le bébé est fatigué. — Quel mot peut remplacer « fatigué » ? | hint=Il a besoin de dormir. | épuisé | réveillé | malade
+— | ask=Le chien a dévoré sa pâtée. — Quel mot peut remplacer « dévoré » ? | hint=Son bol est vide. | mangé | refusé | lavé
+— | ask=Papi est âgé. — Quel mot peut remplacer « âgé » ? | hint=Il a quatre-vingts ans. | vieux | jeune | grand
+— | ask=Le lapin bondit. — Quel mot peut remplacer « bondit » ? | hint=Ses pattes quittent le sol. | saute | dort | mange
 -- seul
 — | ask=Le pull est trempé. — Quel mot peut remplacer « trempé » ? | mouillé | sec | neuf
 — | ask=Zoé est en colère. — Quel mot peut remplacer « en colère » ? | fâchée | contente | calme
@@ -97,7 +97,7 @@
 — | ask=Mon copain est là. — Quel mot peut remplacer « copain » ? | ami | ennemi | voisin
 — | ask=La fillette est joyeuse. — Quel mot peut remplacer « joyeuse » ? | gaie | triste | fâchée
 — | ask=Le chien hurle. — Quel mot peut remplacer « hurle » ? | crie très fort | chuchote | dort
-— | ask=J’observe les oiseaux. — Quel mot peut remplacer « observe » ? | regarde | écoute | chasse
+— | ask=Il observe les oiseaux. — Quel mot peut remplacer « observe » ? | regarde | écoute | chasse
 — | ask=Le coffre est rempli d’or. — Quel mot peut remplacer « rempli » ? | plein | vide | cassé
 — | ask=La rue est silencieuse. — Quel mot peut remplacer « silencieuse » ? | calme, sans bruit | bruyante | sale
 — | ask=Ce bruit est étrange. — Quel mot peut remplacer « étrange » ? | bizarre | normal | doux
@@ -107,16 +107,16 @@
 — | ask=Tom a saisi la corde. — Quel mot peut remplacer « saisi » ? | attrapé | lâché | coupé
 — | ask=La voiture roule rapidement. — Quel mot peut remplacer « rapidement » ? | vite | lentement | doucement
 — | ask=Le pain est dur. — Quel mot peut remplacer « dur » ? | pas tendre | mou | frais
-— | ask=Le petit ours est peureux. — Quel mot peut remplacer « peureux » ? | qui a peur | courageux | gourmand
+— | ask=Le petit ours est peureux. — Quel mot peut remplacer « peureux » ? | craintif | courageux | gourmand
 
 == Je m’entraîne encore | ch | hint=Je dis l’inverse, ou je remplace le mot.
 -- aide
-— | ask=Le contraire de « loin », c’est… | hint=« loin » ↔ « près » : l’inverse. | près | haut | long
-— | ask=Le contraire de « acheter », c’est… | hint=« acheter » ↔ « vendre » : l’inverse. | vendre | payer | garder
-— | ask=Le contraire de « commencer », c’est… | hint=« commencer » ↔ « finir » : l’inverse. | finir | partir | jouer
-— | ask=Le contraire de « sage », c’est… | hint=« sage » ↔ « turbulent » : l’inverse. | turbulent | gentil | calme
-— | ask=Le contraire de « tôt », c’est… | hint=« tôt » ↔ « tard » : l’inverse. | tard | vite | souvent
-— | ask=Le contraire de « toujours », c’est… | hint=« toujours » ↔ « jamais » : l’inverse. | jamais | souvent | encore
+— | ask=Le contraire de « loin », c’est… | hint=L’école est à côté de chez moi. | près | haut | long
+— | ask=Le contraire de « acheter », c’est… | hint=Que fait le marchand ? | vendre | payer | garder
+— | ask=Le contraire de « commencer », c’est… | hint=Je suis arrivé au bout. | finir | partir | jouer
+— | ask=Le contraire de « sage », c’est… | hint=Il bouge et il crie sans arrêt. | turbulent | gentil | calme
+— | ask=Le contraire de « tôt », c’est… | hint=C’est l’heure où je dors déjà. | tard | vite | souvent
+— | ask=Le contraire de « toujours », c’est… | hint=Pas une seule fois. | jamais | souvent | encore
 -- seul
 — | ask=Le contraire de « fermer », c’est… | ouvrir | claquer | pousser
 — | ask=Le contraire de « remplir », c’est… | vider | verser | boire

@@ -25,7 +25,7 @@ Elle a des *mains* d’artiste. | sens figuré | sens propre
 Je me lave les *mains*. | sens propre | sens figuré
 Mon père est *vert* de peur. | sens figuré | sens propre
 La pomme est *verte*. | sens propre | sens figuré
-Il nage comme un *poisson*. | sens figuré | sens propre
+Dans l’eau, ma sœur est un *poisson*. | sens figuré | sens propre
 Le *poisson* nage dans l’eau. | sens propre | sens figuré
 -- corrige
 Léo a un cœur d’or. → sens figuré | ask=Pourquoi ? | Son cœur n’est pas en or : cela veut dire qu’il est gentil. | Le cœur est un organe. | L’or est un métal.
@@ -76,12 +76,12 @@ le pied de la table | hint=Mon pied est en bas de mon corps. | C’est le bas qu
 la tête du cortège | hint=Ma tête est en haut, devant. | C’est le devant, comme la tête est en haut du corps. | Le cortège a des yeux et une bouche, comme une tête. | On y met un chapeau.
 les dents de la scie | hint=Les dents coupent. | Elles sont pointues et coupent, comme des dents. | La scie mange le bois, comme nous mangeons du pain. | La scie se brosse les dents.
 le bras du fauteuil | hint=Mes bras sont sur les côtés. | Il est sur le côté, comme un bras. | Le fauteuil fait des câlins. | Il a une main au bout, comme un vrai bras.
-une feuille de papier | hint=Une feuille d’arbre est fine et plate. | Elle est fine et plate, comme une feuille d’arbre. | Elle pousse sur une branche au printemps. | Elle est verte.
+une feuille de papier | hint=Pense à la forme d’une feuille d’arbre. | Elle est fine et plate, comme une feuille d’arbre. | Elle pousse sur une branche au printemps. | Elle est verte.
 le cœur de la ville | hint=Le cœur est au centre du corps. | C’est le centre, comme le cœur dans le corps. | Il bat très vite, comme quand on court. | La ville est amoureuse.
 -- seul
 le bec de la bouilloire | C’est la partie pointue par où sort l’eau, comme un bec. | La bouilloire a deux ailes. | La bouilloire picore des graines, comme un oiseau.
 le dos de la cuillère | C’est le côté arrondi, comme le dos. | La cuillère a une colonne. | La cuillère dort sur le dos, comme nous.
-les ailes du moulin | Elles tournent dans le vent, comme des ailes. | Le moulin vole. | Elles ont des plumes, comme les ailes d’un oiseau.
+les ailes du moulin | Elles sont longues et prennent le vent, comme des ailes. | Le moulin vole. | Elles ont des plumes, comme les ailes d’un oiseau.
 le nez de l’avion | C’est la pointe devant, comme le nez. | Il sent les odeurs, comme le nez d’un chien. | L’avion éternue.
 la bouche de métro | C’est l’ouverture où l’on entre, comme une bouche. | Elle mange les gens, comme l’ogre du conte. | Le métro parle.
 le pied de la montagne | C’est le bas, comme le pied du corps. | La montagne marche, comme une personne. | La montagne a des chaussures.
@@ -117,18 +117,18 @@ Je clique avec la *souris*. | hint=Elle est près de l’ordinateur. | l’objet
 -- seul
 Le *bouchon* de la bouteille est tombé. | ce qui ferme la bouteille | un embouteillage | un jouet
 Il y a un *bouchon* sur la route. | un embouteillage | ce qui ferme une bouteille | un trou
-La *glace* fond au soleil. | l’eau gelée | un miroir | un dessert
+La *glace* du lac fond au soleil. | l’eau gelée | un miroir | un dessert
 Je me regarde dans la *glace*. | un miroir | l’eau gelée | une fenêtre
 Je mange une *glace* à la fraise. | un dessert froid | un miroir | de l’eau gelée
 La *feuille* tombe de l’arbre. | la partie verte de la plante | une page | un papier
 J’écris sur une *feuille*. | un papier | la partie d’une plante | un livre
-Il a une *pièce* dans sa poche. | une petite monnaie | une salle | un morceau de puzzle
+Il paie le pain avec une *pièce*. | une petite monnaie | une salle | un morceau de puzzle
 La maison a quatre *pièces*. | des salles | des monnaies | des morceaux
 Je pose la dernière *pièce* du puzzle. | un morceau du puzzle | une salle | une monnaie
 Le *fil* de la couture est rouge. | un brin à coudre | une conversation | un câble électrique
-Le *bouton* de ma veste est tombé. | ce qui ferme un vêtement | un point sur la peau | ce qu’on appuie
-J’appuie sur le *bouton* de la télévision. | ce qu’on appuie | ce qui ferme un vêtement | une fleur
-Le *bouton* de rose va s’ouvrir. | la fleur pas encore ouverte | ce qu’on appuie | un point sur la peau
+Le *bouton* de ma veste est tombé. | ce qui ferme un vêtement | un point sur la peau | la touche d’un appareil
+J’appuie sur le *bouton* de la télévision. | la touche d’un appareil | ce qui ferme un vêtement | une fleur
+Le *bouton* de rose va s’ouvrir. | la fleur pas encore ouverte | la touche d’un appareil | un point sur la peau
 La *carte* de France est au mur. | le plan d’un pays | un jeu | une lettre
 Je joue aux *cartes*. | un jeu | des plans | des lettres
 J’envoie une *carte* à Mamie. | un message | un plan | un jeu

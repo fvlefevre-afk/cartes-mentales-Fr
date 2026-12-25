@@ -70,7 +70,7 @@ Le chiot ne mord ___ ses jouets. | pas | ne | non
 — | ask=Laquelle dit non ? | Mon vélo ne roule pas vite. | Mon vélo roule vite.
 — | ask=Laquelle dit non ? | La cloche ne sonne pas à dix heures. | La cloche sonne à dix heures.
 — | ask=Laquelle dit non ? | Le pompier ne dort pas à la caserne. | Le pompier dort à la caserne.
-— | ask=Laquelle dit non ? | Ma tante ne coud pas une robe. | Ma tante coud une robe.
+— | ask=Laquelle dit non ? | Ma tante ne coud pas la robe. | Ma tante coud la robe.
 
 == Une émotion | ch | ask=Quel signe à la fin ? | hint=Une émotion : un point d’exclamation. | fill=v
 -- aide
@@ -79,7 +79,7 @@ Est-ce que tu viens au parc ___ | hint=Une question : un point d’interrogation
 Hourra, nous avons fini ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
 Attention, ça glisse ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
 Comme tu es grand ___ | hint=Je montre une émotion : un point d’exclamation. | ! | . | ?
-Tu as fini tes devoirs ___ | hint=Une question : un point d’interrogation. | ? | . | !
+As-tu fini tes devoirs ___ | hint=Une question : un point d’interrogation. | ? | . | !
 -- seul
 Que ce gâteau est bon ___ | ! | . | ?
 Comme il fait chaud ___ | ! | . | ?

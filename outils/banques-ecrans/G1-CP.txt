@@ -74,12 +74,12 @@ La princesse danse | fill= | un point | un point d’interrogation | une virgule
 
 == Des mots qui disent quelque chose | ch | ask=Laquelle est une phrase ? | hint=Une phrase dit qui fait quoi.
 -- aide
-— | hint=« Lucas saute dans la flaque. » dit qui fait quoi : c’est une phrase. | Lucas saute dans la flaque. | un gros ballon rouge et bleu
-— | hint=« Le soleil brille. » dit qui fait quoi : c’est une phrase. | Le soleil brille. | la petite maison en bois
-— | hint=« Nina boit du lait. » dit qui fait quoi : c’est une phrase. | Nina boit du lait. | un chien noir et blanc
-— | hint=« Le lapin a de grandes oreilles. » dit qui fait quoi : c’est une phrase. | Le lapin a de grandes oreilles. | une belle fleur dans le jardin
-— | hint=« Papi coupe le pain. » dit qui fait quoi : c’est une phrase. | Papi coupe le pain. | le vélo bleu de mon frère
-— | hint=« La vache donne du lait. » dit qui fait quoi : c’est une phrase. | La vache donne du lait. | une très grande tour
+— | hint=Cherche : qui fait quoi ? | Lucas saute dans la flaque. | un gros ballon rouge et bleu
+— | hint=Cherche : qui fait quoi ? | Le soleil brille. | la petite maison en bois
+— | hint=Cherche : qui fait quoi ? | Nina boit du lait. | un chien noir et blanc
+— | hint=Cherche : qui fait quoi ? | Le lapin a de grandes oreilles. | une belle fleur dans le jardin
+— | hint=Cherche : qui fait quoi ? | Papi coupe le pain. | le vélo bleu de mon frère
+— | hint=Cherche : qui fait quoi ? | La vache donne du lait. | une très grande tour
 -- seul
 — | Le train part à midi. | le bon pain chaud du matin
 — | Inès dessine une fleur. | un ours brun et son petit

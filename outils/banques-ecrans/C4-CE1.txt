@@ -67,7 +67,7 @@ Pendant les vacances de l’an dernier, le docteur ___ (regarder) un dessin anim
 -- corrige
 L’an dernier, chaque soir, nous ___ (visiter) le musée. | fill=v | visitions | visitiez | visitaient
 Il y a longtemps, le dimanche, vous ___ (aider) le jardinier. | fill=v | aidiez | aidions | aidaient
-Quand il pleuvait, mes amis ___ (arroser) les tomates. | fill=v | arrosaient | arrosait | arrosions
+Quand il faisait chaud, mes amis ___ (arroser) les tomates. | fill=v | arrosaient | arrosait | arrosions
 L’an dernier, chaque soir, je ___ (tirer) la corde. | fill=v | tirais | tiraient | tirions
 Il y a longtemps, le dimanche, tu ___ (gonfler) les ballons. | fill=v | gonflais | gonflait | gonfliez
 Quand il pleuvait, Zoé ___ (couper) le pain. | fill=v | coupait | coupions | coupaient
@@ -75,16 +75,16 @@ Quand il pleuvait, Zoé ___ (couper) le pain. | fill=v | coupait | coupions | co
 == Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir à l’imparfait : je les connais par cœur.
 -- aide
 Pendant les vacances de l’an dernier, Inès ___ (être) au cinéma. | fill=v | hint=« Inès », c’est « elle » : « était ». | était | étions | étaient
-L’an passé, chaque mercredi, nous ___ (avoir) un vélo rouge. | fill=v | hint=Avec « nous » : « avions ». | avions | aviez | avaient
+L’an passé, nous ___ (avoir) un vélo rouge. | fill=v | hint=Avec « nous » : « avions ». | avions | aviez | avaient
 Il y a longtemps, le dimanche, vous ___ (être) à la piscine. | fill=v | hint=Avec « vous » : « étiez ». | étiez | étions | étaient
 Avant, tous les jours, les voisins ___ (avoir) de la chance. | fill=v | hint=« les voisins », c’est « ils » : « avaient ». | avaient | avait | avions
 Quand il pleuvait, le maître ___ (être) dans la cour. | fill=v | hint=« le maître », c’est « il » : « était ». | était | étions | étaient
-Avant, tous les jours, nous ___ (avoir) une cabane. | fill=v | hint=Avec « nous » : « avions ». | avions | aviez | avaient
+Avant, nous ___ (avoir) une cabane. | fill=v | hint=Avec « nous » : « avions ». | avions | aviez | avaient
 -- seul
 Il y a longtemps, le dimanche, vous ___ (être) malades. | fill=v | étiez | étions | étaient
 L’an passé, chaque mercredi, les voisins ___ (avoir) froid. | fill=v | avaient | avait | avions
 Il y a longtemps, le dimanche, Lina ___ (être) à la bibliothèque. | fill=v | était | étions | étaient
-Il y a longtemps, le dimanche, nous ___ (avoir) un chat noir. | fill=v | avions | aviez | avaient
+Il y a longtemps, nous ___ (avoir) un chat noir. | fill=v | avions | aviez | avaient
 L’an passé, chaque mercredi, vous ___ (être) à la bibliothèque. | fill=v | étiez | étions | étaient
 Avant, tous les jours, les élèves ___ (avoir) soif. | fill=v | avaient | avait | avions
 L’an dernier, chaque soir, Noé ___ (être) dans la cour. | fill=v | était | étions | étaient
@@ -97,7 +97,7 @@ L’an passé, chaque mercredi, les jumeaux ___ (avoir) mal à la tête. | fill=
 Quand il pleuvait, Jade ___ (être) à la piscine. | fill=v | était | étions | étaient
 L’an dernier, chaque soir, nous ___ (avoir) une idée. | fill=v | avions | aviez | avaient
 Avant, tous les jours, vous ___ (être) en avance. | fill=v | étiez | étions | étaient
-Quand il pleuvait, les élèves ___ (avoir) un vélo rouge. | fill=v | avaient | avait | avions
+Quand il pleuvait, les élèves ___ (avoir) un parapluie. | fill=v | avaient | avait | avions
 Avant, tous les jours, Mamie ___ (être) très sage. | fill=v | était | étions | étaient
 Pendant les vacances de l’an dernier, vous ___ (être) chez mamie. | fill=v | étiez | étions | étaient
 L’an passé, chaque mercredi, mes cousins ___ (avoir) soif. | fill=v | avaient | avait | avions
@@ -134,7 +134,7 @@ L’an passé, chaque mercredi, les joueurs ___ (porter) un gros sac. | fill=v |
 L’an dernier, chaque soir, je ___ (laver) la voiture. | fill=v | lavais | lavaient | lavions
 Quand il pleuvait, ma sœur ___ (garder) le bébé. | fill=v | gardait | gardions | gardaient
 Avant, tous les jours, nous ___ (préparer) le goûter. | fill=v | préparions | prépariez | préparaient
-Quand il pleuvait, les voisins ___ (toucher) la neige. | fill=v | touchaient | touchait | touchions
+Quand il neigeait, les voisins ___ (toucher) la neige. | fill=v | touchaient | touchait | touchions
 L’an dernier, chaque soir, tu ___ (goûter) la tarte. | fill=v | goûtais | goûtait | goûtiez
 Avant, tous les jours, Mamie ___ (réparer) le vélo. | fill=v | réparait | réparions | réparaient
 Avant, tous les jours, nous ___ (sauter) dans les flaques. | fill=v | sautions | sautiez | sautaient

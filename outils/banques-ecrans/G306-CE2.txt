@@ -1,11 +1,11 @@
 == Je trouve le pronom sujet | x | ask=Clique sur le pronom sujet. | hint=Qui fait l’action ? Le pronom sujet remplace un groupe nominal sujet.
 -- aide
-Le lion rugit. Ensuite, <il> s’endort. | hint=Qui s’endort ? Il : il remplace « le lion ».
-Les filles plongent. Puis <elles> nagent vite. | hint=Qui nage ? Elles : elles remplacent « les filles ».
-Ma tante jardine. <Elle> plante des tulipes. | hint=Qui plante ? Elle : elle remplace « ma tante ».
-Les pompiers arrivent. <Ils> déroulent le tuyau. | hint=Qui déroule ? Ils : ils remplacent « les pompiers ».
-Le bébé pleure. Soudain, <il> sourit. | hint=Le pronom n’est pas toujours au début. Qui sourit ? Il.
-La voiture freine. <Elle> s’arrête au feu. | hint=Qui s’arrête ? Elle : elle remplace « la voiture ».
+Le lion rugit. Ensuite, <il> s’endort. | hint=Qui s’endort ? Quel mot remplace « le lion » ?
+Les filles plongent. Puis <elles> nagent vite. | hint=Qui nage ? Quel mot remplace « les filles » ?
+Ma tante jardine. <Elle> plante des tulipes. | hint=Qui plante ? Quel mot remplace « ma tante » ?
+Les pompiers arrivent. <Ils> déroulent le tuyau. | hint=Qui déroule ? Quel mot remplace « les pompiers » ?
+Le bébé pleure. Soudain, <il> sourit. | hint=Le pronom n’est pas toujours au début. Qui sourit ?
+La voiture freine. <Elle> s’arrête au feu. | hint=Qui s’arrête ? Quel mot remplace « la voiture » ?
 -- seul
 Le cheval galope. <Il> saute la barrière.
 Les oiseaux chantent. <Ils> construisent un nid.
@@ -36,12 +36,12 @@ ch: Mon oncle cuisine. Il épluche les carottes. | ask=Quel mot est le pronom su
 ch: Les cloches sonnent. Elles annoncent midi. | ask=Quel mot est le pronom sujet de la deuxième phrase ? | Elles | annoncent | midi
 == Je remplace le groupe sujet | ch | ask=Quel pronom remplace le groupe sujet ? | fill=s
 -- aide
-Le boulanger se lève tôt. ___ prépare le pain. | hint=Le boulanger : masculin, un seul : il. | Il | Elle | Ils
-Les poussins piaillent. ___ ont faim. | hint=Les poussins : masculin, plusieurs : ils. | Ils | Elles | Il
-La rivière coule. ___ descend vers la mer. | hint=La rivière : féminin, une seule : elle. | Elle | Il | Elles
-Les fourmis travaillent. ___ portent des graines. | hint=Les fourmis : féminin, plusieurs : elles. | Elles | Ils | Elle
-Le facteur sonne. ___ apporte un colis. | hint=Le facteur : masculin, un seul : il. | Il | Ils | Elle
-Mes copines rient. ___ racontent une blague. | hint=Mes copines : féminin, plusieurs : elles. | Elles | Elle | Ils
+Le boulanger se lève tôt. ___ prépare le pain. | hint=Le boulanger : masculin, un seul. | Il | Elle | Ils
+Les poussins piaillent. ___ ont faim. | hint=Les poussins : masculin, plusieurs. | Ils | Elles | Il
+La rivière coule. ___ descend vers la mer. | hint=La rivière : féminin, une seule. | Elle | Il | Elles
+Les fourmis travaillent. ___ portent des graines. | hint=Les fourmis : féminin, plusieurs. | Elles | Ils | Elle
+Le facteur sonne. ___ apporte un colis. | hint=Le facteur : masculin, un seul. | Il | Ils | Elle
+Mes copines rient. ___ racontent une blague. | hint=Mes copines : féminin, plusieurs. | Elles | Elle | Ils
 -- seul
 Le tigre se cache. ___ attend sa proie. | Il | Elle | Ils
 La lune se lève. ___ éclaire le jardin. | Elle | Il | Elles
@@ -61,7 +61,7 @@ La cuisinière goûte la soupe. ___ ajoute du sel. | Elle | Il | Elles
 Les lapins sortent du terrier. ___ grignotent l’herbe. | Ils | Elles | Il
 Ma cousine et ma tante marchent. ___ cueillent des mûres. | Elles | Ils | Elle
 Le bateau quitte le port. ___ part pour l’île. | Il | Elle | Ils
-Les élèves entrent. ___ accrochent leur manteau. | Ils | Elles | Il
+Les écoliers entrent. ___ accrochent leur manteau. | Ils | Elles | Il
 La sorcière ricane. ___ prépare une potion. | Elle | Il | Elles
 -- corrige
 Les canards barbotent. → Ils barbotent. | ask=Pourquoi « ils » ? | fill= | hint=On dit un canard. | masculin, plusieurs | féminin, plusieurs | masculin, un seul

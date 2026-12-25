@@ -299,7 +299,7 @@ mes bottes noires | ask=Avec quel mot « noires » s’accorde-t-il ? | hint=L�
 ce garçon curieux | ask=Pourquoi « curieux » s’écrit-il ainsi ? | hint=Je cherche le nom, puis je regarde son genre et son nombre. | fill= | Parce que « garçon » est masculin singulier. | Parce que « garçon » est féminin pluriel. | Parce que « garçon » est féminin singulier.
 Elle prépare des gâteaux ___. | hint=Le nom « gâteaux » est masculin pluriel : l’adjectif s’accorde avec lui. | sucrés | sucré | sucrée
 la porte lourde | ask=Avec quel mot « lourde » s’accorde-t-il ? | hint=L’adjectif prend le genre et le nombre du nom. | fill= | porte | la | lourde
-nos neuves chaussures | ask=Pourquoi « neuves » s’écrit-il ainsi ? | hint=Je cherche le nom, puis je regarde son genre et son nombre. | fill= | Parce que « chaussures » est féminin pluriel. | Parce que « chaussures » est masculin pluriel. | Parce que « chaussures » est féminin singulier.
+nos chaussures neuves | ask=Pourquoi « neuves » s’écrit-il ainsi ? | hint=Je cherche le nom, puis je regarde son genre et son nombre. | fill= | Parce que « chaussures » est féminin pluriel. | Parce que « chaussures » est masculin pluriel. | Parce que « chaussures » est féminin singulier.
 Nina caresse ses chattes ___ . | hint=Le nom « chattes » est féminin pluriel : l’adjectif s’accorde avec lui. | grises | gris | grise
 Hugo porte un pull ___ . | hint=Le nom « pull » est masculin singulier : l’adjectif s’accorde avec lui. | rayé | rayée | rayés
 Les ___ montagnes sont enneigées. | hint=Le nom « montagnes » est féminin pluriel : l’adjectif s’accorde avec lui. | hautes | haute | hauts
@@ -324,12 +324,12 @@ ces longs bâtons | ask=Avec quel mot « longs » s’accorde-t-il ? | hint=L’
 des poules noires | ask=Pourquoi « noires » s’écrit-il ainsi ? | hint=Je cherche le nom, puis je regarde son genre et son nombre. | fill= | Parce que « poules » est féminin pluriel. | Parce que « poules » est féminin singulier. | Parce que « poules » est masculin pluriel.
 == Des féminins qui s’entendent | ch | ask=Complète avec le mot au féminin. | fill=pr
 -- aide
-une ___ de glaces | hint=Au féminin, « vendeur » devient « vendeuse » : -eur devient -euse. | vendeuse | vendeur | vendeuses
-une souris ___ | hint=Au féminin, « peureux » devient « peureuse » : -eux devient -euse. | peureuse | peureux | peureuses
-une ___ d’école | hint=Au féminin, « directeur » devient « directrice » : -teur devient -trice. | directrice | directeur | directrices
-une ___ de tennis | hint=Au féminin, « joueur » devient « joueuse » : -eur devient -euse. | joueuse | joueur | joueuses
-une soupe ___ | hint=Au féminin, « délicieux » devient « délicieuse » : -eux devient -euse. | délicieuse | délicieux | délicieuses
-une ___ de cinéma | hint=Au féminin, « acteur » devient « actrice » : -teur devient -trice. | actrice | acteur | actrices
+une ___ de glaces | hint=Au féminin, -eur devient -euse. | vendeuse | vendeur | vendeuses
+une souris ___ | hint=Au féminin, -eux devient -euse. | peureuse | peureux | peureuses
+une ___ d’école | hint=Au féminin, -teur devient -trice. | directrice | directeur | directrices
+une ___ de tennis | hint=Au féminin, -eur devient -euse. | joueuse | joueur | joueuses
+une soupe ___ | hint=Au féminin, -eux devient -euse. | délicieuse | délicieux | délicieuses
+une ___ de cinéma | hint=Au féminin, -teur devient -trice. | actrice | acteur | actrices
 -- seul
 une ___ de dessins animés | dessinatrice | dessinateur | dessinatrices
 une fille ___ | courageuse | courageux | courageuses
@@ -342,7 +342,7 @@ une ___ de la piscine | nageuse | nageur | nageuses
 une route ___ | dangereuse | dangereux | dangereuses
 une ___ du spectacle | spectatrice | spectateur | spectatrices
 une voisine ___ | généreuse | généreux | généreuses
-une ___ de cheveux | coiffeuse | coiffeur | coiffeuses
+une ___ pour dames | coiffeuse | coiffeur | coiffeuses
 une rue ___ | silencieuse | silencieux | silencieuses
 une ___ sur glace | patineuse | patineur | patineuses
 une journée ___ | merveilleuse | merveilleux | merveilleuses
@@ -350,14 +350,14 @@ une ___ de la ferme | agricultrice | agriculteur | agricultrices
 une fillette ___ | rêveuse | rêveur | rêveuses
 une ___ de la crèche | éducatrice | éducateur | éducatrices
 une tante ___ | nerveuse | nerveux | nerveuses
-une ___ de mensonges | menteuse | menteur | menteuses
+une petite ___ | menteuse | menteur | menteuses
 -- corrige
-une ___ de cirque | hint=Au féminin, « dompteur » devient « dompteuse » : -eur devient -euse. | dompteuse | dompteur | dompteuses
-une tarte ___ | hint=Au féminin, « savoureux » devient « savoureuse » : -eux devient -euse. | savoureuse | savoureux | savoureuses
-une ___ d’histoires | hint=Au féminin, « conteur » devient « conteuse » : -eur devient -euse. | conteuse | conteur | conteuses
-une mer ___ | hint=Au féminin, « furieux » devient « furieuse » : -eux devient -euse. | furieuse | furieux | furieuses
-une ___ de maternelle | hint=Au féminin, « instituteur » devient « institutrice » : -teur devient -trice. | institutrice | instituteur | institutrices
-une chienne ___ | hint=Au féminin, « affectueux » devient « affectueuse » : -eux devient -euse. | affectueuse | affectueux | affectueuses
+une ___ de cirque | hint=Au féminin, -eur devient -euse. | dompteuse | dompteur | dompteuses
+une tarte ___ | hint=Au féminin, -eux devient -euse. | savoureuse | savoureux | savoureuses
+une ___ d’histoires | hint=Au féminin, -eur devient -euse. | conteuse | conteur | conteuses
+une mer ___ | hint=Au féminin, -eux devient -euse. | furieuse | furieux | furieuses
+une ___ de maternelle | hint=Au féminin, -teur devient -trice. | institutrice | instituteur | institutrices
+une chienne ___ | hint=Au féminin, -eux devient -euse. | affectueuse | affectueux | affectueuses
 == Des pluriels en x | ch | ask=Complète avec la fin du mot. | fill=circ
 -- aide
 Il écrit ses vœu___ sur une carte. | hint=Les mots en -eu prennent un x au pluriel. | x | s

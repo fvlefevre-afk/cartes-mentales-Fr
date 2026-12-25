@@ -2,9 +2,9 @@
 -- aide
 un ___ noir | hint=un … noir : au masculin. | loup | jupe
 une ___ grise | hint=une … grise : au féminin. | tour | vélo
-une vieille ___ | hint=une … vieille : au féminin. | poule | ballon
-une belle ___ | hint=une … belle : au féminin. | valise | vélo
-une belle ___ | hint=une … belle : au féminin. | voiture | ballon
+une vieille ___ | hint=une vieille … : au féminin. | poule | ballon
+une belle ___ | hint=une belle … : au féminin. | valise | vélo
+une belle ___ | hint=une belle … : au féminin. | voiture | ballon
 une ___ gentille | hint=une … gentille : au féminin. | chèvre | cartable
 -- seul
 une ___ méchante | vache | cartable
@@ -21,7 +21,7 @@ un beau ___ | chien | vache
 une ___ brune | souris | ballon
 une ___ grise | chèvre | crayon
 un vieux ___ | bateau | vache
-un ___ rond | manteau | vache
+un ___ rond | ballon | vache
 un ___ noir | ours | chèvre
 un ___ gris | ours | maison
 un ___ noir | mouton | robe
@@ -47,7 +47,7 @@ une souris ___ | hint=« une souris » : au féminin, j’ajoute un e. | méchan
 une ___ robe | grande | grand | grandes
 une ___ maison | belle | beau | belles
 une ___ tortue | belle | beau | belles
-une maison ___ | lourde | lourd | lourdes
+une maison ___ | blanche | blanc | blanches
 une ___ valise | belle | beau | belles
 une poule ___ | méchante | méchant | méchantes
 une vache ___ | gentille | gentil | gentilles
@@ -72,12 +72,12 @@ une valise ___ | verte | vert | vertes
 une tortue ___ | blanche | blanc | blanches
 une boîte ___ | lourde | lourd | lourdes
 
-== Le pluriel | ch | ask=Quel adjectif ? | hint=Au pluriel : un s. | fill=circ
+== Le pluriel | ch | ask=Quel adjectif ? | hint=Au pluriel : un s (ou un x). | fill=circ
 -- aide
 des ours ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | noirs | noir | noire
 des ballons ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | lourds | lourd | lourde
 des ___ ours | hint=des … : au pluriel, j’ajoute un s (ou un x). | beaux | beau | belle
-des ___ cartables | hint=des … : au pluriel, j’ajoute un s (ou un x). | gros | grosse | grosses
+des ___ cartables | hint=« cartables » est masculin. Un adjectif qui finit déjà par s ne change pas. | gros | grosse | grosses
 des livres ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | bleus | bleu | bleue
 des tours ___ | hint=des … : au pluriel, j’ajoute un s (ou un x). | lourdes | lourde | lourd
 -- seul

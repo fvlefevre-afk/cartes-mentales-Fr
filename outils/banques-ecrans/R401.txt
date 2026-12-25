@@ -73,11 +73,11 @@ Tout à coup, le renard a bondi. | fill= | ask=Pourquoi ce verbe n’est-il pas 
 == Les mots du temps | ch | ask=Quel mot convient ? | fill=v | hint=Commencer : d’abord. Continuer : puis, ensuite. Surprendre : soudain. Finir : enfin, finalement.
 -- aide
 Tout était calme. ___, une vitre se brisa. | hint=C’est une surprise. | Soudain | D’abord | Autrefois
-Pour ouvrir le coffre, il fallut trois essais. ___, Léo tourna la clé à gauche. | hint=C’est le premier essai. | D’abord | Finalement | Le lendemain
+Pour ouvrir le coffre, il fallut trois essais. ___, Léo tourna la clé à gauche ; ensuite, il la tourna à droite. | hint=C’est le premier essai. | D’abord | Finalement | Autrefois
 Lina remplit le seau, ___ elle arrosa le feu. | hint=La deuxième action vient juste après. | puis | autrefois | jadis
 Ils cherchèrent toute la journée. ___, le soir, ils trouvèrent la grotte. | hint=C’est le résultat, à la fin. | Enfin | D’abord | Jadis
 Tom s’endormit très tard. ___, il se réveilla à midi. | hint=Une nuit a passé. | Le lendemain | Autrefois | Au même moment
-Sam surveillait la porte. ___, Lina fouillait le bureau. | hint=Les deux actions se passent ensemble. | Pendant ce temps | Le lendemain | Finalement
+Sam surveillait la porte. ___, Lina fouillait le bureau. | hint=Les deux actions se passent ensemble. | Pendant ce temps | D’abord | Autrefois
 -- seul
 Le chat dormait. ___, un aboiement le fit bondir. | Tout à coup | D’abord | Jadis
 Je mis mes bottes, ___ je sortis dans la boue. | puis | autrefois | jadis
@@ -88,11 +88,11 @@ ___, bien avant les voitures, on voyageait à cheval. | Autrefois | Soudain | Fi
 Les pompiers montaient l’échelle. ___, les voisins évacuaient l’immeuble. | Pendant ce temps | Jadis | Le lendemain
 La maîtresse lisait tranquillement. ___, l’alarme retentit. | Soudain | Autrefois | D’abord
 Elle éplucha les pommes, ___ elle les coupa en morceaux. | ensuite | jadis | autrefois
-Après des heures de marche, ils aperçurent ___ la mer. | enfin | d’abord | jadis
+Après des heures de marche, ils aperçurent ___ la mer. | enfin | autrefois | jadis
 Léa planta une graine. ___, une petite tige sortait de terre. | Une semaine plus tard | Autrefois | Au même instant
 Le magicien leva sa baguette. ___, le lapin disparut. | Aussitôt | Autrefois | Jadis
 Il essaya dix clés. ___, la onzième ouvrit la porte. | Finalement | D’abord | Autrefois
-Hugo jouait dehors. ___, son frère préparait une surprise. | Pendant ce temps | Le lendemain | Jadis
+Hugo jouait dehors. ___, son frère préparait une surprise. | Pendant ce temps | D’abord | Jadis
 Ils montèrent la tente ; ___, ils allumèrent la lampe. | ensuite | autrefois | jadis
 Le ciel était bleu. ___, un éclair déchira le ciel. | Brusquement | Jadis | D’abord
 Le gâteau demande de l’ordre : ___, on casse les œufs, puis on ajoute le sucre. | d’abord | enfin | finalement

@@ -2,7 +2,7 @@
 -- aide
 Après la course, Hugo était épuisé : il s’est couché tout de suite. | ask=« épuisé » veut dire… | hint=Il se couche tout de suite après la course. | très fatigué | très content | très pressé
 Le chiot s’est blotti contre moi pour avoir chaud. | ask=« blotti » veut dire… | hint=Il veut avoir chaud contre moi. | serré tout contre | éloigné | caché sous le lit
-Il faisait si sombre dans la cave qu’on ne voyait rien. | ask=Quel mot m’aide à comprendre « sombre » ? | hint=Qu’est-ce qu’on ne fait pas dans la cave ? | voyait | cave | faisait
+Il faisait si sombre dans la grotte qu’on ne voyait rien. | ask=Quel mot m’aide à comprendre « sombre » ? | hint=Qu’est-ce qu’on ne fait pas dans la grotte ? | voyait | grotte | faisait
 La tempête a déraciné le vieil arbre : il est couché sur la route. | ask=« déraciné » veut dire… | hint=L’arbre est couché sur la route. | arraché avec ses racines | coupé en morceaux | peint en vert
 Léo grelotte : il a oublié son manteau et il fait très froid. | ask=« grelotte » veut dire… | hint=Il a froid sans manteau. | tremble de froid | court vite | rit fort
 La glace a fondu au soleil : il ne reste qu’une flaque. | ask=Quel mot m’aide à comprendre « fondu » ? | hint=Que reste-t-il de la glace ? | flaque | glace | reste
@@ -31,25 +31,25 @@ Notre voisin est très aimable : il nous dit toujours bonjour en souriant. | ask
 Le cartable est lourd : Zoé a du mal à le porter. | ask=« lourd » veut dire… | qui pèse beaucoup | tout neuf | très coloré
 Le clown est hilarant : toute la salle éclate de rire. | ask=« hilarant » veut dire… | très drôle | très triste | très grand
 La rivière est en crue : l’eau monte et déborde sur les champs. | ask=« en crue » veut dire… | avec beaucoup trop d’eau | gelée | à sec
-Le garçon est intrépide : il n’a peur de rien. | ask=Quel mot m’aide à comprendre « intrépide » ? | peur | garçon | rien
+Le garçon est intrépide : il n’a peur de rien. | ask=Quel mot m’aide à comprendre « intrépide » ? | peur | garçon | est
 Les feuilles mortes tourbillonnent dans le vent. | ask=« tourbillonnent » veut dire… | tournent en l’air | tombent sans bouger | brûlent
 Le magicien a escamoté la carte : elle a disparu ! | ask=« escamoté » veut dire… | fait disparaître | déchiré | montré
 == Un mot caché dans le mot | ch | hint=Je cherche un mot que je connais, caché dans le mot.
 -- aide
 fleuriste | ask=Quel mot connu est caché dedans ? | hint=On le cueille dans le jardin. | fleur | fleuve | feu
-poissonnier | ask=Quel mot connu est caché dedans ? | hint=Il vit dans l’eau. | poisson | pois | nier
-jardinage | ask=Quel mot connu est caché dedans ? | hint=On y fait pousser des légumes. | jardin | jar | nage
+poissonnier | ask=Quel mot connu est caché dedans ? | hint=Il vit dans l’eau. | poisson | poire | panier
+jardinage | ask=Quel mot connu est caché dedans ? | hint=On y fait pousser des légumes. | jardin | jaune | page
 lavable | ask=Que veut dire ce mot ? | hint=Le mot caché : laver. | qu’on peut laver | qui est sale | qui lave
 démonter | ask=Que veut dire ce mot ? | hint=Le mot caché : monter. | défaire ce qui était monté | monter très haut | monter encore
 nageur | ask=Que veut dire ce mot ? | hint=Le mot caché : nager. | une personne qui nage | un endroit pour nager | un poisson
 -- seul
 pianiste | ask=Quel mot connu est caché dedans ? | piano | pion | liste
-fermier | ask=Quel mot connu est caché dedans ? | ferme | fer | miel
+fermier | ask=Quel mot connu est caché dedans ? | ferme | frère | miel
 glacier | ask=Quel mot connu est caché dedans ? | glace | classe | cire
-laitier | ask=Quel mot connu est caché dedans ? | lait | tier | lai
+laitier | ask=Quel mot connu est caché dedans ? | lait | tiroir | laine
 boulangerie | ask=Quel mot connu est caché dedans ? | boulanger | boule | rire
 illisible | ask=Quel mot connu est caché dedans ? | lire | lisse | île
-nuageux | ask=Quel mot connu est caché dedans ? | nuage | nu | jeu
+nuageux | ask=Quel mot connu est caché dedans ? | nuage | nuit | jeu
 repeindre | ask=Que veut dire ce mot ? | peindre encore une fois | ne pas peindre | peindre en rouge
 imperméable | ask=Que veut dire ce mot ? | qui ne laisse pas passer l’eau | qui laisse passer l’eau | qui sèche vite
 dessinateur | ask=Que veut dire ce mot ? | une personne qui dessine | un dessin | un crayon
@@ -58,7 +58,7 @@ bricoleur | ask=Que veut dire ce mot ? | une personne qui bricole | un outil | u
 pliable | ask=Que veut dire ce mot ? | qu’on peut plier | qui est plié | qui plie
 débrancher | ask=Que veut dire ce mot ? | enlever la prise | brancher encore | casser le fil
 gentiment | ask=Que veut dire ce mot ? | de manière gentille | pas gentil | une personne gentille
-feuillage | ask=Quel mot connu est caché dedans ? | feuille | feu | âge
+feuillage | ask=Quel mot connu est caché dedans ? | feuille | fée | page
 chaton | ask=Que veut dire ce mot ? | un petit chat | un grand chat | un chapeau
 invisible | ask=Que veut dire ce mot ? | qu’on ne peut pas voir | qu’on voit bien | qui regarde
 rouler | ask=Quel mot connu est caché dedans ? | roue | rouge | rôle
@@ -112,8 +112,8 @@ La rivière est profonde : on ne voit pas le fond, même en plongeant. | ask=Cet
 — | ask=Range ces mots dans l’ordre alphabétique. | hint=d vient avant l, et l avant r. | dent, lapin, robe | robe, dent, lapin | lapin, robe, dent
 — | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. b-a, b-o : a vient avant o. | balle | bol | bus
 — | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. c-a vient avant c-h. | canard | cheval | citron
-— | ask=Dans le dictionnaire, « n. m. » veut dire… | hint=n. : nom ; m. : masculin. | nom masculin | nombre de mètres | nouveau mois
-Le chat se cache sous le lit. | ask=Quel est le bon sens du mot dans cette phrase ? | hint=Je cherche le sens qui va dans la phrase. | Le chat se met là où on ne le voit pas. | Le chat joue avec une cachette. | Le chat dort.
+— | ask=Dans le dictionnaire, « n. m. » veut dire… | hint=C’est écrit après « chat » ou « livre ». | nom masculin | nombre de mètres | nouveau mois
+Le chat se cache sous le lit. | ask=Quel est le bon sens de « se cache » dans cette phrase ? | hint=Je cherche le sens qui va dans la phrase. | Le chat se met là où on ne le voit pas. | Le chat joue avec une cachette. | Le chat dort.
 -- seul
 — | ask=Range ces mots dans l’ordre alphabétique. | fusée, gomme, vélo | vélo, fusée, gomme | gomme, vélo, fusée
 — | ask=Range ces mots dans l’ordre alphabétique. | ananas, cerise, poire | poire, ananas, cerise | cerise, poire, ananas
@@ -131,14 +131,14 @@ Le chat se cache sous le lit. | ask=Quel est le bon sens du mot dans cette phras
 — | ask=Dans le dictionnaire, « v. » veut dire… | verbe | ville | vieux mot
 — | ask=Dans le dictionnaire, « adj. » veut dire… | adjectif | adulte | addition
 — | ask=Pour trouver un mot vite dans le dictionnaire, je regarde… | les repères en haut des pages | toutes les images | la dernière page
-La glace a fondu au soleil. | ask=Quel est le bon sens du mot dans cette phrase ? | de l’eau devenue dure avec le froid | un miroir | une crème glacée
-Je me regarde dans la glace. | ask=Quel est le bon sens du mot dans cette phrase ? | un miroir | de l’eau devenue dure avec le froid | une crème glacée
-Papi met ses lunettes pour lire. | ask=Quel est le bon sens du mot dans cette phrase ? | des verres pour mieux voir | un petit télescope | une fenêtre
-La baleine souffle de l’eau. | ask=Quel est le bon sens du mot dans cette phrase ? | un très gros animal de la mer | un gros poisson rouge | un bateau
+La glace du lac a fondu au soleil. | ask=Quel est le bon sens de « glace » dans cette phrase ? | de l’eau devenue dure avec le froid | un miroir | une crème glacée
+Je me regarde dans la glace. | ask=Quel est le bon sens de « glace » dans cette phrase ? | un miroir | de l’eau devenue dure avec le froid | une crème glacée
+Papi met ses lunettes pour lire. | ask=Quel est le bon sens de « lunettes » dans cette phrase ? | des verres pour mieux voir | un petit télescope | une fenêtre
+La baleine souffle de l’eau. | ask=Quel est le bon sens de « baleine » dans cette phrase ? | un très gros animal de la mer | un gros poisson rouge | un bateau
 -- corrige
 — | ask=Range ces mots dans l’ordre alphabétique. | hint=Je regarde la première lettre. | carotte, oiseau, tomate | tomate, carotte, oiseau | oiseau, tomate, carotte
 — | ask=Range ces mots dans l’ordre alphabétique. | hint=Je regarde la première lettre. | avion, kiwi, pomme | pomme, avion, kiwi | kiwi, pomme, avion
 — | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. | dame | dinde | dos
 — | ask=Quel mot vient en premier dans le dictionnaire ? | hint=Même première lettre : je regarde la deuxième. | radis | renard | rue
 — | ask=Dans le dictionnaire, « n. m. » ou « n. f. » m’indique… | hint=n. : nom. | si le mot est masculin ou féminin | si le mot est long | si le mot est facile
-La souris de l’ordinateur ne marche plus. | ask=Quel est le bon sens du mot dans cette phrase ? | hint=Je cherche le sens qui va dans la phrase. | un objet de l’ordinateur | un petit animal gris | un jouet
+La souris de l’ordinateur ne marche plus. | ask=Quel est le bon sens de « souris » dans cette phrase ? | hint=Je cherche le sens qui va dans la phrase. | un objet de l’ordinateur | un petit animal gris | un jouet

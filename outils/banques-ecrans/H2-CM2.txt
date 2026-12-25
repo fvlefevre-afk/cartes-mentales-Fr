@@ -106,7 +106,7 @@ Attends ___, je vais chercher mon sac. | là | on | où
 Mon cartable est ___, dans l’entrée. | là | on | où
 Le gâteau est ___, dans le four. | là | on | où
 Assieds-toi ___, près de la fenêtre. | là | on | où
-== où : le lieu | ch | ask=Complète avec le bon mot. | fill=circ | hint=Où pose une question sur le lieu.
+== où : le lieu | ch | ask=Complète avec le bon mot. | fill=circ | hint=Où indique un lieu : « Où vas-tu ? », « Le parc où je joue. »
 -- aide
 ___ sont mes chaussons ? | hint=On demande un lieu : où. | Où | On | Là
 ___ as-tu mis ta veste ? | hint=On demande un lieu : où. | Où | On | Là
@@ -142,7 +142,7 @@ ___ vas-tu cet été ? | Où | On | Là
 La salle ___ nous mangeons est bruyante. | où | on | là
 ___ sont les toilettes ? | Où | On | Là
 Dis-moi ___ tu as caché le cadeau. | où | on | là
-== Je choisis le bon mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=on : quelqu’un ; où : une question sur le lieu ; là : ici.
+== Je choisis le bon mot | ch | ask=Complète avec le bon mot. | fill=circ | hint=on : quelqu’un ; où : « Où vas-tu ? », « Le parc où je joue » ; là : ici.
 -- aide
 ___ sonne à la porte. Qui est-ce ? | hint=Je peux dire « quelqu’un sonne » : on. | On | Où | Là
 ___ as-tu rangé mes clés ? | hint=On demande un lieu : où. | Où | On | Là

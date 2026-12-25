@@ -5,7 +5,7 @@ fermier | ask=Comment se découpe ce mot ? | hint=ferme est un mot que je connai
 décoiffer | ask=Comment se découpe ce mot ? | hint=coiffer est un mot que je connais. | dé + coiffer | déc + oiffer | décoif + fer
 lavage | ask=Comment se découpe ce mot ? | hint=laver est un mot que je connais. | lav(er) + age | la + vage | lava + ge
 revenir | ask=Où est le morceau ajouté ? | hint=re- est devant venir. | devant : c’est un préfixe | derrière : c’est un suffixe
-chanson | ask=Où est le morceau ajouté ? | hint=-son est derrière chant. | derrière : c’est un suffixe | devant : c’est un préfixe
+laitier | ask=Où est le morceau ajouté ? | hint=-ier est derrière lait. | derrière : c’est un suffixe | devant : c’est un préfixe
 -- seul
 remonter | ask=Comment se découpe ce mot ? | re + monter | rem + onter | remon + ter
 nageur | ask=Comment se découpe ce mot ? | nag(er) + eur | na + geur | nage + ur
@@ -18,7 +18,7 @@ camionnette | ask=Comment se découpe ce mot ? | camion + nette | cam + ionnette
 démêler | ask=Comment se découpe ce mot ? | dé + mêler | dém + êler | démê + ler
 coiffeur | ask=Comment se découpe ce mot ? | coiff(er) + eur | coi + ffeur | coiffe + ur
 recoller | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
-boucher | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
+policier | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
 impoli | ask=Où est le morceau ajouté ? | devant : c’est un préfixe | derrière : c’est un suffixe
 fleuriste | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
 lentement | ask=Où est le morceau ajouté ? | derrière : c’est un suffixe | devant : c’est un préfixe
@@ -37,12 +37,12 @@ balayage | ask=Quel est le mot de base ? | balayer | bal | âge
 
 == re- : à nouveau | ch | ask=Que veut dire ce mot ? | hint=re- devant un verbe : encore une fois.
 -- aide
-revenir | hint=Venir encore une fois. | venir encore une fois | ne pas venir | venir avant
-refermer | hint=Fermer encore une fois. | fermer encore une fois | ouvrir encore une fois | fermer très fort
-redire | hint=Dire encore une fois. | dire encore une fois | ne rien dire | dire tout bas
-recompter | hint=Compter encore une fois. | compter encore une fois | ne pas compter | compter vite
-remonter | hint=Monter encore une fois. | monter encore une fois | descendre encore une fois | monter très haut
-réessayer | hint=Essayer encore une fois. | essayer encore une fois | abandonner encore une fois | essayer avant
+revenir | hint=re- devant « venir ». | venir encore une fois | ne pas venir | venir avant
+refermer | hint=re- devant « fermer ». | fermer encore une fois | ouvrir encore une fois | fermer très fort
+redire | hint=re- devant « dire ». | dire encore une fois | ne rien dire | dire tout bas
+recompter | hint=re- devant « compter ». | compter encore une fois | ne pas compter | compter vite
+remonter | hint=re- devant « monter ». | monter encore une fois | descendre encore une fois | monter très haut
+réessayer | hint=ré- devant « essayer ». | essayer encore une fois | abandonner encore une fois | essayer avant
 -- seul
 recommencer | commencer encore une fois | arrêter encore une fois | commencer plus tard
 refaire | faire encore une fois | ne pas faire | faire très bien
@@ -68,7 +68,7 @@ réimprimer | imprimer encore une fois | effacer encore une fois | découper
 renouer | nouer encore une fois | dénouer encore une fois | couper
 réinventer | inventer encore une fois | copier encore une fois | oublier
 remanger | manger encore une fois | avoir faim | cuisiner encore une fois
-refroidir | rendre plus froid | froid encore une fois | réchauffer encore une fois
+refroidir | hint=« froidir » n’existe pas : ici, re- ne veut pas dire encore une fois. | rendre plus froid | froid encore une fois | réchauffer encore une fois
 redescendre | descendre encore une fois | monter encore une fois | tomber
 retracer | tracer encore une fois | effacer encore une fois | mesurer
 
@@ -169,7 +169,7 @@ joyeux | ask=D’une manière joyeuse : | joyeusement | joie | réjouir
 léger | ask=D’une manière légère : | légèrement | légèreté | alléger
 fier | ask=D’une manière fière : | fièrement | fierté | se fier
 poli | ask=D’une manière polie : | poliment | politesse | polir
-cochon | ask=Un petit cochon : | un porcelet | une cochonnerie | un cocher
+cochon | ask=Un petit cochon : | un cochonnet | une cochonnerie | un cocher
 tarte | ask=Une petite tarte : | une tartelette | une tartine | un tartare
 lion | ask=Un petit lion : | un lionceau | une lionne | un lion de mer
 vrai | ask=D’une manière vraie : | vraiment | vérité | vraisemblable
@@ -231,7 +231,7 @@ malade | ask=Ce mot a-t-il un préfixe ? | hint=Sans mal-, il reste « ade » : 
 -- seul
 requin | ask=Ce mot a-t-il un préfixe ? | non | oui, re-
 retrouver | ask=Ce mot a-t-il un préfixe ? | oui, re- | non
-dehors | ask=Ce mot a-t-il un préfixe ? | non | oui, dé-
+désert | ask=Ce mot a-t-il un préfixe ? | non | oui, dé-
 démonter | ask=Ce mot a-t-il un préfixe ? | oui, dé- | non
 index | ask=Ce mot a-t-il un préfixe ? | non | oui, in-
 injuste | ask=Ce mot a-t-il un préfixe ? | oui, in- | non

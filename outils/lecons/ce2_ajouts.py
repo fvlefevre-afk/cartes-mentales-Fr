@@ -48,7 +48,7 @@ lecon('G2', ['3 types de phrase : <b>déclarative</b> (.), <b>interrogative</b> 
 lecon('G3', ['Le groupe nominal : <b>déterminant + nom</b>, parfois un <b>adjectif</b>.', 'Les accords : -e au féminin, -s au pluriel ; -x et -aux (un cheval → des chevaux).',
              'Les féminins qui s’entendent : lecteur → lectrice, joyeux → joyeuse.'], ['Des féminins qui changent'],   # grosse, douce, neuve : CM1 (idée 329)
  E('accord', 'remplacer', 'Des féminins qui s’entendent', 'boy', 'Parfois, le féminin s’entend : la fin du mot change.',
-   [('un lecteur → une lect%rice%', '-teur devient -trice.'), ('joyeux → joyeu%se% · heureux → heureu%se%', '-eux devient -euse.'), ('un chanteur → une chant%euse%', '-eur devient -euse.')],
+   [('un lecteur → une lect%rice%', '-teur devient -trice.'), ('joyeux → joyeu%se% · heureux → heureu%se%', '-eux devient -euse.'), ('un danseur → une dans%euse%', '-eur devient -euse.')],
    Q('une fille ___', ['joyeuse', 'joyeux', 'joyeuses'], 'joyeux → joyeuse.', 'Complète avec le mot au féminin.', fill='pr'),
    [Q('une maman ___', ['heureuse', 'heureux', 'heureuses'], 'heureux → heureuse.', 'Complète avec le mot au féminin.', fill='pr'),
     Q('une ___ de romans', ['lectrice', 'lecteur', 'lecteurs'], 'un lecteur → une lectrice.', 'Complète avec le mot au féminin.', fill='pr'),
@@ -121,7 +121,7 @@ lecon('C3', ['L’imparfait d’<b>être</b>, d’<b>avoir</b> et du <b>1er grou
 lecon('C4', ['Le passé composé avec <b>avoir</b> : avoir au présent + participe passé (j’ai chanté).'], [4], sous='avoir au présent et participe passé',
       mots=[('1er groupe : -é. 2e groupe : -i.', '1er groupe : -é. Les verbes irréguliers : je les apprends.'), ('finir → [j’](ai) fin§i§', 'faire → [j’](ai) fai§t§'),
             ('2e groupe : il finit par -i.', 'faire : fait ; prendre : pris ; dire : dit.'), ('[Tu] (as) grand§i§ → grandir', '[Tu] (as) pr§is§ → prendre')])   # 2e groupe : CM1 (idée 329)
-lecon('C5', ['Le passé composé avec <b>être</b> pour les verbes de déplacement : je suis parti, il est arrivé.'], [2, 4])
+lecon('C5', ['Le passé composé avec <b>être</b> avec aller, venir, partir, arriver, tomber : je suis parti, il est arrivé.'], [2, 4])
 
 # =============================================================== VOCABULAIRE
 lecon('V1', ['Le <b>mot générique</b> (le mot-étiquette) regroupe des <b>mots précis</b>.'])

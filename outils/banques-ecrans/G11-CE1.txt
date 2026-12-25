@@ -1,11 +1,11 @@
 == Je trouve le pronom | x | ask=Clique sur le pronom sujet. | hint=je, tu, il, elle, nous, vous, ils, elles : qui fait l’action ?
 -- aide
-<Ils> regardent la mer. | hint=Qui regarde ? Ils.
-<Tu> as faim. | hint=Qui a faim ? Tu.
-Le matin, <elle> court. | hint=Le pronom n’est pas toujours au début. Qui court ? Elle.
-<Nous> partons demain. | hint=Qui part ? Nous.
-À midi, <vous> mangez ici. | hint=Qui mange ? Vous.
-Ce soir, <je> lis. | hint=Qui lit ? Je.
+<Ils> regardent la mer. | hint=Qui regarde ?
+<Tu> as faim. | hint=Qui a faim ?
+Le matin, <elle> court. | hint=Le pronom n’est pas toujours au début. Qui court ?
+<Nous> partons demain. | hint=Qui part ?
+À midi, <vous> mangez ici. | hint=Qui mange ?
+Ce soir, <je> lis. | hint=Qui lit ?
 -- seul
 <Il> joue au ballon.
 <Elles> dessinent un bateau.

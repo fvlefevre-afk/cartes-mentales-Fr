@@ -109,7 +109,7 @@ pendant | ask=Quelle est la fin de ce mot ? | fill= | hint=pen-dant. | -ant | -e
 == Le mot dans la phrase | ch | ask=Que faut-il écrire ? | fill=hl | hint=Je relis toute la phrase, puis je choisis.
 -- aide
 Il habite au se___ond étage. | hint=Après le premier. Cette lettre se lit « g », c’est surprenant. | c | g | gu
-Les vacances d’été continuent en a___t. | hint=Le huitième mois. Un accent est à mémoriser. | oû | ou | où
+Les vacances d’été continuent en a___t. | hint=Le huitième mois. Un accent est à mémoriser. | oû | u | où
 Il a fait un n___d à son lacet. | hint=On l’attache. Pense aux lettres collées. | œu | eu | ou
 Aujourd’___, il fait beau. | hint=C’est le jour où nous sommes. | hui | huit | oui
 Elle est ___-être malade. | hint=Ce n’est pas sûr : cela se peut. | peut | peu | peux

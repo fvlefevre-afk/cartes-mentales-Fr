@@ -1,11 +1,11 @@
 == Le mot qui range | ch | hint=Je cherche le mot qui réunit tous les autres.
 -- aide
-— | ask=Mot-étiquette : un puzzle, des billes, une poupée, une peluche | hint=Ce sont tous des jouets. | les jouets | les jours de la semaine | les magasins
-— | ask=Mot-étiquette : une compote, un yaourt, une glace, une tarte | hint=Ce sont tous des desserts. | les desserts | les jours de la semaine | les fêtes
-— | ask=Mot-étiquette : une maîtresse, un boulanger, un docteur, un policier | hint=Ce sont tous des métiers. | les métiers | les insectes | les fournitures scolaires
-— | ask=Mot-étiquette : des mocassins, des bottes, des bottines, des sandales | hint=Ce sont tous des chaussures. | les chaussures | les magasins | les instruments de musique
-— | ask=Mot-étiquette : l’aluminium, l’argent, l’acier, le cuivre | hint=Ce sont tous des métaux. | les métaux | les reptiles | les légumes
-— | ask=Mot-étiquette : un mariage, le carnaval, Halloween, Pâques | hint=Ce sont tous des fêtes. | les fêtes | les instruments de musique | les chaussures
+— | ask=Mot-étiquette : un puzzle, des billes, une poupée, une peluche | hint=Je m’amuse avec. | les jouets | les jours de la semaine | les magasins
+— | ask=Mot-étiquette : une compote, un yaourt, une glace, une tarte | hint=Je les mange à la fin du repas. | les desserts | les jours de la semaine | les fêtes
+— | ask=Mot-étiquette : une maîtresse, un boulanger, un docteur, un policier | hint=Ils travaillent. | les métiers | les insectes | les fournitures scolaires
+— | ask=Mot-étiquette : des mocassins, des bottes, des bottines, des sandales | hint=Je les mets à mes pieds. | les chaussures | les magasins | les instruments de musique
+— | ask=Mot-étiquette : l’aluminium, l’argent, l’acier, le cuivre | hint=C’est dur et brillant. | les métaux | les reptiles | les légumes
+— | ask=Mot-étiquette : un mariage, le carnaval, Halloween, Pâques | hint=On s’amuse tous ensemble ce jour-là. | les fêtes | les instruments de musique | les chaussures
 -- seul
 — | ask=Mot-étiquette : un lit, un buffet, un fauteuil, une commode | les meubles | les animaux sauvages | les magasins
 — | ask=Mot-étiquette : le tennis, le basket, le rugby, la danse | les sports | les reptiles | les bijoux
@@ -26,7 +26,7 @@
 — | ask=Mot-étiquette : un immeuble, une église, une gare, une mairie | les bâtiments | les moyens de transport | les légumes
 — | ask=Mot-étiquette : une coccinelle, un moustique, un criquet, une abeille | les insectes | les magasins | les vêtements
 — | ask=Mot-étiquette : un cahier, un crayon, un taille-crayon, une gomme | les fournitures scolaires | les jouets | les métiers
-— | ask=Mot-étiquette : un clou, une pince, un râteau, une pelle | les outils | les parties du corps | les magasins
+— | ask=Mot-étiquette : un marteau, une pince, un râteau, une pelle | les outils | les parties du corps | les magasins
 -- corrige
 — | ask=Mot-étiquette : une librairie, une épicerie, une fleuristerie, une boulangerie | les magasins | les poissons | les outils
 — | ask=Mot-étiquette : le dos, la tête, le ventre, la jambe | les parties du corps | les pièces de la maison | les instruments de musique
@@ -54,7 +54,7 @@
 — | ask=Quel est l’intrus ? une rose, une école, une église, une gare | une rose | une école | une église
 — | ask=Quel est l’intrus ? le mercredi, une tulipe, le lundi, le mardi | une tulipe | le mardi | le lundi
 — | ask=Quel est l’intrus ? un taille-crayon, une tortue, une trousse, une règle | une tortue | un taille-crayon | une trousse
-— | ask=Quel est l’intrus ? un violon, un triangle, une trompette, un piano | un triangle | un piano | une trompette
+— | ask=Quel est l’intrus ? un violon, un carré, une trompette, un piano | un carré | un piano | une trompette
 — | ask=Quel est l’intrus ? un camion, la colère, la joie, la peur | un camion | la colère | la peur
 — | ask=Quel est l’intrus ? une mousse au chocolat, une tulipe, une crêpe, une compote | une tulipe | une crêpe | une mousse au chocolat
 — | ask=Quel est l’intrus ? un pantalon, une veste, une chemise, un râteau | un râteau | une veste | une chemise
@@ -74,12 +74,12 @@
 
 == Du général au précis | ch | hint=Je commence par le mot qui range le plus de choses.
 -- aide
-— | ask=Range du mot le plus général au plus précis. | hint=Du plus grand groupe au plus petit : « un véhicule », puis « une voiture », puis « une voiture de course ». | un véhicule → une voiture → une voiture de course | une voiture de course → une voiture → un véhicule | un véhicule → une voiture de course → une voiture
-— | ask=Range du mot le plus général au plus précis. | hint=Du plus grand groupe au plus petit : « un vêtement », puis « un manteau », puis « un anorak ». | un vêtement → un manteau → un anorak | un anorak → un manteau → un vêtement | un vêtement → un anorak → un manteau
-— | ask=Range du mot le plus général au plus précis. | hint=Du plus grand groupe au plus petit : « un instrument », puis « une guitare », puis « une guitare électrique ». | un instrument → une guitare → une guitare électrique | une guitare électrique → une guitare → un instrument | un instrument → une guitare électrique → une guitare
-— | ask=Range du mot le plus général au plus précis. | hint=Du plus grand groupe au plus petit : « un animal », puis « un chien », puis « un caniche ». | un animal → un chien → un caniche | un caniche → un chien → un animal | un chien → un animal → un caniche
-— | ask=Range du mot le plus général au plus précis. | hint=Du plus grand groupe au plus petit : « une plante », puis « un arbre », puis « un sapin ». | une plante → un arbre → un sapin | un sapin → un arbre → une plante | une plante → un sapin → un arbre
-— | ask=Range du mot le plus général au plus précis. | hint=Du plus grand groupe au plus petit : « un oiseau », puis « un rapace », puis « un aigle ». | un oiseau → un rapace → un aigle | un aigle → un rapace → un oiseau | un rapace → un oiseau → un aigle
+— | ask=Range du mot le plus général au plus précis. | hint=Une voiture de course est une voiture. Toutes les voitures sont des véhicules. | un véhicule → une voiture → une voiture de course | une voiture de course → une voiture → un véhicule | un véhicule → une voiture de course → une voiture
+— | ask=Range du mot le plus général au plus précis. | hint=Un anorak est un manteau. Tous les manteaux sont des vêtements. | un vêtement → un manteau → un anorak | un anorak → un manteau → un vêtement | un vêtement → un anorak → un manteau
+— | ask=Range du mot le plus général au plus précis. | hint=Une guitare électrique est une guitare. Toutes les guitares sont des instruments. | un instrument → une guitare → une guitare électrique | une guitare électrique → une guitare → un instrument | un instrument → une guitare électrique → une guitare
+— | ask=Range du mot le plus général au plus précis. | hint=Un caniche est un chien. Tous les chiens sont des animaux. | un animal → un chien → un caniche | un caniche → un chien → un animal | un chien → un animal → un caniche
+— | ask=Range du mot le plus général au plus précis. | hint=Un sapin est un arbre. Tous les arbres sont des plantes. | une plante → un arbre → un sapin | un sapin → un arbre → une plante | une plante → un sapin → un arbre
+— | ask=Range du mot le plus général au plus précis. | hint=Un aigle est un rapace. Tous les rapaces sont des oiseaux. | un oiseau → un rapace → un aigle | un aigle → un rapace → un oiseau | un rapace → un oiseau → un aigle
 -- seul
 — | ask=Range du mot le plus général au plus précis. | un sport → un sport de ballon → le football | le football → un sport de ballon → un sport | un sport de ballon → un sport → le football
 — | ask=Range du mot le plus général au plus précis. | un jouet → une poupée → une poupée de chiffon | une poupée de chiffon → une poupée → un jouet | une poupée → un jouet → une poupée de chiffon
@@ -111,12 +111,12 @@
 
 == Je m’entraîne encore | ch | hint=Je cherche le mot qui réunit tous les autres.
 -- aide
-— | ask=Mot-étiquette : un âne, un canard, un cochon, un mouton | hint=Ce sont tous des animaux de la ferme. | les animaux de la ferme | les légumes | les céréales
-— | ask=Mot-étiquette : la cave, la chambre, le couloir, la salle de bains | hint=Ce sont tous des pièces de la maison. | les pièces de la maison | les vêtements | les sports
-— | ask=Mot-étiquette : un puzzle, une toupie, une poupée, un ballon | hint=Ce sont tous des jouets. | les jouets | les instruments de musique | les sports
-— | ask=Mot-étiquette : une tarte, une compote, une crêpe, une glace | hint=Ce sont tous des desserts. | les desserts | les oiseaux | les insectes
-— | ask=Mot-étiquette : un jardinier, une maîtresse, un facteur, un policier | hint=Ce sont tous des métiers. | les métiers | les métaux | les fleurs
-— | ask=Mot-étiquette : des baskets, des bottines, des bottes, des tongs | hint=Ce sont tous des chaussures. | les chaussures | les moyens de transport | les boissons
+— | ask=Mot-étiquette : un âne, un canard, un cochon, un mouton | hint=Le fermier s’en occupe. | les animaux de la ferme | les légumes | les céréales
+— | ask=Mot-étiquette : la cave, la chambre, le couloir, la salle de bains | hint=Je pense à l’endroit où j’habite. | les pièces de la maison | les vêtements | les sports
+— | ask=Mot-étiquette : un puzzle, une toupie, une poupée, un ballon | hint=Je m’amuse avec. | les jouets | les instruments de musique | les sports
+— | ask=Mot-étiquette : une tarte, une compote, une crêpe, une glace | hint=Je les mange à la fin du repas. | les desserts | les oiseaux | les insectes
+— | ask=Mot-étiquette : un jardinier, une maîtresse, un facteur, un policier | hint=Ils travaillent. | les métiers | les métaux | les fleurs
+— | ask=Mot-étiquette : des baskets, des bottines, des bottes, des tongs | hint=Je les mets à mes pieds. | les chaussures | les moyens de transport | les boissons
 -- seul
 — | ask=Mot-étiquette : l’argent, l’aluminium, l’or, l’acier | les métaux | les mois de l’année | les arbres
 — | ask=Mot-étiquette : Halloween, un anniversaire, la fête des mères, Noël | les fêtes | les moyens de transport | les meubles
@@ -140,7 +140,7 @@
 — | ask=Mot-étiquette : une guêpe, une mouche, une fourmi, un criquet | les insectes | les fournitures scolaires | les mois de l’année
 -- corrige
 — | ask=Mot-étiquette : une trousse, une gomme, une règle, un crayon | les fournitures scolaires | les animaux sauvages | les fleurs
-— | ask=Mot-étiquette : une pelle, un marteau, une scie, un clou | les outils | les animaux de la ferme | les arbres
+— | ask=Mot-étiquette : une pelle, un marteau, une scie, une pince | les outils | les animaux de la ferme | les arbres
 — | ask=Mot-étiquette : une boucherie, une fleuristerie, une boulangerie, une poissonnerie | les magasins | les couleurs | les desserts
 — | ask=Mot-étiquette : le ventre, le pied, le dos, le bras | les parties du corps | les insectes | les céréales
 — | ask=Mot-étiquette : une montre, une bague, une broche, un collier | les bijoux | les fournitures scolaires | les métiers

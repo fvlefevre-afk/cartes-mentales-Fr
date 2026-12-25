@@ -205,7 +205,7 @@ Viens, ___ l’heure. | c’est | s’est | ses
 ___ un lapin ou un lièvre ? | C’est | S’est | Ses
 L’été dernier, ___ la canicule. | c’était | c’est | s’était
 Autrefois, ___ une gare. | c’était | c’est | s’était
-Ce matin, ___ la panique. | c’était | c’est | s’était
+Hier matin, ___ la panique. | c’était | c’est | s’était
 Cette dame ? Je ne ___ connais pas. | la | c’est | le
 ___ toujours pareil ! | C’est | La | Le
 ___ petite chienne aboie. | La | C’est | Le

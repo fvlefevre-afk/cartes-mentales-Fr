@@ -50,7 +50,7 @@
 — | ask=Lequel a le plus faim ? | affamé | qui a faim | qui a un petit creux
 — | ask=Lequel est le plus beau ? | magnifique | beau | pas mal
 — | ask=Lequel est le plus fort ? | désespéré | triste | un peu triste
-— | ask=Laquelle est la plus forte ? | un orage | une averse | quelques gouttes
+— | ask=Qu’est-ce qui est le plus fort ? | un orage | une averse | quelques gouttes
 — | ask=Lequel est le plus fort ? | une tempête | un vent fort | une brise
 — | ask=Lequel est le plus fort ? | un vacarme | un bruit | un murmure
 — | ask=Lequel est le plus fort ? | éclater de rire | rire | sourire
@@ -61,7 +61,7 @@
 — | ask=Laquelle est la plus haute ? | une montagne | une colline | une butte
 — | ask=Lequel est le plus grand ? | un fleuve | une rivière | un ruisseau
 — | ask=Lequel est le plus grand ? | un château | une maison | une cabane
-— | ask=Lequel est le plus fort ? | frapper | taper | toucher
+— | ask=Lequel est le plus fort ? | frapper | toucher | frôler
 — | ask=Lequel est le plus sombre ? | tout noir | sombre | un peu sombre
 -- corrige
 — | ask=Lequel est le plus fort ? | hint=Je range du plus faible au plus fort. | ravi | content | assez content
@@ -92,7 +92,7 @@ une rue animée | ask=Ici, « animée » veut dire… | pleine de monde | vivant
 un dessin animé | ask=Ici, « animé » veut dire… | qui bouge | plein de monde | joyeux
 monter un escalier | ask=Ici, « monter » veut dire… | gravir | assembler | porter en haut
 monter une tente | ask=Ici, « monter » veut dire… | installer | gravir | soulever
-prendre le bus | ask=Ici, « prendre » veut dire… | utiliser | attraper | voler
+prendre le bus | ask=Ici, « prendre » veut dire… | utiliser | saisir | voler
 prendre froid | ask=Ici, « prendre froid » veut dire… | tomber malade | attraper le froid avec la main | geler
 une note haute | ask=Ici, « haute » veut dire… | aiguë | grande | élevée en mètres
 un mur haut | ask=Ici, « haut » veut dire… | élevé | aigu | bruyant

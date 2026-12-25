@@ -29,7 +29,7 @@
 — | x=rang | g | n | r
 -- corrige
 — | x=lourd | d | r | l
-— | x=haut | t | h | u
+— | x=haut | t | a | u
 — | x=épais | s | p | i
 — | x=camp | p | m | c
 — | x=chant | t | n | c
@@ -88,7 +88,7 @@ un comba___ | t | s | d
 un candida___ | t | d | s
 le plom___ | b | p | d
 un outi___ | l | t | s
-le por___ | c | t | s
+la viande de por___ | c | t | s
 le hau___ | t | d | s
 un fago___ | t | d | s
 un poignar___ | d | t | s
@@ -118,8 +118,8 @@ un cam___ | hint=camp → camper : le p se lit dans « camper ». | p | t | s
 le plom___ | b | p | d
 un cou___ de pied | p | t | s
 le ran___ | g | c | d
-un poin___ | g | t | d
-un por___ | c | t | d
+un coup de poin___ | g | t | d
+la viande de por___ | c | t | d
 le hasar___ | d | t | s
 le mépri___ | s | t | x
 un cadena___ | s | t | x

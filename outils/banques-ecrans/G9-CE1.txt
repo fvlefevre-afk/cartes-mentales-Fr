@@ -3,7 +3,7 @@
 Mon voisin chante une chanson samedi matin. | ask=« Mon » : quelle classe ? | hint=Il est devant le nom : un déterminant. | déterminant | nom commun | nom propre
 Son frère coupe le pain le soir. | ask=« frère » : quelle classe ? | hint=On peut dire « un » ou « une » devant : un nom commun. | nom commun | déterminant | nom propre
 Une fillette joue du piano chaque semaine. | ask=« Une » : quelle classe ? | hint=Il est devant le nom : un déterminant. | déterminant | nom commun | nom propre
-Paul écrit une lettre mercredi. | ask=« Paul » : quelle classe ? | hint=Une majuscule au milieu de la phrase : un nom propre. | nom propre | déterminant | nom commun
+Paul écrit une lettre mercredi. | ask=« Paul » : quelle classe ? | hint=C’est un prénom, avec une majuscule : un nom propre. | nom propre | déterminant | nom commun
 Le facteur décore sa chambre tous les jours. | ask=« facteur » : quelle classe ? | hint=On peut dire « un » ou « une » devant : un nom commun. | nom commun | déterminant | nom propre
 Mon oncle gonfle les ballons à midi. | ask=« oncle » : quelle classe ? | hint=On peut dire « un » ou « une » devant : un nom commun. | nom commun | déterminant | nom propre
 -- seul
@@ -113,7 +113,7 @@ Jade trie les papiers cet après-midi. | ask=« trie » : quelle classe ? | verb
 -- aide
 Tu cours très vite après l’école. | ask=« Tu » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
 Vous dessinez un château chaque semaine. | ask=« un » : quelle classe ? | hint=Il est devant un nom : un déterminant. | déterminant | pronom personnel sujet | nom propre
-Inès arrose les tomates pendant les vacances. | ask=« Inès » : quelle classe ? | hint=Une majuscule : un nom propre. | nom propre | pronom personnel sujet | déterminant
+Inès arrose les tomates pendant les vacances. | ask=« Inès » : quelle classe ? | hint=C’est un prénom, avec une majuscule : un nom propre. | nom propre | pronom personnel sujet | déterminant
 Il répare son vélo mercredi. | ask=« son » : quelle classe ? | hint=Il est devant un nom : un déterminant. | déterminant | pronom personnel sujet | nom propre
 Je lis une bande dessinée tous les jours. | ask=« Je » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre
 Nous rangeons nos affaires ce week-end. | ask=« Nous » : quelle classe ? | hint=Il remplace le sujet : un pronom personnel sujet. | pronom personnel sujet | déterminant | nom propre

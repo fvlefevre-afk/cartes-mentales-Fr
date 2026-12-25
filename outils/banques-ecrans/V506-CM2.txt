@@ -9,7 +9,7 @@ Elle *nourrit* un grand projet. | hint=On ne donne pas à manger à un projet. |
 -- seul
 Il est *sorti* de son silence. | s’est mis à parler | a quitté la pièce | a ouvert la porte
 Le *prix* de la liberté est élevé. | ce qu’elle coûte en efforts | le montant en euros | la récompense
-Elle a une *mémoire* vive. | facilité à se souvenir | ordinateur | carnet
+Elle a une *mémoire* étonnante. | facilité à se souvenir | ordinateur | carnet
 Les *racines* du problème sont anciennes. | les causes | les parties d’une plante | les légumes
 Il a *ouvert* le débat. | a commencé | a déverrouillé | a déballé
 Cette nouvelle m’a *frappé*. | m’a beaucoup étonné | m’a donné un coup | m’a poussé
@@ -50,7 +50,7 @@ Ses explications apportent la *lumière*. | une idée | une chose concrète
 Le *chemin* monte vers le village. | une chose concrète | une idée
 Il a trouvé le *chemin* de la réussite. | une idée | une chose concrète
 Une *tempête* secoue le bateau. | une chose concrète | une idée
-Une *tempête* d’applaudissements. | une idée | une chose concrète
+Une *tempête* de colère. | une idée | une chose concrète
 Le *mur* du jardin. | une chose concrète | une idée
 Un *mur* d’incompréhension. | une idée | une chose concrète
 La *flamme* de la bougie. | une chose concrète | une idée
@@ -124,17 +124,17 @@ Il a ___ la panique dans la classe. | semé | planté | arrosé
 Ils ___ des liens d’amitié. | tissent | cousent | brodent
 Elle a ___ à l’examen. | brillé | éclairé | allumé
 Cette idée m’a ___ l’esprit. | traversé | creusé | coupé
-Il ___ le pour et le contre. | pèse | mesure | compte
+Il ___ le pour et le contre. | pèse | coupe | compte
 Ses explications ont ___ ma lanterne. | éclairé | allumé | éteint
 La chance a ___. | tourné | roulé | glissé
 Il m’a ___ un mot à l’oreille. | glissé | jeté | lancé
 Un ___ de colère monte en lui. | flot | ruisseau | nuage
 Le ___ du problème est difficile. | cœur | pied | bras
-Elle a ___ notre confiance. | gagné | perdu | volé
+Elle a ___ notre confiance, car elle dit toujours la vérité. | gagné | perdu | volé
 Ils ___ un spectacle pour la fête. | montent | grimpent | escaladent
 Il a atteint le ___ de sa carrière. | sommet | pied | fond
 Il ___ l’espoir de devenir pilote. | nourrit | mange | avale
-Une ___ de compliments. | pluie | averse | goutte
+Une ___ de compliments. | pluie | flaque | goutte
 -- corrige
 Il a saisi l’occasion. | ask=Que veut dire « saisir » ici ? | fill= | hint=Une occasion ne se tient pas. | profiter de | attraper avec la main | cuire vite
 La patience est la clé de la réussite. | ask=Que veut dire « clé » ici ? | fill= | hint=Ce qui permet. | le moyen | l’objet en métal | la serrure

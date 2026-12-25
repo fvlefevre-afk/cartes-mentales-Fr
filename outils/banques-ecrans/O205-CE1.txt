@@ -126,7 +126,7 @@ avan___ | t | s | d
 moin___ | s | t | x
 longtemp___ | s | t | x
 pendan___ | t | s | d
-tro___ | p | t | s
+tro___ de bruit | p | t | s
 parfoi___ | s | t | x
 maintenan___ | t | s | d
 prè___ | s | t | x

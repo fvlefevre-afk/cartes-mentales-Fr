@@ -15,7 +15,7 @@ avoir le cafard | cafard | avoir | le
 des bocaux | bocal | bocaux | bocage
 une voix grave et douce | doux | douce | douces
 Nous résolûmes l’énigme. | résoudre | résolûmes | résolu
-tomber dans les pommes | pommes | tomber | dans
+tomber dans les pommes | pomme | tomber | dans
 des récitals | récital | récitals | réciter
 une amie loyale | loyal | loyale | loyales
 Ils acquirent une maison. | acquérir | acquirent | acquis
@@ -72,12 +72,12 @@ abrév. | abréviation | abri | abreuvoir
 « vite, adv. » | ask=Que nous apprend « adv. » ? | C’est un adverbe : il ne change pas. | C’est un adjectif : il s’accorde avec le nom. | C’est un verbe.
 == L’origine du mot | ch | hint=Entre parenthèses, le dictionnaire donne l’étymologie : la langue d’où vient le mot et son sens d’origine.
 -- aide
-hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=De quelle langue vient ce mot ? | hint=« du grec ». | du grec | du latin | de l’anglais
+hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=De quelle langue vient ce mot ? | hint=Je lis juste après la parenthèse. | du grec | du latin | de l’anglais
 hippodrome, n. m. (du grec hippos, « cheval », et dromos, « course »). | ask=Que veut dire « hippos » ? | hint=Je lis les guillemets. | cheval | course | grand
 aquarium, n. m. (du latin aqua, « eau »). | ask=Que veut dire « aqua » ? | hint=Je lis les guillemets. | eau | poisson | verre
-football, n. m. (mot anglais, de foot, « pied », et ball, « ballon »). | ask=De quelle langue vient ce mot ? | hint=« mot anglais ». | de l’anglais | du latin | du grec
+football, n. m. (mot anglais, de foot, « pied », et ball, « ballon »). | ask=De quelle langue vient ce mot ? | hint=Je lis juste après la parenthèse. | de l’anglais | du latin | du grec
 géographie, n. f. (du grec gê, « terre », et graphein, « écrire »). | ask=Que veut dire « gê » ? | hint=Je lis les guillemets. | terre | écrire | dessin
-pizza, n. f. (mot italien). | ask=De quelle langue vient ce mot ? | hint=« mot italien ». | de l’italien | de l’anglais | du latin
+pizza, n. f. (mot italien). | ask=De quelle langue vient ce mot ? | hint=Je lis juste après la parenthèse. | de l’italien | de l’anglais | du latin
 -- seul
 téléphone, n. m. (du grec têle, « loin », et phônê, « voix »). | ask=Que veut dire « têle » ? | loin | voix | appareil
 téléphone, n. m. (du grec têle, « loin », et phônê, « voix »). | ask=Que veut dire « phônê » ? | voix | loin | fil
@@ -91,9 +91,9 @@ chocolat, n. m. (de l’espagnol, d’un mot aztèque). | ask=Par quelle langue 
 dinosaure, n. m. (du grec deinos, « terrible », et sauros, « lézard »). | ask=Que veut dire « sauros » ? | lézard | terrible | géant
 dinosaure, n. m. (du grec deinos, « terrible », et sauros, « lézard »). | ask=Que veut dire « deinos » ? | terrible | lézard | ancien
 biologie, n. f. (du grec bios, « vie », et logos, « étude »). | ask=Que veut dire « bios » ? | vie | étude | corps
-biologie, n. f. (du grec bios, « vie », et logos, « étude »). | ask=Que veut dire « logos » ? | étude | vie | mot
+biologie, n. f. (du grec bios, « vie », et logos, « étude »). | ask=Que veut dire « logos » ? | étude | vie | corps
 manuscrit, n. m. (du latin manus, « main », et scriptus, « écrit »). | ask=Que veut dire « manus » ? | main | écrit | livre
-kangourou, n. m. (d’une langue d’Australie). | ask=D’où vient ce mot ? | d’une langue d’Australie | du latin | de l’anglais
+kangourou, n. m. (d’une langue d’Australie). | ask=D’où vient ce mot ? | d’une langue d’Australie | du latin | du grec
 judo, n. m. (mot japonais). | ask=De quelle langue vient ce mot ? | du japonais | du chinois | de l’anglais
 pédestre, adj. (du latin pes, pedis, « pied »). | ask=Que veut dire « pes » ? | pied | marche | route
 amphibie, adj. (du grec amphi, « des deux côtés », et bios, « vie »). | ask=Pourquoi la grenouille est-elle amphibie ? | Elle vit dans l’eau et sur terre. | Elle est verte. | Elle saute.
@@ -128,7 +128,7 @@ Le *cours* d’histoire commence. (cours : 1. Leçon. 2. Trajet d’un fleuve. 3
 Le *cours* du Rhône est rapide. (cours : 1. Leçon. 2. Trajet d’un fleuve. 3. Avenue.) | le sens 2 | le sens 1 | le sens 3
 Ils se promènent sur le *cours* Mirabeau. (cours : 1. Leçon. 2. Trajet d’un fleuve. 3. Avenue.) | le sens 3 | le sens 1 | le sens 2
 Le *bureau* de vote ouvre. (bureau : 1. Table de travail. 2. Lieu de travail. 3. Lieu d’un service public.) | le sens 3 | le sens 1 | le sens 2
-Mon père range son *bureau*. (bureau : 1. Table de travail. 2. Lieu de travail. 3. Lieu d’un service public.) | le sens 1 | le sens 2 | le sens 3
+J’écris assis à mon *bureau*. (bureau : 1. Table de travail. 2. Lieu de travail. 3. Lieu d’un service public.) | le sens 1 | le sens 2 | le sens 3
 La *lame* de fond renverse le bateau. (lame : 1. Partie qui coupe. 2. Grosse vague. 3. Planche fine.) | le sens 2 | le sens 1 | le sens 3
 Il pose une *lame* de parquet. (lame : 1. Partie qui coupe. 2. Grosse vague. 3. Planche fine.) | le sens 3 | le sens 1 | le sens 2
 La *lame* du couteau est aiguisée. (lame : 1. Partie qui coupe. 2. Grosse vague. 3. Planche fine.) | le sens 1 | le sens 2 | le sens 3

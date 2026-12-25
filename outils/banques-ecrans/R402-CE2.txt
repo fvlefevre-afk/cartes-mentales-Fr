@@ -45,8 +45,8 @@ Et c’est ainsi que les girafes ont un long cou. | ask=À quoi sert cette formu
 -- seul
 ___, au fond d’un puits, une princesse qui lisait sans lumière. | fill=v | ask=Quelle formule convient ? | Il était une fois | Depuis ce jour | C’est ainsi que
 ___, en un temps où les poules avaient des dents, vivait un roi gourmand. | fill=v | ask=Quelle formule convient ? | Il y a bien longtemps | Pour toujours | À partir de ce jour
-___, plus personne n’a peur de la forêt. | fill=v | ask=Quelle formule convient ? | Depuis ce jour | Il était une fois | Mais soudain
-___, la mer est salée. | fill=v | ask=Quelle formule convient pour finir ? | Et voilà pourquoi | Il était une fois | Il y avait autrefois
+___, plus personne n’a peur de la forêt. | fill=v | ask=Quelle formule convient ? | Depuis ce jour | Il était une fois | Il y a bien longtemps
+___ la mer est salée. | fill=v | ask=Quelle formule convient pour finir ? | Et voilà pourquoi | Il était une fois | Il y avait autrefois
 Ils se sont mariés, et la fête a duré ___. | fill=v | ask=Quelle fin convient à un conte ? | sept jours et sept nuits | de 14 h à 15 h 30 | pendant la récréation
 Il a marché ___ avant de trouver la grotte. | fill=v | ask=Quels mots conviennent à un conte ? | cent jours et cent nuits | un quart d’heure en bus | huit cents mètres environ
 — | ask=Quelle phrase ouvre un conte ? | En un pays où il neigeait du sucre vivait un ours. | Et l’ours a partagé tout son sucre avec ses amis. | Le sucre se vend au rayon des desserts.

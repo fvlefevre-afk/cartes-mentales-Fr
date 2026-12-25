@@ -79,7 +79,7 @@ As-tu fini ta maquette ? | hint=Je regarde le point à la fin. | elle demande | 
 Viens dormir à la maison ! | hint=On propose de venir. | elle invite | elle demande | elle raconte
 — | ask=Quelle phrase donne envie de répondre ? | hint=Je cherche une question. | Et toi, as-tu un secret ? | J’ai un secret. | Mon secret est très beau.
 Demain, je ___ dans une tente. | fill=v | ask=Quel verbe dit ce que je ferai ? | hint=camper au futur, avec « je ». | camperai | campe | campais
-Hier, j’___ un hibou. | fill=v | ask=Quel verbe raconte le passé ? | hint=regarder au passé composé. | ai regardé | regarde | regarderai
+Hier, j’___ un hibou. | fill=v | ask=Quel verbe raconte le passé ? | hint=écouter au passé composé. | ai écouté | écoute | écouterai
 -- seul
 Papa a réparé ma trottinette. | elle raconte | elle demande | elle invite
 Quel est ton jeu préféré ? | elle demande | elle invite | elle raconte

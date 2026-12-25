@@ -1,11 +1,11 @@
 == Je trouve le pronom sujet | x | ask=Clique sur le pronom sujet. | hint=Qui fait l’action ? Le pronom sujet remplace le groupe sujet.
 -- aide
-Le gardien siffle. <Il> les appelle. | hint=Qui appelle ? Il. « les » ne fait pas l’action.
-La fillette a un chaton. <Elle> le caresse. | hint=Qui caresse ? Elle. « le » remplace « le chaton ».
-Mes parents ont une voiture. <Ils> la lavent. | hint=Qui lave ? Ils. « la » remplace « la voiture ».
-Mes amies aiment ce film. <Elles> le regardent souvent. | hint=Qui regarde ? Elles.
-Le cuisinier a des œufs. <Il> les casse. | hint=Qui casse ? Il. « les » remplace « des œufs ».
-Ta grand-mère t’appelle. <Elle> te sourit. | hint=Qui sourit ? Elle. « te » est complément.
+Le gardien siffle. <Il> les appelle. | hint=Qui appelle ? « les » ne fait pas l’action.
+La fillette a un chaton. <Elle> le caresse. | hint=Qui caresse ? « le » remplace « le chaton ».
+Mes parents ont une voiture. <Ils> la lavent. | hint=Qui lave ? « la » remplace « la voiture ».
+Mes amies aiment ce film. <Elles> le regardent souvent. | hint=Qui regarde ?
+Le cuisinier a des œufs. <Il> les casse. | hint=Qui casse ? « les » remplace « des œufs ».
+Ta grand-mère t’appelle. <Elle> te sourit. | hint=Qui sourit ? « te » est complément.
 -- seul
 Le berger compte ses moutons. <Il> les rentre le soir.
 La vendeuse prend le colis. <Elle> le pose sur le comptoir.
@@ -36,12 +36,12 @@ ch: Tu me prêtes un crayon. | ask=Quel est le pronom sujet ? | Tu | me | crayon
 ch: Elles vous invitent ce soir. | ask=Quel est le pronom sujet ? | Elles | vous | soir
 == Je remplace le complément | ch | ask=Quel pronom remplace le complément ? | fill=pr | hint=Masculin ou féminin ? Un seul ou plusieurs ? Le pronom complément se place devant le verbe.
 -- aide
-Je mange la pomme. Je ___ mange. | hint=La pomme : féminin, une seule : la. | la | le | les
-Tu ranges tes jouets. Tu ___ ranges. | hint=Tes jouets : plusieurs : les. | les | le | la
-Il déballe le cadeau. Il ___ déballe. | hint=Le cadeau : masculin, un seul : le. | le | la | les
-Nous lavons les assiettes. Nous ___ lavons. | hint=Les assiettes : plusieurs : les. | les | la | le
-Elle peint le mur. Elle ___ peint. | hint=Le mur : masculin, un seul : le. | le | la | les
-Vous coupez la ficelle. Vous ___ coupez. | hint=La ficelle : féminin, une seule : la. | la | le | les
+Je mange la pomme. Je ___ mange. | hint=La pomme : féminin, une seule. | la | le | les
+Tu ranges tes jouets. Tu ___ ranges. | hint=Tes jouets : plusieurs. | les | le | la
+Il déballe le cadeau. Il ___ déballe. | hint=Le cadeau : masculin, un seul. | le | la | les
+Nous lavons les assiettes. Nous ___ lavons. | hint=Les assiettes : plusieurs. | les | la | le
+Elle peint le mur. Elle ___ peint. | hint=Le mur : masculin, un seul. | le | la | les
+Vous coupez la ficelle. Vous ___ coupez. | hint=La ficelle : féminin, une seule. | la | le | les
 -- seul
 Je cueille les fleurs. Je ___ cueille. | les | la | le
 Il range son vélo. Il ___ range. | le | la | les
@@ -52,7 +52,7 @@ Je prépare la salade. Je ___ prépare. | la | le | les
 Ils réparent la barrière. Ils ___ réparent. | la | le | les
 Vous fermez les volets. Vous ___ fermez. | les | la | le
 Elle cherche son livre. Elle ___ cherche. | le | la | les
-Nous plantons des tulipes. Nous ___ plantons. | les | le | la
+Nous plantons les tulipes. Nous ___ plantons. | les | le | la
 Tu signes la lettre. Tu ___ signes. | la | le | les
 Il conduit le tracteur. Il ___ conduit. | le | la | les
 Je décore la table. Je ___ décore. | la | le | les
@@ -65,11 +65,11 @@ Je retrouve ma montre. Je ___ retrouve. | la | le | les
 Ils vendent leur maison. Ils ___ vendent. | la | le | les
 -- corrige
 Je prends le bus. → Je le prends. | ask=Pourquoi « le » ? | fill= | hint=On dit un bus. | masculin, un seul | féminin, une seule | plusieurs
-Elle lave les verres. → Elle les lave. | ask=Pourquoi « les » ? | fill= | hint=Il y a plusieurs verres. | plusieurs | masculin, un seul | féminin, une seule
+Elle lave les verres. → Elle les lave. | ask=Pourquoi « les » ? | fill= | hint=Combien de verres ? | plusieurs | masculin, un seul | féminin, une seule
 Nous visitons la ville. → Nous la visitons. | ask=Pourquoi « la » ? | fill= | hint=On dit une ville. | féminin, une seule | masculin, un seul | plusieurs
-Tu rends le livre. → Tu le rends. | ask=Où se place le pronom complément ? | fill= | hint=Je le rends : le pronom est juste avant le verbe. | devant le verbe | après le verbe | à la fin de la phrase
-Ils mangent les gâteaux. → Ils les mangent. | ask=Pourquoi « les » ? | fill= | hint=Il y a plusieurs gâteaux. | plusieurs | masculin, un seul | féminin, une seule
-Vous aidez la voisine. → Vous l’aidez. | ask=Pourquoi « l’ » ? | fill= | hint=Le verbe commence par une voyelle. | le verbe commence par une voyelle | la voisine est au pluriel | c’est un pronom sujet
+Tu rends le livre. → Tu le rends. | ask=Où se place le pronom complément ? | fill= | hint=Cherche « le » et « rends » dans la phrase. | devant le verbe | après le verbe | à la fin de la phrase
+Ils mangent les gâteaux. → Ils les mangent. | ask=Pourquoi « les » ? | fill= | hint=Combien de gâteaux ? | plusieurs | masculin, un seul | féminin, une seule
+Vous aidez la voisine. → Vous l’aidez. | ask=Pourquoi « l’ » ? | fill= | hint=Regarde la première lettre du verbe. | le verbe commence par une voyelle | la voisine est au pluriel | c’est un pronom sujet
 == Sujet ou complément ? | ch | hint=Je trouve le verbe, puis je me demande qui fait l’action : c’est le sujet. L’autre pronom est complément.
 -- aide
 Tu nous appelles. | ask=Dans cette phrase, « nous » est… | hint=Qui appelle ? Tu. « nous » ne fait pas l’action. | complément | sujet
@@ -101,7 +101,7 @@ Tu les nourris. | ask=Dans cette phrase, « les » est… | complément | sujet
 Je te protège. | ask=Dans cette phrase, « te » est… | complément | sujet
 -- corrige
 Vous nous rejoignez. → « nous » est complément. | ask=Pourquoi ? | hint=Qui rejoint ? | Le sujet est « vous » : c’est lui qui rejoint. | « nous » est au début. | Le verbe « rejoignez » s’accorde avec « nous ».
-Nous vous aidons. → « nous » est sujet. | ask=Pourquoi ? | hint=Qui aide ? | C’est « nous » qui aide. | « nous » est au pluriel. | « nous » est avant « vous ».
+Nous vous aidons. → « nous » est sujet. | ask=Pourquoi ? | hint=Qui aide ? | C’est « nous » qui fait l’action. | « nous » est au pluriel. | « nous » est avant « vous ».
 Il la suit. → « la » est complément. | ask=Pourquoi ? | hint=Qui suit ? | Le sujet est « il » : « la » est suivie. | Le verbe « suit » s’accorde avec « la ». | « la » est avant le verbe.
 Elle me répond. → « elle » est sujet. | ask=Pourquoi ? | hint=Qui répond ? | C’est « elle » qui répond. | « elle » est au début. | « elle » est un féminin.
 Tu les gardes. → « les » est complément. | ask=Pourquoi ? | hint=Qui garde ? | Le sujet est « tu » : « les » sont gardés. | « les » est au pluriel. | « les » est un déterminant placé devant un nom.
@@ -117,12 +117,12 @@ Les chats guettent les souris. | hint=Les chats → ils ; les souris → les. | 
 -- seul
 Le facteur distribue le courrier. | Il le distribue. | Il la distribue. | Elle le distribue.
 La reine porte sa couronne. | Elle la porte. | Elle le porte. | Il la porte.
-Les élèves rangent leurs affaires. | Ils les rangent. | Ils la rangent. | Elles les rangent.
-Mes cousines construisent une cabane. | Elles la construisent. | Elles le construisent. | Ils la construisent.
+Les écoliers rangent leurs affaires. | Ils les rangent. | Ils la rangent. | Elles les rangent.
+Mes cousines construisent la cabane. | Elles la construisent. | Elles le construisent. | Ils la construisent.
 Le chien ronge son os. | Il le ronge. | Il la ronge. | Ils le rongent.
 La couturière coud la robe. | Elle la coud. | Elle le coud. | Il la coud.
 Les pêcheurs réparent leurs filets. | Ils les réparent. | Ils le réparent. | Elles les réparent.
-Ma tante tricote un pull. | Elle le tricote. | Elle la tricote. | Il le tricote.
+Ma tante tricote mon pull. | Elle le tricote. | Elle la tricote. | Il le tricote.
 Le peintre mélange les couleurs. | Il les mélange. | Il la mélange. | Elle les mélange.
 Les joueuses lancent la balle. | Elles la lancent. | Elles le lancent. | Ils la lancent.
 Mon oncle gare le camion. | Il le gare. | Il la gare. | Elle le gare.
@@ -139,6 +139,6 @@ Le gardien pousse le portail. | Il le pousse. | Il la pousse. | Elle le pousse.
 Le maître lit le conte. → Il le lit. | ask=Pourquoi « le » ? | fill= | hint=On dit un conte. | « le conte » : masculin, un seul | « le maître » : masculin, un seul | « le conte » est le sujet
 Les filles chantent la chanson. → Elles la chantent. | ask=Pourquoi « elles » ? | fill= | hint=Qui chante ? | « les filles » : féminin, plusieurs | « la chanson » : féminin | « les filles » est complément
 Le chat attrape les mouches. → Il les attrape. | ask=Pourquoi « les » ? | fill= | hint=Qu’est-ce qu’il attrape ? | « les mouches » : plusieurs | « le chat » : un seul | « les mouches » est le sujet
-Ma mère arrose le jardin. → Elle l’arrose. | ask=Pourquoi « l’ » ? | fill= | hint=Le verbe commence par une voyelle. | le verbe commence par une voyelle | le jardin est féminin | le jardin est au pluriel
+Ma mère arrose le jardin. → Elle l’arrose. | ask=Pourquoi « l’ » ? | fill= | hint=Regarde la première lettre du verbe. | le verbe commence par une voyelle | le jardin est féminin | le jardin est au pluriel
 Les enfants mangent la tarte. → Ils la mangent. | ask=Où est le pronom complément ? | fill= | hint=Ils la mangent. | devant le verbe | après le verbe | au début de la phrase
 Le singe épluche la banane. → Il l’épluche. | ask=Que remplace « l’ » ? | fill= | hint=Qu’est-ce qu’il épluche ? | la banane | le singe | le verbe

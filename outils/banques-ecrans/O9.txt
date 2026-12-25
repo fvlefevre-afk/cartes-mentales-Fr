@@ -136,7 +136,7 @@ une se___ure | rr | r
 un gue___ier | rr | r
 un ma___onnier | rr | r
 bo___u | ss | s
-une ca___erole | ss | s
+une ca___ure | ss | s
 de___iner | ss | s
 -- corrige
 griffer | fill= | ask=Pourquoi une consonne double dans ce mot ? | Un mot de la même famille a la consonne doublée. | Le mot commence par a- : la consonne se double. | C’est une exception : une seule consonne.
@@ -149,7 +149,7 @@ un coiffeur | fill= | ask=Pourquoi une consonne double dans ce mot ? | Un mot de
 == Je vérifie | ch | hint=Je cherche un mot de la même famille.
 -- aide
 un tonneau | fill= | hint=Il a deux n. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une tonne | un ton | une tortue
-une sonnette | fill= | hint=Il a deux n. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | sonner | un son | le sommeil
+une sonnette | fill= | hint=Il a deux n. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | sonner | une souris | le sommeil
 une gouttelette | fill= | hint=Il a deux t. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une goutte | un goûter | la gorge
 une fillette | fill= | hint=Il a deux l. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une fille | un fil | une figue
 ranger son classeur | fill= | hint=Il a deux s. | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une classe | un clou | une clé
@@ -173,7 +173,7 @@ une serrure | fill= | ask=Quel mot de la même famille m’aide à écrire ce mo
 un guerrier | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | la guerre | un guide | la guêpe
 un marronnier | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | un marron | la marée | le marché
 bossu | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une bosse | un bois | une boîte
-une casserole | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | casser | un casque | une cave
+une cassure | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | casser | un casque | une cave
 dessiner | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | un dessin | un dessert | une dent
 -- corrige
 une gommette | fill= | ask=Quel mot de la même famille m’aide à écrire ce mot ? | une gomme | un gobelet | une goutte

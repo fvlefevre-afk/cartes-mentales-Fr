@@ -31,12 +31,12 @@
 — | ask=Lequel est un homonyme de « sot » ? | seau | sou | sol
 — | ask=Lequel est un homonyme de « cour » ? | court | car | cœur
 — | ask=Lequel est un homonyme de « roue » ? | roux | rue | rose
-— | ask=Lequel est un homonyme de « dé » ? | dés | dos | doux
+— | ask=Lequel est un homonyme de « dé » ? | des | dos | doux
 — | ask=Lequel est un homonyme de « faim » ? | fin | fan | fou
 — | ask=Lequel est un homonyme de « toit » ? | toi | tôt | tas
 == Écrits autrement | ch | ask=Complète avec le bon mot. | fill=circ | hint=Je lis la phrase : le mot doit avoir du sens.
 -- aide
-Je range mes cahiers dans mon ___. | hint=Ce qu’on porte sur le dos pour aller à l’école. | sac | sec
+L’écureuil grimpe dans le ___. | hint=Un arbre qui donne des glands. | chêne | chaîne
 Le fermier sème du blé dans son ___. | hint=Un terrain cultivé. | champ | chant
 Le boxeur donne un ___ de poing. | hint=Un choc. | coup | cou
 Nous dormons sous la ___ au camping. | hint=Un abri de toile. | tente | tante
@@ -45,7 +45,7 @@ Il remplit le ___ d’eau à la fontaine. | hint=Un récipient. | seau | saut
 -- seul
 Le chat a une ___ blessée. | patte | pâte
 Maman prépare une ___ à crêpes. | pâte | patte
-J’ai ___ ans aujourd’hui. | cinq | sain
+Ce livre a ___ pages. | cent | sang
 La girafe a un long ___. | cou | coup
 Le ___ pousse dans la forêt de montagne. | pin | pain
 Le boulanger fait cuire le ___. | pain | pin
@@ -73,9 +73,9 @@ La salle de classe est ___ : il faut la nettoyer. | sale | salle
 == Écrits pareil | ch | hint=Le déterminant m’aide : « un » et « le » sont masculins ; « une » et « la » sont féminins.
 -- aide
 Papa verse la pâte dans le moule. | ask=Ici, « moule » veut dire… | hint=« le moule » : masculin. | un récipient pour la cuisson | un coquillage
-Nous avons mangé des moules au restaurant. | ask=Ici, « moules » veut dire… | hint=On les mange : ce sont des coquillages. | des coquillages | des récipients
-Le mousse nettoie le pont du bateau. | ask=Ici, « mousse » veut dire… | hint=« le mousse » : un jeune marin. | un jeune marin | de la mousse de savon
-La mousse pousse sur les rochers. | ask=Ici, « mousse » veut dire… | hint=« la mousse » : une petite plante. | une petite plante verte | un jeune marin
+Nous avons mangé des moules au restaurant. | ask=Ici, « moules » veut dire… | hint=On les mange, souvent avec des frites. | des coquillages | des récipients
+Le mousse nettoie le pont du bateau. | ask=Ici, « mousse » veut dire… | hint=« le mousse » : masculin. | un jeune marin | de la mousse de savon
+La mousse pousse sur les rochers. | ask=Ici, « mousse » veut dire… | hint=« la mousse » : féminin. | une petite plante verte | un jeune marin
 Ouvre ton cahier à la page dix. | ask=Ici, « page » veut dire… | hint=« la page » : féminin. | un côté d’une feuille | un jeune serviteur du roi
 Le page apporte un message au roi. | ask=Ici, « page » veut dire… | hint=« le page » : masculin. | un jeune serviteur du roi | un côté d’une feuille
 -- seul

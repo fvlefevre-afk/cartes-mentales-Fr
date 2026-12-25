@@ -4,7 +4,7 @@ ___ gâteau est délicieux. | hint=« un gâteau » : masculin → ce. | Ce | Ce
 ___ école est neuve. | hint=« une école » : féminin → cette. | Cette | Cet | Ce
 ___ éléphant est énorme. | hint=« un éléphant » : masculin, et « é » au début → cet. | Cet | Ce | Cette
 ___ robe te va bien. | hint=« une robe » : féminin → cette. | Cette | Ce | Cet
-___ hôtel a une piscine. | hint=« un hôtel » : le h ne se prononce pas → cet. | Cet | Ce | Cette
+___ hôtel a une piscine. | hint=« un hôtel » : masculin, avec un h muet (l’hôtel) → cet. | Cet | Ce | Cette
 ___ cahier est à moi. | hint=« un cahier » : masculin → ce. | Ce | Cet | Cette
 -- seul
 ___ chanson me plaît. | Cette | Ce | Cet
@@ -169,7 +169,7 @@ Mes cousins apprennent ___ nager. | à | ce | ces
 Nous parlons ___ facteur. | au | à | ce
 Ma sœur répond ___ la question. | à | ce | ces
 Mes amis répondent ___ la lettre. | à | ce | ces
-Tu goûtes ___ dessert. | au | à | ce
+Tu goûtes ___ dessert. | au | à | ces
 Le bébé sourit ___ sa maman. | à | ce | ces
 Les bébés sourient ___ leur maman. | à | ce | ces
 Il obéit ___ maître. | au | à | ce
@@ -224,7 +224,7 @@ ___ fleurs sentent bon. | Ces | Cette | À
 -- aide
 ___ ours est énorme. | hint=« ours » commence par une voyelle : cet. | Cet | Ce | Cette
 ___ île est déserte. | hint=« une île » : féminin → cette. | Cette | Ce | Cet
-___ hôpital est neuf. | hint=« hôpital » : le h ne se prononce pas → cet. | Cet | Ce | Cette
+___ hôpital est neuf. | hint=« un hôpital » : masculin, avec un h muet (l’hôpital) → cet. | Cet | Ce | Cette
 Ces ___ sont mûrs. | hint=Après ces : un nom au pluriel. | fruits | fruit
 ___ bientôt ! | hint=En début de phrase, À s’écrit avec son accent. | À | A
 ___ armoire est lourde. | hint=« une armoire » : féminin → cette. | Cette | Ce | Cet

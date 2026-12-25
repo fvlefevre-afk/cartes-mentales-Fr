@@ -147,17 +147,17 @@ Autrefois, [les enfants] (marchaient) jusqu’à l’école.
 Mon frère joue au foot. ___ marque un but. | hint=Mon frère : un garçon, un seul. | Il | Elle | Ils
 Les filles sautent à la corde. ___ comptent les sauts. | hint=Les filles : plusieurs filles. | Elles | Ils | Elle
 Le facteur arrive. ___ apporte un colis. | hint=Le facteur : un seul, masculin. | Il | Elle | Ils
-Ma tante et ma cousine visitent Paris. ___ prennent des photos. | hint=Deux femmes : elles. | Elles | Ils | Elle
+Ma tante et ma cousine visitent Paris. ___ prennent des photos. | hint=Deux femmes : féminin, plusieurs. | Elles | Ils | Elle
 Les chiens aboient. ___ ont faim. | hint=Les chiens : plusieurs, masculin. | Ils | Elles | Il
 La maîtresse sourit. ___ distribue les cahiers. | hint=La maîtresse : une seule, féminin. | Elle | Il | Elles
 -- seul
 Nina lit un conte. ___ adore les histoires. | hint=Nina : une fille, une seule. | Elle | Il | Elles
 Les garçons courent. ___ sont essoufflés. | hint=Les garçons : plusieurs, masculin. | Ils | Elles | Il
-Mon oncle et ma tante arrivent. ___ apportent un gâteau. | hint=Un homme et une femme : ils. | Ils | Elles | Il
+Mon oncle et ma tante arrivent. ___ apportent un gâteau. | hint=Un homme et une femme : on choisit le masculin. | Ils | Elles | Il
 Le boulanger travaille. ___ pétrit la pâte. | hint=Le boulanger : un seul, masculin. | Il | Elle | Ils
 Les vaches broutent. ___ mangent de l’herbe. | hint=Les vaches : plusieurs, féminin. | Elles | Ils | Elle
 La voiture démarre. ___ roule vite. | hint=La voiture : une seule, féminin. | Elle | Il | Elles
-Samir et Hugo jouent. ___ rient fort. | hint=Deux garçons : ils. | Ils | Elles | Il
+Samir et Hugo jouent. ___ rient fort. | hint=Deux garçons : masculin, plusieurs. | Ils | Elles | Il
 Le soleil se couche. ___ disparaît derrière la colline. | hint=Le soleil : un seul, masculin. | Il | Elle | Ils
 Les fleurs poussent. ___ sentent bon. | hint=Les fleurs : plusieurs, féminin. | Elles | Ils | Elle
 Ma grand-mère tricote. ___ fait une écharpe. | hint=Ma grand-mère : une seule, féminin. | Elle | Il | Elles
@@ -165,18 +165,18 @@ Les oiseaux partent. ___ volent vers le sud. | hint=Les oiseaux : plusieurs, mas
 Mon cousin dessine. ___ utilise des feutres. | hint=Mon cousin : un seul, masculin. | Il | Elle | Ils
 La pluie tombe. ___ mouille les passants. | hint=La pluie : une seule, féminin. | Elle | Il | Elles
 Les joueurs entrent. ___ saluent le public. | hint=Les joueurs : plusieurs, masculin. | Ils | Elles | Il
-Maman et Nina cuisinent. ___ préparent une tarte. | hint=Deux filles : elles. | Elles | Ils | Elle
+Maman et Nina cuisinent. ___ préparent une tarte. | hint=Une femme et une fille : féminin, plusieurs. | Elles | Ils | Elle
 Le train arrive. ___ entre en gare. | hint=Le train : un seul, masculin. | Il | Elle | Ils
 Mes sœurs dansent. ___ portent des robes. | hint=Mes sœurs : plusieurs, féminin. | Elles | Ils | Elle
 Le lion rugit. ___ montre ses dents. | hint=Le lion : un seul, masculin. | Il | Elle | Ils
 La tortue avance. ___ marche lentement. | hint=La tortue : une seule, féminin. | Elle | Il | Elles
-Les enfants et leur maîtresse partent. ___ visitent un musée. | hint=Un groupe de garçons et de filles : ils. | Ils | Elles | Il
+Les enfants et leur maîtresse partent. ___ visitent un musée. | hint=Un groupe de garçons et de filles : on choisit le masculin. | Ils | Elles | Il
 -- corrige
 Ma voisine jardine. ___ plante des tulipes. | hint=Ma voisine : une seule, féminin. | Elle | Il | Elles
 Les pompiers arrivent. ___ éteignent le feu. | hint=Les pompiers : plusieurs, masculin. | Ils | Elles | Il
 Le cheval galope. ___ saute la barrière. | hint=Le cheval : un seul, masculin. | Il | Elle | Ils
 Les poules caquettent. ___ pondent des œufs. | hint=Les poules : plusieurs, féminin. | Elles | Ils | Elle
-Papa et Léo pêchent. ___ attrapent une truite. | hint=Deux garçons : ils. | Ils | Elles | Il
+Papa et Léo pêchent. ___ attrapent une truite. | hint=Deux garçons : masculin, plusieurs. | Ils | Elles | Il
 La neige fond. ___ forme des flaques. | hint=La neige : une seule, féminin. | Elle | Il | Elles
 == L’adverbe précise | x | ask=Clique sur l’adverbe. | hint=Il précise le verbe, il ne change jamais.
 -- aide
@@ -217,7 +217,7 @@ ch: Le soleil brille aujourd’hui. | ask=Quel mot est l’adverbe ? | aujourd�
 == Des adverbes en -ment | ch | ask=Que faut-il écrire pour former l’adverbe ? | fill=circ | hint=J’ajoute -ment à l’adjectif au féminin.
 -- aide
 sage → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=« sage » finit déjà par e : il ne change pas au féminin. | sage | sages | sagesse
-heureux → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « heureux » devient « heureuse ». | heureuse | heureux | heureuses
+heureux → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Je cherche le féminin de « heureux ». | heureuse | heureux | heureuses
 Le lion marche fi___ment. (fier) | hint=Au féminin, « fier » devient « fière ». | ère | er
 sérieux → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « sérieux » devient « sérieuse » ; puis j’ajoute -ment. | sérieusement | sérieuse | sérieux
 La plume tombe lég___ment. (léger) | hint=Au féminin, « léger » devient « légère ». | ère | er | ére
@@ -225,20 +225,20 @@ calme → ___ | ask=Je forme l’adverbe : | hint=« calme » finit déjà par e
 -- seul
 facile → ___ | ask=Je forme l’adverbe : | hint=« facile » finit déjà par e : j’ajoute -ment. | facilement | faciles | facilité
 Le pompier agit courageu___ment. (courageux) | hint=Au féminin, « courageux » devient « courageuse ». | se | x | s
-long → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « long » devient « longue ». | longue | long | longueur
+long → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Je cherche le féminin de « long ». | longue | long | longueur
 Le vent souffle fort___. (fort) | hint=Au féminin, « fort » devient « forte ». | ement | ment
 Sam me regarde ___. (triste) | ask=Quel adverbe faut-il écrire ? | hint=« triste » finit déjà par e : j’ajoute -ment. | tristement | triste | tristesse
-attentif → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « attentif » devient « attentive ». | attentive | attentif | attention
+attentif → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Je cherche le féminin de « attentif ». | attentive | attentif | attention
 Cet homme conduit dangereu___ment. (dangereux) | hint=Au féminin, « dangereux » devient « dangereuse ». | se | x
-franc → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « franc » devient « franche ». | franche | franc | franchise
+franc → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Je cherche le féminin de « franc ». | franche | franc | franchise
 naturel → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « naturel » devient « naturelle » ; puis j’ajoute -ment. | naturellement | naturelle | naturels
 J’ai compl___ment oublié ce livre. (complet) | hint=Au féminin, « complet » devient « complète ». | ète | et | éte
 Le chat avance ___. (silencieux) | ask=Quel adverbe faut-il écrire ? | hint=Au féminin, « silencieux » devient « silencieuse » ; puis j’ajoute -ment. | silencieusement | silencieuse | silence
 Lina répond vi___ment. (vif) | hint=Au féminin, « vif » devient « vive ». | ve | f
-sec → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « sec » devient « sèche ». | sèche | sec | sécher
+sec → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Je cherche le féminin de « sec ». | sèche | sec | sécher
 nerveux → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « nerveux » devient « nerveuse » ; puis j’ajoute -ment. | nerveusement | nerveuse | nerveux
 Le bus freine brusque___. (brusque) | hint=« brusque » finit déjà par e. | ment | ement
-seul → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « seul » devient « seule ». | seule | seul | seuls
+seul → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Je cherche le féminin de « seul ». | seule | seul | seuls
 — | ask=Comment est formé l’adverbe « cruellement » ? | fill= | hint=Au féminin, « cruel » devient « cruelle ». | cruelle + ment | cruel + ment | cruauté + ment
 Premi___ment, je me lave les mains. (premier) | hint=Au féminin, « premier » devient « première ». | ère | er | ére
 vrai → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=« vrai » finit par une voyelle : je garde le masculin. | vrai | vraie | vérité
@@ -246,7 +246,7 @@ Nina salue poli___ la directrice. (poli) | hint=« poli » finit par une voyelle
 -- corrige
 tendre → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=« tendre » finit déjà par e : il ne change pas au féminin. | tendre | tendres | tendresse
 affreux → ___ | ask=Je forme l’adverbe : | hint=Au féminin, « affreux » devient « affreuse » ; puis j’ajoute -ment. | affreusement | affreuse | affreux
-discret → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Au féminin, « discret » devient « discrète ». | discrète | discret | discrétion
+discret → ___ + ment | ask=À quel mot faut-il ajouter -ment ? | hint=Je cherche le féminin de « discret ». | discrète | discret | discrétion
 Nous avons ___ le temps. (large) | ask=Quel adverbe faut-il écrire ? | hint=« large » finit déjà par e : j’ajoute -ment. | largement | large | largeur
 — | ask=Comment est formé l’adverbe « amicalement » ? | fill= | hint=Au féminin, « amical » devient « amicale ». | amicale + ment | amical + ment | amitié + ment
 Léo prête ses jouets ___. (généreux) | ask=Quel adverbe faut-il écrire ? | hint=Au féminin, « généreux » devient « généreuse » ; puis j’ajoute -ment. | généreusement | généreuse | générosité
@@ -309,8 +309,8 @@ Mes cousins viennent aussi. | aussi | cousins | viennent
 — | ask=Quelle liste ne contient que des mots invariables ? | trop · déjà · tard | trop · chat · tard | déjà · rouge · tard
 — | ask=Quelle liste ne contient que des mots invariables ? | ensemble · dehors · tôt | ensemble · porte · tôt | gros · dehors · tôt
 — | ask=Quel mot ne prend jamais de s ? | maintenant | maison | chanteur
-— | ask=Quel mot ne prend jamais de s ? | longtemps | cahier | gentil
-— | ask=Quel mot ne prend jamais de s ? | dedans | camion | joli
+— | ask=Quel mot ne prend jamais de s ? | bientôt | cahier | gentil
+— | ask=Quel mot ne prend jamais de s ? | hier | camion | joli
 — | puis | bateau | vert
 — | ensuite | jardin | doux
 — | autrefois | dragon | timide

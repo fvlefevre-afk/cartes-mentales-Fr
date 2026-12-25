@@ -59,7 +59,7 @@ Problème : la sorcière avait volé la voix de Sofia. | ask=Quelle action fait
 Problème : la machine ne comprenait que les rimes. | ask=Quelle action fait avancer l’histoire ? | « Ouvre-toi, machine en bois ! » a tenté Jules. | « Ouvre la porte, s’il te plaît », a tenté Jules. | Jules a regardé la machine en silence.
 — | ask=Quelle phrase complique la situation ? | Or, la clé qu’il tenait était en chocolat, et il faisait chaud. | Par chance, la clé qu’il tenait entrait dans la serrure. | La clé qu’il tenait était petite, en métal gris.
 — | ask=Quelle phrase complique la situation ? | Le seul témoin était un poisson rouge. | Trois témoins ont tout raconté. | Le témoin a donné le nom du coupable.
-Ils ont fouillé la cave, le jardin et le garage. ___, le grand-père a éternué dans la malle. | fill=v | ask=Quels mots conviennent ? | Ils allaient abandonner quand | Il y a très longtemps que | Le jour de sa naissance où
+Ils ont fouillé la cave, le jardin et le garage. ___ le grand-père a éternué dans la malle. | fill=v | ask=Quels mots conviennent ? | Ils allaient abandonner quand | Il y a très longtemps que | Le jour de sa naissance où
 Il ne me restait qu’une solution : ___. | fill=v | ask=Quelle suite annonce une action ? | sauter dans le chariot | le chariot était en bois | j’étais dans une mine
 — | ask=Par quoi une suite ne doit-elle pas commencer ? | par une nouvelle présentation du héros | par une réaction du héros | par une parole du héros
 La porte bleue s’est ouverte : ils étaient revenus au point de départ. | ask=Que ressent sans doute le lecteur ? | de la surprise | de l’ennui | du soulagement

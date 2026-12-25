@@ -1,7 +1,7 @@
 == Le mot précis | ch | ask=Quel verbe plus précis remplace le verbe en gras ? | hint=Je remplace un verbe passe-partout (dire, faire, mettre, avoir, voir) par un verbe qui dit exactement ce qui se passe.
 -- aide
 Le bébé *dit* tout bas un secret. | hint=Parler tout bas. | chuchote | hurle | chante
-Le maçon *fait* un mur. | hint=On construit un mur. | construit | mange | lit
+Le maçon *fait* un mur. | hint=Il pose des briques. | construit | mange | lit
 Je *mets* mon manteau. | hint=Pour un vêtement. | enfile | range | jette
 Il *a* une médaille au concours. | hint=Il a gagné. | remporte | perd | cache
 Nous *voyons* les étoiles au télescope. | hint=Regarder longtemps, avec attention. | observons | oublions | cassons
@@ -24,7 +24,7 @@ Je *mets* mes livres sur l’étagère. | range | lis | jette
 Le juge *dit* sa décision. | annonce | cache | oublie
 Le menuisier *fait* une table. | fabrique | mange | peint
 Il *voit* un oiseau rare dans la forêt. | aperçoit | mange | attrape
-Le médecin *dit* un sirop pour la toux. | prescrit | boit | cache
+Le médecin *donne* un sirop pour la toux. | prescrit | boit | cache
 Le boulanger *fait* le pain. | pétrit | mange | range
 Elle *met* du sel dans la soupe. | ajoute | enlève | renverse
 -- corrige
@@ -41,7 +41,7 @@ Elle récite son poème. | ask=Que veut dire « récite » ? | dit par cœur | �
 Dans la forêt | hint=Il pousse sous les arbres. | un champignon | un trottoir | un phare
 En ville | hint=On y marche à côté de la route. | un trottoir | une ruche | une grotte
 À l’école | hint=On y écrit. | un cahier | une écurie | un filet de pêche
-Le temps qu’il fait | hint=Il tombe du ciel. | une averse | une étoile de mer | un clocher
+Le temps qu’il fait | hint=De l’eau qui tombe du ciel. | une averse | une étoile de mer | un clocher
 -- seul
 À la mer | une marée | une ruche | une écurie
 À la mer | un phare | un tracteur | un écureuil
@@ -82,8 +82,8 @@ Le cycliste gonfle son ___. | hint=La partie de la roue. | pneu | volant | guido
 L’abeille fabrique du ___. | miel | lait | pain
 La vache donne du ___. | lait | miel | jus
 Le berger garde son ___. | troupeau | orchestre | équipage
-Le chef dirige l’___. | orchestre | troupeau | essaim
-Le capitaine commande l’___. | équipage | essaim | troupeau
+Le chef dirige l’___. | orchestre | escalier | essaim
+Le capitaine commande l’___. | équipage | essaim | orchestre
 Le chien ___ quand le facteur arrive. | aboie | hennit | roucoule
 Le pigeon ___ sur le toit. | roucoule | aboie | barrit
 Le facteur distribue le ___. | courrier | fromage | pain
@@ -109,7 +109,7 @@ Le pigeon roucoule. | ask=Pourquoi « roucoule » ? | fill= | hint=Chaque oiseau
 == Les mots des émotions | ch | ask=Que ressent-il ? | hint=Je me mets à sa place et je choisis le mot précis.
 -- aide
 Léo a gagné la course. | hint=Il est content, très content. | Il est fier. | Il est jaloux. | Il est triste.
-Lina a perdu son doudou. | hint=Elle a de la peine. | Elle est triste. | Elle est fière. | Elle est en colère.
+Lina a perdu son doudou. | hint=Elle a de la peine. | Elle est triste. | Elle est fière. | Elle est jalouse.
 Un camarade a cassé mon jouet exprès. | hint=Ce n’est pas juste ! | Je suis en colère. | Je suis heureux. | Je suis calme.
 Tom entend un bruit bizarre dans le noir. | hint=Il tremble. | Il a peur. | Il est joyeux. | Il est fier.
 Mamie m’offre un cadeau surprise. | hint=Je ne m’y attendais pas. | Je suis surpris. | Je suis jaloux. | Je suis triste.
@@ -117,7 +117,7 @@ Mon frère a un vélo neuf, pas moi. | hint=Je voudrais avoir ce qu’il a. | Je
 -- seul
 Zoé réussit enfin son exercice difficile. | Elle est fière. | Elle est triste. | Elle a peur.
 Mon chat est malade. | Je suis inquiet. | Je suis joyeux. | Je suis fier.
-On me pousse dans la file. | Je suis en colère. | Je suis heureux. | Je suis surpris.
+On me pousse dans la file. | Je suis en colère. | Je suis heureux. | Je suis fier.
 C’est le dernier jour des vacances. | Je suis triste. | Je suis fier. | Je suis jaloux.
 Je vais à la fête d’anniversaire de Léa. | Je suis joyeux. | Je suis triste. | J’ai peur.
 Il voit une araignée énorme. | Il a peur. | Il est fier. | Il est calme.

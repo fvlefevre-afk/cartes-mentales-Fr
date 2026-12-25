@@ -1,11 +1,11 @@
 == Avec les copains | ch | hint=À qui est-ce que je parle ?
 -- aide
-— | ask=Quel mot dit-on avec les copains : la peur ou la trouille ? | hint=« la trouille » : un mot qu’on dit avec les copains. | la trouille | la peur
-— | ask=Quel mot dit-on avec les copains : une bagnole ou une voiture ? | hint=« une bagnole » : un mot qu’on dit avec les copains. | une bagnole | une voiture
-— | ask=Quel mot dit-on avec les copains : un bouquin ou un livre ? | hint=« un bouquin » : un mot qu’on dit avec les copains. | un bouquin | un livre
-— | ask=Quel mot dit-on avec les copains : un enfant ou un gamin ? | hint=« un gamin » : un mot qu’on dit avec les copains. | un gamin | un enfant
-— | ask=Quel mot dit-on avec les copains : embêter ou enquiquiner ? | hint=« enquiquiner » : un mot qu’on dit avec les copains. | enquiquiner | embêter
-— | ask=Quel mot dit-on avec les copains : le boulot ou le travail ? | hint=« le boulot » : un mot qu’on dit avec les copains. | le boulot | le travail
+— | ask=Quel mot dit-on avec les copains : la peur ou la trouille ? | hint=Je cherche le mot qu’on évite en classe. | la trouille | la peur
+— | ask=Quel mot dit-on avec les copains : une bagnole ou une voiture ? | hint=Je cherche le mot qu’on évite en classe. | une bagnole | une voiture
+— | ask=Quel mot dit-on avec les copains : un bouquin ou un livre ? | hint=Je cherche le mot qu’on évite en classe. | un bouquin | un livre
+— | ask=Quel mot dit-on avec les copains : un enfant ou un gamin ? | hint=Je cherche le mot qu’on évite en classe. | un gamin | un enfant
+— | ask=Quel mot dit-on avec les copains : embêter ou enquiquiner ? | hint=Je cherche le mot qu’on évite en classe. | enquiquiner | embêter
+— | ask=Quel mot dit-on avec les copains : le boulot ou le travail ? | hint=Je cherche le mot qu’on évite en classe. | le boulot | le travail
 -- seul
 — | ask=Quel mot dit-on avec les copains : des chaussures ou des godasses ? | des godasses | des chaussures
 — | ask=Quel mot dit-on avec les copains : la caboche ou la tête ? | la caboche | la tête
@@ -33,16 +33,16 @@
 — | ask=Quel mot dit-on avec les copains : les guibolles ou les jambes ? | les guibolles | les jambes
 — | ask=Quel mot dit-on avec les copains : regarder ou zieuter ? | zieuter | regarder
 — | ask=Quel mot dit-on avec les copains : la bouche ou le bec ? | le bec | la bouche
-— | ask=Quel mot dit-on avec les copains : un chien ou un toutou ? | un toutou | un chien
+— | ask=Quel mot dit-on avec les copains : un cabot ou un chien ? | un cabot | un chien
 
 == En classe | ch | hint=À qui est-ce que je parle ?
 -- aide
-— | ask=En classe, tu dis : un chien ou un toutou ? | hint=En classe, je parle bien : « un chien ». | un chien | un toutou
-— | ask=En classe, tu dis : la bouche ou le bec ? | hint=En classe, je parle bien : « la bouche ». | la bouche | le bec
-— | ask=En classe, tu dis : regarder ou zieuter ? | hint=En classe, je parle bien : « regarder ». | regarder | zieuter
-— | ask=En classe, tu dis : les guibolles ou les jambes ? | hint=En classe, je parle bien : « les jambes ». | les jambes | les guibolles
-— | ask=En classe, tu dis : c’est trop cool ou c’est très bien ? | hint=En classe, je parle bien : « c’est très bien ». | c’est très bien | c’est trop cool
-— | ask=En classe, tu dis : une bécane ou une moto ? | hint=En classe, je parle bien : « une moto ». | une moto | une bécane
+— | ask=En classe, tu dis : un cabot ou un chien ? | hint=Je cherche le mot que tout le monde emploie. | un chien | un cabot
+— | ask=En classe, tu dis : la bouche ou le bec ? | hint=Je cherche le mot que tout le monde emploie. | la bouche | le bec
+— | ask=En classe, tu dis : regarder ou zieuter ? | hint=Je cherche le mot que tout le monde emploie. | regarder | zieuter
+— | ask=En classe, tu dis : les guibolles ou les jambes ? | hint=Je cherche le mot que tout le monde emploie. | les jambes | les guibolles
+— | ask=En classe, tu dis : c’est trop cool ou c’est très bien ? | hint=Je cherche le mot que tout le monde emploie. | c’est très bien | c’est trop cool
+— | ask=En classe, tu dis : une bécane ou une moto ? | hint=Je cherche le mot que tout le monde emploie. | une moto | une bécane
 -- seul
 — | ask=En classe, tu dis : partir ou se tirer ? | partir | se tirer
 — | ask=En classe, tu dis : la bouille ou le visage ? | le visage | la bouille

@@ -7,7 +7,7 @@ une cour___e | hint=Après r, une consonne : s. | s | ss | c
 une val___e | hint=Après l, une consonne : s. | s | ss | c
 un ___avon | hint=Au début du mot : s. | s | ss | c
 -- seul
-une ___oupe | s | ss | c
+une ___oupe de poireaux | s | ss | c
 le ___apin | s | ss | c
 un ___ourire | s | ss | c
 la ___ortie | s | ss | c
@@ -18,13 +18,13 @@ ver___er | s | ss | c
 une répon___e | s | ss | c
 un our___on | s | ss | c
 une mor___ure | s | ss | c
-le ___ol | s | ss | c
+Je balaie le ___ol. | s | ss | c
 ___ous la table | s | ss | c
 une ___andale | s | ss | c
 le ___alon | s | ss | c
 une bour___e | s | ss | c
 le ___ud | s | ss | c
-une ___ouche | s | ss | c
+la ___ouche d’un arbre coupé | s | ss | c
 pen___if | s | ss | c
 la ___alle de bains | s | ss | c
 -- corrige
@@ -39,7 +39,7 @@ une veste | fill= | ask=Pourquoi j’écris s dans ce mot ? | Le s est à côté
 une bro___e | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
 la mou___e | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
 un de___ert | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
-un cou___in | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
+le cou___in du canapé | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
 une ca___erole | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
 une gli___ade | hint=Entre deux voyelles, ss se lit « s ». | ss | s | c
 -- seul
@@ -51,7 +51,7 @@ une tre___e | ss | s | c
 une adre___e | ss | s | c
 la vite___e | ss | s | c
 bo___u | ss | s | c
-une bai___e | ss | s | c
+une hau___e | ss | s | c
 un pa___age | ss | s | c
 la cla___e | ss | s | c
 un e___ai | ss | s | c

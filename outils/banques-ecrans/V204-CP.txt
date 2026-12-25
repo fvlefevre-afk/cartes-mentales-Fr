@@ -37,12 +37,12 @@ un renard | ask=Est-ce que re- veut dire « encore une fois » ici ? | hint=Un r
 
 == Encore ou le contraire ? | ch | ask=Que dit le début du mot ? | hint=re- : encore une fois. dé- et in- : le contraire.
 -- aide
-décoller | hint=Le contraire de « coller ». | le contraire | encore une fois
-replier | hint=Plier encore une fois. | encore une fois | le contraire
-démonter | hint=Le contraire de « monter ». | le contraire | encore une fois
-relire | hint=Lire encore une fois. | encore une fois | le contraire
-débrancher | hint=Le contraire de « brancher ». | le contraire | encore une fois
-invisible | hint=Le contraire de « visible » : on ne le voit pas. | le contraire | encore une fois
+décoller | hint=J’entends « coller » après dé-. | le contraire | encore une fois
+replier | hint=J’entends « plier » après re-. | encore une fois | le contraire
+démonter | hint=J’entends « monter » après dé-. | le contraire | encore une fois
+relire | hint=J’entends « lire » après re-. | encore une fois | le contraire
+débrancher | hint=J’entends « brancher » après dé-. | le contraire | encore une fois
+invisible | hint=J’entends « visible » après in-. | le contraire | encore une fois
 -- seul
 déplier | le contraire | encore une fois
 recoller | encore une fois | le contraire

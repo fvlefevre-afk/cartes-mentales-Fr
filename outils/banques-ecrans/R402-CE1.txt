@@ -83,7 +83,7 @@ En chemin, elle ___ un corbeau. | ask=Quel verbe raconte la rencontre dans le pa
 -- seul
 « Que cherches-tu ? » ___ la sorcière. | demande | répond | chante
 « Où est le château ? » demande Paul. « Derrière la colline », ___ le hibou. | répond | demande | pleure
-« N’entre pas ! Il y a un piège ! » ___ la souris. | crie | demande | chuchote
+« N’entre pas ! Il y a un piège ! » ___ la souris. | crie | demande | répond
 « Chut ! Le géant dort », ___ le chat tout bas. | chuchote | crie | demande
 « Veux-tu être mon ami ? » ___ le dragon. | demande | répond | gronde
 « Combien veux-tu de pièces ? » demande le nain. « Trois », ___ la fille du roi. | répond | demande | hurle

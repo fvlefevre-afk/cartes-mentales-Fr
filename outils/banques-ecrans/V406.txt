@@ -54,7 +54,7 @@ L’___ du sapin. · L’… de la montre. | aiguille | épine | heure
 Un ___ d’eau. · Le … de la fenêtre. | verre | seau | volet
 Une ___ de monnaie. · Une … de la maison. | pièce | salle | porte
 La ___ du marteau. · J’ai mal à la …. | tête | poignée | gorge
-Le ___ de la ville. · Le … de la pomme. | cœur | centre | trognon
+Le ___ de la ville. · Le … de la pomme. | cœur | maire | trognon
 La ___ du peigne. · J’ai mal à une …. | dent | lame | joue
 La ___ du chat. · La … de la casserole. | queue | patte | poignée
 Le ___ de la bouteille. · Le … sur l’autoroute. | bouchon | goulot | péage
@@ -76,7 +76,7 @@ Je bois un *verre* d’eau. · Il remplit un *verre* de jus. | hint=Le récipien
 J’ouvre la *porte*. · Il *porte* un sac. | hint=Une ouverture ; un verbe. | Non, deux sens. | Oui, le même sens.
 Le *bouton* de ma veste. · Le *bouton* de rose. | hint=Ce qui ferme ; une fleur pas ouverte. | Non, deux sens. | Oui, le même sens.
 J’ai un *bouton* sur le nez. · Le *bouton* de rose. | hint=Une petite boule sur la peau ; une fleur pas encore ouverte. | Non, deux sens. | Oui, le même sens.
-La *glace* fond. · La *glace* du lac est épaisse. | hint=L’eau gelée, dans les deux. | Oui, le même sens. | Non, deux sens.
+La *glace* de la mare fond. · La *glace* du lac est épaisse. | hint=L’eau gelée, dans les deux. | Oui, le même sens. | Non, deux sens.
 Le *cours* de piano. · Le *cours* de la Loire. | hint=Une leçon ; le trajet d’un fleuve. | Non, deux sens. | Oui, le même sens.
 -- seul
 Le *pied* de la lampe. · Le *pied* du lit. | Oui, le même sens. | Non, deux sens.

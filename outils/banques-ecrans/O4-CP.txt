@@ -14,8 +14,8 @@ un gant | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un gobelet | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 une figure | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un galop | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
-la gare | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
-une gomme | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+une gamelle | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+gonfler | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un légume | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 une gourde | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un magasin | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
@@ -90,7 +90,7 @@ dé___iser | gu | g
 ___érir | gu | g
 une fi___e | gu | g
 la ___erre | gu | g
-lon___e | gu | g
+une robe lon___e | gu | g
 ri___oler | g | gu
 le ___azon | g | gu
 la ___auche | g | gu
@@ -142,6 +142,6 @@ une ___irouette | g | gu
 une plage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un e : g fait « j ». | Après, il y a un a. | Le g fait toujours « j ».
 la neige | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un e : g fait « j ». | Après, il y a un a. | Le g fait toujours « j ».
 le fromage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un e : g fait « j ». | Après, il y a un a. | Le g fait toujours « j ».
-un garage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.
-une gorgée | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un o : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.
+une gamelle | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.
+gonfler | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un o : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.
 un légume | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un u : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.

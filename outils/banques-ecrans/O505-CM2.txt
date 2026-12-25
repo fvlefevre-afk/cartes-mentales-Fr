@@ -66,7 +66,7 @@ une odeur é___rante | cœu | cheu | queu
 -- corrige
 le chœur | ask=Comment se lit « ch » dans ce mot ? | fill= | hint=« chœur » se lit comme « cœur ». | « k » | « ch » | « s »
 une manœuvre | ask=Quelles lettres sont collées ? | fill= | hint=man-œu-vre. | o et e | e et u | u et v
-écœurant | ask=De quel mot vient-il ? | fill= | hint=é + cœur + ant. | cœur | écurie | écho
+écœurant | ask=De quel mot vient-il ? | fill= | hint=Je cherche le petit mot caché au milieu. | cœur | écurie | écho
 la rancœur | ask=Combien de syllabes ? | fill= | hint=ran-cœur. | 2 | 3 | 1
 un nœud | ask=Quelle lettre est muette ? | fill= | hint=nœu-d. | d | n | u
 le chœur | ask=Que veut dire ce mot ? | fill= | hint=On y chante. | un groupe de chanteurs | l’organe qui bat | un gâteau
@@ -102,7 +102,7 @@ aujour___hui | d’ | d | t’
 -- corrige
 volontiers | ask=Pourquoi un s à la fin ? | fill= | hint=Il est invariable. | Ce mot s’écrit toujours avec un s : je le mémorise. | C’est un pluriel. | C’est un verbe conjugué avec tu.
 parmi | ask=Ce mot prend-il un s ? | fill= | hint=parmi les élèves, parmi eux. | Non : il s’écrit toujours parmi. | Oui : devant un pluriel. | Oui : toujours.
-quelquefois | ask=Comment est-il formé ? | fill= | hint=quelque + fois. | Deux mots collés : quelque et fois. | Trois mots séparés. | Un verbe et un nom.
+quelquefois | ask=Comment est-il formé ? | fill= | hint=Je cherche les petits mots cachés dedans. | Deux mots collés : quelque et fois. | Trois mots séparés. | Un verbe et un nom.
 lorsque | ask=Quel mot veut dire la même chose ? | fill= | hint=Lorsqu’il pleut, je reste. | quand | parce que | puisque
 davantage | ask=Quel mot veut dire la même chose ? | fill= | hint=J’en veux davantage. | plus | moins | autant
 désormais | ask=Quel mot veut dire la même chose ? | fill= | hint=Désormais, je travaille. | à partir de maintenant | autrefois | jamais
@@ -134,11 +134,11 @@ le doigt | Oui : il peut changer. | Non : il est invariable.
 depuis | Non : il est invariable. | Oui : il peut changer.
 une œuvre | Oui : il peut changer. | Non : il est invariable.
 toujours | Non : il est invariable. | Oui : il peut changer.
-le poids | Oui : il peut changer. | Non : il est invariable.
+le plomb | Oui : il peut changer. | Non : il est invariable.
 -- corrige
 volontiers | ask=Pourquoi ne change-t-il jamais ? | fill= | hint=C’est un adverbe. | Les adverbes sont invariables. | Il est déjà au pluriel. | C’est un nom.
 le poids | ask=Pourquoi un s même au singulier ? | fill= | hint=un poids, des poids. | Ce s fait partie du mot : il ne change pas. | C’est un pluriel. | Le s marque le féminin.
 cependant | ask=Que fait ce mot ? | fill= | hint=Il pleut, cependant je sors. | Il relie deux idées qui s’opposent. | Il remplace un nom. | Il dit combien.
 gros | ask=Pourquoi peut-il changer ? | fill= | hint=gros, grosse, grosses. | C’est un adjectif : il s’accorde. | C’est un adverbe. | C’est un mot invariable.
 une poêle | ask=Comment s’écrit-il au pluriel ? | fill= | hint=une poêle, des… | des poêles | des poêle | des poêlent
-parmi | ask=Avec quel mot va-t-il ? | fill= | hint=parmi les élèves. | un groupe de plusieurs | un verbe | un seul nom
+parmi | ask=Que peut-on trouver juste après ce mot ? | fill= | hint=Je pense à : parmi les élèves. | un nom au pluriel | un verbe conjugué | un adverbe

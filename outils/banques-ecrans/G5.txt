@@ -216,7 +216,7 @@ Tu me ___ ton vélo. | hint=Le sujet est « tu », pas « me ». | prêtes | pr�
 Mes cousins les ___ . | hint=Le sujet est « mes cousins », pas « les ». | invitent | invite
 == Le 2e groupe : -ir avec -iss- | ch | fill=v
 -- aide
-Nous ___ la bonne réponse. | hint=Avec « nous » : -issons. | choisissons | choisissez | choisirons
+Nous ___ la bonne réponse. | hint=Avec « nous » : -issons. | choisissons | choisissez | choisissent
 Les spectateurs ___ les acteurs. | hint=Avec « ils » : -issent. | applaudissent | applaudit | applaudissons
 Tu ___ quand tu as honte. | hint=Avec « tu » : -is. | rougis | rougit | rougissent
 L’avion ___ sur la piste. | hint=Avec « il » : -it. | atterrit | atterris | atterrissent
@@ -254,23 +254,23 @@ Je ___ mon dessin. | hint=Avec « je » : -is. | réussis | réussit | réussiss
 -- aide
 — | applaudir | sortir | venir
 — | obéir | courir | dormir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous ouvrons : pas de -iss-. | ouvrir | bâtir | nourrir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | ouvrir | bâtir | nourrir
 — | réussir | tenir | mentir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous venons : pas de -iss-. | venir | guérir | ralentir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | venir | guérir | ralentir
 — | fleurir | offrir | servir
 -- seul
 — | atterrir | sentir | courir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous dormons : pas de -iss-. | dormir | salir | jaunir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | dormir | salir | jaunir
 — | vieillir | sortir | tenir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous courons : pas de -iss-. | courir | bâtir | punir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | courir | bâtir | punir
 — | réfléchir | mourir | venir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous servons : pas de -iss-. | servir | noircir | maigrir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | servir | noircir | maigrir
 — | punir | ouvrir | sentir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous mentons : pas de -iss-. | mentir | guérir | rôtir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | mentir | guérir | rôtir
 — | maigrir | offrir | dormir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous sortons : pas de -iss-. | sortir | garnir | obéir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | sortir | garnir | obéir
 — | ralentir | couvrir | tenir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous tenons : pas de -iss-. | tenir | nourrir | salir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | tenir | nourrir | salir
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | nous bâtissons | nous courons | nous sortons
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | ils obéissent | ils dorment | ils viennent
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | vous guérissez | vous servez | vous ouvrez
@@ -281,14 +281,14 @@ Nous obé___ à nos parents. | fill=hl | ask=Complète avec le verbe au présent
 — | ask=« courir » est-il du 2e groupe ? | Non : nous courons. | Oui : il finit par -ir. | Non : il finit par -er.
 -- corrige
 — | salir | venir | ouvrir
-— | ask=Lequel n’est PAS du 2e groupe ? | hint=Nous offrons : pas de -iss-. | offrir | jaunir | punir
+— | ask=Lequel n’est PAS du 2e groupe ? | hint=Je conjugue avec « nous » : lequel n’a pas -iss- ? | offrir | jaunir | punir
 — | ask=Quelle forme montre le 2e groupe ? | hint=Je cherche -iss-. | elles nourrissent | elles sortent | elles courent
 — | ask=« guérir » est-il du 2e groupe ? | Oui : nous guérissons. | Oui, comme tous les verbes en -ir. | Non : il finit par -ir.
 — | ask=« servir » est-il du 2e groupe ? | Non : nous servons. | Oui : il finit par -ir. | Non : il finit par -er.
 — | garnir | mentir | tenir
 == Ma méthode en 4 étapes | ch | fill=v
 -- aide
-Les joueurs de l’équipe ___ fort. | hint=Verbe, sujet, pronom : ils crient. | crient | crie
+Les joueurs de l’équipe ___ fort. | hint=Le sujet : je remplace « les joueurs » par « ils ». | crient | crie
 Le frère de mes amis ___ au foot. | hint=Le sujet : je remplace « le frère » par « il ». | joue | jouent
 Toi et moi ___ un puzzle. | hint=Je remplace « Toi et moi » par « nous ». | faisons | faites | font
 Mes cousins nous ___ une carte. | hint=Le sujet est « mes cousins », pas « nous ». | envoient | envoie
@@ -324,37 +324,37 @@ Les arbres de la forêt ___ très hauts. | hint=Le sujet : je remplace « les ar
 Le loup des contes ___ peur. | hint=Le sujet : je remplace « le loup » par « il ». | fait | font
 == Je vérifie ma phrase | ch | ask=Complète la phrase. | fill=hl
 -- aide
-Les amis de mon frère ___ au cinéma. | hint=Je remplace le sujet par un pronom : ils vont. | vont | va | allez
+Les amis de mon frère ___ au cinéma. | hint=Je remplace le sujet par « ils ». | vont | va | allez
 Ma cousine et moi ___ un gâteau. | hint=Je remplace « Ma cousine et moi » par « nous ». | préparons | préparent | prépare
-Le chien de nos amis ___ dans le jardin. | hint=Le sujet est « le chien » : il court. | court | courent | cours
+Le chien de nos amis ___ dans le jardin. | hint=Le sujet est « le chien » : je dis « il ». | court | courent | cours
 Tu ___ tes devoirs. | hint=Avec « tu » : -s. | finis | finit | finissent
-Mes sœurs les ___ . | hint=Le sujet est « mes sœurs », pas « les » : elles appellent. | appellent | appelle | appelles
+Mes sœurs les ___ . | hint=Le sujet est « mes sœurs », pas « les » : je dis « elles ». | appellent | appelle | appelles
 Vous ___ une chanson. | hint=Avec « vous » : -ez. | chantez | chantons | chantent
 -- seul
-Les élèves de CM1 ___ à la piscine. | hint=Je remplace le sujet par un pronom : ils vont. | vont | va | allons
-La maman des canetons ___ sur l’étang. | hint=Le sujet est « la maman » : elle nage. | nage | nagent | nages
+Les élèves de CM1 ___ à la piscine. | hint=Je remplace le sujet par « ils ». | vont | va | allons
+La maman des canetons ___ sur l’étang. | hint=Le sujet est « la maman » : je dis « elle ». | nage | nagent | nages
 Mon père et ma mère ___ en voiture. | hint=Je remplace le sujet par « ils ». | partent | part | partons
-Les roses du jardin ___ . | hint=Le sujet est « les roses » : elles fanent. | fanent | fane | fanes
+Les roses du jardin ___ . | hint=Le sujet est « les roses » : je dis « elles ». | fanent | fane | fanes
 Tu ___ ton vélo. | hint=Avec « tu » : -es. | répares | répare | réparent
-Le directeur nous ___ bonjour. | hint=Le sujet est « le directeur », pas « nous » : il dit. | dit | disent | dis
+Le directeur nous ___ bonjour. | hint=Le sujet est « le directeur », pas « nous » : je dis « il ». | dit | disent | dis
 Toi et ton ami ___ trop fort. | hint=Je remplace « Toi et ton ami » par « vous ». | parlez | parlent | parlons
-Les branches de l’arbre ___ avec le vent. | hint=Le sujet est « les branches » : elles bougent. | bougent | bouge | bouges
+Les branches de l’arbre ___ avec le vent. | hint=Le sujet est « les branches » : je dis « elles ». | bougent | bouge | bouges
 Nous ___ la bonne réponse. | hint=Avec « nous » : -issons. | choisissons | choisissent | choisissez
-Le sac de mes amies ___ lourd. | hint=Le sujet est « le sac » : il est. | est | sont | es
-Je leur ___ un message. | hint=Le sujet est « je », pas « leur » : j’écris. | écris | écrivent | écrit
-Les vagues de la mer ___ sur la plage. | hint=Le sujet est « les vagues » : elles roulent. | roulent | roule | roules
+Le sac de mes amies ___ lourd. | hint=Le sujet est « le sac » : je dis « il ». | est | sont | es
+Je leur ___ un message. | hint=Le sujet est « je », pas « leur ». | écris | écrivent | écrit
+Les vagues de la mer ___ sur la plage. | hint=Le sujet est « les vagues » : je dis « elles ». | roulent | roule | roules
 Mon cousin et moi ___ un château. | hint=Je remplace « Mon cousin et moi » par « nous ». | dessinons | dessinent | dessine
-La voix du chanteur ___ dans la salle. | hint=Le sujet est « la voix » : elle résonne. | résonne | résonnent | résonnes
+La voix du chanteur ___ dans la salle. | hint=Le sujet est « la voix » : je dis « elle ». | résonne | résonnent | résonnes
 Vous ___ vos chaussures. | hint=Avec « vous » : -ez. | enlevez | enlevons | enlèvent
-Les chats de ma tante ___ toute la journée. | hint=Le sujet est « les chats » : ils dorment. | dorment | dort | dors
-Elle les ___ dans le placard. | hint=Le sujet est « elle », pas « les » : elle range. | range | rangent | ranges
-La lampe de ma chambre ___ mal. | hint=Le sujet est « la lampe » : elle éclaire. | éclaire | éclairent | éclaires
-Les arbres du parc ___ au printemps. | hint=Le sujet est « les arbres » : ils fleurissent. | fleurissent | fleurit | fleuris
+Les chats de ma tante ___ toute la journée. | hint=Le sujet est « les chats » : je dis « ils ». | dorment | dort | dors
+Elle les ___ dans le placard. | hint=Le sujet est « elle », pas « les ». | range | rangent | ranges
+La lampe de ma chambre ___ mal. | hint=Le sujet est « la lampe » : je dis « elle ». | éclaire | éclairent | éclaires
+Les arbres du parc ___ au printemps. | hint=Le sujet est « les arbres » : je dis « ils ». | fleurissent | fleurit | fleuris
 Tu ___ ton goûter. | hint=Avec « tu » : -es. | manges | mange | mangent
 -- corrige
-Les camarades de ma sœur ___ ce soir. | fill=v | hint=Le sujet est « les camarades » : ils arrivent. | arrivent | arrive | arrives
-Le bateau des pirates ___ au loin. | fill=v | hint=Le sujet est « le bateau » : il navigue. | navigue | naviguent | navigues
+Les camarades de ma sœur ___ ce soir. | fill=v | hint=Le sujet est « les camarades » : je dis « ils ». | arrivent | arrive | arrives
+Le bateau des pirates ___ au loin. | fill=v | hint=Le sujet est « le bateau » : je dis « il ». | navigue | naviguent | navigues
 Ma mère et moi ___ des fleurs. | fill=v | hint=Je remplace « Ma mère et moi » par « nous ». | plantons | plantent | plante
 Tu ___ ton ballon. | fill=v | hint=Avec « tu » : -es. | gonfles | gonfle | gonflent
-Mon oncle les ___ . | fill=v | hint=Le sujet est « mon oncle », pas « les » : il accompagne. | accompagne | accompagnent | accompagnes
-Les feuilles des arbres ___ par terre. | fill=v | hint=Le sujet est « les feuilles » : elles tombent. | tombent | tombe | tombes
+Mon oncle les ___ . | fill=v | hint=Le sujet est « mon oncle », pas « les » : je dis « il ». | accompagne | accompagnent | accompagnes
+Les feuilles des arbres ___ par terre. | fill=v | hint=Le sujet est « les feuilles » : je dis « elles ». | tombent | tombe | tombes

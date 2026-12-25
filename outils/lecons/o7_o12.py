@@ -192,7 +192,7 @@ lesson('O10', 'Or', 'CM1', 'Les noms en -eur', 'sans e', 'Les noms en -eur<br><s
    [Q('un coiff___', ['eur', 'eure', 'œur'], 'Pense à coiffer.', 'Complète avec la bonne fin.', fill=H),
     Q('un jou___', ['eur', 'eure', 'œur'], 'Pense à jouer.', 'Complète avec la bonne fin.', fill=H)]),
  E('verbe', 'remplacer', 'Le féminin : -euse, -trice', 'girl', 'Le féminin d’un nom en -eur : -euse ou -trice.',
-   ['un chanteur → une chant%euse%', 'un vendeur → une vend%euse%', ('un acteur → une ac%trice%', 'Un nom en -teur : -trice.')],
+   ['un danseur → une dans%euse%', 'un vendeur → une vend%euse%', ('un acteur → une ac%trice%', 'Un nom en -teur : -trice.')],
    Q('une dans___', ['euse', 'eur', 'euze'], 'Un danseur → une danseuse.', 'Complète avec la bonne fin.', fill=H),
    [Q('une direc___', ['trice', 'teuse', 'tresse'], 'Un directeur → une directrice.', 'Complète avec la bonne fin.', fill=H),
     Q('une coiff___', ['euse', 'eur', 'euze'], 'Un coiffeur → une coiffeuse.', 'Complète avec la bonne fin.', fill=H)]),

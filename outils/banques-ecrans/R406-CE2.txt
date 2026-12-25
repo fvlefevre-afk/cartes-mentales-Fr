@@ -113,7 +113,7 @@ La glace fond au soleil. | fill= | ask=Quand est-ce vrai ? | chaque fois qu’il
 -- aide
 Un animal qui mange des plantes est un ___. | hint=Dans ce mot, on entend « herbe ». | herbivore | carnivore | insectivore
 La roche brûlante qui sort du volcan s’appelle la ___. | hint=Elle coule, toute rouge. | lave | pluie | vase
-Une personne qui étudie les étoiles est un ___. | hint=Dans ce mot, on entend « astre ». | astronome | jardinier | dentiste
+Une personne qui étudie les étoiles est un ___. | hint=Ce mot commence presque comme « astre ». | astronome | jardinier | dentiste
 L’ensemble de nos os s’appelle le ___. | hint=Il nous tient debout. | squelette | muscle | cerveau
 Le hérisson a des trucs qui piquent. | fill= | ask=Quels mots précis remplacent « des trucs qui piquent » ? | hint=« Des choses » et « des machins » ne disent rien. | des piquants | des choses pointues | des machins
 L’oiseau ___ son œuf pour le tenir au chaud. | hint=Il reste assis dessus. | couve | cuit | casse

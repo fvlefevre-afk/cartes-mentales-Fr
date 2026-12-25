@@ -32,7 +32,7 @@ une vague | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un
 la langue | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un e : sans u, on lirait « j ». | Après, il y a un a. | On écrit toujours gu.
 guérir | fill= | ask=Pourquoi j’écris gu dans ce mot ? | Après, il y a un é : sans u, on lirait « j ». | Après, il y a un a. | On écrit toujours gu.
 une galette | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.
-un garage | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.
+une gazelle | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.
 une cigale | fill= | ask=Pourquoi j’écris g dans ce mot ? | Après, il y a un a : g fait déjà « g ». | Après, il y a un e. | On n’écrit jamais gu.
 
 == g ou ge ? | ch | ask=Complète : g ou ge ? | fill=hl | hint=Devant a, o, pour « j », j’écris ge.
@@ -60,7 +60,7 @@ il plon___ait | ge | g
 un plon___on | ge | g
 une ___ourde | g | ge
 elle bou___ait | ge | g
-coura___ux | ge | g
+nous mélan___ons | ge | g
 un bour___on | ge | g
 un lé___ume | g | ge
 un kan___ourou | g | ge
@@ -92,7 +92,7 @@ un escargot | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » 
 un gardien | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 regarder | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 la gauche | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
-une virgule | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+un dragon | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 le goût | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un galop | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 le gazon | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
@@ -105,7 +105,7 @@ un gobelet | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » :
 ranger | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 un gendarme | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 une page | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
-la gare | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
+une galette | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 une cigale | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 un gâteau | fill= | ask=Dans ce mot, le g se lit… | « g » : gue | « j » : je
 
@@ -126,7 +126,7 @@ ils voya___aient | ge | g
 une ca___e | g | gu
 le dan___er | g | gu
 la ___erre | gu | g
-lon___e | gu | g
+une lon___e route | gu | g
 sa___e | g | gu
 une ___êpe | gu | g
 un ma___icien | g | gu

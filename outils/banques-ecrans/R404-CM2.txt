@@ -39,7 +39,7 @@ Vu par son chien, le facteur est un géant à roulettes. | ask=Qu’est-ce qui c
 — | hint=Lequel donne le plus de détails ? | un vieux luthier aux doigts tachés de vernis | un vieux luthier qui répare des violons | un luthier comme il y en a beaucoup
 — | hint=Lequel aide le mieux à dessiner ? | une robe de velours à col de dentelle | une robe vraiment magnifique | une robe de femme très élégante
 une fillette ___ | fill=v | ask=Quel complément du nom fait voir ses cheveux ? | hint=Je cherche une coiffure. | aux nattes blondes | en pyjama rayé | du quatrième étage
-un regard ___ | fill=v | ask=Quel complément du nom montre un regard joyeux ? | hint=Lequel fait penser au rire ? | plein de malice | plein de larmes | de glace
+un regard ___ | fill=v | ask=Quel complément du nom montre un regard joyeux ? | hint=Lequel fait penser au rire ? | de farceur | de chien battu | de glace
 un musicien aux longues mains blanches | ask=Combien d’adjectifs y a-t-il ? | hint=Je cherche les mots qui décrivent « mains ». | deux | un | trois
 la moustache du brigadier | ask=À quoi sert « du brigadier » ? | hint=À qui est la moustache ? | à préciser à qui est la moustache | à dire la couleur de la moustache | à remplacer un verbe
 -- seul
@@ -136,7 +136,7 @@ Ma marraine est impulsive. | ask=Quelle scène le montre ? | Elle acheta un âne
 — | ask=Par quels mots peut commencer une petite scène ? | Un soir de décembre, | La plupart du temps, | Comme d’habitude,
 — | ask=Quelle phrase raconte une scène précise ? | Hier, elle a rapporté un nid tombé dans son chapeau. | Elle aime tous les oiseaux, même les corbeaux. | Elle a toujours aimé la nature et les bois.
 -- corrige
-Tout le monde fuyait la guêpe ; lui, il ouvrit la fenêtre. | ask=Pourquoi « lui » est-il répété ? | Pour l’opposer à tous les autres. | Pour nommer la guêpe. | Pour poser une question.
+Tout le monde fuyait la guêpe ; lui, il ouvrit la fenêtre. | ask=Pourquoi ajouter « lui » devant « il » ? | Pour l’opposer à tous les autres. | Pour nommer la guêpe. | Pour poser une question.
 Il souffla sur la soupe de sa sœur avant de goûter la sienne. | ask=Pourquoi cette scène suffit-elle ? | Un petit geste dit toute sa tendresse. | On connaît la recette de la soupe. | On apprend l’âge de sa sœur.
 Elle est radine. Elle recoud des boutons sur des boutons. | ask=Quelle phrase faut-il garder ? | la deuxième, qui montre | la première, qui explique | aucune des deux
 « Je n’ai pas peur », dit-il d’une voix étranglée. | ask=Que comprend le lecteur ? | Il a peur et veut le cacher. | Il est parfaitement calme. | Il s’est étranglé en mangeant.

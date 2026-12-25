@@ -98,10 +98,10 @@ un morceau du puzzle | une monnaie | La phrase parle d’un jeu, pas d’argent.
 un brin à coudre | une conversation | « Couture » : la phrase ne parle pas de paroles.
 un brin à coudre | un câble électrique | « Couture » : la phrase ne parle pas d’électricité.
 ce qui ferme un vêtement | un point sur la peau | La phrase parle d’une veste, pas de la peau.
-ce qui ferme un vêtement | ce qu’on appuie | On n’appuie pas sur une veste pour l’allumer.
-ce qu’on appuie | ce qui ferme un vêtement | La phrase parle d’une télévision, pas d’un vêtement.
-ce qu’on appuie | une fleur | La phrase parle d’une télévision, pas d’un jardin.
-la fleur pas encore ouverte | ce qu’on appuie | « De rose » : la phrase parle du jardin.
+ce qui ferme un vêtement | la touche d’un appareil | On n’appuie pas sur une veste pour l’allumer.
+la touche d’un appareil | ce qui ferme un vêtement | La phrase parle d’une télévision, pas d’un vêtement.
+la touche d’un appareil | une fleur | La phrase parle d’une télévision, pas d’un jardin.
+la fleur pas encore ouverte | la touche d’un appareil | « De rose » : la phrase parle du jardin.
 la fleur pas encore ouverte | un point sur la peau | « De rose » : la phrase ne parle pas du corps.
 le plan d’un pays | un jeu | « De France, au mur » : on ne joue pas avec.
 le plan d’un pays | une lettre | « De France, au mur » : on ne l’envoie pas par la poste.
@@ -279,7 +279,6 @@ tourner | tour | « tour » est de la famille, mais ici, on cherche le verbe.
 ## O406-CE2 > La fin ajoutée
 nager | nage | « nage » est une forme conjuguée. Dis « il faut… ».
 nager | nageur | « nageur » nomme une personne : ce n’est pas un verbe.
-lente | lent | « lent » est au masculin. Regarde le mot : une lettre de plus reste avant la fin ajoutée.
 -eur | -ant | Ces lettres sont au milieu du mot, pas à la fin.
 -eur | -teur | Le mot de départ est « chant » : tu lui as pris une lettre.
 -ier | -er | Le mot de départ est « jardin » : il reste une lettre de plus après lui.
@@ -314,8 +313,6 @@ Il relie deux idées qui s’opposent. | Il remplace un nom. | C’est le rôle 
 Il relie deux idées qui s’opposent. | Il dit combien. | « cependant » ne répond pas à la question « combien ? ».
 des poêles | des poêle | Il manque la marque du pluriel.
 des poêles | des poêlent | « -ent » est la marque du pluriel d’un verbe. Ici, c’est un nom.
-un groupe de plusieurs | un verbe | On dit « parmi nous », « parmi les arbres » : ce ne sont pas des verbes.
-un groupe de plusieurs | un seul nom | On ne dit pas « parmi un arbre » : un seul ne suffit pas.
 C’est un adjectif : il s’accorde. | C’est un adverbe. | Un adverbe ne change jamais. Or on dit « une grosse boîte ».
 C’est un adjectif : il s’accorde. | C’est un mot invariable. | Un mot invariable ne change jamais. Or on dit « une grosse boîte ».
 ## O11-CE1 > Je cherche le verbe
@@ -511,8 +508,6 @@ un appareil qui mesure la chaleur | un appareil qui mesure la vitesse | « -mèt
 ## V3-CM2 > Je classe par sens
 le contraire | qu’on peut | C’est le sens du suffixe -ible, mais il y a aussi un préfixe qui change tout.
 ## V3-CP > Nom et verbe
-sourire | souffler | Souffler, c’est faire du vent avec la bouche.
-sourire | sortir | Sortir, c’est aller dehors.
 ## V306-CE2 > Le lien entre les deux sens
 C’est le vrai cou de l’animal : sens propre. | C’est une image pour dire « le haut » : sens figuré. | Une girafe a vraiment un cou : ce n’est pas une image.
 C’est le vrai cou de l’animal : sens propre. | La girafe porte une écharpe. | La phrase ne parle pas d’écharpe. Pense à l’animal.

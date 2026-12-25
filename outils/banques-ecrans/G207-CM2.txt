@@ -1,11 +1,11 @@
 == Je trouve les verbes conjugués | x | ask=Clique sur tous les verbes conjugués. | hint=Un verbe conjugué change avec le temps (hier, demain) et avec la personne.
 -- aide
-Le chat <miaule> et le chien <aboie>. | hint=Deux verbes conjugués : miaule, aboie.
-Les élèves <écoutent> pendant que la maîtresse <lit>. | hint=écoutent, lit : deux verbes conjugués.
-Le soleil <brille> mais il <fait> froid. | hint=brille, fait : deux verbes conjugués.
-Mon frère <range> sa chambre. | hint=Un seul verbe conjugué : range.
-Je <prends> mon parapluie car il <pleut>. | hint=prends, pleut : deux verbes conjugués.
-Quand la cloche <sonne>, les enfants <rentrent>. | hint=sonne, rentrent : deux verbes conjugués.
+Le chat <miaule> et le chien <aboie>. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
+Les élèves <écoutent> pendant que la maîtresse <lit>. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
+Le soleil <brille> mais il <fait> froid. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
+Mon frère <range> sa chambre. | hint=Il y a un seul verbe conjugué. Dis la phrase avec « hier » : qu’est-ce qui change ?
+Je <prends> mon parapluie car il <pleut>. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
+Quand la cloche <sonne>, les enfants <rentrent>. | hint=Il y a deux verbes conjugués. Dis la phrase avec « hier » : qu’est-ce qui change ?
 -- seul
 Le boulanger <pétrit> la pâte et il la <fait> cuire.
 Nous <partirons> quand tu <seras> prête.
@@ -96,7 +96,7 @@ Mon père va réparer la fuite. | simple | complexe
 Vous pouvez entrer. | simple | complexe
 Le chat aime dormir et il ronronne. | complexe | simple
 Les touristes souhaitent visiter le château. | simple | complexe
-J’entends chanter les oiseaux. | simple | complexe
+J’aime écouter les oiseaux. | simple | complexe
 Elle sait nager mais elle a peur de l’eau. | complexe | simple
 Nous devons partir tôt demain. | simple | complexe
 -- corrige
@@ -108,12 +108,12 @@ Elle veut sortir car le soleil brille. → complexe | ask=Pourquoi ? | « veut �
 On peut commencer. → simple | ask=Pourquoi ? | « commencer » est à l’infinitif : un seul verbe conjugué, peut. | La phrase est courte. | Il n’y a pas de nom.
 == Les propositions | ch | ask=Combien de propositions dans cette phrase ? | hint=Autant de verbes conjugués, autant de propositions.
 -- aide
-Le coq chante. | hint=Un verbe conjugué : une proposition. | 1 | 2 | 3
-Le coq chante et la ferme se réveille. | hint=chante, réveille : deux propositions. | 2 | 1 | 3
-Je me lève, je m’habille et je descends. | hint=lève, habille, descends : trois propositions. | 3 | 2 | 1
-Les enfants veulent jouer dehors. | hint=« jouer » est à l’infinitif : une proposition. | 1 | 2 | 3
-Quand tu arriveras, nous mangerons. | hint=arriveras, mangerons : deux propositions. | 2 | 1 | 3
-Le garçon que tu vois est mon voisin. | hint=vois, est : deux propositions. | 2 | 1 | 3
+Le coq chante. | hint=« chante » est le seul verbe conjugué. | 1 | 2 | 3
+Le coq chante et la ferme se réveille. | hint=Je compte les verbes conjugués : chante, réveille. | 2 | 1 | 3
+Je me lève, je m’habille et je descends. | hint=Je compte les verbes conjugués : lève, habille, descends. | 3 | 2 | 1
+Les enfants veulent jouer dehors. | hint=« jouer » est à l’infinitif : je ne le compte pas. | 1 | 2 | 3
+Quand tu arriveras, nous mangerons. | hint=Je compte les verbes conjugués : arriveras, mangerons. | 2 | 1 | 3
+Le garçon que tu vois est mon voisin. | hint=Je compte les verbes conjugués : vois, est. | 2 | 1 | 3
 -- seul
 Le chat guette la souris. | 1 | 2 | 3
 Le chat guette et la souris s’enfuit. | 2 | 1 | 3

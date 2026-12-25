@@ -108,10 +108,10 @@ une admission | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | ss est entre
 une impression | fill= | ask=Pourquoi ce nom finit-il par -ssion ? | ss est entre deux voyelles et se lit « s » : -ssion. | C’est l’écriture la plus fréquente : -tion. | Après la voyelle, un seul s se lit « z » : -sion.
 == Le verbe m’aide | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Je pense au verbe.
 -- aide
-respirer → la respira___ | hint=Un verbe en -er : -tion. | tion | sion | ssion
+respirer → la respira___ | hint=Un verbe en -er, souvent : -tion. | tion | sion | ssion
 diviser → une divi___ | hint=Diviser : s se lit « z ». | sion | tion | ssion
 émettre → une émi___ | hint=-mettre donne -mission. | ssion | tion | sion
-réparer → une répara___ | hint=Un verbe en -er : -tion. | tion | sion | ssion
+réparer → une répara___ | hint=Un verbe en -er, souvent : -tion. | tion | sion | ssion
 exploser → une explo___ | hint=Exploser : s se lit « z ». | sion | tion | ssion
 discuter → une discu___ | hint=Entre deux voyelles, ss se lit « s ». | ssion | tion | sion
 -- seul
@@ -164,7 +164,7 @@ une déci___ | sion | tion | ssion
 une divi___ | sion | tion | ssion
 une révi___ | sion | tion | ssion
 la télévi___ | sion | tion | ssion
-une percu___ | ssion | sion | tion
+une soumi___ | ssion | sion | tion
 une compre___ | ssion | sion | tion
 une suppre___ | ssion | sion | tion
 une récep___ | tion | sion | ssion

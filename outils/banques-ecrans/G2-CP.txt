@@ -39,47 +39,47 @@ Emma colle une image | fill= | un point | un point d’interrogation | une virgu
 -- aide
 Où est mon ballon ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
 Qui veut du gâteau ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
-Tu viens jouer ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
+Est-ce que tu viens ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
 Où sont mes bottes ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
 Est-ce que tu as faim ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
 Quel âge as-tu ___ | hint=Je pose une question : un point d’interrogation. | ? | . | !
 -- seul
 Qui a pris ma gomme ___ | ? | . | !
 Qui a ouvert la fenêtre ___ | ? | . | !
-Tu as vu le loup ___ | ? | . | !
+Où est le loup ___ | ? | . | !
 Où va le train ___ | ? | . | !
 Qui chante si fort ___ | ? | . | !
-Tu aimes les frites ___ | ? | . | !
+Qui aime les frites ___ | ? | . | !
 Où habite ta mamie ___ | ? | . | !
 Qui a mangé le pain ___ | ? | . | !
-Tu veux un bonbon ___ | ? | . | !
+Qui veut un bonbon ___ | ? | . | !
 Comment tu t’appelles ___ | ? | . | !
 Où est le chien ___ | ? | . | !
-Tu as fini ton dessin ___ | ? | . | !
+Est-ce que tu as fini ___ | ? | . | !
 Est-ce que la mer est froide ___ | ? | . | !
 Pourquoi tu pleures ___ | ? | . | !
-Tu as un vélo ___ | ? | . | !
+Qui a un vélo ___ | ? | . | !
 Où se cache la souris ___ | ? | . | !
 Qui a un crayon bleu ___ | ? | . | !
 Quand part le bus ___ | ? | . | !
-Tu joues avec moi ___ | ? | . | !
+Qui joue avec moi ___ | ? | . | !
 Où sont les clés ___ | ? | . | !
 -- corrige
 Qui a peur du noir | fill= | un point d’interrogation | un point | une virgule
-Tu as vu mon doudou | fill= | un point d’interrogation | un point | une virgule
+Où est mon doudou | fill= | un point d’interrogation | un point | une virgule
 Est-ce que le lapin saute | fill= | un point d’interrogation | un point | une virgule
 Où vit le hibou | fill= | un point d’interrogation | un point | une virgule
-Tu veux de l’eau | fill= | un point d’interrogation | un point | une virgule
-Tu as froid | fill= | un point d’interrogation | un point | une virgule
+Qui veut de l’eau | fill= | un point d’interrogation | un point | une virgule
+Est-ce que tu as froid | fill= | un point d’interrogation | un point | une virgule
 
 == J’ordonne | ch | ask=Laquelle donne un ordre ? | hint=Un ordre dit : « fais quelque chose ».
 -- aide
-— | hint=« Prends ton manteau. » : on demande de faire quelque chose. | Prends ton manteau. | Zoé chante une chanson.
-— | hint=« Mange ta soupe. » : on demande de faire quelque chose. | Mange ta soupe. | Le vent souffle fort.
-— | hint=« Range tes jouets. » : on demande de faire quelque chose. | Range tes jouets. | Mon frère lave la voiture.
-— | hint=« Viens ici. » : on demande de faire quelque chose. | Viens ici. | Le canard nage sur la mare.
-— | hint=« Lave tes mains. » : on demande de faire quelque chose. | Lave tes mains. | La maîtresse écrit au tableau.
-— | hint=« Assieds-toi. » : on demande de faire quelque chose. | Assieds-toi. | Le petit ours a froid.
+— | hint=On demande de faire quelque chose. | Prends ton manteau. | Zoé chante une chanson.
+— | hint=On demande de faire quelque chose. | Mange ta soupe. | Le vent souffle fort.
+— | hint=On demande de faire quelque chose. | Range tes jouets. | Mon frère lave la voiture.
+— | hint=On demande de faire quelque chose. | Viens ici. | Le canard nage sur la mare.
+— | hint=On demande de faire quelque chose. | Lave tes mains. | La maîtresse écrit au tableau.
+— | hint=On demande de faire quelque chose. | Assieds-toi. | Le petit ours a froid.
 -- seul
 — | Écoute bien. | Lina ramasse des feuilles.
 — | Donne-moi la balle. | Le coq chante le matin.

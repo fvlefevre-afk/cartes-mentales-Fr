@@ -74,29 +74,29 @@ Samedi prochain, vous ___ (monter) une tente. | fill=v | monterez | monterons | 
 
 == Être et avoir | ch | ask=Quelle forme du verbe ? | fill=v | hint=être et avoir au futur : je les connais par cœur.
 -- aide
-Demain, tu ___ (avoir) sommeil. | fill=v | hint=Avec « tu » : « auras ». | auras | aura | aurez
-Ce soir, ma sœur ___ (être) très sage. | fill=v | hint=« ma sœur », c’est « elle » : « sera ». | sera | serons | seront
-Samedi prochain, nous ___ (avoir) un nouveau cartable. | fill=v | hint=Avec « nous » : « aurons ». | aurons | aurez | auront
-Ce soir, vous ___ (être) au cinéma. | fill=v | hint=Avec « vous » : « serez ». | serez | serons | seront
-Bientôt, mes parents ___ (avoir) froid. | fill=v | hint=« mes parents », c’est « ils » : « auront ». | auront | aura | aurons
-Demain, tu ___ (avoir) peur de l’orage. | fill=v | hint=Avec « tu » : « auras ». | auras | aura | aurez
+Demain, tu ___ (avoir) sommeil. | fill=v | hint=Le sujet est « tu » : je récite le verbe avoir au futur. | auras | aura | aurez
+Ce soir, ma sœur ___ (être) très sage. | fill=v | hint=« ma sœur », c’est « elle » : je récite le verbe être au futur. | sera | serons | seront
+Samedi prochain, nous ___ (avoir) un nouveau cartable. | fill=v | hint=Le sujet est « nous » : je récite le verbe avoir au futur. | aurons | aurez | auront
+Ce soir, vous ___ (être) au cinéma. | fill=v | hint=Le sujet est « vous » : je récite le verbe être au futur. | serez | serons | seront
+Bientôt, mes parents ___ (avoir) froid. | fill=v | hint=« mes parents », c’est « ils » : je récite le verbe avoir au futur. | auront | aura | aurons
+Demain, tu ___ (avoir) peur de l’orage. | fill=v | hint=Le sujet est « tu » : je récite le verbe avoir au futur. | auras | aura | aurez
 -- seul
 Dans deux jours, le petit garçon ___ (être) à la bibliothèque. | fill=v | sera | serons | seront
 Bientôt, nous ___ (avoir) un chat noir. | fill=v | aurons | aurez | auront
 Bientôt, mes cousins ___ (avoir) mal à la tête. | fill=v | auront | aura | aurons
 Ce soir, tu ___ (avoir) un cadeau. | fill=v | auras | aura | aurez
 Samedi prochain, Jade ___ (être) au marché. | fill=v | sera | serons | seront
-La semaine prochaine, nous ___ (avoir) sommeil. | fill=v | aurons | aurez | auront
+Ce soir, nous ___ (avoir) sommeil. | fill=v | aurons | aurez | auront
 Demain, les élèves ___ (avoir) mal à la tête. | fill=v | auront | aura | aurons
 La semaine prochaine, tu ___ (avoir) un poisson rouge. | fill=v | auras | aura | aurez
 Dans deux jours, ma sœur ___ (être) en classe. | fill=v | sera | serons | seront
 Demain, vous ___ (être) sur la plage. | fill=v | serez | serons | seront
 Plus tard, mes amis ___ (avoir) une cabane. | fill=v | auront | aura | aurons
-Dans deux jours, tu ___ (avoir) froid. | fill=v | auras | aura | aurez
+Ce soir, tu ___ (avoir) froid. | fill=v | auras | aura | aurez
 Dans deux jours, Lina ___ (être) sur la plage. | fill=v | sera | serons | seront
-La semaine prochaine, nous ___ (avoir) faim. | fill=v | aurons | aurez | auront
+Ce soir, nous ___ (avoir) faim. | fill=v | aurons | aurez | auront
 Ce soir, vous ___ (être) en vacances. | fill=v | serez | serons | seront
-Dans deux jours, les filles ___ (avoir) une idée. | fill=v | auront | aura | aurons
+Bientôt, les filles ___ (avoir) une idée. | fill=v | auront | aura | aurons
 Bientôt, on ___ (être) malade. | fill=v | sera | serons | seront
 Plus tard, nous ___ (avoir) mal à la tête. | fill=v | aurons | aurez | auront
 Ce soir, vous ___ (être) dans la cour. | fill=v | serez | serons | seront
@@ -104,8 +104,8 @@ La semaine prochaine, les jumeaux ___ (avoir) un nouveau cartable. | fill=v | au
 -- corrige
 Demain, Zoé ___ (être) au cinéma. | fill=v | sera | serons | seront
 Samedi prochain, nous ___ (avoir) de la chance. | fill=v | aurons | aurez | auront
-Samedi prochain, mes sœurs ___ (avoir) faim. | fill=v | auront | aura | aurons
-La semaine prochaine, tu ___ (avoir) soif. | fill=v | auras | aura | aurez
+Ce soir, mes sœurs ___ (avoir) faim. | fill=v | auront | aura | aurons
+Ce soir, tu ___ (avoir) soif. | fill=v | auras | aura | aurez
 Samedi prochain, ma tante ___ (être) dans la cour. | fill=v | sera | serons | seront
 Ce soir, nous ___ (avoir) un poisson rouge. | fill=v | aurons | aurez | auront
 

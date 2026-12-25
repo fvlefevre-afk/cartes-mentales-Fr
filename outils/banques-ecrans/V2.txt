@@ -2,7 +2,7 @@
 -- aide
 Après la course, Hugo était épuisé : il s’est couché tout de suite. | ask=« épuisé » veut dire… | hint=Il se couche tout de suite après la course. | très fatigué | très content | très pressé
 Le chiot s’est blotti contre moi pour avoir chaud. | ask=« blotti » veut dire… | hint=Il veut avoir chaud contre moi. | serré tout contre | éloigné | caché sous le lit
-Il faisait si sombre dans la cave qu’on ne voyait rien. | ask=Quel mot m’aide à comprendre « sombre » ? | hint=Qu’est-ce qu’on ne fait pas dans la cave ? | voyait | cave | faisait
+Il faisait si sombre dans la grotte qu’on ne voyait rien. | ask=Quel mot m’aide à comprendre « sombre » ? | hint=Qu’est-ce qu’on ne fait pas dans la grotte ? | voyait | grotte | faisait
 La tempête a déraciné le vieil arbre : il est couché sur la route. | ask=« déraciné » veut dire… | hint=L’arbre est couché sur la route. | arraché avec ses racines | coupé en morceaux | peint en vert
 Léo grelotte : il a oublié son manteau et il fait très froid. | ask=« grelotte » veut dire… | hint=Il a froid sans manteau. | tremble de froid | court vite | rit fort
 La glace a fondu au soleil : il ne reste qu’une flaque. | ask=Quel mot m’aide à comprendre « fondu » ? | hint=Que reste-t-il de la glace ? | flaque | glace | reste
@@ -31,26 +31,26 @@ Notre voisin est très aimable : il nous dit toujours bonjour en souriant. | ask
 Le cartable est lourd : Zoé a du mal à le porter. | ask=« lourd » veut dire… | qui pèse beaucoup | tout neuf | très coloré
 Le clown est hilarant : toute la salle éclate de rire. | ask=« hilarant » veut dire… | très drôle | très triste | très grand
 La rivière est en crue : l’eau monte et déborde sur les champs. | ask=« en crue » veut dire… | avec beaucoup trop d’eau | gelée | à sec
-Le garçon est intrépide : il n’a peur de rien. | ask=Quel mot m’aide à comprendre « intrépide » ? | peur | garçon | rien
+Le garçon est intrépide : il n’a peur de rien. | ask=Quel mot m’aide à comprendre « intrépide » ? | peur | garçon | est
 Les feuilles mortes tourbillonnent dans le vent. | ask=« tourbillonnent » veut dire… | tournent en l’air | tombent sans bouger | brûlent
 Le magicien a escamoté la carte : elle a disparu ! | ask=« escamoté » veut dire… | fait disparaître | déchiré | montré
 
 == Un mot caché dans le mot | ch | hint=Je cherche un mot que je connais, caché dans le mot.
 -- aide
 fleuriste | ask=Quel mot connu est caché dedans ? | hint=On le cueille dans le jardin. | fleur | fleuve | feu
-poissonnier | ask=Quel mot connu est caché dedans ? | hint=Il vit dans l’eau. | poisson | pois | nier
-jardinage | ask=Quel mot connu est caché dedans ? | hint=On y fait pousser des légumes. | jardin | jar | nage
+poissonnier | ask=Quel mot connu est caché dedans ? | hint=Il vit dans l’eau. | poisson | poire | panier
+jardinage | ask=Quel mot connu est caché dedans ? | hint=On y fait pousser des légumes. | jardin | jaune | page
 lavable | ask=Que veut dire ce mot ? | hint=Le mot caché : laver. | qu’on peut laver | qui est sale | qui lave
 démonter | ask=Que veut dire ce mot ? | hint=Le mot caché : monter. | défaire ce qui était monté | monter très haut | monter encore
 nageur | ask=Que veut dire ce mot ? | hint=Le mot caché : nager. | une personne qui nage | un endroit pour nager | un poisson
 -- seul
 pianiste | ask=Quel mot connu est caché dedans ? | piano | pion | liste
-fermier | ask=Quel mot connu est caché dedans ? | ferme | fer | miel
+fermier | ask=Quel mot connu est caché dedans ? | ferme | frère | miel
 glacier | ask=Quel mot connu est caché dedans ? | glace | classe | cire
-laitier | ask=Quel mot connu est caché dedans ? | lait | tier | lai
+laitier | ask=Quel mot connu est caché dedans ? | lait | tiroir | laine
 boulangerie | ask=Quel mot connu est caché dedans ? | boulanger | boule | rire
 illisible | ask=Quel mot connu est caché dedans ? | lire | lisse | île
-nuageux | ask=Quel mot connu est caché dedans ? | nuage | nu | jeu
+nuageux | ask=Quel mot connu est caché dedans ? | nuage | nuit | jeu
 repeindre | ask=Que veut dire ce mot ? | peindre encore une fois | ne pas peindre | peindre en rouge
 imperméable | ask=Que veut dire ce mot ? | qui ne laisse pas passer l’eau | qui laisse passer l’eau | qui sèche vite
 dessinateur | ask=Que veut dire ce mot ? | une personne qui dessine | un dessin | un crayon
@@ -59,7 +59,7 @@ bricoleur | ask=Que veut dire ce mot ? | une personne qui bricole | un outil | u
 pliable | ask=Que veut dire ce mot ? | qu’on peut plier | qui est plié | qui plie
 débrancher | ask=Que veut dire ce mot ? | enlever la prise | brancher encore | casser le fil
 gentiment | ask=Que veut dire ce mot ? | de manière gentille | pas gentil | une personne gentille
-feuillage | ask=Quel mot connu est caché dedans ? | feuille | feu | âge
+feuillage | ask=Quel mot connu est caché dedans ? | feuille | fée | page
 chaton | ask=Que veut dire ce mot ? | un petit chat | un grand chat | un chapeau
 invisible | ask=Que veut dire ce mot ? | qu’on ne peut pas voir | qu’on voit bien | qui regarde
 rouler | ask=Quel mot connu est caché dedans ? | roue | rouge | rôle
@@ -76,9 +76,9 @@ dénouer | ask=Que veut dire ce mot ? | défaire un nœud | faire un nœud | ser
 -- aide
 L’oiseau picore les graines tombées par terre. | ask=« picore » veut dire… | hint=L’oiseau et les graines : que fait-il avec son bec ? | mange à petits coups de bec | chante | creuse un trou avec ses pattes
 Le skieur dévale la pente à toute vitesse. | ask=« dévale » veut dire… | hint=Une pente et la vitesse : il va vers le bas. | descend très vite | monte lentement | regarde
-Le petit garçon trottine derrière sa maman. | ask=« trottine » veut dire… | hint=Un petit garçon derrière sa maman : il avance à petits pas. | marche à petits pas rapides | dort | pleure en serrant son doudou
+Le petit garçon trottine derrière sa maman. | ask=« trottine » veut dire… | hint=Il a de petites jambes et il suit sa maman. | marche à petits pas rapides | dort | pleure en serrant son doudou
 Le feu crépite dans la cheminée. | ask=« crépite » veut dire… | hint=Le feu dans la cheminée fait un bruit. | fait de petits bruits secs | s’éteint faute de bois | fume
-La pâte gonfle dans le four. | ask=« gonfle » veut dire… | hint=La pâte du gâteau devient plus grosse. | devient plus grosse | devient plus petite | brûle
+La pâte gonfle dans le four. | ask=« gonfle » veut dire… | hint=Le gâteau monte et remplit le moule. | devient plus grosse | devient plus petite | brûle
 Le hérisson se roule en boule quand il a peur. | ask=« se roule en boule » veut dire… | hint=Il a peur : il se protège. | se met tout rond | s’enfuit | se cache dans l’eau
 -- seul
 L’enfant contemple les étoiles pendant de longues minutes. | ask=« contemple » veut dire… | regarde longtemps | compte une par une | dessine
