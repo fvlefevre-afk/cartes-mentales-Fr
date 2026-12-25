@@ -1,0 +1,424 @@
+abandonner abandonné=P abandonnée=P abandonnées=P abandonnés=P
+aboyer aboie=p13 aboient=p6 aboiera=f3 aboierai=f1 aboieras=f2 aboierez=f5 aboieront=f6 aboies=p2 aboyaient=i6 aboyais=i12 aboyait=i3 aboyiez=i5 aboyions=i4
+accompagner accompagne=p13 accompagnent=p6 accompagnes=p2
+accrocher accroche=p13 accrochent=p6 accroches=p2
+acheter achetaient=i6 achetait=i3 achetiez=i5 achetions=i4 achetons=p4 acheté=P achetée=P achetées=P achetés=P achète=p13 achètent=p6 achètes=p2
+acquérir acquirent=s6 acquis=P,s12 acquérir=I
+admirer admirent=p6 admirez=p5 admirons=p4 admiré=P admirée=P admirés=P
+adopter adoptent=p6 adopter=I adopterez=f5 adopterons=f4 adopteront=f6 adopté=P
+affamer affamé=P affamée=P affamées=P affamés=P
+affronter affronta=s3 affrontait=i3 affrontera=f3
+agiter agité=P agitée=P agitées=P agités=P
+agrandir agrandirez=f5 agrandirons=f4 agrandiront=f6
+aider aidaient=i6 aidait=i3 aide=p13 aident=p6 aider=I aidera=f3 aiderai=f1 aideras=f2 aiderez=f5 aiderons=f4 aideront=f6 aidez=p5 aidiez=i5 aidions=i4 aidons=p4 aidé=P
+aimer aime=p13 aiment=p6 aimer=I aimez=p5 aimons=p4 aimé=P aimée=P aimés=P
+aligner aligné=P alignée=P alignés=P
+aller alla=s3 allaient=i6 allais=i12 allait=i3 aller=I allez=p5 alliez=i5 allions=i4 allons=p4 allèrent=s6 allé=P allée=P allées=P allés=P ira=f3 irai=f1 irais=c12 irait=c3 iras=f2 irez=f5 irons=f4 iront=f6 va=p3 vais=p1 vas=p2 vont=p6
+allier alliez=p5 allions=p4
+allumer allume=p13 allument=p6 allumer=I allumes=p2 allumez=p5 allumons=p4 allumé=P allumée=P allumés=P
+amener amènerez=f5 amènerons=f4 amèneront=f6
+amuser amuse=p13 amusent=p6 amuses=p2
+animer animé=P animée=P animées=P
+annoncer annonce=p13 annoncent=p6 annonceront=f6 annonces=p2 annoncèrent=s6 annonçaient=i6
+apparaître apparu=P apparue=P apparues=P apparus=P,s12
+appeler appelai=s1 appelais=i12 appelait=i3 appeler=I appelez=p5 appelions=i4 appelle=p13 appellent=p6 appellerai=f1 appellerons=f4 appelles=p2 appelons=p4 appelé=P appelée=P appelées=P appelés=P
+applaudir applaudi=P applaudir=I applaudira=f3 applaudirent=s6 applaudirez=f5 applaudiront=f6 applaudis=P,p12,s12 applaudissaient=i6 applaudissait=i3 applaudissent=p6 applaudissez=p5 applaudissiez=i5 applaudissions=i4 applaudissons=p4 applaudit=p3,s3
+apporter apportaient=i6 apportait=i3 apporte=p13 apportent=p6 apporter=I apportera=f3 apporterai=f1 apporteras=f2 apporterez=f5 apporterons=f4 apporteront=f6 apportes=p2 apportez=p5 apportiez=i5 apportions=i4 apportons=p4 apporté=P
+apprendre apprenais=i12 apprenait=i3 apprend=p3 apprendra=f3 apprendrai=f1 apprendras=f2 apprendre=I apprendrez=f5 apprendrons=f4 apprendront=f6 apprends=p12 apprenions=i4 apprennent=p6 appris=P,s12 apprise=P apprises=P
+appuyer appuie=p13 appuient=p6 appuiera=f3 appuierai=f1 appuieras=f2 appuierez=f5 appuierons=f4 appuieront=f6 appuies=p2 appuyais=i12 appuyait=i3 appuyiez=i5
+arranger arrangeons=p4 arrangez=p5
+arriver arrivaient=i6 arrivais=i12 arrivait=i3 arrive=p13 arrivent=p6 arriver=I arrivera=f3 arriverai=f1 arriveras=f2 arriveront=f6 arrives=p2 arrivez=p5 arrivions=i4 arrivons=p4 arrivèrent=s6 arrivé=P arrivée=P arrivées=P arrivés=P
+arroser arrosaient=i6 arrosait=i3 arrose=p13 arrosent=p6 arroser=I arrosera=f3 arroserai=f1 arroseras=f2 arroserez=f5 arroserons=f4 arroseront=f6 arroses=p2 arrosez=p5 arrosiez=i5 arrosions=i4 arrosons=p4 arrosé=P
+arrêter arrêté=P arrêtée=P arrêtés=P
+asseoir assirent=s6 assis=P,s12 assise=P assises=P
+attacher attache=p13 attachez=p5 attachons=p4
+attendre attend=p3 attendent=p6 attendez=p5 attendons=p4 attends=p12 attendu=P attendues=P attendus=P
+atterrir atterrira=f3 atterrirai=f1 atterriras=f2 atterris=P,p12,s12 atterrissent=p6 atterrissez=p5 atterrit=p3,s3
+attraper attrapa=s3 attrapait=i3 attrape=p13 attrapent=p6 attraper=I attrapera=f3 attraperez=f5 attraperons=f4 attraperont=f6 attrapes=p2 attrapez=p5 attrapé=P
+avancer avance=p13 avancent=p6 avances=p2 avancez=p5 avançaient=i6 avançais=i12 avançait=i3 avançons=p4
+avoir a=p3 ai=p1 as=p2 aura=f3 aurai=f1 auras=f2 aurez=f5 aurons=f4 auront=f6 avaient=i6 avais=i12 avait=i3 avez=p5 aviez=i5 avions=i4 avoir=I avons=p4 eu=P eurent=s6 eus=P,s12 eut=s3 eûmes=s4 eûtes=s5 ont=p6
+bagarrer bagarré=P bagarrée=P bagarrés=P
+balancer balancé=P balancée=P balancés=P
+balayer balayaient=i6 balayer=I balayez=p5 balayiez=i5 balayions=i4 balayons=p4
+bercer berce=p13 bercent=p6 berces=p2
+beurrer beurrer=I beurré=P
+blanchir blanchissais=i12 blanchissait=i3 blanchissions=i4
+blesser blessé=P blessée=P blessées=P blessés=P
+bloquer bloque=p13 bloquent=p6 bloquons=p4 bloqué=P bloquée=P bloqués=P
+boire bois=p12 boit=p3 boivent=p6 bu=P bue=P bus=P,s12 buvons=p4
+bondir bondirent=s6 bondissaient=i6 bondit=p3,s3
+bouger bouge=p13 bougeaient=i6 bougeais=i12 bougeait=i3 bougent=p6 bougeons=p4 bouger=I bouges=p2 bougez=p5
+bourdonner bourdonne=p13 bourdonnent=p6
+boutonner boutonner=I boutonnez=p5 boutonné=P
+boxer boxe=p13 boxer=I
+brandir brandirent=s6 brandissait=i3 brandit=p3,s3
+bricoler bricole=p13 bricoler=I
+briller brille=p13 brillent=p6 briller=I brillera=f3 brillerez=f5 brilleront=f6 brilles=p2 brillez=p5 brillons=p4
+brosser brossaient=i6 brossais=i12 brossait=i3 brosse=p13 brossent=p6 brosser=I brosserai=f1 brosseras=f2 brosserez=f5 brosserons=f4 brosseront=f6 brosses=p2 brossez=p5 brossiez=i5 brossions=i4 brossons=p4 brossé=P brossée=P brossés=P
+brouter broute=p13 broutent=p6 broutes=p2 broutez=p5 broutons=p4
+brunir bruni=P brunir=I brunissent=p6
+brûler brûlé=P brûlée=P brûlées=P
+butiner butine=p13 butinent=p6 butines=p2
+bâtir bâti=P bâtiraient=c6 bâtirent=s6 bâtissaient=i6 bâtissait=i3 bâtissent=p6 bâtissez=p5 bâtissiez=i5 bâtissions=i4 bâtissons=p4 bâtit=p3,s3
+bêcher bêchera=f3 bêcherai=f1 bêcheras=f2
+cacher cachaient=i6 cache=p13 cachent=p6 cacher=I cacherai=f1 cacheras=f2 cacheront=f6 caches=p2 cachez=p5 cachiez=i5 cachions=i4 cachons=p4 cachèrent=s6 caché=P cachée=P cachées=P cachés=P
+camper campe=p13 camper=I camperez=f5 camperons=f4 camperont=f6
+caresser caressaient=i6 caressais=i12 caresse=p13 caressent=p6 caresser=I caressera=f3 caresserai=f1 caresseras=f2 caresserez=f5 caresserons=f4 caresseront=f6 caresses=p2 caressez=p5 caressiez=i5 caressions=i4 caressons=p4 caressé=P
+casser casser=I cassez=p5 cassé=P cassée=P cassées=P cassés=P
+changer change=p13 changeaient=i6 changeais=i12 changent=p6 changeons=p4 changes=p2 changez=p5 changiez=i5 changions=i4
+chanter chanta=s3 chantaient=i6 chantais=i12 chantait=i3 chante=p13 chantent=p6 chanter=I chanterai=f1 chanterons=f4 chanteront=f6 chantes=p2 chantez=p5 chantiez=i5 chantons=p4 chantèrent=s6 chanté=P chantées=P chantés=P
+charger charge=p13 chargeais=i12 charger=I charges=p2
+chasser chasse=p13 chassent=p6 chasser=I chasses=p2
+chauffer chauffé=P chauffée=P chauffés=P
+chercher cherchaient=i6 cherchait=i3 cherche=p13 cherchent=p6 chercher=I cherchera=f3 chercherai=f1 chercherez=f5 chercherons=f4 chercheront=f6 cherches=p2 cherchez=p5 cherchions=i4 cherchons=p4 cherché=P
+choisir choisi=P choisir=I choisirais=c12 choisirent=s6 choisirez=f5 choisiriez=c5 choisirons=f4 choisiront=f6 choisis=P,p12,s12 choisissais=i12 choisissait=i3 choisissent=p6 choisissez=p5 choisissiez=i5 choisissions=i4 choisissons=p4 choisit=p3,s3
+circuler circule=p13 circulent=p6 circules=p2
+cirer cirent=p6 cirez=p5 cirons=p4
+coasser coasse=p13 coassent=p6
+coiffer coiffe=p13 coiffer=I coiffé=P coiffée=P coiffés=P
+collectionner collectionnais=i12 collectionnait=i3 collectionnent=p6 collectionnez=p5 collectionnions=i4 collectionnons=p4
+coller collaient=i6 collait=i3 colle=p13 collent=p6 coller=I collera=f3 collerez=f5 collerons=f4 colleront=f6 colles=p2 collez=p5 colliez=i5 collions=i4 collons=p4 collé=P
+colorier colorie=p13 colorient=p6 coloriera=f3 colorierai=f1 colorieras=f2 colories=p2 colorié=P coloriée=P coloriés=P
+commander commander=I commandez=p5 commandé=P
+commencer commence=p13 commencent=p6 commences=p2 commencé=P
+compléter complète=p13 complètent=p6 complétez=p5
+comprendre comprendra=f3 comprendrai=f1 comprendras=f2 comprendre=I comprendrez=f5 comprendrons=f4 comprendront=f6 comprennent=p6 compris=P,s12 comprise=P comprises=P
+compter compta=s3 comptaient=i6 comptais=i12 comptait=i3 compte=p13 comptent=p6 compter=I comptera=f3 compteras=f2 compterez=f5 compterons=f4 compteront=f6 comptes=p2 comptez=p5 comptions=i4 comptons=p4 compté=P
+conduire conduis=p12 conduisent=p6 conduit=P,p3
+confier confie=p13 confient=p6
+connaître connaître=I connu=P
+consoler console=p13 consolent=p6 consoles=p2
+construire construis=p12 construisent=p6 construisez=p5 construisons=p4 construit=P,p3 construite=P construites=P construits=P
+contenir contenir=I contenu=P
+continuer continuais=i12 continuas=s2 continuera=f3 continuerai=f1 continueras=f2
+copier copient=p6 copiera=f3 copierez=f5 copierons=f4 copieront=f6 copiez=p5 copiiez=i5 copiions=i4 copions=p4
+corriger corrigent=p6 corriger=I corrigera=f3 corrigerai=f1 corrigeras=f2 corrigé=P corrigées=P corrigés=P
+coucher couché=P couchée=P couchés=P
+coudre cousu=P cousue=P cousues=P
+couler coule=p13 coulent=p6 coules=p2
+couper coupaient=i6 coupais=i12 coupait=i3 coupe=p13 coupent=p6 couper=I couperez=f5 couperons=f4 couperont=f6 coupes=p2 coupez=p5 coupions=i4 coupons=p4 coupé=P coupée=P coupées=P coupés=P
+courir couraient=i6 courait=i3 courent=p6 courez=p5 courir=I courons=p4 cours=p12 court=p3 coururent=s6 courut=s3
+craquer craque=p13 craquent=p6 craques=p2
+crever crevé=P
+crier criaient=i6 criais=i12 criait=i3 crie=p13 crient=p6 crier=I criera=f3 crierez=f5 crieront=f6 cries=p2 criez=p5 crions=p4 crièrent=s6 crié=P
+croquer croqué=P croquée=P croqués=P
+crépiter crépite=p13 crépitent=p6
+cueillir cueille=p13 cueillent=p6 cueillez=p5 cueilli=P cueillies=P cueillis=P,s12 cueillons=p4
+cuire cuisent=p6 cuit=P,p3 cuite=P cuits=P
+cuisiner cuisinaient=i6 cuisinait=i3 cuisine=p13 cuisinent=p6 cuisiner=I cuisinera=f3 cuisinerez=f5 cuisinerons=f4 cuisineront=f6 cuisines=p2 cuisinez=p5 cuisinions=i4 cuisinons=p4 cuisiné=P cuisinée=P cuisinés=P
+cultiver cultivaient=i6 cultivait=i3 cultiviez=i5
+céder cèdent=p6 cèdes=p2
+célébrer célèbrent=p6 célébrez=p5
+danser dansaient=i6 dansais=i12 dansait=i3 danse=p13 dansent=p6 danser=I dansera=f3 danserons=f4 danseront=f6 dansez=p5 dansiez=i5 dansions=i4 dansons=p4 dansèrent=s6 dansé=P
+descendre descendu=P descendue=P descendues=P descendus=P
+dessiner dessinaient=i6 dessinais=i12 dessinait=i3 dessine=p13 dessinent=p6 dessiner=I dessinera=f3 dessinerai=f1 dessineras=f2 dessinerez=f5 dessinerons=f4 dessineront=f6 dessines=p2 dessinez=p5 dessiniez=i5 dessinions=i4 dessinons=p4 dessiné=P
+devenir devenu=P
+devoir devons=p4 dois=p12 doit=p3 doivent=p6
+dire dira=f3 dirai=f1 diraient=c6 diras=f2 dire=I dirent=s6 direz=f5 dirons=f4 diront=f6 dis=p12,s12 disaient=i6 disais=i12 disait=i3 disent=p6 disiez=i5 disions=i4 disons=p4 dit=P,p3,s3 dites=P,p5 dîtes=s5
+diriger dirige=p13 dirigeaient=i6 dirigeais=i12 dirigeait=i3 dirigent=p6 diriges=p2
+disperser dispersé=P dispersée=P dispersés=P
+disputer disputé=P disputées=P disputés=P
+distribuer distribuais=i12 distribuait=i3 distribuent=p6 distribuerez=f5 distribuerons=f4 distribueront=f6 distribuez=p5 distribuions=i4 distribuons=p4
+donner donnaient=i6 donnais=i12 donnait=i3 donne=p13 donnent=p6 donner=I donnera=f3 donnerai=f1 donneras=f2 donnerez=f5 donnerons=f4 donneront=f6 donnes=p2 donnez=p5 donniez=i5 donnions=i4 donnons=p4 donné=P
+dorer dorer=I doré=P dorée=P dorés=P
+dormir dorment=p6 dormir=I dormons=p4 dors=p12 dort=p3
+doucher douché=P douchées=P douchés=P
+déballer déballé=P
+débarrasser débarrassent=p6 débarrasser=I débarrasserez=f5 débarrasserons=f4 débarrasseront=f6 débarrassez=p5 débarrassons=p4 débarrassé=P
+déboucher déboucher=I débouché=P
+déchirer déchira=s3 déchirait=i3 déchirera=f3 déchiré=P déchirée=P déchirés=P
+décorer décore=p13 décorent=p6 décorer=I décorera=f3 décorerai=f1 décoreras=f2 décorerez=f5 décorerons=f4 décoreront=f6 décores=p2 décorez=p5 décorons=p4 décoré=P décorée=P décorés=P
+découper découpaient=i6 découpais=i12 découpait=i3 découpe=p13 découpent=p6 découpera=f3 découperas=f2 découperez=f5 découperons=f4 découperont=f6 découpes=p2 découpez=p5 découpiez=i5 découpions=i4 découpons=p4 découpé=P découpées=P découpés=P
+déjeuner déjeunaient=i6 déjeune=p13 déjeunent=p6 déjeuniez=i5 déjeunions=i4 déjeunons=p4
+déménager déménageaient=i6 déménagera=f3 déménagerai=f1 déménageras=f2 déménagiez=i5 déménagions=i4
+déplacer déplacez=p5 déplaçons=p4
+dépêcher dépêché=P dépêchée=P dépêchées=P dépêchés=P
+détester détestais=i12 détestait=i3 détester=I détestiez=i5 détesté=P
+déverrouiller déverrouillé=P
+dîner dîne=p13 dînent=p6 dîner=I dînez=p5 dînons=p4 dîné=P
+effacer effacez=p5 effaçons=p4
+emballer emballé=P emballées=P emballés=P
+embrasser embrassa=s3 embrassait=i3 embrasse=p13 embrassent=p6 embrasser=I embrassera=f3 embrasses=p2 embrassé=P
+emmener emmenais=i12 emmenait=i3 emmeniez=i5 emmenions=i4 emmenons=p4 emmène=p13 emmènent=p6 emmènera=f3 emmènerai=f1 emmèneras=f2 emmènerez=f5 emmèneront=f6
+employer emploie=p13 emploient=p6 emploierez=f5 emploierons=f4 emploieront=f6 employez=p5 employiez=i5
+emporter emportais=i12 emportait=i3 emporte=p13 emportent=p6 emportes=p2 emportiez=i5
+endormir endormi=P endormie=P endormies=P endormis=P,s12
+enfiler enfilera=f3 enfilerai=f1 enfileras=f2
+enlever enlevaient=i6 enlevais=i12 enlevait=i3 enlevez=p5 enleviez=i5 enlevions=i4 enlevons=p4 enlève=p13 enlèvent=p6 enlèvera=f3 enlèverai=f1 enlèveras=f2 enlèves=p2
+ennuyer ennuie=p13 ennuies=p2
+entrer entre=p13 entrent=p6 entrera=f3 entreras=f2 entreront=f6 entres=p2 entrez=p5 entrons=p4 entré=P entrée=P entrées=P entrés=P
+envahir envahirent=s6 envahissaient=i6 envahissait=i3 envahissiez=i5 envahit=p3,s3
+envoyer enverra=f3 envoie=p13 envoient=p6 envoies=p2 envoyaient=i6 envoyais=i12 envoyait=i3 envoyer=I envoyez=p5 envoyiez=i5 envoyions=i4 envoyons=p4 envoyé=P envoyée=P envoyés=P
+escalader escaladaient=i6 escalade=p13 escaladent=p6 escaladeront=f6 escaladez=p5 escaladèrent=s6
+espérer espère=p13 espèrent=p6
+essuyer essuie=p13 essuient=p6 essuies=p2 essuyions=i4 essuyons=p4 essuyé=P essuyée=P essuyées=P
+explorer explorerons=f4 explorions=i4 explorâmes=s4
+fabriquer fabriquais=i12 fabriquait=i3 fabrique=p13 fabriquent=p6 fabriquer=I fabriquera=f3 fabriquerai=f1 fabriqueras=f2 fabriquerez=f5 fabriquerons=f4 fabriqueront=f6 fabriques=p2 fabriquez=p5 fabriquions=i4 fabriquons=p4 fabriqué=P
+faire faire=I fais=p12 faisaient=i6 faisais=i12 faisait=i3 faisiez=i5 faisions=i4 faisons=p4 fait=P,p3 faite=P faites=P,p5 faits=P fera=f3 ferai=f1 ferais=c12 feras=f2 ferez=f5 ferons=f4 feront=f6 firent=s6 fit=s3 font=p6
+faner fane=p13 fanent=p6 fanes=p2 fané=P fanée=P fanées=P fanés=P
+fatiguer fatigué=P fatiguée=P fatiguées=P fatigués=P
+fermer fermai=s1 fermaient=i6 fermais=i12 fermait=i3 ferme=p13 ferment=p6 fermer=I fermera=f3 fermerai=f1 fermeras=f2 fermerez=f5 fermerons=f4 fermeront=f6 fermes=p2 fermez=p5 fermiez=i5 fermions=i4 fermons=p4 fermé=P fermée=P fermées=P fermés=P
+feuilleter feuilletterai=f1 feuilletteras=f2 feuilletteront=f6
+ficeler ficelez=p5 ficellent=p6
+figurer figure=p13 figuré=P
+filmer filmé=P
+finir fini=P finies=P finiraient=c6 finirait=c3 finirent=s6 finis=P,p12,s12 finissaient=i6 finissait=i3 finissent=p6 finissez=p5 finissons=p4 finit=p3,s3
+fleurir fleurie=P fleuries=P fleurira=f3 fleurirent=s6 fleurirez=f5 fleuriront=f6 fleuris=P,p12,s12 fleurissaient=i6 fleurissait=i3 fleurissent=p6 fleurissiez=i5 fleurissons=p4 fleurit=p3,s3
+flotter flotte=p13 flottent=p6 flottes=p2
+fonctionner fonctionné=P
+fondre fondu=P fondue=P fondues=P
+forcer forcez=p5 forçons=p4
+franchir franchirent=s6 franchissaient=i6 franchit=p3,s3
+frapper frappa=s3 frappait=i3 frappe=p13 frappent=p6 frappes=p2 frappons=p4 frappèrent=s6 frappé=P
+fredonner fredonne=p13 fredonnent=p6 fredonnes=p2
+freiner freine=p13 freinent=p6 freines=p2
+frire frire=I frite=P
+fumer fume=p13 fument=p6 fumez=p5 fumons=p4
+fâcher fâché=P fâchée=P fâchées=P
+féliciter félicite=p13 félicitent=p6
+fêter fêterai=f1 fêteras=f2 fêteront=f6 fêtes=p2 fêté=P
+gagner gagne=p13 gagnent=p6 gagner=I gagnera=f3 gagnerai=f1 gagneras=f2 gagnes=p2 gagnons=p4 gagné=P gagnées=P gagnés=P
+galoper galope=p13 galopent=p6 galopes=p2 galopez=p5 galopons=p4
+garder gardaient=i6 gardais=i12 gardait=i3 garde=p13 gardent=p6 garderai=f1 garderas=f2 garderez=f5 garderons=f4 garderont=f6 gardes=p2 gardez=p5 gardiez=i5 gardions=i4 gardons=p4 gardé=P
+garer gare=p13 garent=p6 garer=I gares=p2 garez=p5 garons=p4 garé=P
+garnir garnis=P,p12,s12 garnissent=p6 garnissez=p5 garnissons=p4 garnit=p3,s3
+geler gelaient=i6 gelais=i12 gelait=i3 gèle=p13 gèlent=p6 gèlera=f3 gèlerai=f1 gèleras=f2 gèlerez=f5 gèleront=f6
+glisser glissaient=i6 glisse=p13 glissent=p6 glissera=f3 glisserez=f5 glisseront=f6 glissez=p5 glissiez=i5 glissions=i4 glissons=p4
+gonfler gonflaient=i6 gonflais=i12 gonflait=i3 gonfle=p13 gonflent=p6 gonflera=f3 gonfleras=f2 gonflerez=f5 gonflerons=f4 gonfleront=f6 gonfles=p2 gonflez=p5 gonfliez=i5 gonflions=i4 gonflons=p4 gonflé=P gonflées=P gonflés=P
+goûter goûtai=s1 goûtaient=i6 goûtais=i12 goûtait=i3 goûte=p13 goûtent=p6 goûter=I goûtera=f3 goûterai=f1 goûterez=f5 goûterons=f4 goûteront=f6 goûtes=p2 goûtez=p5 goûtiez=i5 goûtions=i4 goûtons=p4 goûté=P goûtées=P goûtés=P
+grandir grandirent=s6 grandis=P,p12,s12 grandissais=i12 grandissait=i3 grandissent=p6 grandissez=p5 grandissiez=i5 grandissons=p4 grandit=p3,s3
+gratter gratte=p13 grattent=p6 grattes=p2 grattez=p5 grattons=p4 gratté=P grattée=P grattés=P
+gravir gravirent=s6 gravissait=i3 gravit=p3,s3
+grignoter grignote=p13 grignotent=p6 grignotes=p2
+grimper grimpais=i12 grimpait=i3 grimpe=p13 grimpent=p6 grimper=I grimperons=f4 grimpes=p2 grimpez=p5 grimpions=i4 grimpons=p4 grimpâmes=s4
+grincer grince=p13 grincent=p6 grinces=p2
+grogner grogne=p13 grognent=p6 grognes=p2
+grossir grossi=P grossir=I grossira=f3 grossirai=f1 grossiras=f2 grossissent=p6
+guetter guette=p13 guettent=p6 guettes=p2
+guérir guérira=f3 guérirai=f1 guériras=f2 guéris=P,p12,s12 guérissais=i12 guérissait=i3 guérissent=p6 guérissions=i4 guérit=p3,s3
+gâter gâte=p13 gâtent=p6
+habiller habillé=P habillée=P habillées=P
+habiter habitaient=i6 habitait=i3 habite=p13 habitent=p6 habiter=I habitera=f3 habiterez=f5 habiteront=f6 habites=p2 habitiez=i5 habitions=i4 habitons=p4
+hurler hurla=s3 hurlaient=i6 hurle=p13 hurlent=p6 hurleront=f6 hurles=p2 hurlèrent=s6
+inventer inventent=p6 inventez=p5 inventons=p4
+inviter invite=p13 invitent=p6 inviter=I invitera=f3 inviterai=f1 inviteras=f2 inviterez=f5 inviterons=f4 inviteront=f6 invitez=p5 invitiez=i5 invitons=p4 invité=P invitées=P invités=P
+jaunir jaunira=f3 jaunirent=s6 jaunirez=f5 jauniront=f6 jaunis=P,p12,s12 jaunissaient=i6 jaunissent=p6 jaunissez=p5 jaunit=p3,s3
+jeter jetais=i12 jetait=i3 jetez=p5 jetiez=i5 jetions=i4 jetons=p4 jettent=p6 jettera=f3 jetterez=f5 jetterons=f4 jetteront=f6
+jongler jongle=p13 jongler=I
+jouer joua=s3 jouaient=i6 jouais=i12 jouait=i3 joue=p13 jouent=p6 jouer=I jouera=f3 jouerai=f1 jouerez=f5 jouerons=f4 joueront=f6 joues=p2 jouez=p5 jouiez=i5 jouions=i4 jouons=p4 jouèrent=s6 joué=P jouées=P joués=P
+labourer labouraient=i6 labourent=p6 laboureront=f6
+lacer lacer=I lacez=p5 lacé=P
+lancer lance=p13 lancent=p6 lanceras=f2 lances=p2 lancez=p5 lanciez=i5 lancions=i4 lançaient=i6 lançais=i12 lançait=i3 lanças=s2 lançons=p4
+laver lavaient=i6 lavais=i12 lavait=i3 lave=p13 lavent=p6 laver=I lavera=f3 laverai=f1 laveras=f2 laverons=f4 laveront=f6 laves=p2 lavez=p5 laviez=i5 lavions=i4 lavons=p4 lavé=P lavée=P lavées=P lavés=P
+lever leva=s3 levait=i3 levons=p4 lève=p13 lèvent=p6 lèvera=f3
+lire lis=p12 lisent=p6 lisez=p5 lisons=p4 lit=p3 lu=P lue=P lus=P,s12
+livrer livre=p13 livrer=I
+loger logeaient=i6 logiez=i5 logions=i4
+louer louent=p6 louer=I loueront=f6 louez=p5 loué=P
+lécher lèche=p13 lèchent=p6 lèches=p2
+manger mange=p13 mangent=p6 mangeons=p4 manger=I mangera=f3 mangerez=f5 mangerons=f4 mangeront=f6 manges=p2 mangez=p5 mangé=P mangées=P mangés=P
+manquer manqué=P
+maquiller maquillé=P maquillée=P maquillées=P
+marcher marchaient=i6 marchais=i12 marche=p13 marchent=p6 marcher=I marchera=f3 marcherai=f1 marcheras=f2 marcherez=f5 marcherons=f4 marcheront=f6 marches=p2 marchez=p5 marchiez=i5 marchions=i4 marchons=p4 marchèrent=s6 marché=P
+marquer marque=p13 marquent=p6 marquez=p5 marqué=P
+mener menais=i12 menait=i3 menez=p5 menions=i4 mène=p13 mènent=p6 mènerai=f1 mèneras=f2 mèneront=f6
+mettre met=p3 mets=p12 mettent=p6 mettez=p5 mettons=p4 mis=P,s12 mise=P mises=P
+miauler miaule=p13 miaulent=p6 miaulez=p5
+monter monte=p13 montent=p6 monter=I montera=f3 monterai=f1 monteras=f2 monterez=f5 monterons=f4 monteront=f6 montez=p5 montons=p4 monté=P montée=P montées=P montés=P
+montrer montre=p13 montrent=p6 montres=p2 montrez=p5 montrons=p4
+mouiller mouiller=I mouillé=P mouillées=P mouillés=P
+mourir mort=P mourir=I mourut=s3
+mélanger mélangeaient=i6 mélangent=p6 mélangeons=p4 mélangez=p5
+mûrir mûri=P mûrir=I mûrira=f3 mûrirent=s6 mûrirez=f5 mûriront=f6 mûrissaient=i6 mûrissait=i3 mûrissent=p6 mûrissez=p5 mûrissiez=i5 mûrit=p3,s3
+nager nage=p13 nagea=s3 nageaient=i6 nageais=i12 nageait=i3 nagent=p6 nageons=p4 nager=I nagera=f3 nages=p2 nagez=p5 nagiez=i5 nagions=i4 nagé=P
+naviguer navigue=p13 naviguent=p6 navigues=p2
+naître naquirent=s6 naître=I né=P née=P nées=P nés=P
+nettoyer nettoie=p13 nettoient=p6 nettoiera=f3 nettoierai=f1 nettoieras=f2 nettoierez=f5 nettoierons=f4 nettoieront=f6 nettoies=p2 nettoyaient=i6 nettoyais=i12 nettoyait=i3 nettoyer=I nettoyez=p5 nettoyiez=i5 nettoyions=i4 nettoyons=p4 nettoyé=P nettoyées=P nettoyés=P
+noircir noircis=P,p12,s12 noircissent=p6 noircit=p3,s3
+nouer nouais=i12 noue=p13 nouent=p6 nouer=I nouerai=f1 noueras=f2 noueront=f6 noues=p2 noué=P
+nourrir nourri=P nourries=P nourrir=I nourrirai=f1 nourriras=f2 nourrirent=s6 nourrirez=f5 nourrirons=f4 nourriront=f6 nourris=P,p12,s12 nourrissaient=i6 nourrissais=i12 nourrissait=i3 nourrissent=p6 nourrissez=p5 nourrissiez=i5 nourrissions=i4 nourrit=p3,s3
+observer observaient=i6 observait=i3 observe=p13 observent=p6 observes=p2 observiez=i5
+obtenir obtenu=P
+obéir obéi=P obéir=I obéira=f3 obéirai=f1 obéirait=c3 obéiras=f2 obéirent=s6 obéis=P,p12,s12 obéissaient=i6 obéissais=i12 obéissait=i3 obéissent=p6 obéissez=p5 obéissions=i4 obéissons=p4 obéit=p3,s3
+organiser organisa=s3 organisait=i3 organise=p13 organisent=p6 organiser=I organisera=f3 organises=p2 organisez=p5 organisons=p4 organisé=P
+oublier oubliaient=i6 oubliais=i12 oubliait=i3 oublient=p6 oublier=I oubliera=f3 oublierai=f1 oublieras=f2 oubliez=p5 oubliiez=i5 oubliions=i4 oublions=p4 oublié=P
+ouvrir ouvert=P ouverte=P ouvertes=P ouverts=P ouvre=p13 ouvrent=p6 ouvres=p2 ouvrez=p5 ouvrir=I ouvrons=p4
+paraître parais=p12 paraissent=p6 paraît=p3
+parfumer parfumé=P parfumée=P parfumés=P
+parler parlaient=i6 parlais=i12 parlait=i3 parle=p13 parlent=p6 parler=I parlera=f3 parleras=f2 parlerez=f5 parlerons=f4 parleront=f6 parles=p2 parlez=p5 parliez=i5 parlions=i4 parlons=p4 parlé=P
+partager partage=p13 partageaient=i6 partageais=i12 partageait=i3 partagent=p6 partageons=p4 partager=I partagerez=f5 partagerons=f4 partageront=f6 partages=p2 partagez=p5 partagiez=i5 partagions=i4 partagé=P partagées=P partagés=P
+participer participaient=i6 participiez=i5 participions=i4
+partir part=p3 partaient=i6 partent=p6 partez=p5 parti=P partie=P parties=P partir=I partirent=s6 partis=P,s12 partit=s3 partons=p4
+passer passais=i12 passait=i3 passe=p13 passent=p6 passes=p2 passez=p5 passions=i4 passons=p4 passé=P passée=P passées=P passés=P
+patauger pataugeaient=i6 pataugeais=i12 pataugeait=i3
+patiner patine=p13 patinent=p6 patiner=I patinez=p5 patinons=p4
+payer payaient=i6 payait=i3 payiez=i5
+peigner peignaient=i6 peignais=i12 peignait=i3 peigne=p13 peignent=p6 peignera=f3 peignerai=f1 peigneras=f2 peignerons=f4 peigneront=f6 peigniez=i5 peignions=i4 peigné=P peignée=P peignés=P
+peindre peignaient=i6 peignais=i12 peignait=i3 peignent=p6 peigniez=i5 peignions=i4 peindre=I peint=P,p3 peinte=P peintes=P
+pendre pend=p3 pendent=p6 pends=p12
+percher perché=P perchée=P perchées=P
+perdre perdre=I perdu=P perdue=P perdues=P perdus=P
+peser pesaient=i6 pesais=i12 pesait=i3 pesiez=i5 pesions=i4 pèse=p13 pèsent=p6 pèserez=f5 pèserons=f4 pèseront=f6 pèses=p2
+piailler piaille=p13 piaillent=p6
+picorer picore=p13 picorent=p6 picores=p2 picorons=p4 picoré=P picorées=P picorés=P
+piloter pilotera=f3 piloterai=f1 piloteras=f2
+placer plaçaient=i6 plaçais=i12 plaçait=i3
+planter plantaient=i6 plantais=i12 plantait=i3 plante=p13 plantent=p6 planter=I plantera=f3 planterez=f5 planterons=f4 planteront=f6 plantes=p2 plantez=p5 plantiez=i5 plantions=i4 plantons=p4 planté=P
+pleurer pleurais=i12 pleurait=i3 pleure=p13 pleurent=p6 pleurer=I pleures=p2 pleurez=p5 pleuriez=i5 pleurons=p4
+plier plie=p13 plient=p6 pliera=f3 plierai=f1 plieras=f2 plies=p2 pliez=p5 plions=p4
+plonger plonge=p13 plongent=p6 plongeons=p4 plonger=I plongez=p5
+pondre pond=p3 pondent=p6 ponds=p12
+porter portaient=i6 portais=i12 portait=i3 porte=p13 portent=p6 porter=I portera=f3 porterai=f1 porteras=f2 porterez=f5 porterons=f4 porteront=f6 portes=p2 portez=p5 portiez=i5 portions=i4 portons=p4 porté=P
+poser pose=p13 posera=f3 poserai=f1 poseras=f2 poserons=f4 poseront=f6 poses=p2 posez=p5 posé=P posée=P posés=P
+posséder possède=p13 possèdent=p6
+poster poste=p13 postent=p6 poster=I postes=p2 posté=P postées=P postés=P
+pousser poussa=s3 poussaient=i6 poussais=i12 poussait=i3 poussas=s2 pousse=p13 poussent=p6 pousser=I pousseras=f2 pousserez=f5 pousserons=f4 pousseront=f6 pousses=p2 poussez=p5 poussiez=i5 poussions=i4 poussons=p4 poussèrent=s6 poussé=P
+pouvoir peut=p3 peuvent=p6 peux=p12 pourra=f3 pourrai=f1 pourraient=c6 pourrais=c12 pourras=f2 pourrez=f5 pourriez=c5 pourrons=f4 pourront=f6 pouvaient=i6 pouvais=i12 pouvait=i3 pouvez=p5 pouviez=i5 pouvions=i4 pouvoir=I pouvons=p4 pu=P purent=s6 pus=P put=s3
+pratiquer pratiquaient=i6 pratiquiez=i5 pratiquions=i4
+prendre prenaient=i6 prenais=i12 prenait=i3 prend=p3 prendra=f3 prendrai=f1 prendras=f2 prendre=I prendrez=f5 prendrons=f4 prendront=f6 prends=p12 prenez=p5 preniez=i5 prenions=i4 prennent=p6 prenons=p4 prirent=s6 pris=P,s12 prise=P prises=P prit=s3
+promener promenaient=i6 promenais=i12 promenait=i3 promener=I promenez=p5 promeniez=i5 promenions=i4 promenons=p4 promené=P promenée=P promenées=P promenés=P promène=p13 promènent=p6 promènera=f3 promènerai=f1 promèneras=f2 promèneront=f6 promènes=p2
+prononcer prononcez=p5 prononçons=p4
+proposer propose=p13 proposent=p6
+protéger protège=p13 protègent=p6 protèges=p2 protégeons=p4
+préférer préfère=p13 préfèrent=p6 préfères=p2 préféré=P préférée=P préférés=P
+préparer prépara=s3 préparaient=i6 préparais=i12 préparait=i3 prépare=p13 préparent=p6 préparer=I préparera=f3 préparerai=f1 prépareras=f2 préparerez=f5 préparerons=f4 prépareront=f6 prépares=p2 préparez=p5 prépariez=i5 préparions=i4 préparons=p4 préparé=P préparée=P préparées=P préparés=P
+présenter présentera=f3 présenterez=f5 présenteront=f6 présenté=P présentées=P présentés=P
+prêter prête=p13 prêtent=p6 prêter=I prêtes=p2 prêté=P
+punir puni=P punir=I punira=f3 punirai=f1 puniras=f2 punirent=s6 punissaient=i6 punissais=i12 punissait=i3 punissent=p6 punit=p3,s3
+pêcher pêchais=i12 pêchait=i3 pêche=p13 pêcher=I pêchions=i4
+quitter quittaient=i6 quittera=f3 quitterez=f5 quitterons=f4 quitteront=f6 quittèrent=s6
+raconter racontaient=i6 racontais=i12 racontait=i3 raconte=p13 racontent=p6 raconter=I raconterai=f1 racontes=p2 racontez=p5 racontons=p4 raconté=P racontée=P racontées=P
+ralentir ralenti=P ralentir=I ralentirent=s6 ralentissais=i12 ralentissait=i3 ralentissent=p6 ralentissez=p5 ralentissiez=i5 ralentissons=p4 ralentit=p3,s3
+ramasser ramassaient=i6 ramassais=i12 ramassait=i3 ramasse=p13 ramassent=p6 ramasser=I ramassera=f3 ramasseras=f2 ramasserez=f5 ramasseront=f6 ramasses=p2 ramassiez=i5 ramassions=i4 ramassé=P ramassées=P ramassés=P
+ramer rame=p13 rament=p6 ramer=I ramez=p5 ramons=p4
+ranger range=p13 rangeaient=i6 rangeais=i12 rangeait=i3 rangent=p6 rangeons=p4 ranger=I rangera=f3 rangerai=f1 rangeras=f2 rangerons=f4 rangeront=f6 ranges=p2 rangez=p5 rangiez=i5 rangions=i4 rangé=P rangée=P rangées=P rangés=P
+rappeler rappelaient=i6 rappelais=i12 rappelait=i3 rappeliez=i5 rappelions=i4 rappellera=f3 rappellerai=f1 rappelleras=f2 rappellerez=f5 rappellerons=f4 rappelleront=f6
+rapporter rapporte=p13 rapportera=f3
+raser rasé=P rasée=P rasés=P
+rassembler rassemblé=P rassemblées=P rassemblés=P
+rater ratent=p6 rater=I ratez=p5 raté=P
+rattraper rattraper=I rattrapez=p5 rattrapé=P
+ravir ravi=P ravie=P ravies=P
+rayer rayé=P rayée=P rayées=P rayés=P
+recevoir recevoir=I recevons=p4 reçois=p12 reçoit=p3 reçoivent=p6 reçu=P reçue=P reçus=P,s12
+recopier recopient=p6 recopier=I recopié=P
+recouvrir recouvre=p13 recouvrent=p6 recouvres=p2
+regarder regardaient=i6 regardais=i12 regardait=i3 regarde=p13 regardent=p6 regarder=I regardera=f3 regarderai=f1 regarderas=f2 regarderez=f5 regarderons=f4 regarderont=f6 regardes=p2 regardez=p5 regardiez=i5 regardions=i4 regardons=p4 regardâtes=s5 regardé=P regardée=P regardées=P regardés=P
+rejoindre rejoignent=p6 rejoint=P,p3
+remercier remercie=p13 remercient=p6 remerciera=f3 remercierai=f1 remercieras=f2 remercieront=f6 remercies=p2 remerciez=p5 remerciiez=i5 remerciions=i4 remercions=p4
+remplacer remplacez=p5 remplaçons=p4
+remplir rempli=P remplir=I remplira=f3 remplirai=f1 remplirait=c3 rempliras=f2 remplirent=s6 remplis=P,p12,s12 remplissaient=i6 remplissait=i3 remplissent=p6 remplissez=p5 remplissiez=i5 remplissions=i4 remplissons=p4 remplit=p3,s3
+rencontrer rencontrera=f3 rencontrerai=f1 rencontreras=f2 rencontré=P rencontrées=P rencontrés=P
+rentrer rentraient=i6 rentre=p13 rentrent=p6 rentrer=I rentrera=f3 rentrerons=f4 rentreront=f6 rentres=p2 rentrez=p5 rentriez=i5 rentrions=i4 rentrons=p4 rentrâmes=s4 rentré=P rentrée=P rentrées=P rentrés=P
+renverser renverser=I renversez=p5 renversé=P
+repartir reparti=P reparties=P repartis=P,s12
+repasser repassé=P repassée=P repassées=P
+repeindre repeint=P,p3 repeints=P
+replier replier=I replié=P
+reposer reposé=P reposée=P reposées=P reposés=P
+reprendre reprendrez=f5 reprendrons=f4 reprendront=f6
+rester reste=p13 restent=p6 restons=p4 resté=P restée=P restées=P restés=P
+retentir retentirent=s6 retentissait=i3 retentit=p3,s3
+retrouver retrouve=p13 retrouvent=p6 retrouvera=f3 retrouverai=f1 retrouveras=f2 retrouverez=f5 retrouverons=f4 retrouveront=f6
+revenir revenaient=i6 revenu=P revenue=P revenues=P revenus=P reviendront=f6 reviennent=p6 revinrent=s6 revint=s3
+rhabiller rhabillé=P rhabillée=P rhabillés=P
+rire rient=p6 rions=p4 ris=P,p12,s12
+ronfler ronfle=p13 ronflent=p6 ronfles=p2
+roucouler roucoule=p13 roucoulent=p6
+rougir rougi=P rougir=I rougirais=c12 rougirent=s6 rougirions=c4 rougis=P,p12,s12 rougissais=i12 rougissait=i3 rougissent=p6 rougissions=i4 rougit=p3,s3
+rouler roulaient=i6 roulais=i12 roulait=i3 roule=p13 roulent=p6 rouler=I roulera=f3 roulerai=f1 rouleras=f2 roulerez=f5 rouleront=f6 roules=p2 roulez=p5 rouliez=i5 roulions=i4 roulons=p4 roulé=P
+rugir rugirent=s6 rugissait=i3 rugissent=p6 rugissons=p4 rugit=p3,s3
+réagir réagi=P réagir=I réagissent=p6
+réciter récite=p13 récitent=p6 réciter=I récitera=f3 réciterai=f1 réciteras=f2 réciterez=f5 réciterons=f4 réciteront=f6 récites=p2 récité=P récitée=P récités=P
+réclamer réclamais=i12 réclamait=i3 réclamiez=i5
+récompenser récompensé=P récompensés=P
+réfléchir réfléchi=P réfléchir=I réfléchira=f3 réfléchirai=f1 réfléchiras=f2 réfléchirez=f5 réfléchiront=f6 réfléchis=P,p12,s12 réfléchissaient=i6 réfléchissent=p6 réfléchissez=p5 réfléchissiez=i5 réfléchissions=i4 réfléchissons=p4 réfléchit=p3,s3
+régler règle=p13 règlent=p6
+réparer réparaient=i6 réparait=i3 répare=p13 réparent=p6 réparer=I réparera=f3 réparerai=f1 répareras=f2 réparerez=f5 réparerons=f4 répareront=f6 répares=p2 réparez=p5 réparions=i4 réparons=p4 réparé=P réparée=P réparés=P
+répondre répond=p3 répondent=p6 réponds=p12
+résonner résonne=p13 résonnent=p6 résonnes=p2
+résoudre résolu=P résolûmes=s4 résoudre=I
+réunir réuni=P réunirent=s6 réunissaient=i6 réunissait=i3 réunissiez=i5 réunissions=i4 réunit=p3,s3
+réussir réussi=P réussir=I réussira=f3 réussirai=f1 réussiras=f2 réussirent=s6 réussis=P,p12,s12 réussissaient=i6 réussissais=i12 réussissait=i3 réussissent=p6 réussissez=p5 réussissions=i4 réussit=p3,s3
+réveiller réveille=p13 réveillent=p6 réveiller=I réveillerai=f1 réveilleras=f2 réveilleront=f6 réveilles=p2 réveillez=p5 réveillé=P réveillée=P réveillées=P réveillés=P
+réviser révise=p13 révisent=p6 révisera=f3 réviserai=f1 réviseras=f2 révisons=p4 révisé=P
+rêver rêvais=i12 rêvait=i3 rêve=p13 rêvent=p6 rêver=I rêvions=i4
+rôtir rôtis=P,p12,s12 rôtissent=p6 rôtit=p3,s3
+saisir saisirent=s6 saisissaient=i6 saisissait=i3 saisit=p3,s3
+saler sale=p13 sales=p2
+salir salis=P,p12,s12 salissent=p6 salissez=p5 salit=p3,s3
+saluer salue=p13 saluent=p6 saluerai=f1 salueras=f2 salueront=f6 salues=p2 saluez=p5 saluons=p4
+sauter sautaient=i6 sautais=i12 sautait=i3 saute=p13 sautent=p6 sauter=I sautera=f3 sauterai=f1 sauteras=f2 sauterez=f5 sauterons=f4 sauteront=f6 sautes=p2 sautez=p5 sautiez=i5 sautions=i4 sautons=p4 sauté=P
+sauver sauve=p13 sauvent=p6 sauvez=p5 sauvé=P sauvée=P sauvés=P
+scintiller scintille=p13 scintillent=p6 scintilles=p2
+sculpter sculpté=P
+secouer secoue=p13 secouent=p6 secouerez=f5 secouerons=f4 secoueront=f6 secouons=p4 secoué=P secouée=P secoués=P
+semer semaient=i6 semais=i12 semait=i3 semiez=i5 semions=i4 semons=p4 sème=p13 sèment=p6 sèmerez=f5 sèmerons=f4 sèmeront=f6
+sentir sens=p12 sent=p3 sentent=p6
+serrer serre=p13 serrent=p6
+servir servi=P servie=P servies=P
+siffler sifflaient=i6 sifflait=i3 siffle=p13 sifflent=p6 siffler=I sifflera=f3 sifflerai=f1 siffleras=f2 sifflerons=f4 siffleront=f6 siffles=p2 sifflez=p5 siffliez=i5 sifflions=i4 sifflons=p4 sifflé=P
+signer signé=P signée=P signés=P
+skier skie=p13 skier=I skiera=f3 skierai=f1 skieras=f2
+soigner soigne=p13 soignent=p6 soignez=p5
+sonner sonne=p13 sonnent=p6 sonnes=p2 sonnez=p5 sonnons=p4
+sortir sors=p12 sortez=p5 sorti=P sortie=P sorties=P sortir=I sortis=P,s12 sortons=p4
+souffler souffla=s3 soufflais=i12 soufflait=i3 souffle=p13 soufflent=p6 souffler=I soufflera=f3 souffleras=f2 soufflerez=f5 soufflerons=f4 souffleront=f6 souffles=p2 soufflez=p5 soufflions=i4 soufflons=p4 soufflé=P
+soulever soulevais=i12 soulevait=i3 soulevions=i4 soulève=p13 soulèvent=p6 soulèvera=f3 soulèverai=f1 soulèveras=f2
+sucrer sucré=P sucrée=P sucrées=P sucrés=P
+suivre suit=p3 suivent=p6
+surgir surgirent=s6 surgissaient=i6 surgit=p3,s3
+surprendre surpris=P,s12 surprise=P surprises=P
+surveiller surveille=p13 surveillent=p6 surveilles=p2
+sécher sèche=p13 sèchent=p6 sèches=p2 séchons=p4
+tailler taillé=P taillées=P taillés=P
+taper tape=p13 tapent=p6 tapes=p2
+taquiner taquinais=i12 taquinait=i3 taquiniez=i5
+tenir tenons=p4 tiennent=p6 tiens=p12 tient=p3
+terminer termine=p13 terminent=p6 terminer=I terminerai=f1 termineras=f2 termineront=f6 termines=p2 terminez=p5 terminons=p4 terminé=P terminée=P terminés=P
+tirer tiraient=i6 tirais=i12 tirait=i3 tire=p13 tirent=p6 tirer=I tirera=f3 tireras=f2 tirerez=f5 tirerons=f4 tireront=f6 tires=p2 tirez=p5 tirions=i4 tirons=p4 tiré=P tirées=P tirés=P
+tomber tombe=p13 tombent=p6 tomber=I tombera=f3 tomberez=f5 tomberont=f6 tombes=p2 tombez=p5 tombons=p4 tombé=P tombée=P tombées=P tombés=P
+toucher touchaient=i6 touchait=i3 touche=p13 touchent=p6 toucher=I touchera=f3 toucherez=f5 toucherons=f4 toucheront=f6 touches=p2 touchez=p5 touchions=i4 touchons=p4 touché=P
+tourner tournaient=i6 tournais=i12 tournait=i3 tourne=p13 tournent=p6 tourner=I tournera=f3 tournerez=f5 tournerons=f4 tourneront=f6 tournes=p2 tournez=p5 tourniez=i5 tournions=i4 tournons=p4 tourné=P tournée=P tournés=P
+tracer tracez=p5 traçons=p4
+transporter transporte=p13 transportent=p6 transportez=p5
+travailler travaillaient=i6 travaillais=i12 travaillait=i3 travaille=p13 travaillent=p6 travailler=I travaillera=f3 travailleras=f2 travailleront=f6 travailliez=i5 travaillions=i4 travaillons=p4
+traverser traverse=p13 traversent=p6 traverser=I traverserez=f5 traverserons=f4 traverseront=f6 traversez=p5 traversons=p4 traversé=P
+traîner traîne=p13 traînent=p6 traînes=p2
+trembler tremble=p13 tremblent=p6 trembler=I tremblez=p5 tremblons=p4
+tresser tresse=p13 tressent=p6 tresses=p2
+tricher triche=p13 tricher=I
+tricoter tricote=p13 tricotent=p6 tricotes=p2 tricoté=P tricotée=P tricotées=P tricotés=P
+trier trie=p13 trient=p6 triera=f3 trierai=f1 trieras=f2 trieront=f6 triiez=i5 triions=i4 trions=p4
+tromper trompé=P trompée=P trompées=P trompés=P
+trouver trouve=p13 trouvent=p6 trouver=I trouvera=f3 trouverez=f5 trouverons=f4 trouveront=f6 trouves=p2 trouvez=p5 trouviez=i5 trouvions=i4 trouvons=p4 trouvâtes=s5 trouvé=P trouvée=P trouvées=P trouvés=P
+tutoyer tutoiera=f3 tutoierai=f1 tutoieras=f2
+téléphoner téléphonera=f3 téléphonerai=f1 téléphoneras=f2
+vaincre vaincre=I vaincu=P vainquit=s3
+vendre vend=p3 vendent=p6 vendons=p4 vendre=I vends=p12 vendu=P vendue=P vendues=P vendus=P
+venir venaient=i6 venais=i12 venait=i3 venez=p5 veniez=i5 venions=i4 venir=I venons=p4 venu=P venue=P venues=P venus=P viendra=f3 viendrai=f1 viendras=f2 viendrez=f5 viendrons=f4 viendront=f6 viennent=p6 viens=p12 vient=p3 vinrent=s6 vint=s3
+verdir verdissent=p6 verdissez=p5 verdit=p3,s3
+vider vident=p6 vider=I vidé=P
+vieillir vieillis=P,p12,s12 vieillissais=i12 vieillissait=i3 vieillissent=p6 vieillissions=i4 vieillit=p3,s3
+visiter visitaient=i6 visitais=i12 visite=p13 visitent=p6 visiter=I visiterez=f5 visiterons=f4 visiteront=f6 visites=p2 visitez=p5 visitiez=i5 visitions=i4 visitons=p4 visité=P visitée=P visitées=P visités=P
+vivre vis=p12 vit=p3 vivaient=i6 vivent=p6 viviez=i5 vivions=i4
+voir verra=f3 verrai=f1 verraient=c6 verrais=c12 verras=f2 verrez=f5 verrons=f4 verront=f6 virent=s6 vis=s12 vit=s3 voient=p6 voir=I vois=p12 voit=p3 voyaient=i6 voyais=i12 voyait=i3 voyez=p5 voyiez=i5 voyions=i4 voyons=p4 vu=P vue=P vues=P vus=P
+voiturer voiture=p13 voitures=p2
+voler vola=s3 volaient=i6 volait=i3 vole=p13 volent=p6 voler=I volera=f3 volerez=f5 voleront=f6 voles=p2 volez=p5 volons=p4 volèrent=s6
+vouloir veulent=p6 veut=p3 veux=p12 voudra=f3 voudrai=f1 voudras=f2 voudrez=f5 voudrions=c4 voudrons=f4 voudront=f6 voulaient=i6 voulais=i12 voulait=i3 voulez=p5 vouliez=i5 voulions=i4 vouloir=I voulons=p4 voulu=P voulurent=s6 voulus=P voulut=s3
+voyager voyage=p13 voyageaient=i6 voyageais=i12 voyageait=i3 voyagent=p6 voyageons=p4 voyager=I voyagerez=f5 voyagerons=f4 voyageront=f6 voyages=p2 voyagez=p5 voyagé=P
+vérifier vérifiaient=i6 vérifiais=i12 vérifiait=i3 vérifie=p13 vérifierez=f5 vérifierons=f4 vérifieront=f6 vérifiez=p5 vérifiiez=i5 vérifiions=i4 vérifions=p4
+échanger échange=p13 échangeaient=i6 échangent=p6 échangeons=p4 échangez=p5 échangiez=i5 échangions=i4
+éclairer éclaire=p13 éclairent=p6 éclairera=f3 éclairerai=f1 éclaireras=f2 éclaires=p2
+écouter écoutaient=i6 écoutais=i12 écoutait=i3 écoute=p13 écoutent=p6 écouter=I écoutera=f3 écouterez=f5 écouterons=f4 écouteront=f6 écoutes=p2 écoutez=p5 écoutiez=i5 écoutions=i4 écoutons=p4 écouté=P
+écrire écris=p12 écrit=P,p3 écrite=P écrites=P écrits=P écrivent=p6 écrivez=p5 écrivons=p4
+élever élevaient=i6 élevait=i3 éleviez=i5
+épeler épellera=f3 épellerai=f1 épelleras=f2 épelleront=f6
+éteindre éteignent=p6 éteignez=p5 éteignons=p4 éteindre=I éteins=p12 éteint=P,p3 éteinte=P éteintes=P éteints=P
+étirer étiré=P étirées=P étirés=P
+étoiler étoile=p13 étoiles=p2
+étudier étudiaient=i6 étudiais=i12 étudiait=i3 étudierez=f5 étudierons=f4 étudieront=f6 étudiez=p5 étudiiez=i5 étudiions=i4 étudions=p4
+être es=p2 est=p3 furent=s6 fus=s12 fut=s3 fûmes=s4 fûtes=s5 sera=f3 serai=f1 seras=f2 serez=f5 serons=f4 seront=f6 sommes=p4 sont=p6 suis=p1 étaient=i6 étais=i12 était=i3 étiez=i5 étions=i4 été=P êtes=p5 être=I
+creuser creuse=p13 creusent=p6 creusait=i3 creusé=P
+souvenir souviens=p12 souvient=p3 souviennent=p6
+moquer moque=p13 moques=p2 moquent=p6 moquait=i3 moqué=P

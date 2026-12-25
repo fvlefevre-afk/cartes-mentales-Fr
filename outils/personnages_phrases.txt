@@ -155,10 +155,10 @@ G4 | Le cycliste monte lentement la côte. | Le:d cycliste:n monte:v lentement:a
 G4 | Mon frère se lève tôt chaque matin. | Mon:d frère:n se:p lève:v tôt:adv chaque:d matin:n
 G4 | Les enfants sont très contents. | Les:d enfants:n sont:v très:adv contents:a
 G4 | Nous irons bientôt au bord de la mer. | Nous:p irons:v bientôt:adv au:d bord:n de:pr la:d mer:n
-G4 | Le chat marche silencieusement sur le toit. silencieux | Le:d chat:n marche:v silencieusement:adv sur:pr le:d toit:n silencieux:a
-G4 | Ils ont répondu poliment à la question. poli | Ils:p ont:v répondu:v poliment:adv à:pr la:d question:n poli:a
-G4 | Elle a travaillé courageusement toute la journée. courageux | Elle:p a:v travaillé:v courageusement:adv la:d journée:n courageux:a
-G4 | Nous avançons prudemment dans la nuit. prudent | Nous:p avançons:v prudemment:adv dans:pr la:d nuit:n prudent:a
+G4 | Le chat marche silencieusement sur le toit. (silencieux) | Le:d chat:n marche:v silencieusement:adv sur:pr le:d toit:n silencieux:a
+G4 | Ils ont répondu poliment à la question. (poli) | Ils:p ont:v répondu:v poliment:adv à:pr la:d question:n poli:a
+G4 | Elle a travaillé courageusement toute la journée. (courageux) | Elle:p a:v travaillé:v courageusement:adv la:d journée:n courageux:a
+G4 | Nous avançons prudemment dans la nuit. (prudent) | Nous:p avançons:v prudemment:adv dans:pr la:d nuit:n prudent:a
 G4 | Elle s’est dépêchée car elle était en retard. | Elle:p s’:p est:v dépêchée:v car:c elle:p était:v en:pr retard:n
 G4 | Nous sommes restés à la maison car il pleuvait fort. | Nous:p sommes:v restés:v à:pr la:d maison:n car:c il:p pleuvait:v fort:adv
 G4 | Mon frère aime le football mais ma sœur préfère la natation. | Mon:d frère:n aime:v le:d football:n mais:c ma:d sœur:n préfère:v la:d natation:n

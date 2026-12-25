@@ -3,6 +3,12 @@
 Propositions faites pendant le travail, auxquelles il n'a pas encore été répondu.
 Rayer ou supprimer une ligne une fois la décision prise.
 
+## Formes mal orthographiées parmi les réponses proposées (25/12/2026)
+
+- [ ] **Environ 600 formes mal écrites sont encore proposées comme réponses fausses** (« nagons », « facilment », « gâtau », « lontemps », « animals »…), contre la règle « jamais d'écriture fausse montrée aux élèves ». Écrans : C1, C306, C406-CM2, G4 (adverbes en -ment), G5, G7-CM2,
+  O305-CE2, O404-CE2, O405, O406-CE2, O505-CM2, V408, V508-CM2. Liste : `outils/pourquoi/mal-ecrites.txt`. Piste : trou de quelques lettres (« na___ons » : ge / g), vraies formes du verbe, ou mot entier à écrire de mémoire. Déjà corrigé : C2-CE1 et C4-CE1 (« rangeons », « rangeais », dont deux réponses JUSTES mal écrites).
+- [ ] C406-CM2 montre des signes de prononciation, et des indices d'orthographe disent « j'entends » à partir du CE2 ; V3-CP compte « poulet » faux dans la famille de « poule ».
+
 ## Cartes d'écriture (23/12/2026)
 
 - [x] **Ouvrir les cartes d'écriture aux élèves** : REFUSÉ par l'enseignante (« ne les ouvre pas »). `R401` à `R407` restent cachées, ouvertes seulement depuis l'atelier d'écriture de Boussole ; ne pas le reproposer.
