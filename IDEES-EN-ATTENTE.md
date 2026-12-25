@@ -25,6 +25,7 @@ Rayer ou supprimer une ligne une fois la décision prise.
 - [ ] i) **Détails d'orthographe** : faits le 25/12/2026 pour O10, O4-CP (gymnase), O2 (corps, temps, nid), O2-CP et O7-CE1 (banc, dos), C406 (ficelle). Reste : O12 « assidûment » (sans accent depuis 1990) ; O9-CE1 « gymnase ».
 - [ ] j) **Vocabulaire** : faits le 25/12/2026 pour V4 (dossier, panier), V1 (chaussure), V5, V7-CE1. Reste : R407 (CM1) « En quoi se ressemblent-ils ? ».
 - [x] k) **Exercices trop faciles ou qui ne travaillaient pas la notion** : **Fait le 25/12/2026** (accord de l’enseignante) : C2 et C2-CM2 (choisir « ier » ou « ir », « i » ou « y », « tt » ou « t » au milieu du verbe), V3 et V5, toutes classes (choisir le préfixe : in, im, mal, dé…), V9-CE1 (mauvais choix de la même famille), C1-CP « Être ou avoir ? » (as / es). Dans « Je corrige », les questions restent comme avant (pas de trou dans un mot). Reste : V10-CE1 « beignet » pour « beurre ».
+- [ ] l) **« Relis la phrase » remplacé par une vraie explication** : fait au CE1 en vocabulaire le 25/12/2026 (V8, V9, V11, V13, V18 : `outils/pourquoi/regles-61` et `regles-62`) ; au CP aussi (V2, V204, V4, V6, V9 : `regles-63`) ; restent environ 2 000 messages : vocabulaire du CE2, du CM1 et du CM2, puis un peu d'orthographe et de grammaire.
 
 ## Cartes d'écriture (23/12/2026)
 

@@ -38,7 +38,7 @@ const FINV=/(?:ent|ons|ez|ai|as|ait|ais|aient|ont|ra|ras|t)$/;
 function choisir(x){
   const F=x.fam; let m=ecrite(x); if(m) return m;
   if(x.k&&x.k.img) return `C’est l’image de ${q(x.w)}. Écoute encore le mot.`;
-  if(F==='V') return vocabulaire(x);
+  if(F==='V') return vocabCarte(x)||definition(x)||vocabulaire(x);
   if(MAL.has(bas(x.w).replace(/^\S+ /,''))&&F!=='O'&&F!=='C') return ecriture(x);
   if(F==='H') return homophone(x)||verbe(x)||accord(x);
   if(F==='O'){ const z=memoire(x); if(z) return z; }   /* mots à mémoriser : regles-92 */

@@ -3363,6 +3363,1188 @@ léger|lourd`.split('\n').map(l=>l.split('|').map(k=>k.split(',')));
 const nu=m=>bas(m).replace(/^(un|une|le|la|les|l’) ?/,'');
 const proches=(a,b)=>SENS.some(l=>l.some(c=>c.includes(nu(a))&&c.includes(nu(b)))), opposes=(a,b)=>SENS.some(([c,d])=>c.includes(nu(a))&&d.includes(nu(b))||d.includes(nu(a))&&c.includes(nu(b)));
 
+/* Vocabulaire : la raison dit ce que veut dire le mot choisi par l'élève (ESSAI du 25/12/2026, accord de l'enseignante : une seule carte, V18-CE1).
+   Une définition par mot, réutilisée partout où le mot est proposé à tort ; elle ne donne jamais la bonne réponse (contrôle `donne`, regles-8). Mots simples, une ou deux phrases courtes. */
+const DEFINITIONS={}; `
+ruche | La ruche, c’est la maison des abeilles.
+niche | La niche, c’est la maison du chien.
+étable | L’étable, c’est la maison des vaches.
+tanière | Une tanière, c’est l’abri d’un animal sauvage, comme le loup.
+terrier | Un terrier, c’est un trou dans la terre. Le lapin y habite.
+nid | Un nid, c’est la maison de l’oiseau.
+poulailler | Le poulailler, c’est la maison des poules.
+école | À l’école, on apprend à lire et à compter.
+départ | Le départ, c’est le moment où l’on part.
+valise, valises | Dans une valise, on range ses affaires pour partir.
+gare, gares | Dans une gare, on prend le train.
+route | Sur la route, les voitures roulent.
+métal | Le métal est dur et froid. On en fait des clés.
+tissu | Le tissu est souple. On en fait des habits.
+laine | La laine est douce et chaude. On en fait des pulls.
+papier | Le papier se plie et se déchire. On écrit dessus.
+verre | Le verre est transparent et il casse. On en fait des bouteilles.
+vétérinaire | Le vétérinaire soigne les animaux.
+dentiste | Le dentiste soigne les dents.
+maçon | Le maçon construit des murs.
+facteur | Le facteur apporte le courrier.
+coiffeur | Le coiffeur coupe les cheveux.
+boucher | Le boucher vend de la viande.
+boulanger | Le boulanger fait le pain.
+pompier | Le pompier éteint les incendies.
+policier | Le policier protège les gens.
+fermier | Le fermier travaille à la ferme : il élève des animaux.
+mécanicien | Le mécanicien répare les moteurs.
+crie | Crier, c’est parler très fort.
+chuchote | Chuchoter, c’est parler tout bas.
+appelle | Appeler, c’est parler fort pour faire venir quelqu’un.
+répond | Répondre, c’est parler après une question.
+demande | Demander, c’est poser une question.
+raconte | Raconter, c’est dire une histoire.
+écoute | Écouter, c’est se taire et faire attention à ce qu’on entend.
+traverse | Traverser, c’est aller de l’autre côté.
+grimpe | Grimper, c’est monter en s’aidant des mains.
+recule | Reculer, c’est aller en arrière.
+descend | Descendre, c’est aller vers le bas.
+saute | Quand on saute, les pieds quittent le sol.
+galope | Le cheval galope quand il court très vite.
+boulangerie | À la boulangerie, on achète du pain.
+piscine | À la piscine, on nage.
+marché | Au marché, on achète des fruits et des légumes.
+stade | Au stade, on fait du sport.
+musée | Au musée, on regarde des tableaux et des objets anciens.
+port | Au port, on voit des bateaux.
+garage | Dans un garage, on range ou on répare une voiture.
+camping | Au camping, on dort sous une tente.
+veau | Le veau, c’est le petit de la vache.
+poulain | Le poulain, c’est le petit du cheval et de la jument.
+chaton | Le chaton, c’est le petit du chat.
+poussin | Le poussin, c’est le petit de la poule.
+agneau | L’agneau, c’est le petit de la brebis.
+genou | Le genou est au milieu de la jambe.
+honte | On a honte quand on a fait une bêtise.
+tristesse | La tristesse, c’est quand on a envie de pleurer.
+soleil | Le soleil éclaire : avec lui, on voit bien.
+écharpe | Une écharpe, c’est un tissu long. On la met autour du cou.
+étoile | Une étoile brille dans le ciel, la nuit.
+nuage | Un nuage flotte dans le ciel.
+trottoir | Le trottoir est au bord de la rue. On marche dessus.
+neige | La neige est blanche et froide.
+chance | On a de la chance quand il nous arrive une bonne chose.
+été | L’été, c’est la saison où il fait le plus chaud.
+printemps | Au printemps, il fait plus doux et les fleurs poussent.
+vacances | Les vacances, ce sont des jours sans école.
+grêle | La grêle, ce sont des petites boules de glace qui tombent du ciel.
+orage | Pendant un orage, il y a des éclairs et du tonnerre.
+inondation | Pendant une inondation, l’eau couvre les rues et entre dans les maisons.
+arc-en-ciel | Un arc-en-ciel, ce sont de belles couleurs dans le ciel.
+fière | On est fier quand on est content de ce qu’on a réussi.
+fatiguée | On est fatigué quand on a besoin de repos.
+jalouse, jaloux | On est jaloux quand on veut ce que les autres ont.
+timide | On est timide quand on n’ose pas parler aux autres.
+bavard | On est bavard quand on parle beaucoup.
+généreux | On est généreux quand on partage avec les autres.
+peureux | On est peureux quand on a vite peur.
+triste | On est triste quand on a envie de pleurer.
+`.trim().split('\n').forEach(l=>{ const [m,d]=l.split(' | '); m.split(', ').forEach(z=>{ DEFINITIONS[z]=d; }); });
+/* « C’est un poussin. », « Elle est fière. », « Il crie. » → le mot seul */
+const motSeul=w=>bas(w).replace(/[.!?]$/,'').replace(/^c’est (?:un |une |le |la |l’|du |de la |de l’)?/,'').replace(/^(?:il|elle) (?:est )?/,'').trim();
+function definition(x){ return x.id==='V18-CE1'&&/^Le mot (juste|précis)$/.test(x.titre)&&DEFINITIONS[motSeul(x.w)]||''; }
+
+/* Vocabulaire du CE1 (V8, V9, V11, V13, V18) : raisons écrites à la main, une par réponse fausse (25/12/2026, accord de l'enseignante), au lieu de « Relis la phrase ».
+   « ## <carte> », puis « bonne réponse | réponse choisie | raison [| morceau de l'exercice, si la même paire sert plusieurs fois] » ; « * » = quelle que soit la bonne réponse.
+   La raison s'appuie sur un mot de la phrase ou dit ce que veut dire le mot choisi ; 95 signes au plus ; jamais la bonne réponse. */
+const VOCAB={}, VOCAB_ICI={}; const vocabLire=T=>{ let t=''; T.trim().split('\n').forEach(l=>{ if(/^## /.test(l)){ t=l.slice(3); return; } const [r,w,m,ici]=l.split(' | '), k=t+'|'+r+'|'+w; if(ici) (VOCAB_ICI[k]=VOCAB_ICI[k]||[]).push([ici,m]); else VOCAB[k]=m; }); };
+vocabLire(`
+## V8-CE1
+il n’y a pas beaucoup de lumière | c’est grand | La phrase ne parle pas de la taille. Elle dit qu’on n’y voit rien.
+il n’y a pas beaucoup de lumière | il fait très chaud sous le toit | La phrase ne parle pas de chaleur. Elle dit qu’on n’y voit rien.
+un manteau qui protège de la pluie | un bonnet de laine pour l’hiver | Il pleut : un bonnet de laine serait vite mouillé.
+un manteau qui protège de la pluie | un parapluie | Lina l’enfile : on met les bras dedans. On n’enfile pas un parapluie.
+très courageuse | très fatiguée | La phrase ne parle pas de fatigue. Elle dit que rien ne lui fait peur.
+très courageuse | très peureuse | Une peureuse a peur de tout. Ici, elle n’a peur de rien.
+elle les donne à chacun | elle les ramasse | Si elle ramasse les cahiers, les élèves n’ont plus rien.
+elle les donne à chacun | elle les range dans l’armoire | Si les cahiers sont dans l’armoire, les élèves ne reçoivent rien.
+les petits morceaux de neige | les gouttes de pluie | Il neige, il ne pleut pas.
+les petits morceaux de neige | les gros nuages gris dans le ciel | Les nuages restent dans le ciel. Les flocons tombent sur le village.
+très beau et très riche | très petit | Dans un château de princesse, il y a beaucoup de place.
+très beau et très riche | vieux et abandonné depuis longtemps | La princesse y habite : il n’est pas abandonné.
+elle part très vite | elle dort | La souris a vu le chat : ce n’est pas le moment de dormir.
+elle part très vite | elle mange du fromage | La phrase ne parle pas de fromage. La souris a peur du chat.
+il les met au four | il les coupe | Pour couper, il faut un couteau. La phrase n’en parle pas.
+il les met au four | il les vend aux clients | On vend les baguettes après, quand elles sont cuites.
+le tout début du jour | le milieu de la nuit | Au milieu de la nuit, le jour ne se lève pas encore.
+le tout début du jour | midi | À midi, il fait jour depuis longtemps.
+il dort | il joue | Le landau est un petit lit à roues. Et dans « sommeille », il y a « sommeil ».
+il dort | il pleure | Dans « sommeille », il y a « sommeil ». Un bébé qui a sommeil est calme.
+il coupe en deux | il brûle dans la cheminée | Le bûcheron tient une hache. Une hache ne brûle pas le bois.
+il coupe en deux | il ramasse | Pour ramasser du bois, on n’a pas besoin d’une hache.
+un animal des montagnes | un oiseau de la forêt | Il grimpe sur les rochers : un oiseau volerait.
+un animal des montagnes | un poisson | Un poisson vit dans l’eau. Il ne grimpe pas sur les rochers.
+il se met en boule | il saute sur la table | Le chat est sur le coussin, pas sur la table.
+il se met en boule | il se lave | Pour se laver, le chat se lèche. La phrase ne le dit pas.
+il la lève en l’agitant | il la casse | Le chevalier a besoin de son épée : il ne la casse pas.
+il la lève en l’agitant | il la range sous son manteau | L’épée est au-dessus de sa tête, pas sous son manteau.
+il annonce l’orage | il est clair | De gros nuages noirs arrivent : le ciel devient sombre.
+il annonce l’orage | il est tout bleu | Le ciel n’est plus bleu quand de gros nuages noirs arrivent.
+il se sauve | il danse de joie | Un dragon qui crache des flammes fait peur. Personne ne danse.
+il se sauve | il dort | Avec un dragon dans le village, on ne reste pas au lit.
+il sent très bon | il brûle | Un gâteau qui brûle sent mauvais. Ici, l’odeur est bonne.
+il sent très bon | il refroidit sur la table | La phrase parle d’odeur, pas de chaud ou de froid.
+une rangée d’arbustes | une barrière en fer | On ne coupe pas du fer avec des ciseaux de jardinier.
+une rangée d’arbustes | une fleur | Pour une fleur, de petits ciseaux suffisent.
+qui aime faire des farces | qui pleure pendant toute la journée | Le lutin joue des tours : il s’amuse, il ne pleure pas.
+qui aime faire des farces | très gentil | Jouer des tours aux gens, ce n’est pas toujours gentil !
+une pâte qui colle les briques | de la peinture pour les murs | La peinture se met à la fin, quand le mur est déjà monté.
+une pâte qui colle les briques | du sable fin | Avec du sable seul, les briques ne tiennent pas ensemble.
+il frappe le sol avec ses pieds | il chante | Il est en colère : il ne chante pas.
+il frappe le sol avec ses pieds | il court très vite vers sa maman | Il tape des pieds sans bouger. La phrase ne parle pas de sa maman.
+où il n’y a personne | où il y a beaucoup de monde | S’il y avait du monde, on verrait le pirate cacher son coffre.
+où il n’y a personne | très chaude | La phrase ne parle pas de chaleur. Pourquoi le pirate choisit-il cette île ?
+un grand sac fait de fils | un seau pour garder les poissons | On garde les poissons dans un seau après la pêche.
+un grand sac fait de fils | une canne | Avec une canne, on prend un poisson à la fois. Ici, il y en a plein.
+si fort qu’il gêne les yeux | caché derrière un gros nuage | Si le soleil est caché, on n’a pas besoin de lunettes noires.
+si fort qu’il gêne les yeux | très froid | Le soleil n’est pas froid. Et à quoi servent des lunettes noires ?
+vide à l’intérieur | plein de feuilles vertes | La chouette est entrée dans l’arbre. Les feuilles sont dehors.
+vide à l’intérieur | très jeune | La phrase dit que c’est un vieil arbre.
+ils font du bruit et s’agitent | ils dorment | On ne dort pas dans un couloir d’école.
+ils font du bruit et s’agitent | ils travaillent sans faire de bruit | S’ils étaient sages, la directrice ne viendrait pas les voir.
+une chose qu’il ne faut pas répéter | une blague qui fait rire la classe | Lucas parle à un seul ami, pas à toute la classe.
+une chose qu’il ne faut pas répéter | une chanson | On ne chuchote pas une chanson à l’oreille de son ami.
+des réserves de nourriture | des cadeaux pour ses amis | L’écureuil garde les noisettes pour lui, pour l’hiver.
+des réserves de nourriture | des jouets | L’écureuil ne joue pas avec les noisettes : il les mange.
+coquine, farceuse | toujours très sage | Cacher les chaussons, ce n’est pas très sage.
+coquine, farceuse | triste | Elle fait cela pour rire : elle n’est pas triste.
+elle la répare en cousant | elle la jette | Pour jeter une chaussette, on n’a pas besoin de fil.
+elle la répare en cousant | elle la lave avec du savon | Mamie a du fil et une aiguille. Elle n’a pas de savon.
+il fait de petits travaux | il dort | Papi répare une chaise : il est bien réveillé.
+il fait de petits travaux | il prépare un bon repas | On prépare un repas dans la cuisine, pas dans le garage.
+elle l’a perdue | elle l’a donnée | Si Zoé l’avait donnée, elle ne la chercherait pas.
+elle l’a perdue | elle l’a lavée | Si l’écharpe était au lavage, Zoé saurait où elle est.
+très contents | très fâchés | Les enfants jouent dans la neige : ils s’amusent, ils ne sont pas fâchés.
+très contents | très tristes | Les enfants jouent dans la neige : ils s’amusent, ils ne sont pas tristes.
+couvert | propre | Il y a des feuilles et des branches partout : ce n’est pas propre.
+couvert | vide | Il y a des feuilles et des branches : le jardin n’est pas vide.
+elle les entoure de papier | elle les arrose avec de l’eau | Avec de l’eau, le papier serait tout mouillé.
+elle les entoure de papier | elle les jette | La marchande vend les fleurs : elle ne les jette pas.
+un peu d’eau par terre | un glaçon dans un verre | Un glaçon est dur. Ici, la glace a fondu.
+un peu d’eau par terre | une rivière | Une glace qui fond, ce n’est pas assez pour faire une rivière !
+elle surveille | elle dort | Si la maman dort, ses petits sont en danger.
+elle surveille | elle mange du pain | La phrase ne parle pas de pain. Elle parle de ses petits.
+elle fait un bruit aigu | elle se casse | Pour une porte cassée, l’huile ne sert à rien.
+elle fait un bruit aigu | elle se ferme toute seule | L’huile n’empêche pas une porte de se fermer.
+il pousse son cri | il dort | On l’entend de loin : il ne dort pas.
+il pousse son cri | il mange des feuilles | Quand il mange des feuilles, on ne l’entend pas de loin.
+il l’a abîmé avec ses griffes | il l’a lavé | Laver un canapé ne fait pas de trous.
+il l’a abîmé avec ses griffes | il l’a léché avec sa langue | Une langue ne fait pas de trous dans un canapé.
+il l’a fait tomber | il l’a lavé | Le lait est sur la table : le verre n’est pas lavé.
+il l’a fait tomber | il l’a rempli de lait | Le lait n’est plus dans le verre. Il est sur la table.
+il boit | il nage | Après une longue promenade, le cheval a soif.
+il boit | il se lave | Après une longue promenade, de quoi le cheval a-t-il le plus besoin ?
+il l’a sorti de la terre | il l’a caché dans sa niche | L’os était au fond du jardin. La phrase ne parle pas de niche.
+il l’a sorti de la terre | il l’a mangé | Cherche le petit mot caché dans « déterré » : cela ne parle pas de manger.
+il reste toujours avec lui | il est méchant | Un chien méchant ne suit pas gentiment son maître.
+il reste toujours avec lui | il s’est perdu dans la forêt | Le chien suit son maître : il n’est pas perdu.
+des blagues, des grimaces | des chansons tristes et lentes | Les enfants rient : ce n’est pas triste.
+des blagues, des grimaces | des tours de magie | Les tours de magie étonnent. C’est le travail du magicien.
+il s’est mis à l’abri | il s’est endormi dans l’herbe | Le lapin est dans son terrier, pas dans l’herbe.
+il s’est mis à l’abri | il s’est perdu | Le lapin est chez lui, dans son terrier : il n’est pas perdu.
+l’animal qu’il veut attraper | l’arbre où il va se reposer | On ne se cache pas pour guetter un arbre : il ne s’enfuit pas !
+l’animal qu’il veut attraper | sa maman | Le lion se cache pour chasser. Il ne chasse pas sa maman.
+l’objet lourd qui retient le bateau | la rame | Avec une rame, on fait avancer la barque. Ici, elle s’arrête.
+l’objet lourd qui retient le bateau | le grand tissu que le vent gonfle | Ce tissu, c’est la voile. Elle fait avancer, elle n’arrête pas.
+il ne peut pas se protéger | il est caché dans les feuilles | La phrase ne dit pas qu’il est caché. Il est tombé du nid.
+il ne peut pas se protéger | il est très fort | Un petit oiseau tombé du nid n’est pas très fort.
+un cheval | un carrosse | Le prince galope : un carrosse roule, il ne galope pas.
+un cheval | un vélo | Le prince galope : un vélo roule, il ne galope pas.
+il en met un peu partout dessus | il le coupe en petites parts | On ne coupe pas un gâteau avec du sucre.
+il en met un peu partout dessus | il le cuit | Le sucre glace se met à la fin, quand le gâteau est prêt.
+très fatigué | très content | La phrase ne parle pas de joie. Elle parle de dix kilomètres de marche.
+très fatigué | très en forme | Après dix kilomètres de marche, on n’est plus en forme.
+en faisant très attention | sans regarder où on le pose | Sans regarder, on risque de casser le vase.
+en faisant très attention | très vite | La porcelaine casse facilement : il ne faut pas aller vite.
+l’attraper de nouveau | le laver dans la machine | On ne court pas pour laver un chapeau.
+l’attraper de nouveau | le perdre | On court pour ne pas perdre le chapeau.
+elles se courbent | elles brillent | Le vent ne fait pas briller les branches.
+elles se courbent | elles fleurissent | Le vent ne fait pas pousser les fleurs.
+abîmé, troué par les vers | solide et peint en vert | Le bois est rongé : le pont n’est plus solide.
+abîmé, troué par les vers | tout neuf | La phrase dit que c’est un vieux pont.
+il est passé en se glissant | il a crié pour faire peur | Un voleur ne veut pas qu’on l’entende.
+il est passé en se glissant | il est tombé | La phrase ne dit pas qu’il a eu un accident.
+ils marchent dans l’eau | ils dorment sous un arbre | Les enfants ont mis des bottes : ils ne dorment pas.
+ils marchent dans l’eau | ils nagent | Une flaque est trop petite pour nager.
+elles tournent en l’air | elles brûlent | La phrase parle du vent, pas du feu.
+elles tournent en l’air | elles poussent sur les branches | Les feuilles mortes ne poussent plus : elles sont tombées.
+des oiseaux | des fleurs | Les fleurs ne font pas de nid.
+des oiseaux | des papillons | Les papillons ne font pas de nid.
+un grand feu | une fête | On n’appelle pas les pompiers pour arrêter une fête.
+un grand feu | une inondation | Une inondation, c’est trop d’eau. Les pompiers n’y ajoutent pas d’eau !
+elle fabrique avec des fils | elle casse | L’araignée a besoin de sa toile : elle ne la casse pas.
+elle fabrique avec des fils | elle mange une petite mouche | La phrase parle de la toile, pas d’une mouche.
+il a vite froid | il a vite chaud | Quand on a chaud, on enlève son gros pull.
+il a vite froid | il est grand | Un gros pull ne sert pas à être grand.
+de petits fruits bleus | des champignons blancs et ronds | On ne met pas de champignons dans une tarte sucrée.
+de petits fruits bleus | des fleurs | On ne fait pas une tarte avec des fleurs.
+il transpire | il a soif | Avoir soif ne mouille pas le tee-shirt.
+il transpire | il a très froid | Après une course, on n’a pas froid.
+des sauts et des culbutes | des chansons pour les enfants | Un acrobate bouge son corps. Il ne chante pas.
+des sauts et des culbutes | des grimaces | Les grimaces, c’est le travail du clown.
+elle fait attention à ses affaires | elle est malade et reste au lit | La phrase parle d’un cahier propre, pas de maladie.
+elle fait attention à ses affaires | elle est rapide | Pour avoir un cahier propre, il ne faut pas aller trop vite.
+beaucoup de gens ensemble | un musicien et son instrument | Au concert, le musicien joue. Qui applaudit ?
+beaucoup de gens ensemble | une salle vide | Dans une salle vide, personne n’applaudit.
+très fort | très court | On se bouche les oreilles : la phrase ne parle pas de durée.
+très fort | très doux | Si le bruit est doux, on ne se bouche pas les oreilles.
+très mouillé | très propre | Le terrain est plein de boue : il n’est pas propre.
+très mouillé | très sec | Il a plu et il y a de la boue : ce n’est pas sec.
+elle sort de son lit | elle gèle pendant l’hiver | Si l’eau gèle, elle ne coule plus dans les champs.
+elle sort de son lit | elle sèche | Si la rivière sèche, il n’y a plus d’eau. Ici, il y en a trop.
+une grande casserole | un balai | On ne mélange pas une potion dans un balai.
+une grande casserole | un chapeau pointu | Une potion coulerait à travers un chapeau.
+la vitesse | la carapace | Une carapace est dure. Elle n’est pas lente.
+la vitesse | la maison | Une maison n’est pas lente : elle ne bouge pas.
+un groupe d’animaux | un chien qui garde la maison | Le berger a beaucoup de moutons, pas seulement un chien.
+un groupe d’animaux | une cabane | Le berger rassemble des moutons. On ne rassemble pas une cabane.
+les jouets qui tournent au-dessus du lit | un téléphone | Un bébé n’a pas de téléphone dans son lit.
+les jouets qui tournent au-dessus du lit | une couverture très douce pour dormir | Le bébé regarde le mobile. Il ne dort pas dessous.
+le bol où il mange | le panier où il dort | Le chaton a faim, il n’a pas sommeil.
+le bol où il mange | son jouet | Le chaton a faim : il ne pense pas à jouer.
+la donner aux gens à table | la faire cuire dans la casserole | Le chef goûte la sauce : elle est déjà cuite.
+la donner aux gens à table | la jeter | On ne goûte pas une sauce pour la jeter.
+des fossés pleins d’eau | des murs très hauts et épais | On ne remplit pas des murs avec de l’eau.
+des fossés pleins d’eau | des tours | On ne remplit pas des tours avec de l’eau.
+les lettres et les paquets | le journal télévisé du soir | Le journal télévisé se regarde. Il n’entre pas dans une boîte.
+les lettres et les paquets | le pain | Le pain, c’est le boulanger qui le vend.
+il la ferme à clé | il la peint en rouge | On ne peint pas une porte tous les soirs !
+il la ferme à clé | il l’ouvre | Le soir, le musée est fini. Le gardien n’ouvre pas la porte.
+il pousse son cri | il mange une souris | La phrase ne parle pas de souris.
+il pousse son cri | il vole | Le hibou est perché sur une branche : il ne vole pas.
+sans bruit | en courant | Quand on court, on fait du bruit. Ici, personne ne l’entend.
+sans bruit | en criant | Quand on crie, tout le monde entend.
+il dit qu’elles sont très bonnes | il les jette à la poubelle | Le marchand veut vendre ses tomates : il ne les jette pas.
+il dit qu’elles sont très bonnes | il les mange | Le marchand parle aux clients. Il n’a pas la bouche pleine.
+il aboie avec une petite voix | il dort en rond dans son panier | Le chien est joyeux parce que Nina rentre : il ne dort pas.
+il aboie avec une petite voix | il mange | La phrase ne parle pas de repas. Le chien est content de voir Nina.
+le plus jeune | le plus grand | Il est né en dernier : ses frères et sœurs sont souvent plus grands.
+le plus jeune | le plus vieux | Il est né en dernier : ses frères et sœurs sont plus vieux.
+il lui donne une forme | il le casse | Le potier fabrique des vases. Il ne les casse pas.
+il lui donne une forme | il le vend au marché | L’argile est encore molle : le vase n’est pas prêt pour le marché.
+un instrument pour voir loin | un livre sur les planètes | Avec un livre, on voit des images. Ici, on voit les vraies étoiles.
+un instrument pour voir loin | une loupe | Une loupe sert à voir de petites choses de près.
+il avance en glissant sur le sol | il saute de branche en branche | Le serpent est sous les feuilles, pas dans les branches.
+il avance en glissant sur le sol | il saute | Un serpent n’a pas de pattes pour sauter.
+une forêt très épaisse des pays chauds | un désert de sable où rien ne pousse | Le singe va de branche en branche : il y a beaucoup d’arbres.
+une forêt très épaisse des pays chauds | une ville | Dans une ville, un singe ne va pas de branche en branche.
+il descend très vite | il monte | On ne monte pas une piste de ski à toute vitesse.
+il descend très vite | il s’arrête pour se reposer | Le skieur va à toute vitesse : il ne s’arrête pas.
+des coups de vent très forts | des gouttes d’eau très froides | La phrase dit ce que fait le vent. Le vent ne souffle pas de l’eau.
+des coups de vent très forts | des nuages | Les nuages ne font pas s’envoler un parapluie.
+couvert de poussière | tout mouillé par la pluie | La phrase ne parle pas de pluie. Le livre est resté fermé.
+couvert de poussière | tout neuf | La phrase dit que c’est un vieux livre.
+celui qui part découvrir des pays | celui qui vend des fruits au marché | Un marchand reste au marché. Ici, il traverse le désert.
+celui qui part découvrir des pays | un cuisinier | Un cuisinier prépare les repas. Il ne traverse pas le désert.
+très grand, terrible | gentil avec les enfants | La phrase parle de sa faim, pas des enfants.
+très grand, terrible | tout petit | Il mange trois poulets d’un coup : ce n’est pas un petit appétit.
+un endroit sans soleil | une maison dans la forêt | Le chêne est un arbre. La phrase ne parle pas de maison.
+un endroit sans soleil | une rivière | On ne pique-nique pas dans une rivière.
+il n’a plus faim | il a encore très faim | S’il avait encore faim, il pourrait avaler autre chose.
+il n’a plus faim | il est malade | La phrase ne parle pas de maladie. Tom a bien mangé.
+## V9-CE1
+déboucher | reboucher | « Reboucher », c’est boucher encore une fois.
+décharger | recharger | « Recharger », c’est charger encore une fois.
+décoiffer | recoiffer | « Recoiffer », c’est coiffer encore une fois.
+déficeler | reficeler | « Reficeler », c’est ficeler encore une fois.
+délacer | relacer | « Relacer », c’est lacer encore une fois.
+déplier | replier | « Replier », c’est plier encore une fois.
+dévisser | revisser | « Revisser », c’est visser encore une fois.
+déboutonner | reboutonner | « Reboutonner », c’est boutonner encore une fois.
+débrancher | rebrancher | « Rebrancher », c’est brancher encore une fois.
+découdre | recoudre | « Recoudre », c’est coudre encore une fois.
+dégonfler | regonfler | « Regonfler », c’est gonfler encore une fois.
+démonter | remonter | « Remonter », c’est monter encore une fois.
+dénouer | renouer | « Renouer », c’est nouer encore une fois.
+* | imprudent | « Imprudent », c’est quand on ne fait pas attention au danger.
+* | malpropre | « Malpropre », c’est quand on est sale.
+* | impatient | « Impatient », c’est quand on n’aime pas attendre.
+* | inutile | « Inutile », c’est quand cela ne sert à rien.
+* | mécontent | « Mécontent », c’est quand on n’est pas content.
+* | impossible | « Impossible », c’est quand on ne peut pas le faire.
+* | illisible | « Illisible », c’est quand on n’arrive pas à lire.
+* | inattentif | « Inattentif », c’est quand on n’écoute pas bien.
+* | impoli | « Impoli », c’est quand on ne dit pas bonjour ni merci.
+* | injuste | « Injuste », c’est quand on n’est pas juste avec tout le monde.
+* | immobile | « Immobile », c’est quand on ne bouge pas.
+* | infini | « Infini », c’est quand il n’y a pas de fin.
+* | impair | « Impair », c’est pour les nombres comme 1, 3, 5, 7 et 9.
+* | inconfortable | « Inconfortable », c’est quand on n’est pas bien assis ou couché.
+* | inégal | « Inégal », c’est quand ce n’est pas pareil des deux côtés.
+* | incapable | « Incapable », c’est quand on n’arrive pas à faire une chose.
+* | désordre | « Désordre », c’est quand rien n’est rangé.
+* | inhabité | « Inhabité », c’est quand personne n’y habite.
+* | immangeable | « Immangeable », c’est quand on ne peut pas le manger.
+* | malhonnête | « Malhonnête », c’est quand on triche ou qu’on ment.
+* | désagréable | « Désagréable », c’est quand cela ne fait pas plaisir.
+## V11-CE1
+navire | avion | Un avion vole dans le ciel. Il ne va pas sur l’eau.
+navire | train | Un train roule sur des rails. Il ne va pas sur l’eau.
+discutent | dorment | Quand on dort, on ne parle pas.
+discutent | se taisent | « Se taire », c’est ne plus parler. C’est le contraire !
+dissimule | lance | Quand on lance un lapin, on le voit bien !
+dissimule | montre | Quand on montre le lapin, tout le monde le voit. C’est le contraire !
+brave | lent | « Lent » veut dire : qui ne va pas vite. On ne parle pas de vitesse.
+compliqué | court | « Court » dit la longueur. Un problème court peut être facile.
+médecin | infirmier | L’infirmier soigne aussi, mais c’est un autre métier.
+médecin | malade | Le malade, c’est celui que l’on soigne.
+abîmé | rangé | Un cahier rangé est à sa place. Il n’est pas déchiré.
+abîmé | réparé | Quand c’est réparé, ce n’est plus déchiré. C’est le contraire !
+savoureux | froid | « Froid » dit la température. On ne sait pas si c’est bon.
+terrifiant | joyeux | Un rire joyeux ne fait pas peur.
+terrifiant | léger | Un rire léger est doux. Il ne fait pas peur.
+furieux | calme | Quand on est calme, on n’est pas en colère. C’est le contraire !
+furieux | content | Quand on est content, on sourit. On n’est pas en colère.
+peur | colère | On a une frayeur devant un danger. La colère, c’est quand on est fâché.
+peur | joie | La joie, c’est quand on est heureux. Une frayeur ne rend pas heureux.
+cruel | doux | Un dragon doux ne fait de mal à personne.
+cruel | petit | « Petit » dit la taille. Un petit dragon peut être féroce ou non.
+très froid | brûlant | « Brûlant », c’est très chaud. C’est le contraire !
+très froid | tiède | « Tiède », c’est un peu chaud. Dans « glacial », il y a « glace ».
+verglacée | droite | Une route droite n’a pas de virage. On n’y glisse pas forcément.
+verglacée | sèche | Sur une route sèche, on ne glisse pas.
+goulu | difficile | Quelqu’un de difficile n’aime pas beaucoup de plats.
+goulu | sage | « Sage » dit comment on se tient. On ne parle pas de manger.
+monte | descend | « Descendre », c’est aller vers le bas. C’est le contraire !
+monte | regarde | Quand on regarde la montagne, on ne bouge pas.
+pas rapide | grosse | « Grosse » dit la taille, pas la vitesse.
+pas rapide | rapide | « Rapide », c’est qui va vite. C’est le contraire !
+splendide | laide | « Laide » veut dire : pas belle. C’est le contraire !
+splendide | triste | Quand on est triste, on a envie de pleurer. On ne parle pas de beauté.
+souffrant | en forme | Quand on est en forme, on n’est pas malade. C’est le contraire !
+souffrant | guéri | Quand on est guéri, on n’est plus malade.
+adorable | méchant | Un chaton méchant griffe et mord. Il n’est pas mignon.
+adorable | énorme | « Énorme » dit la taille : très, très gros.
+trempé | propre | « Propre » veut dire : pas sale. On ne parle pas d’eau.
+dîner | jouet | Un jouet, cela ne se mange pas.
+dîner | voyage | Un voyage, c’est quand on part loin.
+crasseux | rangé | « Rangé » veut dire : tout est à sa place. Il peut y avoir de la poussière.
+se sauve | arrive | Quand on arrive, on vient. Le voleur, lui, s’en va.
+se sauve | s’arrête | Quand on s’arrête, on ne bouge plus. Le voleur, lui, court.
+fini | commencé | Quand on a commencé, il reste encore du travail.
+fini | oublié | Un dessin oublié n’est peut-être pas complet.
+émouvante | joyeuse | Une histoire joyeuse fait rire. C’est le contraire !
+découvert | caché | Quand on cache une pièce, on ne veut pas qu’on la trouve.
+découvert | perdu | Quand on a perdu une pièce, on ne l’a plus. C’est le contraire !
+abîmé | propre | Un pull propre est bien lavé. Il peut être neuf ou vieux.
+rapidement | doucement | Si on roule doucement, on ne va pas vite. C’est le contraire !
+rapidement | lentement | Si on roule lentement, on ne va pas vite. C’est le contraire !
+vieille | jeune | « Jeune » veut dire : née il n’y a pas longtemps. C’est le contraire !
+vieille | petite | « Petite » dit la taille, pas l’âge.
+enlève | goûte | Goûter, c’est mettre un peu de plat dans sa bouche.
+enlève | mets | Quand je mets du sel, j’en ajoute. C’est presque pareil !
+éteins | cherche | Quand je cherche la lumière, elle ne change pas.
+éteins | regarde | Quand je regarde la lumière, elle reste allumée.
+doux | fondant | Un chocolat peut être amer et fondant en même temps.
+doux | noir | « Noir », c’est une couleur. Le chocolat noir est souvent amer.
+part | roule | Le train roule aussi quand il arrive.
+part | s’arrête | Quand il arrive en gare, le train s’arrête. Cela va ensemble !
+distrait | grand | On peut être grand et attentif en même temps.
+distrait | sage | On peut être sage et attentif en même temps.
+recule | attend | Quand il attend, le bus ne bouge pas. Il ne va pas dans l’autre sens.
+recule | roule | Quand il avance, le bus roule. Cela va ensemble !
+silencieuse | large | Une rue peut être bruyante et large en même temps.
+silencieuse | longue | Une rue peut être bruyante et longue en même temps.
+tordue | large | Une route peut être droite et large en même temps.
+tordue | longue | Une route peut être droite et longue en même temps.
+sort | court | Le chat peut courir pour entrer. Ce n’est pas le contraire.
+sort | dort | Quand le chat dort, il ne change pas de place.
+difficile | court | Un chemin peut être facile et court en même temps.
+difficile | joli | Un chemin peut être facile et joli en même temps.
+ouverte | cassée | Une porte peut être fermée et cassée en même temps.
+ouverte | grande | Une porte peut être fermée et grande en même temps.
+faible | grand | Le lion peut être fort et grand en même temps.
+faible | gros | Le lion peut être fort et gros en même temps.
+perd | commence | Commencer la course, c’est au début. Gagner, c’est à la fin.
+perd | court | Pour gagner, Paul court. Cela va ensemble !
+méchant | grand | Un géant peut être gentil et grand en même temps.
+méchant | poli | Un géant peut être gentil et poli en même temps.
+ennuyeux | drôle | Un film peut être intéressant et drôle en même temps.
+ennuyeux | long | Un film peut être intéressant et long en même temps.
+triste | gentille | Lina peut être joyeuse et gentille en même temps.
+triste | petite | Lina peut être joyeuse et petite en même temps.
+étroit | droit | Un chemin peut être large et droit en même temps.
+étroit | long | Un chemin peut être large et long en même temps.
+légère | grande | Une valise peut être lourde et grande en même temps.
+légère | pleine | Une valise pleine est souvent lourde. Cela va ensemble !
+dure | collante | Une pâte peut être molle et collante en même temps.
+dure | sucrée | Une pâte peut être molle et sucrée en même temps.
+descend | tourne | Un ballon peut monter et tourner en même temps.
+descend | vole | Quand il monte dans le ciel, le ballon vole. Cela va ensemble !
+fermée | cassée | Une fenêtre peut être ouverte et cassée en même temps.
+fermée | propre | Une fenêtre peut être ouverte et propre en même temps.
+ferme | commence | Quand le magasin ouvre, la journée commence. Cela va ensemble !
+ferme | reste | « Rester », c’est ne pas s’en aller. On ne parle pas de la porte.
+vide | gros | Un seau peut être plein et gros en même temps.
+vide | lourd | Un seau plein est souvent lourd. Cela va ensemble !
+impoli | gentil | On peut être poli et gentil en même temps.
+impoli | grand | On peut être poli et grand en même temps.
+dernier | grand | Le premier coureur peut être grand.
+dernier | second | Le second arrive juste après le premier. Qui arrive à la fin ?
+peu profonde | claire | L’eau peut être profonde et claire en même temps.
+peu profonde | froide | L’eau peut être profonde et froide en même temps.
+faible | gentil | Un roi peut être puissant et gentil en même temps.
+faible | riche | Un roi peut être puissant et riche en même temps.
+pauvre | content | On peut être riche et content en même temps.
+pauvre | grand | On peut être riche et grand en même temps.
+endormi | calme | Un bébé peut être réveillé et calme en même temps.
+endormi | fatigué | Un bébé peut être réveillé et fatigué en même temps.
+mouillé | dur | Un sol peut être sec et dur en même temps.
+mouillé | propre | Un sol peut être sec et propre en même temps.
+claire | froide | Une pièce peut être sombre et froide en même temps.
+claire | petite | Une pièce peut être sombre et petite en même temps.
+salé | bon | Un gâteau peut être sucré et bon en même temps.
+salé | cuit | Un gâteau peut être sucré et cuit en même temps.
+capture | lâche | « Lâcher », c’est laisser partir. C’est le contraire !
+capture | regarde | Si la lionne regarde seulement, la gazelle peut partir.
+étrange | normal | « Normal » veut dire : comme d’habitude. C’est le contraire !
+étrange | simple | Un costume simple n’a rien de spécial. Celui du clown étonne.
+saute | dort | Quand il dort, le lapin ne bouge pas.
+saute | rampe | Ramper, c’est avancer sur le ventre. Le lapin, lui, quitte le sol.
+plein de boue | propre | Un sol boueux salit les bottes : il n’est pas propre.
+plein de boue | sec | Il pleut : le sol ne peut pas être sec.
+bouillante | glacée | « Glacée », c’est très froide. C’est le contraire !
+bouillante | salée | « Salée » dit le goût. On ne parle pas de chaleur.
+palais | cabane | Une cabane est petite et simple. Un roi n’y habite pas.
+palais | jardin | Dans un jardin, il y a des fleurs. Le roi n’y dort pas.
+paquet | journal | Un journal, c’est du papier à lire. On n’ouvre pas un journal pour voir ce qu’il cache.
+paquet | timbre | Un timbre se colle sur une lettre.
+débute | oublie | Quand on oublie la leçon, on ne la fait pas.
+débute | termine | « Terminer », c’est arriver à la fin. C’est le contraire !
+ravie | déçue | On est déçu quand le cadeau ne plaît pas. C’est le contraire !
+ravie | fâchée | Quand on est fâchée, on est en colère. Un cadeau fait plaisir.
+hurle | chante | Quand on chante, on fait de la musique avec sa voix.
+hurle | chuchote | « Chuchoter », c’est parler tout bas. C’est le contraire !
+apeuré | amusé | Quand on est amusé, on rit. Le garçon, lui, a peur.
+apeuré | rassuré | Quand on est rassuré, on n’a plus peur. C’est le contraire !
+en pagaille | bien rangée | « Bien rangée » : tout est à sa place. C’est le contraire !
+en pagaille | propre | « Propre » veut dire : pas sale. On ne sait pas si c’est rangé.
+brisé | entier | « Entier » veut dire : il ne manque rien. C’est le contraire !
+brisé | neuf | « Neuf » veut dire : on vient de l’acheter.
+démoli | bien gardé | Un château bien gardé a des soldats. Ses murs sont debout.
+démoli | tout neuf | Un château tout neuf vient d’être construit. C’est le contraire !
+flétrie | fraîche | Une fleur fraîche vient d’être cueillie. C’est le contraire !
+flétrie | éclose | Une fleur éclose vient de s’ouvrir. Elle est encore belle.
+épuisé | joyeux | On est joyeux quand on est content. On ne parle pas de fatigue.
+épuisé | reposé | Quand on est reposé, on n’est plus fatigué. C’est le contraire !
+puissant | doux | Un bruit doux ne gêne pas les oreilles. C’est le contraire !
+gigantesque | ancienne | « Ancienne » veut dire : très vieille. On ne parle pas de la taille.
+gais | fâchés | Quand on est fâché, on est en colère.
+gais | tristes | Quand on est triste, on a envie de pleurer. C’est le contraire !
+doucement | bruyamment | « Bruyamment », c’est avec du bruit. On ne parle pas de vitesse.
+doucement | vite | Si Tom marche vite, il arrive tôt. C’est le contraire !
+pesamment | légèrement | « Légèrement », c’est sans appuyer. C’est le contraire !
+pesamment | vite | « Vite » dit la vitesse. On ne parle pas du poids du géant.
+astucieux | grand | « Grand » dit la taille. On peut être malin et petit.
+astucieux | naïf | Quelqu’un de naïf croit tout ce qu’on lui dit. C’est le contraire !
+commerçant | client | Le client achète. Le marchand vend.
+commerçant | voleur | Le voleur prend sans payer. Il ne vend pas de légumes.
+sanglote | chante | Quand on chante, on fait de la musique. On n’a pas de larmes.
+sanglote | rit | Quand on rit, on est content. C’est le contraire !
+creuse | petite | « Petite » dit la taille. Une petite assiette peut être plate.
+creuse | plate | Dans une assiette plate, la soupe déborde. C’est le contraire !
+fortuné | malade | « Malade » parle de la santé, pas de l’argent.
+arrange | casse | Quand on casse le vélo, il ne marche plus. C’est le contraire !
+arrange | perd | Quand on perd une chose, on ne sait plus où elle est.
+calme | bruyante | « Bruyante », c’est avec beaucoup de bruit. C’est le contraire !
+calme | sombre | « Sombre », c’est sans lumière. On ne parle pas de bruit.
+garde | ferme | Quand le gardien ferme le musée, la journée est finie.
+garde | quitte | « Quitter », c’est s’en aller. Le gardien, lui, reste.
+réservée | bavarde | Une fillette bavarde parle beaucoup. C’est le contraire !
+réservée | hardie | « Hardie » veut dire : qui ose tout. C’est le contraire !
+resserré | large | Sur un chemin large, il y a de la place. C’est le contraire !
+resserré | long | Un chemin long peut être large.
+## V13-CE1
+sens figuré | sens propre | Un film ne casse rien. Tes oreilles sont encore entières ! | Ce film me casse
+sens figuré | sens propre | Le problème ne casse pas la tête pour de vrai. Il fait beaucoup réfléchir. | casse-tête
+sens figuré | sens propre | Le sang ne devient pas de la glace. La nouvelle fait très peur. | glacé le sang
+sens figuré | sens propre | Toutes les têtes sont dures ! Ici, on veut dire que Hugo n’écoute pas. | tête dure
+sens figuré | sens propre | Des cordes ne tombent pas du ciel. Il pleut très fort. | Il pleut des cordes
+sens figuré | sens propre | Une maison ne ferme pas les yeux. Elle est calme sous la neige. | La maison dort
+sens figuré | sens propre | Le ciel ne se fâche pas comme toi. Il va y avoir un orage. | Le ciel est en colère
+sens figuré | sens propre | Le velours est un tissu. Une voix n’est pas en tissu : elle est douce. | voix de velours
+sens figuré | sens propre | Le soleil n’a pas de mains pour caresser. Il chauffe doucement. | Le soleil caresse
+sens figuré | sens propre | Le temps n’a pas de jambes pour courir. Il semble passer vite. | Le temps file
+sens figuré | sens propre | Le vent n’a pas de bouche pour crier. Il fait beaucoup de bruit. | Le vent hurle
+sens figuré | sens propre | Lina n’est pas partie en fusée ! Elle rêve, elle n’écoute pas. | dans la lune
+sens figuré | sens propre | Un cœur n’est pas en pierre. On veut dire que mon frère est dur avec les autres. | cœur de pierre
+sens figuré | sens propre | Tom n’est pas aussi grand que le ciel ! Il rêve. | la tête dans les nuages
+sens figuré | sens propre | On ne grimpe pas sur ces cadeaux. Il y en a beaucoup, c’est tout. | Une montagne de cadeaux
+sens figuré | sens propre | Zoé n’a pas une tête d’éléphant ! Elle se souvient de tout. | mémoire d’éléphant
+elle est née peu à peu | elle a disparu | Si l’idée avait disparu, elle ne serait plus dans sa tête.
+elle est née peu à peu | elle a poussé comme une graine | Une graine pousse dans la terre. Une idée n’a pas de racines.
+elle grandit | elle descend | Descendre, c’est aller vers le bas. Monter, c’est aller vers le haut.
+elle grandit | elle grimpe à l’échelle | La colère n’a pas de jambes pour grimper à une échelle.
+elle fait un bruit sourd de colère | elle chante | Quand on gronde, on n’est pas content. On ne chante pas.
+elle fait un bruit sourd de colère | elle punit | Les parents grondent et punissent. La foule, elle, ne punit personne.
+elle semble surveiller | elle ne dort pas | La lune n’est pas une personne : elle ne dort jamais pour de vrai.
+elle semble surveiller | elle se lève | La lune est déjà au-dessus de la ville.
+une couche qui couvre tout | un drap | Un drap est sur un lit. Ici, c’est de la neige.
+une couche qui couvre tout | un vêtement chaud | Un village ne porte pas de vêtement. Et la neige est froide !
+elle est calme | elle ronfle | Quand on ronfle, on fait du bruit. Une rivière qui dort n’en fait pas.
+elle est calme | elle se couche | Une rivière n’a pas de lit avec des draps !
+elle fait des virages | elle mord | Le serpent mord, mais une route n’a pas de dents.
+elle fait des virages | elle rampe | Le serpent rampe, mais une route ne bouge pas.
+elle commence à s’animer | elle ouvre les yeux | Une ville n’a pas d’yeux. Que se passe-t-il dans les rues le matin ?
+elle commence à s’animer | elle s’endort | « S’endormir », c’est le contraire de « s’éveiller ».
+il s’est entendu d’un coup | il a bondi | Un bruit n’a pas de pattes pour bondir.
+il s’est entendu d’un coup | il m’a mordu | Un bruit n’a pas de dents pour mordre.
+très douce | en tissu | Le velours est un tissu, mais le chat a de vrais poils.
+très douce | très chaude | Pense au velours : que sent ta main quand elle le touche ?
+il pleut | il crie | Quand on pleure, des gouttes coulent. Crier ne mouille pas.
+il pleut | il est triste | Le ciel n’a pas de chagrin. Que voit-on couler ?
+il brûle tout | il mange | Le feu n’a pas de bouche pour manger des arbres.
+il brûle tout | il éteint | On éteint le feu avec de l’eau. Le feu n’éteint rien.
+il était très tendre | il a brûlé | Un gâteau brûlé est dur et amer.
+il était très tendre | il a coulé | La glace fond et coule. Un gâteau ne coule pas.
+il se couvre | il met un manteau | Un jardin ne porte pas de manteau.
+il se couvre | il se lave | S’habiller et se laver, ce n’est pas la même chose.
+il fait un bruit doux et régulier | il est cassé | Un moteur cassé ne tourne plus ou fait un vilain bruit.
+il fait un bruit doux et régulier | il fait comme un chat | Un moteur n’est pas un chat. Pense au bruit que fait un chat content.
+il arrive bientôt | il casse la porte | Frapper à la porte, c’est toquer. On ne casse rien.
+il arrive bientôt | il toque à la porte | Le printemps est une saison : il n’a pas de main pour toquer.
+il a augmenté | il est monté à l’arbre | Un prix ne monte pas aux arbres ! Les fraises coûtent plus cher.
+il a augmenté | il est tombé | Quand on grimpe, on va vers le haut. Tomber, c’est le contraire.
+il fait un joli bruit | il fait un concert | Un ruisseau n’a pas de musiciens. Écoute l’eau sur les pierres.
+il fait un joli bruit | il pleure | Quand on chante, on n’est pas triste.
+il est partout | il est roi | Le silence n’a pas de couronne. Que fait un roi dans son pays ?
+il est partout | il pleut | Il ne pleut pas dans une classe ! La phrase parle de silence.
+il disparaît à l’horizon | il s’allonge | Le soleil est rond : il ne s’allonge pas.
+il disparaît à l’horizon | il va au lit | Le soleil n’a pas de lit. Que voit-on le soir ?
+il s’écoule | il marche | Le temps n’a pas de jambes pour marcher.
+il s’écoule | il traverse la rue | Le temps n’est pas une personne qui traverse la rue.
+il fait un bruit aigu | il appelle un chien | Le vent n’a pas de chien à appeler !
+il fait un bruit aigu | il joue d’un sifflet | Le vent n’a pas de bouche pour jouer d’un sifflet.
+pleine de choses | avec beaucoup d’argent | Une histoire n’a pas de porte-monnaie.
+pleine de choses | très chère | On n’achète pas l’histoire d’un château.
+elles bougent dans tous les sens | elles chantent | Danser, c’est avec le corps. Chanter, c’est avec la voix.
+elles bougent dans tous les sens | elles font un spectacle | Les feuilles ne sont pas des artistes. C’est le vent qui les pousse.
+il ne trouve pas quoi dire | il a perdu ses livres | La phrase parle de mots, pas de livres.
+il ne trouve pas quoi dire | il oublie son nom | Il connaît son nom. Ce sont les mots pour parler qui ne viennent pas.
+elles frappent fort | elles boudent | Quand on boude, on ne bouge plus. Les vagues, elles, tapent.
+elles frappent fort | elles crient | Les vagues n’ont pas de bouche pour crier.
+il le lit avec passion | il le déchire | Si Lucas déchire son livre, il ne connaîtra pas la fin.
+il le lit avec passion | il le mange | Un livre ne se mange pas !
+elle s’énerve très vite | elle court vite | Les nerfs ne font pas courir. On parle de son humeur.
+elle s’énerve très vite | elle est blessée | Ma sœur n’a pas mal. On parle de son humeur.
+il bat très vite | il frappe quelqu’un | Un cœur n’a pas de poings pour frapper.
+il bat très vite | il s’arrête | Si le cœur s’arrête, il ne bat plus.
+une très grande faim | un loup affamé | Mon père n’est pas un loup ! Pense à ce qu’un loup peut manger.
+une très grande faim | un petit creux | Un petit creux, c’est quand on a un peu faim. Un loup mange beaucoup.
+une grande quantité | une goutte | Un torrent, c’est beaucoup d’eau. Une goutte, c’est très peu.
+une grande quantité | une rivière de montagne | Il n’y a pas de vraie rivière sur ses joues !
+une grande quantité qui arrive d’un coup | un nuage | Un nuage apporte la pluie. Une vague, c’est autre chose.
+une grande quantité qui arrive d’un coup | une vague de la mer | La mer ne recouvre pas la France ! Ici, on parle de froid.
+## V18-CE1
+* | Autrefois, nous irons à la mer. | « Autrefois », c’était il y a longtemps. « Nous irons », c’est plus tard.
+* | Je mets mes chaussures autrefois. | « Autrefois », c’était il y a longtemps. « Je mets », c’est maintenant.
+* | J’ai rangé une averse dans mon sac. | Une averse, c’est de la pluie. On ne range pas la pluie dans un sac.
+* | Une averse a réparé le toit. | Une averse, c’est de la pluie. La pluie ne répare rien.
+* | Je bois un verre courageux. | Un verre n’a jamais peur : il ne peut pas être courageux.
+* | Le caillou courageux est gris. | Un caillou n’a jamais peur : il ne peut pas être courageux.
+* | Zoé est généreuse : elle a froid. | Avoir froid, cela ne dit pas si Zoé est généreuse.
+* | Zoé est généreuse : elle garde tout. | Quand on est généreux, on ne garde pas tout pour soi.
+* | Je mange une niche. | Une niche, c’est la maison du chien. Cela ne se mange pas !
+* | Le poisson nage dans sa niche. | Une niche, c’est la maison du chien, pas celle du poisson.
+* | Je recule ma soupe avec une cuillère. | Reculer, c’est aller en arrière. Avec une cuillère, on remue la soupe.
+* | Le gâteau recule dans le four. | Reculer, c’est aller en arrière. Un gâteau ne bouge pas tout seul.
+faire comprendre | changer la règle | Quand on explique la règle, elle reste la même.
+faire comprendre | poser une question | Celui qui pose une question ne sait pas. Elle, elle connaît la règle.
+qui casse facilement | qui coûte cher | Un vase peut être fragile et ne pas coûter cher.
+qui casse facilement | qui est très lourd | Un verre est fragile et il n’est pas lourd.
+courir très vite | dormir debout | Un cheval qui galope bouge beaucoup : il ne dort pas.
+courir très vite | marcher lentement | Au galop, le cheval est pressé : il ne va pas lentement.
+parler tout bas | ne rien dire | Si on ne dit rien, on n’a pas besoin de venir à l’oreille.
+parler tout bas | parler très fort | À l’oreille, on ne parle pas fort : cela ferait mal !
+très fatigué | très content | On est épuisé après un gros effort. On ne parle pas de joie.
+très fatigué | un peu fâché | On est épuisé après un gros effort. On ne parle pas de colère.
+pas large | pas long | Un chemin étroit peut être très long.
+pas large | pas propre | Un chemin étroit peut être propre ou sale.
+`);
+function vocabCarte(x){ const k=x.id+'|'+x.r+'|'+x.w, i=(VOCAB_ICI[k]||[]).find(z=>(x.p+' '+x.ask).includes(z[0])); return i?i[1]:VOCAB[k]||VOCAB[x.id+'|*|'+x.w]||''; }
+
+/* Vocabulaire du CP (V2, V204, V4, V6, V9) : même écriture et mêmes règles que regles-62 ; 75 signes au plus, mots très simples, à écouter avec 🔊 (25/12/2026, accord de l'enseignante). */
+vocabLire(`
+## V2-CP
+le temps est joli | il dessine | On parle du temps qu’il fait dehors, pas d’un dessin.
+le temps est joli | il fabrique un gâteau | Le gâteau, c’est dans la première phrase.
+un groupe | un livre avec des images | Un livre ne joue pas au parc !
+un groupe | un ruban | Un ruban ne joue pas au parc !
+une promenade à pied | une course | Quand on marche, on ne court pas.
+une promenade à pied | une marche d’escalier | Il n’y a pas d’escalier dans la forêt.
+un signe pour écrire la musique | un soleil | Le mot « sol » n’est pas le mot « soleil ».
+un signe pour écrire la musique | une clé pour ouvrir la grande porte | La clé de la porte, c’est dans la première phrase.
+un instrument de musique | ce qui donne l’énergie au téléphone | La batterie du téléphone, c’est dans la première phrase.
+un instrument de musique | un jeu | On joue aussi de la guitare. Ce n’est pas un jeu.
+l’appareil pour faire cuire | un frigo | Un frigo garde le froid. Il ne cuit pas.
+l’appareil pour faire cuire | une dame qui prépare le repas | On n’allume pas une dame !
+elle quitte le sol | elle s’arrête | La fusée va vers la lune : elle ne s’arrête pas.
+elle quitte le sol | elle tombe dans la mer | La fusée monte vers la lune. Elle ne tombe pas.
+elle lui dit bravo | elle la console | On console un enfant qui pleure.
+elle lui dit bravo | elle la gronde devant la classe | Le dessin est beau : la maîtresse est contente.
+elle vole au-dessus | elle dort dessus | Dans « survole », il y a « vole ».
+elle vole au-dessus | elle nage dedans | Dans « survole », il y a « vole ».
+un très grand et beau château | une cabane au fond des bois | Une cabane est trop petite pour une princesse.
+un très grand et beau château | une grotte | Dans une grotte, il fait noir et froid.
+il boit en suçant | il lance par terre | S’il lance le biberon, il n’a plus de lait.
+il boit en suçant | il mord | Un bébé n’a pas encore beaucoup de dents.
+il passe sa langue dessus | il se gratte avec ses griffes | On lèche une glace. Ce n’est pas avec des griffes.
+il passe sa langue dessus | il se mord | Se mordre fait mal ! Le chat veut être propre.
+il fait un trou | il bouche | Boucher, c’est fermer. Où mettre l’os ?
+il fait un trou | il saute par-dessus | S’il saute, l’os n’est pas caché.
+il en met un peu dans sa bouche | il la jette à la poubelle | Il a une cuillère. On ne jette pas avec une cuillère.
+il en met un peu dans sa bouche | il la sent | On sent avec le nez, sans cuillère.
+très bon | très dur | Un gâteau très dur fait mal aux dents. On n’en reprend pas.
+très bon | très froid | Froid ne veut pas dire que j’en veux encore.
+il part très vite | il dort | Il a peur : il ne dort pas.
+il part très vite | il mange de l’herbe | Il a peur : il ne mange pas.
+une petite maison au toit de paille | un grand château avec des tours | Le château, c’est pour le roi.
+une petite maison au toit de paille | une école | Le loup de l’histoire ne va pas à l’école !
+on ne le voit plus | il grandit | S’il grandit, on le voit encore mieux.
+on ne le voit plus | il saute du chapeau | S’il saute du chapeau, on le voit.
+il retourne la terre | il coupe l’herbe | Pour couper l’herbe, on prend une tondeuse.
+il retourne la terre | il plante des arbres | La phrase ne parle pas d’arbres.
+tout mouillé | tout sale | La pluie, c’est de l’eau. L’eau ne salit pas.
+tout mouillé | tout sec | Sous la pluie, on n’est pas sec !
+très fatigué | très content | Après une longue journée, on a envie de dormir.
+très fatigué | très sale | La phrase ne parle pas de se laver.
+il arrête le feu | il allume un autre feu | Un pompier n’allume pas de feu !
+il arrête le feu | il regarde | Il a une lance avec de l’eau : il travaille.
+celui qui attrape des poissons | celui qui conduit le bus | On ne trouve pas de poisson dans un bus !
+celui qui attrape des poissons | celui qui vend des fruits | Attention : la pêche est un fruit, mais pas ici.
+la ligne au loin, entre ciel et terre | le bas d’une montagne | La phrase ne parle pas de montagne.
+la ligne au loin, entre ciel et terre | le haut du ciel, juste au-dessus de nous | Quand il se lève, le soleil est tout en bas, au loin.
+qui peut se casser facilement | qui est très solide et très large | Un pont solide ne casse pas.
+qui peut se casser facilement | très long | La phrase ne parle pas de la longueur.
+ils se disputent | ils dorment | Ils veulent tous le ballon : ils ne dorment pas.
+ils se disputent | ils s’embrassent | Ils veulent tous le ballon. Sont-ils gentils ?
+ils partent loin | ils chantent | Ils vont vers un autre pays. Chanter ne fait pas avancer.
+ils partent loin | ils dorment dans leur nid | Dans leur nid, ils ne vont pas vers un autre pays.
+elle va prendre le jus des fleurs | elle dort | L’abeille travaille : elle fait du miel.
+elle va prendre le jus des fleurs | elle pique les gens dans le jardin | La phrase parle des fleurs, pas des gens.
+tout est mélangé | tout est neuf | On peut avoir des jouets neufs et bien rangés.
+tout est mélangé | tout est propre | La phrase dit : rien n’est rangé.
+la pièce où l’on bricole | la chambre de mes parents | On ne met pas un marteau dans une chambre.
+la pièce où l’on bricole | la cuisine | Dans la cuisine, on range les casseroles.
+un moment pour faire quelque chose | la pluie ou le soleil | Le temps qu’il fait, c’est dans la première phrase.
+un moment pour faire quelque chose | une horloge accrochée au mur | L’horloge donne l’heure. Je n’ai pas besoin d’elle pour jouer.
+très peur | très faim | Quand on a faim, on ne tremble pas.
+très peur | très froid | On peut trembler de froid, mais pas ici. Pense à un monstre !
+très fort | pas du tout | S’il ne pleut pas, on peut sortir.
+très fort | un petit peu | Pour un petit peu de pluie, on peut sortir.
+elle ramasse | elle arrose un peu | Pour arroser, il faut de l’eau.
+elle ramasse | elle plante | Les fleurs sont déjà dans le pré.
+les petits du canard | les poussins de la poule | La cane n’est pas une poule.
+les petits du canard | les œufs | Les œufs ne marchent pas !
+elle dort pendant l’hiver | elle chasse | La marmotte ne sort pas dans la neige.
+elle dort pendant l’hiver | elle pêche dans la rivière | La marmotte vit à la montagne. Elle ne pêche pas.
+elle est partout dessus | elle fond | Quand la neige fond, on revoit l’herbe.
+elle est partout dessus | elle tombe à côté du jardin | La phrase dit : le jardin. Pas à côté.
+elle coule | elle gèle | L’eau gelée ne bouge plus.
+elle coule | elle sèche | Sous la pluie, la vitre ne sèche pas.
+elle marche à petits pas rapides | elle dort dans un petit trou | La souris est dans la cuisine, pas dans son trou.
+elle marche à petits pas rapides | elle mange | La phrase ne parle pas de fromage.
+il bouge d’avant en arrière | il coule | Un bateau qui coule va au fond de l’eau.
+il bouge d’avant en arrière | il s’arrête au bord de la plage | Il est sur les vagues, pas sur la plage.
+il fait des sons comme pour parler | il dort | Le bébé essaie de parler : il ne dort pas.
+il fait des sons comme pour parler | il pleure pour avoir son biberon | La phrase ne parle pas de biberon.
+un petit lit de bébé | un jouet | On ne dort pas dans un jouet.
+un petit lit de bébé | une poussette à trois roues | Une poussette, c’est pour se promener.
+endormi | réveillé | Il est bien calme dans les bras de maman.
+endormi | énervé | Un bébé énervé crie et bouge.
+celui qui coupe les arbres | celui qui fait le pain | Celui qui fait le pain, c’est le boulanger.
+celui qui coupe les arbres | celui qui soigne les animaux | Celui qui soigne les animaux, c’est le vétérinaire.
+il regarde sans bouger | il dort | Le chat veut attraper la souris : il ne dort pas.
+il regarde sans bouger | il joue à la balle | S’il joue, la souris va l’entendre.
+un habit en métal | un grand cheval blanc | On ne porte pas un cheval !
+un habit en métal | une épée | L’épée se tient dans la main. L’armure se met sur le corps.
+il fait son cri | il dort dans sa niche | Le chien a vu le facteur : il ne dort pas.
+il fait son cri | il mange | La phrase ne parle pas de sa gamelle.
+un pont qu’on peut lever | un cheval | On monte sur un cheval, mais ici on parle d’un château.
+un pont qu’on peut lever | une tour tout en haut du château | Dans « pont-levis », il y a « pont ».
+du feu | de la fumée | La fumée est grise. Les flammes sont rouges et jaunes.
+du feu | de l’eau | Les flammes brûlent. L’eau ne brûle pas.
+il fait entrer doucement | il déchire | Le facteur n’abîme pas les lettres.
+il fait entrer doucement | il lit devant la porte | Le facteur ne lit pas les lettres des autres.
+un petit animal avec des piquants | un oiseau avec un long bec | Un oiseau s’envole quand il a peur.
+un petit animal avec des piquants | un poisson | Un poisson ne se met pas en boule.
+le jardin des légumes | la forêt | On n’arrose pas une forêt.
+le jardin des légumes | la maison du jardinier | On n’arrose pas une maison !
+il tourne autour, en cachette | il chante | S’il chante, le berger va l’entendre.
+il tourne autour, en cachette | il dort à côté des moutons | Le loup veut manger les moutons : il ne dort pas.
+l’objet qui sert à peser | un grand sac pour les légumes | On ne pèse pas avec un sac.
+l’objet qui sert à peser | une caisse | La caisse sert à ranger l’argent.
+il la fait monter | il la coupe | Avec une voile coupée, le bateau n’avance plus.
+il la fait monter | il la lave avec de l’eau | La phrase ne parle pas de laver.
+une longue tige qui pend des arbres | une banane | Le singe mange la banane. Il ne s’y balance pas !
+une longue tige qui pend des arbres | une corde pour faire sécher le linge | Dans la forêt des singes, il n’y a pas de linge.
+elles font un petit bruit sec | elles poussent sur les branches | Les feuilles mortes sont tombées.
+elles font un petit bruit sec | elles volent | Elles sont sous mes pieds : elles ne volent pas.
+elle trouve ça très bon | elle a mal aux dents | Quand on a mal aux dents, on n’est pas content.
+elle trouve ça très bon | elle s’ennuie | On ne s’ennuie pas avec une glace !
+qui parle beaucoup | qui dort beaucoup | Quand on dort, on ne parle pas.
+qui parle beaucoup | qui mange beaucoup | La phrase ne parle pas de manger.
+l’envie de manger | l’envie de dormir | L’envie de dormir, c’est le sommeil.
+l’envie de manger | l’envie de jouer | L’ogre ne veut pas jouer. Que fait un ogre ?
+il mange par petits bouts | il cache sous les feuilles | S’il la cache, elle reste entière.
+il mange par petits bouts | il lance | L’écureuil a faim : il ne lance pas la noisette.
+qui aime manger de bonnes choses | qui est toujours sage à la maison | La phrase parle de bonbons, pas d’être sage.
+qui aime manger de bonnes choses | qui n’a jamais faim | Il adore les bonbons : il a souvent faim !
+percée, sans air | neuve et bien gonflée | Une roue neuve, on ne la répare pas.
+percée, sans air | très propre | Une roue propre, on ne la répare pas.
+qui a peur d’aller vers les autres | qui parle fort à tout le monde | La phrase dit : elle n’ose pas parler.
+qui a peur d’aller vers les autres | très forte | La phrase ne parle pas de ses muscles.
+une nuit sans lumière | une nuit de neige | La neige est blanche. Ici, on ne voit rien.
+le tuyau d’eau du pompier | il lance | « Il lance », c’est dans la première phrase.
+le tuyau d’eau du pompier | une balle | La balle, c’est dans la première phrase.
+tout rond | debout | On ne dort pas debout.
+tout rond | une boule de neige | Un chat n’est pas en neige !
+un miroir | de la neige | On ne se voit pas dans la neige.
+un miroir | un dessert froid | Le dessert, c’est dans la première phrase.
+la roche en feu du volcan | du savon | Un volcan n’a pas de savon !
+la roche en feu du volcan | il se lave | « Je me lave », c’est dans la première phrase.
+un jeu | un dessin de pays | La carte du pays, c’est dans la première phrase.
+un jeu | une lettre | On ne joue pas avec une lettre.
+un morceau de papier | un livre | Dans un livre, on lit. On n’écrit pas dessus.
+un morceau de papier | une partie de l’arbre | La feuille de l’arbre, c’est dans la première phrase.
+un mot écrit qu’on envoie | un journal | Un journal, tout le monde peut l’acheter.
+un mot écrit qu’on envoie | une lettre de l’alphabet | La lettre A, c’est dans la première phrase.
+une peinture | le tableau de la classe | Le tableau de la classe n’est pas au musée.
+une peinture | un mur | On ne va pas au musée pour voir un mur.
+un trou profond où l’on creuse | le bout du crayon | Un homme ne peut pas entrer dans un crayon !
+un trou profond où l’on creuse | une maison | Le mineur travaille sous la terre.
+des bulles de savon | un gâteau | On ne met pas un gâteau dans le bain !
+des bulles de savon | une plante | La plante, c’est dans la première phrase.
+ce que la maîtresse met au travail | un cahier | La note est écrite dans le cahier.
+ce que la maîtresse met au travail | un son | Le son, c’est pour la musique, dans la première phrase.
+de l’argent | un jouet | Dans une tirelire, on ne met pas de jouet.
+de l’argent | une partie de la maison | Une chambre n’entre pas dans une tirelire !
+je le tiens et je l’emmène | l’entrée de la maison | La porte de la maison, c’est dans la première phrase.
+je le tiens et je l’emmène | une fenêtre | Mon sac n’a pas de fenêtre !
+attraper des poissons | un bateau | On peut pêcher sans bateau, au bord de l’eau.
+attraper des poissons | un fruit | Le fruit, c’est dans la première phrase.
+ce qu’on doit faire dans le jeu | un jeu | La règle, ce n’est pas le jeu. Elle dit comment jouer.
+ce qu’on doit faire dans le jeu | un outil pour tracer | L’outil pour tracer, c’est dans la première phrase.
+un objet de l’ordinateur | un fromage | Un ordinateur ne mange pas de fromage !
+un objet de l’ordinateur | un petit animal | L’animal, c’est dans la première phrase.
+devant les autres | derrière | Le dernier est derrière. Tom n’est pas le dernier.
+devant les autres | sur la tête | Tom court avec ses pieds, pas sur la tête !
+le petit tuyau de la théière | la bouche de l’oiseau | L’oiseau, c’est dans la première phrase.
+le petit tuyau de la théière | une anse | L’anse sert à tenir la théière.
+un petit rond rouge sur la peau | un bouton de veste | On ne coud pas un bouton sur le nez !
+un petit rond rouge sur la peau | un nez | Le bouton est sur le nez. Ce n’est pas le nez.
+les pointes du peigne | des cheveux | Le peigne passe dans les cheveux.
+les pointes du peigne | les dents de la bouche | Un peigne n’a pas de bouche !
+rester au soleil | se laver | On ne se lave pas avec le soleil.
+rester au soleil | un bain chaud | Dans un bain de soleil, il n’y a pas d’eau.
+un très bon cuisinier | un docteur | Un docteur soigne les malades.
+un très bon cuisinier | un élève | L’élève, c’est dans la première phrase.
+des gens les uns derrière les autres | la queue du chien | Le chien, c’est dans la première phrase.
+des gens les uns derrière les autres | un panier | Un panier n’est pas long. Que fait-on avant de payer ?
+il regarde les mots du journal | il se couche | On ne se couche pas dans un journal !
+il regarde les mots du journal | un meuble pour dormir | Le meuble, c’est dans la première phrase.
+un poids | un cahier | Dans un cahier, il n’y a pas de cerises !
+un poids | un objet pour lire | L’objet pour lire, c’est dans la première phrase.
+ce qui tient la table | un tiroir | Dans un tiroir, on range des choses.
+ce qui tient la table | une partie du corps | Une table n’a pas de corps !
+une note de musique | le plancher | Le sol mouillé, c’est dans la première phrase.
+une note de musique | un soleil | Le mot « sol » n’est pas le mot « soleil ».
+une partie haute du château | un voyage | Un voyage n’est pas haut.
+une partie haute du château | une course | Une course n’est pas haute.
+je le fais maintenant | dans le train | Le train sur les rails, c’est dans la première phrase.
+je le fais maintenant | j’ai fini | Si j’ai fini, je ne lis plus.
+il ouvre ses plumes en rond | il tourne | Le paon ne tourne pas. Il montre ses belles plumes.
+il ouvre ses plumes en rond | une roue de vélo | Un paon n’a pas de vélo !
+il s’enfonce dans l’eau | il flotte | Un bateau troué ne flotte plus.
+il s’enfonce dans l’eau | l’eau qui sort | L’eau du robinet, c’est dans la première phrase.
+un outil pour écrire | un crayon de couleur | Avec un crayon de couleur, on colorie.
+un outil pour écrire | une partie de l’oiseau | L’oiseau, c’est dans la première phrase.
+## V204-CP
+décoiffer | recoiffer | « Recoiffer », c’est coiffer encore une fois.
+déplier | replier | « Replier », c’est plier encore une fois.
+dévisser | revisser | « Revisser », c’est visser encore une fois.
+## V4-CP
+bizarre | doux | Un bruit doux ne fait pas peur.
+bizarre | normal | « Normal », c’est comme d’habitude. C’est le contraire !
+amusant | long | Un film long dure longtemps. On ne sait pas s’il fait rire.
+très beau | gris | Quand il fait gris, il y a des nuages.
+regarde | chasse | Chasser, c’est attraper un animal.
+regarde | écoute | On écoute avec les oreilles. On observe avec les yeux.
+gaie | fâchée | Fâchée, c’est en colère.
+gaie | triste | Triste, c’est quand on pleure. C’est le contraire !
+gentille | fâchée | Fâchée, c’est en colère.
+gentille | méchante | Méchante, c’est le contraire !
+calme, sans bruit | bruyante | Bruyante, c’est avec du bruit. C’est le contraire !
+calme, sans bruit | sale | Sale, c’est pas propre. On ne parle pas de bruit.
+très chaude | froide | Froide, c’est le contraire !
+très chaude | salée | Salée, c’est avec du sel.
+vite | doucement | Doucement, c’est le contraire !
+vite | lentement | Lentement, comme la tortue. C’est le contraire !
+épuisé | malade | Malade, c’est quand on va chez le docteur.
+épuisé | réveillé | Réveillé, c’est quand on ne dort plus.
+calme | méchant | Un chat méchant griffe. Il n’est pas tranquille.
+pas large | très large | Très large, c’est le contraire !
+pas large | très long | Un chemin très long peut être large.
+mangé | lavé | On ne lave pas la pâtée !
+mangé | refusé | Refuser, c’est dire non. Le chien a tout pris !
+crie très fort | chuchote | Chuchoter, c’est parler tout bas. C’est le contraire !
+crie très fort | dort | Un chien qui dort ne fait pas de bruit.
+drôle | sérieux | Quand on est sérieux, on ne rit pas.
+drôle | triste | Triste, c’est quand on pleure. C’est le contraire !
+plein | cassé | Un coffre cassé perd son or.
+médecin | boulanger | Le boulanger fait le pain.
+médecin | pompier | Le pompier éteint le feu.
+médecin | malade | Le malade, c’est celui qu’on soigne.
+parle tout bas | chante | Quand on chante, on fait de la musique.
+parle tout bas | crie | Quand on crie, tout le monde entend. C’est le contraire !
+très grand | tout petit | Tout petit, c’est le contraire !
+très grand | très gentil | Gentil, cela ne dit pas la taille.
+saute | dort | Quand il dort, le lapin ne bouge pas.
+saute | mange | Quand il mange, le lapin reste au même endroit.
+cruel | petit | Petit, cela dit la taille.
+bateau | avion | Un avion vole dans le ciel.
+bateau | train | Un train roule sur des rails.
+navire | avion | Un avion vole dans le ciel.
+navire | train | Un train roule sur des rails.
+pas tendre | frais | Le pain frais vient d’être fait. Il est encore mou.
+pas tendre | mou | Mou, c’est le contraire !
+craintif | gourmand | Gourmand, c’est quand on aime manger de bonnes choses.
+mouillé | neuf | Neuf, c’est quand on vient de l’acheter.
+petit chemin | grande route | Sur la grande route, il y a des voitures.
+petit chemin | rivière | Dans une rivière, il y a de l’eau.
+cassé | neuf | Neuf, c’est quand on vient de l’acheter.
+cassé | réparé | Réparé, c’est comme avant. C’est le contraire !
+ami | ennemi | Un ennemi, on ne l’aime pas. C’est le contraire !
+ami | voisin | Un voisin habite à côté de chez toi.
+découvert | lancé | Lancer, c’est jeter loin.
+découvert | perdu | Perdu, c’est quand on ne sait plus où c’est. C’est le contraire !
+vieux | grand | Grand, cela dit la taille. Un enfant peut être grand.
+attrapé | coupé | On coupe avec des ciseaux.
+attrapé | lâché | Lâcher, c’est ouvrir la main. C’est le contraire !
+fâchée | calme | Quand on est calme, on ne crie pas.
+fâchée | contente | Contente, c’est le contraire !
+vendre | garder | Garder, c’est ne pas donner.
+vendre | payer | Quand on achète, on paie. Cela va ensemble !
+détester | jouer | On peut aimer jouer !
+enlever | mettre | Mettre, c’est presque comme ajouter.
+enlever | poser | Poser, c’est mettre sur la table.
+éteint | cassé | Cassé, c’est quand cela ne marche plus.
+éteint | ouvert | Ouvert, c’est pour une porte.
+partir | entrer | Entrer, c’est aller dedans.
+partir | venir | Venir, c’est presque comme arriver.
+détacher | nouer | Nouer, c’est faire un nœud pour attacher.
+détacher | tirer | Tirer, c’est amener vers soi.
+reculer | courir | Quand on court, on avance vite.
+reculer | marcher | Quand on marche, on avance.
+silencieux | fort | Un bruit fort, c’est bruyant aussi !
+silencieux | joyeux | Joyeux, c’est quand on est content.
+finir | jouer | Jouer, c’est s’amuser.
+finir | partir | Partir, c’est s’en aller.
+cuit | chaud | Le lait cru peut être chaud ou froid.
+cuit | froid | Une carotte crue est froide. Cela va ensemble !
+dedans | haut | Haut, c’est comme le ciel.
+dedans | loin | Loin, c’est quand il faut marcher longtemps.
+derrière | dessous | Dessous, c’est comme le chat sous la table.
+derrière | à côté | À côté, c’est comme ton voisin de table.
+ouvrir | claquer | Claquer la porte, c’est la fermer fort.
+ouvrir | pousser | On peut pousser la porte pour la fermer.
+début | bout | Le bout, c’est presque comme la fin.
+début | milieu | Le milieu, c’est entre les deux.
+déshabiller | coiffer | Coiffer, c’est pour les cheveux.
+déshabiller | laver | Laver, c’est avec de l’eau et du savon.
+malheureux | calme | On peut être calme et heureux.
+extérieur | dessus | Dessus, c’est comme le verre sur la table.
+extérieur | haut | Haut, c’est comme le ciel.
+près | haut | Haut, c’est comme le ciel.
+près | long | Long, c’est comme un serpent.
+gros | grand | On peut être grand et maigre.
+gros | vieux | On peut être vieux et maigre.
+vieux | beau | Un pull neuf est souvent beau.
+vieux | propre | Un pull neuf est propre.
+se souvenir | chercher | On cherche une chose qu’on a perdue.
+se souvenir | perdre | Perdre, c’est ne plus savoir où c’est.
+courageux | gentil | On peut être gentil et peureux.
+courageux | timide | Timide, c’est quand on n’ose pas. C’est presque pareil !
+impoli | gentil | On peut être poli et gentil.
+impoli | sage | On peut être poli et sage.
+impossible | facile | Une chose facile, on peut la faire !
+impossible | vrai | Le contraire de « vrai », c’est « faux ».
+tirer | lancer | Lancer, c’est jeter loin.
+tirer | porter | Porter, c’est tenir dans ses bras.
+vider | boire | Boire, c’est avec la bouche.
+vider | verser | Je verse de l’eau pour remplir le verre.
+endormi | fatigué | On peut être fatigué et réveillé.
+endormi | levé | Quand on est levé, on ne dort plus. Cela va ensemble !
+turbulent | calme | Un enfant sage est calme. Cela va ensemble !
+turbulent | gentil | On peut être sage et gentil.
+salé | bon | Un gâteau sucré est bon !
+salé | doux | Un fruit bien sucré est doux.
+jamais | encore | Encore, c’est une fois de plus.
+jamais | souvent | Souvent, c’est beaucoup de fois.
+tard | souvent | Souvent, c’est beaucoup de fois.
+tard | vite | Vite, c’est comme le lapin qui court.
+faux | bon | Une réponse vraie est bonne. Cela va ensemble !
+faux | juste | Une réponse juste est vraie. C’est pareil !
+éteindre | casser | Casser, c’est faire des morceaux.
+éteindre | ouvrir | On ouvre une porte, pas une lampe.
+ennemi | copain | Un copain, c’est un ami. C’est pareil !
+ennemi | voisin | Un voisin habite à côté de chez toi.
+après | devant | Devant, c’est pour dire où. Avant, c’est pour dire quand.
+après | pendant | Pendant la fête, c’est au milieu de la fête.
+laid | gros | Un gros chat peut être beau.
+froid | lent | Lent, c’est comme la tortue.
+froid | tiède | Tiède, c’est encore un peu chaud.
+sombre | blanc | Blanc, c’est très clair. Cela va ensemble !
+sombre | bleu | Il y a du bleu clair. Cela va ensemble !
+triste | calme | On peut être calme et content.
+triste | gentil | On peut être gentil et content.
+assis | droit | On peut être debout, bien droit.
+assis | grand | Grand, cela dit la taille.
+dessous | dedans | Dedans, c’est comme les crayons dans la trousse.
+dessous | à côté | À côté, c’est comme ton voisin de table.
+rugueux | chaud | Un pull peut être doux et chaud.
+rugueux | mou | Un doudou est doux et mou.
+mou | froid | Une pierre peut être dure et froide.
+mou | lisse | Une table peut être dure et lisse.
+sortir | marcher | On marche pour entrer. Ce n’est pas le contraire.
+sortir | venir | Venir, c’est presque comme entrer.
+difficile | long | Un travail long peut être facile.
+faible | grand | On peut être grand et fort.
+faible | vif | Vif, c’est rapide.
+perdre | chercher | On cherche une chose qu’on ne trouve pas.
+perdre | jouer | On joue pour gagner !
+méchant | calme | On peut être calme et gentil.
+méchant | poli | On peut être poli et gentil.
+petit | gros | Un éléphant est grand et gros.
+petit | long | Un serpent peut être grand et long.
+bas | grand | Une tour est haute et grande.
+bas | long | Long, c’est comme un serpent.
+vieux | doux | Un bébé est jeune et sa peau est douce.
+vieux | petit | Un bébé est jeune et petit.
+nuit | matin | Le matin, il fait jour.
+nuit | midi | À midi, il fait jour.
+étroit | gros | Gros, c’est comme un éléphant.
+étroit | long | Une route peut être large et longue.
+baisser | porter | Porter, c’est tenir dans ses bras.
+baisser | tenir | Tenir, c’est garder dans la main.
+court | fin | Un fil est long et fin.
+court | haut | Haut, c’est comme le ciel.
+descendre | sauter | Sauter, c’est comme le lapin.
+sec | chaud | Dans le bain, on est mouillé et on a chaud.
+sec | propre | Après le bain, on est mouillé et propre.
+blanc | foncé | Le noir est une couleur foncée.
+blanc | gris | Le gris est entre les deux.
+fermé | cassé | Cassé, c’est en morceaux.
+fermé | rangé | Rangé, c’est à sa place.
+dernier | second | Le second arrive juste après le premier.
+dernier | seul | Seul, c’est quand il n’y a personne d’autre.
+sale | beau | Un habit propre est beau !
+sale | neuf | Un habit neuf est propre.
+lent | fort | Un cheval est rapide et fort.
+pauvre | grand | On peut être riche et grand.
+pauvre | vieux | On peut être riche et vieux.
+pleurer | chanter | On peut chanter et rire.
+pleurer | parler | Parler, c’est dire des mots.
+présent | jouet | Un jouet peut être un cadeau. Mais un livre aussi !
+présent | paquet | Le paquet, c’est le papier autour du cadeau.
+briser | coller | Coller, c’est remettre ensemble. C’est le contraire !
+sentier | maison | Dans une maison, on habite.
+sentier | pont | Un pont passe au-dessus de l’eau.
+heureux | fâché | Fâché, c’est en colère.
+hurler | chanter | Quand on chante, on fait de la musique.
+hurler | chuchoter | Chuchoter, c’est parler tout bas. C’est le contraire !
+gamin | adulte | Un adulte est grand. C’est le contraire !
+gamin | parent | Un parent, c’est un papa ou une maman.
+épuisé | joyeux | Joyeux, c’est quand on est content.
+épuisé | reposé | Reposé, c’est quand on a bien dormi. C’est le contraire !
+en colère | calme | Quand on est calme, on ne crie pas.
+en colère | content | Content, c’est le contraire !
+aimable | fâché | Fâché, c’est en colère.
+immense | bas | Bas, c’est près du sol.
+énorme | court | Court, c’est pas long.
+vêtement | bijou | Un bijou, c’est comme une bague ou un collier.
+vêtement | chaussure | Une chaussure se met au pied.
+habitation | jardin | Le jardin est autour de la maison.
+habitation | rue | Dans la rue, il y a des voitures.
+dévorer | boire | On boit de l’eau. On mange du pain.
+dévorer | dormir | On ne mange pas en dormant !
+discuter | écouter | Quand on écoute, on se tait.
+minuscule | géant | Un géant est très grand. C’est le contraire !
+minuscule | large | Large, c’est comme une grande route.
+frayeur | colère | La colère, c’est quand on est fâché.
+frayeur | joie | La joie, c’est quand on est content.
+mettre en ordre | déranger | Déranger, c’est tout mélanger. C’est le contraire !
+mettre en ordre | jeter | Jeter, c’est mettre à la poubelle.
+vif | lent | Lent, comme la tortue. C’est le contraire !
+vif | lourd | Lourd, c’est difficile à porter.
+observer | toucher | On touche avec les doigts.
+observer | écouter | On écoute avec les oreilles.
+crasseux | neuf | Neuf, c’est quand on vient de l’acheter.
+chuter | monter | Monter, c’est aller vers le haut.
+chuter | sauter | Quand on saute, on le fait exprès.
+découvrir | cacher | Cacher, c’est pour qu’on ne trouve pas. C’est le contraire !
+auto | bus | Dans un bus, il y a beaucoup de places.
+auto | vélo | Un vélo a deux roues et des pédales.
+## V6-CP
+sur un animal | sur un avion | La poule est un animal.
+sur un avion | sur un animal | Le pilote ne conduit pas une poule !
+la matière du lit | une petite forêt | On ne dort pas dans une forêt !
+une petite forêt | la matière du lit | On ne marche pas dans un lit !
+pour fermer un vêtement | pour allumer | On n’allume pas une veste !
+pour allumer | pour fermer un vêtement | Une lampe n’est pas un vêtement.
+pour trouver sa route | pour jouer | Papa ne joue pas quand il est sur la route.
+pour jouer | pour trouver sa route | La phrase dit : nous jouons.
+dans la bouche | sur un peigne | C’est la dent de Léo. Léo n’est pas un peigne !
+sur un peigne | dans la bouche | Un peigne n’a pas de bouche !
+en papier | sur la plante | On ne dessine pas sur une plante.
+sur la plante | en papier | Le papier ne pousse pas dans l’arbre.
+l’eau gelée | à manger | On ne mange pas la glace de la mare !
+à manger | l’eau gelée de la mare | La glace de la mare n’a pas le goût de fraise !
+dans la bouche | ce que l’on parle | Le chat ne parle pas !
+ce que l’on parle | dans la bouche | Nina n’a pas deux langues dans la bouche !
+un message | un signe de l’alphabet | On n’envoie pas un A ou un B à mamie.
+un signe de l’alphabet | un message | Mon prénom est fait avec a, b, c… pas avec du courrier.
+le bas de la table | une partie du corps | Une table n’a pas de corps !
+une partie du corps | le bas de la table | Tom ne met pas une table dans sa botte !
+un tas | pour faire marcher un objet | Des livres n’ont pas besoin d’électricité.
+pour faire marcher un objet | un tas | On ne met pas un tas dans une lampe.
+la couleur | la fleur | Un pull n’est pas une fleur !
+la fleur | la couleur | Une couleur ne sent rien.
+l’objet de l’ordinateur | l’animal | On ne clique pas avec un animal !
+l’animal | l’objet de l’ordinateur | Un ordinateur ne mange pas de fromage !
+pour écrire en classe | une peinture | La maîtresse n’écrit pas sur une peinture !
+une peinture | pour écrire en classe | Au musée, il n’y a pas de classe ni de craie.
+quand on joue | un grand bâtiment | On ne joue pas avec un bâtiment !
+un grand bâtiment | quand on joue | La phrase parle d’un château, pas d’un jeu.
+pour boire | la matière de la vitre | On ne boit pas dans une vitre !
+la matière | pour boire | On ne boit pas avec une vitre !
+## V9-CP
+couper | boire | On boit dans un verre.
+couper | coller | Pour coller, il faut de la colle.
+voir | marcher | On marche avec les pieds.
+voir | sentir | On sent avec le nez.
+balayer | dormir | On dort dans un lit.
+balayer | manger | On mange avec une fourchette.
+lire | boire | On boit dans un verre.
+lire | nager | On nage dans l’eau.
+du pain | des chaussures | On achète les chaussures dans un autre magasin.
+du pain | des livres | On achète les livres dans une librairie.
+un manteau | un maillot de bain | Le maillot de bain, c’est pour nager.
+un manteau | un verre | On ne met pas un verre sur soi !
+neige | colle | La colle ne tombe pas du ciel !
+neige | soupe | La soupe ne tombe pas du ciel !
+parapluie | gâteau | Un gâteau ne protège pas de la pluie !
+parapluie | livre | Un livre serait tout mouillé.
+colle | neige | La neige fond et mouille le papier.
+colle | soupe | La soupe, on la mange !
+lit | sac | Un sac est trop petit pour dormir !
+cuillère | chaise | On s’assoit sur une chaise.
+cuillère | trousse | Dans une trousse, on range les crayons.
+chaussures | gants | Les gants, c’est pour les mains.
+chaussures | lunettes | Les lunettes, c’est pour les yeux.
+cartable | lit | Dans un lit, on dort.
+assiette | cartable | Le cartable, c’est pour les cahiers.
+assiette | soulier | Un soulier, c’est pour le pied !
+bougies | crayons | Avec un crayon, on écrit.
+bougies | feuilles | Les feuilles sont sur les arbres.
+crayon | pull | Tailler, c’est faire une pointe. Un pull n’a pas de pointe !
+porte | banane | On ouvre une banane pour la manger.
+porte | pluie | On n’ouvre pas la pluie !
+nuit | colle | La colle sert à coller.
+nuit | jupe | Une jupe, c’est un habit.
+tableau | cartable | On ne peut pas écrire au cartable !
+tableau | crayon | La maîtresse écrit en grand, pour toute la classe.
+œuf | lit | Une poule ne fait pas de lit !
+œuf | nez | Une poule ne fait pas de nez !
+lait | miel | Le miel, c’est l’abeille qui le fait.
+lait | sable | Le sable est à la plage.
+soleil | chat | Un chat ne brille pas !
+soleil | lit | Un lit ne brille pas !
+pain | sable | Le sable est à la plage. On ne le mange pas !
+pain | savon | Le savon sert à se laver.
+niche | poche | Un chien n’entre pas dans une poche !
+niche | trousse | Un chien n’entre pas dans une trousse !
+mer | table | On ne nage pas dans une table !
+banane | chaise | On ne mange pas une chaise !
+banane | porte | On ne mange pas une porte !
+rails | arbres | Un train ne roule pas sur les arbres !
+rails | toits | Un train ne roule pas sur les toits !
+nid | pull | Un oiseau n’a pas de pull !
+trousse | jambe | On ne range pas un feutre dans sa jambe !
+trousse | soupe | On ne range pas un feutre dans la soupe !
+couteau | ballon | On joue avec un ballon.
+couteau | stylo | On écrit avec un stylo.
+* | le canard | Le canard a des plumes. Il fait coin-coin.
+* | le renard | Le renard est roux. Il vit dans la forêt.
+* | la poule | La poule a des plumes. Elle fait des œufs.
+* | le loup | Le loup vit dans la forêt. Il hurle.
+* | la vache | La vache vit dans le pré. Elle donne du lait.
+* | le mouton | Le mouton donne de la laine.
+* | le cheval | Le cheval galope dans le pré.
+* | le lapin | Le lapin a de longues oreilles. Il saute.
+* | le hibou | Le hibou est un oiseau. Il vole la nuit.
+* | le chien | Le chien aboie. Il garde la maison.
+* | la souris | La souris est petite et grise.
+* | le docteur | Le docteur soigne les malades.
+* | le pompier | Le pompier éteint le feu.
+* | le boulanger | Le boulanger fait le pain.
+* | le facteur | Le facteur apporte les lettres.
+* | la maîtresse | La maîtresse fait la classe.
+* | le bateau | Le bateau va sur l’eau.
+* | le vélo | Le vélo a deux roues et des pédales.
+* | l’avion | L’avion vole dans le ciel.
+* | l’oiseau | Un oiseau n’a pas de pilote !
+* | le train | Le train roule sur des rails.
+* | la banane | La banane est jaune et longue.
+* | le citron | Le citron est jaune.
+* | la cerise | La cerise est rouge et toute petite.
+* | la tomate | La tomate est rouge et ronde.
+* | la chaise | On s’assoit sur une chaise.
+* | le couteau | On coupe avec un couteau.
+* | la table | On mange sur la table.
+* | le verre | On boit dans un verre.
+* | la trousse | On range ses crayons dans une trousse.
+* | le lit | On dort dans un lit.
+* | la chaussure | La chaussure se met au pied.
+* | le bonnet | Le bonnet se met sur la tête.
+* | la jupe | La jupe est un habit. On ne la met pas sur la tête.
+* | le gant | Le gant se met sur la main.
+* | la porte | On ouvre la porte pour entrer.
+* | la colle | On colle avec la colle.
+* | L’arbre va à la piscine. | Un arbre ne marche pas !
+* | Le ballon lit une histoire. | Un ballon ne sait pas lire !
+* | Le bateau dort dans son lit. | Un bateau ne dort pas !
+* | Le bébé conduit un camion. | Un bébé est trop petit pour conduire !
+* | Je mange mon cartable. | Un cartable, cela ne se mange pas !
+* | Le chat conduit le bus. | Un chat ne sait pas conduire !
+* | Le couteau chante. | Un couteau n’a pas de voix !
+* | Je bois avec un crayon. | On écrit avec un crayon. On ne boit pas avec !
+* | Le docteur fait du miel. | Le miel, c’est l’abeille qui le fait.
+* | La fleur fait du vélo. | Une fleur n’a pas de jambes !
+* | Le gâteau court vite. | Un gâteau n’a pas de jambes !
+* | Je mange mon lit. | Un lit, cela ne se mange pas !
+* | Léa boit son livre. | Un livre, cela ne se boit pas !
+* | La lune mange une glace. | La lune n’a pas de bouche pour manger !
+* | Ma maison saute à la corde. | Une maison ne bouge pas !
+* | Mon manteau aboie. | C’est le chien qui aboie !
+* | La neige est chaude. | La neige est froide !
+* | L’oiseau lit un livre. | Un oiseau ne sait pas lire !
+* | La pluie fait ses devoirs. | La pluie ne va pas à l’école !
+* | Le poisson vole dans le ciel. | Un poisson n’a pas d’ailes comme l’oiseau !
+* | J’écris avec une pomme. | On écrit avec un crayon, pas avec une pomme !
+* | Papa mange la porte. | Une porte, cela ne se mange pas !
+* | Le soleil met un pull. | Le soleil n’a pas de bras. Et il a chaud !
+* | La table boit du lait. | Une table n’a pas de bouche !
+* | Le vélo mange du riz. | Un vélo n’a pas de bouche !
+* | L’école dort dans mon lit. | Une école est bien trop grande pour un lit !
+`);
+
 /* ---- niveaux de langue des mots proposés (écran « Familier », « Courant », « Soutenu ») ---- */
 const FAMILIERS=new Set('balèze|bosser|casser la croûte|chialer|causer|des godasses|dingue|la bouffe|la trouille|le bahut|le boulot|marrant|moche|nickel|piger|piquer|rigoler|roupiller|se balader|se barrer|se grouiller|se marrer|se planter|trouillard|un flic|un pote|une baraque|une bécane|zieuter|bouffer|chouette|crevé|filer un coup de main|flipper|la bouille|la frousse|la tronche|le fric|les sous|mater|papoter|pioncer|rouspéter|se casser|se casser la figure|se gameller|se tirer|sympa|trimer|un bouquin|un canasson|un casse-croûte|un copain|un gamin|un môme|se fringuer|se saper|craignos|planquer|une bagnole|une bouffe|une boulette|une caisse|une gaffe'.split('|'));
 const COURANTS=new Set('argent|chaussures|comprendre|des chaussures|dormir|drôle|enfant|fatigué|fort|fou|la nourriture|la paresse|la peur|laid|le collège|le travail|manger|peureux|pleurer|professeur|propre|rire|se dépêcher|se promener|s’amuser|travailler|un ami|un policier|un vélo|une voiture|une maison|un livre|voler|partir|regarder|se tromper|un cheval|s’habiller|aider|cacher'.split('|'));
@@ -3476,7 +4658,7 @@ const FINV=/(?:ent|ons|ez|ai|as|ait|ais|aient|ont|ra|ras|t)$/;
 function choisir(x){
   const F=x.fam; let m=ecrite(x); if(m) return m;
   if(x.k&&x.k.img) return `C’est l’image de ${q(x.w)}. Écoute encore le mot.`;
-  if(F==='V') return vocabulaire(x);
+  if(F==='V') return vocabCarte(x)||definition(x)||vocabulaire(x);
   if(MAL.has(bas(x.w).replace(/^\S+ /,''))&&F!=='O'&&F!=='C') return ecriture(x);
   if(F==='H') return homophone(x)||verbe(x)||accord(x);
   if(F==='O'){ const z=memoire(x); if(z) return z; }   /* mots à mémoriser : regles-92 */
