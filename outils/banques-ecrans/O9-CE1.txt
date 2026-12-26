@@ -81,7 +81,7 @@ le linge | fill= | ask=Dans ce mot, le g se lit… | hint=Dans « linge », rega
 gentil | fill= | ask=Dans ce mot, le g se lit… | hint=Le g est devant quelle voyelle ? | « j » : je | « g » : gue
 le fromage | fill= | ask=Dans ce mot, le g se lit… | hint=Regarde la dernière lettre du mot. | « j » : je | « g » : gue
 -- seul
-le gymnase | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
+une girafe | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 le gel | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 un village | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue
 bouger | fill= | ask=Dans ce mot, le g se lit… | « j » : je | « g » : gue

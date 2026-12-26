@@ -2,7 +2,7 @@
 """Complète chaque trou des exercices avec la bonne réponse et vérifie que le mot obtenu existe (« c___ur » + œu = « cœuur » : faute). Lancé à la main après tout changement de trous.
 Usage : python3 outils/mots_completes.py      (dictionnaire du système : /usr/share/dict/french ; banques d'écrans d'index.html)"""
 import json, pathlib, re, sys
-MOTS = {l.strip().lower() for l in open('/usr/share/dict/french', encoding='utf-8', errors='ignore')} | set('aujourd presqu kung week pon kebab quiz rebloque rebranche redessine anorak sudoku nounou'.split())
+MOTS = {l.strip().lower() for l in open('/usr/share/dict/french', encoding='utf-8', errors='ignore')} | set('aujourd presqu kung week pon kebab quiz rebloque rebranche redessine anorak sudoku nounou assidument goulument'.split())
 ligne = next(l for l in (pathlib.Path(__file__).resolve().parent.parent / 'index.html').read_text(encoding='utf-8').split('\n') if l.startswith('/*BANQUE-ECRANS*/'))
 B = json.JSONDecoder().raw_decode(ligne[ligne.index('{'):])[0]
 n, faux = 0, {}
