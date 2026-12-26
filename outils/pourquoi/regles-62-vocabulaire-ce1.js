@@ -211,39 +211,6 @@ dégonfler | regonfler | « Regonfler », c’est gonfler encore une fois.
 démonter | remonter | « Remonter », c’est monter encore une fois.
 dénouer | renouer | « Renouer », c’est nouer encore une fois.
 * | malpropre | « Malpropre », c’est quand on est sale.
-* | agréablement | « Agréablement » dit comment on fait une chose. C’est la même famille !
-* | certainement | « Certainement » veut dire : bien sûr. C’est la même famille !
-* | certitude | Une certitude, c’est une chose dont on est sûr. C’est la même famille !
-* | complètement | « Complètement » veut dire : tout à fait. C’est la même famille !
-* | compléter | Compléter, c’est ajouter ce qui manque.
-* | confortablement | On s’assoit confortablement dans un bon fauteuil. C’est la même famille !
-* | confort | Le confort, c’est quand on est bien installé.
-* | connaissance | Une connaissance, c’est une chose que l’on sait.
-* | connaître | Connaître, c’est savoir qui est quelqu’un.
-* | contentement | Le contentement, c’est la joie. C’est la même famille !
-* | contenter | Contenter quelqu’un, c’est lui faire plaisir.
-* | discrètement | « Discrètement » veut dire : sans se faire voir. C’est la même famille !
-* | discrétion | Avoir de la discrétion, c’est ne pas se faire remarquer.
-* | bonheur | Le bonheur, c’est une grande joie.
-* | heureusement | « Heureusement » veut dire : par chance. C’est la même famille !
-* | honnêtement | « Honnêtement » veut dire : sans mentir. C’est la même famille !
-* | honnêteté | L’honnêteté, c’est ne pas mentir et ne pas voler.
-* | justement | « Justement » est de la même famille. Cherche un petit mot à mettre au début.
-* | justice | La justice, c’est quand tout le monde a les mêmes droits.
-* | lire | Lire, c’est ce que tu fais avec un livre. C’est la même famille !
-* | lisiblement | « Lisiblement » veut dire : bien écrit. C’est la même famille !
-* | mangeoire | La mangeoire, c’est là où mangent les animaux.
-* | manger | Manger, c’est ce que tu fais à la cantine.
-* | paire | Une paire, c’est deux choses qui vont ensemble : une paire de gants.
-* | pareil | Pareil, c’est quand il n’y a pas de différence.
-* | possibilité | Une possibilité, c’est une chose que l’on peut faire.
-* | pouvoir | Pouvoir, c’est être capable de faire.
-* | prudemment | « Prudemment » veut dire : en faisant attention. C’est la même famille !
-* | prudence | La prudence, c’est faire attention au danger.
-* | supporter | Supporter, c’est accepter une chose qui gêne.
-* | support | Un support, c’est ce qui tient un objet.
-* | également | « Également » veut dire : aussi.
-* | égalité | L’égalité, c’est quand tout le monde a la même part.
 ## V11-CE1
 navire | avion | Un avion vole dans le ciel. Il ne va pas sur l’eau.
 navire | train | Un train roule sur des rails. Il ne va pas sur l’eau.
