@@ -9,7 +9,7 @@ salade | jupe | Une jupe se met sur soi. On ne la mange pas !
 salade | moto | On roule sur une moto. On ne la mange pas !
 vélo | lune | La lune est dans le ciel. On ne roule pas avec !
 vélo | table | Une table n’a pas de roues.
-mal | par | « Par », c’est comme : par la porte. Mon ventre me fait souffrir.
+mal | par | « Par » dit où on passe : par la porte. Ici, le ventre fait souffrir.
 moto | porte | Une porte s’ouvre. Elle ne roule pas !
 moto | salade | Une salade se mange. Elle ne roule pas !
 lune | jupe | Il n’y a pas de jupe dans le ciel !
@@ -72,9 +72,9 @@ cheval | nuage | Un nuage est dans le ciel. On ne monte pas dessus !
 docteur | joueur | Un joueur joue au ballon. Il ne soigne pas.
 voir | boire | On ne boit pas un film !
 voir | noir | Noir, c’est une couleur. Après « je veux », il faut un verbe.
-boire | avoir | Quand on a soif, que fait-on avec un verre d’eau ?
+boire | soir | Le soir, c’est un moment. Après « je vais », il faut un verbe.
 boire | voir | Voir de l’eau, cela n’enlève pas la soif !
-lune | ville | Une ville a des lumières, mais ici, pense au ciel.
+lune | ville | Une ville est sur la terre, pas dans le ciel.
 voleur | soir | On n’arrête pas le soir !
 fleur | lune | La lune est dans le ciel. La rose pousse dans la terre.
 fleur | ville | Dans une ville, il y a des rues. La rose pousse dans la terre.
@@ -113,7 +113,7 @@ chœur | nœud | Un nœud se fait avec une corde. Ici, les élèves chantent tou
 manœuvre | rancœur | La rancœur, c’est garder de la colère contre quelqu’un. Ici, on déplace une voiture.
 manœuvre | sœur | Une sœur est une personne. Ici, on déplace une voiture.
 ## O7-CE2
-très | dès | « Dès » veut dire : à partir de. Dès lundi. Ici, on dit à quel point l’immeuble est haut.
+très | dès | « Dès » veut dire « à partir de » : dès lundi. Ici, on dit à quel point l’immeuble est haut.
 très | près | « Près » dit où : près de la gare. Ici, on dit à quel point l’immeuble est haut.
 dès | des | Sans accent, « des » va devant un nom : des livres. Ici, on dit à partir de quand.
 auprès | après | « Après » dit quand : après le repas. Ici, on dit où est la maman.
@@ -197,8 +197,8 @@ les castors | le bois | Le bois est coupé. Pour « le bois », on écrirait « 
 COD singulier devant une voyelle | COI singulier | On attrape quoi ? La balle. Il n’y a pas de préposition. Un COI serait remplacé par « lui ».
 COD au pluriel | COI au pluriel | On voit qui ? Mes frères. Il n’y a pas de préposition. Un COI serait remplacé par « leur ».
 COI au pluriel | COD au pluriel | On parle à qui ? Il y a la préposition « à ». Un COD serait remplacé par « les ».
-COI au singulier | COD au singulier | On obéit à qui ? « Au » contient la préposition « à ». Un COD serait remplacé par « le ». | gardien
-COI au singulier | COD au singulier | On écrit à qui ? Il y a la préposition « à ». Un COD serait remplacé par « la ». | écris
+COI au singulier | COD au singulier | On obéit à qui ? « Au » contient la préposition « à ». Un COD serait remplacé par « l’ ». | gardien
+COI au singulier | COD au singulier | On écrit à qui ? Il y a la préposition « à ». Un COD serait remplacé par « l’ ». | écris
 COD au singulier, devant une voyelle | COI au singulier | On embrasse qui ? Ta tante. Il n’y a pas de préposition. Un COI serait remplacé par « lui ».
 ## C2-CE2
 organiserons | organisons | « Organisons » est au présent. L’indice est « demain » : cela n’est pas encore fait.

@@ -114,8 +114,8 @@ Mon petit frère éternue très fort. | ask=Quelle onomatopée convient ? | atch
 La pluie est fine comme un fil de soie. | hint=Je vois le mot « comme ». | une comparaison | une chose qui agit comme une personne | une simple description
 Le grenier retient son souffle. | hint=Un grenier respire-t-il ? | une chose qui agit comme une personne | une comparaison | une simple description
 Le grenier contient douze cartons. | hint=On dit seulement ce qui est là. | une simple description | une comparaison | une chose qui agit comme une personne
-Le lac est comme un miroir. | ask=Qu’est-ce qui se ressemble ? | hint=Que voit-on dans un miroir ? Et dans un lac calme ? | ils reflètent le ciel | ils se cassent | ils sont carrés
-Mes idées sont comme des bulles de savon. | ask=Qu’est-ce qui se ressemble ? | hint=Combien de temps dure une bulle ? | elles s’envolent | elles sentent bon | elles se lavent
+Le lac est comme un miroir. | ask=Qu’est-ce qui se ressemble ? | hint=Que voit-on dans un miroir ? Et dans un lac calme ? | le reflet | la dureté | le bruit
+Mes idées sont comme des bulles de savon. | ask=Qu’est-ce qui se ressemble ? | hint=Que fait une bulle de savon dans l’air ? | la légèreté | l’odeur | la couleur
 Un vieux bateau raconte ses voyages au port. | hint=Un bateau parle-t-il ? | une chose qui agit comme une personne | une comparaison | une simple description
 -- seul
 Le vélo rouillé couine comme une souris enrhumée. | une comparaison | une chose qui agit comme une personne | une simple description
@@ -127,7 +127,7 @@ La guêpe est comme un petit tigre. | ask=Qu’est-ce qui se ressemble ? | les r
 Les réverbères se racontent leur journée. | une chose qui agit comme une personne | une comparaison | une simple description
 Mon manteau a quatre boutons noirs. | une simple description | une comparaison | une chose qui agit comme une personne
 La rue déserte ressemble à un décor de théâtre. | une comparaison | une chose qui agit comme une personne | une simple description
-L’écorce du vieil arbre est comme la peau d’un éléphant. | ask=Qu’est-ce qui se ressemble ? | elles sont ridées | elles sont lisses | elles sont vertes
+L’écorce du vieil arbre est comme la peau d’un éléphant. | ask=Qu’est-ce qui se ressemble ? | les rides | la couleur verte | la trompe
 Le tableau attend la craie avec impatience. | une chose qui agit comme une personne | une comparaison | une simple description
 L’autoroute est comme une rivière de voitures. | ask=Qu’est-ce qui se ressemble ? | le mouvement | la fraîcheur | les poissons
 Les volets de la maison sont verts. | une simple description | une comparaison | une chose qui agit comme une personne

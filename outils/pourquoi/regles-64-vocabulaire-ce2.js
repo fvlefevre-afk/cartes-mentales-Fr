@@ -26,7 +26,7 @@ des verres pour mieux voir | une fenêtre | Papi ne met pas une fenêtre sur son
 un très gros animal de la mer | un gros poisson rouge | La baleine n’est pas un poisson : elle respire de l’air, comme nous.
 un très gros animal de la mer | un bateau | Une baleinière est un bateau. La baleine, elle, est vivante.
 un objet de l’ordinateur | un petit animal gris | L’animal gris mange du fromage. Il ne sert pas à l’ordinateur.
-un objet de l’ordinateur | un jouet | On clique avec cette souris pour travailler. On ne joue pas à la poupée !
+un objet de l’ordinateur | un jouet | Un jouet sert à s’amuser. Cette souris sert à cliquer sur l’écran.
 ## V3-CE2
 vidé de son chargement | rempli de marchandises | Rempli, c’est « chargé ». Que change le petit mot « dé- » au début ?
 a dérangé ses cheveux | a coiffé | Le petit mot « dé- » au début dit le contraire de « coiffer ».
@@ -61,7 +61,7 @@ emballé à nouveau | lavé | Dans « remballé », on voit « emballer », pas 
 emballé à nouveau | vendu à bas prix | S’il remballe ses légumes, c’est qu’il ne les a pas vendus.
 apparaître à nouveau | disparaître | « Dis- » dit le contraire. « Ré- » dit « encore une fois ».
 qu’on peut utiliser à nouveau | qu’on jette après une seule fois | « Ré- » veut dire « encore une fois » : on ne le jette donc pas.
-qu’on peut utiliser à nouveau | tout neuf | Un sac tout neuf n’a pas encore servi.
+qu’on peut utiliser à nouveau | tout neuf | Le mot ne dit pas si le sac est neuf. Cherche « utiliser » dedans.
 ## V409-CE2
 hameçon | marteau | Un marteau sert à planter des clous.
 dit tout bas | chante | Un secret ne se chante pas !
@@ -73,7 +73,7 @@ dit par cœur | écrit | Réciter se fait avec la voix, pas avec un crayon.
 obtient | dessine | On ne dessine pas une note !
 obtient | perd | Perdre, c’est ne plus avoir. C’est l’inverse.
 récite | déchire | Déchirer, c’est abîmer la feuille. Ici, il parle devant la classe.
-construit | lave | Laver se fait quand la cabane existe déjà.
+construit | lave | On ne lave pas une cabane qui n’existe pas encore.
 un endroit sans arbres dans la forêt | une maison | Dans « clairière », on voit « clair » : la lumière y entre.
 un endroit sans arbres dans la forêt | une rivière | Une rivière, c’est de l’eau. Dans « clairière », on voit « clair ».
 ## V5-CE2

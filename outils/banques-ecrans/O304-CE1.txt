@@ -111,12 +111,12 @@ ville et mille | ask=Combien y a-t-il de l dans chaque mot ? | hint=Je regarde a
 
 == Le mot dans la phrase | ch | ask=Quel mot va dans la phrase ? | hint=Je relis toute la phrase. | fill=hl
 -- aide
-La nuit, la ___ brille. | hint=Elle est ronde et blanche, dans le ciel. | lune | ville | page
+La nuit, la ___ brille dans le ciel. | hint=Elle est parfois ronde, et toute blanche. | lune | ville | page
 Le ___ apporte les lettres. | hint=Il passe devant les maisons. | facteur | voleur | miroir
 L’oiseau fait son nid dans un ___. | hint=Il a des branches. | arbre | jour | roi
 Tourne la ___ de ton livre. | hint=Elle est en papier. | page | fleur | rivière
 Le ___ porte une couronne. | hint=Il habite un château. | roi | docteur | soir
-J’ai soif : je vais ___ de l’eau. | hint=J’ouvre la bouche, je prends un verre. | boire | voir | avoir
+J’ai soif : je vais ___ de l’eau. | hint=J’ouvre la bouche, je prends un verre. | boire | voir | soir
 -- seul
 Le poisson nage dans la ___. | rivière | couleur | page
 Je suis malade : je vais chez le ___. | docteur | joueur | village

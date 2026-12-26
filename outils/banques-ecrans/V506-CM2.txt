@@ -111,7 +111,7 @@ Ils tissent des liens d’amitié. → créer peu à peu | ask=Pourquoi ? | L’
 Il a ___ l’occasion de parler. | hint=Il en a profité. | saisi | cuit | coupé
 Cette histoire m’a beaucoup ___. | hint=Elle m’a ému. | touché | frôlé | cogné
 Elle a perdu le ___ de ses idées. | hint=La suite. | fil | nœud | bout
-La patience est la ___ de la réussite. | hint=Ce qui permet de réussir. | clé | porte | serrure
+La patience est la ___ de la réussite. | hint=Ce qui permet de réussir. | clé | cage | serrure
 Il ___ une grande ambition. | hint=Il l’entretient. | nourrit | mange | boit
 Le ___ de son travail est remarquable. | hint=Le résultat. | fruit | légume | pépin
 -- seul

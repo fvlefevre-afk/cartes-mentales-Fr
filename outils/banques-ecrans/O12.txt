@@ -58,7 +58,7 @@ Ils chantent simultané___. | ment | ement | ément
 Il cherche désespéré___ ses clés. | ment | ement | ément
 C’est assuré___ le meilleur. | ment | ement | ément
 Il n’a pas forcé___ raison. | ment | ement | ément
-Le film commence inopiné___. | ment | ement | ément
+Il est arrivé inopiné___. | ment | ement | ément
 Il grandit démesuré___. | ment | ement | ément
 Elle aime passionné___ la danse. | ment | ement | ément
 Le gâteau est joli___ décoré. | ment | ement | ément
@@ -104,10 +104,10 @@ Il hoche faible___ la tête. | ment | ement | ément
 -- corrige
 sincèrement | fill= | ask=De quel adjectif vient cet adverbe ? | sincère | sincérité | sinon
 sévèrement | fill= | ask=De quel adjectif vient cet adverbe ? | sévère | sévérité | sévir
-pauvrement | fill= | ask=De quel adjectif vient cet adverbe ? | pauvre | pauvreté | pauvret
+pauvrement | fill= | ask=De quel adjectif vient cet adverbe ? | pauvre | pauvreté | appauvrir
 lisiblement | fill= | ask=De quel adjectif vient cet adverbe ? | lisible | lire | lisière
 humblement | fill= | ask=De quel adjectif vient cet adverbe ? | humble | humilité | humain
-splendidement | fill= | ask=De quel adjectif vient cet adverbe ? | splendide | splendeur | spleen
+splendidement | fill= | ask=De quel adjectif vient cet adverbe ? | splendide | splendeur | resplendir
 
 == Les exceptions | ch | ask=Complète avec la bonne fin. | fill=hl | hint=Une exception ou la règle ?
 -- aide
@@ -127,7 +127,7 @@ Il l’a dit express___. | ément | ment | ement
 Ils sont habillés uniform___. | ément | ment | ement
 Il entend confus___ des voix. | ément | ment | ement
 Il l’a fait conform___ aux consignes. | ément | ment | ement
-Il comprend obscur___ la leçon. | ément | ment | ement
+Il devine obscur___ un danger. | ément | ment | ement
 Il est commod___ installé. | ément | ment | ement
 Elle chante gai___. | ement | ument | ément
 Les enfants jouent gai___. | ement | ument | ément

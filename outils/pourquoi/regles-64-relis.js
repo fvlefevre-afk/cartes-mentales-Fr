@@ -51,8 +51,8 @@ assez | loin | « Loin » dit où. Ici, on dit combien j’ai mangé.
 assez | ici | « Ici » dit où. Pour ne plus avoir faim, il faut manger ce qu’il faut.
 assez | jamais | S’il n’a jamais d’argent, il ne peut pas payer.
 assez | tôt | « Tôt » dit quand. Ici, on dit combien il a d’argent.
-devant | jamais | « Jamais » dit quand. Ici, on dit où est Léo.
-parfois | dehors | « Dehors » dit où. Ici, on dit quand je préfère dessiner.
+devant | jamais | « Jamais » dit combien de fois. Ici, on dit où est Léo.
+parfois | beaucoup | « Beaucoup » dit combien. Ici, on dit quand je préfère dessiner.
 parfois | près | « Près » dit où. Ici, on dit quand je préfère dessiner.
 aussitôt | assez | « Assez » dit combien. Ici, on dit quand je me relève.
 dedans | tôt | « Tôt » dit quand. Ici, on dit où regarder.
@@ -233,7 +233,7 @@ une personne qui descend | une pente très raide | -eur désigne souvent quelqu�
 sans faire de bruit | très vite | On peut être rapide et bruyant. Cherche « silence » dans ce mot.
 sans faire de bruit | en criant très fort | C’est l’inverse. Cherche « silence » dans ce mot.
 chanté à nouveau | écouté | Cherche le petit mot caché : « chanté ». C’est elle qui fait la musique.
-lu à nouveau | pas lu | re- veut dire « encore une fois ». Il a donc été lu.
+lu à nouveau | pas lu | « Re- » au début veut dire « encore une fois » : il a donc été lu.
 lu à nouveau | écrit au tableau | Cherche le petit mot caché : « lu ». On ne parle pas d’écrire.
 qu’on ne peut pas séparer | très gentille | Le mot ne parle pas de gentillesse. Cherche « séparer » dedans.
 pas agréable | très salé | Un fromage salé peut être très bon. Le mot dit seulement que le goût ne plaît pas.
@@ -335,8 +335,8 @@ aboie | roucoule | C’est le pigeon qui roucoule.
 roucoule | aboie | C’est le chien qui aboie.
 roucoule | barrit | C’est l’éléphant qui barrit.
 courrier | fromage | C’est le fromager qui vend du fromage. Que met le facteur dans les boîtes ?
-piste | plage | Sur le sable d’une plage, les roues de l’avion s’enfoncent.
-piste | prairie | Dans une prairie, le sol est plein de bosses. L’avion se pose à l’aéroport.
+piste | plage | Une plage est au bord de la mer, pas dans un aéroport.
+piste | prairie | Une prairie est un grand champ d’herbe pour les vaches, pas pour les avions.
 hameçon | crayon | Un crayon sert à écrire. Il n’attrape aucun poisson.
 planche | soupe | La soupe est liquide : on ne la scie pas.
 planche | vague | Une vague, c’est de l’eau : on ne la scie pas. Le menuisier travaille le bois.
@@ -423,7 +423,7 @@ très en colère | très calme | C’est l’inverse. On lui a volé son vélo !
 l’endroit où des rues se croisent | un magasin | Dans un magasin, on achète. Au carrefour, les voitures doivent faire attention.
 l’endroit où des rues se croisent | une forêt | On cherche un endroit de la ville. Une forêt n’est pas en ville.
 une pluie forte et courte | un vent léger | Un vent léger, c’est une brise. Sous une averse, on ouvre son parapluie.
-une pluie forte et courte | un soleil chaud | Quand il y a une averse, on ne voit plus le soleil.
+une pluie forte et courte | un soleil chaud | Un soleil chaud sèche tout. Après une averse, tout est mouillé.
 ## V5 V5-CM2
 peu lourd | peu grave | On dit cela d’une blessure. Un sac, on le porte.
 peu copieux | peu lourd | On dit cela d’un sac qu’on porte. Un repas, on le mange.
@@ -606,7 +606,7 @@ saisi | coupé | Couper une occasion ne se dit pas. Pense à un geste rapide de 
 touché | frôlé | Frôler, c’est passer tout près, sans émotion. Une histoire peut faire pleurer ou sourire.
 touché | cogné | Cogner, c’est taper. Une histoire ne donne pas de coups.
 fil | nœud | Un nœud bloque. Ici, les idées devaient se suivre, et elles ne se suivent plus.
-clé | porte | On dit « la porte du succès », mais la patience est un moyen : cherche ce qui permet d’ouvrir.
+clé | cage | Une cage enferme. La patience, elle, aide à réussir.
 clé | serrure | La serrure bloque la porte. La patience, elle, aide à réussir.
 nourrit | mange | On ne mange pas une ambition. Il la garde en lui et la fait grandir. | Il ___ une grande ambition.
 nourrit | boit | On ne boit pas une ambition. Il la garde en lui et la fait grandir.
@@ -624,7 +624,7 @@ flot | lac | L’eau d’un lac ne bouge pas. Ici, les questions arrivent sans a
 flot | caillou | Un caillou est seul et immobile. Ici, les questions arrivent sans arrêt.
 semé | planté | On plante un arbre, un par un. Ici, la panique se répand partout, comme des graines jetées.
 semé | arrosé | On arrose une plante déjà là. Ici, il fait naître la panique.
-tissent | cousent | On coud un tissu qui existe déjà. Des liens se créent fil après fil, sur un métier.
+tissent | cousent | On coud un tissu qui existe déjà. Ici, les liens se créent peu à peu, fil après fil.
 tissent | brodent | Broder, c’est décorer un tissu. Ici, l’amitié se crée peu à peu.
 brillé | éclairé | Éclairer, c’est donner de la lumière aux autres. Ici, c’est elle qu’on remarque.
 brillé | allumé | On allume une lampe. Ici, elle a très bien réussi, comme une étoile.
@@ -683,7 +683,7 @@ Un problème n’a pas d’organe : c’est son centre, l’essentiel. | Le prob
 Un problème n’a pas d’organe : c’est son centre, l’essentiel. | C’est une pomme. | Une pomme a un cœur, avec des pépins. Un problème ne se mange pas.
 On ne mange pas les livres : on les lit avec avidité. | Il mange du papier. | C’est le sens propre de « dévorer ». Un roman ne se mange pas !
 On ne mange pas les livres : on les lit avec avidité. | Il a faim. | On dévore un repas quand on a faim. Ici, il a envie de connaître la suite.
-Comme les racines nourrissent la plante, les causes font naître le problème. | Le problème est une plante. | Une plante a de vraies racines. Ici, c’est une comparaison : d’où vient le problème ?
+Comme les racines nourrissent la plante, les causes font naître le problème. | Le problème est une plante. | Une plante a de vraies racines. Ici, c’est une image : d’où vient le problème ?
 Comme les racines nourrissent la plante, les causes font naître le problème. | On mange les racines. | La carotte est une racine qui se mange. Un problème, non !
 Il réfléchit à chaque mot comme on pèse avec précision. | Il met ses mots sur une balance. | C’est le sens propre de « peser ». Un mot n’a pas de poids.
 Il réfléchit à chaque mot comme on pèse avec précision. | Ses mots sont lourds. | Un mot n’a pas de poids. C’est lui qui fait attention avant de parler.
@@ -778,7 +778,7 @@ ennuyeux | massif | On dit cela d’un meuble. Un film n’a pas de poids.
 ennuyeux | orageux | On dit cela du temps. Ici, le spectateur a envie de partir.
 paisible | sage | On dit cela d’un enfant. La mer ne fait pas de bêtises !
 paisible | lent | « Lent » parle de vitesse. Et « la mer » est au féminin.
-sage | tiède | On dit cela d’une boisson. Un élève n’a pas à être chaud ou froid !
+sage | tiède | On dit cela d’une boisson ni chaude ni froide, pas d’un élève.
 sage | plat | On dit cela d’un terrain ou d’une mer sans vagues, pas d’un élève.
 difficile | solide | On dit cela d’un mur. Ici, on parle de l’effort pour monter. | Ce chemin est *dur* à monter.
 difficile | sévère | On dit cela d’une personne. Un chemin ne punit pas !
@@ -862,8 +862,8 @@ emporte | colle | Coller, c’est fixer. Avec le vent, les feuilles s’envolent
 emporte | plante | On plante un arbre. Les feuilles mortes s’envolent.
 griffonne | sculpte | Sculpter, c’est tailler la pierre ou le bois. Ici, il écrit.
 griffonne | peint | On peint avec un pinceau. Ici, il écrit vite.
-réprimande | félicite | Féliciter, c’est dire bravo. On ne dit pas bravo à des bavards !
-réprimande | récompense | Récompenser, c’est donner un prix. Des bavards n’en méritent pas.
+réprimande | félicite | Féliciter, c’est dire bravo. Ici, le directeur n’est pas content.
+réprimande | récompense | Récompenser, c’est donner un prix. Ici, le directeur n’est pas content.
 sauve | abandonne | Abandonner, c’est laisser toute seule. Un pompier ne fait pas cela !
 sauve | pousse | S’il la pousse, elle tombe dans le feu !
 se lève | s’endort | S’endormir, c’est pour les personnes et les animaux. Pense au matin.
@@ -944,41 +944,41 @@ affiche | cache | Il a gagné : il n’a aucune raison de cacher sa joie.
 expose | cache | C’est l’inverse : le musée veut qu’on voie les tableaux.
 parler de façon hésitante | crier fort | C’est « hurler ». Un timide n’ose pas parler fort.
 parler de façon hésitante | chanter | Chanter, c’est faire de la musique avec sa voix. Un timide cherche ses mots.
-sortir avec force | couler doucement | C’est « ruisseler » ou « couler ». Jaillir est bien plus fort.
+sortir avec force | couler doucement | C’est l’inverse : l’eau qui jaillit part d’un coup, très vite.
 sortir avec force | rester immobile | C’est « stagner ». L’eau qui jaillit bouge beaucoup.
 ## V9-CE1
-malhonnête | honnêteté | L’honnêteté, c’est ne pas mentir ni voler. Il faut un début qui dit le contraire.
-malhonnête | honnêtement | « Honnêtement », c’est faire sans mentir. Il faut un début qui dit le contraire.
-mécontent | contentement | Le contentement, c’est la joie. Il faut un début qui dit le contraire.
-mécontent | contenter | Contenter, c’est faire plaisir. Il faut un début qui dit le contraire.
-inégal | égalité | L’égalité, c’est quand c’est pareil. Il faut un début qui dit le contraire.
-inégal | également | « Également » veut dire « aussi ». Il faut un début qui dit le contraire.
-inconfortable | confort | Le confort, c’est quand on est bien. Il faut un début qui dit le contraire.
-inconfortable | confortablement | « Confortablement », c’est être bien installé. Il faut un début qui dit le contraire.
-immangeable | manger | Manger, c’est une action. Il faut un début qui dit le contraire.
-immangeable | mangeoire | La mangeoire, c’est là où mangent les animaux. Il faut un début qui dit le contraire.
-impossible | possibilité | Une possibilité, c’est ce qu’on peut faire. Il faut un début qui dit le contraire.
-impossible | pouvoir | Pouvoir, c’est être capable de faire. Il faut un début qui dit le contraire.
-désagréable | agréablement | « Agréablement », c’est faire avec plaisir. Il faut un début qui dit le contraire.
-imprudent | prudence | La prudence, c’est faire attention. Il faut un début qui dit le contraire.
-imprudent | prudemment | « Prudemment », c’est faire en faisant attention. Il faut un début qui dit le contraire.
-insupportable | supporter | Supporter, c’est accepter ce qui gêne. Il faut un début qui dit le contraire.
-insupportable | support | Un support, c’est ce qui porte un objet. Il faut un début qui dit le contraire.
-malheureux | heureusement | « Heureusement » veut dire « par chance ». Il faut un début qui dit le contraire.
-malheureux | bonheur | Le bonheur, c’est être heureux. Il faut un début qui dit le contraire.
-incertain | certainement | « Certainement » veut dire « sûrement ». Il faut un début qui dit le contraire.
-incertain | certitude | Une certitude, c’est être sûr. Il faut un début qui dit le contraire.
-impair | paire | Une paire, c’est deux choses, comme deux chaussures. Il faut un début qui dit le contraire.
-impair | pareil | « Pareil » veut dire « le même ». Il faut un début qui dit le contraire.
-incomplet | compléter | Compléter, c’est ajouter ce qui manque. Il faut un début qui dit le contraire.
-incomplet | complètement | « Complètement » veut dire « tout à fait ». Il faut un début qui dit le contraire.
-injuste | justice | La justice, c’est être juste avec tous. Il faut un début qui dit le contraire.
-injuste | justement | « Justement » veut dire « avec raison ». Il faut un début qui dit le contraire.
-illisible | lire | Lire, c’est une action. Il faut un début qui dit le contraire.
-illisible | lisiblement | « Lisiblement », c’est écrire bien clair. Il faut un début qui dit le contraire.
-indiscret | discrètement | « Discrètement », c’est sans se faire voir. Il faut un début qui dit le contraire.
-indiscret | discrétion | La discrétion, c’est savoir garder un secret. Il faut un début qui dit le contraire.
-inconnu | connaître | Connaître, c’est savoir qui c’est. Il faut un début qui dit le contraire.
-inconnu | connaissance | Une connaissance, c’est ce qu’on sait. Il faut un début qui dit le contraire.
+malhonnête | honnêteté | L’honnêteté, c’est ne pas mentir ni voler. Le début du mot doit dire le contraire.
+malhonnête | honnêtement | « Honnêtement », c’est faire sans mentir. Le début du mot doit dire le contraire.
+mécontent | contentement | Le contentement, c’est la joie. Le début du mot doit dire le contraire.
+mécontent | contenter | Contenter, c’est faire plaisir. Le début du mot doit dire le contraire.
+inégal | égalité | L’égalité, c’est quand c’est pareil. Le début du mot doit dire le contraire.
+inégal | également | « Également » veut dire « aussi ». Le début du mot doit dire le contraire.
+inconfortable | confort | Le confort, c’est quand on est bien. Le début du mot doit dire le contraire.
+inconfortable | confortablement | « Confortablement », c’est être bien installé. Le début du mot doit dire le contraire.
+immangeable | manger | Manger, c’est une action. Le début du mot doit dire le contraire.
+immangeable | mangeoire | La mangeoire, c’est là où mangent les animaux. Le début du mot doit dire le contraire.
+impossible | possibilité | Une possibilité, c’est ce qu’on peut faire. Le début du mot doit dire le contraire.
+impossible | pouvoir | Pouvoir, c’est être capable de faire. Le début du mot doit dire le contraire.
+désagréable | agréablement | « Agréablement », c’est faire avec plaisir. Le début du mot doit dire le contraire.
+imprudent | prudence | La prudence, c’est faire attention. Le début du mot doit dire le contraire.
+imprudent | prudemment | « Prudemment », c’est faire en faisant attention. Le début du mot doit dire le contraire.
+insupportable | supporter | Supporter, c’est accepter ce qui gêne. Le début du mot doit dire le contraire.
+insupportable | support | Un support, c’est ce qui porte un objet. Le début du mot doit dire le contraire.
+malheureux | heureusement | « Heureusement » veut dire « par chance ». Le début du mot doit dire le contraire.
+malheureux | bonheur | Le bonheur, c’est être heureux. Le début du mot doit dire le contraire.
+incertain | certainement | « Certainement » veut dire « sûrement ». Le début du mot doit dire le contraire.
+incertain | certitude | Une certitude, c’est être sûr. Le début du mot doit dire le contraire.
+impair | paire | Une paire, c’est deux choses, comme deux chaussures. Le début du mot doit dire le contraire.
+impair | pareil | « Pareil » veut dire « le même ». Le début du mot doit dire le contraire.
+incomplet | compléter | Compléter, c’est ajouter ce qui manque. Le début du mot doit dire le contraire.
+incomplet | complètement | « Complètement » veut dire « tout à fait ». Le début du mot doit dire le contraire.
+injuste | justice | La justice, c’est être juste avec tous. Le début du mot doit dire le contraire.
+injuste | justement | « Justement » veut dire « avec raison ». Le début du mot doit dire le contraire.
+illisible | lire | Lire, c’est une action. Le début du mot doit dire le contraire.
+illisible | lisiblement | « Lisiblement », c’est écrire bien clair. Le début du mot doit dire le contraire.
+indiscret | discrètement | « Discrètement », c’est sans se faire voir. Le début du mot doit dire le contraire.
+indiscret | discrétion | La discrétion, c’est savoir garder un secret. Le début du mot doit dire le contraire.
+inconnu | connaître | Connaître, c’est savoir qui c’est. Le début du mot doit dire le contraire.
+inconnu | connaissance | Une connaissance, c’est ce qu’on sait. Le début du mot doit dire le contraire.
 `.trim().split('\n').forEach((l,i,L)=>{ if(/^## /.test(l)){ L.cartes=l.slice(3).split(' '); return; } const [r,w,m,ici]=l.split(' | '); L.cartes.forEach(c=>{ const k=c+'|'+r+'|'+w; if(ici) (RELIS_ICI[k]=RELIS_ICI[k]||[]).push([ici,m]); else RELIS[k]=m; }); });
 function relis(x){ const k=x.id+'|'+x.r+'|'+x.w, i=(RELIS_ICI[k]||[]).find(z=>(x.p+' '+x.ask).includes(z[0])); return i?i[1]:RELIS[k]||''; }

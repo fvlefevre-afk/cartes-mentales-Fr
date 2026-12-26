@@ -25,9 +25,9 @@ la main | petit | Petit, c’est « micro ». Un travail manuel se fait avec les
 la main | écrire | Écrire, c’est « graph ». Un travail manuel se fait avec les doigts.
 le son, la voix | la main | La main, c’est « manu ». Pense à ce que transporte un téléphone.
 le son, la voix | soi-même | Soi-même, c’est « auto ». Pense à ce que transporte un téléphone.
-petit | plusieurs | Plusieurs, c’est « poly ». Un microbe est si réduit qu’on ne le voit pas à l’œil nu.
+petit | plusieurs | Plusieurs, c’est « poly ». On ne voit pas un microbe à l’œil nu : pense à sa taille.
 petit | regarder | Regarder, c’est l’autre morceau du mot : « scope ». Pense à la taille d’un microbe.
-la lumière | soi-même | Soi-même, c’est « auto ». Sans elle, dans le noir, aucune photo n’est possible.
+la lumière | soi-même | Soi-même, c’est « auto ». Dans le noir, aucune photo n’est possible.
 la lumière | écrire | Écrire, c’est l’autre morceau du mot : « graph ». Dans le noir, aucune photo n’est possible.
 plusieurs | la main | La main, c’est « manu ». Un polygone a des côtés : combien ?
 plusieurs | petit | Petit, c’est « micro ». Un polygone peut être très grand ! Pense à ses côtés.
@@ -122,8 +122,8 @@ observe | épie | Épier, c’est surveiller quelqu’un en cachette. Un savant 
 élabore | griffonne | Griffonner, c’est écrire vite et mal. Une théorie demande des années de réflexion.
 bredouille | hurle | Hurler, c’est crier très fort. Un timide n’ose pas.
 bredouille | proclame | Proclamer, c’est annoncer fièrement à tous. Un timide n’ose pas.
-gronde | chuchote | Chuchoter, c’est parler tout bas. Le tonnerre fait trembler les vitres.
-gronde | murmure | Murmurer, c’est faire un bruit très doux. Le tonnerre fait trembler les vitres.
+gronde | chuchote | Chuchoter, c’est parler tout bas. Même de loin, le tonnerre fait un bruit grave et fort.
+gronde | murmure | Murmurer, c’est faire un bruit très doux. Même de loin, le tonnerre fait un bruit grave et fort.
 affiche | esquisse | Esquisser un sourire, c’est sourire à peine. Ici, le sourire est « grand ».
 gambade | rampe | Ramper se fait à plat ventre, comme le serpent. L’agneau a quatre pattes.
 gambade | se traîne | Se traîner, c’est avancer avec peine. L’agneau est jeune et plein d’énergie.

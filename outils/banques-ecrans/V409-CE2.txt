@@ -87,7 +87,7 @@ Le capitaine commande l’___. | équipage | essaim | orchestre
 Le chien ___ quand le facteur arrive. | aboie | hennit | roucoule
 Le pigeon ___ sur le toit. | roucoule | aboie | barrit
 Le facteur distribue le ___. | courrier | fromage | pain
-Le pilote atterrit sur la ___. | piste | plage | prairie
+À l’aéroport, le pilote atterrit sur la ___. | piste | plage | prairie
 Le pêcheur lance son ___. | hameçon | marteau | crayon
 Le menuisier scie une ___. | planche | soupe | vague
 Le maçon pose des ___. | briques | fleurs | nuages

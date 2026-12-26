@@ -26,7 +26,7 @@
 — | ask=Intrus de la famille de « soleil » : ensoleillé, sol, parasol, solaire | sol | ensoleillé | parasol
 — | ask=Intrus de la famille de « rond » : rondeur, rondelle, arrondir, ronfler | ronfler | rondeur | rondelle
 — | ask=Intrus de la famille de « dent » : dentelé, dentier, dentifrice, dinde | dinde | dentelé | dentier
-— | ask=Intrus de la famille de « beurre » : beurrier, beurré, beurrer, beignet | beignet | beurrier | beurré
+— | ask=Intrus de la famille de « chat » : chaton, chatte, chatière, château | château | chaton | chatte
 -- corrige
 — | ask=Intrus de la famille de « glace » : glacier, gland, glaçon, glacé | gland | glacier | glacé
 — | ask=Intrus de la famille de « mer » : marin, maritime, mère, marée | mère | marin | maritime
@@ -38,7 +38,7 @@
 == Le faux ami | ch | hint=Je cherche le morceau qui revient et je vérifie le sens.
 -- aide
 — | ask=Quel mot ressemble à « peindre » mais n’a pas le même sens ? | hint=Les deux autres mots parlent de peinture. | peigne | repeindre | peintre
-— | ask=Quel mot ressemble à « beurre » mais n’a pas le même sens ? | hint=Les deux autres mots parlent du beurre. | beignet | beurré | beurrer
+— | ask=Quel mot ressemble à « barbe » mais n’a pas le même sens ? | hint=Les deux autres mots parlent de la barbe. | barbecue | barbu | barbier
 — | ask=Quel mot ressemble à « fruit » mais n’a pas le même sens ? | hint=Les deux autres mots parlent des fruits. | frite | fructueux | fruitier
 — | ask=Quel mot ressemble à « vol » mais n’a pas le même sens ? | hint=Les deux autres mots parlent de ce qui vole. | volcan | envol | s’envoler
 — | ask=Quel mot ressemble à « grand » mais n’a pas le même sens ? | hint=Les deux autres mots parlent de ce qui est grand. | graine | agrandir | grandir
