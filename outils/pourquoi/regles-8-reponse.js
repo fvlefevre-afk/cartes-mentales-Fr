@@ -37,6 +37,7 @@ const ecrite=x=>{ for(const t of [x.id+' > '+x.titre,x.titre]){ const k=t+'|'+x.
 const FINV=/(?:ent|ons|ez|ai|as|ait|ais|aient|ont|ra|ras|t)$/;
 function choisir(x){
   const F=x.fam; let m=ecrite(x); if(m) return m;
+  m=relis(x); if(m) return m;   /* regles-64 */
   if(x.k&&x.k.img) return `C’est l’image de ${q(x.w)}. Écoute encore le mot.`;
   const vc=vocabCarte(x); if(vc) return vc; if(F==='V') return definition(x)||vocabulaire(x);
   if(MAL.has(bas(x.w).replace(/^\S+ /,''))&&F!=='O'&&F!=='C') return ecriture(x);
